@@ -17,6 +17,14 @@ When the owner gives a new preference, add it here (with the date) in the same c
   details it doesn't give ("a third eye *on His forehead*" when the verse only says three-eyed) or labels it doesn't
   use ("in an *ascetic's* dress"). Background and interpretation belong in a story card, where they are cited.
   *(2026-11-18)*
+- **Meaning in flow speaks directly.** The bhāvārtha never narrates from outside: no "the poet asks", "the singer
+  worships", "the hymn turns to", "कवि चाहता है", "गायक भजता है". Name the speaker where the tradition names one
+  (Śiva Tāṇḍava: "Rāvaṇa wants only one thing…", "रावण चाहता है…"); elsewhere the devotee speaks in the first
+  person, as the Sanskrit does ("Him I worship", "उन्हीं को मैं भजता हूँ"). Phalaśruti verses state the promise
+  plainly ("Whoever recites this…"), not "the hymn says that…". The line meanings carry the literal sense, so the
+  bhāvārtha may be a little less literal and say what the verse means for the devotee, with at most one short line
+  of spiritual sense ("Cool water and blazing fire live together in this one Lord"). Fuller interpretation stays in
+  story cards. *(2026-12-01)*
 - **Highlights carry over.** A meaning phrase whose words belong to a story card is highlighted like the Sanskrit.
   Nothing to write for this, but keep segments tight so the highlight lands on the right words.
 
