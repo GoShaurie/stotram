@@ -33,7 +33,7 @@ export function AnnotationCard({ verse, annotation: a, sources, lang, linkBase, 
       onClick={active ? undefined : onActivate}
       className={`scroll-mt-24 rounded-2xl border p-4 transition-all duration-200 ${
         active
-          ? "border-brand bg-bg shadow-[0_12px_40px_-16px_rgb(0_0_0/0.25)]"
+          ? "border-transparent bg-bg-raised"
           : "cursor-pointer border-transparent bg-bg-raised hover:border-line"
       }`}
     >
@@ -55,7 +55,7 @@ export function AnnotationCard({ verse, annotation: a, sources, lang, linkBase, 
             {words.map((w) => w.iast).join(" ")}
           </span>
         </button>
-        <span className="shrink-0 rounded-full bg-ink px-2 py-0.5 text-[0.65rem] font-semibold uppercase tracking-wider text-bg">
+        <span className="shrink-0 rounded-full bg-gold-fill px-2 py-0.5 text-[0.65rem] font-semibold uppercase tracking-wider text-on-gold">
           {t.kind[a.kind]}
         </span>
       </header>

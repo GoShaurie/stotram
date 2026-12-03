@@ -1,61 +1,79 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { RegisterServiceWorker } from "@/components/RegisterServiceWorker";
-import { Inter, Noto_Serif_Devanagari, Tiro_Devanagari_Sanskrit } from "next/font/google";
+import { Mukta, Noto_Serif_Devanagari, Tiro_Devanagari_Sanskrit, Yatra_One } from "next/font/google";
 import { SITE } from "@/lib/site";
+import { ArtDefs, Grain, KolamEdges } from "@/components/art/ArtDefs";
 import "./globals.css";
 
 // Every page on this site is content that can be prerendered (SEO plan §2).
 export const ensureStatic = "navigation";
 
+// Verse text: a plain, readable Devanagari book face (EDITORIAL_GUIDE, 2026-12-04).
 const tiroSanskrit = Tiro_Devanagari_Sanskrit({
   variable: "--font-tiro-sanskrit",
   weight: "400",
   subsets: ["devanagari", "latin"],
 });
 const notoDeva = Noto_Serif_Devanagari({ variable: "--font-noto-deva", subsets: ["devanagari"] });
-const inter = Inter({ variable: "--font-inter", subsets: ["latin", "latin-ext"] });
+// Body text in English and Hindi.
+const mukta = Mukta({ variable: "--font-mukta", weight: ["400", "500", "700"], subsets: ["devanagari", "latin", "latin-ext"] });
+// Display face for the wordmark and section titles only; never for verse text.
+const yatra = Yatra_One({ variable: "--font-yatra", weight: "400", subsets: ["devanagari", "latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: `${SITE.name}: Understand what you chant`, template: `%s | ${SITE.name}` },
   description: SITE.description,
   applicationName: SITE.name,
-  // Installed on iOS: opens full-screen, black status bar matching the header (no content under it).
-  appleWebApp: { capable: true, title: SITE.name, statusBarStyle: "black" },
+  appleWebApp: { capable: true, title: SITE.name, statusBarStyle: "default" },
   formatDetection: { telephone: false },
 };
 
-// Phone browser chrome / installed-app title bar matches the black header.
+// Browser chrome matches the page: paper by day, night indigo in dark mode.
 export const viewport: Viewport = {
-  themeColor: "#000000",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f7f1e5" },
+    { media: "(prefers-color-scheme: dark)", color: "#121829" },
+  ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${tiroSanskrit.variable} ${notoDeva.variable} ${inter.variable} h-full antialiased`}
+      className={`${tiroSanskrit.variable} ${notoDeva.variable} ${mukta.variable} ${yatra.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col">
-        <header className="bg-black text-white print:hidden">
-          <div className="mx-auto flex h-14 w-full max-w-6xl items-center justify-between px-4 sm:px-6">
-            <Link href="/" className="flex items-center gap-2 text-lg font-black uppercase tracking-[0.2em]">
-              <span className="font-sanskrit text-xl font-normal tracking-normal text-brand">ॐ</span>
-              {SITE.name}
+      <body className="relative flex min-h-full flex-col overflow-x-hidden min-[760px]:px-14 print:px-0">
+        <ArtDefs />
+        <KolamEdges />
+        <Grain />
+        <header className="relative z-10 print:hidden">
+          <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-4 py-6 sm:px-6">
+            <Link href="/" lang="sa" className="font-display text-[1.85rem] leading-none text-gold-text">
+              स्तोत्रम्
             </Link>
-            <nav className="text-sm font-semibold text-white/70">
-              <Link href="/#library" className="hover:text-white">
-                Library
+            <nav aria-label="Main" className="flex flex-wrap gap-6 text-base font-medium">
+              <Link href="/#deities" className="hover:text-gold-text">
+                Deities
+              </Link>
+              <Link href="/#shiva" className="hover:text-gold-text">
+                Shiva
+              </Link>
+              <Link href="/#vishnu" className="hover:text-gold-text">
+                Vishnu
               </Link>
             </nav>
           </div>
         </header>
-        <div className="flex flex-1 flex-col">{children}</div>
-        <footer className="border-t border-line print:hidden">
-          <p className="mx-auto w-full max-w-6xl px-4 py-10 text-sm text-ink-faint sm:px-6">
-            Every word, note and translation is marked with its review status and cites its sources.
-          </p>
+        <div className="relative z-10 flex flex-1 flex-col">{children}</div>
+        <footer className="relative z-10 mt-16 border-t border-line bg-bg-deep print:hidden">
+          <div className="mx-auto flex w-full max-w-6xl flex-wrap items-baseline justify-between gap-4 px-4 py-10 text-ink-muted sm:px-6">
+            <span lang="sa" className="font-display text-2xl text-gold-text">
+              स्तोत्रम्
+            </span>
+            <span>Every word, note and translation is marked with its review status and cites its sources.</span>
+          </div>
         </footer>
         <RegisterServiceWorker />
       </body>

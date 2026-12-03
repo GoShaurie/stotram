@@ -2,6 +2,13 @@
 
 > Revised 2026-10-19: the direction moved from "temple at night" (dark, gold glow, full-screen WebGL) to a **modern, minimal, Genius-style** reading page. Reference: [genius.com/2310153](https://genius.com/2310153); teardown in [COMPETITIVE_ANALYSIS.md](COMPETITIVE_ANALYSIS.md).
 
+> Revised 2026-12-04: **watercolour temple** theme (owner's front-page and verse-page boards, see EDITORIAL_GUIDE
+> "Visual direction"). Light "morning paper" by default, dark "night mural" from the OS; gold kolam-chain border on the
+> page edges; Yatra One for the wordmark and section titles, Mukta for body text, Tiro Devanagari Sanskrit for verses;
+> deity art is abstract SVG (`components/art/`, geometry in `lib/art.ts`, deities in `lib/deities.ts`); split view is
+> the only reader layout; stotram header = Sanskrit name, English name, summary. Where the table below disagrees, this
+> note wins.
+
 ## Design north star
 
 **"The text, and the notes beside it."** A stotram page should feel like a great annotated edition: bold, clean, fast. Colour and atmosphere come from one place (the header band, our "cover art"); the reading area is calm, typographic and almost colourless, so highlights mean something.

@@ -26,9 +26,9 @@ const ANNOTATION_HASH = /^#([\w-]+?)-(a\w+)$/;
 export function Reader({ verses, concepts, sources, linkBase = "" }: Props) {
   const [lang, setLang] = usePreference<Lang>("stotram:lang", "en", LANGS);
   const [iast, setIast] = usePreference<"on" | "off">("stotram:iast", "off", ["on", "off"]);
-  // "split" (the compact two-column view, word card on the right on click) is the default and the server-rendered
-  // layout; "reader" is the Genius layout with the notes rail (EDITORIAL_GUIDE, 2026-11-25).
-  const [layout, setLayout] = usePreference<Layout>("stotram:layout", "split", LAYOUTS);
+  // Split view (Sanskrit left, meaning right, word or story card on the right on click) is the only layout in the
+  // temple redesign (EDITORIAL_GUIDE, 2026-12-04). VerseView keeps the "reader" layout for now, unused.
+  const layout: Layout = "split";
   const [hover, setHover] = useState<Hover>(null);
   const [pinned, setPinned] = useState<WordRef | null>(null);
   const [active, setActive] = useState<AnnotationRef | null>(null);
@@ -67,14 +67,9 @@ export function Reader({ verses, concepts, sources, linkBase = "" }: Props) {
 
   return (
     <div className="relative">
-      <div className="sticky top-0 z-20 -mx-4 mb-10 flex flex-wrap items-center justify-between gap-3 border-b border-line bg-bg/85 px-4 py-3 backdrop-blur-md sm:-mx-6 sm:px-6">
+      <div className="sticky top-0 z-20 -mx-4 mb-10 flex flex-wrap items-center justify-between gap-3 border-b border-line bg-bg/90 px-4 py-3 backdrop-blur-md sm:-mx-6 sm:px-6">
         <p className="hidden text-sm text-ink-faint md:block">{t.hint}</p>
         <div className="flex flex-wrap items-center gap-2">
-          <Toggle
-            label={t.splitView}
-            pressed={split}
-            onClick={() => setLayout(split ? "reader" : "split")}
-          />
           <Toggle
             label={t.transliteration}
             pressed={iast === "on"}
@@ -88,7 +83,7 @@ export function Reader({ verses, concepts, sources, linkBase = "" }: Props) {
                 aria-pressed={lang === l}
                 onClick={() => setLang(l)}
                 className={`rounded-full px-3 py-1 text-sm font-medium transition-colors ${
-                  lang === l ? "bg-ink text-bg" : "text-ink-muted hover:text-ink"
+                  lang === l ? "bg-gold-fill text-on-gold" : "text-ink-muted hover:text-ink"
                 }`}
               >
                 {l === "en" ? "English" : "हिन्दी"}
@@ -152,7 +147,7 @@ function Toggle({ label, pressed, onClick }: { label: string; pressed: boolean; 
       aria-pressed={pressed}
       onClick={onClick}
       className={`rounded-full px-3 py-1 text-sm font-medium transition-colors ${
-        pressed ? "bg-ink text-bg" : "bg-bg-raised text-ink-muted hover:text-ink"
+        pressed ? "bg-gold-fill text-on-gold" : "bg-bg-raised text-ink-muted hover:text-ink"
       }`}
     >
       {label}

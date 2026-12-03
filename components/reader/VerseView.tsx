@@ -362,7 +362,7 @@ function StatusBadge({ status, lang }: { status: Verse["review"]["status"]; lang
   return (
     <span
       className={`rounded-full px-3 py-1 text-xs font-medium ${
-        reviewed ? "bg-deity/10 text-deity" : "bg-amber-500/15 text-amber-700 dark:text-amber-300"
+        reviewed ? "bg-deity/10 text-deity" : "bg-brand-soft text-brand"
       } ${lang === "hi" ? "font-hindi" : ""}`}
     >
       {UI[lang].status[status]}

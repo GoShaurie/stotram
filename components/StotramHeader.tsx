@@ -1,37 +1,40 @@
 import Link from "next/link";
+import type { DeityId } from "@/lib/deities";
+import { HeaderArt } from "@/components/art/DeityArt";
 
-// The "cover art" band at the top of stotram and verse pages: deity gradient, big type, stats.
+// The header of stotram and verse pages: the Sanskrit name, the English name and a plain description, with the
+// deity's abstract art faint behind it, fading into the page (no box). EDITORIAL_GUIDE "Visual direction".
 export function StotramHeader({
-  kicker,
+  deity,
   sa,
   title,
-  byline,
+  summary,
   stats,
   children,
 }: {
-  kicker: string;
+  deity: DeityId;
   sa: string;
   title: string;
-  byline?: string;
+  summary?: string;
   stats?: [value: string, label: string][];
   children?: React.ReactNode;
 }) {
   return (
-    <header className="deity-band text-white">
-      <div className="mx-auto w-full max-w-6xl px-4 pt-14 pb-12 sm:px-6 sm:pt-20">
-        <p className="text-xs font-bold uppercase tracking-[0.25em] text-white/60">{kicker}</p>
-        <p className="mt-4 font-sanskrit text-[clamp(2.2rem,6vw,4.2rem)] leading-tight" lang="sa">
+    <header className="relative mx-auto w-full max-w-6xl px-4 sm:px-6">
+      <HeaderArt deity={deity} />
+      <div className="relative max-w-[44rem] pt-6 pb-12">
+        <p lang="sa" className="font-sanskrit text-[clamp(2.25rem,5vw,3.75rem)] leading-tight">
           {sa}
         </p>
-        <h1 className="mt-1 text-[clamp(1.9rem,4.5vw,3.4rem)] font-extrabold leading-[1.05] tracking-tight">{title}</h1>
-        {byline && <p className="mt-3 text-white/70">{byline}</p>}
+        <h1 className="mt-1 text-[clamp(1.65rem,3vw,2.25rem)] font-bold leading-tight text-gold-text">{title}</h1>
+        {summary && <p className="mt-3.5 max-w-[36rem] text-[1.06rem] leading-relaxed text-ink-muted">{summary}</p>}
         {stats && (
           <dl className="mt-6 flex flex-wrap gap-x-8 gap-y-2">
             {stats.map(([value, label]) => (
               <div key={label} className="flex items-baseline gap-2">
                 <dt className="sr-only">{label}</dt>
-                <dd className="text-2xl font-extrabold">{value}</dd>
-                <span aria-hidden className="text-sm text-white/60">
+                <dd className="text-2xl font-bold">{value}</dd>
+                <span aria-hidden className="text-sm text-ink-faint">
                   {label}
                 </span>
               </div>
@@ -48,7 +51,7 @@ export function HeaderPill({ href, children }: { href: string; children: React.R
   return (
     <Link
       href={href}
-      className="rounded-full bg-white/10 px-3 py-1 font-medium text-white backdrop-blur transition-colors hover:bg-white hover:text-deity-deep"
+      className="rounded-full border border-line px-3 py-1 font-medium transition-colors hover:border-gold hover:bg-gold-fill hover:text-on-gold"
     >
       {children}
     </Link>
