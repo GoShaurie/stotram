@@ -1,0 +1,18 @@
+{
+  "check": "T2.8b",
+  "fields_hash": "bf145ae79669cfc0",
+  "findings": [
+    {
+      "status": "flag",
+      "path": "compounds.c1.subtype",
+      "message": "Genitive of selection with superlative (तस्याः बलिष्ठः); Pāṇini 2.2.10 blocks ṣaṣṭhī-tatpuruṣa here; saptamī is usual. Meaning unchanged.",
+      "suggested_fix": "subtype saptamī, vigraha '…तस्यां बलिष्ठः'."
+    },
+    {
+      "status": "flag",
+      "path": "compounds.c2.subtype",
+      "message": "Same as c1 for त्रिलोकीवरिष्ठ.",
+      "suggested_fix": "subtype saptamī, vigraha '…तस्यां वरिष्ठः'."
+    }
+  ]
+}

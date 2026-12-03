@@ -430,6 +430,13 @@ def analyser(ctx, doc, verse):
             # Vidyut names a prefixed root as one string (ava + āp → "√avaāp"); ours keeps them apart.
             roots = {m["dhatu"]["iast"], "".join(m.get("prefixes") or []) + m["dhatu"]["iast"]}
             ok = any(f"√{r} {tail}" in found for r in roots)
+        if (not ok and m["type"] == "subanta" and isinstance(m.get("krt"), dict) and m["krt"].get("prefixes")
+                and not any(a.startswith(f"{stem} ") for a in found)):
+            # Vidyut's lexicon lacks many prefixed participles (sam-pari-√i + kta → samparīta) and offers only
+            # unrelated verb readings; the kṛt derivation itself is checked elsewhere, so this is a gap, not an error.
+            out.append(flag("T2.10", f"'{m['stem']['iast']}' (prefixed participle) is not in Vidyut's lexicon; "
+                                     f"its only readings are unrelated: {found[:3]}", p["id"]))
+            continue
         if not ok and not _enclitic_ok(p):
             out.append(fail("T2.10", f"none of the analyser's readings match ours: {found[:6]}", p["id"]))
     return out
