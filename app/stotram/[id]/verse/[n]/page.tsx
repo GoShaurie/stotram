@@ -8,6 +8,7 @@ import { publicSources, publicVerse } from "@/lib/public";
 import { WordGlossary } from "@/components/WordGlossary";
 import { JsonLd } from "@/components/JsonLd";
 import { HeaderPill, StotramHeader } from "@/components/StotramHeader";
+import { primaryDeity } from "@/lib/deities";
 
 export function generateStaticParams() {
   return listStotrams().flatMap((s) => s.verses.map((v) => ({ id: s.id, n: String(v.number) })));
@@ -41,7 +42,6 @@ export default async function VersePage({ params }: PageProps<"/stotram/[id]/ver
   const r = await resolve(params);
   if (!r) notFound();
   const { s, verse, prev, next } = r;
-  const incipit = verseIncipit(verse);
 
   return (
     <main>
@@ -52,12 +52,7 @@ export default async function VersePage({ params }: PageProps<"/stotram/[id]/ver
           [`Verse ${verse.number}`, versePath(s, verse)],
         ])}
       />
-      <StotramHeader
-        kicker={`${s.title.en} · verse ${verse.number} of ${s.verses.length}`}
-        sa={incipit.sa}
-        title={`${s.title.en}, verse ${verse.number}: meaning`}
-        byline={incipit.iast}
-      >
+      <StotramHeader deity={primaryDeity(s).id} sa={s.title.sa} title={s.title.en} summary={s.summary.en}>
         <nav aria-label="Breadcrumb" className="mt-6 flex flex-wrap gap-2 text-sm">
           <HeaderPill href={stotramPath(s)}>← Full stotram</HeaderPill>
         </nav>

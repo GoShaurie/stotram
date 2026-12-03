@@ -39,6 +39,43 @@ When the owner gives a new preference, add it here (with the date) in the same c
   English or Hindi, Roman script optional. No cards, word notes or meaning-in-flow. One verse never splits across
   a page. *(2026-11-17)*
 
+## Visual direction
+
+- **Front page: watercolour night mural.** Deep indigo ground, gold lines, arched deity panels, a watercolour lotus
+  whose petals are the deities, one pigment per deity. *(2026-12-03)*
+- **Deity imagery is abstract and spiritual, never illustrated.** Suggest the deity through light, glow, texture and
+  gesture (for Śiva: dry-brush ash strokes, an ember for the third eye, a stream of light for the Gaṅgā, a ring of
+  fire-light, a thin crescent). No outlined figures, liṅgas or animals drawn in code; they read as clip art.
+  Reference boards are the owner's Pinterest boards (e.g. `shauryabwork/shiva-abstract`), used for inspiration
+  only, never embedded. *(2026-12-03)*
+- **Architecture is the frame.** Temple architecture appears as fine engraved gold line ornament that structures the
+  page: an alpana around the lotus, a gold kolam-chain border running the full height of the left and right page
+  edges (thin interlaced zigzag with side loops and a dot per diamond, no background, fading out above the
+  arcade; chosen 2026-12-03 over lace, dotted and Warli borders; no box frame, no hanging lamps), cusped arches for deity panels. No temple tower behind deity banners and no
+  extra divider band between sections (owner removed both, 2026-12-03). Every structure stands on something (plinth, floor or ground line);
+  nothing is left open at the bottom. *(2026-12-03)*
+- **Stotram and verse pages stay plain.** They take the theme (colours, fonts, kolam edge border, header bar, banner
+  art) but keep today's text and layout: no extra divider lines between sections or lines, no boxed or framed
+  "Meaning in flow", no decorative arches or floors around the verse. The word card is a plain rounded panel with
+  no outline or arched top. The banner has no box: its abstract art is faint and fades into the page background.
+  *(2026-12-04)*
+- **Stotram text in a plain, readable Devanagari face** (Tiro Devanagari Sanskrit, as on the site today), never a
+  decorative display face like Yatra One; that one is too artsy for reading. Yatra One is kept for the स्तोत्रम् logo
+  only. *(2026-12-04)*
+- **Page header = the stotram's name and summary.** The banner shows the Sanskrit name on top, the English name, and
+  the one-line `summary` in the reader's language. No verse incipit, kicker or IAST byline in the header.
+  *(2026-12-04)*
+- **Split view is the only layout in the new design.** No Split view toggle in the toolbar (only IAST and
+  English/हिन्दी). "Read the story →" opens the story card in the same right-hand column where the word card was.
+  This replaces the two-layout choice above for the redesigned pages. *(2026-12-04)*
+- **Built into the app (2026-12-04):** the front page (lotus, deity arcade on temple pillars, one section per deity),
+  the stotram/verse header, the kolam edge border and the light/dark colours now live in the Next app. Each deity
+  has its own abstract image (Viṣṇu from the owner's `shauryabwork/vishnu` board; Devī, Gaṇeśa, Hanumān and Kṛṣṇa
+  from their traditional symbols until their boards come). *(2026-12-04)*
+- **Verse visuals (being tried):** one image per verse, beside the verse (not inside story cards, not one per
+  line). Figurative illustration in the style of the owner's Pinterest boards, not abstract code-drawn art. Pins are
+  placeholders in mock-ups only; the site needs commissioned or licensed art. *(2026-12-04)*
+
 ## Theme cards
 
 *(2026-11-18)* Each theme (concept) card has:

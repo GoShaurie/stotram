@@ -9,6 +9,7 @@ import { WordGlossary } from "@/components/WordGlossary";
 import { About, Credits, Faq, Sources, Themes } from "@/components/StotramSections";
 import { JsonLd } from "@/components/JsonLd";
 import { HeaderPill, StotramHeader } from "@/components/StotramHeader";
+import { primaryDeity } from "@/lib/deities";
 
 export function generateStaticParams() {
   return listStotrams().map((s) => ({ id: s.id }));
@@ -36,7 +37,6 @@ export default async function StotramPage({ params }: PageProps<"/stotram/[id]">
 
   const annotationCount = s.verses.reduce((n, v) => n + (v.annotations?.length ?? 0), 0);
   const wordCount = s.verses.reduce((n, v) => n + Object.keys(v.words).length, 0);
-  const composer = s.credits?.find((c) => c.role === "composer")?.value.en;
 
   return (
     <main>
@@ -44,17 +44,16 @@ export default async function StotramPage({ params }: PageProps<"/stotram/[id]">
       {s.faq?.length ? <JsonLd data={faqJsonLd(s)} /> : null}
 
       <StotramHeader
-        kicker={`${s.type} · ${s.deities.join(" · ")}`}
+        deity={primaryDeity(s).id}
         sa={s.title.sa}
         title={s.title.en}
-        byline={composer ?? s.attribution?.en}
+        summary={s.summary.en}
         stats={[
           [String(s.verses.length), s.verses.length === 1 ? "verse" : "verses"],
           [String(wordCount), "words explained"],
           [String(annotationCount), "annotations"],
         ]}
       >
-        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/80">{s.summary.en}</p>
         <nav aria-label="Jump to" className="mt-8 flex flex-wrap gap-2 text-sm">
           {s.about && <HeaderPill href="#about">{PAGE.about}</HeaderPill>}
           {s.faq?.length ? <HeaderPill href="#faq">Q&amp;A</HeaderPill> : null}

@@ -1,33 +1,61 @@
 @import "tailwindcss";
 
-/* Design tokens — see docs/UI_DESIGN.md. Light editorial base (Genius-like); dark follows the OS. */
+/* Design tokens: see docs/UI_DESIGN.md. Watercolour temple theme (EDITORIAL_GUIDE "Visual direction").
+   Light "morning paper" by default; the dark "night mural" follows the OS (prefers-color-scheme). */
 :root {
-  --bg: #ffffff;
-  --bg-raised: #f5f4f1;
-  --ink: #111111;
-  --ink-muted: #4d4d4d;
-  --ink-faint: #8a8a8a;
-  --line: rgb(17 17 17 / 0.1);
-  --brand: #ff6a13; /* kesar (saffron): the one brand colour */
-  --brand-soft: rgb(255 106 19 / 0.14);
-  --hl: #ebebeb; /* annotated phrase, at rest (Genius grey) */
-  --hl-hover: #dcdcdc;
-  /* Per-deity accent: header band gradient and small accents. Śiva: indigo → night. */
-  --deity: #3b3fb6;
-  --deity-deep: #12133a;
+  --bg: #f7f1e5; /* paper */
+  --bg-raised: #efe6d4; /* panels, cards */
+  --bg-deep: #ece3d1; /* footer */
+  --ink: #1e2440; /* indigo ink */
+  --ink-muted: #3d4258;
+  --ink-faint: #676b7b;
+  --line: rgb(176 131 40 / 0.3);
+  --brand: #b4531a; /* ember: links, active highlight, focus */
+  --brand-soft: rgb(232 140 60 / 0.26);
+  --hl: rgb(176 131 40 / 0.14); /* annotated phrase, at rest */
+  --hl-hover: rgb(176 131 40 / 0.26);
+  --gold: #b08328; /* engraved lines: kolam border, arches, pillars */
+  --gold-text: #8a6414;
+  --gold-fill: #e2b95a; /* buttons and pressed toggles */
+  --on-gold: #1e2440;
+  /* Abstract deity art: pigment behaves like paint on paper here, like light at night */
+  --art-blend: multiply;
+  --art-ash: #9a9384;
+  --art-moon: #5a78b8;
+  --art-ganga: #5f84c8;
+  --art-fire: #e08a2e;
+  --art-core: #e07a2a;
+  --art-core-soft: #d9962b;
+  --art-line: #1e2440;
+  --deity: #3a5ba0;
+  --deity-deep: #1e2440;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0e0e10;
-    --bg-raised: #18181b;
-    --ink: #f2f0ea;
-    --ink-muted: #b7b4ad;
-    --ink-faint: #7c7a75;
-    --line: rgb(242 240 234 / 0.12);
-    --brand-soft: rgb(255 106 19 / 0.22);
-    --hl: #26262a;
-    --hl-hover: #323238;
+    --bg: #121829;
+    --bg-raised: #1a2342;
+    --bg-deep: #0d1222;
+    --ink: #f4eadb;
+    --ink-muted: #d9d0c0;
+    --ink-faint: #a39b8a;
+    --line: rgb(233 196 106 / 0.24);
+    --brand: #f28c38;
+    --brand-soft: rgb(242 140 56 / 0.3);
+    --hl: rgb(233 196 106 / 0.1);
+    --hl-hover: rgb(233 196 106 / 0.2);
+    --gold: #e9c46a;
+    --gold-text: #e9c46a;
+    --gold-fill: #e9c46a;
+    --on-gold: #121829;
+    --art-blend: screen;
+    --art-ash: #ece6da;
+    --art-moon: #c9d8f2;
+    --art-ganga: #9db4e6;
+    --art-fire: #f2a94b;
+    --art-core: #ffd9a0;
+    --art-core-soft: #fff1d0;
+    --art-line: #f4eadb;
   }
 }
 
@@ -44,9 +72,15 @@
   --color-hl-hover: var(--hl-hover);
   --color-deity: var(--deity);
   --color-deity-deep: var(--deity-deep);
+  --color-bg-deep: var(--bg-deep);
+  --color-gold: var(--gold);
+  --color-gold-text: var(--gold-text);
+  --color-gold-fill: var(--gold-fill);
+  --color-on-gold: var(--on-gold);
   --font-sanskrit: var(--font-tiro-sanskrit), var(--font-noto-deva), serif;
-  --font-hindi: var(--font-noto-deva), serif;
-  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-hindi: var(--font-mukta), var(--font-noto-deva), sans-serif;
+  --font-sans: var(--font-mukta), system-ui, sans-serif;
+  --font-display: var(--font-yatra), var(--font-mukta), serif;
 }
 
 html {
@@ -56,21 +90,18 @@ html {
 body {
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--font-inter), system-ui, sans-serif;
+  font-family: var(--font-mukta), system-ui, sans-serif;
+}
+
+/* Painted art: blend mode and colours switch with the theme */
+.art-blend {
+  mix-blend-mode: var(--art-blend);
 }
 
 /* Linked highlight shared by Sanskrit words and translation segments (hover mapping) */
 .lit {
   background: var(--brand-soft);
   box-shadow: inset 0 -2px 0 var(--brand);
-}
-
-/* Header band: deity gradient with a faint grain, the "cover art" of a stotram page */
-.deity-band {
-  background:
-    radial-gradient(ellipse 70% 90% at 85% 10%, rgb(255 255 255 / 0.14), transparent 60%),
-    radial-gradient(ellipse 60% 80% at 10% 110%, rgb(255 106 19 / 0.28), transparent 60%),
-    linear-gradient(135deg, var(--deity), var(--deity-deep));
 }
 
 @media (prefers-reduced-motion: reduce) {

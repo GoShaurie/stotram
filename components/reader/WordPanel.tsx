@@ -49,7 +49,7 @@ export function WordPanel({ verse, wordId, lang, linkBase, onClose, onOpenAnnota
           type="button"
           onClick={onClose}
           aria-label={t.close}
-          className="rounded-full bg-bg-raised px-3 py-1 text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-brand"
+          className="rounded-full bg-bg-raised px-3 py-1 text-ink-muted lg:bg-bg hover:text-ink focus-visible:outline-2 focus-visible:outline-brand"
         >
           ✕
         </button>
@@ -79,7 +79,7 @@ export function WordPanel({ verse, wordId, lang, linkBase, onClose, onOpenAnnota
         <button
           type="button"
           onClick={() => onOpenAnnotation(annotation.id)}
-          className="group block w-full rounded-xl bg-bg-raised p-3 text-left focus-visible:outline-2 focus-visible:outline-brand"
+          className="group block w-full rounded-xl bg-bg-raised p-3 lg:bg-bg text-left focus-visible:outline-2 focus-visible:outline-brand"
         >
           <div className={`max-h-[4.2rem] overflow-hidden text-sm leading-relaxed text-ink-muted [mask-image:linear-gradient(to_bottom,black_45%,transparent)] ${textClass}`}>
             <RichText text={annotation.body[lang]} />
@@ -117,7 +117,7 @@ export function WordPanel({ verse, wordId, lang, linkBase, onClose, onOpenAnnota
 }
 
 const FLOATING =
-  "fixed inset-x-0 bottom-0 z-30 max-h-[78vh] overflow-y-auto overflow-x-hidden rounded-t-3xl border-t border-line bg-bg p-6 shadow-[0_-20px_60px_-20px_rgb(0_0_0/0.35)] animate-[slide-up_0.3s_ease-out] lg:sticky lg:top-20 lg:inset-auto lg:z-auto lg:max-h-[calc(100vh-6rem)] lg:rounded-2xl lg:border lg:shadow-[0_12px_40px_-16px_rgb(0_0_0/0.25)] lg:animate-[fade-in_0.2s_ease-out]";
+  "fixed inset-x-0 bottom-0 z-30 max-h-[78vh] overflow-y-auto overflow-x-hidden rounded-t-3xl border-t border-line bg-bg p-6 shadow-[0_-20px_60px_-20px_rgb(0_0_0/0.35)] animate-[slide-up_0.3s_ease-out] lg:sticky lg:top-20 lg:inset-auto lg:z-auto lg:max-h-[calc(100vh-6rem)] lg:rounded-2xl lg:border-0 lg:bg-bg-raised lg:shadow-none lg:animate-[fade-in_0.2s_ease-out]";
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
