@@ -354,7 +354,7 @@ function DeitySection({
       className="scroll-mt-4 pb-16"
     >
       {banner && (
-        <div className="relative h-[clamp(110px,12vw,160px)] overflow-hidden [mask-image:linear-gradient(to_bottom,transparent,black_25%,black_75%,transparent)]">
+        <div className="banner-fade relative h-[clamp(110px,12vw,160px)] overflow-hidden">
           <DeityBanner deity={d.id} label={banner} />
         </div>
       )}

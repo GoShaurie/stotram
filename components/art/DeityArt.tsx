@@ -191,14 +191,15 @@ function VishnuBannerArt() {
   );
 }
 
-/** A faint, borderless strip of the deity's art behind a stotram page header (viewBox 1400×300). */
+/** Faint art behind a stotram page header: the image is centred in the right part of the header and fades to
+ * nothing before every edge (closest-side mask), so it never ends in a hard line. */
 export function HeaderArt({ deity }: { deity: DeityId }) {
   return (
     <svg
       aria-hidden="true"
-      viewBox="0 0 1400 300"
-      preserveAspectRatio="xMidYMid slice"
-      className="absolute -inset-x-6 -inset-y-10 h-[calc(100%+5rem)] w-[calc(100%+3rem)] opacity-55 [mask-image:radial-gradient(ellipse_45%_70%_at_74%_48%,black_30%,transparent_100%)]"
+      viewBox="740 -60 600 400"
+      preserveAspectRatio="xMidYMid meet"
+      className="pointer-events-none absolute inset-y-0 right-0 h-full w-[56%] opacity-55 [mask-image:radial-gradient(closest-side,black_40%,transparent)]"
     >
       <Wash filter="bleed">
         <ellipse cx="1000" cy="160" rx="520" ry="200" fill={deity === "vishnu" ? "#0E6E6E" : "#3A5BA0"} opacity={0.5} />

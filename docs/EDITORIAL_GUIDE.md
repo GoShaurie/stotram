@@ -76,7 +76,8 @@ When the owner gives a new preference, add it here (with the date) in the same c
   screen (checked at 1280×720). The header is one row: the Sanskrit name at display size (not poster size), the
   English name, the deity line and the count. Stotram tiles are plain text in a leaf shape (two rounded corners,
   two nearly square), three across: Sanskrit title, English title, verse count and the one-line `tagline`. No
-  artwork per stotram and no arched cards. *(2026-12-04)*
+  artwork per stotram and no arched cards. The banner strip fades into the paper on all four sides, evenly left
+  and right, so no wash edge or trail line ends hard at either side. *(2026-12-04)*
 - **Taglines are one crisp line on what the hymn says**, not a description of the text: "Shiva's cosmic Tandava
   dance", "The formless form of Rudra", "Who is Shiva?". Short enough never to wrap on a tile (≤48 characters).
   *(2026-12-04)*
