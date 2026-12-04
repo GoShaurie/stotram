@@ -31,13 +31,20 @@ def meter(ctx, doc, verse):
         n = line.get("pada_count", 1)
         size = len(weights) // n if n else len(weights)
         if n and len(weights) % n:
-            out.append(fail("T3.1", f"line {li + 1} has {len(weights)} syllables, not divisible into {n} pādas", f"lines[{li}]"))
+            msg = f"line {li + 1} has {len(weights)} syllables, not divisible into {n} pādas"
+            if irregular.get(f"line {li + 1}"):  # e.g. a Vedic pāda of 7 or 9 written syllables
+                out.append(flag("T3.1", f"{msg}; recorded as irregular: {irregular[f'line {li + 1}']}", f"lines[{li}]"))
+            else:
+                out.append(fail("T3.1", msg, f"lines[{li}]"))
             continue
         for k in range(n):
             padas.append((f"line {li + 1}" + (f" pāda {k + 1}" if n > 1 else ""), "".join(weights[k * size:(k + 1) * size])))
     for i, (label, got) in enumerate(padas):
         want = _expected(spec, i)
         if want is None:
+            continue
+        if len(got) != len(want) and irregular.get(label.split(" pāda")[0]):
+            out.append(flag("T3.1", f"{label}: {len(got)} syllables, {spec['name']} has {len(want)} ({got}); recorded as irregular: {irregular[label.split(' pāda')[0]]}", f"lines[{label}]"))
             continue
         if len(got) != len(want):
             out.append(fail("T3.1", f"{label}: {len(got)} syllables, {spec['name']} has {len(want)} ({got})", f"lines[{label}]"))

@@ -7,8 +7,9 @@ import vedasaraShivaStava from "@/data/stotrams/vedasara-shiva-stava.json";
 import kalabhairavaAshtakam from "@/data/stotrams/kalabhairava-ashtakam.json";
 import rudrashtakam from "@/data/stotrams/rudrashtakam.json";
 import shriHariStotram from "@/data/stotrams/shri-hari-stotram.json";
+import mahamrityunjayaMantra from "@/data/stotrams/mahamrityunjaya-mantra.json";
 
-const SOURCES: unknown[] = [shivaTandava, shivaPanchakshara, vedasaraShivaStava, kalabhairavaAshtakam, rudrashtakam, shriHariStotram];
+const SOURCES: unknown[] = [shivaTandava, shivaPanchakshara, vedasaraShivaStava, kalabhairavaAshtakam, rudrashtakam, shriHariStotram, mahamrityunjayaMantra];
 
 const stotrams: Stotram[] = SOURCES.map((raw) => {
   const parsed = StotramSchema.safeParse(raw);

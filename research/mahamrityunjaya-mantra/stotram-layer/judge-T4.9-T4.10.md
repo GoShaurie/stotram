@@ -1,0 +1,4 @@
+# Stotram-layer judge (T4.9/T4.10), 2026-12-04
+Fail fixed by orchestrator: rudra-the-healer story no longer says the verse "first rang out" at the rite (now "was sung at").
+Flags fixed: freedom-from-death story/about/faq say Śukra teaches "a longer form" of the mantra (ŚP 2.2.38.22–29 is expanded) and that Dadhīca struck first (38.16); echo iast meṣyā matches the printed sandhi form, locator "recited"; faq om drops "most people", adds popular witnesses; about "one of the most chanted"; third-eye description drops "sees everything".
+Left for human: third-eye story (Mahābhārata, locator from memory) and Bilvāṣṭakam echo, both reused from shiva-tandava-stotram with no local excerpt; T4.10 flag on the healer story's closing line ("the family were freed from his arrow", as ŚB 2.6.2.2/4 presents the rite's effect).
