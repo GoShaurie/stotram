@@ -116,6 +116,11 @@ def role_case(ctx, doc, verse):
         is_kta = ((hm.get("krt") or {}).get("suffix") if isinstance(hm.get("krt"), dict) else hm.get("krt")) == "kta"
         if is_kta and passive and m["case"] == passive:
             continue
+        # A "to be / can be done" adjective (-ya, -tavya, -anīya: dhyānagamya "reached by meditation") takes its doer
+        # in the instrumental, like a passive verb: yogibhir dhyānagamyam "reached by yogis in meditation".
+        head_stem = ((hm.get("stem") or {}).get("iast") or "") if hm.get("type") == "subanta" else ""
+        if u["role"] == "kartā" and m["case"] == "instrumental" and head_stem.endswith(("ya", "tavya", "anīya")):
+            continue
         if m["case"] != want:
             out.append(fail("T3.4a", f"role {u['role']} expects {want}, {u['iast']} is {m['case']} (if this is an upapada-vibhakti, say so in a note)", u["id"]))
     return out

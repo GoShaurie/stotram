@@ -1,0 +1,4 @@
+# Stotram-layer judge (T4.9/T4.10), 2026-12-04
+Fails fixed by orchestrator: padmanabha-brahma story cut to Bhāg. 3.8.13–16, 22–23 (no "who am I", no climb down the stalk); dhyana-of-vishnu story rebuilt from Bhāg. 2.2.8–12 and Gītā 6.15, 6.47 (no limb-by-limb, no seat verse); bhava-bhaya story kept to Bhāg. 12.13.10 and framed 10.2.30 as the gods' hymn; Lakṣmī pairs now from VP 1.8.18–19 (meaning/word, creator/creation), "foam" → "waters"; faq "Thursdays and Ekādaśī" removed.
+Flags fixed: shesha-shayana locator 3.8.10–14, 23 and "lies under water"; hari-form "garland" (no forest flowers); VSN dhyāna 4 meaning adds "full of holiness"; about "sung on its own"; Yam-Brahmā relationship softened (no "often sung right after").
+Open for the human: Raghuvaṃśa 10.8 quoted with the page's "क्ष्ॐआन्तरित" corrected to क्षौमान्तरित; Kanakadhārā 5 quoted with "कैटभारेर्" / "तडिदङ्गनेव" (page: कैटाभारेर्, तड़िदङ्गनेव); VP 1.8.17 with standard अनपायिनी (page: °नि).
