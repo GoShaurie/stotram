@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import type { CardArt, DeityId } from "@/lib/deities";
+import type { DeityId } from "@/lib/deities";
 import { FIRE_DASH, TRAILS, spokes } from "@/lib/art";
 
 // Abstract, spiritual deity art: light, glow, texture and gesture, never drawn figures (EDITORIAL_GUIDE "Visual
@@ -121,85 +121,6 @@ export function PanelMotif({ deity, pigment }: { deity: DeityId; pigment: string
         </>
       );
   }
-}
-
-const FIVE = ["न", "मः", "शि", "वा", "य"].map((t, i) => {
-  const a = Math.PI + 0.25 + (i / 4) * (Math.PI - 0.5);
-  const x = Math.round(100 + Math.cos(a) * 70),
-    y = Math.round(160 + Math.sin(a) * 70);
-  return { t, x, y };
-});
-const RIPPLES = Array.from({ length: 6 }, (_, i) => ({ r: 24 + i * 16, w: 1.4 - i * 0.18, o: 0.55 - i * 0.08 }));
-
-/** The image at the top of a stotram card (viewBox 200×240). */
-export function CardMotif({ art, wash }: { art: CardArt; wash: string }) {
-  return (
-    <svg aria-hidden="true" viewBox="0 0 200 240" className="-mx-5 mb-2 block h-auto w-[calc(100%+2.5rem)]">
-      <Wash filter="bleed">
-        <ellipse cx="100" cy="130" rx="100" ry="120" fill={wash} opacity={0.65} />
-      </Wash>
-      {art === "ring" && (
-        <>
-          <circle cx="100" cy="132" r="64" fill="none" stroke="#F28C38" strokeWidth={10} opacity={0.25} filter="url(#glow)" />
-          <circle cx="100" cy="132" r="64" fill="none" strokeWidth={2} strokeDasharray="3 9" strokeLinecap="round" opacity={0.7} filter="url(#soft)" style={s(FIRE)} />
-          <circle cx="100" cy="132" r="18" fill="#F28C38" opacity={0.45} filter="url(#glow)" />
-        </>
-      )}
-      {art === "ash" && (
-        <>
-          <g filter="url(#ash)" strokeWidth={11} strokeLinecap="round" opacity={0.8} style={s(ASH)}>
-            <path d="M28,108 C70,102 130,102 172,108" />
-            <path d="M24,130 C70,124 130,124 176,130" />
-            <path d="M28,152 C70,146 130,146 172,152" />
-          </g>
-          <ellipse cx="100" cy="130" rx="11" ry="28" fill="#F28C38" opacity={0.8} filter="url(#glow)" />
-          <ellipse cx="100" cy="130" rx="2.5" ry="10" filter="url(#soft)" style={fl(CORE)} />
-        </>
-      )}
-      {art === "smoke" && (
-        <>
-          <g fill="none" strokeLinecap="round" opacity={0.35} filter="url(#soft)" style={s("var(--ink-muted)")}>
-            <path d="M100,190 C80,160 120,140 96,110 C76,84 116,64 100,30" strokeWidth={2} />
-            <path d="M108,190 C92,164 130,146 108,118 C90,94 124,76 112,44" strokeWidth={1.2} />
-            <path d="M92,190 C74,166 106,150 86,124 C70,104 96,86 86,60" strokeWidth={1} />
-          </g>
-          <ellipse cx="100" cy="200" rx="30" ry="22" fill="#F28C38" opacity={0.6} filter="url(#glow)" />
-          <ellipse cx="100" cy="198" rx="4" ry="9" filter="url(#soft)" style={fl(CORE)} />
-        </>
-      )}
-      {art === "five" &&
-        FIVE.map((p) => (
-          <g key={p.t}>
-            <circle cx={p.x} cy={p.y} r="12" fill="#E9C46A" opacity={0.45} filter="url(#glow)" />
-            <circle cx={p.x} cy={p.y} r="2.6" filter="url(#soft)" style={fl(CORE_SOFT)} />
-            <text x={p.x} y={p.y + 30} textAnchor="middle" fontSize="17" opacity={0.85} lang="sa" style={{ fill: LINE, fontFamily: "var(--font-sanskrit)" }}>
-              {p.t}
-            </text>
-          </g>
-        ))}
-      {art === "ripple" && (
-        <>
-          {RIPPLES.map((r) => (
-            <circle key={r.r} cx="100" cy="132" r={r.r} fill="none" strokeWidth={r.w} opacity={r.o} style={s(MOON)} />
-          ))}
-          <circle cx="100" cy="132" r="14" opacity={0.5} filter="url(#glow)" style={fl(MOON)} />
-          <circle cx="100" cy="132" r="2.5" filter="url(#soft)" style={fl(CORE_SOFT)} />
-        </>
-      )}
-      {art === "discus" && (
-        <>
-          <circle cx="100" cy="128" r="56" fill="none" strokeWidth={10} opacity={0.2} filter="url(#glow)" style={s(FIRE)} />
-          <circle cx="100" cy="128" r="56" fill="none" strokeWidth={1.8} strokeDasharray="10 6 3 6" strokeLinecap="round" opacity={0.8} filter="url(#soft)" style={s(CORE)} />
-          <path d={spokes(100, 128, 12, 46, 12)} strokeWidth={0.9} strokeLinecap="round" opacity={0.35} filter="url(#soft)" style={s(CORE)} />
-          <circle cx="100" cy="128" r="16" fill="#E9B44C" opacity={0.55} filter="url(#glow)" />
-          <g filter="url(#ash)" fill="none" stroke="#7FC6BE" strokeLinecap="round" opacity={0.6}>
-            <path d="M24,206 C48,194 72,218 100,206 C128,194 152,218 176,206" strokeWidth={8} />
-            <path d="M28,224 C52,212 76,236 100,224 C124,212 148,236 172,224" strokeWidth={6} />
-          </g>
-        </>
-      )}
-    </svg>
-  );
 }
 
 /** The wide banner opening a deity's section (viewBox 1400×560). */

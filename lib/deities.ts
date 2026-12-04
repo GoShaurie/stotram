@@ -29,22 +29,6 @@ export function stotramsOf(deity: DeityId, all: Stotram[]): Stotram[] {
   return all.filter((s) => s.deities.includes(deity));
 }
 
-/** How a stotram's card is painted on the front page. */
-export type CardArt = "ring" | "ash" | "smoke" | "five" | "ripple" | "discus";
-
-const CARD_ART: Record<string, { art: CardArt; wash: string }> = {
-  "shiva-tandava-stotram": { art: "ring", wash: "#3A5BA0" },
-  rudrashtakam: { art: "ash", wash: "#2C4A8C" },
-  "kalabhairava-ashtakam": { art: "smoke", wash: "#4A2238" },
-  "shiva-panchakshara-stotram": { art: "five", wash: "#3A5BA0" },
-  "vedasara-shiva-stava": { art: "ripple", wash: "#24407A" },
-  "shri-hari-stotram": { art: "discus", wash: "#0E6E6E" },
-};
-
-export function cardArt(s: Stotram, deity: Deity): { art: CardArt; wash: string } {
-  return CARD_ART[s.id] ?? { art: deity.id === "vishnu" ? "discus" : "ring", wash: deity.pigment };
-}
-
 /** The deity whose art and colours a stotram page uses: the first of its deities that has a petal. */
 export function primaryDeity(s: Stotram): Deity {
   return DEITIES.find((d) => s.deities.includes(d.id)) ?? DEITIES[0];

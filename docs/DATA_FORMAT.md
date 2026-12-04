@@ -46,7 +46,8 @@ Enforced by: the Zod schema [`lib/schema.ts`](../lib/schema.ts) (the single sche
   "deities": ["shiva"],                    // ids from a shared deity list (Phase 2)
   "attribution": { "en": "…", "hi": "…" }, // traditional author, hedged where uncertain
   "meter": { "id": "pancacamara", "name": "pañcacāmara", "description": { "en": "…", "hi": "…" } },  // id → data/meters.json
-  "summary": { "en": "…", "hi": "…" },        // one or two plain sentences (cards, meta description)
+  "summary": { "en": "…", "hi": "…" },        // one or two plain sentences (page header, meta description)
+  "tagline": { "en": "Who is Shiva?", "hi": "…" },  // one short line (≤48 chars): what the hymn is about, for the front-page tile
   "about": { "en": "rich text", "hi": "…" },   // Genius "About": what it is, origin, why it matters; links into annotations
   "tags": ["shiva", "tandava", "mahashivaratri"],
   "credits": [ { "role": "composer", "value": {…}, "note": {…}, "sources": ["…"] } ],
@@ -223,6 +224,7 @@ The validator checks every internal link resolves.
 - Generated JSON Schema / Zod types from one definition
 
 ## Changelog
+- **0.3.6** (2026-12-04): optional `tagline` (en/hi): one short, crisp line saying what the hymn is about ("Shiva's cosmic Tandava dance", "Who is Shiva?"), shown on the front-page tiles instead of the summary. The validator warns when it is missing or over 48 characters.
 - **0.3.5** (2026-11-24): optional `lines[].meter_irregular` (plain string, data only): why a line doesn't scan when every witness has the same reading (e.g. Rudrāṣṭakam 7a, *na yāvad umā°*). T3.1 then flags the line for a human instead of failing it. The validator rejects an empty note.
 - **0.3.4** (2026-11-18): optional `concepts.*.story` (rich text, en/hi), `story_citations` and `echoes` (famous lines from other stotrams, scripture and pre-modern bhajans on the same theme: `text` exactly as printed, `lang`, `iast` for Sanskrit, `meaning` en/hi, `source`, `locator`). Shown on the theme cards; a story citation or echo appears only when its source is `ancient`. Concept descriptions may now use rich text. The validator checks echo/story sources and warns on a story over 900 characters or a Sanskrit echo without IAST.
 - **0.3.3** (2026-11-17): optional `words.*.aside` (en/hi, ≤220 chars), shown at the end of the word card. A thin story card that adds little goes here as a line or two instead. Rich-text links may target a verse (`#verse-2`).

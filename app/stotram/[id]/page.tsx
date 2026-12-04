@@ -48,6 +48,7 @@ export default async function StotramPage({ params }: PageProps<"/stotram/[id]">
         sa={s.title.sa}
         title={s.title.en}
         summary={s.summary.en}
+        author={s.credits?.find((c) => c.role === "composer")?.value.en}
         stats={[
           [String(s.verses.length), s.verses.length === 1 ? "verse" : "verses"],
           [String(wordCount), "words explained"],

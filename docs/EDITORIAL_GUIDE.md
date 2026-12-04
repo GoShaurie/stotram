@@ -72,6 +72,14 @@ When the owner gives a new preference, add it here (with the date) in the same c
   the stotram/verse header, the kolam edge border and the light/dark colours now live in the Next app. Each deity
   has its own abstract image (Viṣṇu from the owner's `shauryabwork/vishnu` board; Devī, Gaṇeśa, Hanumān and Kṛṣṇa
   from their traditional symbols until their boards come). *(2026-12-04)*
+- **Deity sections on the front page are compact.** Banner strip, header and every stotram tile fit one laptop
+  screen (checked at 1280×720). The header is one row: the Sanskrit name at display size (not poster size), the
+  English name, the deity line and the count. Stotram tiles are plain text in a leaf shape (two rounded corners,
+  two nearly square), three across: Sanskrit title, English title, verse count and the one-line `tagline`. No
+  artwork per stotram and no arched cards. *(2026-12-04)*
+- **Taglines are one crisp line on what the hymn says**, not a description of the text: "Shiva's cosmic Tandava
+  dance", "The formless form of Rudra", "Who is Shiva?". Short enough never to wrap on a tile (≤48 characters).
+  *(2026-12-04)*
 - **Verse visuals (being tried):** one image per verse, beside the verse (not inside story cards, not one per
   line). Figurative illustration in the style of the owner's Pinterest boards, not abstract code-drawn art. Pins are
   placeholders in mock-ups only; the site needs commissioned or licensed art. *(2026-12-04)*

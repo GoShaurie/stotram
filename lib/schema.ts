@@ -279,6 +279,8 @@ export const StotramSchema = z.object({
   attribution: Localized.optional(),
   meter: z.object({ id: z.string().optional(), name: z.string(), description: Localized }).optional(),
   summary: Localized,
+  // One short line, the hymn's heart in a few words: the front-page tile under the deity (0.3.6).
+  tagline: Localized.optional(),
   about: Localized.optional(),
   tags: z.array(z.string()).optional(),
   credits: z.array(Credit).optional(),

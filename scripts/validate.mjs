@@ -61,6 +61,11 @@ function validateFile(path, { publish }) {
   requireLangs(doc.title, "title", ["sa", "iast", "en", "hi"]);
   if (!Array.isArray(doc.deities) || doc.deities.length === 0) err("deities", "at least one deity required");
   requireLangs(doc.summary, "summary");
+  if (doc.tagline !== undefined) {
+    requireLangs(doc.tagline, "tagline");
+    for (const l of ["en", "hi"])
+      if ((doc.tagline?.[l] ?? "").length > 48) warn("tagline", `${l} is ${doc.tagline[l].length} chars; keep it to one short line (≤48)`);
+  } else warn("tagline", "missing: the front-page tile falls back to the summary");
 
   const sourceIds = new Set();
   for (const [i, s] of (doc.sources ?? []).entries()) {
