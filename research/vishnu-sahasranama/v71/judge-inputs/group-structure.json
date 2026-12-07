@@ -1,0 +1,490 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v71",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "व्यवसायो", "iast": "vyavasāyo"},
+     {"id": "w2", "text": "व्यवस्थानः", "iast": "vyavasthānaḥ"},
+     {"id": "w3", "text": "संस्थानः", "iast": "saṃsthānaḥ"},
+     {"id": "w4", "text": "स्थानदो", "iast": "sthānado"},
+     {"id": "w5", "text": "ध्रुवः", "iast": "dhruvaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "परर्द्धिः", "iast": "pararddhiḥ"},
+     {"id": "w7", "text": "परमस्पष्टस्तुष्टः", "iast": "paramaspaṣṭastuṣṭaḥ"},
+     {"id": "w8", "text": "पुष्टः", "iast": "puṣṭaḥ"},
+     {"id": "w9", "text": "शुभेक्षणः", "iast": "śubhekṣaṇaḥ"}
+    ],
+    "end": "॥ ७१ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "सः",
+    "iast": "saḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2",
+    "meaning": {"en": "He, i.e. Viṣṇu, the One praised", "hi": "वे, अर्थात् विष्णु, जिनकी स्तुति हो रही है"}
+   },
+   {
+    "id": "x2",
+    "sa": "अस्ति",
+    "iast": "asti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "is", "hi": "हैं"}
+   }
+  ],
+  "anvaya": ["x1", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "x2"],
+  "compounds": {
+   "c1": {"members": ["w4"], "iast": "sthāna-da", "type": "upapada", "vigraha": "स्थानं ददाति इति स्थानदः", "meaning": {"en": "He who gives a place", "hi": "जो स्थान देते हैं"}},
+   "c2": {
+    "members": ["w6"],
+    "iast": "para-ṛddhi",
+    "type": "bahuvrīhi",
+    "subtype": "samānādhikaraṇa",
+    "vigraha": "परा ऋद्धिः यस्य सः",
+    "meaning": {"en": "He whose riches are the highest", "hi": "जिनका ऐश्वर्य सबसे ऊँचा है"},
+    "note": {
+     "en": "para + ṛddhi: a and ṛ merge into ar, and the dh after r is written double (rddh), a common spelling.",
+     "hi": "पर + ऋद्धि: अ और ऋ मिलकर 'अर्' बनते हैं, और र् के बाद का ध दोहरा लिखा जाता है (र्द्ध), जो प्रचलित वर्तनी है।"
+    }
+   },
+   "c3": {"members": ["w7"], "iast": "parama-spaṣṭa", "type": "karmadhāraya", "vigraha": "परमं स्पष्टः", "meaning": {"en": "supremely clear", "hi": "परम स्पष्ट"}},
+   "c4": {
+    "members": ["w9"],
+    "iast": "śubha-īkṣaṇa",
+    "type": "bahuvrīhi",
+    "subtype": "samānādhikaraṇa",
+    "vigraha": "शुभम् ईक्षणं यस्य सः",
+    "meaning": {"en": "He whose glance is auspicious", "hi": "जिनकी दृष्टि शुभ है"}
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "व्यवसायः",
+    "iast": "vyavasāyaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "व्यवसाय", "iast": "vyavasāya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "व्यवस्थानः",
+    "iast": "vyavasthānaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "व्यवस्थान", "iast": "vyavasthāna"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "संस्थानः",
+    "iast": "saṃsthānaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "संस्थान", "iast": "saṃsthāna"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "स्थानदः",
+    "iast": "sthānadaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "स्थानद", "iast": "sthānada"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "ध्रुवः",
+    "iast": "dhruvaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "ध्रुव", "iast": "dhruva"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "परर्द्धिः",
+    "iast": "pararddhiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "परर्द्धि", "iast": "pararddhi"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "परमस्पष्टः",
+    "iast": "paramaspaṣṭaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "परमस्पष्ट", "iast": "paramaspaṣṭa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "तुष्टः",
+    "iast": "tuṣṭaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "तुष्ट", "iast": "tuṣṭa"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "तुष्", "iast": "tuṣ", "gana": 4}, "prefixes": [], "suffix": "kta"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w8"],
+    "sa": "पुष्टः",
+    "iast": "puṣṭaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "पुष्ट", "iast": "puṣṭa"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "पुष्", "iast": "puṣ", "gana": 4}, "prefixes": [], "suffix": "kta"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w9"],
+    "sa": "शुभेक्षणः",
+    "iast": "śubhekṣaṇaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "शुभेक्षण", "iast": "śubhekṣaṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "व्यवसायः", "iast": "vyavasāyaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of vyavasāyaḥ becomes -o before the v of vyavasthānaḥ (next word): vyavasāyaḥ + vyavasthānaḥ → vyavasāyo vyavasthānaḥ.",
+       "hi": "व्यवसायः का अन्तिम '-अः' आगे के 'व' (व्यवस्थानः) के कारण '-ओ' बन जाता है: व्यवसायः + व्यवस्थानः → व्यवसायो व्यवस्थानः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "व्यवसाय",
+      "iast": "vyavasāya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "सो", "iast": "so", "gana": 4, "prefixes": ["vi", "ava"], "gloss": {"en": "to settle, to decide (with vi-ava)", "hi": "निश्चय करना"}},
+      "formation": "vi + ava + √so + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "vyavasāya", "gloss": "settled determination, resolve"},
+      "meaning": {"en": "resolve", "hi": "निश्चय"}
+     }
+    ],
+    "meaning": {"en": "Resolve itself, i.e. Viṣṇu", "hi": "दृढ़ निश्चय-स्वरूप, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who is pure knowledge", "hi": "ज्ञानमात्र-स्वरूप"},
+      "note": "Traditional explanation: sastry-1927 (name 384) 'Being of pure wisdom'; swami-krishnananda 'wholly of the nature of knowledge'; gita-press ज्ञानमात्रस्वरूप."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vyavasaya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "व्यवस्थानः", "iast": "vyavasthānaḥ"}],
+    "components": [
+     {
+      "sa": "व्यवस्थान",
+      "iast": "vyavasthāna",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "स्था", "iast": "sthā", "gana": 1, "prefixes": ["vi", "ava"], "gloss": {"en": "to stand, to be settled in order (with vi-ava)", "hi": "व्यवस्थित होना"}},
+      "formation": "vi + ava + √sthā + lyuṭ (-ana)",
+      "sense": {"dict": "mw", "headword": "vyavasthāna", "gloss": "regular arrangement or distribution"},
+      "meaning": {"en": "order", "hi": "व्यवस्था"}
+     }
+    ],
+    "meaning": {"en": "the Ground of all order, i.e. Viṣṇu, in whom everything keeps its set place", "hi": "सारी व्यवस्था के आधार, अर्थात् विष्णु, जिनमें सब कुछ अपनी जगह टिका है"},
+    "epithet": true,
+    "alternatives": [
+     {"reading": {"en": "the Persistent, the Steady", "hi": "स्थिर, दृढ़"}, "note": "mw-vyavasthana: 'persistent (applied to Viṣṇu)', also 'steadiness, firmness'."},
+     {
+      "reading": {
+       "en": "the One who arranges the guardians of the world, all beings, and the classes and stages of life with their duties",
+       "hi": "लोकपालों, सब जीवों और वर्णाश्रमों तथा उनके धर्मों की व्यवस्था करने वाले"
+      },
+      "note": "Traditional explanation: sastry-1927 name 385; gita-press ३८५."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vyavasthana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "संस्थानः", "iast": "saṃsthānaḥ"}],
+    "components": [
+     {
+      "sa": "संस्थान",
+      "iast": "saṃsthāna",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "स्था", "iast": "sthā", "gana": 1, "prefixes": ["sam"], "gloss": {"en": "to come to rest, to end (with sam)", "hi": "ठहरना"}},
+      "formation": "sam + √sthā + lyuṭ (-ana)",
+      "sense": {"dict": "mw", "headword": "saṃsthāna", "gloss": "abode, dwelling-place; termination, end"},
+      "meaning": {"en": "resting-place", "hi": "आश्रय"}
+     }
+    ],
+    "meaning": {"en": "the final Resting-place, i.e. Viṣṇu, in whom all comes to rest", "hi": "अन्तिम आश्रय, अर्थात् विष्णु, जिनमें सब आकर ठहरता है"},
+    "epithet": true,
+    "aside": {
+     "en": "Tradition reads it as the place where all things settle when the world dissolves, and so the highest goal.",
+     "hi": "परम्परा इसे वह स्थान मानती है जहाँ प्रलय में सब कुछ ठहर जाता है, और इसलिए परम लक्ष्य।"
+    },
+    "alternatives": [{"reading": {"en": "the supreme Goal", "hi": "परम लक्ष्य"}, "note": "Traditional explanation, sastry-1927 name 386: 'Of the elements during Pralaya; or he who is the supreme goal'."}],
+    "confidence": "medium",
+    "sources": ["mw-samsthana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "स्थान", "iast": "sthāna"}, {"sa": "दः", "iast": "daḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of sthānadaḥ becomes -o before the dh of dhruvaḥ (next word): sthānadaḥ + dhruvaḥ → sthānado dhruvaḥ.",
+       "hi": "स्थानदः का अन्तिम '-अः' आगे के 'ध' (ध्रुवः) के कारण '-ओ' बन जाता है: स्थानदः + ध्रुवः → स्थानदो ध्रुवः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "स्थान",
+      "iast": "sthāna",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "स्थान", "iast": "sthāna"},
+      "sense": {"dict": "mw", "headword": "sthāna", "gloss": "station, rank, office; place of standing or staying"},
+      "meaning": {"en": "place", "hi": "स्थान"}
+     },
+     {
+      "sa": "द",
+      "iast": "da",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "दा", "iast": "dā", "gana": 3, "gloss": {"en": "to give", "hi": "देना"}},
+      "formation": "√dā + ka, at the end of a compound: 'giving'",
+      "sense": {"dict": "mw", "headword": "da", "gloss": "giving, granting, offering"},
+      "meaning": {"en": "giver", "hi": "देने वाले"}
+     }
+    ],
+    "meaning": {"en": "the Giver of place, i.e. Viṣṇu, who gives each one its station", "hi": "स्थान देने वाले, अर्थात् विष्णु, जो हर एक को उसका पद देते हैं"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-sthana", "mw-da", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "ध्रुवः", "iast": "dhruvaḥ"}],
+    "components": [
+     {
+      "sa": "ध्रुव",
+      "iast": "dhruva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "ध्रुव", "iast": "dhruva"},
+      "sense": {"dict": "mw", "headword": "dhruva", "gloss": "fixed, firm, immovable, unchangeable"},
+      "meaning": {"en": "steadfast", "hi": "अटल"}
+     }
+    ],
+    "meaning": {"en": "the Steadfast, i.e. Viṣṇu, who never moves or changes", "hi": "अटल, अर्थात् विष्णु, जो कभी नहीं डिगते, नहीं बदलते"},
+    "epithet": true,
+    "aside": {
+     "en": "Already heard in [verse 35](#v35-a3), there joined with 'the Ancient'. Here it stands alone, and the traditional explanation adds: He never perishes.",
+     "hi": "यह नाम [श्लोक ३५](#v35-a3) में 'पुरातन' के साथ आ चुका है। यहाँ यह अकेला है, और परम्परागत व्याख्या जोड़ती है: वे अविनाशी हैं।"
+    },
+    "alternatives": [{"reading": {"en": "the Imperishable", "hi": "अविनाशी"}, "note": "Traditional explanation: sastry-1927 name 388 'Being imperishable'; swami-krishnananda 'indestructible'; gita-press अविनाशी."}],
+    "confidence": "high",
+    "sources": ["mw-dhruva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "पर", "iast": "para"}, {"sa": "ऋद्धिः", "iast": "ṛddhiḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + ṛ → ar",
+      "explanation": {
+       "en": "The final a of para and the ṛ of ṛddhi merge into ar: para + ṛddhi → pararddhi (the dh after r is written double).",
+       "hi": "पर का अन्तिम 'अ' और ऋद्धि का 'ऋ' मिलकर 'अर्' बनते हैं: पर + ऋद्धि → परर्द्धि (र् के बाद ध दोहरा लिखा गया है)।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पर",
+      "iast": "para",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "पर", "iast": "para"},
+      "sense": {"dict": "mw", "headword": "para", "gloss": "highest, supreme, chief"},
+      "meaning": {"en": "highest", "hi": "सर्वोच्च"}
+     },
+     {
+      "sa": "ऋद्धि",
+      "iast": "ṛddhi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "ऋद्धि", "iast": "ṛddhi"},
+      "sense": {"dict": "mw", "headword": "ṛddhi", "gloss": "increase, growth, prosperity, success, wealth, abundance"},
+      "meaning": {"en": "riches", "hi": "ऐश्वर्य"}
+     }
+    ],
+    "meaning": {"en": "He whose riches and glory are the highest, i.e. Viṣṇu", "hi": "जिनका ऐश्वर्य सबसे ऊँचा है, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Ṛddhi* is growth and plenty, success and power; the word is also a name of Lakṣmī. *Para* makes it the highest of its kind.",
+     "hi": "*ऋद्धि* यानी बढ़ती, समृद्धि, सफलता और शक्ति; यह लक्ष्मी का भी एक नाम है। *पर* इसे सबसे ऊँचा बना देता है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-para", "mw-rddhi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "परम", "iast": "parama"}, {"sa": "स्पष्टः", "iast": "spaṣṭaḥ"}, {"sa": "तुष्टः", "iast": "tuṣṭaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + t → s t",
+      "explanation": {
+       "en": "The final -ḥ of paramaspaṣṭaḥ becomes s before the t of tuṣṭaḥ: paramaspaṣṭaḥ + tuṣṭaḥ → paramaspaṣṭas tuṣṭaḥ.",
+       "hi": "परमस्पष्टः का अन्तिम विसर्ग आगे के 'त' (तुष्टः) के कारण 'स्' बन जाता है: परमस्पष्टः + तुष्टः → परमस्पष्टस्तुष्टः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "परम",
+      "iast": "parama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "परम", "iast": "parama"},
+      "sense": {"dict": "mw", "headword": "parama", "gloss": "chief, highest, primary, most prominent or conspicuous"},
+      "meaning": {"en": "supremely", "hi": "परम"}
+     },
+     {
+      "sa": "स्पष्ट",
+      "iast": "spaṣṭa",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "स्पष्ट", "iast": "spaṣṭa"},
+      "sense": {"dict": "mw", "headword": "spaṣṭa", "gloss": "clearly perceived, distinctly visible, clear, evident, plain"},
+      "meaning": {"en": "clear", "hi": "स्पष्ट"}
+     },
+     {
+      "sa": "तुष्ट",
+      "iast": "tuṣṭa",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "तुष्", "iast": "tuṣ", "gana": 4, "gloss": {"en": "to be satisfied", "hi": "सन्तुष्ट होना"}},
+      "formation": "kta (past participle)",
+      "sense": {"dict": "mw", "headword": "tuṣṭa", "gloss": "satisfied, pleased"},
+      "meaning": {"en": "content", "hi": "सन्तुष्ट"}
+     }
+    ],
+    "meaning": {"en": "two names: the Clear beyond all, and the Content, i.e. Viṣṇu", "hi": "दो नाम: परम स्पष्ट, और सन्तुष्ट, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He in whom the supreme Mā, Lakṣmī, is plainly present (para-mā-spaṣṭa)", "hi": "जिनमें परम 'मा' अर्थात् लक्ष्मी स्पष्ट रूप से रहती हैं"},
+      "note": "swami-krishnananda name 390: 'One in whom 'Para' or supremely glorious 'Ma' or Lakshmi dwells'."
+     },
+     {
+      "reading": {"en": "the Content: He who is supreme bliss", "hi": "सन्तुष्ट: एकमात्र परमानन्द-स्वरूप"},
+      "note": "Traditional explanation of tuṣṭa: sastry-1927 name 391 'Being Supreme Bliss'; gita-press परमानन्दस्वरूप."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-parama",
+     "mw-spashta",
+     "mw-tushta",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135"
+    ]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "पुष्टः", "iast": "puṣṭaḥ"}],
+    "components": [
+     {
+      "sa": "पुष्ट",
+      "iast": "puṣṭa",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "पुष्", "iast": "puṣ", "gana": 4, "gloss": {"en": "to thrive, to be full", "hi": "पुष्ट होना"}},
+      "formation": "kta (past participle)",
+      "sense": {"dict": "mw", "headword": "puṣṭa", "gloss": "full, complete, perfect, abundant"},
+      "meaning": {"en": "full", "hi": "परिपूर्ण"}
+     }
+    ],
+    "meaning": {"en": "the Full, i.e. Viṣṇu", "hi": "परिपूर्ण, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {"en": "Tradition says He is full because He is present everywhere, filling all things.", "hi": "परम्परा कहती है कि वे सर्वत्र उपस्थित हैं, सब कुछ भरते हैं, इसलिए परिपूर्ण हैं।"},
+    "confidence": "high",
+    "sources": ["mw-pushta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "शुभ", "iast": "śubha"}, {"sa": "ईक्षणः", "iast": "īkṣaṇaḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + ī → e",
+      "explanation": {"en": "The final a of śubha and the ī of īkṣaṇa merge into e: śubha + īkṣaṇa → śubhekṣaṇa.", "hi": "शुभ का अन्तिम 'अ' और ईक्षण का 'ई' मिलकर 'ए' बनते हैं: शुभ + ईक्षण → शुभेक्षण।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "शुभ",
+      "iast": "śubha",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "शुभ", "iast": "śubha"},
+      "sense": {"dict": "mw", "headword": "śubha", "gloss": "auspicious, fortunate"},
+      "meaning": {"en": "auspicious", "hi": "शुभ"}
+     },
+     {
+      "sa": "ईक्षण",
+      "iast": "īkṣaṇa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "ईक्षण", "iast": "īkṣaṇa"},
+      "sense": {"dict": "mw", "headword": "īkṣaṇa", "gloss": "a look, view"},
+      "meaning": {"en": "glance", "hi": "दृष्टि"}
+     }
+    ],
+    "meaning": {"en": "He whose glance brings good, i.e. Viṣṇu", "hi": "जिनकी दृष्टि शुभ है, अर्थात् विष्णु"},
+    "literal": {"en": "having auspicious eyes", "hi": "शुभ नेत्रों वाले"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-shubhekshana", "mw-shubha", "mw-ikshana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

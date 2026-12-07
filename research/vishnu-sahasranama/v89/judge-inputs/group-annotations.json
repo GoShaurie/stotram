@@ -1,0 +1,573 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-han",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'han' (SLP1 key: han)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=han"
+   },
+   {
+    "id": "mw-bhagavat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhagavat' (SLP1 key: Bagavat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Bagavat"
+   },
+   {
+    "id": "mw-anandin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ānandin' (SLP1 key: Anandin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Anandin"
+   },
+   {
+    "id": "mw-ananda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ānanda' (SLP1 key: Ananda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Ananda"
+   },
+   {
+    "id": "mw-gati",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'gati' (SLP1 key: gati)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=gati"
+   },
+   {
+    "id": "mw-aditya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āditya' (SLP1 key: Aditya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Aditya"
+   },
+   {
+    "id": "mw-sahishnu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sahiṣṇu' (SLP1 key: sahizRu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sahizRu"
+   },
+   {
+    "id": "mw-sah",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sah' (SLP1 key: sah)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sah"
+   },
+   {
+    "id": "mw-jyotis",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jyotis' (SLP1 key: jyotis)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jyotis"
+   },
+   {
+    "id": "mw-sattama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sattama' (SLP1 key: sattama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sattama"
+   },
+   {
+    "id": "mw-halayudha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'halāyudha' (SLP1 key: halAyuDa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=halAyuDa"
+   },
+   {
+    "id": "mw-ayudha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āyudha' (SLP1 key: AyuDa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=AyuDa"
+   },
+   {
+    "id": "mw-bhaga-fortune",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhaga' (SLP1 key: Baga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Baga"
+   },
+   {
+    "id": "mw-hala",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'hala' (SLP1 key: hala)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=hala"
+   },
+   {
+    "id": "mw-malin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mālin' (SLP1 key: mAlin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mAlin"
+   },
+   {
+    "id": "mw-vana-forest",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vana' (SLP1 key: vana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vana"
+   },
+   {
+    "id": "mw-vanamalin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vanamālin' (SLP1 key: vanamAlin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vanamAlin"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v89",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "भगवान्", "iast": "bhagavān"},
+     {"id": "w2", "text": "भगहाऽऽनन्दी", "iast": "bhagahā''nandī"},
+     {"id": "w3", "text": "वनमाली", "iast": "vanamālī"},
+     {"id": "w4", "text": "हलायुधः", "iast": "halāyudhaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w5", "text": "आदित्यो", "iast": "ādityo"}, {"id": "w6", "text": "ज्योतिरादित्यः", "iast": "jyotirādityaḥ"}, {"id": "w7", "text": "सहिष्णुर्गतिसत्तमः", "iast": "sahiṣṇurgatisattamaḥ"}],
+    "end": "॥ ८९ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1"],
+    "kind": "theology",
+    "body": {
+     "en": "What makes the Lord *Bhagavān*? *Bhaga* is good fortune, glory, excellence, and *-vān* means 'having it'. Tradition, quoting the Viṣṇu Purāṇa, counts six such treasures: full lordship, dharma, fame, wealth, freedom from desire and liberation. Whoever has all six is Bhagavān. Then the very next name turns it round: *Bhagahā*, in the traditional explanation the One who takes all these back into Himself when the world dissolves.",
+     "hi": "भगवान् किसे कहते हैं? *भग* का अर्थ है सौभाग्य, महिमा, श्रेष्ठता, और *-वान्* यानी 'जिसके पास वह हो'। परम्परा विष्णु पुराण के वचन से ऐसे छह धन गिनाती है: पूर्ण ऐश्वर्य, धर्म, यश, श्री, वैराग्य और मोक्ष। जिसमें ये छहों हों, वही भगवान्। फिर अगला ही नाम बात पलट देता है: *भगहा*, परम्परा के अनुसार वे जो प्रलय के समय यह सब अपने भीतर वापस ले लेते हैं।"
+    },
+    "citations": [
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 558, Bhagavan", "quote": "He who possesses the six attributes is called Bhagavan."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 559, Bhagaha", "quote": "During Pralaya."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 60, name 559", "quote": "One who withdraws the six divine attributes (bhaga) into Himself at dissolution."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name ५५८", "quote": "छद्दी भगासे युक्त"},
+     {"source": "mw-bhaga-fortune", "locator": "MW bhaga, p. 743,3", "quote": "dignity, majesty, distinction, excellence, beauty, loveliness"}
+    ],
+    "confidence": "high"
+   },
+   {
+    "id": "a2",
+    "refs": ["w2"],
+    "kind": "variant",
+    "body": {
+     "en": "Where does the word break? Recited, two names run together: *bhagahā''nandī*. The mark shows a long *ā* merged in the join, so the second name is *Ānandī*, 'the blissful one'; in the traditional explanation He is bliss itself. The Mahābhārata editions divide the same sounds as *bhagahā nandī*, giving *Nandī*, 'the joyful one', and a later tradition hears in it the son of Nanda the cowherd, Kṛṣṇa. Either way the verse keeps nine names.",
+     "hi": "शब्द कहाँ टूटता है? पाठ में दो नाम एक साथ बहते हैं: *भगहाऽऽनन्दी*। यह चिह्न दिखाता है कि जोड़ में एक लम्बा *आ* घुल गया है, इसलिए दूसरा नाम *आनन्दी* है, 'आनन्दमय'; परम्परा के अनुसार वे स्वयं आनन्द हैं। महाभारत के संस्करण इन्हीं ध्वनियों को *भगहा नन्दी* बाँटते हैं, यानी *नन्दी*, 'प्रसन्न रहने वाले', और बाद की एक परम्परा इसमें नन्द गोप के पुत्र कृष्ण को सुनती है। दोनों तरह से श्लोक में नौ नाम ही रहते हैं।"
+    },
+    "citations": [
+     {"source": "wikisource-vishnu-sahasranama-stotram", "locator": "name-śloka ६०", "quote": "भगवान् भगहाऽऽनन्दी वनमाली हलायुधः।"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 60", "quote": "भगवान् भगहाऽऽनन्दी वनमाली हलायुधः ।"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.73, Sanskrit appendix", "quote": "भगवान् भगहा ऽनंदी वनमाली हलायुधः ।"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 560", "quote": "Being Himself bliss"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 560, Vya.", "quote": "Vya. Nandi: He is the sun of Nanda (Gopa)."},
+     {"source": "mbh-critical-edition-13-135", "locator": "13,135.073a", "quote": "bhagavān bhagahā nandī vanamālī halāyudhaḥ"},
+     {"source": "mbh-kumbhakonam-13-254", "locator": "13.254.75", "quote": "भगवान्भगहा नन्दी वनमाली हलायुधः।"},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name ५६०", "quote": "आनन्दी-परमसुखस्वरूप"},
+     {"source": "mw-anandin", "locator": "MW ānandin, p. 140,1", "quote": "delightful, blissful, happy, cheerful"}
+    ],
+    "confidence": "high"
+   },
+   {
+    "id": "a3",
+    "refs": ["w5", "w6"],
+    "kind": "context",
+    "body": {
+     "en": "Two Ādityas side by side. First *Āditya*, 'son of Aditi': in the traditional explanation, Viṣṇu born to Aditi as the Dwarf, Vāmana ([verse 34](#v34-a2)). Then *Jyotir-āditya*: *jyotis* is light, and *āditya* is also the sun. Tradition sees the Lord shining in the very disc of the sun. One name looks down to a Dwarf born on earth; the next looks up to the blazing sky.",
+     "hi": "दो आदित्य, साथ-साथ। पहले *आदित्य*, 'अदिति के पुत्र': परम्परा के अनुसार वामन, वे विष्णु जो अदिति के यहाँ बौने रूप में जन्मे ([श्लोक ३४](#v34-a2))। फिर *ज्योतिरादित्य*: *ज्योतिस्* यानी प्रकाश, और *आदित्य* सूर्य भी है। परम्परा भगवान् को सूर्य-मण्डल में ही दमकता देखती है। एक नाम धरती पर जन्मे बौने की ओर देखता है, अगला धधकते आकाश की ओर।"
+    },
+    "citations": [
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 563, Adityah", "quote": "This refers to Vamana-incarnation, the son of Aditi to Kasyapa."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 564, Jyotiradityah", "quote": "The Deity residing in the disc of the Sun (Jyotiradityah)."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 60, name 564", "quote": "One who dwells in the brilliance of the sun's orb."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name ५६३", "quote": "अदितिषुत्र वामन"},
+     {"source": "mw-aditya", "locator": "MW āditya, p. 137,2", "quote": "N. of Viṣṇu in his Vāmana or dwarf avatāra"},
+     {"source": "mw-jyotis", "locator": "MW jyotis, p. 427,3", "quote": "light (of the sun, dawn, fire, lightning, &c."}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "the Lord,"},
+      {"refs": ["w2"], "text": "the Taker of fortune, the Blissful One,"},
+      {"refs": ["w3"], "text": "the Wearer of the forest garland,"},
+      {"refs": ["w4"], "text": "the One whose weapon is the plough;"}
+     ],
+     [{"refs": ["w5"], "text": "the son of Aditi,"}, {"refs": ["w6"], "text": "the Sun that is light,"}, {"refs": ["w7"], "text": "the Patient One, the best of refuges."}]
+    ],
+    "bhavartha": "He is the Lord, rich in every good thing, and He is also the One who takes all of it away; He is full of bliss. He wears a garland of forest flowers, and the plough is His weapon. He is the son of Aditi, and He is the sun, light itself. He bears everything patiently, and there is no better refuge than Him."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "भगवान्,"},
+      {"refs": ["w2"], "text": "ऐश्वर्य को हरने वाले, आनन्दमय,"},
+      {"refs": ["w3"], "text": "वनमाला धारण करने वाले,"},
+      {"refs": ["w4"], "text": "हल को शस्त्र बनाने वाले,"}
+     ],
+     [{"refs": ["w5"], "text": "अदिति के पुत्र,"}, {"refs": ["w6"], "text": "प्रकाशरूप सूर्य,"}, {"refs": ["w7"], "text": "सहनशील और सबसे उत्तम शरण"}, {"refs": ["x2"], "text": "हैं।"}]
+    ],
+    "bhavartha": "वे भगवान् हैं, हर ऐश्वर्य से भरे, और वही सारा ऐश्वर्य वापस ले लेने वाले भी हैं; वे आनन्द से भरे हैं। वे वन के फूलों की माला पहनते हैं, और हल उनका शस्त्र है। वे अदिति के पुत्र हैं, और वे ही सूर्य हैं, स्वयं प्रकाश। वे सब कुछ धीरज से सहते हैं, और उनसे बढ़कर कोई शरण नहीं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "भगवान्", "iast": "bhagavān"}],
+    "meaning": {"en": "the Lord, the blessed one, i.e. Viṣṇu", "hi": "भगवान्, ऐश्वर्यवान्, अर्थात् विष्णु"},
+    "literal": {"en": "having fortune and glory", "hi": "भग (ऐश्वर्य) से युक्त"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {
+       "en": "He who has all six excellences: lordship, dharma, fame, wealth, freedom from desire and liberation; also He who knows where beings come from and go",
+       "hi": "छहों भगों (ऐश्वर्य, धर्म, यश, श्री, वैराग्य, मोक्ष) से युक्त; प्राणियों की उत्पत्ति और प्रलय, आना-जाना जानने वाले"
+      },
+      "note": "Traditional explanation (Śaṅkara, quoting the Viṣṇu Purāṇa) in sastry-1927 name 558; also gita-press ५५८ and swami-krishnananda 558."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-bhagavat", "mw-bhaga-fortune", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v20/w8"
+   },
+   "w2": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "भग", "iast": "bhaga"}, {"sa": "हा", "iast": "hā"}, {"sa": "आनन्दी", "iast": "ānandī"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "ā + ā → ā",
+      "explanation": {
+       "en": "The final ā of bhagahā and the first ā of ānandī merge into one long ā: bhagahā + ānandī → bhagahā''nandī. The double mark ('') shows where the long ā was swallowed.",
+       "hi": "भगहा का अन्तिम 'आ' और आनन्दी का पहला 'आ' मिलकर एक लम्बा 'आ' बनते हैं: भगहा + आनन्दी → भगहाऽऽनन्दी। दोहरा चिह्न (ऽऽ) दिखाता है कि यहाँ लम्बा 'आ' घुल गया है।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "भग",
+      "iast": "bhaga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "भग", "iast": "bhaga"},
+      "sense": {"dict": "mw", "headword": "bhaga", "gloss": "good fortune, happiness, welfare, prosperity"},
+      "meaning": {"en": "fortune", "hi": "ऐश्वर्य"}
+     },
+     {
+      "sa": "हन्",
+      "iast": "han",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "हन्", "iast": "han", "gana": 2, "gloss": {"en": "to strike, to destroy", "hi": "मारना, नष्ट करना"}},
+      "formation": "√han + kvip (agent: 'who destroys')",
+      "meaning": {"en": "remover", "hi": "हरने वाला"}
+     },
+     {
+      "sa": "आनन्दिन्",
+      "iast": "ānandin",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "आनन्द", "iast": "ānanda"},
+      "formation": "ānanda + ini ('having')",
+      "sense": {"dict": "mw", "headword": "ānandin", "gloss": "delightful, blissful, happy, cheerful"},
+      "meaning": {"en": "blissful", "hi": "आनन्दमय"}
+     }
+    ],
+    "meaning": {"en": "Bhagahā, the One who takes away fortune; Ānandī, the Blissful One (two names, i.e. of the Lord)", "hi": "भगहा, ऐश्वर्य को हरने वाले; आनन्दी, आनन्दमय (दो नाम, अर्थात् भगवान् के)"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one written word. The Mahābhārata editions divide it as bhagahā nandī, 'the joyful one'; the name count stays nine.",
+     "hi": "एक लिखे शब्द में दो नाम। महाभारत के संस्करण इसे भगहा नन्दी बाँटते हैं, 'प्रसन्न रहने वाले'; नामों की गिनती नौ ही रहती है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Bhagahā: He who draws all six excellences back into Himself at the world's dissolution", "hi": "भगहा: प्रलय के समय सबके ऐश्वर्य को अपने में समेट लेने वाले"},
+      "note": "Traditional explanation: sastry-1927 name 559 ('During Pralaya'), swami-krishnananda 559, gita-press ५५९."
+     },
+     {
+      "reading": {"en": "Bhagahā: He who takes away His devotees' riches to make their love grow", "hi": "भगहा: भक्तों का प्रेम बढ़ाने के लिए उनके ऐश्वर्य का हरण करने वाले"},
+      "note": "gita-press-vishnu-sahasranama-hindi name ५५९."
+     },
+     {
+      "reading": {"en": "bhagahā nandī: Nandī, the joyful one; in a later reading, the son of Nanda, i.e. Kṛṣṇa", "hi": "भगहा नन्दी: नन्दी, प्रसन्न रहने वाले; बाद की एक व्याख्या में नन्द के पुत्र, अर्थात् कृष्ण"},
+      "note": "Division in mbh-critical-edition-13-135 and mbh-kumbhakonam-13-254; 'son of Nanda' is the later Vya. gloss in sastry-1927 name 560."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-bhaga-fortune",
+     "mw-han",
+     "mw-anandin",
+     "mw-ananda",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254"
+    ]
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "वन", "iast": "vana"}, {"sa": "माली", "iast": "mālī"}],
+    "components": [
+     {
+      "sa": "वन",
+      "iast": "vana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "वन", "iast": "vana"},
+      "sense": {"dict": "mw", "headword": "vana", "gloss": "a forest, wood, grove"},
+      "meaning": {"en": "forest", "hi": "वन"}
+     },
+     {
+      "sa": "मालिन्",
+      "iast": "mālin",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "माला", "iast": "mālā"},
+      "formation": "mālā + ini ('having')",
+      "sense": {"dict": "mw", "headword": "mālin", "gloss": "garlanded, crowned"},
+      "meaning": {"en": "garlanded", "hi": "माला पहने"}
+     }
+    ],
+    "meaning": {"en": "Vanamālī, who wears the forest garland, i.e. the Lord", "hi": "वनमाली, वनमाला धारण करने वाले, अर्थात् भगवान्"},
+    "epithet": true,
+    "aside": {
+     "en": "Tradition names this garland the Vaijayantī and reads its strands as the five subtle elements, the seeds of the world ([verse 52](#v52-a3)).",
+     "hi": "परम्परा इस माला को वैजयन्ती कहती है और इसकी लड़ियों को पाँच सूक्ष्म तत्त्व, संसार के बीज, मानती है ([श्लोक ५२](#v52-a3))।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who wears the Vaijayantī garland, made of the five subtle elements", "hi": "पंचतन्मात्रा-रूपी वैजयन्ती वनमाला धारण करने वाले"},
+      "note": "Traditional explanation: sastry-1927 name 561, swami-krishnananda 561, gita-press ५६१ (वेजयन्ती वनमाला)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vanamalin", "mw-vana-forest", "mw-malin", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "हल", "iast": "hala"}, {"sa": "आयुधः", "iast": "āyudhaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "The final a of hala and the first ā of āyudha merge into one long ā: hala + āyudha → halāyudha.", "hi": "हल का अन्तिम 'अ' और आयुध का पहला 'आ' मिलकर लम्बा 'आ' बनते हैं: हल + आयुध → हलायुध।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "हल",
+      "iast": "hala",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "हल", "iast": "hala"},
+      "sense": {"dict": "mw", "headword": "hala", "gloss": "a plough (also as a weapon)"},
+      "meaning": {"en": "plough", "hi": "हल"}
+     },
+     {
+      "sa": "आयुध",
+      "iast": "āyudha",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "आयुध", "iast": "āyudha"},
+      "sense": {"dict": "mw", "headword": "āyudha", "gloss": "a weapon"},
+      "meaning": {"en": "weapon", "hi": "शस्त्र"}
+     }
+    ],
+    "meaning": {"en": "Halāyudha, He whose weapon is the plough, i.e. the Lord as Balarāma", "hi": "हलायुध, हल जिनका शस्त्र है, अर्थात् बलराम-रूप भगवान्"},
+    "epithet": true,
+    "aside": {
+     "en": "The plough-armed one is Balarāma, also called Balabhadra. Here his name is the Lord's own, as Balarāma is one of His forms.",
+     "hi": "हल को शस्त्र बनाने वाले बलराम हैं, जिन्हें बलभद्र भी कहते हैं। यहाँ यह नाम भगवान् का है, क्योंकि बलराम उन्हीं का एक रूप हैं।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-halayudha", "mw-hala", "mw-ayudha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "आदित्यः", "iast": "ādityaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of ādityaḥ becomes o before the j of jyotir (next word): ādityaḥ + jyotiḥ → ādityo jyotiḥ.",
+       "hi": "आदित्यः का अन्तिम '-अः' आगे के 'ज' (ज्योतिः) के कारण 'ओ' बन जाता है: आदित्यः + ज्योतिः → आदित्यो ज्योतिः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "आदित्य",
+      "iast": "āditya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अदिति", "iast": "aditi"},
+      "formation": "aditi + ṇya (son of)",
+      "sense": {"dict": "mw", "headword": "āditya", "gloss": "son of Aditi"},
+      "meaning": {"en": "son of Aditi", "hi": "अदिति-पुत्र"}
+     }
+    ],
+    "meaning": {"en": "Āditya, the son of Aditi, i.e. the Lord", "hi": "आदित्य, अदिति के पुत्र, अर्थात् भगवान्"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "Vāmana, the Dwarf, born to Aditi and Kaśyapa", "hi": "अदिति के पुत्र वामन भगवान्"},
+      "note": "Traditional explanation: sastry-1927 name 563, swami-krishnananda 563, gita-press ५६३."
+     },
+     {"reading": {"en": "Kṛṣṇa, son of Devakī (Aditi taken as Devakī)", "hi": "देवकी-पुत्र कृष्ण (अदिति को देवकी मानकर)"}, "note": "Later Vya. gloss in sastry-1927 name 563."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-aditya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "ज्योतिस्", "iast": "jyotis"}, {"sa": "आदित्यः", "iast": "ādityaḥ"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "s + vowel → r",
+      "explanation": {
+       "en": "The final s of jyotis becomes r before the ā of āditya: jyotis + āditya → jyotirāditya.",
+       "hi": "ज्योतिस् का अन्तिम 'स्' आगे के 'आ' (आदित्य) के कारण 'र्' बन जाता है: ज्योतिस् + आदित्य → ज्योतिरादित्य।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "ज्योतिस्",
+      "iast": "jyotis",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "ज्योतिस्", "iast": "jyotis"},
+      "sense": {"dict": "mw", "headword": "jyotis", "gloss": "light (of the sun, dawn, fire, lightning)"},
+      "meaning": {"en": "light", "hi": "प्रकाश"}
+     },
+     {
+      "sa": "आदित्य",
+      "iast": "āditya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आदित्य", "iast": "āditya"},
+      "sense": {"dict": "mw", "headword": "āditya", "gloss": "N. of a god in general, especially of Sūrya (the sun)"},
+      "meaning": {"en": "sun", "hi": "सूर्य"}
+     }
+    ],
+    "meaning": {"en": "Jyotir-āditya, the sun that is light, i.e. the Lord", "hi": "ज्योतिरादित्य, प्रकाशरूप सूर्य, अर्थात् भगवान्"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who dwells in the shining disc of the sun", "hi": "सूर्य-मण्डल में विराजमान ज्योतिःस्वरूप"},
+      "note": "Traditional explanation: sastry-1927 name 564, swami-krishnananda 564, gita-press ५६४."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-jyotis", "mw-aditya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "सहिष्णुः", "iast": "sahiṣṇuḥ"}, {"sa": "गति", "iast": "gati"}, {"sa": "सत्तमः", "iast": "sattamaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → r",
+      "rule": "uḥ + g → ur + g",
+      "explanation": {
+       "en": "The final ḥ of sahiṣṇuḥ becomes r before the g of gati: sahiṣṇuḥ + gati… → sahiṣṇurgati….",
+       "hi": "सहिष्णुः का अन्तिम 'ः' आगे के 'ग' (गति) के कारण 'र्' बन जाता है: सहिष्णुः + गति… → सहिष्णुर्गति…।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सहिष्णु",
+      "iast": "sahiṣṇu",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "सह्", "iast": "sah", "gana": 1, "gloss": {"en": "to bear, to endure", "hi": "सहना"}},
+      "formation": "√sah + iṣṇuc (given to doing)",
+      "sense": {"dict": "mw", "headword": "sahiṣṇu", "gloss": "patient, forbearing; bearing, enduring"},
+      "meaning": {"en": "patient", "hi": "सहनशील"}
+     },
+     {
+      "sa": "गति",
+      "iast": "gati",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "गम्", "iast": "gam", "gana": 1, "gloss": {"en": "to go", "hi": "जाना"}},
+      "formation": "√gam + ktin (action noun)",
+      "sense": {"dict": "mw", "headword": "gati", "gloss": "refuge, resource"},
+      "meaning": {"en": "refuge", "hi": "शरण"}
+     },
+     {
+      "sa": "सत्तम",
+      "iast": "sattama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सत्", "iast": "sat"},
+      "formation": "sat + tamap (the most)",
+      "sense": {"dict": "mw", "headword": "sattama", "gloss": "the best, first, chief of"},
+      "meaning": {"en": "best", "hi": "सर्वोत्तम"}
+     }
+    ],
+    "meaning": {"en": "the Patient One; the best of refuges (two names, i.e. of the Lord)", "hi": "सहनशील; शरणों में सर्वोत्तम (दो नाम, अर्थात् भगवान् के)"},
+    "epithet": true,
+    "aside": {
+     "en": "*Sahiṣṇu* came earlier too ([verse 45](#verse-45)). Tradition says what He bears: the pairs of opposites, like heat and cold. *Gati* is a way, a goal, a refuge.",
+     "hi": "*सहिष्णु* नाम पहले भी आया है ([श्लोक ४५](#verse-45))। परम्परा बताती है कि वे क्या सहते हैं: सर्दी-गर्मी जैसे द्वन्द्व। *गति* यानी मार्ग, लक्ष्य, शरण।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Sahiṣṇu: He who bears the pairs of opposites such as heat and cold", "hi": "सहिष्णु: सर्दी-गर्मी जैसे सब द्वन्द्वों को सहने में समर्थ"},
+      "note": "Traditional explanation: sastry-1927 name 565, swami-krishnananda 565, gita-press ५६५."
+     },
+     {
+      "reading": {"en": "Gatisattama: the refuge of all, and the best of all beings", "hi": "गतिसत्तम: सत्पुरुषों के परम गन्तव्य और सर्वश्रेष्ठ"},
+      "note": "Traditional explanation reads gati and sattama side by side: sastry-1927 name 566 ('The refuge and the best'), swami-krishnananda 566, gita-press ५६६."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sahishnu", "mw-sah", "mw-gati", "mw-sattama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

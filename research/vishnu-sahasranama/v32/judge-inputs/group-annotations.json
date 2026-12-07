@@ -1,0 +1,538 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-purusha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'puruṣa' (SLP1 key: puruza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=puruza"
+   },
+   {
+    "id": "mw-purushottama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'puruṣottama' (SLP1 key: puruzottama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=puruzottama"
+   },
+   {
+    "id": "mw-uttama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'uttama' (SLP1 key: uttama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=uttama"
+   },
+   {
+    "id": "mw-nara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nara' (SLP1 key: nara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nara"
+   },
+   {
+    "id": "mw-pradhana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pradhāna' (SLP1 key: praDAna)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=praDAna"
+   },
+   {
+    "id": "mw-ishvara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'īśvara' (SLP1 key: ISvara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ISvara"
+   },
+   {
+    "id": "mw-vapus",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vapus' (SLP1 key: vapus)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vapus"
+   },
+   {
+    "id": "mw-shrii",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrī' (SLP1 key: SrI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrI"
+   },
+   {
+    "id": "mw-keshava",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'keśava' (SLP1 key: keSava)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=keSava"
+   },
+   {
+    "id": "mw-narasimha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nārasiṃha' (SLP1 key: nArasiMha)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nArasiMha"
+   },
+   {
+    "id": "mw-yoga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yoga' (SLP1 key: yoga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yoga"
+   },
+   {
+    "id": "mw-simha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'siṃha' (SLP1 key: siMha)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=siMha"
+   },
+   {
+    "id": "mw-kesha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'keśa' (SLP1 key: keSa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=keSa"
+   },
+   {
+    "id": "mw-netr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'netṛ' (SLP1 key: netf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=netf"
+   },
+   {
+    "id": "mw-shrimat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrīmat' (SLP1 key: SrImat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrImat"
+   },
+   {
+    "id": "mw-vid",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vid' (SLP1 key: vid)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vid"
+   },
+   {
+    "id": "mw-yogavid",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yogavid' (SLP1 key: yogavid)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yogavid"
+   },
+   {
+    "id": "mw-nii",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nī' (SLP1 key: nI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nI"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v32",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "योगो", "iast": "yogo"},
+     {"id": "w2", "text": "योगविदां", "iast": "yogavidāṃ"},
+     {"id": "w3", "text": "नेता", "iast": "netā"},
+     {"id": "w4", "text": "प्रधानपुरुषेश्वरः", "iast": "pradhānapuruṣeśvaraḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "नारसिंहवपुः", "iast": "nārasiṃhavapuḥ"},
+     {"id": "w6", "text": "श्रीमान्", "iast": "śrīmān"},
+     {"id": "w7", "text": "केशवः", "iast": "keśavaḥ"},
+     {"id": "w8", "text": "पुरुषोत्तमः", "iast": "puruṣottamaḥ"}
+    ],
+    "end": "॥ ३२ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1", "w2", "w3"],
+    "kind": "theology",
+    "body": {
+     "en": "The first name is not 'yogi' but *Yoga* itself. The word grows from *yuj*, 'to yoke, to join'. In the Advaita reading, yoga is seeing that the single self and the Supreme are one, with senses and mind held still; and the Lord is called Yoga because He is the One that yoga reaches. So the goal is named first, and then the guide: *yogavidāṃ netā*, the leader of all who know that way.",
+     "hi": "पहला नाम 'योगी' नहीं, स्वयं *योग* है। यह शब्द *युज्* से बना है, 'जोतना, जोड़ना'। अद्वैत की दृष्टि में योग है इन्द्रियों और मन को थामकर यह जानना कि जीव और परमात्मा एक हैं; और भगवान् को योग इसलिए कहते हैं कि योग से उन्हीं तक पहुँचा जाता है। इस तरह पहले लक्ष्य का नाम आता है, फिर मार्गदर्शक का: *योगविदां नेता*, उस मार्ग को जानने वाले सबके नेता।"
+    },
+    "citations": [
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 18 (Yogaḥ)", "quote": "He (Vishnu) is the Yoga because he is to be reached by means of it."},
+     {"source": "mw-yoga", "locator": "MW yoga, p. 856,2", "quote": "the act of yoking, joining, attaching"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "names 18–19", "quote": "Yogaḥ – One attainable through Yoga."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w4"],
+    "kind": "theology",
+    "body": {
+     "en": "Two old words for the two sides of everything. *Pradhāna* is the first source of the visible world, matter before it unfolds into things; in Sāṃkhya it is *prakṛti*. *Puruṣa* is spirit, in Sāṃkhya the quiet witness that watches *prakṛti* at work. Sāṃkhya leaves the two side by side. This name sets one *īśvara*, one Lord, over both; in the traditional explanation the *puruṣa* here is every living soul.",
+     "hi": "हर चीज़ के दो पक्षों के लिए दो पुराने शब्द। *प्रधान* दिखने वाले जगत् का पहला स्रोत है, वह पदार्थ जो अभी वस्तुओं में खुला नहीं; सांख्य में यही *प्रकृति* है। *पुरुष* चेतन है, सांख्य में वह शान्त साक्षी जो प्रकृति को काम करते देखता है। सांख्य दोनों को अलग-अलग रखता है। यह नाम दोनों के ऊपर एक *ईश्वर*, एक स्वामी, को रखता है; परम्परागत व्याख्या में यहाँ *पुरुष* हर जीव है।"
+    },
+    "citations": [
+     {"source": "mw-pradhana", "locator": "MW pradhāna, p. 680,3", "quote": "primary germ, original source of the visible or material universe (in Sāṃkhya = prakṛti, q.v.)"},
+     {"source": "mw-purusha", "locator": "MW puruṣa, p. 637,1", "quote": "(in Sāṃkhya) the Spirit as passive and a spectator of the Prakṛti or creative force"},
+     {"source": "mw-ishvara", "locator": "MW īśvara, p. 171,1", "quote": "master, lord, prince, king"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "name 20", "quote": "The master of Pradhāna (Prakṛti) and Puruṣa (Jīva)."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w5"],
+    "kind": "context",
+    "body": {
+     "en": "*Nara* is a man, *siṃha* a lion, a word that likely means 'the powerful one'. The man-lion is Viṣṇu in His fourth descent, one body joining the two. And the word for that body is *vapus*, which is not just any body: it means a form, above all a beautiful form, a wonder to look at. So even the fierce man-lion is named here as a sight of wonder.",
+     "hi": "*नर* यानी मनुष्य, *सिंह* यानी शेर, जिसका अर्थ सम्भवतः 'शक्तिशाली' है। नरसिंह विष्णु का चौथा अवतार है, एक ही शरीर में दोनों का मेल। और उस शरीर के लिए शब्द है *वपुः*, जो कोई साधारण शरीर नहीं: इसका अर्थ है रूप, ख़ासकर सुन्दर रूप, देखने में अद्भुत। इस तरह उग्र नरसिंह को भी यहाँ एक अद्भुत दर्शन के रूप में पुकारा गया है।"
+    },
+    "citations": [
+     {"source": "mw-narasimha", "locator": "MW nārasiṃha, p. 537,2", "quote": "relating or belonging to the man-lion (Viṣṇu in his 4th Avatāra)"},
+     {"source": "mw-simha", "locator": "MW siṃha, p. 1213,1", "quote": "‘the powerful one’, a lion"},
+     {"source": "mw-vapus", "locator": "MW vapus, p. 920,1", "quote": "a beautiful form or figure, wonderful appearance"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "name 21", "quote": "One who combined the bodies of a man and a lion."}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He is"},
+      {"refs": ["w1"], "text": "Yoga itself,"},
+      {"refs": ["w3"], "text": "the leader"},
+      {"refs": ["w2"], "text": "of those who know Yoga,"},
+      {"refs": ["w4"], "text": "the Lord of matter and spirit;"}
+     ],
+     [{"refs": ["w5"], "text": "the One in the man-lion's body,"}, {"refs": ["w6"], "text": "the glorious one,"}, {"refs": ["w7"], "text": "Keśava,"}, {"refs": ["w8"], "text": "the Highest Person."}]
+    ],
+    "bhavartha": "He is Yoga itself, and He leads all who know Yoga. Matter and spirit, the stuff of the world and the life within it, both answer to Him as their Lord. He took the body of the man-lion. He is glorious, He is Keśava of the beautiful hair, and He is the Highest Person, above every other."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे हैं"},
+      {"refs": ["w1"], "text": "स्वयं योग,"},
+      {"refs": ["w2"], "text": "योग जानने वालों के"},
+      {"refs": ["w3"], "text": "नेता,"},
+      {"refs": ["w4"], "text": "प्रकृति और पुरुष के स्वामी;"}
+     ],
+     [{"refs": ["w5"], "text": "नरसिंह का शरीर धारण करने वाले,"}, {"refs": ["w6"], "text": "श्रीमान्,"}, {"refs": ["w7"], "text": "केशव,"}, {"refs": ["w8"], "text": "पुरुषोत्तम।"}]
+    ],
+    "bhavartha": "वे स्वयं योग हैं, और योग जानने वाले सब लोगों के नेता हैं। प्रकृति और पुरुष, जगत् का जड़ पदार्थ और उसमें बसी चेतना, दोनों के वे स्वामी हैं। उन्होंने नरसिंह का शरीर धारण किया। वे श्रीमान् हैं, सुन्दर केशों वाले केशव हैं, और सबसे ऊँचे पुरुष, पुरुषोत्तम हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "योगः", "iast": "yogaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of yogaḥ becomes -o before the y of yogavidāṃ: yogaḥ + yogavidāṃ → yogo yogavidāṃ.",
+       "hi": "योगः का अन्तिम '-अः' आगे के 'य' (योगविदां) के कारण '-ओ' बन जाता है: योगः + योगविदां → योगो योगविदां।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "योग",
+      "iast": "yoga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "युज्", "iast": "yuj", "gana": 7, "gloss": {"en": "to yoke, to join", "hi": "जोतना, जोड़ना"}},
+      "formation": "√yuj + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "yoga", "gloss": "abstract contemplation, meditation"},
+      "meaning": {"en": "yoga", "hi": "योग"}
+     }
+    ],
+    "meaning": {"en": "Yoga itself, i.e. the Lord, the One reached through yoga", "hi": "स्वयं योग, अर्थात् भगवान्, जिन तक योग से पहुँचा जाता है"},
+    "literal": {"en": "yoga, joining", "hi": "योग, जोड़"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the One attainable through Yoga", "hi": "योग से प्राप्त होने वाले"},
+      "note": "swami-krishnananda name 18 and the sastry-1927 bhāṣya (name 18) read the name as the Lord reached by yoga."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-yoga", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "योग", "iast": "yoga"}, {"sa": "विदाम्", "iast": "vidām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of yogavidām is written as ṃ before the n of netā: yogavidām + netā → yogavidāṃ netā.",
+       "hi": "योगविदाम् का अन्तिम 'म्' आगे के 'न' (नेता) के कारण अनुस्वार बन जाता है: योगविदाम् + नेता → योगविदां नेता।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "योग",
+      "iast": "yoga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "युज्", "iast": "yuj", "gana": 7, "gloss": {"en": "to yoke, to join", "hi": "जोड़ना"}},
+      "formation": "√yuj + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "yoga", "gloss": "abstract contemplation, meditation"},
+      "meaning": {"en": "Yoga", "hi": "योग"}
+     },
+     {
+      "sa": "विद्",
+      "iast": "vid",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 2, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "√vid + kvip (agent at the end of a compound)",
+      "sense": {"dict": "mw", "headword": "vid", "gloss": "knowing, understanding, a knower"},
+      "meaning": {"en": "knower", "hi": "जानने वाला"}
+     }
+    ],
+    "meaning": {"en": "of those who know Yoga", "hi": "योग जानने वालों के"},
+    "notes": {
+     "en": "yogavidāṃ netā is one name made of two words: 'the leader of the knowers of Yoga'. yogavidām names the people He leads.",
+     "hi": "योगविदां नेता दो शब्दों का एक नाम है: 'योग जानने वालों के नेता'। योगविदाम् उन लोगों को बताता है जिनके वे नेता हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-yogavid", "mw-vid", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "नेता", "iast": "netā"}],
+    "components": [
+     {
+      "sa": "नेतृ",
+      "iast": "netṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "नी", "iast": "nī", "gana": 1, "gloss": {"en": "to lead", "hi": "ले जाना"}},
+      "formation": "√nī + tṛc (agent noun)",
+      "sense": {"dict": "mw", "headword": "netṛ", "gloss": "leader, guide, conductor"},
+      "meaning": {"en": "leader", "hi": "नेता"}
+     }
+    ],
+    "meaning": {"en": "the leader, i.e. the Lord who guides them", "hi": "नेता, अर्थात् उन्हें राह दिखाने वाले भगवान्"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-netr", "mw-nii", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w4": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "प्रधान", "iast": "pradhāna"}, {"sa": "पुरुष", "iast": "puruṣa"}, {"sa": "ईश्वरः", "iast": "īśvaraḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + ī → e",
+      "explanation": {
+       "en": "Inside the word, the final a of puruṣa and the ī of īśvara merge into e: puruṣa + īśvaraḥ → puruṣeśvaraḥ.",
+       "hi": "शब्द के भीतर पुरुष का अन्तिम 'अ' और ईश्वर का 'ई' मिलकर 'ए' बनते हैं: पुरुष + ईश्वरः → पुरुषेश्वरः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "प्रधान",
+      "iast": "pradhāna",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "prefixes": ["pra"], "gloss": {"en": "to put, to place", "hi": "रखना"}},
+      "formation": "pra + √dhā + lyuṭ",
+      "sense": {"dict": "mw", "headword": "pradhāna", "gloss": "primary or unevolved matter or nature"},
+      "meaning": {"en": "matter", "hi": "प्रकृति"}
+     },
+     {
+      "sa": "पुरुष",
+      "iast": "puruṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"},
+      "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "the soul or spirit"},
+      "meaning": {"en": "spirit", "hi": "पुरुष"}
+     },
+     {
+      "sa": "ईश्वर",
+      "iast": "īśvara",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "ईश्", "iast": "īś", "gana": 2, "gloss": {"en": "to rule", "hi": "शासन करना"}},
+      "formation": "√īś + varac",
+      "sense": {"dict": "mw", "headword": "īśvara", "gloss": "master, lord"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "the Lord of matter and spirit", "hi": "प्रकृति और पुरुष के स्वामी"},
+    "epithet": true,
+    "aside": {
+     "en": "In the traditional explanation, pradhāna is prakṛti, the matter of the world, and puruṣa is the living soul.",
+     "hi": "परम्परागत व्याख्या में प्रधान प्रकृति है, जगत् का पदार्थ, और पुरुष जीव है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-pradhana", "mw-purusha", "mw-ishvara", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "नारसिंह", "iast": "nārasiṃha"}, {"sa": "वपुः", "iast": "vapuḥ"}],
+    "components": [
+     {
+      "sa": "नारसिंह",
+      "iast": "nārasiṃha",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "नरसिंह", "iast": "narasiṃha"},
+      "formation": "narasiṃha + aṇ ('belonging to')",
+      "sense": {"dict": "mw", "headword": "nārasiṃha", "gloss": "relating or belonging to the man-lion"},
+      "meaning": {"en": "man-lion's", "hi": "नरसिंह का"}
+     },
+     {
+      "sa": "वपुस्",
+      "iast": "vapus",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "वपुस्", "iast": "vapus"},
+      "sense": {"dict": "mw", "headword": "vapus", "gloss": "form, figure, the body"},
+      "meaning": {"en": "body", "hi": "शरीर"}
+     }
+    ],
+    "meaning": {"en": "the One whose body is the man-lion's, i.e. Viṣṇu as Narasiṃha", "hi": "जिनका शरीर नरसिंह का है, अर्थात् नरसिंह-रूप विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "nāra-siṃha 'of the man-lion' is formed from nara 'man' + siṃha 'lion'. One witness has the plain form narasiṃha-vapuḥ, with the same sense.",
+     "hi": "नारसिंह 'नरसिंह का' नर 'मनुष्य' + सिंह 'शेर' से बना है। एक पाठ में सीधा रूप नरसिंहवपुः है, अर्थ वही।"
+    },
+    "confidence": "high",
+    "sources": ["mw-narasimha", "mw-nara", "mw-simha", "mw-vapus", "swami-krishnananda-vishnu-sahasranama", "mbh-kumbhakonam-13-254"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "श्रीमान्", "iast": "śrīmān"}],
+    "components": [
+     {
+      "sa": "श्रीमत्",
+      "iast": "śrīmat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "formation": "śrī + matup ('having')",
+      "sense": {"dict": "mw", "headword": "śrī-mat", "gloss": "splendid, glorious"},
+      "meaning": {"en": "glorious", "hi": "श्रीमान्"}
+     }
+    ],
+    "meaning": {"en": "the glorious one, who has Śrī", "hi": "श्रीमान्, श्री से युक्त"},
+    "epithet": true,
+    "aside": {
+     "en": "Śrī is glory and good fortune, and also Lakṣmī, Viṣṇu's wife. Traditionally the name means the One on whose chest Śrī always lives.",
+     "hi": "श्री यानी शोभा और सौभाग्य, और लक्ष्मी भी, जो विष्णु की पत्नी हैं। परम्परा में यह नाम उनका है जिनके वक्ष पर श्री सदा रहती हैं।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-shrimat", "mw-shrii", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "केशवः", "iast": "keśavaḥ"}],
+    "components": [
+     {
+      "sa": "केशव",
+      "iast": "keśava",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "केश", "iast": "keśa"},
+      "formation": "keśa + va ('having')",
+      "sense": {"dict": "mw", "headword": "keśava", "gloss": "having long or much or handsome hair"},
+      "meaning": {"en": "beautiful-haired", "hi": "सुन्दर केशों वाले"}
+     }
+    ],
+    "meaning": {"en": "Keśava, the One with beautiful hair", "hi": "केशव, सुन्दर केशों वाले"},
+    "epithet": true,
+    "aside": {
+     "en": "*Keśa* is the hair of the head; *keśava* is one with long, thick or handsome hair, and a well-loved name of Viṣṇu and Kṛṣṇa.",
+     "hi": "*केश* सिर के बाल हैं; *केशव* वह जिसके लम्बे, घने या सुन्दर बाल हों, और यह विष्णु और कृष्ण का प्रिय नाम है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-keshava", "mw-kesha", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "पुरुष", "iast": "puruṣa"}, {"sa": "उत्तमः", "iast": "uttamaḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + u → o",
+      "explanation": {
+       "en": "Inside the word, the final a of puruṣa and the u of uttama merge into o: puruṣa + uttamaḥ → puruṣottamaḥ.",
+       "hi": "शब्द के भीतर पुरुष का अन्तिम 'अ' और उत्तम का 'उ' मिलकर 'ओ' बनते हैं: पुरुष + उत्तमः → पुरुषोत्तमः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पुरुष",
+      "iast": "puruṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"},
+      "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "a person"},
+      "meaning": {"en": "person", "hi": "पुरुष"}
+     },
+     {
+      "sa": "उत्तम",
+      "iast": "uttama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "उत्तम", "iast": "uttama"},
+      "sense": {"dict": "mw", "headword": "uttama", "gloss": "uppermost, highest, chief"},
+      "meaning": {"en": "highest", "hi": "उत्तम"}
+     }
+    ],
+    "meaning": {"en": "the Highest Person, i.e. Viṣṇu", "hi": "पुरुषोत्तम, अर्थात् सबसे ऊँचे पुरुष विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Puruṣa* is a person, *uttama* the highest: the name already met in [verse 10](#v10-a1), here closing the list.",
+     "hi": "*पुरुष* यानी व्यक्ति, *उत्तम* यानी सबसे ऊँचा: यही नाम [श्लोक १०](#v10-a1) में आया था, यहाँ सूची इसी पर पूरी होती है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-purushottama", "mw-purusha", "mw-uttama", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

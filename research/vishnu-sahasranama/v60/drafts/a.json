@@ -1,0 +1,575 @@
+{
+ "id": "v60",
+ "number": 60,
+ "kind": "verse",
+ "concepts": ["divine-names", "ocean-of-milk"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "अमृतांशूद्भवो", "iast": "amṛtāṃśūdbhavo"},
+    {"id": "w2", "text": "भानुः", "iast": "bhānuḥ"},
+    {"id": "w3", "text": "शशबिन्दुः", "iast": "śaśabinduḥ"},
+    {"id": "w4", "text": "सुरेश्वरः", "iast": "sureśvaraḥ"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "औषधं", "iast": "auṣadhaṃ"},
+    {"id": "w6", "text": "जगतः", "iast": "jagataḥ"},
+    {"id": "w7", "text": "सेतुः", "iast": "setuḥ"},
+    {"id": "w8", "text": "सत्यधर्मपराक्रमः", "iast": "satyadharmaparākramaḥ"}
+   ],
+   "end": "॥ ६० ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w1"],
+   "iast": "amṛta-aṃśu-udbhava",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "structure": "((amṛta-aṃśu)-udbhava)",
+   "vigraha": "अमृताः अंशवः यस्य सः अमृतांशुः, तस्य उद्भवः",
+   "meaning": {"en": "the source of the nectar-rayed one, the moon", "hi": "अमृत-किरणों वाले चन्द्रमा का उद्गम"}
+  },
+  "c2": {
+   "members": ["w3"],
+   "iast": "śaśa-bindu",
+   "type": "bahuvrīhi",
+   "vigraha": "शशः बिन्दुः यस्य सः",
+   "meaning": {"en": "the one whose spot is a hare: the moon", "hi": "जिसका चिह्न खरगोश है: चन्द्रमा"}
+  },
+  "c3": {
+   "members": ["w4"],
+   "iast": "sura-īśvara",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "सुराणाम् ईश्वरः",
+   "meaning": {"en": "the lord of the gods", "hi": "देवताओं के ईश्वर"}
+  },
+  "c4": {
+   "members": ["w8"],
+   "iast": "satya-dharma-parākrama",
+   "type": "bahuvrīhi",
+   "structure": "(satya-(dharma-parākrama))",
+   "vigraha": "सत्यौ धर्मपराक्रमौ यस्य सः",
+   "meaning": {"en": "He whose dharma and might are true", "hi": "जिनके धर्म और पराक्रम सत्य हैं"}
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "अमृतांशूद्भवः",
+   "iast": "amṛtāṃśūdbhavaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "अमृतांशूद्भव", "iast": "amṛtāṃśūdbhava"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "भानुः",
+   "iast": "bhānuḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "भानु", "iast": "bhānu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "शशबिन्दुः",
+   "iast": "śaśabinduḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "शशबिन्दु", "iast": "śaśabindu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p4",
+   "words": ["w4"],
+   "sa": "सुरेश्वरः",
+   "iast": "sureśvaraḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "सुरेश्वर", "iast": "sureśvara"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p5",
+   "words": ["w5"],
+   "sa": "औषधम्",
+   "iast": "auṣadham",
+   "morph": {"type": "subanta", "stem": {"sa": "औषध", "iast": "auṣadha"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p6",
+   "words": ["w6"],
+   "sa": "जगतः",
+   "iast": "jagataḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "जगत्", "iast": "jagat"}, "gender": "neuter", "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p7"
+  },
+  {
+   "id": "p7",
+   "words": ["w7"],
+   "sa": "सेतुः",
+   "iast": "setuḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "सेतु", "iast": "setu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p8",
+   "words": ["w8"],
+   "sa": "सत्यधर्मपराक्रमः",
+   "iast": "satyadharmaparākramaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "सत्यधर्मपराक्रम", "iast": "satyadharmaparākrama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "सः",
+   "iast": "saḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x2",
+   "meaning": {"en": "He (the Lord)", "hi": "वे (भगवान)"}
+  },
+  {
+   "id": "x2",
+   "sa": "अस्ति",
+   "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "is", "hi": "हैं"}
+  }
+ ],
+ "anvaya": ["x1", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "x2"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["x1"], "text": "He"},
+     {"refs": ["x2"], "text": "is"},
+     {"refs": ["w1"], "text": "the source of the nectar-rayed moon,"},
+     {"refs": ["w2"], "text": "the Shining One,"},
+     {"refs": ["w3"], "text": "the hare-marked moon,"},
+     {"refs": ["w4"], "text": "the Lord of the gods;"}
+    ],
+    [
+     {"refs": ["w5"], "text": "the Medicine,"},
+     {"refs": ["w7"], "text": "the Bridge"},
+     {"refs": ["w6"], "text": "of the world,"},
+     {"refs": ["w8"], "text": "the One whose dharma and might are true."}
+    ]
+   ],
+   "bhavartha": "The moon, whose rays are nectar, comes from Him. He is the Shining One, and He is the hare-marked moon too. He is Lord of the gods. He is the medicine; He is the bridge of the whole world; and His dharma and His might are true."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["x1"], "text": "वे"},
+     {"refs": ["w1"], "text": "अमृत-किरणों वाले चन्द्रमा के उद्गम,"},
+     {"refs": ["w2"], "text": "प्रकाशमान,"},
+     {"refs": ["w3"], "text": "खरगोश के चिह्न वाले चन्द्रमा,"},
+     {"refs": ["w4"], "text": "देवताओं के ईश्वर,"}
+    ],
+    [
+     {"refs": ["w5"], "text": "औषध,"},
+     {"refs": ["w6"], "text": "जगत् के"},
+     {"refs": ["w7"], "text": "सेतु"},
+     {"refs": ["w8"], "text": "और सत्य धर्म तथा सत्य पराक्रम वाले"},
+     {"refs": ["x2"], "text": "हैं।"}
+    ]
+   ],
+   "bhavartha": "अमृत-किरणों वाला चन्द्रमा उन्हीं से प्रकट होता है। वे ही प्रकाशमान हैं, और खरगोश के चिह्न वाले चन्द्रमा भी वे ही हैं। वे देवताओं के ईश्वर हैं। वे औषध हैं, वे सारे जगत् के सेतु हैं, और उनका धर्म तथा उनका पराक्रम सत्य है।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3"],
+   "kind": "context",
+   "body": {
+    "en": "Sun and moon, side by side. *Amṛta-aṃśu*, 'the one whose rays are nectar', is the moon, and *udbhava* is the place something springs from. When the Ocean of Milk was churned, the moon rose out of it; tradition reads this name as the Lord being that moon's true source. Then *bhānu*, the shining one, a word that also names the sun; and *śaśa-bindu*, 'hare-spotted', the moon again, marked by the shape people see on its face.",
+    "hi": "सूर्य और चन्द्रमा, साथ-साथ। *अमृत-अंशु*, 'जिसकी किरणें अमृत हैं', चन्द्रमा है, और *उद्भव* वह स्थान है जहाँ से कुछ प्रकट होता है। जब क्षीरसागर मथा गया, तब उसमें से चन्द्रमा निकला; परम्परा इस नाम को ऐसे पढ़ती है कि उस चन्द्रमा के सच्चे उद्गम भगवान ही हैं। फिर *भानु*, चमकने वाले, यह शब्द सूर्य का भी नाम है; और *शश-बिन्दु*, 'खरगोश के चिह्न वाला', फिर से चन्द्रमा, जिसके मुख पर लोग खरगोश जैसी आकृति देखते हैं।"
+   },
+   "citations": [
+    {"source": "mw-amrtamshu", "locator": "MW amṛtāṃśu, p. 82,3", "quote": "m. the moon"},
+    {"source": "mw-udbhava", "locator": "MW udbhava, p. 190,2", "quote": "birth-place"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "bhāṣya, name 283", "quote": "When the milky ocean was churned, the Moon rose therefrom."},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 31, name 283", "quote": "The Paramātman from whom Amrutamshu or the Moon originated at the time of the churning of the Milk-ocean."},
+    {"source": "mw-bhanu", "locator": "MW bhānu, p. 751,1", "quote": "the sun"},
+    {"source": "mw-shasha", "locator": "MW śaśa, p. 1060,1", "quote": "the markings on the moon are supposed to resemble a hare or rabbit"},
+    {"source": "mw-shashabindu", "locator": "MW śaśabindu, p. 1060,1", "quote": "the moon"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w5"],
+   "kind": "theology",
+   "body": {
+    "en": "*Auṣadha* grows from *oṣadhi*, a herb: it is what is made of herbs, and so a medicine. The name just before was the moon, and in the Gītā the Lord says that, becoming the moon full of sap, He feeds every plant. Read in order, the moon that nourishes the herbs is followed by the medicine they become. In the traditional explanation He is the cure for a deeper sickness: *saṃsāra*, the round of birth and death.",
+    "hi": "*औषध* शब्द *ओषधि* (जड़ी-बूटी) से बना है: जो जड़ी-बूटियों से बना हो, अर्थात् दवा। इससे ठीक पहले का नाम चन्द्रमा था, और गीता में भगवान कहते हैं कि वे रस से भरा चन्द्रमा बनकर सब वनस्पतियों का पोषण करते हैं। क्रम से पढ़ें तो पहले जड़ी-बूटियों को पालने वाला चन्द्रमा, फिर उनसे बनी दवा। परम्परागत व्याख्या में वे एक गहरे रोग की दवा हैं: *संसार*, जन्म और मृत्यु का चक्र।"
+   },
+   "citations": [
+    {"source": "mw-aushadha", "locator": "MW auṣadha, p. 240,2", "quote": "(fr. oṣadhi), consisting of herbs"},
+    {"source": "mw-aushadha", "locator": "MW auṣadha, p. 240,2", "quote": "herbs used in medicine, simples, a medicament, drug, medicine in general"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "bhāṣya, name 285", "quote": "Having become the watery moon I nourish all the herbs."},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "bhāṣya, name 287", "quote": "For the disease of Samsara."},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 31, name 287", "quote": "One who is the Aushadha or medicine for the great disease of Samsara."}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a3",
+   "refs": ["w6", "w7"],
+   "kind": "theology",
+   "body": {
+    "en": "A *setu* is a raised bank of earth: a causeway across water, a bridge, and also a dam or boundary that keeps a flood in its place. Both pictures fit. Tradition sees the Lord as the bridge on which the world crosses the ocean of *saṃsāra*; it also quotes an Upaniṣad calling Him the boundary that holds up the worlds so they do not fall into ruin. The traditional count takes *jagataḥ setuḥ*, 'bridge of the world', as one name.",
+    "hi": "*सेतु* मिट्टी का उठा हुआ बाँध है: पानी के पार जाने का रास्ता, पुल, और वह बाँध या मेड़ भी जो बाढ़ को अपनी जगह रोके रखता है। दोनों चित्र यहाँ ठीक बैठते हैं। परम्परा भगवान को वह पुल मानती है जिस पर चलकर जगत् *संसार*-सागर पार करता है; वह एक उपनिषद् का वचन भी देती है कि वे लोकों को थामे रखने वाली मर्यादा हैं, ताकि वे नष्ट न हों। परम्परागत गिनती में *जगतः सेतुः*, 'जगत् का सेतु', एक ही नाम है।"
+   },
+   "citations": [
+    {"source": "mw-setu", "locator": "MW setu, p. 1246,1", "quote": "a ridge of earth, mound, bank, causeway, dike, dam, bridge"},
+    {"source": "mw-setu", "locator": "MW setu, p. 1246,1", "quote": "a landmark, boundary, limit"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 31, name 288", "quote": "One who is the aid to go across the ocean of Samsara."},
+    {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "verse 44, name 288", "quote": "सेतुः-संसारसागरको पार करानेके लिये सेतुरूप"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "bhāṣya, name 288", "quote": "He is the limit, the upholder of the worlds, so that they may not fall into ruin."},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "bhāṣya, name 288", "quote": "288. The limit of the world (Jagatassetuh.)"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "अमृत", "iast": "amṛta"}, {"sa": "अंशु", "iast": "aṃśu"}, {"sa": "उद्भवः", "iast": "udbhavaḥ"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "u + u → ū",
+     "explanation": {
+      "en": "Inside the word, the final u of aṃśu and the first u of udbhava merge into one long ū: amṛtāṃśu + udbhava → amṛtāṃśūdbhava.",
+      "hi": "शब्द के भीतर, अंशु का अन्तिम 'उ' और उद्भव का पहला 'उ' मिलकर एक दीर्घ 'ऊ' बन जाते हैं: अमृतांशु + उद्भव → अमृतांशूद्भव।"
+     }
+    },
+    {
+     "name": "visarga",
+     "rule": "aḥ + bh → o + bh",
+     "explanation": {
+      "en": "The final -aḥ becomes -o before the bh of bhānuḥ (next word): amṛtāṃśūdbhavaḥ + bhānuḥ → amṛtāṃśūdbhavo bhānuḥ.",
+      "hi": "अन्तिम '-अः' आगे के 'भ' (भानुः) के कारण '-ओ' बन जाता है: अमृतांशूद्भवः + भानुः → अमृतांशूद्भवो भानुः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "अमृत",
+     "iast": "amṛta",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अमृत", "iast": "amṛta"},
+     "sense": {"dict": "mw", "headword": "amṛta", "gloss": "the nectar (conferring immortality, produced at the churning of the ocean), ambrosia"},
+     "meaning": {"en": "nectar", "hi": "अमृत"}
+    },
+    {
+     "sa": "अंशु",
+     "iast": "aṃśu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "अंशु", "iast": "aṃśu"},
+     "sense": {"dict": "mw", "headword": "aṃśu", "gloss": "a ray, sunbeam"},
+     "meaning": {"en": "ray", "hi": "किरण"}
+    },
+    {
+     "sa": "उद्भव",
+     "iast": "udbhava",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["ud"], "gloss": {"en": "to come forth, to arise", "hi": "उत्पन्न होना, प्रकट होना"}},
+     "formation": "ud + √bhū + ap (action noun)",
+     "sense": {"dict": "mw", "headword": "udbhava", "gloss": "birth-place"},
+     "meaning": {"en": "source", "hi": "उद्गम"}
+    }
+   ],
+   "meaning": {"en": "Amṛtāṃśūdbhava, the source of the nectar-rayed moon, i.e. the Lord", "hi": "अमृतांशूद्भव, अमृत-किरणों वाले चन्द्रमा के उद्गम, अर्थात् भगवान"},
+   "literal": {"en": "the birthplace of the nectar-rayed one", "hi": "अमृत-किरणों वाले का उद्भव-स्थान"},
+   "epithet": true,
+   "notes": {
+    "en": "amṛtāṃśu, 'nectar-rayed', is a name of the moon. Taken here as 'the moon's source' (udbhava in its sense of birthplace), the sense all three name-by-name glosses in the pack give.",
+    "hi": "अमृतांशु, 'अमृत-किरणों वाला', चन्द्रमा का नाम है। यहाँ इसे 'चन्द्रमा का उद्गम' माना गया है (उद्भव = जन्म-स्थान), जैसा तीनों नाम-व्याख्याएँ देती हैं।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "He whose origin is the moon", "hi": "जिनका उद्भव चन्द्रमा से है"},
+     "note": "Grammatically possible as a bahuvrīhi (amṛtāṃśur udbhavo yasya); this verse's sources (sastry-1927, swami-krishnananda) all read 'source of the moon', so not adopted."
+    },
+    {
+     "reading": {"en": "the Ocean of Milk that gave birth to the moon, the Lord in that form", "hi": "समुद्रमन्थन के समय चन्द्रमा को उत्पन्न करने वाले समुद्र-रूप"},
+     "note": "gita-press-vishnu-sahasranama-hindi, name 283: समुद्रमन्थन करते सम(य) चन्द्रमाको उत्पन्न करनेवाले समुद्ररूप."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-amrtamshu", "mw-amrta", "mw-amshu", "mw-udbhava", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "भानुः", "iast": "bhānuḥ"}],
+   "components": [
+    {
+     "sa": "भानु",
+     "iast": "bhānu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "भानु", "iast": "bhānu"},
+     "sense": {"dict": "mw", "headword": "bhānu", "gloss": "appearance, brightness, light or a ray of light, lustre, splendour"},
+     "meaning": {"en": "shining one", "hi": "प्रकाशमान"}
+    }
+   ],
+   "meaning": {"en": "Bhānu, the Shining One, i.e. the Lord", "hi": "भानु, प्रकाशमान, अर्थात् भगवान"},
+   "epithet": true,
+   "aside": {
+    "en": "*Bhānu* is light, a ray, and the sun. The names just before closed on the moon's rays and the sun's glow ([verse 59](#verse-59)); here sun and moon names stand side by side.",
+    "hi": "*भानु* प्रकाश है, किरण है, और सूर्य भी। पिछले नाम चन्द्रमा की किरणों और सूर्य की आभा पर पूरे हुए थे ([श्लोक 59](#verse-59)); यहाँ सूर्य और चन्द्रमा के नाम साथ-साथ हैं।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "the sun", "hi": "सूर्य"},
+     "note": "mw-bhanu gives 'the sun' as a common sense; sastry-1927 (Vya., a later commentator) adds that the sun depends on Him."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-bhanu", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w3": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "शश", "iast": "śaśa"}, {"sa": "बिन्दुः", "iast": "binduḥ"}],
+   "components": [
+    {
+     "sa": "शश",
+     "iast": "śaśa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "शश", "iast": "śaśa"},
+     "sense": {"dict": "mw", "headword": "śaśa", "gloss": "a hare, rabbit, or antelope"},
+     "meaning": {"en": "hare", "hi": "खरगोश"}
+    },
+    {
+     "sa": "बिन्दु",
+     "iast": "bindu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "बिन्दु", "iast": "bindu"},
+     "sense": {"dict": "mw", "headword": "bindu", "gloss": "a detached particle, drop, globule, dot, spot"},
+     "meaning": {"en": "spot", "hi": "चिह्न"}
+    }
+   ],
+   "meaning": {"en": "Śaśabindu, the hare-marked moon, i.e. the Lord", "hi": "शशबिन्दु, खरगोश के चिह्न वाला चन्द्रमा, अर्थात् भगवान"},
+   "literal": {"en": "the one whose spot is a hare", "hi": "जिसका चिह्न खरगोश है"},
+   "epithet": true,
+   "notes": {
+    "en": "A name of the moon, from the hare-like markings seen on it. One printing's appendix has śaśi-bindu, but its own translation reads the name as Sasabinduh, the moon, as the other witnesses do.",
+    "hi": "चन्द्रमा का नाम, उस पर दिखने वाले खरगोश-जैसे चिह्न के कारण। एक छपे संस्करण के परिशिष्ट में 'शशिबिन्दु' है, पर उसी का अनुवाद, बाकी पाठों की तरह, 'शशबिन्दु', चन्द्रमा, ही पढ़ता है।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "He who, like the moon, nourishes all beings", "hi": "चन्द्रमा की तरह सारी प्रजा का पोषण करने वाले"},
+     "note": "sastry-1927 (Śaṅkara, name 285): 'Nourishing all beings like the Moon', citing Gītā 15.13; gita-press-vishnu-sahasranama-hindi likewise."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-shashabindu", "mw-shasha", "mw-bindu", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w4": {
+   "compound": "c3",
+   "padaccheda": [{"sa": "सुर", "iast": "sura"}, {"sa": "ईश्वरः", "iast": "īśvaraḥ"}],
+   "sandhi": [
+    {
+     "name": "guṇa",
+     "rule": "a + ī → e",
+     "explanation": {
+      "en": "Inside the word, the final a of sura and the ī of īśvara merge into e: sura + īśvara → sureśvara.",
+      "hi": "शब्द के भीतर, सुर का अन्तिम 'अ' और ईश्वर का 'ई' मिलकर 'ए' बन जाते हैं: सुर + ईश्वर → सुरेश्वर।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "सुर",
+     "iast": "sura",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "सुर", "iast": "sura"},
+     "sense": {"dict": "mw", "headword": "sura", "gloss": "a god, divinity, deity"},
+     "meaning": {"en": "god", "hi": "देवता"}
+    },
+    {
+     "sa": "ईश्वर",
+     "iast": "īśvara",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "ईश्वर", "iast": "īśvara"},
+     "sense": {"dict": "mw", "headword": "īśvara", "gloss": "master, lord, prince, king"},
+     "meaning": {"en": "lord", "hi": "ईश्वर"}
+    }
+   ],
+   "meaning": {"en": "Sureśvara, the Lord of the gods, i.e. the Lord", "hi": "सुरेश्वर, देवताओं के ईश्वर, अर्थात् भगवान"},
+   "epithet": true,
+   "alternatives": [
+    {
+     "reading": {"en": "Lord of the gods and of all who do good", "hi": "देवताओं और भला करने वालों के ईश्वर"},
+     "note": "sastry-1927 (Śaṅkara, name 286): 'Suras: Gods and those that confer good'; swami-krishnananda similarly."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-sureshvara", "mw-sura", "mw-ishvara", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "औषधम्", "iast": "auṣadham"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + j → ṃ + j",
+     "explanation": {
+      "en": "The final m becomes ṃ before the consonant j of jagataḥ (next word): auṣadham + jagataḥ → auṣadhaṃ jagataḥ.",
+      "hi": "अन्तिम 'म्' आगे के व्यंजन 'ज' (जगतः) के कारण अनुस्वार बन जाता है: औषधम् + जगतः → औषधं जगतः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "औषध",
+     "iast": "auṣadha",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "औषध", "iast": "auṣadha"},
+     "formation": "from oṣadhi, 'herb'",
+     "sense": {"dict": "mw", "headword": "auṣadha", "gloss": "herbs used in medicine, simples, a medicament, drug, medicine in general"},
+     "meaning": {"en": "medicine", "hi": "औषध"}
+    }
+   ],
+   "meaning": {"en": "Auṣadha, the Medicine, i.e. the Lord", "hi": "औषध, दवा, अर्थात् भगवान"},
+   "epithet": true,
+   "alternatives": [
+    {
+     "reading": {"en": "the medicine for the sickness of saṃsāra", "hi": "संसार-रूपी रोग की औषध"},
+     "note": "sastry-1927 (Śaṅkara, name 287): 'For the disease of Samsara'; swami-krishnananda likewise."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-aushadha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "जगतः", "iast": "jagataḥ"}],
+   "components": [
+    {
+     "sa": "जगत्",
+     "iast": "jagat",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "जगत्", "iast": "jagat"},
+     "sense": {"dict": "mw", "headword": "jagat", "gloss": "the world, esp. this world, earth"},
+     "meaning": {"en": "world", "hi": "जगत्"}
+    }
+   ],
+   "meaning": {"en": "of the world", "hi": "जगत् के"},
+   "notes": {
+    "en": "The -aḥ ending here means 'of'. The traditional count joins this word to setuḥ as one name, jagataḥ setuḥ, 'the bridge of the world'.",
+    "hi": "यहाँ '-अः' अन्त का अर्थ है 'का/के'। परम्परागत गिनती इस शब्द को सेतुः के साथ जोड़कर एक नाम मानती है: जगतः सेतुः, 'जगत् के सेतु'।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "(the medicine) of the world", "hi": "जगत् की (औषध)"},
+     "note": "The word could also be heard with auṣadham before it; sastry-1927 counts auṣadham (287) and jagataḥ setuḥ (288) as separate names, and swami-krishnananda follows the same count."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-jagat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "सेतुः", "iast": "setuḥ"}],
+   "components": [
+    {
+     "sa": "सेतु",
+     "iast": "setu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "सेतु", "iast": "setu"},
+     "sense": {"dict": "mw", "headword": "setu", "gloss": "a ridge of earth, mound, bank, causeway, dike, dam, bridge"},
+     "meaning": {"en": "bridge", "hi": "सेतु"}
+    }
+   ],
+   "meaning": {"en": "the Bridge (also a dam, a boundary), i.e. the Lord", "hi": "सेतु (पुल, बाँध, मर्यादा भी), अर्थात् भगवान"},
+   "epithet": true,
+   "alternatives": [
+    {
+     "reading": {"en": "the bridge for crossing the ocean of saṃsāra", "hi": "संसार-सागर को पार कराने वाले सेतु"},
+     "note": "swami-krishnananda (name 288) and gita-press-vishnu-sahasranama-hindi; sastry-1927 (Śaṅkara) gives 'the means of emancipation' as one reason."
+    },
+    {
+     "reading": {"en": "the boundary that holds up the worlds", "hi": "लोकों को थामने वाली मर्यादा"},
+     "note": "sastry-1927 (Śaṅkara, name 288): 'The limit of the world', with a Bṛhadāraṇyaka quotation."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-setu", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w8": {
+   "compound": "c4",
+   "padaccheda": [{"sa": "सत्य", "iast": "satya"}, {"sa": "धर्म", "iast": "dharma"}, {"sa": "पराक्रमः", "iast": "parākramaḥ"}],
+   "components": [
+    {
+     "sa": "सत्य",
+     "iast": "satya",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "सत्य", "iast": "satya"},
+     "sense": {"dict": "mw", "headword": "satya", "gloss": "true, real, actual, genuine"},
+     "meaning": {"en": "true", "hi": "सत्य"}
+    },
+    {
+     "sa": "धर्म",
+     "iast": "dharma",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "धर्म", "iast": "dharma"},
+     "sense": {"dict": "mw", "headword": "dharma", "gloss": "virtue, morality, religion, religious merit, good works"},
+     "meaning": {"en": "dharma", "hi": "धर्म"}
+    },
+    {
+     "sa": "पराक्रम",
+     "iast": "parākrama",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "क्रम्", "iast": "kram", "gana": 1, "prefixes": ["parā"], "gloss": {"en": "to step forward", "hi": "आगे बढ़ना"}},
+     "formation": "parā + √kram + ghañ (action noun)",
+     "sense": {"dict": "mw", "headword": "parākrama", "gloss": "bold advance, attack, heroism, courage, power, strength"},
+     "meaning": {"en": "might", "hi": "पराक्रम"}
+    }
+   ],
+   "meaning": {"en": "Satyadharmaparākrama, He whose dharma and might are true, i.e. the Lord", "hi": "सत्यधर्मपराक्रम, जिनके धर्म और पराक्रम सत्य हैं, अर्थात् भगवान"},
+   "epithet": true,
+   "aside": {
+    "en": "*Satya* is true, real, never failing; *dharma* is what is right; *parākrama* is bold strength, a stepping forward. Both His goodness and His might are real: neither falls short.",
+    "hi": "*सत्य* है सच्चा, वास्तविक, कभी न चूकने वाला; *धर्म* है जो उचित है; *पराक्रम* है साहस भरी शक्ति, आगे बढ़ना। उनका धर्म और उनका पराक्रम, दोनों सच्चे हैं: कोई भी कम नहीं पड़ता।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "He whose knowledge and other excellences, and whose might, are unfailing", "hi": "जिनके ज्ञान आदि गुण और पराक्रम अचूक हैं"},
+     "note": "sastry-1927 (Śaṅkara, name 289): 'True: unfailing; Dharma: knowledge and other qualities'; swami-krishnananda: excellences 'all true'."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-satya", "mw-dharma", "mw-parakrama", "mw-satyadharma", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]}
+}

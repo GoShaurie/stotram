@@ -1,0 +1,581 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-para",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'para' (SLP1 key: para)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=para"
+   },
+   {
+    "id": "mw-prabhu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prabhū' (SLP1 key: praBU)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=praBU"
+   },
+   {
+    "id": "mw-aksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'akṣa' (SLP1 key: akza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=akza"
+   },
+   {
+    "id": "mw-pavitra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pavitra' (SLP1 key: pavitra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pavitra"
+   },
+   {
+    "id": "mw-mangala",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'maṅgala' (SLP1 key: maNgala)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=maNgala"
+   },
+   {
+    "id": "mw-tri",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tri' (SLP1 key: tri)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tri"
+   },
+   {
+    "id": "mw-krshna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛṣṇa' (SLP1 key: kfzRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kfzRa"
+   },
+   {
+    "id": "mw-agrahya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'agrāhya' (SLP1 key: agrAhya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=agrAhya"
+   },
+   {
+    "id": "mw-lohitaksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'lohitākṣa' (SLP1 key: lohitAkza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=lohitAkza"
+   },
+   {
+    "id": "mw-prabhuta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prabhūta' (SLP1 key: praBUta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=praBUta"
+   },
+   {
+    "id": "mw-pratardana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pratardana' (SLP1 key: pratardana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pratardana"
+   },
+   {
+    "id": "mw-shashvata",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śāśvata' (SLP1 key: SASvata)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SASvata"
+   },
+   {
+    "id": "mw-dhaman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhāman' (SLP1 key: DAman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=DAman"
+   },
+   {
+    "id": "mw-grah",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'grah' (SLP1 key: grah)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=grah"
+   },
+   {
+    "id": "mw-kakubh",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kakubh' (SLP1 key: kakuB)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kakuB"
+   },
+   {
+    "id": "mw-lohita",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'lohita' (SLP1 key: lohita)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=lohita"
+   },
+   {
+    "id": "mw-trd",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tṛd' (SLP1 key: tfd)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tfd"
+   },
+   {
+    "id": "mw-trikakubh",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'trikakubh' (SLP1 key: trikakuB)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=trikakuB"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v36",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "अग्राह्यः", "iast": "agrāhyaḥ"},
+     {"id": "w2", "text": "शाश्वतः", "iast": "śāśvataḥ"},
+     {"id": "w3", "text": "कृष्णो", "iast": "kṛṣṇo"},
+     {"id": "w4", "text": "लोहिताक्षः", "iast": "lohitākṣaḥ"},
+     {"id": "w5", "text": "प्रतर्दनः", "iast": "pratardanaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "प्रभूतस्", "iast": "prabhūtas"},
+     {"id": "w7", "text": "त्रिककुब्", "iast": "trikakub"},
+     {"id": "w8", "text": "धाम", "iast": "dhāma"},
+     {"id": "w9", "text": "पवित्रं", "iast": "pavitraṃ"},
+     {"id": "w10", "text": "मङ्गलं", "iast": "maṅgalaṃ"},
+     {"id": "w11", "text": "परम्", "iast": "param"}
+    ],
+    "end": "॥ ३६ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w3"],
+    "kind": "theology",
+    "body": {
+     "en": "*Kṛṣṇa* first means dark: black or deep blue. The dark half of the month, when the moon wanes, is called *kṛṣṇa* too. In the Mahābhārata the name belongs to more than one hero: to Devakī's son, born dark-skinned, and also to Arjuna and to Vyāsa ([verse 3](#v3-a1)). Here it is a name of the One praised, and tradition hears more in it: Kṛṣṇa is Existence, Knowledge and Bliss itself.",
+     "hi": "*कृष्ण* का पहला अर्थ है साँवला: काला या गहरा नीला। महीने का वह आधा भाग, जब चन्द्रमा घटता है, भी *कृष्ण* कहलाता है। महाभारत में यह नाम एक से अधिक वीरों का है: देवकी के पुत्र का, जो साँवले जन्मे, और अर्जुन तथा व्यास का भी ([श्लोक ३](#v3-a1))। यहाँ यह स्तुत्य प्रभु का नाम है, और परम्परा इसमें और गहरा अर्थ सुनती है: कृष्ण स्वयं सत्, चित् और आनन्द हैं।"
+    },
+    "citations": [
+     {"source": "mw-krshna", "locator": "MW kṛṣṇa, p. 306", "quote": "black, dark, dark-blue"},
+     {"source": "mw-krshna", "locator": "MW kṛṣṇa, p. 306", "quote": "the eighth was Kṛṣṇa who was born with black skin"},
+     {"source": "mw-krshna", "locator": "MW kṛṣṇa, p. 306", "quote": "of Vyāsa, MBh."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "name 57", "quote": "Kṛṣṇaḥ – Existence-Knowledge-Bliss."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w7", "w8"],
+    "kind": "context",
+    "body": {
+     "en": "*Kakubh* is a peak, and also a region of the sky, a direction. *Tri-kakub-dhāma* is the home of the three regions: tradition names them as above, below and in between, and sees the Lord as the support that holds all three. *Dhāman* is a dwelling, and also light and glory. In the Ṛgveda the word *tri-kakubh*, 'three-pointed', describes Indra's thunderbolt.",
+     "hi": "*ककुभ्* चोटी है, और आकाश का एक भाग, एक दिशा भी। *त्रि-ककुब्-धाम* तीनों दिशाओं का धाम है: परम्परा इन्हें ऊपर, नीचे और बीच का क्षेत्र मानती है, और प्रभु को उस आधार के रूप में देखती है जो तीनों को थामे है। *धामन्* निवास है, और प्रकाश तथा तेज भी। ऋग्वेद में *त्रि-ककुभ्* शब्द, 'तीन नोकों वाला', इन्द्र के वज्र के लिए आता है।"
+    },
+    "citations": [
+     {"source": "mw-kakubh", "locator": "MW kakubh, p. 241", "quote": "space, region or quarter of the heavens"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "name 61", "quote": "The support of the three regions – above, below and in the middle."},
+     {"source": "mw-dhaman", "locator": "MW dhāman, p. 514", "quote": "dwelling-place, house, abode, domain"},
+     {"source": "mw-dhaman", "locator": "MW dhāman, p. 514", "quote": "glory, splendour, light"},
+     {"source": "mw-trikakubh", "locator": "MW trikakubh, p. 458", "quote": "three-pointed, (Indra's thunderbolt), RV. i, 121"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w9", "w10", "w11"],
+    "kind": "context",
+    "body": {
+     "en": "The verse ends on three words that name things, not persons. *Pavitram* is a strainer, a means of making clean; *maṅgalam* is a blessing, a good omen; *param* is the highest. Not 'the holy one' but holiness, not 'the lucky one' but good fortune: the Lord is named as these things themselves. Bhīṣma has called Him the holiest of holy things before ([verse 16](#v16-a1)); here the line rises to the highest blessing.",
+     "hi": "श्लोक तीन ऐसे शब्दों पर समाप्त होता है जो व्यक्ति के नहीं, वस्तु के नाम हैं। *पवित्रम्* छन्नी है, शुद्ध करने का साधन; *मङ्गलम्* आशीर्वाद है, शुभ शकुन; *परम्* सबसे ऊँचा। 'पवित्र व्यक्ति' नहीं, स्वयं पवित्रता; 'भाग्यशाली' नहीं, स्वयं सौभाग्य: प्रभु को यही वस्तुएँ कहकर पुकारा गया है। भीष्म पहले उन्हें पवित्रों में पवित्र कह चुके हैं ([श्लोक १६](#v16-a1)); यहाँ पंक्ति परम मंगल तक पहुँचती है।"
+    },
+    "citations": [
+     {"source": "mw-pavitra", "locator": "MW pavitra, p. 611", "quote": "a means of purification, filter, strainer"},
+     {"source": "mw-pavitra", "locator": "MW pavitra, p. 611", "quote": "N. of Viṣṇu (also p˚ pavitrāṇām), MBh."},
+     {"source": "mw-mangala", "locator": "MW maṅgala, p. 772", "quote": "happiness, felicity, welfare, bliss"},
+     {"source": "mw-mangala", "locator": "MW maṅgala, p. 772", "quote": "a good omen, a prayer, benediction"},
+     {"source": "mw-para", "locator": "MW para, p. 586", "quote": "highest, supreme, chief"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "name 63", "quote": "Maṅgalaṃ param – Supremely auspicious."}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "the One who cannot be grasped,"},
+      {"refs": ["w2"], "text": "the Eternal,"},
+      {"refs": ["w3"], "text": "the Dark One,"},
+      {"refs": ["w4"], "text": "the Red-eyed,"},
+      {"refs": ["w5"], "text": "the Destroyer;"}
+     ],
+     [
+      {"refs": ["w6"], "text": "the Great,"},
+      {"refs": ["w8"], "text": "the Home"},
+      {"refs": ["w7"], "text": "of the three regions,"},
+      {"refs": ["w9"], "text": "the Purifier,"},
+      {"refs": ["w11"], "text": "the highest"},
+      {"refs": ["w10"], "text": "Blessing."}
+     ]
+    ],
+    "bhavartha": "He cannot be grasped, and He lasts for ever. He is the Dark One, the One with red eyes, the One who destroys. He is great, the home of the three regions, the One who makes pure, the highest blessing."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "पकड़ में न आने वाले,"},
+      {"refs": ["w2"], "text": "शाश्वत,"},
+      {"refs": ["w3"], "text": "साँवले,"},
+      {"refs": ["w4"], "text": "लाल नेत्रों वाले,"},
+      {"refs": ["w5"], "text": "संहार करने वाले,"}
+     ],
+     [
+      {"refs": ["w6"], "text": "महान,"},
+      {"refs": ["w7"], "text": "तीनों दिशाओं के"},
+      {"refs": ["w8"], "text": "धाम,"},
+      {"refs": ["w9"], "text": "पवित्र करने वाले,"},
+      {"refs": ["w11"], "text": "परम"},
+      {"refs": ["w10"], "text": "मंगल"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "वे पकड़ में नहीं आते, और सदा रहते हैं। वे साँवले हैं, लाल नेत्रों वाले हैं, संहार करने वाले हैं। वे महान हैं, तीनों दिशाओं के धाम हैं, पवित्र करने वाले हैं, परम मंगल हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "अग्राह्यः", "iast": "agrāhyaḥ"}],
+    "components": [
+     {"sa": "अ", "iast": "a", "pos": "particle", "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"}, "meaning": {"en": "not", "hi": "न"}},
+     {
+      "sa": "ग्राह्य",
+      "iast": "grāhya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "ग्रह्", "iast": "grah", "gana": 9, "gloss": {"en": "to seize, to grasp", "hi": "पकड़ना, ग्रहण करना"}},
+      "formation": "√grah + ṇyat (fit to be …)",
+      "sense": {"dict": "mw", "headword": "grah", "gloss": "to seize, take, grasp, lay hold of"},
+      "meaning": {"en": "graspable", "hi": "ग्राह्य"}
+     }
+    ],
+    "meaning": {"en": "the One who cannot be grasped or perceived, i.e. Viṣṇu", "hi": "जो पकड़ में या जानने में न आएँ, अर्थात् विष्णु"},
+    "literal": {"en": "not to be grasped", "hi": "न पकड़ा जा सकने वाला"},
+    "epithet": true,
+    "aside": {"en": "*Grāhya* is what can be taken hold of, by the hand or by the mind; the *a-* in front says 'not'.", "hi": "*ग्राह्य* वह है जिसे पकड़ा जा सके, हाथ से या मन से; आगे लगा *अ-* कहता है 'नहीं'।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the One the senses cannot grasp", "hi": "जो इन्द्रियों की पकड़ में न आएँ"},
+      "note": "swami-krishnananda-vishnu-sahasranama: 'One who cannot be grasped by the organs of knowledge'."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-agrahya", "mw-grah", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "शाश्वतः", "iast": "śāśvataḥ"}],
+    "components": [
+     {
+      "sa": "शाश्वत",
+      "iast": "śāśvata",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "शश्वत्", "iast": "śaśvat"},
+      "formation": "śaśvat + aṇ (belonging to)",
+      "sense": {"dict": "mw", "headword": "śāśvata", "gloss": "eternal, constant, perpetual"},
+      "meaning": {"en": "eternal", "hi": "शाश्वत"}
+     }
+    ],
+    "meaning": {"en": "the Eternal, i.e. Viṣṇu", "hi": "शाश्वत, सदा रहने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "the One who exists at all times", "hi": "जो सब कालों में रहते हैं"}, "note": "swami-krishnananda-vishnu-sahasranama: 'One who exists at all times'."}],
+    "confidence": "high",
+    "sources": ["mw-shashvata", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "कृष्णः", "iast": "kṛṣṇaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "-aḥ becomes -o before the l of lohitākṣaḥ (next word): kṛṣṇaḥ → kṛṣṇo.", "hi": "आगे के 'ल' (लोहिताक्षः) से पहले '-अः' '-ओ' बन जाता है: कृष्णः → कृष्णो।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "कृष्ण",
+      "iast": "kṛṣṇa",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "कृष्ण", "iast": "kṛṣṇa"},
+      "sense": {"dict": "mw", "headword": "kṛṣṇa", "gloss": "black, dark, dark-blue"},
+      "meaning": {"en": "dark", "hi": "साँवला"}
+     }
+    ],
+    "meaning": {"en": "the Dark One, Kṛṣṇa, i.e. Viṣṇu", "hi": "साँवले, कृष्ण, अर्थात् विष्णु"},
+    "literal": {"en": "dark, black", "hi": "काला, साँवला"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "Existence-Knowledge-Bliss", "hi": "सत्-चित्-आनन्द"},
+      "note": "swami-krishnananda-vishnu-sahasranama glosses the name as 'Existence-Knowledge-Bliss' (a traditional reading, not the plain sense)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-krshna", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "लोहित", "iast": "lohita"}, {"sa": "अक्ष", "iast": "akṣa"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the word, the final a of lohita and the first a of akṣa merge into ā: lohita + akṣa → lohitākṣa.",
+       "hi": "शब्द के भीतर लोहित का अन्तिम 'अ' और अक्ष का पहला 'अ' मिलकर 'आ' बन जाते हैं: लोहित + अक्ष → लोहिताक्ष।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "लोहित",
+      "iast": "lohita",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "लोहित", "iast": "lohita"},
+      "sense": {"dict": "mw", "headword": "lohita", "gloss": "red, red-coloured, reddish"},
+      "meaning": {"en": "red", "hi": "लाल"}
+     },
+     {
+      "sa": "अक्ष",
+      "iast": "akṣa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अक्ष", "iast": "akṣa"},
+      "sense": {"dict": "mw", "headword": "akṣa", "gloss": "the eye"},
+      "meaning": {"en": "eye", "hi": "नेत्र"}
+     }
+    ],
+    "meaning": {"en": "the Red-eyed, i.e. Viṣṇu", "hi": "लाल नेत्रों वाले, अर्थात् विष्णु"},
+    "literal": {"en": "whose eyes are red", "hi": "जिनके नेत्र लाल हैं"},
+    "epithet": true,
+    "aside": {
+     "en": "*Lohita* is red, *akṣa* the eye: 'red-eyed'. The name is recorded for Viṣṇu Himself; earlier His eyes were lotuses ([verse 14](#v14-a3)).",
+     "hi": "*लोहित* लाल है, *अक्ष* आँख: 'लाल नेत्रों वाले'। यह नाम स्वयं विष्णु का माना गया है; पहले उनकी आँखें कमल थीं ([श्लोक १४](#v14-a3))।"
+    },
+    "confidence": "high",
+    "sources": ["mw-lohitaksha", "mw-lohita", "mw-aksha", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "प्रतर्दनः", "iast": "pratardanaḥ"}],
+    "components": [
+     {
+      "sa": "प्रतर्दन",
+      "iast": "pratardana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "तृद्", "iast": "tṛd", "gana": 7, "prefixes": ["pra"], "gloss": {"en": "to pierce, to destroy", "hi": "भेदना, नष्ट करना"}},
+      "formation": "pra + √tṛd + lyu (one who does)",
+      "sense": {"dict": "mw", "headword": "pratardana", "gloss": "piercing, destroying (said of Viṣṇu)"},
+      "meaning": {"en": "destroyer", "hi": "संहारक"}
+     }
+    ],
+    "meaning": {"en": "the Destroyer, i.e. Viṣṇu", "hi": "संहार करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the Destroyer of all at the dissolution of the world", "hi": "प्रलय के समय सबका संहार करने वाले"},
+      "note": "swami-krishnananda-vishnu-sahasranama: 'Destroyer of all at the time of cosmic dissolution'."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-pratardana", "mw-trd", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "प्रभूतः", "iast": "prabhūtaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + t → s",
+      "explanation": {"en": "Final ḥ becomes s before the t of trikakub (next word): prabhūtaḥ → prabhūtas.", "hi": "आगे के 'त' (त्रिककुब्) से पहले अन्तिम विसर्ग 'स्' बन जाता है: प्रभूतः → प्रभूतस्।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "प्रभूत",
+      "iast": "prabhūta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["pra"], "gloss": {"en": "to come forth, to increase, to prevail", "hi": "प्रकट होना, बढ़ना, प्रबल होना"}},
+      "formation": "pra + √bhū + kta",
+      "sense": {"dict": "mw", "headword": "prabhūta", "gloss": "abundant, much, numerous, considerable, high, great"},
+      "meaning": {"en": "great", "hi": "महान"}
+     }
+    ],
+    "meaning": {"en": "the Great, the Abundant, i.e. Viṣṇu", "hi": "महान, भरपूर, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "great in His powers, such as knowing all and being able to do all", "hi": "सर्वज्ञता, सर्वशक्ति जैसे गुणों से महान"},
+      "note": "swami-krishnananda-vishnu-sahasranama: 'Great because of unique qualities like omnipotence and omniscience'."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-prabhuta", "mw-prabhu", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "त्रि", "iast": "tri"}, {"sa": "ककुभ्", "iast": "kakubh"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "bh + dh → b + dh",
+      "explanation": {"en": "Final bh of kakubh becomes b before the dh of dhāma (next word): kakubh + dhāma → kakubdhāma.", "hi": "आगे के 'ध' (धाम) से पहले ककुभ् का अन्तिम 'भ्' 'ब्' बन जाता है: ककुभ् + धाम → ककुब्धाम।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "त्रि",
+      "iast": "tri",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "त्रि", "iast": "tri"},
+      "sense": {"dict": "mw", "headword": "tri", "gloss": "3"},
+      "meaning": {"en": "three", "hi": "तीन"}
+     },
+     {
+      "sa": "ककुभ्",
+      "iast": "kakubh",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "ककुभ्", "iast": "kakubh"},
+      "sense": {"dict": "mw", "headword": "kakubh", "gloss": "space, region or quarter of the heavens"},
+      "meaning": {"en": "region", "hi": "दिशा"}
+     }
+    ],
+    "meaning": {"en": "of the three regions (whose home He is, i.e. Viṣṇu)", "hi": "तीनों दिशाओं के (जिनके धाम वे हैं, अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {"en": "One Kumbhakonam printing has trikakud-dhāma; the other witnesses here read trikakub-dhāma.", "hi": "कुम्भकोणम् संस्करण में त्रिककुद्धाम छपा है; यहाँ के अन्य साक्ष्य त्रिककुब्धाम पढ़ते हैं।"},
+    "confidence": "medium",
+    "sources": ["mw-tri", "mw-kakubh", "mw-trikakubh", "swami-krishnananda-vishnu-sahasranama", "mbh-kumbhakonam-13-254"]
+   },
+   "w8": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "धाम", "iast": "dhāma"}],
+    "components": [
+     {
+      "sa": "धामन्",
+      "iast": "dhāman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "धामन्", "iast": "dhāman"},
+      "sense": {"dict": "mw", "headword": "dhāman", "gloss": "dwelling-place, house, abode, domain"},
+      "meaning": {"en": "home", "hi": "धाम"}
+     }
+    ],
+    "meaning": {"en": "the home (of the three regions), i.e. Viṣṇu", "hi": "(तीनों दिशाओं के) धाम, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the support (of the three regions: above, below and in the middle)", "hi": "(ऊपर, नीचे और बीच, तीनों क्षेत्रों के) आधार"},
+      "note": "swami-krishnananda-vishnu-sahasranama: 'The support of the three regions – above, below and in the middle'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-dhaman", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "पवित्रम्", "iast": "pavitram"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m becomes ṃ before the m of maṅgalam (next word): pavitram → pavitraṃ.", "hi": "आगे के 'म' (मङ्गलम्) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: पवित्रम् → पवित्रं।"}
+     }
+    ],
+    "meaning": {"en": "the Purifier, the holy one, i.e. Viṣṇu", "hi": "पवित्र करने वाले, पवित्र, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-pavitra", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "vishnu-sahasranama/v16/w2"
+   },
+   "w10": {
+    "padaccheda": [{"sa": "मङ्गलम्", "iast": "maṅgalam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m becomes ṃ before the p of param (next word): maṅgalam → maṅgalaṃ.", "hi": "आगे के 'प' (परम्) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: मङ्गलम् → मङ्गलं।"}
+     }
+    ],
+    "meaning": {"en": "the Blessing, the auspicious one, i.e. Viṣṇu", "hi": "मंगल, शुभ, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-mangala", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "vishnu-sahasranama/v16/w6"
+   },
+   "w11": {
+    "padaccheda": [{"sa": "परम्", "iast": "param"}],
+    "components": [
+     {
+      "sa": "पर",
+      "iast": "para",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "पर", "iast": "para"},
+      "sense": {"dict": "mw", "headword": "para", "gloss": "highest, supreme, chief"},
+      "meaning": {"en": "highest", "hi": "परम"}
+     }
+    ],
+    "meaning": {"en": "the highest (Blessing), i.e. Viṣṇu", "hi": "परम (मंगल), अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "param describes maṅgalam: together they make one name, 'the highest blessing'. It is the adjective 'highest', not the adverb param 'afterwards'.",
+     "hi": "परम् मङ्गलम् का विशेषण है: दोनों मिलकर एक नाम बनाते हैं, 'परम मंगल'। यह 'सबसे ऊँचा' वाला विशेषण है, 'बाद में' वाला अव्यय नहीं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-para", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

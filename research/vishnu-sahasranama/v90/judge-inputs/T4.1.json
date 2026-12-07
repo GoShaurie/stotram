@@ -1,0 +1,721 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-sarva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarva' (SLP1 key: sarva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarva"
+   },
+   {
+    "id": "mw-vyasa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vyāsa' (SLP1 key: vyAsa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vyAsa"
+   },
+   {
+    "id": "mw-ja",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ja' (SLP1 key: ja)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ja"
+   },
+   {
+    "id": "mw-div",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'div' (SLP1 key: div)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=div"
+   },
+   {
+    "id": "mw-pati",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pati' (SLP1 key: pati)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pati"
+   },
+   {
+    "id": "mw-dhanvan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhanvan' (SLP1 key: Danvan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Danvan"
+   },
+   {
+    "id": "mw-yoni",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yoni' (SLP1 key: yoni)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yoni"
+   },
+   {
+    "id": "mw-vacaspati",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vācaspati' (SLP1 key: vAcaspati)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vAcaspati"
+   },
+   {
+    "id": "mw-drsh",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dṛś' (SLP1 key: dfS)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dfS"
+   },
+   {
+    "id": "mw-sarvadrsh",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarvadṛś' (SLP1 key: sarvadfS)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarvadfS"
+   },
+   {
+    "id": "mw-su",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'su' (SLP1 key: su)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=su"
+   },
+   {
+    "id": "mw-vaac",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vāc' (SLP1 key: vAc)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vAc"
+   },
+   {
+    "id": "mw-prada",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prada' (SLP1 key: prada)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=prada"
+   },
+   {
+    "id": "mw-divas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'divas' (SLP1 key: divas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=divas"
+   },
+   {
+    "id": "mw-dravina",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'draviṇa' (SLP1 key: draviRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=draviRa"
+   },
+   {
+    "id": "mw-drg",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dṛg' (SLP1 key: dfg)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dfg"
+   },
+   {
+    "id": "mw-khandaparashu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'khaṇḍaparaśu' (SLP1 key: KaRqaparaSu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=KaRqaparaSu"
+   },
+   {
+    "id": "mw-akhanda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'akhaṇḍa' (SLP1 key: aKaRqa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aKaRqa"
+   },
+   {
+    "id": "mw-ayonija",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ayonija' (SLP1 key: ayonija)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ayonija"
+   },
+   {
+    "id": "mw-daruna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dāruṇa' (SLP1 key: dAruRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dAruRa"
+   },
+   {
+    "id": "mw-divasprsh",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'divaspṛś' (SLP1 key: divaspfS)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=divaspfS"
+   },
+   {
+    "id": "mw-khand",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'khaṇḍ' (SLP1 key: KaRq)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=KaRq"
+   },
+   {
+    "id": "mw-khanda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'khaṇḍa' (SLP1 key: KaRqa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=KaRqa"
+   },
+   {
+    "id": "mw-parashu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'paraśu' (SLP1 key: paraSu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=paraSu"
+   },
+   {
+    "id": "mw-sprsh",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'spṛś' (SLP1 key: spfS)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=spfS"
+   },
+   {
+    "id": "mw-sudhanvan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sudhanvan' (SLP1 key: suDanvan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=suDanvan"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v90",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "सुधन्वा", "iast": "sudhanvā"}, {"id": "w2", "text": "खण्डपरशुर्दारुणो", "iast": "khaṇḍaparaśurdāruṇo"}, {"id": "w3", "text": "द्रविणप्रदः", "iast": "draviṇapradaḥ"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w4", "text": "दिवःस्पृक्", "iast": "divaḥspṛk"}, {"id": "w5", "text": "सर्वदृग्व्यासो", "iast": "sarvadṛgvyāso"}, {"id": "w6", "text": "वाचस्पतिरयोनिजः", "iast": "vācaspatirayonijaḥ"}],
+    "end": "॥ ९० ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "सुधन्वा", "iast": "sudhanvā"}],
+    "components": [
+     {
+      "sa": "सु",
+      "iast": "su",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "सु", "iast": "su"},
+      "sense": {"dict": "mw", "headword": "su", "gloss": "good, excellent, right"},
+      "meaning": {"en": "fine", "hi": "उत्तम"}
+     },
+     {
+      "sa": "धन्वन्",
+      "iast": "dhanvan",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "धन्वन्", "iast": "dhanvan"},
+      "sense": {"dict": "mw", "headword": "dhanvan", "gloss": "a bow"},
+      "meaning": {"en": "bow", "hi": "धनुष"}
+     }
+    ],
+    "meaning": {"en": "the One with the fine bow, i.e. Viṣṇu", "hi": "उत्तम धनुष वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Dhanvan* is a bow ([verse 38](#v38-a1)), and *su-* makes it a fine one. Tradition names it Śārṅga, Viṣṇu's own bow, and reads it as a picture of the senses.",
+     "hi": "*धन्वन्* यानी धनुष ([श्लोक ३८](#v38-a1)), और *सु-* उसे उत्तम बनाता है। परम्परा इसे विष्णु का अपना धनुष शार्ङ्ग बताती है, और इसे इन्द्रियों का प्रतीक मानती है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the One who bears the excellent bow Śārṅga", "hi": "अत्यन्त सुन्दर शार्ङ्ग धनुष धारण करने वाले"},
+      "note": "sastry-1927 name 567 ('The bow named Sarnga which He wields symbolises the senses'); swami-krishnananda 567 ('the bow named Saranga'); gita-press ५६७ (शार्ङ्गधनुष)."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-sudhanvan", "mw-dhanvan", "mw-su", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "खण्ड", "iast": "khaṇḍa"}, {"sa": "परशुः", "iast": "paraśuḥ"}, {"sa": "दारुणः", "iast": "dāruṇaḥ"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "uḥ + d → ur + d",
+      "explanation": {
+       "en": "The final ḥ of paraśuḥ becomes r before the d of dāruṇaḥ: khaṇḍaparaśuḥ + dāruṇaḥ → khaṇḍaparaśur dāruṇaḥ.",
+       "hi": "परशुः का अन्तिम विसर्ग आगे के 'द' (दारुणः) के कारण 'र्' बन जाता है: खण्डपरशुः + दारुणः → खण्डपरशुर्दारुणः।"
+      }
+     },
+     {
+      "name": "utva",
+      "rule": "aḥ + d → o + d",
+      "explanation": {
+       "en": "The final aḥ of dāruṇaḥ becomes o before the d of draviṇapradaḥ (next display word): dāruṇaḥ + draviṇa → dāruṇo draviṇa.",
+       "hi": "दारुणः का अन्तिम 'अः' आगे के 'द' (द्रविणप्रदः) के कारण 'ओ' बन जाता है: दारुणः + द्रविण → दारुणो द्रविण।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "खण्ड",
+      "iast": "khaṇḍa",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "खण्ड्", "iast": "khaṇḍ", "gana": 10, "gloss": {"en": "to break into pieces", "hi": "टुकड़े करना"}},
+      "formation": "√khaṇḍ + ac (the one that breaks)",
+      "sense": {"dict": "mw", "headword": "khaṇḍ", "gloss": "to break, tear, break into pieces"},
+      "meaning": {"en": "breaking", "hi": "तोड़ने वाला"}
+     },
+     {
+      "sa": "परशु",
+      "iast": "paraśu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "परशु", "iast": "paraśu"},
+      "sense": {"dict": "mw", "headword": "paraśu", "gloss": "a hatchet, axe"},
+      "meaning": {"en": "axe", "hi": "फरसा"}
+     },
+     {
+      "sa": "दारुण",
+      "iast": "dāruṇa",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "दारुण", "iast": "dāruṇa"},
+      "sense": {"dict": "mw", "headword": "dāruṇa", "gloss": "hard, harsh, severe, dreadful"},
+      "meaning": {"en": "fierce", "hi": "कठोर"}
+     }
+    ],
+    "meaning": {"en": "the One whose axe breaks (His foes) to pieces, the Fierce One, i.e. Viṣṇu", "hi": "जिनका फरसा (शत्रुओं को) टुकड़े-टुकड़े कर देता है, कठोर, अर्थात् विष्णु"},
+    "literal": {"en": "whose axe breaks; harsh", "hi": "तोड़ने वाले फरसे वाले; कठोर"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one display word: khaṇḍaparaśuḥ (568) and dāruṇaḥ (569). Because sudhanvā ends in ā, the same letters can also be divided sudhanvā akhaṇḍaparaśuḥ, 'whose axe is unbroken'; all witnesses print the division sudhanvā khaṇḍaparaśuḥ.",
+     "hi": "एक शब्द में दो नाम: खण्डपरशुः (५६८) और दारुणः (५६९)। सुधन्वा के 'आ' पर अन्त होने से यही अक्षर 'सुधन्वा अखण्डपरशुः' भी पढ़े जा सकते हैं, 'जिनका फरसा अखण्ड है'; सभी प्रतियाँ 'सुधन्वा खण्डपरशुः' छापती हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Paraśurāma, who punished His foes with the axe; merciless towards evil-doers", "hi": "शत्रुओं का खण्डन करने वाले फरसे को धारण करने वाले परशुरामस्वरूप; सन्मार्ग के विरोधियों के लिए भयंकर"},
+      "note": "sastry-1927 names 568–569 ('during the incarnation of Parasurama'; 'Merciless. Towards the evil-doers'); gita-press ५६८–५६९; swami-krishnananda 569 ('harsh and merciless to those who are on the evil path')."
+     },
+     {
+      "reading": {"en": "the One whose axe is unbroken (read as akhaṇḍaparaśuḥ)", "hi": "जिनका फरसा अखण्ड है (अखण्डपरशुः पढ़ने पर)"},
+      "note": "sastry-1927 name 568: 'or the name may be taken as Akhandaparasuh'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-khandaparashu",
+     "mw-khanda",
+     "mw-khand",
+     "mw-parashu",
+     "mw-daruna",
+     "mw-akhanda",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "द्रविण", "iast": "draviṇa"}, {"sa": "प्रदः", "iast": "pradaḥ"}],
+    "components": [
+     {
+      "sa": "द्रविण",
+      "iast": "draviṇa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "द्रविण", "iast": "draviṇa"},
+      "sense": {"dict": "mw", "headword": "draviṇa", "gloss": "substance, goods, wealth, money"},
+      "meaning": {"en": "wealth", "hi": "धन"}
+     },
+     {
+      "sa": "प्रद",
+      "iast": "prada",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "दा", "iast": "dā", "gana": 3, "prefixes": ["pra"], "gloss": {"en": "to give", "hi": "देना"}},
+      "formation": "pra + √dā + ka (one who gives)",
+      "sense": {"dict": "mw", "headword": "prada", "gloss": "giving, yielding, offering, granting, bestowing"},
+      "meaning": {"en": "giver", "hi": "देने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Giver of wealth, i.e. Viṣṇu", "hi": "धन देने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the One who gives His devotees the wealth they desire", "hi": "अर्थार्थी भक्तों को धन-सम्पत्ति देने वाले"},
+      "note": "sastry-1927 name 570 ('As He gives the desired objects to His devotees'); swami-krishnananda 570; gita-press ५७०."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-dravina", "mw-prada", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "दिवः", "iast": "divaḥ"}, {"sa": "स्पृक्", "iast": "spṛk"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + sp → ḥsp",
+      "explanation": {
+       "en": "Inside the name, the ḥ of divaḥ stays before sp: divaḥ + spṛk → divaḥspṛk. It may also become s (divaspṛk), as some printings have it.",
+       "hi": "नाम के भीतर दिवः का विसर्ग 'स्प' से पहले बना रहता है: दिवः + स्पृक् → दिवःस्पृक्। यह 'स्' भी बन सकता है (दिवस्पृक्), जैसा कुछ प्रतियों में है।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "दिव्",
+      "iast": "div",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "दिव्", "iast": "div"},
+      "sense": {"dict": "mw", "headword": "div", "gloss": "heaven, the sky"},
+      "meaning": {"en": "sky", "hi": "आकाश"}
+     },
+     {
+      "sa": "स्पृश्",
+      "iast": "spṛś",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "स्पृश्", "iast": "spṛś", "gana": 6, "gloss": {"en": "to touch", "hi": "छूना"}},
+      "formation": "√spṛś + kvin (one who touches)",
+      "sense": {"dict": "mw", "headword": "spṛś", "gloss": "touching, reaching to"},
+      "meaning": {"en": "toucher", "hi": "छूने वाला"}
+     }
+    ],
+    "meaning": {"en": "the One who touches the sky, i.e. Viṣṇu", "hi": "आकाश को छूने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Div* is the sky, heaven, and *divaḥ* is 'of the sky'. The name keeps that little ending inside it: the One who reaches up to heaven itself.",
+     "hi": "*दिव्* यानी आकाश, स्वर्ग, और *दिवः* यानी 'आकाश का'। नाम यह रूप अपने भीतर बनाए रखता है: वे जो स्वर्ग तक पहुँचते हैं।"
+    },
+    "notes": {
+     "en": "Spelt divaḥspṛk, divaspṛk or divispṛk in different printings; the sense, 'touching heaven', is the same in all.",
+     "hi": "अलग-अलग प्रतियों में दिवःस्पृक्, दिवस्पृक् या दिविस्पृक्; अर्थ सबमें एक है, 'स्वर्ग को छूने वाले'।"
+    },
+    "alternatives": [{"reading": {"en": "the One who pervades up to the heavenly world", "hi": "स्वर्गलोक तक व्याप्त"}, "note": "gita-press ५७१ (स्वर्गलोकतक व्याप्त); sastry-1927 name 571 'The sky-reaching'."}],
+    "confidence": "medium",
+    "sources": [
+     "mw-divasprsh",
+     "mw-div",
+     "mw-divas",
+     "mw-sprsh",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135"
+    ]
+   },
+   "w5": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "दृश्", "iast": "dṛś"}, {"sa": "व्यासः", "iast": "vyāsaḥ"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "ś → k → g + v",
+      "explanation": {
+       "en": "Inside the name, the ś of dṛś turns to k and then to g before the v of vyāsa: sarvadṛś + vyāsa → sarvadṛgvyāsa.",
+       "hi": "नाम के भीतर दृश् का 'श्' पहले 'क्' और फिर आगे के 'व' (व्यास) के कारण 'ग्' बन जाता है: सर्वदृश् + व्यास → सर्वदृग्व्यास।"
+      }
+     },
+     {
+      "name": "utva",
+      "rule": "aḥ + v → o + v",
+      "explanation": {
+       "en": "The final aḥ of vyāsaḥ becomes o before the v of vācaspatiḥ (next display word): vyāsaḥ + vācaspatiḥ → vyāso vācaspatiḥ.",
+       "hi": "व्यासः का अन्तिम 'अः' आगे के 'व' (वाचस्पतिः) के कारण 'ओ' बन जाता है: व्यासः + वाचस्पतिः → व्यासो वाचस्पतिः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "everything", "hi": "सब कुछ"}
+     },
+     {
+      "sa": "दृश्",
+      "iast": "dṛś",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "दृश्", "iast": "dṛś", "gana": 1, "gloss": {"en": "to see", "hi": "देखना"}},
+      "formation": "√dṛś + kvin (one who sees)",
+      "sense": {"dict": "mw", "headword": "dṛś", "gloss": "seeing, viewing, looking at"},
+      "meaning": {"en": "seer", "hi": "देखने वाला"}
+     },
+     {
+      "sa": "व्यास",
+      "iast": "vyāsa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 4, "prefixes": ["vi", "ā"], "gloss": {"en": "to throw, to spread out", "hi": "फेंकना, फैलाना"}},
+      "formation": "vi + ā + √as + ghañ (division, spreading out)",
+      "sense": {"dict": "mw", "headword": "vyāsa", "gloss": "'arranger, compiler', N. of a celebrated sage"},
+      "meaning": {"en": "Vyāsa", "hi": "व्यास"}
+     }
+    ],
+    "meaning": {"en": "the All-seeing Vyāsa, i.e. Viṣṇu", "hi": "सब कुछ देखने वाले व्यास, अर्थात् विष्णु"},
+    "literal": {"en": "the all-seer, the arranger", "hi": "सबको देखने वाले, व्यवस्थित करने वाले"},
+    "epithet": true,
+    "notes": {
+     "en": "Counted as one name (572), as in the traditional count; the All-seeing was met as a name of its own in verse 51 (sarvadṛk).",
+     "hi": "पारम्परिक गणना में एक नाम (५७२); 'सब कुछ देखने वाले' (सर्वदृक्) श्लोक ५१ में अलग नाम के रूप में आ चुका है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the One whose understanding takes in everything", "hi": "जिनकी समझ में सब कुछ समा जाता है"},
+      "note": "swami-krishnananda 572 ('One whose comprehension includes everything in its ambit'), taking vyāsa as breadth (mw-vyasa 'width, breadth')."
+     },
+     {"reading": {"en": "the eye of all, and Vyāsa who divided the Vedas", "hi": "सबके द्रष्टा और वेद का विभाग करने वाले श्रीकृष्णद्वैपायनस्वरूप"}, "note": "sastry-1927 name 572; gita-press ५७२."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sarvadrsh", "mw-sarva", "mw-drsh", "mw-drg", "mw-vyasa", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "वाचः", "iast": "vācaḥ"}, {"sa": "पतिः", "iast": "patiḥ"}, {"sa": "अयोनि", "iast": "ayoni"}, {"sa": "जः", "iast": "jaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + p → s + p",
+      "explanation": {"en": "Inside the name, the ḥ of vācaḥ becomes s before the p of pati: vācaḥ + pati → vācaspati.", "hi": "नाम के भीतर वाचः का विसर्ग आगे के 'प' (पति) से पहले 'स्' बन जाता है: वाचः + पति → वाचस्पति।"}
+     },
+     {
+      "name": "rutva",
+      "rule": "iḥ + vowel → ir",
+      "explanation": {
+       "en": "The final ḥ of vācaspatiḥ becomes r before the a of ayonijaḥ: vācaspatiḥ + ayonijaḥ → vācaspatir ayonijaḥ.",
+       "hi": "वाचस्पतिः का अन्तिम विसर्ग आगे के 'अ' (अयोनिजः) के कारण 'र्' बन जाता है: वाचस्पतिः + अयोनिजः → वाचस्पतिरयोनिजः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "वाच्",
+      "iast": "vāc",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "वाच्", "iast": "vāc"},
+      "sense": {"dict": "mw", "headword": "vāc", "gloss": "speech, voice, talk, language"},
+      "meaning": {"en": "speech", "hi": "वाणी"}
+     },
+     {
+      "sa": "पति",
+      "iast": "pati",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पति", "iast": "pati"},
+      "sense": {"dict": "mw", "headword": "pati", "gloss": "a master, owner, possessor, lord"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     },
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"}, "meaning": {"en": "not", "hi": "न"}},
+     {
+      "sa": "योनि",
+      "iast": "yoni",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "योनि", "iast": "yoni"},
+      "sense": {"dict": "mw", "headword": "yoni", "gloss": "the womb; place of birth, source, origin"},
+      "meaning": {"en": "womb", "hi": "योनि"}
+     },
+     {
+      "sa": "ज",
+      "iast": "ja",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "जन्म लेना"}},
+      "formation": "√jan + ḍa (born from)",
+      "sense": {"dict": "mw", "headword": "ja", "gloss": "born or descended from"},
+      "meaning": {"en": "born", "hi": "जन्मा"}
+     }
+    ],
+    "meaning": {"en": "the Lord of Speech, born from no womb, i.e. Viṣṇu", "hi": "वाणी के स्वामी, जो किसी योनि से नहीं जन्मे, अर्थात् विष्णु"},
+    "literal": {"en": "lord of speech; not born from a womb", "hi": "वाणी के स्वामी; योनि से न जन्मे"},
+    "epithet": true,
+    "aside": {
+     "en": "*Vācaspati*, 'lord of speech', was met in [verse 52](#verse-52). *A-yoni-ja* is 'not born from a womb': He did not come into the world through a mother, as others do.",
+     "hi": "*वाचस्पति*, 'वाणी के स्वामी', [श्लोक ५२](#verse-52) में आ चुका है। *अ-योनि-ज* यानी 'योनि से न जन्मे': वे औरों की तरह किसी माता से संसार में नहीं आए।"
+    },
+    "notes": {
+     "en": "Two words counted as one name (573): ayonijaḥ describes vācaspatiḥ. Some printings divide them as two words.",
+     "hi": "दो शब्द, जो एक नाम (५७३) गिने जाते हैं: अयोनिजः वाचस्पतिः का विशेषण है। कुछ प्रतियाँ इन्हें दो अलग शब्दों में लिखती हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Lord of all learning, not born of any woman", "hi": "विद्या के स्वामी तथा बिना योनि के स्वयं ही प्रकट होने वाले"},
+      "note": "sastry-1927 name 573 ('The Lord of Vidyas and unborn'; 'not born of any woman'); swami-krishnananda 573 ('master of all learning'; 'not born of a mother'); gita-press ५७३."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-vacaspati",
+     "mw-vaac",
+     "mw-pati",
+     "mw-ayonija",
+     "mw-yoni",
+     "mw-ja",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "सुधन्वा",
+    "iast": "sudhanvā",
+    "morph": {"type": "subanta", "stem": {"sa": "सुधन्वन्", "iast": "sudhanvan"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "खण्डपरशुः",
+    "iast": "khaṇḍaparaśuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "खण्डपरशु", "iast": "khaṇḍaparaśu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "दारुणः",
+    "iast": "dāruṇaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "दारुण", "iast": "dāruṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "द्रविणप्रदः",
+    "iast": "draviṇapradaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "द्रविणप्रद", "iast": "draviṇaprada"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "दिवःस्पृक्",
+    "iast": "divaḥspṛk",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "दिवःस्पृश्", "iast": "divaḥspṛś"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "स्पृश्", "iast": "spṛś", "gana": 6}, "prefixes": [], "suffix": "kvin"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "सर्वदृग्व्यासः",
+    "iast": "sarvadṛgvyāsaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्वदृग्व्यास", "iast": "sarvadṛgvyāsa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "वाचस्पतिः",
+    "iast": "vācaspatiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वाचस्पति", "iast": "vācaspati"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "अयोनिजः",
+    "iast": "ayonijaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अयोनिज", "iast": "ayonija"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p7"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "su-dhanvan",
+    "type": "bahuvrīhi",
+    "vigraha": "शोभनं धनुः यस्य सः",
+    "meaning": {"en": "He whose bow is excellent", "hi": "जिनका धनुष उत्तम है, वे"},
+    "note": {"en": "At the end of such a name the word for bow takes the form dhanvan.", "hi": "ऐसे नाम के अन्त में धनुष के लिए 'धन्वन्' रूप आता है।"}
+   },
+   "c2": {
+    "members": ["w2"],
+    "iast": "khaṇḍa-paraśu",
+    "type": "bahuvrīhi",
+    "vigraha": "खण्डः (खण्डयिता) परशुः यस्य सः",
+    "meaning": {"en": "He whose axe breaks (foes) to pieces", "hi": "जिनका फरसा (शत्रुओं को) टुकड़े-टुकड़े कर देता है, वे"}
+   },
+   "c3": {"members": ["w3"], "iast": "draviṇa-prada", "type": "upapada", "vigraha": "द्रविणं प्रददाति इति", "meaning": {"en": "the one who gives wealth", "hi": "धन देने वाले"}},
+   "c4": {
+    "members": ["w4"],
+    "iast": "divaḥ-spṛś",
+    "type": "upapada",
+    "vigraha": "दिवं स्पृशति इति",
+    "meaning": {"en": "the one who touches the sky", "hi": "आकाश को छूने वाले"},
+    "note": {"en": "The first member keeps its own ending inside the name (divaḥ, 'of the sky').", "hi": "नाम के भीतर पहला पद अपना रूप (दिवः, 'आकाश का') बनाए रखता है।"}
+   },
+   "c5": {
+    "members": ["w5"],
+    "iast": "sarva-dṛg-vyāsa",
+    "type": "karmadhāraya",
+    "structure": "((sarva-dṛś)-vyāsa)",
+    "vigraha": "सर्वं पश्यतीति सर्वदृक्, सर्वदृक् चासौ व्यासश्च",
+    "meaning": {"en": "Vyāsa, the one who sees everything", "hi": "सब कुछ देखने वाले व्यास"},
+    "note": {
+     "en": "Inside it, sarva-dṛś 'all-seer' is itself a small compound; it describes vyāsa, so the whole is counted as one name.",
+     "hi": "इसके भीतर सर्व-दृश् 'सबको देखने वाला' स्वयं एक छोटा समास है; यह व्यास का विशेषण है, इसलिए पूरा एक नाम गिना जाता है।"
+    }
+   },
+   "c6": {
+    "members": ["w6"],
+    "iast": "vācas-pati",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "वाचः पतिः",
+    "meaning": {"en": "the lord of speech", "hi": "वाणी के स्वामी"},
+    "note": {"en": "The first member keeps its own ending (vācaḥ, 'of speech') inside the compound, as in bṛhaspati.", "hi": "समास के भीतर पहला पद अपना रूप (वाचः, 'वाणी का') बनाए रखता है, जैसे बृहस्पति में।"}
+   },
+   "c7": {
+    "members": ["w6"],
+    "iast": "a-yoni-ja",
+    "type": "upapada",
+    "structure": "((a-yoni)-ja)",
+    "vigraha": "न योनिः अयोनिः, अयोनेः जायते इति अयोनिजः",
+    "meaning": {"en": "not born from a womb", "hi": "जो योनि से नहीं जन्मे"}
+   }
+  }
+ }
+}

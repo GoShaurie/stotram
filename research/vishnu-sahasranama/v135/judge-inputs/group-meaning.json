@@ -1,0 +1,429 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v135",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "आत्मयोनिः", "iast": "ātmayoniḥ"},
+     {"id": "w2", "text": "स्वयञ्जातो", "iast": "svayañjāto"},
+     {"id": "w3", "text": "वैखानः", "iast": "vaikhānaḥ"},
+     {"id": "w4", "text": "सामगायनः", "iast": "sāmagāyanaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "देवकीनन्दनः", "iast": "devakīnandanaḥ"},
+     {"id": "w6", "text": "स्रष्टा", "iast": "sraṣṭā"},
+     {"id": "w7", "text": "क्षितीशः", "iast": "kṣitīśaḥ"},
+     {"id": "w8", "text": "पापनाशनः", "iast": "pāpanāśanaḥ"}
+    ],
+    "end": "॥ १३५ ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "ātma-yoni",
+    "type": "bahuvrīhi",
+    "vigraha": "आत्मा एव योनिः यस्य सः",
+    "meaning": {"en": "He whose source is His own Self", "hi": "जिनका उद्गम स्वयं उनकी आत्मा है"},
+    "note": {
+     "en": "The name describes a person, the One whose source (yoni) is the Self (ātman), and stands alone as His name.",
+     "hi": "यह नाम एक व्यक्ति का वर्णन करता है, वे जिनका उद्गम (योनि) आत्मा ही है, और अकेला उनका नाम बनकर खड़ा है।"
+    }
+   },
+   "c2": {"members": ["w2"], "iast": "svayaṃ-jāta", "type": "tatpuruṣa", "vigraha": "स्वयं जातः", "meaning": {"en": "born by Himself", "hi": "अपने-आप जन्मे"}},
+   "c3": {"members": ["w4"], "iast": "sāma-gāyana", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "साम्नां गायनः", "meaning": {"en": "the singer of the Sāma chants", "hi": "सामगान गानेवाले"}},
+   "c4": {"members": ["w5"], "iast": "devakī-nandana", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "देवक्याः नन्दनः", "meaning": {"en": "Devakī's son, her joy", "hi": "देवकी के पुत्र, उनका आनन्द"}},
+   "c5": {"members": ["w7"], "iast": "kṣiti-īśa", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "क्षितेः ईशः", "meaning": {"en": "the Lord of the earth", "hi": "पृथ्वी के स्वामी"}},
+   "c6": {"members": ["w8"], "iast": "pāpa-nāśana", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "पापानां नाशनः", "meaning": {"en": "the destroyer of sins", "hi": "पापों का नाश करनेवाले"}}
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "आत्मयोनिः",
+    "iast": "ātmayoniḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "आत्मयोनि", "iast": "ātmayoni"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "स्वयञ्जातः",
+    "iast": "svayañjātaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "स्वयञ्जात", "iast": "svayañjāta"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "जन्", "iast": "jan", "gana": 4}, "prefixes": [], "suffix": "kta"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "वैखानः",
+    "iast": "vaikhānaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वैखान", "iast": "vaikhāna"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "सामगायनः",
+    "iast": "sāmagāyanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सामगायन", "iast": "sāmagāyana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "देवकीनन्दनः",
+    "iast": "devakīnandanaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "देवकीनन्दन", "iast": "devakīnandana"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "नन्द्", "iast": "nand", "gana": 1}, "prefixes": [], "suffix": "lyu"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "स्रष्टा",
+    "iast": "sraṣṭā",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "स्रष्टृ", "iast": "sraṣṭṛ"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "सृज्", "iast": "sṛj", "gana": 6}, "prefixes": [], "suffix": "tṛc"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "क्षितीशः",
+    "iast": "kṣitīśaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "क्षितीश", "iast": "kṣitīśa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "पापनाशनः",
+    "iast": "pāpanāśanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "पापनाशन", "iast": "pāpanāśana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "आत्मयोनिः", "iast": "ātmayoniḥ"}],
+    "components": [
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "the individual soul, self"},
+      "meaning": {"en": "self", "hi": "आत्मा"}
+     },
+     {
+      "sa": "योनि",
+      "iast": "yoni",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "योनि", "iast": "yoni"},
+      "sense": {"dict": "mw", "headword": "yoni", "gloss": "place of birth, source, origin"},
+      "meaning": {"en": "source", "hi": "उद्गम"}
+     }
+    ],
+    "meaning": {"en": "Ātmayoni, whose source is His own Self, i.e. Viṣṇu", "hi": "आत्मयोनि, जिनका उद्गम स्वयं उनकी आत्मा है, अर्थात् विष्णु"},
+    "literal": {"en": "self-sourced", "hi": "आत्मा ही जिनकी योनि है"},
+    "epithet": true,
+    "notes": {"en": "Name 985. The word is also a name of Brahmā, Śiva and Kāma; here it is Viṣṇu's.", "hi": "नाम ९८५। यह शब्द ब्रह्मा, शिव और काम का भी नाम है; यहाँ विष्णु का है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the Self who alone is the material cause of the universe", "hi": "वह आत्मा, जो अकेले ही जगत् का उपादान कारण है"},
+      "note": "sastry-1927 name 985 (Śaṅkara: Ātman alone is the material cause); swami-krishnananda name 985; gita-press name 985 (जिनका कारण दूसरा कोई नहीं)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-atmayoni", "mw-atman", "mw-yoni", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "स्वयंजातः", "iast": "svayaṃjātaḥ"}],
+    "sandhi": [
+     {
+      "name": "parasavarṇa",
+      "rule": "ṃ + j → ñ + j",
+      "explanation": {
+       "en": "Inside the name, the m of svayam is written as ñ, the nasal of the j row, before the j of jāta: svayam + jāta → svayañjāta (also written svayaṃjāta).",
+       "hi": "नाम के भीतर स्वयम् का 'म्' आगे के 'ज' से पहले उसी वर्ग का 'ञ्' लिखा जाता है: स्वयम् + जात → स्वयञ्जात (स्वयंजात भी लिखा जाता है)।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of svayañjātaḥ becomes -o before the v of vaikhānaḥ: svayañjātaḥ + vaikhānaḥ → svayañjāto vaikhānaḥ.",
+       "hi": "स्वयञ्जातः का अन्तिम '-अः' आगे के 'व' (वैखानः) से पहले '-ओ' बन जाता है: स्वयञ्जातः + वैखानः → स्वयञ्जातो वैखानः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "स्वयम्",
+      "iast": "svayam",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "स्वयम्", "iast": "svayam"},
+      "sense": {"dict": "mw", "headword": "svayam", "gloss": "of or by one's self, spontaneously"},
+      "meaning": {"en": "by oneself", "hi": "अपने-आप"}
+     },
+     {
+      "sa": "जात",
+      "iast": "jāta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "जन्म लेना"}},
+      "formation": "√jan + kta (born)",
+      "sense": {"dict": "mw", "headword": "jāta", "gloss": "born, brought into existence"},
+      "meaning": {"en": "born", "hi": "जन्मा"}
+     }
+    ],
+    "meaning": {"en": "Svayañjāta, the One born by Himself, i.e. Viṣṇu", "hi": "स्वयंजात, अपने-आप जन्मे, अर्थात् विष्णु"},
+    "literal": {"en": "self-born", "hi": "स्वयं जन्मा"},
+    "epithet": true,
+    "notes": {"en": "Name 986. Brought into being by no one else.", "hi": "नाम ९८६। किसी दूसरे ने इन्हें उत्पन्न नहीं किया।"},
+    "alternatives": [
+     {
+      "reading": {"en": "He who alone is also the maker of the universe (its instrumental cause)", "hi": "जो अकेले ही जगत् के रचनेवाले (निमित्त कारण) भी हैं"},
+      "note": "sastry-1927 name 986 (Śaṅkara: he alone is the instrumental cause); swami-krishnananda name 986."
+     },
+     {"reading": {"en": "He who appears by His own free will", "hi": "स्वेच्छा से प्रकट होनेवाले"}, "note": "gita-press name 986 (स्वयं अपने आप स्वेच्छापूर्वक प्रकट होनेवाले)."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-svayamjata", "mw-svayam", "mw-jata", "mw-jan", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "वैखानः", "iast": "vaikhānaḥ"}],
+    "components": [
+     {
+      "sa": "वैखान",
+      "iast": "vaikhāna",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "खन्", "iast": "khan", "gana": 1, "prefixes": ["vi"], "gloss": {"en": "to dig", "hi": "खोदना"}},
+      "formation": "vi + √khan, with the first vowel strengthened (the one who digs)",
+      "sense": {"dict": "mw", "headword": "vaikhāna", "gloss": "N. of Viṣṇu"},
+      "meaning": {"en": "digger", "hi": "खोदनेवाला"}
+     }
+    ],
+    "meaning": {"en": "Vaikhāna, the Digger, i.e. Viṣṇu", "hi": "वैखान, खोदनेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 987. The dictionary records the word only as a name of Viṣṇu; the sense 'digger' comes from the root khan, 'to dig', as the traditional glosses read it.",
+     "hi": "नाम ९८७। शब्दकोश इस शब्द को केवल विष्णु के नाम के रूप में दर्ज करता है; 'खोदनेवाले' अर्थ धातु खन्, 'खोदना', से आता है, जैसा परम्परागत व्याख्याएँ पढ़ती हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who, as the Boar, dug through the earth to kill the demon Hiraṇyākṣa", "hi": "जिन्होंने वराह बनकर हिरण्याक्ष को मारने के लिए पृथ्वी खोदी"},
+      "note": "sastry-1927 name 987 (Śaṅkara, citing the Purāṇas); gita-press name 987; swami-krishnananda name 987 (as Varāha)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vaikhana", "mw-khan", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "सामगायनः", "iast": "sāmagāyanaḥ"}],
+    "components": [
+     {
+      "sa": "सामन्",
+      "iast": "sāman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सामन्", "iast": "sāman"},
+      "sense": {"dict": "mw", "headword": "sāman", "gloss": "a metrical hymn or song of praise"},
+      "meaning": {"en": "Sāma chant", "hi": "सामगान"}
+     },
+     {
+      "sa": "गायन",
+      "iast": "gāyana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "गै", "iast": "gai", "gana": 1, "gloss": {"en": "to sing", "hi": "गाना"}},
+      "formation": "√gai + ṇyuṭ (a singer)",
+      "sense": {"dict": "mw", "headword": "gāyana", "gloss": "a singer, praiser"},
+      "meaning": {"en": "singer", "hi": "गायक"}
+     }
+    ],
+    "meaning": {"en": "Sāmagāyana, the singer of the Sāma chants, i.e. Viṣṇu", "hi": "सामगायन, सामवेद के गान गानेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "A *sāman* is a Vedic verse set to a tune, made to be sung ([verse 91](#v91-a1)). Here He is the one who sings them.",
+     "hi": "*सामन्* वेद का वह मन्त्र है जो धुन में बाँधकर गाया जाता है ([श्लोक ९१](#v91-a1))। यहाँ वे उन्हें गानेवाले हैं।"
+    },
+    "notes": {"en": "Name 988. One printing has samagāyanaḥ, with a short a, an OCR or typing slip.", "hi": "नाम ९८८। एक छपाई में 'समगायनः' (ह्रस्व अ) है, जो टंकण या OCR की भूल है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "He who is praised by the Sāma chants", "hi": "जिनकी स्तुति सामगान करते हैं"},
+      "note": "sastry-1927 name 988 (Śaṅkara: Praised by Samans); swami-krishnananda name 988 (recites and is sung through the Sāma chants)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-saman", "mw-gayana", "mw-gai", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w5": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "देवकीनन्दनः", "iast": "devakīnandanaḥ"}],
+    "components": [
+     {
+      "sa": "देवकी",
+      "iast": "devakī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "देवकी", "iast": "devakī"},
+      "sense": {"dict": "mw", "headword": "devakī", "gloss": "wife of Vasu-deva and mother of Kṛṣṇa"},
+      "meaning": {"en": "Devakī", "hi": "देवकी"}
+     },
+     {
+      "sa": "नन्दन",
+      "iast": "nandana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "नन्द्", "iast": "nand", "gana": 1, "gloss": {"en": "to rejoice", "hi": "आनन्दित होना"}},
+      "formation": "√nand + lyu (one who gladdens)",
+      "sense": {"dict": "mw", "headword": "nandana", "gloss": "a son"},
+      "meaning": {"en": "son", "hi": "पुत्र"}
+     }
+    ],
+    "meaning": {"en": "Devakīnandana, Devakī's son, i.e. Kṛṣṇa", "hi": "देवकीनन्दन, देवकी के पुत्र, अर्थात् कृष्ण"},
+    "literal": {"en": "the one who gladdens Devakī", "hi": "देवकी को आनन्द देनेवाले"},
+    "epithet": true,
+    "notes": {"en": "Name 989. Devakī was the wife of Vasudeva and the mother of Kṛṣṇa.", "hi": "नाम ९८९। देवकी वसुदेव की पत्नी और कृष्ण की माता थीं।"},
+    "confidence": "medium",
+    "sources": ["mw-devakiinandana", "mw-devaki", "mw-nandana", "mw-nand", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "स्रष्टा", "iast": "sraṣṭā"}],
+    "meaning": {"en": "Sraṣṭā, the Creator, i.e. Viṣṇu", "hi": "स्रष्टा, सृष्टि रचनेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "This name came once before ([verse 92](#verse-92)). Here the traditional explanation adds: the Creator of all the worlds.",
+     "hi": "यह नाम पहले भी आ चुका है ([श्लोक ९२](#verse-92))। यहाँ परम्परागत व्याख्या जोड़ती है: सब लोकों के रचयिता।"
+    },
+    "notes": {"en": "Name 990; the same word was name 588.", "hi": "नाम ९९०; यही शब्द नाम ५८८ भी था।"},
+    "confidence": "high",
+    "sources": ["mw-srashtr", "mw-srj", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v92/w3"
+   },
+   "w7": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "क्षितीशः", "iast": "kṣitīśaḥ"}],
+    "components": [
+     {
+      "sa": "क्षिति",
+      "iast": "kṣiti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "क्षिति", "iast": "kṣiti"},
+      "sense": {"dict": "mw", "headword": "kṣiti", "gloss": "the earth, soil of the earth"},
+      "meaning": {"en": "earth", "hi": "पृथ्वी"}
+     },
+     {
+      "sa": "ईश",
+      "iast": "īśa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ईश", "iast": "īśa"},
+      "sense": {"dict": "mw", "headword": "īśa", "gloss": "a ruler, master, lord"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "Kṣitīśa, the Lord of the earth, i.e. Viṣṇu", "hi": "क्षितीश, पृथ्वी के स्वामी, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 991. Inside the name, the i of kṣiti and the ī of īśa merge into one long ī: kṣiti + īśa → kṣitīśa. As an ordinary word it means a king.",
+     "hi": "नाम ९९१। नाम के भीतर क्षिति का 'इ' और ईश का 'ई' मिलकर एक दीर्घ 'ई' बनते हैं: क्षिति + ईश → क्षितीश। साधारण शब्द के रूप में इसका अर्थ राजा है।"
+    },
+    "alternatives": [{"reading": {"en": "the Lord of the earth, here meaning Rāma", "hi": "पृथ्वी के स्वामी, यहाँ राम"}, "note": "swami-krishnananda name 991 (here denoting Rāma)."}],
+    "confidence": "medium",
+    "sources": ["mw-kshitisha", "mw-kshiti", "mw-isha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "पापनाशनः", "iast": "pāpanāśanaḥ"}],
+    "components": [
+     {
+      "sa": "पाप",
+      "iast": "pāpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "पाप", "iast": "pāpa"},
+      "sense": {"dict": "mw", "headword": "pāpa", "gloss": "sin, vice, crime, guilt"},
+      "meaning": {"en": "sin", "hi": "पाप"}
+     },
+     {
+      "sa": "नाशन",
+      "iast": "nāśana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "नश्", "iast": "naś", "gana": 4, "gloss": {"en": "to perish; (made causative) to destroy", "hi": "नष्ट होना; नष्ट करना"}},
+      "formation": "causative of √naś + lyu (one who destroys)",
+      "sense": {"dict": "mw", "headword": "nāśana", "gloss": "destroying"},
+      "meaning": {"en": "destroyer", "hi": "नाश करनेवाला"}
+     }
+    ],
+    "meaning": {"en": "Pāpanāśana, the Destroyer of sin, i.e. Viṣṇu", "hi": "पापनाशन, पापों का नाश करनेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Pāpa* is sin, and also a wicked person, so the name can mean 'destroyer of the wicked'. Tradition explains it: when He is praised, worshipped, meditated on and remembered, He destroys every kind of sin.",
+     "hi": "*पाप* यानी पाप, और दुष्ट व्यक्ति भी; इसलिए नाम का अर्थ 'दुष्टों का नाश करनेवाले' भी हो सकता है। परम्परा इसे यों समझाती है: स्मरण, कीर्तन, पूजन और ध्यान करने पर वे सब पापों का नाश करते हैं।"
+    },
+    "notes": {
+     "en": "Name 992. As a name the dictionary gives it to Śiva, 'destroying the wicked', and to a temple of Viṣṇu.",
+     "hi": "नाम ९९२। शब्दकोश में यह नाम शिव का है, 'दुष्टों का नाश करनेवाले', और विष्णु के एक मन्दिर का भी।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who, when praised, worshipped, meditated on and remembered, destroys all kinds of sin", "hi": "जो स्मरण, कीर्तन, पूजन और ध्यान करने से सब पापों का नाश करते हैं"},
+      "note": "sastry-1927 name 992 (Śaṅkara, said of Rāma, son of Daśaratha); gita-press name 992; swami-krishnananda name 992."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-papanashana", "mw-papa", "mw-nashana", "mw-nash", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

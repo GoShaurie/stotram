@@ -1,0 +1,652 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-catur",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'catur' (SLP1 key: catur)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=catur"
+   },
+   {
+    "id": "mw-atman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātman' (SLP1 key: Atman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atman"
+   },
+   {
+    "id": "mw-rupa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'rūpa' (SLP1 key: rUpa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=rUpa"
+   },
+   {
+    "id": "mw-ji",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ji' (SLP1 key: ji)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ji"
+   },
+   {
+    "id": "mw-ananta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ananta' (SLP1 key: ananta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ananta"
+   },
+   {
+    "id": "mw-bhayapaha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhayāpaha' (SLP1 key: BayApaha)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BayApaha"
+   },
+   {
+    "id": "mw-apaha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'apaha' (SLP1 key: apaha)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=apaha"
+   },
+   {
+    "id": "mw-bhaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhaya' (SLP1 key: Baya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Baya"
+   },
+   {
+    "id": "mw-shrii",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrī' (SLP1 key: SrI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrI"
+   },
+   {
+    "id": "mw-dish",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'diś' (SLP1 key: diS)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=diS"
+   },
+   {
+    "id": "mw-jita",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jita' (SLP1 key: jita)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jita"
+   },
+   {
+    "id": "mw-gabhira",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'gabhīra' (SLP1 key: gaBIra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=gaBIra"
+   },
+   {
+    "id": "mw-jitamanyu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jitamanyu' (SLP1 key: jitamanyu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jitamanyu"
+   },
+   {
+    "id": "mw-vidish",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vidiś' (SLP1 key: vidiS)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vidiS"
+   },
+   {
+    "id": "mw-ashra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aśra' (SLP1 key: aSra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aSra"
+   },
+   {
+    "id": "mw-caturashra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'caturaśra' (SLP1 key: caturaSra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=caturaSra"
+   },
+   {
+    "id": "mw-caturasra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'caturasra' (SLP1 key: caturasra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=caturasra"
+   },
+   {
+    "id": "mw-manyu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'manyu' (SLP1 key: manyu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=manyu"
+   },
+   {
+    "id": "mw-vyadish",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vyādiś' (SLP1 key: vyAdiS)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vyAdiS"
+   },
+   {
+    "id": "mw-vyadisha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vyādiśa' (SLP1 key: vyAdiSa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vyAdiSa"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v129",
+  "lines": [
+   {"words": [{"id": "w1", "text": "अनन्तरूपोऽनन्तश्रीर्जितमन्युर्भयापहः", "iast": "anantarūpo'nantaśrīrjitamanyurbhayāpahaḥ"}], "end": "।", "pada_count": 2},
+   {
+    "words": [
+     {"id": "w2", "text": "चतुरस्रो", "iast": "caturasro"},
+     {"id": "w3", "text": "गभीरात्मा", "iast": "gabhīrātmā"},
+     {"id": "w4", "text": "विदिशो", "iast": "vidiśo"},
+     {"id": "w5", "text": "व्यादिशो", "iast": "vyādiśo"},
+     {"id": "w6", "text": "दिशः", "iast": "diśaḥ"}
+    ],
+    "end": "॥ १२९ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1"],
+    "kind": "mythology",
+    "body": {
+     "en": "Anger conquered, and an old story to show it. *Manyu* is anger, *jita* 'won over': Jitamanyu has overcome anger. The traditional explanation recalls the elephant king, whom the Lord freed from bondage. His enemy was a crocodile, and even to that crocodile the Lord gave a gift: the state of a gandharva, a heavenly being. Anger met before as *Jita-krodha* ([verse 78](#v78-a2)); here it gives way to grace.",
+     "hi": "क्रोध पर विजय, और उसे दिखाती एक पुरानी कथा। *मन्यु* क्रोध है, *जित* 'जीता हुआ': जितमन्यु वे हैं जिन्होंने क्रोध को जीत लिया है। परम्परागत व्याख्या गजराज की कथा याद करती है, जिसे भगवान् ने बन्धन से छुड़ाया। उसका शत्रु एक मगर था, और भगवान् ने उस मगर को भी एक देन दी: गन्धर्व का पद। क्रोध पहले *जित-क्रोध* नाम में आ चुका है ([श्लोक 78](#v78-a2)); यहाँ वह कृपा बन जाता है।"
+    },
+    "citations": [
+     {"source": "mw-jitamanyu", "locator": "MW jitamanyu, p. 420", "quote": "m. Viṣṇu, L."},
+     {"source": "mw-manyu", "locator": "MW manyu, p. 786", "quote": "rage, fury, wrath, anger, indignation"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 934 (Vya.), p. 150", "quote": "Even to the crocodile, the enemy of the elephant, He gave the Gandharva state."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 940 (Vya.), p. 151", "quote": "by freeing the elephant king from bondage"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "name 934", "quote": "One who has overcome anger."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w2"],
+    "kind": "theology",
+    "body": {
+     "en": "A square is even on all four sides. *Catur* is four, *asra* a corner: *caturasra* is four-cornered, square. In the traditional explanation the name means the just One, who gives each person the reward their own actions call for. Tradition also counts His four corners: the four aims of life (dharma, wealth, desire and freedom), granted as each deserves; or the four Vedas, which make Him a form of blessing and fairness.",
+     "hi": "वर्ग चारों ओर से बराबर होता है। *चतुर्* यानी चार, *अस्र* यानी कोना: *चतुरस्र* यानी चौकोर। परम्परागत व्याख्या में इस नाम का अर्थ है न्यायशील, जो हर व्यक्ति को उसके अपने कर्मों के अनुसार फल देते हैं। परम्परा उनके चार कोने भी गिनाती है: जीवन के चार लक्ष्य (धर्म, अर्थ, काम और मोक्ष), जो वे हर एक को उसकी योग्यता से देते हैं; या चार वेद, जिनसे वे मंगलमूर्ति और न्यायशील हैं।"
+    },
+    "citations": [
+     {"source": "mw-caturashra", "locator": "MW caturaśra, p. 384", "quote": "four-cornered, quadrangular"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 936, p. 150", "quote": "Because He distributes rewards to men according to the nature of their actions."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 936 (Ka.), p. 150", "quote": "He bestows on the deserving the four desired objects according to their deserts."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name ९३६", "quote": "चार वेदरूप कोणोंवाले मङ्गलमूर्ति और न्यायशील"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "name 936", "quote": "One who is just, bestowing on Jīvas the fruits of their Karma."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w4", "w5", "w6"],
+    "kind": "wordplay",
+    "body": {
+     "en": "Read quickly, the verse ends on the compass. *Vidiś* is a point between two directions, *vyādiś* a point between those, *diś* a direction. But these are names of the One, and tradition hears the verb inside them: *diś*, 'to point out, to grant, to command'. Vidiśa gives varied fruits for varied deeds; Vyādiśa gives Indra and the other gods their orders; Diśa, as the Veda, shows what every action brings.",
+     "hi": "जल्दी में पढ़ें तो श्लोक दिशाओं पर रुकता लगता है। *विदिश्* दो दिशाओं के बीच का कोना है, *व्यादिश्* उनके भी बीच का बिन्दु, *दिश्* दिशा। पर ये उन्हीं के नाम हैं, और परम्परा इनमें *दिश्* धातु सुनती है: 'दिखाना, देना, आज्ञा देना'। विदिश अलग-अलग कर्मों के अलग-अलग फल देते हैं; व्यादिश इन्द्र आदि देवताओं को आज्ञा देते हैं; दिश वेदरूप होकर बताते हैं कि हर कर्म का क्या फल है।"
+    },
+    "citations": [
+     {"source": "mw-vidish", "locator": "MW vidiś, p. 950", "quote": "an intermediate point of the compass"},
+     {"source": "mw-vyadish", "locator": "MW vyādiś, p. 1037", "quote": "a partic. point of the compass"},
+     {"source": "mw-dish", "locator": "MW diś, p. 479–480", "quote": "to point out, show, exhibit"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 938, p. 151", "quote": "On deserving persons for their diverse acts."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 939, p. 151", "quote": "He that sets diverse commands (Vyadisah). On Indra and others."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 940, p. 151", "quote": "Of all the results of actions in the character of the Vedas."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name ९४०", "quote": "वेदरूपसे"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "Anantarūpa, of endless forms; Anantaśrī, of endless glory; Jitamanyu, who has conquered anger; Bhayāpaha, who drives fear away;"}
+     ],
+     [
+      {"refs": ["w2"], "text": "Caturasra, the four-square One;"},
+      {"refs": ["w3"], "text": "Gabhīrātmā, whose self is deep;"},
+      {"refs": ["w4"], "text": "Vidiśa, who gives out in many ways;"},
+      {"refs": ["w5"], "text": "Vyādiśa, who directs;"},
+      {"refs": ["w6"], "text": "and Diśa, who points out."}
+     ]
+    ],
+    "bhavartha": "His forms have no end, and His glory has no end. He has conquered anger, and He takes fear away. He is square and even on every side, and His self is too deep to measure. He hands out His gifts in many ways, He gives the orders, and He is the One who shows."
+   },
+   "hi": {
+    "lines": [
+     [{"refs": ["x1"], "text": "वे"}, {"refs": ["w1"], "text": "अनन्तरूप (अनन्त रूपोंवाले), अनन्तश्री (अनन्त श्रीवाले), जितमन्यु (क्रोध को जीत लेनेवाले) और भयापह (भय दूर करनेवाले),"}],
+     [
+      {"refs": ["w2"], "text": "चतुरस्र (चौकोर, हर ओर से सम),"},
+      {"refs": ["w3"], "text": "गभीरात्मा (गहरी आत्मावाले),"},
+      {"refs": ["w4"], "text": "विदिश (अनेक प्रकार से बाँटनेवाले),"},
+      {"refs": ["w5"], "text": "व्यादिश (आज्ञा देनेवाले)"},
+      {"refs": ["w6"], "text": "और दिश (बतलानेवाले)"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "उनके रूपों का अन्त नहीं, उनकी श्री का अन्त नहीं। उन्होंने क्रोध को जीत लिया है, और वे भय को दूर करते हैं। वे चौकोर हैं, हर ओर से सम, और उनकी आत्मा इतनी गहरी है कि थाह नहीं मिलती। वे अनेक प्रकार से अपनी देन बाँटते हैं, वे आज्ञा देते हैं, और वे ही बतलानेवाले हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "अनन्तरूपः", "iast": "anantarūpaḥ"}, {"sa": "अनन्तश्रीः", "iast": "anantaśrīḥ"}, {"sa": "जितमन्युः", "iast": "jitamanyuḥ"}, {"sa": "भयापहः", "iast": "bhayāpahaḥ"}],
+    "sandhi": [
+     {
+      "name": "pūrvarūpa",
+      "rule": "aḥ + a → o '",
+      "explanation": {
+       "en": "anantarūpaḥ ends in -aḥ, which becomes -o before the a of anantaśrī, and that a then drops (shown by the sign '): anantarūpaḥ + anantaśrīḥ → anantarūpo 'nantaśrīḥ.",
+       "hi": "अनन्तरूपः का अन्तिम '-अः' आगे के 'अ' (अनन्तश्री) से पहले '-ओ' बन जाता है, और वह 'अ' लुप्त हो जाता है (ऽ चिह्न): अनन्तरूपः + अनन्तश्रीः → अनन्तरूपोऽनन्तश्रीः।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "īḥ + voiced consonant → īr",
+      "explanation": {
+       "en": "The final ḥ of anantaśrīḥ becomes r before the j of jitamanyu: anantaśrīḥ + jitamanyuḥ → anantaśrīr jitamanyuḥ.",
+       "hi": "अनन्तश्रीः का अन्तिम विसर्ग आगे के 'ज' (जितमन्यु) से पहले 'र्' बन जाता है: अनन्तश्रीः + जितमन्युः → अनन्तश्रीर्जितमन्युः।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "uḥ + voiced consonant → ur",
+      "explanation": {
+       "en": "The final ḥ of jitamanyuḥ becomes r before the bh of bhayāpaha: jitamanyuḥ + bhayāpahaḥ → jitamanyur bhayāpahaḥ.",
+       "hi": "जितमन्युः का अन्तिम विसर्ग आगे के 'भ' (भयापह) से पहले 'र्' बन जाता है: जितमन्युः + भयापहः → जितमन्युर्भयापहः।"
+      }
+     },
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the name bhayāpaha, the a of bhaya and the a of apaha merge into ā: bhaya + apaha → bhayāpaha.",
+       "hi": "भयापह नाम के भीतर भय का 'अ' और अपह का 'अ' मिलकर 'आ' बन जाते हैं: भय + अपह → भयापह।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "अनन्त",
+      "iast": "ananta",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अनन्त", "iast": "ananta"},
+      "sense": {"dict": "mw", "headword": "ananta", "gloss": "endless, boundless, eternal, infinite"},
+      "meaning": {"en": "endless", "hi": "अनन्त"}
+     },
+     {
+      "sa": "रूप",
+      "iast": "rūpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+      "sense": {"dict": "mw", "headword": "rūpa", "gloss": "form, shape, figure"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     },
+     {
+      "sa": "अनन्त",
+      "iast": "ananta",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अनन्त", "iast": "ananta"},
+      "sense": {"dict": "mw", "headword": "ananta", "gloss": "endless, boundless, eternal, infinite"},
+      "meaning": {"en": "endless", "hi": "अनन्त"}
+     },
+     {
+      "sa": "श्री",
+      "iast": "śrī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "sense": {"dict": "mw", "headword": "śrī", "gloss": "light, lustre, radiance, splendour, glory"},
+      "meaning": {"en": "glory", "hi": "श्री"}
+     },
+     {
+      "sa": "जित",
+      "iast": "jita",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "जि", "iast": "ji", "gana": 1, "gloss": {"en": "to conquer", "hi": "जीतना"}},
+      "formation": "√ji + kta (done to it: 'conquered')",
+      "sense": {"dict": "mw", "headword": "jita", "gloss": "won, acquired, conquered, subdued"},
+      "meaning": {"en": "conquered", "hi": "जीता हुआ"}
+     },
+     {
+      "sa": "मन्यु",
+      "iast": "manyu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "मन्यु", "iast": "manyu"},
+      "sense": {"dict": "mw", "headword": "manyu", "gloss": "rage, fury, wrath, anger, indignation"},
+      "meaning": {"en": "anger", "hi": "क्रोध"}
+     },
+     {
+      "sa": "भय",
+      "iast": "bhaya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भय", "iast": "bhaya"},
+      "sense": {"dict": "mw", "headword": "bhaya", "gloss": "fear, alarm, dread"},
+      "meaning": {"en": "fear", "hi": "भय"}
+     },
+     {
+      "sa": "अपह",
+      "iast": "apaha",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "हन्", "iast": "han", "gana": 2, "prefixes": ["apa"], "gloss": {"en": "to strike away, to remove", "hi": "दूर करना"}},
+      "formation": "apa + √han + a ('one who drives away')",
+      "sense": {"dict": "mw", "headword": "apaha", "gloss": "keeping back, repelling, removing, destroying"},
+      "meaning": {"en": "removing", "hi": "दूर करनेवाला"}
+     }
+    ],
+    "meaning": {
+     "en": "Anantarūpa, He of endless forms; Anantaśrī, He of endless glory; Jitamanyu, who has conquered anger; Bhayāpaha, who drives fear away (i.e. Viṣṇu)",
+     "hi": "अनन्तरूप, अनन्त रूपोंवाले; अनन्तश्री, अनन्त श्रीवाले; जितमन्यु, क्रोध को जीत लेनेवाले; भयापह, भय दूर करनेवाले (अर्थात् विष्णु)"
+    },
+    "epithet": true,
+    "aside": {
+     "en": "Endless forms: in the traditional explanation every form in the universe is His, for He shines as the whole of it (see His cosmic body, [verse 24](#v24-a1)).",
+     "hi": "अनन्त रूप: परम्परागत व्याख्या में विश्व का हर रूप उन्हीं का है, क्योंकि पूरा विश्व उन्हीं के रूप में चमकता है (उनका विराट् शरीर देखें, [श्लोक 24](#v24-a1))।"
+    },
+    "notes": {
+     "en": "Four names in one written word: anantarūpaḥ (932), anantaśrīḥ (933), jitamanyuḥ (934) and bhayāpahaḥ (935). All four describe the One by what He has or does.",
+     "hi": "एक लिखे शब्द में चार नाम: अनन्तरूपः (९३२), अनन्तश्रीः (९३३), जितमन्युः (९३४) और भयापहः (९३५)। चारों उनका वर्णन करते हैं: उनके पास क्या है या वे क्या करते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Anantarūpa, of endless forms, because He shines as the whole universe", "hi": "अनन्तरूप, क्योंकि वे ही पूरे विश्व के रूप में प्रकाशित हैं"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 932; swami-krishnananda-vishnu-sahasranama name 932. The traditional explanation."
+     },
+     {
+      "reading": {"en": "Anantaśrī, of endless powers", "hi": "अनन्तश्री, अपरिमित पराशक्तियों से युक्त"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 933 (countless śaktis, with Śvetāśvatara Up. 6.8); gita-press-vishnu-sahasranama-hindi name 933. The traditional explanation."
+     },
+     {
+      "reading": {"en": "Bhayāpaha, who takes away the fear of saṃsāra, the round of births", "hi": "भयापह, संसार का भय हरनेवाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 935; swami-krishnananda-vishnu-sahasranama name 935. The traditional explanation; gita-press-vishnu-sahasranama-hindi has 'the remover of the devotees' fear'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-ananta",
+     "mw-rupa",
+     "mw-shrii",
+     "mw-jita",
+     "mw-ji",
+     "mw-manyu",
+     "mw-jitamanyu",
+     "mw-bhaya",
+     "mw-apaha",
+     "mw-bhayapaha",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135"
+    ]
+   },
+   "w2": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "चतुरस्रः", "iast": "caturasraḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "Final -aḥ becomes -o before the g of gabhīrātmā: caturasraḥ + gabhīrātmā → caturasro gabhīrātmā.",
+       "hi": "अन्तिम '-अः' आगे के 'ग' (गभीरात्मा) से पहले '-ओ' बन जाता है: चतुरस्रः + गभीरात्मा → चतुरस्रो गभीरात्मा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "चतुर्",
+      "iast": "catur",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "चतुर्", "iast": "catur"},
+      "sense": {"dict": "mw", "headword": "catur", "gloss": "4"},
+      "meaning": {"en": "four", "hi": "चार"}
+     },
+     {
+      "sa": "अस्र",
+      "iast": "asra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अस्र", "iast": "asra"},
+      "sense": {"dict": "mw", "headword": "aśra", "gloss": "ifc. for aśri"},
+      "meaning": {"en": "corner", "hi": "कोना"}
+     }
+    ],
+    "meaning": {"en": "Caturasra, the four-square One, even on every side (i.e. Viṣṇu)", "hi": "चतुरस्र, चौकोर, हर ओर से सम (अर्थात् विष्णु)"},
+    "literal": {"en": "four-cornered", "hi": "चार कोनोंवाले"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 936. The word is also spelled caturaśra, with the same meaning; the dictionary lists caturasra as another spelling of caturaśra 'four-cornered, square; regular'.",
+     "hi": "चतुरस्रः नाम ९३६ है। यह शब्द चतुरश्र भी लिखा जाता है, अर्थ वही है; शब्दकोश चतुरस्र को चतुरश्र 'चौकोर; नियमित' का ही दूसरा रूप मानता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Caturasra, the just One, who gives each the fruit of their actions", "hi": "चतुरस्र, न्यायशील, जो सबको कर्मों के अनुसार फल देते हैं"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 936; swami-krishnananda-vishnu-sahasranama name 936; gita-press-vishnu-sahasranama-hindi name 936 (also 'with the four Vedas as His corners, a form of blessing'). The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-caturasra",
+     "mw-caturashra",
+     "mw-catur",
+     "mw-ashra",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135"
+    ]
+   },
+   "w3": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "गभीरात्मा", "iast": "gabhīrātmā"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside the name, the a of gabhīra and the ā of ātman merge into ā: gabhīra + ātmā → gabhīrātmā.",
+       "hi": "नाम के भीतर गभीर का 'अ' और आत्मा का 'आ' मिलकर 'आ' बन जाते हैं: गभीर + आत्मा → गभीरात्मा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "गभीर",
+      "iast": "gabhīra",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "गभीर", "iast": "gabhīra"},
+      "sense": {"dict": "mw", "headword": "gabhīra", "gloss": "deep"},
+      "meaning": {"en": "deep", "hi": "गहरा"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "essence, nature, character"},
+      "meaning": {"en": "self", "hi": "आत्मा"}
+     }
+    ],
+    "meaning": {"en": "Gabhīrātmā, He whose self is deep, beyond measuring (i.e. Viṣṇu)", "hi": "गभीरात्मा, जिनकी आत्मा गहरी है, जिसकी थाह नहीं (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "*Gabhīra*, 'deep', came before as a name of its own ([verse 87](#v87-a2)); here it is His very self that is deep: name 937.",
+     "hi": "*गभीर*, 'गहरा', पहले अपने आप में एक नाम बनकर आ चुका है ([श्लोक 87](#v87-a2)); यहाँ उनकी आत्मा ही गहरी है: नाम ९३७।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Gabhīrātmā, of immeasurable Self", "hi": "गभीरात्मा, अपरिमेय आत्मावाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 937; swami-krishnananda-vishnu-sahasranama name 937 ('whose nature is unfathomable'). The traditional explanation."
+     },
+     {"reading": {"en": "Gabhīrātmā, of deep mind", "hi": "गम्भीर मनवाले"}, "note": "gita-press-vishnu-sahasranama-hindi name 937 takes ātman as the mind."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-gabhira", "mw-atman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "विदिशः", "iast": "vidiśaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "Final -aḥ becomes -o before the v of vyādiśa: vidiśaḥ + vyādiśaḥ → vidiśo vyādiśaḥ.", "hi": "अन्तिम '-अः' आगे के 'व' (व्यादिश) से पहले '-ओ' बन जाता है: विदिशः + व्यादिशः → विदिशो व्यादिशः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "विदिश",
+      "iast": "vidiśa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "दिश्", "iast": "diś", "gana": 6, "prefixes": ["vi"], "gloss": {"en": "to assign, to grant", "hi": "देना, बाँटना"}},
+      "formation": "vi + √diś + a ('one who…')",
+      "sense": {"dict": "mw", "headword": "diś", "gloss": "to assign, grant, bestow upon"},
+      "meaning": {"en": "who gives variously", "hi": "अनेक प्रकार से देनेवाले"}
+     }
+    ],
+    "meaning": {"en": "Vidiśa, He who gives out in many ways (i.e. Viṣṇu)", "hi": "विदिश, अनेक प्रकार से बाँटनेवाले (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 938. Built from diś 'to point out, to grant' with vi 'variously'. The same letters also spell vidiś, a point between two directions (as south-east), plural vidiśaḥ; as a name of the One it is read as vidiśa.",
+     "hi": "नाम ९३८। दिश् 'दिखाना, देना' धातु में वि 'अनेक प्रकार से' जुड़कर बना। यही अक्षर विदिश् भी बनाते हैं, दो दिशाओं के बीच का कोना (जैसे आग्नेय), बहुवचन विदिशः; उनके नाम के रूप में इसे विदिश पढ़ा जाता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Vidiśa, who gives the deserving varied fruits for their varied deeds", "hi": "विदिश, अधिकारियों को उनके कर्मों के अनुसार नाना प्रकार के फल देनेवाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 938; swami-krishnananda-vishnu-sahasranama name 938; gita-press-vishnu-sahasranama-hindi name 938. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-dish", "mw-vidish", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "व्यादिशः", "iast": "vyādiśaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "Final -aḥ becomes -o before the d of diśaḥ: vyādiśaḥ + diśaḥ → vyādiśo diśaḥ.", "hi": "अन्तिम '-अः' आगे के 'द' (दिशः) से पहले '-ओ' बन जाता है: व्यादिशः + दिशः → व्यादिशो दिशः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "व्यादिश",
+      "iast": "vyādiśa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "दिश्", "iast": "diś", "gana": 6, "prefixes": ["vi", "ā"], "gloss": {"en": "to direct, to command", "hi": "आज्ञा देना"}},
+      "formation": "vi + ā + √diś + a ('one who…')",
+      "sense": {"dict": "mw", "headword": "vyādiśa", "gloss": "N. of Viṣṇu"},
+      "meaning": {"en": "who directs", "hi": "आज्ञा देनेवाले"}
+     }
+    ],
+    "meaning": {"en": "Vyādiśa, He who directs and commands (i.e. Viṣṇu)", "hi": "व्यादिश, निर्देश और आज्ञा देनेवाले (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 939. From vi + ā + diś 'to direct, order, command'; the dictionary lists vyādiśa as a name of Viṣṇu. The same letters also spell vyādiś, a point of the compass, plural vyādiśaḥ.",
+     "hi": "नाम ९३९। वि + आ + दिश् 'निर्देश देना, आज्ञा देना' से; शब्दकोश व्यादिश को विष्णु का नाम बताता है। यही अक्षर व्यादिश् भी बनाते हैं, दिशा का एक बिन्दु, बहुवचन व्यादिशः।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Vyādiśa, who gives Indra and the other gods their various commands", "hi": "व्यादिश, इन्द्र आदि को विविध आज्ञा देनेवाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 939; swami-krishnananda-vishnu-sahasranama name 939; gita-press-vishnu-sahasranama-hindi name 939 ('to all, fitting commands'). The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-vyadish",
+     "mw-vyadisha",
+     "mw-dish",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135"
+    ]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "दिशः", "iast": "diśaḥ"}],
+    "components": [
+     {
+      "sa": "दिश",
+      "iast": "diśa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "दिश्", "iast": "diś", "gana": 6, "gloss": {"en": "to point out, to show", "hi": "दिखाना, बताना"}},
+      "formation": "√diś + a ('one who…')",
+      "sense": {"dict": "mw", "headword": "diś", "gloss": "to point out, show, exhibit"},
+      "meaning": {"en": "who points out", "hi": "बतलानेवाले"}
+     }
+    ],
+    "meaning": {"en": "Diśa, He who points out (i.e. Viṣṇu)", "hi": "दिश, बतलानेवाले (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 940, the last of the verse. From diś 'to point out, show, grant'. The same letters are also the plural of diś, 'the directions'; as a name of the One it is read as diśa.",
+     "hi": "नाम ९४०, श्लोक का अन्तिम नाम। दिश् 'दिखाना, बताना, देना' से। यही अक्षर दिश् 'दिशा' का बहुवचन भी हैं, 'दिशाएँ'; उनके नाम के रूप में इसे दिश पढ़ा जाता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Diśa, who as the Veda makes known the fruits of all actions", "hi": "दिश, वेदरूप से समस्त कर्मों का फल बतलानेवाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 940 ('the giver'); swami-krishnananda-vishnu-sahasranama name 940; gita-press-vishnu-sahasranama-hindi name 940. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-dish", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"]
+   }
+  }
+ }
+}

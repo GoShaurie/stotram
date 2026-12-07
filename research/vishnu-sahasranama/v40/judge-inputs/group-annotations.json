@@ -1,0 +1,534 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-sarva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarva' (SLP1 key: sarva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarva"
+   },
+   {
+    "id": "mw-adi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ādi' (SLP1 key: Adi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Adi"
+   },
+   {
+    "id": "mw-atman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātman' (SLP1 key: Atman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atman"
+   },
+   {
+    "id": "mw-sr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sṛ' (SLP1 key: sf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sf"
+   },
+   {
+    "id": "mw-ishvara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'īśvara' (SLP1 key: ISvara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ISvara"
+   },
+   {
+    "id": "mw-yoga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yoga' (SLP1 key: yoga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yoga"
+   },
+   {
+    "id": "mw-acyuta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'acyuta' (SLP1 key: acyuta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=acyuta"
+   },
+   {
+    "id": "mw-aja",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aja' (SLP1 key: aja)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aja"
+   },
+   {
+    "id": "mw-sarveshvara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarveśvara' (SLP1 key: sarveSvara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarveSvara"
+   },
+   {
+    "id": "mw-siddha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'siddha' (SLP1 key: sidDa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sidDa"
+   },
+   {
+    "id": "mw-siddhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'siddhi' (SLP1 key: sidDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sidDi"
+   },
+   {
+    "id": "mw-vinihsrta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viniḥsṛta' (SLP1 key: viniHsfta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viniHsfta"
+   },
+   {
+    "id": "mw-vrshakapi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vṛṣākapi' (SLP1 key: vfzAkapi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vfzAkapi"
+   },
+   {
+    "id": "mw-ameya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ameya' (SLP1 key: ameya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ameya"
+   },
+   {
+    "id": "mw-ameyatman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ameyātman' (SLP1 key: ameyAtman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ameyAtman"
+   },
+   {
+    "id": "mw-sarvadi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarvādi' (SLP1 key: sarvAdi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarvAdi"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v40",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "अजः", "iast": "ajaḥ"},
+     {"id": "w2", "text": "सर्वेश्वरः", "iast": "sarveśvaraḥ"},
+     {"id": "w3", "text": "सिद्धः", "iast": "siddhaḥ"},
+     {"id": "w4", "text": "सिद्धिः", "iast": "siddhiḥ"},
+     {"id": "w5", "text": "सर्वादिरच्युतः", "iast": "sarvādiracyutaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {"words": [{"id": "w6", "text": "वृषाकपिरमेयात्मा", "iast": "vṛṣākapirameyātmā"}, {"id": "w7", "text": "सर्वयोगविनिःसृतः", "iast": "sarvayogaviniḥsṛtaḥ"}], "end": "॥ ४० ॥", "pada_count": 2}
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w5"],
+    "kind": "theology",
+    "body": {
+     "en": "A hundred names in, the count pauses on *acyuta*. *Cyuta* is fallen, slipped, dropped from its place; *a-cyuta* is the one who has never fallen. In the Mahābhārata the Lord Himself says He never once slipped from His path, and that is why He is called Acyuta. Tradition hears it across all time: He has not slipped, does not slip, and never will slip from what He is. In the traditional count, this name closes the first hundred.",
+     "hi": "सौ नामों के बाद गिनती *अच्युत* पर ठहरती है। *च्युत* यानी गिरा हुआ, फिसला हुआ, अपनी जगह से हटा हुआ; *अ-च्युत* वह है जो कभी नहीं गिरा। महाभारत में भगवान स्वयं कहते हैं कि वे अपने मार्ग से कभी नहीं डिगे, इसीलिए वे अच्युत कहलाते हैं। परम्परा इसे तीनों कालों में पढ़ती है: वे अपने स्वरूप से न कभी डिगे, न डिगते हैं, न कभी डिगेंगे। परम्परागत गिनती में यही नाम पहले सौ नामों को पूरा करता है।"
+    },
+    "citations": [
+     {"source": "mw-acyuta", "locator": "MW acyuta, p. 9", "quote": "not fallen"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 100 (Achyutah)", "quote": "hence I am called Achyuta by that act"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 100 (Achyutah)", "quote": "He was not shaken and is not and will not be shaken from his own glory"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 100 (Achyutah)", "quote": "Thus ends the first hundred."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "name 100", "quote": "One who never loses His inherent nature and powers."}
+    ],
+    "confidence": "high"
+   },
+   {
+    "id": "a2",
+    "refs": ["w6"],
+    "kind": "context",
+    "body": {
+     "en": "An old and puzzling name. In a hymn of the Ṛg Veda, Vṛṣākapi is a half-divine being close to Indra and his queen, and the word seems to say 'man-ape'. Tradition hears it another way: *vṛṣa* is Dharma, which pours out every good thing wished for, and *kapi* is the great Boar, who kept the Earth safe from the flood waters. In the Mahābhārata the Lord says this is why the sage Kaśyapa calls Him Vṛṣākapi.",
+     "hi": "एक पुराना और पहेली-सा नाम। ऋग्वेद के एक सूक्त में वृषाकपि इन्द्र और उनकी रानी के निकट रहने वाला एक अर्ध-दिव्य प्राणी है, और शब्द मानो 'नर-वानर' कहता है। परम्परा इसे दूसरी तरह सुनती है: *वृष* धर्म है, जो हर मनचाही भलाई बरसाता है, और *कपि* महान वराह हैं, जिन्होंने पृथ्वी को प्रलय के जल से बचाया। महाभारत में भगवान कहते हैं कि इसीलिए ऋषि कश्यप उन्हें वृषाकपि कहते हैं।"
+    },
+    "citations": [
+     {"source": "mw-vrshakapi", "locator": "MW vṛṣā-kapi, p. 1013", "quote": "N. of a semi-divine being standing in a partic. relation to Indra and Indrāṇī"},
+     {"source": "mw-vrshakapi", "locator": "MW vṛṣā-kapi, p. 1013", "quote": "of Viṣṇu, MBh."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 101 (Vrishakapih)", "quote": "Dharma is known as (vrisha) by its act of pouring out all desired objects"},
+     {
+      "source": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+      "locator": "name 101 (Vrishakapih)",
+      "quote": "Kapi means the great boar and vrisha means Dharma. Hence, the Progenitor Kasyapa calls me by the appellation Vrishakapi."
+     },
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name 101", "quote": "धर्म और वराहरूप"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w7"],
+    "kind": "theology",
+    "body": {
+     "en": "One long word that points two ways. *Yoga* is a joining: a tie, a contact, and also a path of practice that joins a seeker to God. *Viniḥsṛta* is 'gone out from'. Tradition reads: He has gone out from every tie, so nothing clings to Him; an Upaniṣad says, 'this Person is unattached'. Or no path of practice can reach as far as He is. Read the other way round, He comes out, becomes known, through all the paths the scriptures teach.",
+     "hi": "एक लम्बा शब्द, जो दो ओर इशारा करता है। *योग* है जुड़ना: बन्धन, सम्पर्क, और वह साधना-मार्ग भी जो साधक को भगवान से जोड़ता है। *विनिःसृत* यानी 'से निकला हुआ'। परम्परा पढ़ती है: वे हर बन्धन से निकल चुके हैं, कुछ भी उनसे चिपकता नहीं; उपनिषद कहता है, 'यह पुरुष असंग है'। या वे हर मार्ग की पहुँच से परे हैं। उलटी ओर से पढ़ें, तो शास्त्रों के बताए सभी मार्गों से वही प्रकट होते हैं, जाने जाते हैं।"
+    },
+    "citations": [
+     {"source": "mw-yoga", "locator": "MW yoga, p. 856", "quote": "any junction, union, combination, contact with"},
+     {"source": "mw-vinihsrta", "locator": "MW vi-niḥsṛta, p. 969", "quote": "gone forth or out, issued forth"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 103 (Sarvayogavinisritah)", "quote": "This Person, indeed, is unattached."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 103 (Sarvayogavinisritah)", "quote": "Or he is beyond the reach of the various systems of Yogas taught in the Sastras."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name 103", "quote": "नाना प्रकारके शास्रोक्त साधनोंसे जानने में आनेवाले"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "the Unborn,"},
+      {"refs": ["w2"], "text": "the Lord of all,"},
+      {"refs": ["w3"], "text": "the Perfect One,"},
+      {"refs": ["w4"], "text": "Attainment itself,"},
+      {"refs": ["w5"], "text": "the Beginning of all, the One who never falls away;"}
+     ],
+     [{"refs": ["w6"], "text": "Vṛṣākapi, the One whose nature is beyond measure,"}, {"refs": ["w7"], "text": "the One free of every tie."}]
+    ],
+    "bhavartha": "He was never born, and He is Lord over all. He is perfect from the start, and He is also the goal that every effort reaches. All things begin in Him, and He never slips from what He is. He is Vṛṣākapi; no measure can take in His nature, and nothing can tie Him down."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "अजन्मा,"},
+      {"refs": ["w2"], "text": "सबके स्वामी,"},
+      {"refs": ["w3"], "text": "नित्य सिद्ध,"},
+      {"refs": ["w4"], "text": "स्वयं सिद्धि,"},
+      {"refs": ["w5"], "text": "सबके आदि, कभी न गिरने वाले अच्युत,"}
+     ],
+     [{"refs": ["w6"], "text": "वृषाकपि, अपरिमेय स्वरूप वाले,"}, {"refs": ["w7"], "text": "सब बन्धनों से मुक्त"}, {"refs": ["x2"], "text": "हैं।"}]
+    ],
+    "bhavartha": "उनका कभी जन्म नहीं हुआ, और वे सबके स्वामी हैं। वे सदा से पूर्ण हैं, और वही वह लक्ष्य भी हैं जिस तक हर प्रयत्न पहुँचता है। सब कुछ उन्हीं से आरम्भ होता है, और वे अपने स्वरूप से कभी नहीं डिगते। वे वृषाकपि हैं; कोई माप उनके स्वरूप को नहीं नाप सकता, और कोई बन्धन उन्हें नहीं बाँध पाता।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "अजः", "iast": "ajaḥ"}],
+    "components": [
+     {
+      "sa": "अज",
+      "iast": "aja",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अज", "iast": "aja"},
+      "formation": "a- (not) + ja (born)",
+      "sense": {"dict": "mw", "headword": "a-ja", "gloss": "not born, existing from all eternity"},
+      "meaning": {"en": "unborn", "hi": "अजन्मा"}
+     }
+    ],
+    "meaning": {"en": "the Unborn One, i.e. Viṣṇu", "hi": "अजन्मा, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {"en": "*Ja* is 'born' and the *a-* in front says 'not': He was never born, and never will be.", "hi": "*ज* यानी 'जन्मा', और आगे का *अ-* कहता है 'नहीं': उनका न कभी जन्म हुआ, न कभी होगा।"},
+    "confidence": "high",
+    "sources": ["mw-aja", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "ईश्वरः", "iast": "īśvaraḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + ī → e",
+      "explanation": {
+       "en": "Inside the word, the final a of sarva and the first ī of īśvara merge into e: sarva + īśvara → sarveśvara.",
+       "hi": "शब्द के भीतर सर्व का अन्तिम 'अ' और ईश्वर का 'ई' मिलकर 'ए' बनते हैं: सर्व + ईश्वर → सर्वेश्वर।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     },
+     {
+      "sa": "ईश्वर",
+      "iast": "īśvara",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ईश्वर", "iast": "īśvara"},
+      "sense": {"dict": "mw", "headword": "īśvara", "gloss": "master, lord, prince, king"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "the Lord of all, i.e. Viṣṇu", "hi": "सबके स्वामी, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Sarva* 'all' + *īśvara* 'lord, master': the One who is master over everything, even over every other lord.",
+     "hi": "*सर्व* 'सब' + *ईश्वर* 'स्वामी': वे जो हर चीज़ के स्वामी हैं, दूसरे सभी स्वामियों के भी स्वामी।"
+    },
+    "confidence": "high",
+    "sources": ["mw-sarveshvara", "mw-sarva", "mw-ishvara", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "सिद्धः", "iast": "siddhaḥ"}],
+    "components": [
+     {
+      "sa": "सिद्ध",
+      "iast": "siddha",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "सिध्", "iast": "sidh", "gana": 4, "gloss": {"en": "to succeed, to reach the goal", "hi": "सिद्ध होना, लक्ष्य पाना"}},
+      "formation": "√sidh + kta (past participle)",
+      "sense": {"dict": "mw", "headword": "siddha", "gloss": "perfected, become perfect"},
+      "meaning": {"en": "perfect", "hi": "सिद्ध"}
+     }
+    ],
+    "meaning": {"en": "the Perfect One, ever complete, i.e. Viṣṇu", "hi": "नित्य सिद्ध, सदा पूर्ण, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the One ever settled in His own nature", "hi": "अपने स्वरूप में सदा स्थित"},
+      "note": "swami-krishnananda: 'One ever established in one's own nature'; sastry-1927 (Śaṅkara): 'Being eternally perfect'."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-siddha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "सिद्धिः", "iast": "siddhiḥ"}],
+    "components": [
+     {
+      "sa": "सिद्धि",
+      "iast": "siddhi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "सिध्", "iast": "sidh", "gana": 4, "gloss": {"en": "to succeed, to reach the goal", "hi": "सिद्ध होना, लक्ष्य पाना"}},
+      "formation": "√sidh + ktin (action noun)",
+      "sense": {"dict": "mw", "headword": "siddhi", "gloss": "accomplishment, performance, fulfilment, complete attainment"},
+      "meaning": {"en": "attainment", "hi": "सिद्धि"}
+     }
+    ],
+    "meaning": {"en": "Attainment itself, the goal reached, i.e. Viṣṇu", "hi": "स्वयं सिद्धि, पाया गया लक्ष्य, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Two names from one root, *sidh*, 'to succeed, to reach the goal'. *Siddha* is the one already complete; *siddhi* is the reaching itself, the goal attained.",
+     "hi": "एक ही धातु *सिध्* ('सफल होना, लक्ष्य पाना') से दो नाम। *सिद्ध* वह है जो पहले से पूर्ण है; *सिद्धि* स्वयं पहुँचना है, पाया हुआ लक्ष्य।"
+    },
+    "alternatives": [
+     {"reading": {"en": "the fruit of every effort", "hi": "सबके फलरूप"}, "note": "gita-press: 'सबके फलरूप'; sastry-1927 (Śaṅkara): the only imperishable attainment, as heaven and the rest perish."},
+     {"reading": {"en": "the One who is the awareness in all", "hi": "सबमें चेतना-रूप"}, "note": "swami-krishnananda: 'One who is of the nature of Consciousness in all'."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-siddhi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "आदिः", "iast": "ādiḥ"}, {"sa": "अच्युतः", "iast": "acyutaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "The final a of sarva and the first ā of ādi merge into one long ā: sarva + ādi → sarvādi.", "hi": "सर्व का अन्तिम 'अ' और आदि का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: सर्व + आदि → सर्वादि।"}
+     },
+     {
+      "name": "visarga → r",
+      "rule": "iḥ + a → ir a",
+      "explanation": {
+       "en": "The final ḥ of sarvādiḥ, after i and before the a of acyutaḥ, becomes r: sarvādiḥ + acyutaḥ → sarvādiracyutaḥ.",
+       "hi": "सर्वादिः का अन्तिम ':' 'इ' के बाद और अच्युतः के 'अ' से पहले 'र्' बन जाता है: सर्वादिः + अच्युतः → सर्वादिरच्युतः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     },
+     {
+      "sa": "आदि",
+      "iast": "ādi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+      "sense": {"dict": "mw", "headword": "ādi", "gloss": "beginning, commencement"},
+      "meaning": {"en": "beginning", "hi": "आरम्भ"}
+     },
+     {
+      "sa": "अच्युत",
+      "iast": "acyuta",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "च्यु", "iast": "cyu", "gana": 1, "gloss": {"en": "to fall, to slip away", "hi": "गिरना, डिगना"}},
+      "formation": "a- (not) + cyuta (fallen, √cyu + kta)",
+      "sense": {"dict": "mw", "headword": "acyuta", "gloss": "not fallen"},
+      "meaning": {"en": "unfallen", "hi": "अच्युत"}
+     }
+    ],
+    "meaning": {"en": "the Beginning of all, and the One who never falls away, i.e. Viṣṇu", "hi": "सबके आदि, और कभी न गिरने वाले अच्युत, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Two names in one written word: sarvādiḥ (name 99) and acyutaḥ (name 100).", "hi": "एक लिखे शब्द में दो नाम: सर्वादिः (नाम ९९) और अच्युतः (नाम १००)।"},
+    "confidence": "medium",
+    "sources": ["mw-sarvadi", "mw-adi", "mw-acyuta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "वृषाकपिः", "iast": "vṛṣākapiḥ"}, {"sa": "अमेय", "iast": "ameya"}, {"sa": "आत्मा", "iast": "ātmā"}],
+    "sandhi": [
+     {
+      "name": "visarga → r",
+      "rule": "iḥ + a → ir a",
+      "explanation": {
+       "en": "The final ḥ of vṛṣākapiḥ, after i and before the a of ameya, becomes r: vṛṣākapiḥ + ameyātmā → vṛṣākapirameyātmā.",
+       "hi": "वृषाकपिः का अन्तिम ':' 'इ' के बाद और अमेय के 'अ' से पहले 'र्' बन जाता है: वृषाकपिः + अमेयात्मा → वृषाकपिरमेयात्मा।"
+      }
+     },
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "The final a of ameya and the first ā of ātman merge into one long ā: ameya + ātmā → ameyātmā.",
+       "hi": "अमेय का अन्तिम 'अ' और आत्मा का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: अमेय + आत्मा → अमेयात्मा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "वृषाकपि",
+      "iast": "vṛṣākapi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वृषाकपि", "iast": "vṛṣākapi"},
+      "sense": {"dict": "mw", "headword": "vṛṣā-kapi", "gloss": "of Viṣṇu"},
+      "meaning": {"en": "Vṛṣākapi", "hi": "वृषाकपि"}
+     },
+     {
+      "sa": "अमेय",
+      "iast": "ameya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "मा", "iast": "mā", "gana": 2, "gloss": {"en": "to measure", "hi": "मापना"}},
+      "formation": "a- (not) + meya (to be measured, √mā + yat)",
+      "sense": {"dict": "mw", "headword": "a-meya", "gloss": "immeasurable"},
+      "meaning": {"en": "immeasurable", "hi": "अपरिमेय"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "essence, nature, character"},
+      "meaning": {"en": "nature", "hi": "स्वरूप"}
+     }
+    ],
+    "meaning": {"en": "Vṛṣākapi, and the One whose nature is beyond measure, i.e. Viṣṇu", "hi": "वृषाकपि, और अपरिमेय स्वरूप वाले, अर्थात् विष्णु"},
+    "literal": {"en": "the man-ape; the One whose self is immeasurable", "hi": "नर-वानर; जिनका आत्मा अपरिमेय है"},
+    "epithet": true,
+    "aside": {
+     "en": "*A-meya*, 'not to be measured', + *ātman*, 'self, nature': no measure can take in what He is.",
+     "hi": "*अ-मेय*, 'जिसे मापा न जा सके', + *आत्मन्*, 'स्वरूप': कोई माप उनके स्वरूप तक नहीं पहुँचता।"
+    },
+    "notes": {
+     "en": "Two names in one written word: vṛṣākapiḥ (name 101) and ameyātmā (name 102). Vṛṣākapi is an old name, taken here as one unit; its parts are discussed in the card.",
+     "hi": "एक लिखे शब्द में दो नाम: वृषाकपिः (नाम १०१) और अमेयात्मा (नाम १०२)। वृषाकपि एक पुराना नाम है, यहाँ एक इकाई माना गया है; इसके भागों की चर्चा कार्ड में है।"
+    },
+    "alternatives": [
+     {"reading": {"en": "Dharma and the Boar", "hi": "धर्म और वराह-रूप"}, "note": "sastry-1927 (Śaṅkara): vṛṣa = Dharma, kapi = the great Boar; gita-press: 'धर्म और वराहरूप'."},
+     {"reading": {"en": "the One who showers every wished-for thing", "hi": "सब मनचाही वस्तुएँ बरसाने वाले"}, "note": "swami-krishnananda: 'One who showers all objects of desire'."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vrshakapi", "mw-ameya", "mw-ameyatman", "mw-atman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "योग", "iast": "yoga"}, {"sa": "विनिःसृतः", "iast": "viniḥsṛtaḥ"}],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     },
+     {
+      "sa": "योग",
+      "iast": "yoga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "युज्", "iast": "yuj", "gana": 7, "gloss": {"en": "to yoke, to join", "hi": "जोड़ना"}},
+      "formation": "√yuj + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "yoga", "gloss": "any junction, union, combination, contact with"},
+      "meaning": {"en": "tie", "hi": "बन्धन"}
+     },
+     {
+      "sa": "विनिःसृत",
+      "iast": "viniḥsṛta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "सृ", "iast": "sṛ", "gana": 1, "prefixes": ["vi", "nis"], "gloss": {"en": "to run, to go", "hi": "चलना, जाना"}},
+      "formation": "vi + nis + √sṛ + kta (past participle)",
+      "sense": {"dict": "mw", "headword": "vi-niḥsṛta", "gloss": "gone forth or out, issued forth"},
+      "meaning": {"en": "gone out", "hi": "निकला हुआ"}
+     }
+    ],
+    "meaning": {"en": "the One free of every tie, i.e. Viṣṇu", "hi": "सब बन्धनों से मुक्त, अर्थात् विष्णु"},
+    "literal": {"en": "gone out from all ties", "hi": "सब बन्धनों से निकला हुआ"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "beyond the reach of every path of yoga", "hi": "सब योग-मार्गों की पहुँच से परे"},
+      "note": "sastry-1927 (Śaṅkara), second reading: beyond the reach of the systems of yoga taught in the śāstras."
+     },
+     {
+      "reading": {"en": "known through every means the scriptures teach", "hi": "नाना प्रकार के शास्त्रोक्त साधनों से जाने जाने वाले"},
+      "note": "gita-press: 'नाना प्रकारके शास्रोक्त साधनोंसे जानने में आनेवाले' (viniḥsṛta read as 'coming forth, made known')."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-yoga", "mw-vinihsrta", "mw-sr", "mw-sarva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

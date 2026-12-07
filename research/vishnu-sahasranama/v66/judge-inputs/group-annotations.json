@@ -1,0 +1,605 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-shata",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śata' (SLP1 key: Sata)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Sata"
+   },
+   {
+    "id": "mw-nibha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nibha' (SLP1 key: niBa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=niBa"
+   },
+   {
+    "id": "mw-ishvara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'īśvara' (SLP1 key: ISvara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ISvara"
+   },
+   {
+    "id": "mw-padma",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'padma' (SLP1 key: padma)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=padma"
+   },
+   {
+    "id": "mw-ikshana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'īkṣaṇa' (SLP1 key: IkzaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=IkzaRa"
+   },
+   {
+    "id": "mw-jana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jana' (SLP1 key: jana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jana"
+   },
+   {
+    "id": "mw-anukula",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anukūla' (SLP1 key: anukUla)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anukUla"
+   },
+   {
+    "id": "mw-janeshvara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'janeśvara' (SLP1 key: janeSvara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=janeSvara"
+   },
+   {
+    "id": "mw-padmanibhekshana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'padmanibhekṣaṇa' (SLP1 key: padmaniBekzaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=padmaniBekzaRa"
+   },
+   {
+    "id": "mw-shatavarta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śatāvarta' (SLP1 key: SatAvarta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SatAvarta"
+   },
+   {
+    "id": "mw-shauri",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śauri' (SLP1 key: SOri)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SOri"
+   },
+   {
+    "id": "mw-shura",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śūra' (SLP1 key: SUra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SUra"
+   },
+   {
+    "id": "mw-tara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tāra' (SLP1 key: tAra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tAra"
+   },
+   {
+    "id": "mw-tarana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tāraṇa' (SLP1 key: tAraRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tAraRa"
+   },
+   {
+    "id": "mw-avarta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āvarta' (SLP1 key: Avarta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Avarta"
+   },
+   {
+    "id": "mw-ashoka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aśoka' (SLP1 key: aSoka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aSoka"
+   },
+   {
+    "id": "mw-kula",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kūla' (SLP1 key: kUla)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kUla"
+   },
+   {
+    "id": "mw-padmin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'padmin' (SLP1 key: padmin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=padmin"
+   },
+   {
+    "id": "mw-shoka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śoka' (SLP1 key: Soka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Soka"
+   },
+   {
+    "id": "mw-shuc",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śuc' (SLP1 key: Suc)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Suc"
+   },
+   {
+    "id": "mw-tr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tṝ' (SLP1 key: tF)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tF"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v66",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "अशोकस्तारणस्तारः", "iast": "aśokastāraṇastāraḥ"}, {"id": "w2", "text": "शूरः", "iast": "śūraḥ"}, {"id": "w3", "text": "शौरिर्जनेश्वरः", "iast": "śaurirjaneśvaraḥ"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "अनुकूलः", "iast": "anukūlaḥ"},
+     {"id": "w5", "text": "शतावर्तः", "iast": "śatāvartaḥ"},
+     {"id": "w6", "text": "पद्मी", "iast": "padmī"},
+     {"id": "w7", "text": "पद्मनिभेक्षणः", "iast": "padmanibhekṣaṇaḥ"}
+    ],
+    "end": "॥ ६६ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1"],
+    "kind": "theology",
+    "body": {
+     "en": "Three names, one movement: out of sorrow and over to the far side. *A-śoka* is 'without sorrow'. *Tāraṇa* and *tāra* both grow from *tṝ*, 'to cross': the one who takes you over the water, like a raft. In the traditional explanation the water is the ocean of birth and death, and *Tāra* frees us from the fears of the womb, of being born, of growing old and of dying. *Tāra*, 'the saving one', is also a name for the syllable *om*.",
+     "hi": "तीन नाम, एक ही यात्रा: शोक से निकलकर उस पार तक। *अ-शोक* यानी 'शोक से रहित'। *तारण* और *तार* दोनों *तॄ*, 'पार करना', से बने हैं: जो पानी के पार ले जाए, बेड़े की तरह। पारम्परिक व्याख्या में यह पानी जन्म-मृत्यु का सागर है, और *तार* गर्भ, जन्म, बुढ़ापे और मृत्यु के भय से छुड़ाते हैं। *तार*, 'तारने वाला', ओंकार का भी एक नाम है।"
+    },
+    "citations": [
+     {"source": "mw-ashoka", "locator": "MW aśoka, p. 113,3", "quote": "not feeling sorrow"},
+     {"source": "mw-tara", "locator": "MW tāra, p. 443,3", "quote": "carrying across, a saviour, protector"},
+     {"source": "mw-tara", "locator": "MW tāra, p. 443,3", "quote": "a mystical monosyllable (as om)"},
+     {"source": "mw-tarana", "locator": "MW tāraṇa, p. 444,1", "quote": "a float, raft"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 337", "quote": "337. He who enables one to cross (Taranah). The ocean of Samsara."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 338", "quote": "Of fears attending conception, birth, old age and death."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 37, name 337", "quote": "One who uplifts beings from the ocean of samsara."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w2", "w3"],
+    "kind": "context",
+    "body": {
+     "en": "First a hero, then the hero's grandson. *Śūra* means strong, brave: the Hero. The very next name, *Śauri*, means 'one of Śūra's family', and Śūra was also a real man of the Yādava clan: his son was Vasudeva, and his grandson Kṛṣṇa. So Śauri is Kṛṣṇa, Vasudeva's son. Heard side by side, the two names play on one word: He is the Hero, and He was born into the Hero's house.",
+     "hi": "पहले एक वीर, फिर उस वीर का पोता। *शूर* यानी बलवान, बहादुर: वीर। ठीक अगला नाम *शौरि* है, 'शूर के कुल का', और शूर एक वास्तविक व्यक्ति भी थे, यादव कुल के: उनके पुत्र वसुदेव थे, और पोते कृष्ण। सो शौरि कृष्ण हैं, वसुदेव के पुत्र। साथ-साथ सुनें तो दोनों नाम एक ही शब्द से खेलते हैं: वे स्वयं वीर हैं, और वीर के ही घर में जन्मे।"
+    },
+    "citations": [
+     {"source": "mw-shura", "locator": "MW śūra, p. 1086,1", "quote": "strong, powerful, valiant, heroic, brave"},
+     {"source": "mw-shura", "locator": "MW śūra, p. 1086,1", "quote": "N. of a Yādava, the father of Vasu-deva and grandfather of Kṛṣṇa, MBh."},
+     {"source": "mw-shauri", "locator": "MW śauri, p. 1093,2", "quote": "of Viṣṇu-Kṛṣṇa"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 340", "quote": "340. The son of Sura (Saurih). Born of Vasudeva."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 37, name 340", "quote": "One who was born as Kṛṣṇa, the son of Śūra (i.e. Vasudeva, grandson of Śūra)."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "श्लोक ५०, नाम ३४०", "quote": "श्रीवसुदेवजीके पुत्र"}
+    ],
+    "confidence": "high"
+   },
+   {
+    "id": "a3",
+    "refs": ["w5"],
+    "kind": "theology",
+    "body": {
+     "en": "*Śata* is a hundred; *āvarta* is a turning: a whirl, a whirlpool, a curl of hair. So *Śatāvarta* is 'He of a hundred turnings', a picture that opens more than one way. In the traditional explanation the turnings are His descents: He comes again and again, hundreds of times, to protect dharma. Or He is the breath, moving round through the body's hundred channels. In the epic the word also describes Śiva, with a hundred curls on His head.",
+     "hi": "*शत* यानी सौ; *आवर्त* यानी घुमाव: भँवर, चक्कर, बालों की लट। सो *शतावर्त* हैं 'सौ घुमावों वाले', एक ऐसा चित्र जो कई तरह खुलता है। पारम्परिक व्याख्या में ये घुमाव उनके अवतार हैं: धर्म की रक्षा के लिए वे बार-बार, सैकड़ों बार आते हैं। या वे प्राण हैं, जो शरीर की सौ नाड़ियों में घूमते हैं। महाभारत में यही शब्द शिव के लिए भी आता है, जिनके सिर पर सौ लटें हैं।"
+    },
+    "citations": [
+     {"source": "mw-shata", "locator": "MW śata, p. 1048,3", "quote": "a hundred"},
+     {"source": "mw-avarta", "locator": "MW āvarta, p. 156,1", "quote": "whirl, gulf, whirlpool"},
+     {"source": "mw-avarta", "locator": "MW āvarta, p. 156,1", "quote": "a curl"},
+     {"source": "mw-shatavarta", "locator": "MW śatāvarta, p. 1050,3", "quote": "(on the head; said of Śiva), MBh."},
+     {
+      "source": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+      "locator": "name 343",
+      "quote": "343. He who incarnates hundreds of times (Satvartah). To protect Dharma ; or he who, as Prana, wends through the hundred Nadis (nerves)."
+     },
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 37, name 343", "quote": "One who has had several Avataras or incarnations."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "श्लोक ५०, नाम ३४३", "quote": "धर्मरक्षाके लिये सैकड़ों"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "the Sorrowless, the One who carries across, the Saviour,"},
+      {"refs": ["w2"], "text": "the Hero,"},
+      {"refs": ["w3"], "text": "Śauri of Śūra's line, the Lord of people;"}
+     ],
+     [
+      {"refs": ["w4"], "text": "the Friendly One,"},
+      {"refs": ["w5"], "text": "the One of a hundred turnings,"},
+      {"refs": ["w6"], "text": "the Lotus-bearer,"},
+      {"refs": ["w7"], "text": "the One whose eyes are like lotuses."}
+     ]
+    ],
+    "bhavartha": "He knows no sorrow, and He carries us across; He is the Saviour. He is the Hero, and He is Śauri, Kṛṣṇa born in Śūra's line, the Lord of all people. He is always on our side. He is the One of a hundred turnings; He holds a lotus, and His eyes are like lotuses."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "शोक-रहित, पार उतारने वाले, तारने वाले,"},
+      {"refs": ["w2"], "text": "शूरवीर,"},
+      {"refs": ["w3"], "text": "शूर के वंशज शौरि, लोगों के स्वामी,"}
+     ],
+     [
+      {"refs": ["w4"], "text": "अनुकूल,"},
+      {"refs": ["w5"], "text": "सौ आवर्तों वाले,"},
+      {"refs": ["w6"], "text": "कमल धारण करने वाले,"},
+      {"refs": ["w7"], "text": "कमल-से नेत्रों वाले"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "उन्हें कोई शोक नहीं छूता, और वे हमें पार उतारते हैं; वही तारने वाले हैं। वे शूरवीर हैं, और वे शौरि हैं, शूर के वंश में जन्मे कृष्ण, सब लोगों के स्वामी। वे सदा हमारे अनुकूल हैं। वे सौ आवर्तों वाले हैं; वे हाथ में कमल लिए हैं, और उनके नेत्र कमल जैसे हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "अशोकः", "iast": "aśokaḥ"}, {"sa": "तारणः", "iast": "tāraṇaḥ"}, {"sa": "तारः", "iast": "tāraḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + t → s + t",
+      "explanation": {
+       "en": "The final -ḥ becomes s before the t of the next name, twice: aśokaḥ + tāraṇaḥ + tāraḥ → aśokastāraṇastāraḥ.",
+       "hi": "अन्तिम विसर्ग आगे के 'त' से पहले 'स्' बन जाता है, दो बार: अशोकः + तारणः + तारः → अशोकस्तारणस्तारः।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"}, "meaning": {"en": "without", "hi": "रहित"}},
+     {
+      "sa": "शोक",
+      "iast": "śoka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "शुच्", "iast": "śuc", "gana": 1, "gloss": {"en": "to grieve", "hi": "शोक करना"}},
+      "formation": "√śuc + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "śoka", "gloss": "sorrow, affliction, anguish, pain, trouble, grief"},
+      "meaning": {"en": "sorrow", "hi": "शोक"}
+     },
+     {
+      "sa": "तारण",
+      "iast": "tāraṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "तॄ", "iast": "tṝ", "gana": 1, "gloss": {"en": "to cross over", "hi": "पार करना"}},
+      "formation": "√tṝ, causative tāray- 'make cross', + lyu (the one who does it)",
+      "sense": {"dict": "mw", "headword": "tāraṇa", "gloss": "causing or enabling to cross, helping over a difficulty, liberating, saving"},
+      "meaning": {"en": "carrying across", "hi": "पार उतारने वाले"}
+     },
+     {
+      "sa": "तार",
+      "iast": "tāra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "तॄ", "iast": "tṝ", "gana": 1, "gloss": {"en": "to cross over", "hi": "पार करना"}},
+      "formation": "√tṝ, causative tāray- + ac (the one who does it)",
+      "sense": {"dict": "mw", "headword": "tāra", "gloss": "carrying across, a saviour, protector"},
+      "meaning": {"en": "saviour", "hi": "तारने वाले"}
+     }
+    ],
+    "meaning": {"en": "the Sorrowless, the One who carries across, the Saviour, i.e. Viṣṇu", "hi": "शोक-रहित, पार उतारने वाले, तारने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "aśoka: free from the six afflictions, sorrow and the rest", "hi": "अशोक: शोक आदि छहों विकारों से रहित"},
+      "note": "sastry-1927 (Śaṅkara) 336: 'He is free from the six afflictions, sorrow, etc.'; swami-krishnananda: sorrow, infatuation, hunger, thirst, birth and death."
+     },
+     {
+      "reading": {"en": "tāraṇa: He who carries beings across the ocean of saṃsāra", "hi": "तारण: संसार-सागर से पार उतारने वाले"},
+      "note": "sastry-1927 (Śaṅkara) 337: 'The ocean of Samsara'; swami-krishnananda 337."
+     },
+     {
+      "reading": {"en": "tāra: He who saves from the fears of the womb, birth, old age and death", "hi": "तार: गर्भ, जन्म, जरा और मृत्यु के भय से तारने वाले"},
+      "note": "sastry-1927 (Śaṅkara) 338; swami-krishnananda 338; gita-press 338 (मृत्युरूप भयसे तारनेवाले)."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-ashoka", "mw-shoka", "mw-shuc", "mw-tarana", "mw-tara", "mw-tr", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "शूरः", "iast": "śūraḥ"}],
+    "components": [
+     {
+      "sa": "शूर",
+      "iast": "śūra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "शूर", "iast": "śūra"},
+      "sense": {"dict": "mw", "headword": "śūra", "gloss": "strong, powerful, valiant, heroic, brave"},
+      "meaning": {"en": "valiant", "hi": "वीर"}
+     }
+    ],
+    "meaning": {"en": "the Hero, the Valiant One, i.e. Viṣṇu", "hi": "शूरवीर, पराक्रमी, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "One of great prowess, who fulfils the four aims of life", "hi": "महापराक्रमी, जो धर्म, अर्थ, काम और मोक्ष चारों पुरुषार्थ पूरे करते हैं"},
+      "note": "swami-krishnananda 339: 'who fulfils the four supreme satisfactions of life – Dharma, Artha, Kama and Mokṣa'."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-shura", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "शौरिः", "iast": "śauriḥ"}, {"sa": "जन", "iast": "jana"}, {"sa": "ईश्वरः", "iast": "īśvaraḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "iḥ + j → ir + j",
+      "explanation": {
+       "en": "After i, the final -ḥ of śauriḥ becomes r before the soft j of janeśvaraḥ: śauriḥ + janeśvaraḥ → śaurirjaneśvaraḥ.",
+       "hi": "'इ' के बाद शौरिः का विसर्ग आगे के 'ज' (जनेश्वरः) से पहले 'र्' बन जाता है: शौरिः + जनेश्वरः → शौरिर्जनेश्वरः।"
+      }
+     },
+     {
+      "name": "guṇa",
+      "rule": "a + ī → e",
+      "explanation": {"en": "The final a of jana and the first ī of īśvara merge into e: jana + īśvaraḥ → janeśvaraḥ.", "hi": "जन का अन्तिम 'अ' और ईश्वर का 'ई' मिलकर 'ए' बनते हैं: जन + ईश्वरः → जनेश्वरः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "शौरि",
+      "iast": "śauri",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "शूर", "iast": "śūra", "gloss": {"en": "Śūra, Kṛṣṇa's grandfather", "hi": "शूर, कृष्ण के दादा"}},
+      "formation": "śūra + iñ (a descendant of)",
+      "sense": {"dict": "mw", "headword": "śauri", "gloss": "of Viṣṇu-Kṛṣṇa"},
+      "meaning": {"en": "Śūra's descendant", "hi": "शूर के वंशज"}
+     },
+     {
+      "sa": "जन",
+      "iast": "jana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "जन", "iast": "jana"},
+      "sense": {"dict": "mw", "headword": "jana", "gloss": "creature, living being, man, person"},
+      "meaning": {"en": "people", "hi": "लोग"}
+     },
+     {
+      "sa": "ईश्वर",
+      "iast": "īśvara",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "ईश्", "iast": "īś", "gana": 2, "gloss": {"en": "to own, to rule", "hi": "स्वामी होना"}},
+      "formation": "√īś + varac (one who does it)",
+      "sense": {"dict": "mw", "headword": "īśvara", "gloss": "master, lord, prince, king"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "Śauri, Śūra's descendant, i.e. Kṛṣṇa; the Lord of people", "hi": "शौरि, शूर के वंशज, अर्थात् कृष्ण; लोगों के स्वामी"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "janeśvara: Lord of all beings", "hi": "जनेश्वर: समस्त जीवों के स्वामी"},
+      "note": "sastry-1927 (Śaṅkara) 341: 'The Lord of Beings'; swami-krishnananda 341; gita-press 341: समस्त जीवोंके स्वामी."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shauri", "mw-shura", "mw-jana", "mw-ishvara", "mw-janeshvara", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "अनु", "iast": "anu"}, {"sa": "कूलः", "iast": "kūlaḥ"}],
+    "components": [
+     {"sa": "अनु", "iast": "anu", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "अनु", "iast": "anu"}, "meaning": {"en": "along", "hi": "साथ-साथ"}},
+     {
+      "sa": "कूल",
+      "iast": "kūla",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "कूल", "iast": "kūla"},
+      "sense": {"dict": "mw", "headword": "kūla", "gloss": "a shore, bank"},
+      "meaning": {"en": "bank", "hi": "किनारा"}
+     }
+    ],
+    "meaning": {"en": "the Friendly One, always favourable, i.e. Viṣṇu", "hi": "अनुकूल, सदा हितैषी, अर्थात् विष्णु"},
+    "literal": {"en": "going along the bank, with the current", "hi": "किनारे के साथ-साथ, धारा के अनुसार"},
+    "epithet": true,
+    "aside": {
+     "en": "*Anu-kūla* first means 'along the bank', going with the current; then friendly. Tradition explains: being the Self of all, He goes against no one, as no one works against himself.",
+     "hi": "*अनु-कूल* का पहला अर्थ है 'किनारे के साथ', धारा के साथ बहना; फिर मित्र-भाव। परम्परा कहती है: सबकी आत्मा होने से वे किसी के विरुद्ध नहीं जाते, जैसे कोई अपने ही विरुद्ध नहीं जाता।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "favourable to all because He is the Self of all", "hi": "सबकी आत्मा होने से सबके अनुकूल"},
+      "note": "sastry-1927 (Śaṅkara) 342: 'Because of his being the Self of all'; swami-krishnananda 342; gita-press 342: आत्मारूप होनेसे सबके अनुकूल."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-anukula", "mw-kula", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "शत", "iast": "śata"}, {"sa": "आवर्तः", "iast": "āvartaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "The final a of śata and the first ā of āvarta merge into one long ā: śata + āvartaḥ → śatāvartaḥ.",
+       "hi": "शत का अन्तिम 'अ' और आवर्त का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: शत + आवर्तः → शतावर्तः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "शत",
+      "iast": "śata",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "शत", "iast": "śata"},
+      "sense": {"dict": "mw", "headword": "śata", "gloss": "a hundred"},
+      "meaning": {"en": "hundred", "hi": "सौ"}
+     },
+     {
+      "sa": "आवर्त",
+      "iast": "āvarta",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "वृत्", "iast": "vṛt", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to turn round", "hi": "घूमना"}},
+      "formation": "ā + √vṛt + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "āvarta", "gloss": "turning, winding, turning round, revolving"},
+      "meaning": {"en": "turning", "hi": "घुमाव"}
+     }
+    ],
+    "meaning": {"en": "the One of a hundred turnings, i.e. Viṣṇu", "hi": "सौ आवर्तों (घुमावों) वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who descends hundreds of times to protect dharma", "hi": "धर्म-रक्षा के लिए सैकड़ों अवतार लेने वाले"},
+      "note": "sastry-1927 (Śaṅkara) 343: 'He who incarnates hundreds of times … To protect Dharma'; swami-krishnananda 343; gita-press 343: धर्मरक्षाके लिये सैकड़ों अवतार."
+     },
+     {
+      "reading": {"en": "He who, as the breath, moves through the hundred channels of the body", "hi": "जो प्राण-रूप से शरीर की सौ नाड़ियों में घूमते हैं"},
+      "note": "sastry-1927 (Śaṅkara) 343: 'or he who, as Prana, wends through the hundred Nadis'."
+     },
+     {"reading": {"en": "having a hundred curls (on the head)", "hi": "सिर पर सौ लटों वाले"}, "note": "mw-shatavarta: said of Śiva, MBh.; also m. N. of Viṣṇu."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shatavarta", "mw-shata", "mw-avarta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "पद्मी", "iast": "padmī"}],
+    "components": [
+     {
+      "sa": "पद्मिन्",
+      "iast": "padmin",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पद्म", "iast": "padma", "gloss": {"en": "a lotus", "hi": "कमल"}},
+      "formation": "padma + ini (one who has)",
+      "sense": {"dict": "mw", "headword": "padmin", "gloss": "possessing lotuses"},
+      "meaning": {"en": "lotus-holder", "hi": "कमलधारी"}
+     }
+    ],
+    "meaning": {"en": "the Lotus-bearer, who holds a lotus in His hand, i.e. Viṣṇu", "hi": "हाथ में कमल धारण करने वाले, अर्थात् विष्णु"},
+    "literal": {"en": "the one who has a lotus", "hi": "कमल वाले"},
+    "epithet": true,
+    "aside": {
+     "en": "The lotus is one of the four things He carries in His hands, with conch, discus and mace ([verse 23](#v23-a3)).",
+     "hi": "कमल उन चार वस्तुओं में से एक है जो वे अपने हाथों में लिए रहते हैं: शंख, चक्र और गदा के साथ ([श्लोक २३](#v23-a3))।"
+    },
+    "confidence": "high",
+    "sources": ["mw-padmin", "mw-padma", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "पद्म", "iast": "padma"}, {"sa": "निभ", "iast": "nibha"}, {"sa": "ईक्षणः", "iast": "īkṣaṇaḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + ī → e",
+      "explanation": {
+       "en": "The final a of nibha and the first ī of īkṣaṇa merge into e: padmanibha + īkṣaṇaḥ → padmanibhekṣaṇaḥ.",
+       "hi": "निभ का अन्तिम 'अ' और ईक्षण का 'ई' मिलकर 'ए' बनते हैं: पद्मनिभ + ईक्षणः → पद्मनिभेक्षणः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पद्म",
+      "iast": "padma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पद्म", "iast": "padma"},
+      "sense": {"dict": "mw", "headword": "padma", "gloss": "a lotus"},
+      "meaning": {"en": "lotus", "hi": "कमल"}
+     },
+     {
+      "sa": "निभ",
+      "iast": "nibha",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "भा", "iast": "bhā", "gana": 2, "prefixes": ["ni"], "gloss": {"en": "to shine, to appear", "hi": "चमकना, दिखना"}},
+      "sense": {"dict": "mw", "headword": "nibha", "gloss": "resembling, like, similar"},
+      "meaning": {"en": "like", "hi": "समान"}
+     },
+     {
+      "sa": "ईक्षण",
+      "iast": "īkṣaṇa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "ईक्ष्", "iast": "īkṣ", "gana": 1, "gloss": {"en": "to see, to look", "hi": "देखना"}},
+      "formation": "√īkṣ + lyuṭ",
+      "sense": {"dict": "mw", "headword": "īkṣaṇa", "gloss": "eye"},
+      "meaning": {"en": "eye", "hi": "नेत्र"}
+     }
+    ],
+    "meaning": {"en": "the One whose eyes are like lotuses, i.e. Viṣṇu", "hi": "कमल-से नेत्रों वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "A second lotus name for His eyes: [verse 14](#v14-a3) called Him *Puṇḍarīkākṣa*, lotus-eyed. Here *nibha*, 'like', spells the likeness out.",
+     "hi": "उनके नेत्रों के लिए कमल का दूसरा नाम: [श्लोक १४](#v14-a3) ने उन्हें *पुण्डरीकाक्ष*, कमलनयन कहा था। यहाँ *निभ*, 'समान', यह समानता खोलकर कहता है।"
+    },
+    "alternatives": [{"reading": {"en": "whose gaze is gentle like a lotus", "hi": "कमल के समान कोमल दृष्टि वाले"}, "note": "gita-press 345: कमलके समान कोमळ इृष्टिवाळे."}],
+    "confidence": "medium",
+    "sources": ["mw-padmanibhekshana", "mw-padma", "mw-nibha", "mw-ikshana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

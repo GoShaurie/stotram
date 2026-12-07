@@ -1,0 +1,530 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-sarva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarva' (SLP1 key: sarva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarva"
+   },
+   {
+    "id": "mw-namas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'namas' (SLP1 key: namas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=namas"
+   },
+   {
+    "id": "mw-sarvabhuta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarvabhūta' (SLP1 key: sarvaBUta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarvaBUta"
+   },
+   {
+    "id": "mw-bhuta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhūta' (SLP1 key: BUta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BUta"
+   },
+   {
+    "id": "mw-as",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'as' (SLP1 key: as)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=as"
+   },
+   {
+    "id": "mw-vas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vas' (SLP1 key: vas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vas"
+   },
+   {
+    "id": "mw-nivasa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nivāsa' (SLP1 key: nivAsa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nivAsa"
+   },
+   {
+    "id": "mw-vasudeva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vāsudeva' (SLP1 key: vAsudeva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vAsudeva"
+   },
+   {
+    "id": "mw-traya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'traya' (SLP1 key: traya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=traya"
+   },
+   {
+    "id": "mw-vaas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vās' (SLP1 key: vAs)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vAs"
+   },
+   {
+    "id": "mw-bhuvana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhuvana' (SLP1 key: Buvana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Buvana"
+   },
+   {
+    "id": "mw-bhuvanatraya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhuvanatraya' (SLP1 key: Buvanatraya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Buvanatraya"
+   },
+   {
+    "id": "mw-vasana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vāsana' (SLP1 key: vAsana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vAsana"
+   },
+   {
+    "id": "mw-vasita",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vāsita' (SLP1 key: vAsita)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vAsita"
+   },
+   {
+    "id": "mw-astu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'astu' (SLP1 key: astu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=astu"
+   },
+   {
+    "id": "mw-vasudeva-father",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vasudeva' (SLP1 key: vasudeva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vasudeva"
+   },
+   {
+    "id": "mw-yushmad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yuṣmad' (SLP1 key: yuzmad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yuzmad"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v162",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "वासनाद्वासुदेवस्य", "iast": "vāsanādvāsudevasya"}, {"id": "w2", "text": "वासितं", "iast": "vāsitaṃ"}, {"id": "w3", "text": "भुवनत्रयम्", "iast": "bhuvanatrayam"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "सर्वभूतनिवासोऽसि", "iast": "sarvabhūtanivāso'si"},
+     {"id": "w5", "text": "वासुदेव", "iast": "vāsudeva"},
+     {"id": "w6", "text": "नमोऽस्तु", "iast": "namo'stu"},
+     {"id": "w7", "text": "ते", "iast": "te"}
+    ],
+    "end": "॥ १६२ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "वासनात्", "iast": "vāsanāt"}, {"sa": "वासुदेवस्य", "iast": "vāsudevasya"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + voiced consonant → d",
+      "explanation": {
+       "en": "The final t of vāsanāt becomes d before the v of vāsudevasya: vāsanāt + vāsudevasya → vāsanād vāsudevasya.",
+       "hi": "वासनात् का अन्तिम 'त्' आगे के 'व' (वासुदेवस्य) के कारण 'द्' बन जाता है: वासनात् + वासुदेवस्य → वासनाद्वासुदेवस्य।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "वासन",
+      "iast": "vāsana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "वास्", "iast": "vās", "gana": 10, "gloss": {"en": "to scent, to steep", "hi": "सुगन्धित करना, भिगोना"}},
+      "formation": "√vās + lyuṭ (the act of)",
+      "sense": {"dict": "mw", "headword": "vāsana", "gloss": "the act of perfuming or fumigating, infusing, steeping"},
+      "meaning": {"en": "pervading", "hi": "व्याप्ति"}
+     },
+     {
+      "sa": "वासुदेव",
+      "iast": "vāsudeva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वासुदेव", "iast": "vāsudeva"},
+      "formation": "vasudeva + a: 'son of Vasudeva'",
+      "sense": {"dict": "mw", "headword": "vāsudeva", "gloss": "patr. of Kṛṣṇa"},
+      "meaning": {"en": "Vāsudeva", "hi": "वासुदेव"}
+     }
+    ],
+    "meaning": {"en": "through the pervading presence of Vāsudeva, i.e. Viṣṇu-Kṛṣṇa", "hi": "वासुदेव, अर्थात् विष्णु-कृष्ण, के व्याप्त होने से"},
+    "literal": {"en": "from the steeping of Vāsudeva", "hi": "वासुदेव के रचने-बसने से"},
+    "notes": {
+     "en": "Two words written together. The '-āt' ending of vāsanāt gives the cause: 'because of, through'. vāsudevasya, 'of Vāsudeva', says whose pervading it is.",
+     "hi": "दो शब्द एक साथ लिखे हैं। वासनात् का '-आत्' अन्त कारण बताता है: 'से, के कारण'। वासुदेवस्य, 'वासुदेव का', बताता है कि व्याप्ति किसकी है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "through Vāsudeva's dwelling (in them)", "hi": "वासुदेव के (उनमें) बसने से"},
+      "note": "mw-vasana also records vāsana as 'causing to abide or dwell', 'abiding, abode' (3. vāsana), from vas 'to dwell'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vasana", "mw-vaas", "mw-vasudeva", "mw-vasudeva-father", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "वासितम्", "iast": "vāsitam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of vāsitam becomes the nasal dot (ṃ) before the bh of bhuvanatrayam: vāsitam + bhuvanatrayam → vāsitaṃ bhuvanatrayam.",
+       "hi": "वासितम् का अन्तिम 'म्' आगे के 'भ' (भुवनत्रयम्) के कारण अनुस्वार (ं) बन जाता है: वासितम् + भुवनत्रयम् → वासितं भुवनत्रयम्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "वासित",
+      "iast": "vāsita",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "वास्", "iast": "vās", "gana": 10, "gloss": {"en": "to scent, to steep", "hi": "सुगन्धित करना, भिगोना"}},
+      "formation": "√vās + ta: 'scented, steeped'",
+      "sense": {"dict": "mw", "headword": "vāsita", "gloss": "infused, steeped, perfumed, scented"},
+      "meaning": {"en": "filled", "hi": "भरा हुआ"}
+     }
+    ],
+    "meaning": {"en": "is filled through and through", "hi": "भीतर तक भरा हुआ है"},
+    "literal": {"en": "is steeped, scented", "hi": "रचा-बसा, सुवासित है"},
+    "notes": {
+     "en": "vāsitam is the verb of the first line: 'is steeped, is filled'. It agrees with bhuvanatrayam, the thing that is filled.",
+     "hi": "वासितम् पहली पंक्ति की क्रिया है: 'रचा-बसा है, भरा है'। यह भुवनत्रयम् से मेल खाता है, जो भरा गया है।"
+    },
+    "alternatives": [{"reading": {"en": "is made (His) dwelling", "hi": "(उनका) निवास बनाया गया है"}, "note": "mw-vasita 3. vāsita: 'caused to dwell or live in', from vas 'to dwell'."}],
+    "confidence": "medium",
+    "sources": ["mw-vasita", "mw-vaas", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "भुवन", "iast": "bhuvana"}, {"sa": "त्रयम्", "iast": "trayam"}],
+    "components": [
+     {
+      "sa": "भुवन",
+      "iast": "bhuvana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भुवन", "iast": "bhuvana"},
+      "sense": {"dict": "mw", "headword": "bhuvana", "gloss": "the world, earth"},
+      "meaning": {"en": "world", "hi": "लोक"}
+     },
+     {
+      "sa": "त्रय",
+      "iast": "traya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "त्रय", "iast": "traya"},
+      "sense": {"dict": "mw", "headword": "traya", "gloss": "a triad"},
+      "meaning": {"en": "three", "hi": "तीन"}
+     }
+    ],
+    "meaning": {"en": "the three worlds", "hi": "तीनों लोक"},
+    "aside": {"en": "The three worlds are heaven, the sky between, and the earth: the whole of creation.", "hi": "तीन लोक हैं स्वर्ग, बीच का आकाश, और पृथ्वी: पूरी सृष्टि।"},
+    "confidence": "high",
+    "sources": ["mw-bhuvanatraya", "mw-bhuvana", "mw-traya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "सर्वभूतनिवासः", "iast": "sarvabhūtanivāsaḥ"}, {"sa": "असि", "iast": "asi"}],
+    "sandhi": [
+     {
+      "name": "visarga + pūrvarūpa",
+      "rule": "aḥ + a → o '",
+      "explanation": {
+       "en": "The -aḥ of nivāsaḥ becomes -o before the a of asi, and that a then merges into the o, shown by the mark ऽ: nivāsaḥ + asi → nivāso 'si.",
+       "hi": "निवासः का '-अः' आगे के 'अ' (असि) के कारण 'ओ' बनता है, और फिर वह 'अ' 'ओ' में समा जाता है, जिसे ऽ चिह्न दिखाता है: निवासः + असि → निवासोऽसि।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     },
+     {
+      "sa": "भूत",
+      "iast": "bhūta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भूत", "iast": "bhūta"},
+      "sense": {"dict": "mw", "headword": "bhūta", "gloss": "any living being"},
+      "meaning": {"en": "beings", "hi": "प्राणी"}
+     },
+     {
+      "sa": "निवास",
+      "iast": "nivāsa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "वस्", "iast": "vas", "gana": 1, "prefixes": ["ni"], "gloss": {"en": "to dwell", "hi": "बसना"}},
+      "formation": "ni + √vas + ghañ (a place to live)",
+      "sense": {"dict": "mw", "headword": "nivāsa", "gloss": "dwelling-place, abode, house, habitation"},
+      "meaning": {"en": "home", "hi": "निवास"}
+     },
+     {
+      "sa": "असि",
+      "iast": "asi",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist"},
+      "meaning": {"en": "(You) are", "hi": "(आप) हैं"}
+     }
+    ],
+    "meaning": {"en": "(You, i.e. Vāsudeva) are the home of all beings", "hi": "(आप, अर्थात् वासुदेव) सब प्राणियों के निवास हैं"},
+    "aside": {
+     "en": "Almost the same name as *Bhūtāvāsa*, 'the home of beings', among the thousand ([verse 105](#v105-a1)).",
+     "hi": "हज़ार नामों में आया *भूतावास*, 'प्राणियों का निवास', लगभग यही नाम है ([श्लोक 105](#v105-a1))।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-sarvabhuta", "mw-sarva", "mw-bhuta", "mw-nivasa", "mw-vas", "mw-as", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "वासुदेव", "iast": "vāsudeva"}],
+    "components": [
+     {
+      "sa": "वासुदेव",
+      "iast": "vāsudeva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वासुदेव", "iast": "vāsudeva"},
+      "formation": "vasudeva + a: 'son of Vasudeva'",
+      "sense": {"dict": "mw", "headword": "vāsudeva", "gloss": "patr. of Kṛṣṇa"},
+      "meaning": {"en": "Vāsudeva", "hi": "वासुदेव"}
+     }
+    ],
+    "meaning": {"en": "O Vāsudeva, i.e. Viṣṇu-Kṛṣṇa", "hi": "हे वासुदेव, अर्थात् विष्णु-कृष्ण"},
+    "epithet": true,
+    "aside": {
+     "en": "The name was explained among the thousand ([verse 65](#v65-a2)): the son of Vasudeva, and also heard as the God who dwells in all.",
+     "hi": "यह नाम हज़ार नामों में समझाया गया था ([श्लोक 65](#v65-a2)): वसुदेव के पुत्र, और सबमें बसनेवाले देव भी।"
+    },
+    "confidence": "high",
+    "sources": ["mw-vasudeva", "mw-vasudeva-father", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "नमः", "iast": "namaḥ"}, {"sa": "अस्तु", "iast": "astu"}],
+    "sandhi": [
+     {
+      "name": "visarga + pūrvarūpa",
+      "rule": "aḥ + a → o '",
+      "explanation": {
+       "en": "The -aḥ of namaḥ becomes -o before the a of astu, and that a merges into the o, shown by the mark ऽ: namaḥ + astu → namo 'stu.",
+       "hi": "नमः का '-अः' आगे के 'अ' (अस्तु) के कारण 'ओ' बनता है, और वह 'अ' 'ओ' में समा जाता है, जिसे ऽ चिह्न दिखाता है: नमः + अस्तु → नमोऽस्तु।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "नमस्",
+      "iast": "namas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "नम्", "iast": "nam", "gana": 1, "gloss": {"en": "to bow", "hi": "झुकना"}},
+      "sense": {"dict": "mw", "headword": "namas", "gloss": "bow, obeisance, reverential salutation, adoration"},
+      "meaning": {"en": "bow", "hi": "नमस्कार"}
+     },
+     {
+      "sa": "अस्तु",
+      "iast": "astu",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "sense": {"dict": "mw", "headword": "astu", "gloss": "let it be, be it so"},
+      "meaning": {"en": "let (it) be", "hi": "हो"}
+     }
+    ],
+    "meaning": {"en": "let there be a bow", "hi": "नमस्कार हो"},
+    "confidence": "high",
+    "sources": ["mw-namas", "mw-astu", "mw-as", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "ते", "iast": "te"}],
+    "components": [
+     {
+      "sa": "ते",
+      "iast": "te",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "युष्मद्", "iast": "yuṣmad"},
+      "sense": {"dict": "mw", "headword": "yuṣmad", "gloss": "the base of the 2nd pers. pron."},
+      "meaning": {"en": "to You", "hi": "आपको"}
+     }
+    ],
+    "meaning": {"en": "to You, i.e. Vāsudeva", "hi": "आपको, अर्थात् वासुदेव को"},
+    "notes": {"en": "Here te is the short form of 'to you', the one the bow goes to; not te 'they'.", "hi": "यहाँ ते 'तुम्हें / आपको' का छोटा रूप है, जिसे नमस्कार किया जाता है; 'वे' वाला ते नहीं।"},
+    "confidence": "high",
+    "sources": ["mw-yushmad", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "वासनात्",
+    "iast": "vāsanāt",
+    "morph": {"type": "subanta", "stem": {"sa": "वासन", "iast": "vāsana"}, "gender": "neuter", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "p3"
+   },
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "वासुदेवस्य",
+    "iast": "vāsudevasya",
+    "morph": {"type": "subanta", "stem": {"sa": "वासुदेव", "iast": "vāsudeva"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p1"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "वासितम्",
+    "iast": "vāsitam",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "वासित", "iast": "vāsita"},
+     "gender": "neuter",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "वास्", "iast": "vās", "gana": 10}, "prefixes": [], "suffix": "kta"}
+    },
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "भुवनत्रयम्",
+    "iast": "bhuvanatrayam",
+    "morph": {"type": "subanta", "stem": {"sa": "भुवनत्रय", "iast": "bhuvanatraya"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "karma",
+    "head": "p3"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "सर्वभूतनिवासः",
+    "iast": "sarvabhūtanivāsaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्वभूतनिवास", "iast": "sarvabhūtanivāsa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w4"],
+    "sa": "असि",
+    "iast": "asi",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 2, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p7",
+    "words": ["w5"],
+    "sa": "वासुदेव",
+    "iast": "vāsudeva",
+    "morph": {"type": "subanta", "stem": {"sa": "वासुदेव", "iast": "vāsudeva"}, "gender": "masculine", "case": "vocative", "number": "singular"},
+    "role": "sambodhana",
+    "head": null
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "नमः",
+    "iast": "namaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "नमस्", "iast": "namas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p9"
+   },
+   {
+    "id": "p9",
+    "words": ["w6"],
+    "sa": "अस्तु",
+    "iast": "astu",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p10",
+    "words": ["w7"],
+    "sa": "ते",
+    "iast": "te",
+    "morph": {"type": "subanta", "stem": {"sa": "युष्मद्", "iast": "yuṣmad"}, "case": "dative", "number": "singular"},
+    "role": "sampradāna",
+    "head": "p8"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w3"],
+    "iast": "bhuvana-traya",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "भुवनानां त्रयम्",
+    "meaning": {"en": "the three worlds", "hi": "तीनों लोक"},
+    "note": {"en": "bhuvana 'world' + traya 'a group of three': the three worlds taken together.", "hi": "भुवन 'लोक' + त्रय 'तीन का समूह': तीनों लोक एक साथ।"}
+   },
+   "c2": {
+    "members": ["w4"],
+    "iast": "sarva-bhūta-nivāsa",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "structure": "((sarva-bhūta)-nivāsa)",
+    "vigraha": "सर्वाणि च तानि भूतानि सर्वभूतानि, तेषां निवासः",
+    "meaning": {"en": "the home of all beings", "hi": "सब प्राणियों का निवास"},
+    "note": {
+     "en": "sarva 'all' first joins bhūta 'being' (all beings); then nivāsa 'home' says what He is to them.",
+     "hi": "पहले सर्व 'सब' भूत 'प्राणी' से जुड़ता है (सब प्राणी); फिर निवास 'घर' बताता है कि वे उनके लिए क्या हैं।"
+    }
+   }
+  }
+ }
+}

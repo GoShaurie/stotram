@@ -1,0 +1,404 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v139",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "य", "iast": "ya"},
+     {"id": "w2", "text": "इदं", "iast": "idaṃ"},
+     {"id": "w3", "text": "शृणुयान्नित्यं", "iast": "śṛṇuyānnityaṃ"},
+     {"id": "w4", "text": "यश्चापि", "iast": "yaścāpi"},
+     {"id": "w5", "text": "परिकीर्तयेत्", "iast": "parikīrtayet"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "नाशुभं", "iast": "nāśubhaṃ"},
+     {"id": "w7", "text": "प्राप्नुयात्किञ्चित्सोऽमुत्रेह", "iast": "prāpnuyātkiñcitso'mutreha"},
+     {"id": "w8", "text": "च", "iast": "ca"},
+     {"id": "w9", "text": "मानवः", "iast": "mānavaḥ"}
+    ],
+    "end": "॥ १३९ ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {"c1": {"members": ["w6"], "iast": "a-śubha", "type": "nañ-tatpuruṣa", "vigraha": "न शुभम्", "meaning": {"en": "what is not good: evil, harm", "hi": "जो शुभ नहीं: अशुभ, अनिष्ट"}}},
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "यः",
+    "iast": "yaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p3"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "इदम्",
+    "iast": "idam",
+    "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p3"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "शृणुयात्",
+    "iast": "śṛṇuyāt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "श्रु", "iast": "śru", "gana": 1}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {"id": "p4", "words": ["w3"], "sa": "नित्यम्", "iast": "nityam", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p3"},
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "यः",
+    "iast": "yaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p8"
+   },
+   {"id": "p6", "words": ["w4"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {"id": "p7", "words": ["w4"], "sa": "अपि", "iast": "api", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p8",
+    "words": ["w5"],
+    "sa": "परिकीर्तयेत्",
+    "iast": "parikīrtayet",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "कीर्त्", "iast": "kīrt", "gana": 10}, "prefixes": ["pari"], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {"id": "p9", "words": ["w6"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p10",
+    "words": ["w6"],
+    "sa": "अशुभम्",
+    "iast": "aśubham",
+    "morph": {"type": "subanta", "stem": {"sa": "अशुभ", "iast": "aśubha"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p11"
+   },
+   {
+    "id": "p11",
+    "words": ["w7"],
+    "sa": "प्राप्नुयात्",
+    "iast": "prāpnuyāt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "आप्", "iast": "āp", "gana": 5}, "prefixes": ["pra"], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p12",
+    "words": ["w7"],
+    "sa": "किञ्चित्",
+    "iast": "kiñcit",
+    "morph": {"type": "subanta", "stem": {"sa": "किञ्चित्", "iast": "kiñcit"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p10"
+   },
+   {
+    "id": "p13",
+    "words": ["w7"],
+    "sa": "सः",
+    "iast": "saḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p11"
+   },
+   {"id": "p14", "words": ["w7"], "sa": "अमुत्र", "iast": "amutra", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p11"},
+   {"id": "p15", "words": ["w7"], "sa": "इह", "iast": "iha", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p11"},
+   {"id": "p16", "words": ["w8"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p17",
+    "words": ["w9"],
+    "sa": "मानवः",
+    "iast": "mānavaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "मानव", "iast": "mānava"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p13"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "यः", "iast": "yaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-lopa",
+      "rule": "aḥ + vowel (not a) → a",
+      "explanation": {
+       "en": "The final ḥ of yaḥ drops before the i of idam (next word), and the two words stay apart: yaḥ + idam → ya idam.",
+       "hi": "यः का अन्तिम 'ः' आगे के 'इ' (इदम्) से पहले लुप्त हो जाता है, और दोनों शब्द अलग रहते हैं: यः + इदम् → य इदम्।"
+      }
+     }
+    ],
+    "components": [{"sa": "यद्", "iast": "yad", "pos": "pronoun", "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"}, "meaning": {"en": "who", "hi": "जो"}}],
+    "meaning": {"en": "whoever (hears this)", "hi": "जो (इसे सुनता है)"},
+    "confidence": "high",
+    "sources": ["mbh-critical-edition-13-135", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "इदम्", "iast": "idam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m is written as ṃ before the ś of the next word (śṛṇuyāt): idam → idaṃ.", "hi": "अगले शब्द (शृणुयात्) के 'श' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: इदम् → इदं।"}
+     }
+    ],
+    "meaning": {"en": "this (hymn of the thousand names)", "hi": "इसे (सहस्रनाम को)"},
+    "notes": {
+     "en": "Points back to the thousand names just given; it is also the unspoken object of parikīrtayet.",
+     "hi": "अभी कहे गए हज़ार नामों की ओर संकेत; परिकीर्तयेत् का कर्म भी यही है, जो दोबारा नहीं कहा गया।"
+    },
+    "confidence": "high",
+    "sources": ["mw-idam", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "shri-hari-stotram/v9/w1"
+   },
+   "w3": {
+    "padaccheda": [{"sa": "शृणुयात्", "iast": "śṛṇuyāt"}, {"sa": "नित्यम्", "iast": "nityam"}],
+    "sandhi": [
+     {
+      "name": "anunāsika",
+      "rule": "t + n → n + n",
+      "explanation": {
+       "en": "The final t of śṛṇuyāt becomes n before the n of nityam: śṛṇuyāt + nityam → śṛṇuyān nityam.",
+       "hi": "शृणुयात् का अन्तिम 'त्' आगे के 'न' (नित्यम्) के कारण 'न्' बन जाता है: शृणुयात् + नित्यम् → शृणुयान्नित्यम्।"
+      }
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "The final m of nityam is written as ṃ before the y of yaḥ (next word): nityam → nityaṃ.", "hi": "नित्यम् का अन्तिम 'म्' आगे के 'य' (यः) से पहले अनुस्वार बन जाता है: नित्यम् → नित्यं।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "शृणुयात्",
+      "iast": "śṛṇuyāt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "श्रु", "iast": "śru", "gana": 1, "gloss": {"en": "to hear", "hi": "सुनना"}},
+      "formation": "vidhiliṅ (optative), 3rd person singular, parasmaipada",
+      "sense": {"dict": "mw", "headword": "śru", "gloss": "to hear, listen or attend to anything"},
+      "meaning": {"en": "would hear", "hi": "सुने"}
+     },
+     {
+      "sa": "नित्यम्",
+      "iast": "nityam",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "नित्य", "iast": "nitya"},
+      "formation": "nitya used as an adverb",
+      "sense": {"dict": "mw", "headword": "nitya", "gloss": "continual, perpetual, eternal"},
+      "meaning": {"en": "daily", "hi": "प्रतिदिन"}
+     }
+    ],
+    "meaning": {"en": "hears every day", "hi": "प्रतिदिन सुनता है"},
+    "literal": {"en": "would hear constantly", "hi": "सदा सुने"},
+    "notes": {"en": "Two words: śṛṇuyāt 'would hear' (a 'whoever would…' clause) and nityam 'constantly, daily'.", "hi": "दो शब्द: शृणुयात् 'सुने' ('जो कोई…' वाला वाक्यांश) और नित्यम् 'सदा, प्रतिदिन'।"},
+    "alternatives": [
+     {
+      "reading": {"en": "always hears", "hi": "सदा सुनता है"},
+      "note": "gita-press-vishnu-sahasranama-hindi renders nityam with the hearing as सदा (always); swami-krishnananda and sastry have 'daily' / 'every day'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shru", "mw-nitya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "यः", "iast": "yaḥ"}, {"sa": "च", "iast": "ca"}, {"sa": "अपि", "iast": "api"}],
+    "sandhi": [
+     {
+      "name": "visarga → ś",
+      "rule": "ḥ + c → ś + c",
+      "explanation": {"en": "The final ḥ of yaḥ becomes ś before the c of ca: yaḥ + ca → yaś ca.", "hi": "यः का अन्तिम 'ः' आगे के 'च' के कारण 'श्' बन जाता है: यः + च → यश्च।"}
+     },
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "The a of ca and the a of api merge into a long ā: ca + api → cāpi.", "hi": "च का 'अ' और अपि का 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: च + अपि → चापि।"}
+     }
+    ],
+    "components": [
+     {"sa": "यद्", "iast": "yad", "pos": "pronoun", "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"}, "meaning": {"en": "who", "hi": "जो"}},
+     {"sa": "च", "iast": "ca", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "च", "iast": "ca"}, "meaning": {"en": "and", "hi": "और"}},
+     {
+      "sa": "अपि",
+      "iast": "api",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "अपि", "iast": "api"},
+      "sense": {"dict": "mw", "headword": "api", "gloss": "and, also, moreover, besides"},
+      "meaning": {"en": "also", "hi": "भी"}
+     }
+    ],
+    "meaning": {"en": "and whoever also (recites it)", "hi": "और जो भी (इसका कीर्तन करता है)"},
+    "confidence": "high",
+    "sources": ["mw-api", "mbh-critical-edition-13-135", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "परिकीर्तयेत्", "iast": "parikīrtayet"}],
+    "components": [
+     {
+      "sa": "परिकीर्तयेत्",
+      "iast": "parikīrtayet",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "कीर्त्", "iast": "kīrt", "gana": 10, "prefixes": ["pari"], "gloss": {"en": "to tell, to praise", "hi": "कहना, गुणगान करना"}},
+      "formation": "pari + √kīrt, vidhiliṅ (optative), 3rd person singular, parasmaipada",
+      "sense": {"dict": "mw", "headword": "parikīrt", "gloss": "to proclaim on all sides, announce, relate, celebrate, praise"},
+      "meaning": {"en": "would recite", "hi": "कीर्तन करे"}
+     }
+    ],
+    "meaning": {"en": "recites (it) aloud, sings (its) praise", "hi": "(इसका) कीर्तन करता है, पाठ करता है"},
+    "literal": {"en": "would proclaim on all sides", "hi": "चारों ओर कहे"},
+    "confidence": "medium",
+    "sources": ["mw-parikirt", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w6": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "न", "iast": "na"}, {"sa": "अशुभम्", "iast": "aśubham"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "The a of na and the a of aśubham merge into a long ā: na + aśubham → nāśubham.", "hi": "न का 'अ' और अशुभम् का 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: न + अशुभम् → नाशुभम्।"}
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of aśubham is written as ṃ before the p of prāpnuyāt (next word): aśubham → aśubhaṃ.",
+       "hi": "अशुभम् का अन्तिम 'म्' आगे के 'प' (प्राप्नुयात्) से पहले अनुस्वार बन जाता है: अशुभम् → अशुभं।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "न",
+      "iast": "na",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "न", "iast": "na"},
+      "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"},
+      "meaning": {"en": "not", "hi": "नहीं"}
+     },
+     {
+      "sa": "अशुभ",
+      "iast": "aśubha",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "शुभ", "iast": "śubha"},
+      "formation": "a- (not) + śubha (good, lucky)",
+      "sense": {"dict": "mw", "headword": "aśubha", "gloss": "misfortune, harm, mischief"},
+      "meaning": {"en": "evil", "hi": "अशुभ"}
+     }
+    ],
+    "meaning": {"en": "no evil, nothing bad", "hi": "कोई अशुभ नहीं"},
+    "aside": {
+     "en": "*Aśubha* is the opposite of *śubha*, 'bright, good, lucky'. So it covers bad luck and harm, and also a wrong deed.",
+     "hi": "*अशुभ* *शुभ* ('उजला, अच्छा, मंगलमय') का उलटा है। इसमें दुर्भाग्य और हानि भी आते हैं, और बुरा काम भी।"
+    },
+    "alternatives": [{"reading": {"en": "no sin", "hi": "कोई पाप नहीं"}, "note": "mw-ashubha gives the neuter aśubha also as 'a shameful deed, sin'; the translations in this pack render evil / inauspiciousness / अशुभ."}],
+    "confidence": "high",
+    "sources": ["mw-na-not", "mw-ashubha", "mw-shubha", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "प्राप्नुयात्", "iast": "prāpnuyāt"}, {"sa": "किञ्चित्", "iast": "kiñcit"}, {"sa": "सः", "iast": "saḥ"}, {"sa": "अमुत्र", "iast": "amutra"}, {"sa": "इह", "iast": "iha"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + a → o + ' (avagraha)",
+      "explanation": {
+       "en": "saḥ before the a of amutra becomes so, and the a is swallowed (marked ऽ): saḥ + amutra → so 'mutra.",
+       "hi": "सः आगे के 'अ' (अमुत्र) से पहले 'सो' बन जाता है, और वह 'अ' लुप्त हो जाता है (चिह्न ऽ): सः + अमुत्र → सोऽमुत्र।"
+      }
+     },
+     {
+      "name": "guṇa",
+      "rule": "a + i → e",
+      "explanation": {"en": "The final a of amutra and the i of iha merge into e: amutra + iha → amutreha.", "hi": "अमुत्र का अन्तिम 'अ' और इह का 'इ' मिलकर 'ए' बन जाते हैं: अमुत्र + इह → अमुत्रेह।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "प्राप्नुयात्",
+      "iast": "prāpnuyāt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "आप्", "iast": "āp", "gana": 5, "prefixes": ["pra"], "gloss": {"en": "to reach, to meet with", "hi": "पाना, प्राप्त करना"}},
+      "formation": "pra + √āp, vidhiliṅ (optative), 3rd person singular, parasmaipada",
+      "sense": {"dict": "mw", "headword": "prāp", "gloss": "reach, arrive at, meet with, find"},
+      "meaning": {"en": "would meet with", "hi": "पाए"}
+     },
+     {
+      "sa": "किञ्चित्",
+      "iast": "kiñcit",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "किञ्चित्", "iast": "kiñcit"},
+      "formation": "kim (what) + cit (any)",
+      "sense": {"dict": "mw", "headword": "kiṃcid", "gloss": "something"},
+      "meaning": {"en": "any", "hi": "कुछ भी"}
+     },
+     {"sa": "तद्", "iast": "tad", "pos": "pronoun", "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"}, "meaning": {"en": "that", "hi": "वह"}},
+     {
+      "sa": "अमुत्र",
+      "iast": "amutra",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "अमुत्र", "iast": "amutra"},
+      "sense": {"dict": "mw", "headword": "amutra", "gloss": "in the other world, in the life to come"},
+      "meaning": {"en": "hereafter", "hi": "परलोक में"}
+     },
+     {
+      "sa": "इह",
+      "iast": "iha",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "इह", "iast": "iha"},
+      "sense": {"dict": "mw", "headword": "iha", "gloss": "in this world"},
+      "meaning": {"en": "here", "hi": "यहाँ"}
+     }
+    ],
+    "meaning": {"en": "(no evil) of any kind would that (person) meet with, in the world to come or here", "hi": "वह (मनुष्य) परलोक में या यहाँ कुछ भी (अशुभ) न पाए"},
+    "notes": {
+     "en": "One written word holding five: prāpnuyāt 'would meet with', kiñcit 'any' (going with aśubham), saḥ 'that one' (the man of the 'whoever' clauses), amutra 'in the world to come', iha 'here'.",
+     "hi": "एक लिखे शब्द में पाँच शब्द: प्राप्नुयात् 'पाए', किञ्चित् 'कुछ भी' (अशुभम् के साथ), सः 'वह' ('जो' वाले वाक्यों का मनुष्य), अमुत्र 'परलोक में', इह 'यहाँ'।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-prap", "mw-kimcid", "mw-amutra", "mw-iha", "mbh-critical-edition-13-135", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "च", "iast": "ca"}],
+    "meaning": {"en": "and (joins 'in the world to come' and 'here')", "hi": "और ('परलोक में' और 'यहाँ' को जोड़ता है)"},
+    "confidence": "high",
+    "sources": ["mbh-critical-edition-13-135", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v7/w4"
+   },
+   "w9": {
+    "padaccheda": [{"sa": "मानवः", "iast": "mānavaḥ"}],
+    "components": [
+     {
+      "sa": "मानव",
+      "iast": "mānava",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "मानव", "iast": "mānava"},
+      "formation": "from manu (Manu, the first man)",
+      "sense": {"dict": "mw", "headword": "mānava", "gloss": "a human being, man"},
+      "meaning": {"en": "person", "hi": "मनुष्य"}
+     }
+    ],
+    "meaning": {"en": "person, human being (the one who hears or recites)", "hi": "मनुष्य (जो सुनता या कीर्तन करता है)"},
+    "confidence": "medium",
+    "sources": ["mw-manava", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

@@ -22,7 +22,8 @@ Keep chat updates to one or two lines per verse. The user prefers token-lean, se
 1. **Prepare** (seconds): `C prepare F --verse <v> --tokens "<text.txt with | at extra display-word breaks>"`
    (+ `--kind phalashruti`, `--meter <id>` when needed). It inserts the skeleton, registers sources, locks the text
    (never pass `--confirm`), writes analyzer.json and saves local Monier-Williams entries for the stems it can find.
-   Breaks must fall on clean boundaries; a sandhi junction can't be split.
+   Breaks must fall on clean boundaries; a sandhi junction can't be split. It also writes `R/drafts/known-words.json`:
+   earlier analyses of this verse's words from anywhere in the library, for the drafters to reuse.
 2. *(folded into prepare)*: extra stems at any time with `C dict F --verse <v> --stems a,b --register`.
 3. **Draft**: two **stotram-drafter** agents in ONE message (mode draft, output `R/drafts/a.json` and `R/drafts/b.json`).
    They read `checks/DRAFTING.md`, look up missing stems themselves and self-validate with `C draft-check`.
@@ -31,7 +32,8 @@ Keep chat updates to one or two lines per verse. The user prefers token-lean, se
    **Pipeline:** now run steps 1–3 for the NEXT verse, so its drafters work while this verse is judged.
 5. **Autofix + check**: `C autofix F --verse <v>`, then `C run F --verse <v> --quiet`; `cp R/report.json R/report-r1.json`.
 6. **Judge, one wave**: `C judge-tasks F --verse <v> --grouped --spot T4.1` gives up to 5 tasks (4 groups + a single T4.1).
-   Spawn one **stotram-judge** per task in ONE message, passing the bundle path and the evidence folder.
+   Spawn one **stotram-judge** per task in ONE message, passing the bundle path and the task's `evidence` exactly as given
+   (a folder, or a list of files for judges that don't need dictionary entries). Judges run on Sonnet (agent frontmatter).
    Record each: groups with `C judge-record F --verse <v> --check group`, singles with `--check <ID>` (JSON on stdin).
 7. **Repair, at most once**: if `C run` still shows `fail`s, run `C autofix` first; then, for anything left, one
    **stotram-drafter** in repair mode (with the verse index). Give it the fails, plus flags that two or more judges raised

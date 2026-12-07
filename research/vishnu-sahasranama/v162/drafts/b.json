@@ -1,0 +1,508 @@
+{
+ "id": "v162",
+ "number": 162,
+ "kind": "verse",
+ "concepts": ["divine-names"],
+ "_new_concepts": {
+  "lord-dwells-in-all": {
+   "name": {"en": "The Lord who dwells in all", "hi": "सबमें बसनेवाले भगवान"},
+   "description": {
+    "en": "The Lord lives in every part of the worlds, and every being lives in Him. The closing verses of the Viṣṇu Sahasranāma sing it both ways, playing on the name Vāsudeva.",
+    "hi": "भगवान लोकों के हर भाग में बसते हैं, और हर प्राणी उनमें बसता है। विष्णुसहस्रनाम के अन्तिम श्लोक इसे दोनों ओर से गाते हैं, वासुदेव नाम से खेलते हुए।"
+   }
+  }
+ },
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "वासनाद्वासुदेवस्य", "iast": "vāsanādvāsudevasya"},
+    {"id": "w2", "text": "वासितं", "iast": "vāsitaṃ"},
+    {"id": "w3", "text": "भुवनत्रयम्", "iast": "bhuvanatrayam"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w4", "text": "सर्वभूतनिवासोऽसि", "iast": "sarvabhūtanivāso'si"},
+    {"id": "w5", "text": "वासुदेव", "iast": "vāsudeva"},
+    {"id": "w6", "text": "नमोऽस्तु", "iast": "namo'stu"},
+    {"id": "w7", "text": "ते", "iast": "te"}
+   ],
+   "end": "॥ १६२ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w3"],
+   "iast": "bhuvana-traya",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "भुवनानां त्रयम् भुवनत्रयम्",
+   "meaning": {"en": "the three worlds", "hi": "तीनों लोक"},
+   "note": {
+    "en": "bhuvana 'world' + traya 'a group of three': the group of three worlds, i.e. heaven, the sky between, and the earth.",
+    "hi": "भुवन 'लोक' + त्रय 'तीन का समूह': तीन लोकों का समूह, अर्थात् स्वर्ग, बीच का आकाश और पृथ्वी।"
+   }
+  },
+  "c2": {
+   "members": ["w4"],
+   "iast": "sarva-bhūta-nivāsa",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "structure": "((sarva-bhūta)-nivāsa)",
+   "vigraha": "सर्वाणि भूतानि सर्वभूतानि, तेषां निवासः सर्वभूतनिवासः",
+   "meaning": {"en": "the home of all beings", "hi": "सब प्राणियों का निवास"},
+   "note": {
+    "en": "sarva 'all' + bhūta 'being' make 'all beings'; nivāsa 'home, dwelling-place' is theirs: the place where all beings live.",
+    "hi": "सर्व 'सब' + भूत 'प्राणी' मिलकर 'सब प्राणी'; निवास 'घर, रहने का स्थान' उन्हीं का है: वह स्थान जहाँ सब प्राणी रहते हैं।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "वासनात्",
+   "iast": "vāsanāt",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "वासन", "iast": "vāsana"},
+    "gender": "neuter",
+    "case": "ablative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "वास्", "iast": "vās", "gana": 10}, "prefixes": [], "suffix": "lyuṭ"}
+   },
+   "role": "apādāna",
+   "head": "p3"
+  },
+  {
+   "id": "p2",
+   "words": ["w1"],
+   "sa": "वासुदेवस्य",
+   "iast": "vāsudevasya",
+   "morph": {"type": "subanta", "stem": {"sa": "वासुदेव", "iast": "vāsudeva"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p1"
+  },
+  {
+   "id": "p3",
+   "words": ["w2"],
+   "sa": "वासितम्",
+   "iast": "vāsitam",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "वासित", "iast": "vāsita"},
+    "gender": "neuter",
+    "case": "nominative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "वास्", "iast": "vās", "gana": 10}, "prefixes": [], "suffix": "kta"}
+   },
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p4",
+   "words": ["w3"],
+   "sa": "भुवनत्रयम्",
+   "iast": "bhuvanatrayam",
+   "morph": {"type": "subanta", "stem": {"sa": "भुवनत्रय", "iast": "bhuvanatraya"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "karma",
+   "head": "p3"
+  },
+  {
+   "id": "p5",
+   "words": ["w4"],
+   "sa": "सर्वभूतनिवासः",
+   "iast": "sarvabhūtanivāsaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "सर्वभूतनिवास", "iast": "sarvabhūtanivāsa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p6",
+   "words": ["w4"],
+   "sa": "असि",
+   "iast": "asi",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 2, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p7",
+   "words": ["w5"],
+   "sa": "वासुदेव",
+   "iast": "vāsudeva",
+   "morph": {"type": "subanta", "stem": {"sa": "वासुदेव", "iast": "vāsudeva"}, "gender": "masculine", "case": "vocative", "number": "singular"},
+   "role": "sambodhana",
+   "head": null
+  },
+  {
+   "id": "p8",
+   "words": ["w6"],
+   "sa": "नमः",
+   "iast": "namaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "नमस्", "iast": "namas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p9"
+  },
+  {
+   "id": "p9",
+   "words": ["w6"],
+   "sa": "अस्तु",
+   "iast": "astu",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p10",
+   "words": ["w7"],
+   "sa": "ते",
+   "iast": "te",
+   "morph": {"type": "subanta", "stem": {"sa": "युष्मद्", "iast": "yuṣmad"}, "case": "dative", "number": "singular"},
+   "role": "sampradāna",
+   "head": "p8"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "त्वम्",
+   "iast": "tvam",
+   "morph": {"type": "subanta", "stem": {"sa": "युष्मद्", "iast": "yuṣmad"}, "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p6",
+   "meaning": {"en": "You (O Vāsudeva), the one the verb asi 'are' speaks to", "hi": "आप (हे वासुदेव), जिनसे 'असि' (हो) क्रिया कहती है"}
+  }
+ ],
+ "anvaya": ["p2", "p1", "p4", "p3", "p7", "x1", "p5", "p6", "p10", "p8", "p9"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "Because Vāsudeva fills them,"},
+     {"refs": ["w3"], "text": "the three worlds"},
+     {"refs": ["w2"], "text": "are soaked through with Him."}
+    ],
+    [
+     {"refs": ["x1"], "text": "You"},
+     {"refs": ["w4"], "text": "are the home of all beings;"},
+     {"refs": ["w5"], "text": "O Vāsudeva,"},
+     {"refs": ["w6"], "text": "salutations be"},
+     {"refs": ["w7"], "text": "to You."}
+    ]
+   ],
+   "bhavartha": "Vāsudeva fills the three worlds, and so they are soaked through with Him. And every being lives in Him: He is the home of all. He lives in the worlds, and all that lives, lives in Him. O Vāsudeva, salutations to You."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "वासुदेव के व्याप्त होने से"},
+     {"refs": ["w3"], "text": "तीनों लोक"},
+     {"refs": ["w2"], "text": "उन्हीं से भरे हुए हैं।"}
+    ],
+    [
+     {"refs": ["x1"], "text": "आप"},
+     {"refs": ["w4"], "text": "सब प्राणियों के निवास हैं;"},
+     {"refs": ["w5"], "text": "हे वासुदेव,"},
+     {"refs": ["w7"], "text": "आपको"},
+     {"refs": ["w6"], "text": "नमस्कार है।"}
+    ]
+   ],
+   "bhavartha": "वासुदेव तीनों लोकों में व्याप्त हैं, इसलिए तीनों लोक उन्हीं से भरे हुए हैं। और हर प्राणी उन्हीं में बसता है: वे सबके निवास हैं। वे लोकों में बसते हैं, और जो भी जीता है, वह उनमें बसता है। हे वासुदेव, आपको नमस्कार है।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2"],
+   "kind": "wordplay",
+   "body": {
+    "en": "Listen to the sound: *vāsanād vāsudevasya vāsitaṃ*, then *nivāsa*, then *Vāsudeva* again. The syllable *vās* rings five times in two lines. *Vāsana* is filling a thing with something, the way incense fills a room or cloth is soaked in scent; *vāsita* is what has been filled so. The three worlds are soaked in Vāsudeva. Then *nivāsa*, from *vas*, 'to dwell', turns it round: He fills the worlds, and every being lives in Him.",
+    "hi": "ध्वनि सुनिए: *वासनाद् वासुदेवस्य वासितं*, फिर *निवास*, फिर दोबारा *वासुदेव*। दो पंक्तियों में 'वास' पाँच बार गूँजता है। *वासन* है किसी चीज़ को किसी और चीज़ से भर देना, जैसे धूप की सुगन्ध कमरे में भर जाती है या कपड़ा सुगन्ध में भीग जाता है; *वासित* वह है जो ऐसे भर गया हो। तीनों लोक वासुदेव में भीगे हुए हैं। फिर *निवास*, *वस्* 'बसना' से, बात को पलट देता है: वे लोकों को भरते हैं, और हर प्राणी उन्हीं में बसता है।"
+   },
+   "citations": [
+    {"source": "wikisource-vishnu-sahasranama-stotram", "locator": "phalaśruti śloka 25", "quote": "वासनाद्वासुदेवस्य वासितं भुवनत्रयम्।"},
+    {"source": "mw-vasana", "locator": "MW 1. vāsana, p. 947,2", "quote": "the act of perfuming or fumigating, infusing, steeping"},
+    {"source": "mw-vaas", "locator": "MW 2. vās, p. 947,2", "quote": "to perfume, make fragrant, scent, fumigate, incense, steep"},
+    {"source": "mw-vasita", "locator": "MW 1. vāsita, p. 947,2", "quote": "infused, steeped, perfumed, scented"},
+    {"source": "mw-nivasa", "locator": "MW ni-vāsa, p. 559,1", "quote": "dwelling-place, abode, house, habitation"},
+    {"source": "mw-vas", "locator": "MW 5. vas, p. 932", "quote": "to dwell, live, stop (at a place)"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "phalaśruti verse 25, translation", "quote": "the three worlds are permeated by Him"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w3"],
+   "kind": "variant",
+   "body": {
+    "en": "The line is also found as *vāsitaṃ te jagattrayam*: *jagat*, 'world', in place of *bhuvana*, and a small *te*, 'your'. Then the three worlds filled with Vāsudeva are *your* three worlds, His own. The sense hardly moves, but the little word makes the worlds belong to Him. Printings also differ on who speaks the verse: most give it to Vyāsa, one to Arjuna.",
+    "hi": "यह पंक्ति *वासितं ते जगत्त्रयम्* के रूप में भी मिलती है: *भुवन* की जगह *जगत्* 'संसार', और एक छोटा-सा *ते*, 'आपके'। तब वासुदेव से भरे ये तीनों लोक *आपके* तीनों लोक हैं, उन्हीं के अपने। अर्थ लगभग वही रहता है, पर यह छोटा शब्द लोकों को उनका बना देता है। श्लोक कौन कहता है, इस पर भी पाठ अलग हैं: अधिकतर में व्यास, एक में अर्जुन।"
+   },
+   "citations": [
+    {"source": "wikisource-vishnu-sahasranama-stotram", "locator": "phalaśruti śloka 25", "quote": "वासितं भुवनत्रयम्"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "phalaśruti verse 25", "quote": "वासितं भुवनत्रयम्"},
+    {"source": "stotranidhi-vishnu-sahasranama", "locator": "OCR line 776, phalaśruti 25", "quote": "वासनाद्वासुदेवस्य वासितं भुवनत्रयम्"},
+    {"source": "mbh-critical-edition-13-135", "locator": "appendix 13,135.142d*636, line 1", "quote": "vāsitaṃ te jagattrayam"},
+    {"source": "mbh-kumbhakonam-13-254", "locator": "13.254.147", "quote": "वासितं ते जगत्त्रयम्"},
+    {"source": "wikisource-vishnu-sahasranama-stotram", "locator": "phalaśruti śloka 25, speaker", "quote": "व्यास उवाच।"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "phalaśruti verse 25, speaker", "quote": "व्यास उवाच"},
+    {"source": "stotranidhi-vishnu-sahasranama", "locator": "OCR line 774, speaker", "quote": "व्यास उवाच"},
+    {"source": "mbh-critical-edition-13-135", "locator": "appendix 13,135.142d*636, speaker", "quote": "arjuna uvāca"}
+   ],
+   "confidence": "high"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "वासनात्", "iast": "vāsanāt"}, {"sa": "वासुदेवस्य", "iast": "vāsudevasya"}],
+   "sandhi": [
+    {
+     "name": "jaśtva",
+     "rule": "t + voiced consonant → d",
+     "explanation": {
+      "en": "The final t of vāsanāt becomes d before the v of vāsudevasya: vāsanāt + vāsudevasya → vāsanād vāsudevasya.",
+      "hi": "वासनात् का अन्तिम 'त्' आगे के 'व' (वासुदेवस्य) के कारण 'द्' बन जाता है: वासनात् + वासुदेवस्य → वासनाद्वासुदेवस्य।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "वासन",
+     "iast": "vāsana",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "वास्", "iast": "vās", "gana": 10, "gloss": {"en": "to scent, to steep", "hi": "सुवासित करना, भिगोना"}},
+     "formation": "√vās + lyuṭ (action noun, -ana)",
+     "sense": {"dict": "mw", "headword": "vāsana", "gloss": "the act of perfuming or fumigating, infusing, steeping"},
+     "meaning": {"en": "filling", "hi": "व्याप्ति"}
+    },
+    {
+     "sa": "वासुदेवस्य",
+     "iast": "vāsudevasya",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "वासुदेव", "iast": "vāsudeva"},
+     "sense": {"dict": "mw", "headword": "vāsudeva", "gloss": "patr. of Kṛṣṇa"},
+     "meaning": {"en": "of Vāsudeva", "hi": "वासुदेव के"}
+    }
+   ],
+   "meaning": {"en": "because Vāsudeva fills (them, i.e. the three worlds)", "hi": "वासुदेव के (तीनों लोकों में) व्याप्त होने से"},
+   "literal": {"en": "from the filling of Vāsudeva", "hi": "वासुदेव की व्याप्ति से"},
+   "notes": {
+    "en": "Two words written together: vāsanāt 'from the filling' gives the reason, and vāsudevasya says whose filling it is. This is vāsana, not vāsanā (a lingering impression in the mind), which would not fit here.",
+    "hi": "दो शब्द साथ लिखे हैं: वासनात् 'भरने से' कारण बताता है, और वासुदेवस्य बताता है कि यह किसका भरना है। यह वासन है, वासना (मन में बचा संस्कार) नहीं, जो यहाँ नहीं बैठता।"
+   },
+   "alternatives": [
+    {"reading": {"en": "because Vāsudeva dwells (in them)", "hi": "वासुदेव के (उनमें) बसने से"}, "note": "mw-vasana also lists vāsana 'causing to abide or dwell; abiding, abode', from vas 'to dwell', which matches nivāsa in line 2."}
+   ],
+   "confidence": "medium",
+   "sources": ["mw-vasana", "mw-vaas", "mw-vasudeva", "mw-vaasanaa", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "वासितम्", "iast": "vāsitam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m becomes the nasal dot ṃ before the bh of bhuvanatrayam (next word): vāsitam + bhuvanatrayam → vāsitaṃ bhuvanatrayam.",
+      "hi": "अन्तिम 'म्' आगे के 'भ' (भुवनत्रयम्) के कारण अनुस्वार बन जाता है: वासितम् + भुवनत्रयम् → वासितं भुवनत्रयम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "वासित",
+     "iast": "vāsita",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "वास्", "iast": "vās", "gana": 10, "gloss": {"en": "to scent, to steep", "hi": "सुवासित करना, भिगोना"}},
+     "formation": "√vās + kta (past passive participle)",
+     "sense": {"dict": "mw", "headword": "vāsita", "gloss": "infused, steeped, perfumed, scented"},
+     "meaning": {"en": "filled", "hi": "भरा हुआ"}
+    }
+   ],
+   "meaning": {"en": "are filled through and through (with Him, i.e. Vāsudeva)", "hi": "(उन्हीं से, अर्थात् वासुदेव से) भरे हुए हैं"},
+   "literal": {"en": "steeped, soaked through", "hi": "भीगा हुआ, रचा-बसा"},
+   "alternatives": [
+    {"reading": {"en": "made to dwell, given a home", "hi": "बसाया हुआ"}, "note": "mw-vasita 3. vāsita 'caused to stop or stay, caused to dwell or live in', from vas 'to dwell'; it echoes nivāsa in line 2."},
+    {"reading": {"en": "perfumed, scented", "hi": "सुवासित"}, "note": "mw-vasita 1. vāsita 'perfumed, scented'; the picture behind 'filled'."}
+   ],
+   "confidence": "medium",
+   "sources": ["mw-vasita", "mw-vaas", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+  },
+  "w3": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "भुवन", "iast": "bhuvana"}, {"sa": "त्रयम्", "iast": "trayam"}],
+   "components": [
+    {
+     "sa": "भुवन",
+     "iast": "bhuvana",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "भुवन", "iast": "bhuvana"},
+     "sense": {"dict": "mw", "headword": "bhuvana", "gloss": "the world, earth"},
+     "meaning": {"en": "world", "hi": "लोक"}
+    },
+    {
+     "sa": "त्रय",
+     "iast": "traya",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "त्रय", "iast": "traya"},
+     "sense": {"dict": "mw", "headword": "traya", "gloss": "a triad"},
+     "meaning": {"en": "three", "hi": "तीन"}
+    }
+   ],
+   "meaning": {"en": "the three worlds", "hi": "तीनों लोक"},
+   "aside": {
+    "en": "The three worlds: heaven above, the sky between, and the earth below; together, everything there is.",
+    "hi": "तीन लोक: ऊपर स्वर्ग, बीच में आकाश, और नीचे पृथ्वी; मिलकर, जो कुछ भी है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-bhuvanatraya", "mw-bhuvana", "mw-traya", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+  },
+  "w4": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "भूत", "iast": "bhūta"}, {"sa": "निवासः", "iast": "nivāsaḥ"}, {"sa": "असि", "iast": "asi"}],
+   "sandhi": [
+    {
+     "name": "utva-pūrvarūpa",
+     "rule": "aḥ + a → o '",
+     "explanation": {
+      "en": "nivāsaḥ before the a of asi becomes nivāso, and the a is swallowed, marked by ऽ: nivāsaḥ + asi → nivāso 'si.",
+      "hi": "असि के 'अ' से पहले निवासः 'निवासो' बन जाता है और वह 'अ' लुप्त हो जाता है, जिसे ऽ से दिखाते हैं: निवासः + असि → निवासोऽसि।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "सर्व",
+     "iast": "sarva",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+     "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+     "meaning": {"en": "all", "hi": "सब"}
+    },
+    {
+     "sa": "भूत",
+     "iast": "bhūta",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "भूत", "iast": "bhūta"},
+     "sense": {"dict": "mw", "headword": "bhūta", "gloss": "that which is or exists, any living being"},
+     "meaning": {"en": "beings", "hi": "प्राणी"}
+    },
+    {
+     "sa": "निवास",
+     "iast": "nivāsa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "वस्", "iast": "vas", "gana": 1, "prefixes": ["ni"], "gloss": {"en": "to dwell, to live", "hi": "बसना, रहना"}},
+     "formation": "ni + √vas + ghañ (place noun)",
+     "sense": {"dict": "mw", "headword": "nivāsa", "gloss": "dwelling-place, abode, house, habitation"},
+     "meaning": {"en": "home", "hi": "निवास"}
+    },
+    {
+     "sa": "असि",
+     "iast": "asi",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+     "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+     "meaning": {"en": "(you) are", "hi": "(आप) हैं"}
+    }
+   ],
+   "meaning": {"en": "(You, i.e. Vāsudeva) are the home of all beings", "hi": "(आप, अर्थात् वासुदेव) सब प्राणियों के निवास हैं"},
+   "aside": {
+    "en": "*Nivāsa* is a home, a place to live, from *vas*, 'to dwell'. The first line put Him in the worlds; this one puts every being in Him.",
+    "hi": "*निवास* यानी घर, रहने की जगह, *वस्* 'बसना' से। पहली पंक्ति ने उन्हें लोकों में रखा; यह हर प्राणी को उनमें रखती है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-sarva", "mw-bhuta", "mw-nivasa", "mw-vas", "mw-as", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "वासुदेव", "iast": "vāsudeva"}],
+   "components": [
+    {
+     "sa": "वासुदेव",
+     "iast": "vāsudeva",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "वासुदेव", "iast": "vāsudeva"},
+     "sense": {"dict": "mw", "headword": "vāsudeva", "gloss": "patr. of Kṛṣṇa"},
+     "meaning": {"en": "Vāsudeva", "hi": "वासुदेव"}
+    }
+   ],
+   "meaning": {"en": "O Vāsudeva, i.e. Kṛṣṇa", "hi": "हे वासुदेव, अर्थात् श्रीकृष्ण"},
+   "epithet": true,
+   "aside": {
+    "en": "Vāsudeva is Kṛṣṇa, the son of Vasudeva. Tradition also hears in the name the God who dwells in all, just what this verse sings ([verse 65](#v65-a2)).",
+    "hi": "वासुदेव हैं श्रीकृष्ण, वसुदेव के पुत्र। परम्परा इस नाम में सबमें बसनेवाले भगवान को भी सुनती है, ठीक वही जो यह श्लोक गाता है ([श्लोक ६५](#v65-a2))।"
+   },
+   "confidence": "high",
+   "sources": ["mw-vasudeva", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "नमः", "iast": "namaḥ"}, {"sa": "अस्तु", "iast": "astu"}],
+   "sandhi": [
+    {
+     "name": "utva-pūrvarūpa",
+     "rule": "aḥ + a → o '",
+     "explanation": {
+      "en": "namaḥ before the a of astu becomes namo, and the a is swallowed, marked by ऽ: namaḥ + astu → namo 'stu.",
+      "hi": "अस्तु के 'अ' से पहले नमः 'नमो' बन जाता है और वह 'अ' लुप्त हो जाता है, जिसे ऽ से दिखाते हैं: नमः + अस्तु → नमोऽस्तु।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "नमस्",
+     "iast": "namas",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "नमस्", "iast": "namas"},
+     "sense": {"dict": "mw", "headword": "namas", "gloss": "bow, obeisance, reverential salutation, adoration"},
+     "meaning": {"en": "salutation", "hi": "नमस्कार"}
+    },
+    {
+     "sa": "अस्तु",
+     "iast": "astu",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+     "sense": {"dict": "mw", "headword": "astu", "gloss": "let it be, be it so"},
+     "meaning": {"en": "be", "hi": "हो"}
+    }
+   ],
+   "meaning": {"en": "salutations be", "hi": "नमस्कार हो"},
+   "confidence": "high",
+   "sources": ["mw-namas", "mw-astu", "mw-as", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "ते", "iast": "te"}],
+   "components": [
+    {
+     "sa": "ते",
+     "iast": "te",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "युष्मद्", "iast": "yuṣmad"},
+     "sense": {"dict": "mw", "headword": "yuṣmad", "gloss": "the base of the 2nd pers. pron."},
+     "meaning": {"en": "to You", "hi": "आपको"}
+    }
+   ],
+   "meaning": {"en": "to You, i.e. to Vāsudeva", "hi": "आपको, अर्थात् वासुदेव को"},
+   "notes": {
+    "en": "Here te is the short form of 'to you', not the plural 'they': it answers the call O Vāsudeva just before it.",
+    "hi": "यहाँ ते 'आपको' का छोटा रूप है, बहुवचन 'वे' नहीं: यह ठीक पहले के सम्बोधन 'हे वासुदेव' का उत्तर है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-yushmad", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-07", "by": "ai", "action": "Drafted from evidence pack."}]
+ }
+}

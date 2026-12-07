@@ -1,0 +1,492 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v120",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "भारभृत्", "iast": "bhārabhṛt"},
+     {"id": "w2", "text": "कथितो", "iast": "kathito"},
+     {"id": "w3", "text": "योगी", "iast": "yogī"},
+     {"id": "w4", "text": "योगीशः", "iast": "yogīśaḥ"},
+     {"id": "w5", "text": "सर्वकामदः", "iast": "sarvakāmadaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "आश्रमः", "iast": "āśramaḥ"},
+     {"id": "w7", "text": "श्रमणः", "iast": "śramaṇaḥ"},
+     {"id": "w8", "text": "क्षामः", "iast": "kṣāmaḥ"},
+     {"id": "w9", "text": "सुपर्णो", "iast": "suparṇo"},
+     {"id": "w10", "text": "वायुवाहनः", "iast": "vāyuvāhanaḥ"}
+    ],
+    "end": "॥ १२० ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {"members": ["w1"], "iast": "bhāra-bhṛt", "type": "upapada", "vigraha": "भारं बिभर्ति इति", "meaning": {"en": "the one who bears the load", "hi": "भार उठाने वाले"}},
+   "c2": {
+    "members": ["w4"],
+    "iast": "yogin-īśa",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "योगिनाम् ईशः",
+    "meaning": {"en": "the lord of yogīs", "hi": "योगियों के स्वामी"},
+    "note": {"en": "yogin drops its final n inside a compound, and i + ī merge into ī: yogin + īśa → yogīśa.", "hi": "समास के भीतर योगिन् का अन्तिम न् हट जाता है, और इ + ई मिलकर ई बनते हैं: योगिन् + ईश → योगीश।"}
+   },
+   "c3": {
+    "members": ["w5"],
+    "iast": "sarva-kāma-da",
+    "type": "upapada",
+    "structure": "((sarva-kāma)-da)",
+    "vigraha": "सर्वान् कामान् ददाति इति",
+    "meaning": {"en": "the giver of all wishes", "hi": "सब कामनाएँ देने वाले"},
+    "note": {"en": "sarva-kāma 'all wishes' is the object of -da 'giving', from dā 'to give'.", "hi": "सर्व-काम 'सब कामनाएँ' -द 'देने वाला' (दा 'देना' से) का कर्म है।"}
+   },
+   "c4": {
+    "members": ["w9"],
+    "iast": "su-parṇa",
+    "type": "bahuvrīhi",
+    "vigraha": "शोभनानि पर्णानि यस्य सः",
+    "meaning": {"en": "He whose leaves (or wings) are fine", "hi": "जिनके पत्ते (या पंख) सुन्दर हैं, वे"}
+   },
+   "c5": {"members": ["w10"], "iast": "vāyu-vāhana", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "वायूनां वाहनः", "meaning": {"en": "the Mover of the winds", "hi": "वायुओं को चलानेवाले"}}
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "भारभृत्",
+    "iast": "bhārabhṛt",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "भारभृत्", "iast": "bhārabhṛt"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "भृ", "iast": "bhṛ", "gana": 3}, "prefixes": [], "suffix": "kvip"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "कथितः",
+    "iast": "kathitaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "कथित", "iast": "kathita"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "कथ्", "iast": "kath", "gana": 10}, "prefixes": [], "suffix": "kta"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "योगी",
+    "iast": "yogī",
+    "morph": {"type": "subanta", "stem": {"sa": "योगिन्", "iast": "yogin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "योगीशः",
+    "iast": "yogīśaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "योगीश", "iast": "yogīśa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "सर्वकामदः",
+    "iast": "sarvakāmadaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्वकामद", "iast": "sarvakāmada"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "आश्रमः",
+    "iast": "āśramaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "आश्रम", "iast": "āśrama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "श्रमणः",
+    "iast": "śramaṇaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रमण", "iast": "śramaṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "क्षामः",
+    "iast": "kṣāmaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "क्षाम", "iast": "kṣāma"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w9"],
+    "sa": "सुपर्णः",
+    "iast": "suparṇaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सुपर्ण", "iast": "suparṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w10"],
+    "sa": "वायुवाहनः",
+    "iast": "vāyuvāhanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वायुवाहन", "iast": "vāyuvāhana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "भार", "iast": "bhāra"}, {"sa": "भृत्", "iast": "bhṛt"}],
+    "components": [
+     {
+      "sa": "भार",
+      "iast": "bhāra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भृ", "iast": "bhṛ", "gana": 3, "gloss": {"en": "to bear, to carry", "hi": "धारण करना, उठाना"}},
+      "formation": "√bhṛ + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "bhāra", "gloss": "a burden, load, weight"},
+      "meaning": {"en": "load", "hi": "भार"}
+     },
+     {
+      "sa": "भृत्",
+      "iast": "bhṛt",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "भृ", "iast": "bhṛ", "gana": 3, "gloss": {"en": "to bear, to carry", "hi": "धारण करना, उठाना"}},
+      "formation": "√bhṛ + kvip (doer)",
+      "sense": {"dict": "mw", "headword": "bhṛt", "gloss": "bearing, carrying, bringing, procuring, possessing, wearing, having, nourishing, supporting, maintaining"},
+      "meaning": {"en": "bearer", "hi": "उठाने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Bearer of the load, i.e. Viṣṇu", "hi": "भार उठाने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Tradition pictures the load as the earth itself, which He carries in the form of the serpent Ananta, Ādiśeṣa; it also hears in it the care of His devotees, a load He takes on Himself.",
+     "hi": "परम्परा इस भार को स्वयं पृथ्वी मानती है, जिसे वे शेषनाग (अनन्त) के रूप में उठाते हैं; और अपने भक्तों के योगक्षेम का भार भी, जिसे वे स्वयं उठाते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "who bears the weight of the earth as Ananta (Ādiśeṣa)", "hi": "शेषनाग के रूप में पृथ्वी का भार उठाने वाले"},
+      "note": "sastry-1927 name 847; swami-krishnananda name 847; gita-press ८४७."
+     },
+     {"reading": {"en": "who carries the load of His devotees' welfare", "hi": "अपने भक्तों के योगक्षेम का भार उठाने वाले"}, "note": "gita-press-vishnu-sahasranama-hindi ८४७."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-bharabhrt", "mw-bhara", "mw-bhrt", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "कथितः", "iast": "kathitaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga sandhi",
+      "rule": "aḥ + y → o y",
+      "explanation": {
+       "en": "The ending -aḥ of kathitaḥ becomes -o before the soft y of yogī (next word): kathitaḥ + yogī → kathito yogī.",
+       "hi": "कथितः का अन्त '-अः' आगे के कोमल 'य' (योगी) के कारण '-ओ' बन जाता है: कथितः + योगी → कथितो योगी।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "कथित",
+      "iast": "kathita",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "कथ्", "iast": "kath", "gana": 10, "gloss": {"en": "to tell, to describe", "hi": "कहना, वर्णन करना"}},
+      "formation": "√kath + kta (done to)",
+      "sense": {"dict": "mw", "headword": "kathita", "gloss": "told, related, reckoned"},
+      "meaning": {"en": "spoken of", "hi": "कहा गया"}
+     }
+    ],
+    "meaning": {"en": "the One spoken of, i.e. Viṣṇu", "hi": "जिनका वर्णन किया गया है, अर्थात् विष्णु"},
+    "literal": {"en": "told, described", "hi": "कहा गया, वर्णित"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the One whom the Vedas declare to be the Supreme", "hi": "वेद जिन्हें परम बताते हैं"},
+      "note": "sastry-1927 name 848; swami-krishnananda name 848; gita-press ८४८ (described again and again by the Vedas, śāstras and great souls)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-kathita", "mw-kath", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "योगी", "iast": "yogī"}],
+    "components": [
+     {
+      "sa": "योगिन्",
+      "iast": "yogin",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "युज्", "iast": "yuj", "gana": 7, "gloss": {"en": "to join, to yoke", "hi": "जोड़ना"}},
+      "formation": "yoga + in (one who has)",
+      "sense": {"dict": "mw", "headword": "yogin", "gloss": "a follower of the Yoga system, a Yogin (usually called Yogī) or contemplative saint, devotee, ascetic"},
+      "meaning": {"en": "yogī", "hi": "योगी"}
+     }
+    ],
+    "meaning": {"en": "the Yogī, i.e. Viṣṇu", "hi": "योगी, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Yoga* came as a name of its own in [verse 32](#v32-a1), and *sadā-yogī*, 'ever a yogī', in [verse 47](#verse-47). Tradition reads *yogī* as the One reached by yoga, or the One who rests in His own Self.",
+     "hi": "*योग* अपने आप में एक नाम बनकर [श्लोक 32](#v32-a1) में आया, और *सदा-योगी* [श्लोक 47](#verse-47) में। परम्परा *योगी* को योग से पाए जाने वाले, या अपने ही स्वरूप में स्थित रहने वाले मानती है।"
+    },
+    "alternatives": [
+     {"reading": {"en": "the One reached through knowledge (yoga)", "hi": "ज्ञान (योग) से प्राप्त होने वाले"}, "note": "sastry-1927 name 849; swami-krishnananda name 849."},
+     {"reading": {"en": "ever in samādhi, resting in His own Self", "hi": "नित्य समाधि में स्थित"}, "note": "gita-press ८४९; sastry-1927 name 849 (second reading); swami-krishnananda name 849."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-yogin", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "योगिन्", "iast": "yogin"}, {"sa": "ईशः", "iast": "īśaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "i + ī → ī",
+      "explanation": {
+       "en": "Inside the compound yogin drops its n, and its i joins the ī of īśa into one long ī: yogi + īśa → yogīśa.",
+       "hi": "समास के भीतर योगिन् का न् हट जाता है, और उसका 'इ' ईश के 'ई' से मिलकर एक दीर्घ 'ई' बनता है: योगि + ईश → योगीश।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "योगिन्",
+      "iast": "yogin",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "युज्", "iast": "yuj", "gana": 7, "gloss": {"en": "to join, to yoke", "hi": "जोड़ना"}},
+      "formation": "yoga + in (one who has)",
+      "sense": {"dict": "mw", "headword": "yogin", "gloss": "a follower of the Yoga system, a Yogin (usually called Yogī) or contemplative saint, devotee, ascetic"},
+      "meaning": {"en": "yogī", "hi": "योगी"}
+     },
+     {
+      "sa": "ईश",
+      "iast": "īśa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "ईश्", "iast": "īś", "gana": 2, "gloss": {"en": "to own, to rule", "hi": "स्वामी होना"}},
+      "sense": {"dict": "mw", "headword": "īśa", "gloss": "a ruler, master, lord"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "the Lord of yogīs, i.e. Viṣṇu", "hi": "योगियों के स्वामी, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Other yogīs can be tripped by obstacles and slip from the path. Tradition says this is why He is their Lord: nothing ever shakes Him from yoga.",
+     "hi": "दूसरे योगी विघ्नों से डगमगाकर मार्ग से गिर सकते हैं। परम्परा कहती है कि इसीलिए वे उनके स्वामी हैं: उन्हें योग से कुछ भी नहीं डिगा सकता।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the One never shaken from yoga, unlike yogīs who fall through obstacles", "hi": "जो विघ्नों से कभी योग से नहीं गिरते"},
+      "note": "sastry-1927 name 850; swami-krishnananda name 850."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-yogisha", "mw-yogin", "mw-isha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "काम", "iast": "kāma"}, {"sa": "दः", "iast": "daḥ"}],
+    "components": [
+     {"sa": "सर्व", "iast": "sarva", "pos": "pronoun", "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"}, "meaning": {"en": "all", "hi": "सब"}},
+     {
+      "sa": "काम",
+      "iast": "kāma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "कम्", "iast": "kam", "gana": 1, "gloss": {"en": "to wish, to love", "hi": "चाहना"}},
+      "formation": "√kam + ghañ (action noun)",
+      "meaning": {"en": "wish", "hi": "कामना"}
+     },
+     {
+      "sa": "द",
+      "iast": "da",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "दा", "iast": "dā", "gana": 3, "gloss": {"en": "to give", "hi": "देना"}},
+      "formation": "√dā + ka, after its object",
+      "sense": {"dict": "mw", "headword": "kāmada", "gloss": "giving what is wished, granting desires"},
+      "meaning": {"en": "giver", "hi": "देने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Giver of all wishes, i.e. Viṣṇu", "hi": "सब कामनाएँ पूरी करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "the One from whom the fruit of every deed comes", "hi": "जिनसे सब कर्मों का फल मिलता है"}, "note": "sastry-1927 name 851 (citing Brahmasūtra 3.2.38)."}],
+    "confidence": "high",
+    "sources": ["mw-sarvakamada", "mw-kamada", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "आश्रमः", "iast": "āśramaḥ"}],
+    "components": [
+     {
+      "sa": "आश्रम",
+      "iast": "āśrama",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "श्रम्", "iast": "śram", "gana": 4, "prefixes": ["ā"], "gloss": {"en": "to toil, to grow weary", "hi": "परिश्रम करना, थकना"}},
+      "formation": "ā + √śram + ghañ (place noun)",
+      "sense": {"dict": "mw", "headword": "āśrama", "gloss": "a hermitage, the abode of ascetics"},
+      "meaning": {"en": "hermitage", "hi": "आश्रम"}
+     }
+    ],
+    "meaning": {"en": "the Hermitage, i.e. Viṣṇu", "hi": "आश्रम-रूप, अर्थात् विष्णु"},
+    "alternatives": [
+     {
+      "reading": {"en": "the resting place for all who wander in the forest of saṃsāra", "hi": "संसार-वन में भटकते सबको विश्राम देने वाले"},
+      "note": "sastry-1927 name 852; swami-krishnananda name 852; gita-press ८५२."
+     }
+    ],
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-ashrama", "mw-shram", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "श्रमणः", "iast": "śramaṇaḥ"}],
+    "components": [
+     {
+      "sa": "श्रमण",
+      "iast": "śramaṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "श्रम्", "iast": "śram", "gana": 4, "gloss": {"en": "to toil, to grow weary", "hi": "परिश्रम करना, थकना"}},
+      "formation": "√śram + ana (one who)",
+      "sense": {"dict": "mw", "headword": "śramaṇa", "gloss": "one who performs acts of mortification or austerity, an ascetic, monk, devotee, religious mendicant"},
+      "meaning": {"en": "ascetic", "hi": "तपस्वी"}
+     }
+    ],
+    "meaning": {"en": "the Ascetic, i.e. Viṣṇu", "hi": "तपस्वी, अर्थात् विष्णु"},
+    "literal": {"en": "one who toils", "hi": "श्रम करने वाला"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the One who makes those without wisdom toil and suffer", "hi": "विवेकहीनों और दुष्टों को संतप्त करने वाले"},
+      "note": "sastry-1927 name 853 ('the scorcher of the ignorant'); swami-krishnananda name 853; gita-press ८५३."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shramana", "mw-shram", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "क्षामः", "iast": "kṣāmaḥ"}],
+    "components": [
+     {
+      "sa": "क्षाम",
+      "iast": "kṣāma",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "क्षै", "iast": "kṣai", "gana": 1, "gloss": {"en": "to burn", "hi": "जलना"}},
+      "formation": "√kṣai + kta, with m in place of t",
+      "sense": {"dict": "mw", "headword": "kṣāma", "gloss": "burning to ashes, charring"},
+      "meaning": {"en": "wasting", "hi": "क्षीण करने वाला"}
+     }
+    ],
+    "meaning": {"en": "the One who wears all away, i.e. Viṣṇu", "hi": "सबको क्षीण करने वाले, अर्थात् विष्णु"},
+    "literal": {"en": "burning to ashes; worn thin", "hi": "भस्म करने वाला; क्षीण"},
+    "epithet": true,
+    "aside": {
+     "en": "The same name came in [verse 76](#v76-a3), read there as the One who remains when all else wears away. Here tradition reads it the other way: He wears all beings away at the end.",
+     "hi": "यही नाम [श्लोक 76](#v76-a3) में आया था, जहाँ इसका अर्थ था: सब क्षीण होने पर भी शेष रहने वाले। यहाँ परम्परा इसे उलटा पढ़ती है: अन्त में वे सब प्राणियों को क्षीण कर देते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "who reduces all beings to nothing at the dissolution", "hi": "प्रलयकाल में सब प्रजा का क्षय करने वाले"},
+      "note": "sastry-1927 name 854; swami-krishnananda name 854; gita-press ८५४."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-kshaama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "सु", "iast": "su"}, {"sa": "पर्ण", "iast": "parṇa"}],
+    "sandhi": [
+     {
+      "name": "visarga sandhi",
+      "rule": "aḥ + v → o v",
+      "explanation": {
+       "en": "The ending -aḥ of suparṇaḥ becomes -o before the soft v of vāyuvāhanaḥ (next word): suparṇaḥ + vāyuvāhanaḥ → suparṇo vāyuvāhanaḥ.",
+       "hi": "सुपर्णः का अन्त '-अः' आगे के कोमल 'व' (वायुवाहनः) के कारण '-ओ' बन जाता है: सुपर्णः + वायुवाहनः → सुपर्णो वायुवाहनः।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "सु", "iast": "su", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "सु", "iast": "su"}, "meaning": {"en": "fine", "hi": "सुन्दर"}},
+     {
+      "sa": "पर्ण",
+      "iast": "parṇa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "पर्ण", "iast": "parṇa"},
+      "sense": {"dict": "mw", "headword": "parṇa", "gloss": "a leaf (regarded as the plumage of a tree)"},
+      "meaning": {"en": "leaf", "hi": "पत्ता"}
+     }
+    ],
+    "meaning": {"en": "the Fine-leaved One, i.e. Viṣṇu", "hi": "सुन्दर पत्तों वाले, अर्थात् विष्णु"},
+    "literal": {"en": "He whose leaves (or wings) are fine", "hi": "जिनके पत्ते (या पंख) सुन्दर हैं"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the tree of saṃsāra, rooted in Him, whose leaves are the Vedas", "hi": "वेद-रूपी सुन्दर पत्तों वाले संसार-वृक्ष-स्वरूप"},
+      "note": "sastry-1927 name 855 (citing Gītā 15.1); swami-krishnananda name 855; gita-press ८५५."
+     },
+     {"reading": {"en": "the Fine-winged Bird", "hi": "सुन्दर पंखों वाले पक्षी"}, "note": "mw-suparna ('having beautiful wings'); the sense taken at v50."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-suparna", "mw-parna", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w10": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "वायु", "iast": "vāyu"}, {"sa": "वाहनः", "iast": "vāhanaḥ"}],
+    "meaning": {"en": "the Mover of the winds, i.e. Viṣṇu", "hi": "वायु को चलाने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "The same name came in [verse 65](#verse-65). Here tradition recalls the Taittirīya Upaniṣad: the wind blows out of fear of Him.",
+     "hi": "यही नाम [श्लोक 65](#verse-65) में आया था। यहाँ परम्परा तैत्तिरीय उपनिषद् को याद करती है: उनके भय से ही वायु बहता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He through fear of whom the wind carries all beings", "hi": "जिनके भय से वायु सब प्राणियों को वहन करता है"},
+      "note": "sastry-1927 name 856 (citing Taittirīya Up. 2.8); swami-krishnananda name 856; gita-press ८५६ (gives the wind its power to move)."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-vayuvahana", "mw-vayu", "mw-vahana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v65/w5"
+   }
+  }
+ }
+}

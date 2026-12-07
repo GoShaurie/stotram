@@ -1,0 +1,651 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-adhyaksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'adhyakṣa' (SLP1 key: aDyakza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aDyakza"
+   },
+   {
+    "id": "mw-jna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jña' (SLP1 key: jYa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jYa"
+   },
+   {
+    "id": "mw-mahat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahat' (SLP1 key: mahat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahat"
+   },
+   {
+    "id": "mw-rshi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ṛṣi' (SLP1 key: fzi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=fzi"
+   },
+   {
+    "id": "mw-anta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anta' (SLP1 key: anta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anta"
+   },
+   {
+    "id": "mw-tri",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tri' (SLP1 key: tri)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tri"
+   },
+   {
+    "id": "mw-krt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛt' (SLP1 key: kft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kft"
+   },
+   {
+    "id": "mw-pati",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pati' (SLP1 key: pati)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pati"
+   },
+   {
+    "id": "mw-krtajna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛtajña' (SLP1 key: kftajYa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kftajYa"
+   },
+   {
+    "id": "mw-krta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛta' (SLP1 key: kfta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kfta"
+   },
+   {
+    "id": "mw-kapilacarya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kapilācārya' (SLP1 key: kapilAcArya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kapilAcArya"
+   },
+   {
+    "id": "mw-krtanta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛtānta' (SLP1 key: kftAnta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kftAnta"
+   },
+   {
+    "id": "mw-maharshi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'maharṣi' (SLP1 key: maharzi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=maharzi"
+   },
+   {
+    "id": "mw-mahashrnga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahāśṛṅga' (SLP1 key: mahASfNga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahASfNga"
+   },
+   {
+    "id": "mw-medinipati",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'medinīpati' (SLP1 key: medinIpati)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=medinIpati"
+   },
+   {
+    "id": "mw-tripada",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tripada' (SLP1 key: tripada)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tripada"
+   },
+   {
+    "id": "mw-acarya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ācārya' (SLP1 key: AcArya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=AcArya"
+   },
+   {
+    "id": "mw-kapila",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kapila' (SLP1 key: kapila)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kapila"
+   },
+   {
+    "id": "mw-medini",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'medinī' (SLP1 key: medinI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=medinI"
+   },
+   {
+    "id": "mw-pada-step",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pada' (SLP1 key: pada)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pada"
+   },
+   {
+    "id": "mw-shrnga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śṛṅga' (SLP1 key: SfNga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SfNga"
+   },
+   {
+    "id": "mw-tridasha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tridaśa' (SLP1 key: tridaSa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tridaSa"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v86",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "महर्षिः", "iast": "maharṣiḥ"},
+     {"id": "w2", "text": "कपिलाचार्यः", "iast": "kapilācāryaḥ"},
+     {"id": "w3", "text": "कृतज्ञो", "iast": "kṛtajño"},
+     {"id": "w4", "text": "मेदिनीपतिः", "iast": "medinīpatiḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w5", "text": "त्रिपदस्त्रिदशाध्यक्षो", "iast": "tripadastridaśādhyakṣo"}, {"id": "w6", "text": "महाशृङ्गः", "iast": "mahāśṛṅgaḥ"}, {"id": "w7", "text": "कृतान्तकृत्", "iast": "kṛtāntakṛt"}],
+    "end": "॥ ८६ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1", "w2"],
+    "kind": "context",
+    "body": {
+     "en": "Two words, one name: the great seer Kapila, the teacher. Kapila is the ancient sage remembered as the founder of Sāṅkhya, the teaching that leads to knowledge of the pure Self, and tradition counts him as a form of Viṣṇu. Why 'great' seer? In the traditional explanation the other seers each saw a part of the Veda; Kapila saw the whole of it.",
+     "hi": "दो शब्द, एक नाम: महान् ऋषि, आचार्य कपिल। कपिल वे प्राचीन मुनि हैं जिन्हें सांख्य का प्रवर्तक माना जाता है, वह शिक्षा जो शुद्ध आत्मा का ज्ञान कराती है; परम्परा उन्हें विष्णु का ही एक रूप मानती है। 'महान्' ऋषि क्यों? परम्परागत व्याख्या में बाकी ऋषियों ने वेद का एक-एक अंश देखा; कपिल ने पूरा वेद देखा।"
+    },
+    "citations": [
+     {"source": "mw-kapila", "locator": "MW kapila, p. 250,3", "quote": "considered as the founder of the Sāṃkhya system of philosophy"},
+     {"source": "mw-kapila", "locator": "MW kapila, p. 250,3", "quote": "identified by some with Viṣṇu"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 531", "quote": "as he saw the entire Veda, whereas others saw only a part of it"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 531", "quote": "Sankhya is that which inculcates the knowledge of the pure Atman."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name meanings ५३१", "quote": "सांख्यशास्रके प्रणेता"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 57, name 531", "quote": "Kapila is called Maharshi because he was master of all the Vedas."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w5"],
+    "kind": "wordplay",
+    "body": {
+     "en": "Where do you cut *tridaśa*? As *tri-daśa*, 'three tens', it is the thirty: a round number for the gods, who are counted as thirty-three. Then *Tridaśādhyakṣa* is the Lord in charge of the gods. Tradition also hears *tri-daśā*, 'three states': waking, dreaming and deep sleep. Then He is the One who watches over all three, the witness of every state we pass through.",
+     "hi": "*त्रिदश* को कहाँ तोड़ें? *त्रि-दश*, 'तीन दहाई', यानी तीस: देवताओं के लिए गोल संख्या, जो गिनती में तैंतीस हैं। तब *त्रिदशाध्यक्ष* देवताओं के अध्यक्ष हैं। परम्परा इसे *त्रि-दशा*, 'तीन अवस्थाएँ', भी सुनती है: जाग्रत, स्वप्न और गहरी नींद। तब वे तीनों पर दृष्टि रखने वाले हैं, हमारी हर अवस्था के साक्षी।"
+    },
+    "citations": [
+     {"source": "mw-tridasha", "locator": "MW tridaśa, p. 458,3", "quote": "the 3 × 10 (in round number for 3 × 11) deities"},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name meanings ५३५", "quote": "देवताओंके स्वामी"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 535", "quote": "The Lord of three states (Tridasadhyakshah)."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 57, name 535", "quote": "One who is the witness of the three states of waking, dream and sleep"},
+     {"source": "mw-adhyaksha", "locator": "MW adhyakṣa, p. 23,1", "quote": "an inspector, superintendent"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w6"],
+    "kind": "mythology",
+    "body": {
+     "en": "A horn on a fish. *Śṛṅga* is a horn, and *Mahāśṛṅga* is the One with a great horn: the Fish, Matsya, one of His descents. When an age ends, the waters of the great flood cover everything. Then He swims in those waters as a fish, with a ship tied to His great horn, at play in the flood. Elsewhere the same word names a kind of stag; here the horn belongs to the Lord.",
+     "hi": "मछली के सिर पर सींग। *शृङ्ग* है सींग, और *महाशृङ्ग* वे हैं जिनका सींग विशाल है: मत्स्य, उनका एक अवतार। जब एक युग समाप्त होता है, प्रलय का जल सब कुछ ढक लेता है। तब वे मछली बनकर उस जल में तैरते हैं, अपने विशाल सींग से एक नाव बाँधे, प्रलय के जल में क्रीड़ा करते हुए। दूसरी जगह यही शब्द एक प्रकार के हिरन का नाम है; यहाँ यह सींग भगवान् का है।"
+    },
+    "citations": [
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 536", "quote": "In His fish incarnation, He tied the ship to His great horn and sported in the Pralaya waters."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name meanings ५३६", "quote": "मत्स्यावतारमें महान्‌ सींग . धारण करनेवाले"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 57, name 536", "quote": "One with a great horn."},
+     {"source": "mw-shrnga", "locator": "MW śṛṅga, p. 1087,1", "quote": "the horn of an animal"},
+     {"source": "mw-mahashrnga", "locator": "MW mahāśṛṅga, p. 801,1", "quote": "a species of stag"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "the Great Sage,"},
+      {"refs": ["w2"], "text": "Kapila the Teacher;"},
+      {"refs": ["w3"], "text": "Kṛtajña, the Grateful One;"},
+      {"refs": ["w4"], "text": "Medinīpati, the Lord of the earth;"}
+     ],
+     [
+      {"refs": ["w5"], "text": "Tripada, the One of the three strides; Tridaśādhyakṣa, the Lord of the thirty gods;"},
+      {"refs": ["w6"], "text": "Mahāśṛṅga, the Great-horned One;"},
+      {"refs": ["w7"], "text": "and Kṛtāntakṛt, who brings all that is made to its end."}
+     ]
+    ],
+    "bhavartha": "He is the great sage Kapila, the teacher. He is grateful and keeps in mind whatever is done for Him. He is the lord of the earth. He is the One who took three strides, and He rules over the thirty gods. He is the One with the great horn, and He brings to an end everything that has been made."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "महर्षि (महान् ऋषि)"},
+      {"refs": ["w2"], "text": "कपिलाचार्य (आचार्य कपिल),"},
+      {"refs": ["w3"], "text": "कृतज्ञ (किए हुए को याद रखने वाले),"},
+      {"refs": ["w4"], "text": "मेदिनीपति (पृथ्वी के स्वामी),"}
+     ],
+     [
+      {"refs": ["w5"], "text": "त्रिपद (तीन डगों वाले), त्रिदशाध्यक्ष (तीस देवताओं के स्वामी),"},
+      {"refs": ["w6"], "text": "महाशृङ्ग (विशाल सींग वाले)"},
+      {"refs": ["w7"], "text": "और कृतान्तकृत् (किए हुए का अन्त करने वाले)"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "वे महान् ऋषि हैं, आचार्य कपिल। वे कृतज्ञ हैं, जो कुछ उनके लिए किया जाए उसे याद रखते हैं। वे पृथ्वी के स्वामी हैं। वे तीन डग भरने वाले हैं, और तीस देवताओं के स्वामी हैं। वे विशाल सींग वाले हैं, और जो कुछ बना है, उस सबका अन्त वही करते हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "ऋषि", "iast": "ṛṣi"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "ā + ṛ → ar",
+      "explanation": {"en": "The ā of mahā and the ṛ of ṛṣi merge into ar: mahā + ṛṣi → maharṣi.", "hi": "महा का 'आ' और ऋषि का 'ऋ' मिलकर 'अर्' बनते हैं: महा + ऋषि → महर्षि।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat", "gloss": {"en": "great", "hi": "महान्"}},
+      "formation": "mahat takes the form mahā at the start of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "ऋषि",
+      "iast": "ṛṣi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ऋषि", "iast": "ṛṣi"},
+      "sense": {"dict": "mw", "headword": "ṛṣi", "gloss": "an inspired poet or sage; a seer of the Vedic hymns"},
+      "meaning": {"en": "seer", "hi": "ऋषि"}
+     }
+    ],
+    "meaning": {"en": "the Great Seer, i.e. Kapila, a name of the Lord", "hi": "महर्षि, महान् ऋषि, अर्थात् कपिल (भगवान् का नाम)"},
+    "literal": {"en": "a great seer", "hi": "महान् ऋषि"},
+    "epithet": true,
+    "notes": {
+     "en": "Read with the next word as one name, maharṣiḥ kapilācāryaḥ (name 531 in the traditional count); counted separately it makes two names.",
+     "hi": "अगले शब्द के साथ एक नाम के रूप में पढ़ा जाता है, महर्षिः कपिलाचार्यः (परम्परागत गिनती में नाम ५३१); अलग गिनें तो दो नाम बनते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Great Seer, because He saw the whole Veda while other seers saw only a part", "hi": "महर्षि, क्योंकि उन्होंने पूरा वेद देखा, जबकि अन्य ऋषियों ने उसका एक अंश ही देखा"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya, name 531 (the traditional explanation); swami-krishnananda-vishnu-sahasranama, name 531: 'master of all the Vedas'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-maharshi", "mw-mahat", "mw-rshi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "कपिल", "iast": "kapila"}, {"sa": "आचार्य", "iast": "ācārya"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "The final a of kapila and the ā of ācārya merge into one long ā: kapila + ācārya → kapilācārya.",
+       "hi": "कपिल का अन्तिम 'अ' और आचार्य का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: कपिल + आचार्य → कपिलाचार्य।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "कपिल",
+      "iast": "kapila",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "कपिल", "iast": "kapila"},
+      "sense": {"dict": "mw", "headword": "kapila", "gloss": "N. of an ancient sage, founder of the Sāṃkhya system"},
+      "meaning": {"en": "Kapila", "hi": "कपिल"}
+     },
+     {
+      "sa": "आचार्य",
+      "iast": "ācārya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आचार्य", "iast": "ācārya"},
+      "sense": {"dict": "mw", "headword": "ācārya", "gloss": "a spiritual guide or teacher"},
+      "meaning": {"en": "teacher", "hi": "आचार्य"}
+     }
+    ],
+    "meaning": {"en": "Kapila the Teacher, i.e. the Lord as Kapila", "hi": "आचार्य कपिल, अर्थात् कपिल-रूप भगवान्"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "Kapila, who taught Sāṅkhya, the knowledge of the pure Self", "hi": "कपिल, जिन्होंने सांख्य, शुद्ध आत्मा का ज्ञान, सिखाया"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya, name 531 (the traditional explanation): 'Kapila taught the knowledge of pure Tatva called Sankhya'; gita-press-vishnu-sahasranama-hindi ५३१: सांख्यशास्त्र के प्रणेता."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-kapilacarya", "mw-kapila", "mw-acarya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "कृत", "iast": "kṛta"}, {"sa": "ज्ञ", "iast": "jña"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + soft consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of kṛtajñaḥ becomes -o before the m of medinīpatiḥ: kṛtajñaḥ + medinīpatiḥ → kṛtajño medinīpatiḥ.",
+       "hi": "कृतज्ञः का अन्तिम -अः आगे के 'म' (मेदिनीपतिः) के कारण -ओ बन जाता है: कृतज्ञः + मेदिनीपतिः → कृतज्ञो मेदिनीपतिः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "कृत",
+      "iast": "kṛta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to do, to make", "hi": "करना"}},
+      "formation": "√kṛ + kta (what is done)",
+      "sense": {"dict": "mw", "headword": "kṛta", "gloss": "deed; service done, kind action, benefit"},
+      "meaning": {"en": "deed", "hi": "किया हुआ"}
+     },
+     {
+      "sa": "ज्ञ",
+      "iast": "jña",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "ज्ञा", "iast": "jñā", "gana": 9, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "√jñā + ka (one who knows)",
+      "sense": {"dict": "mw", "headword": "jña", "gloss": "knowing, familiar with"},
+      "meaning": {"en": "knowing", "hi": "जानने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Grateful One, who remembers what is done, i.e. the Lord", "hi": "कृतज्ञ, किए हुए को याद रखने वाले, अर्थात् भगवान्"},
+    "epithet": true,
+    "aside": {
+     "en": "This name came before, in [verse 38](#v38-a3): the Grateful One, who keeps in mind every kindness done.",
+     "hi": "यह नाम पहले भी आया है, [श्लोक ३८](#v38-a3) में: कृतज्ञ, जो की गई हर भलाई याद रखते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the made world (kṛta) and its knower (jña), the Self", "hi": "बना हुआ जगत् (कृत) और उसे जानने वाला (ज्ञ), आत्मा"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya, name 532 (the traditional explanation): 'Krita the created Universe, and Jna the knower, i.e.. Atman'; swami-krishnananda-vishnu-sahasranama, name 532: 'Kruta means the world'."
+     },
+     {
+      "reading": {"en": "He who values His devotees' service so much that He feels in their debt", "hi": "जो अपने भक्तों की सेवा को बहुत मानकर स्वयं को उनका ऋणी समझते हैं"},
+      "note": "gita-press-vishnu-sahasranama-hindi, name ५३२ (the traditional explanation)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-krtajna", "mw-krta", "mw-jna", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w4": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "मेदिनी", "iast": "medinī"}, {"sa": "पति", "iast": "pati"}],
+    "components": [
+     {
+      "sa": "मेदिनी",
+      "iast": "medinī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "मेदिनी", "iast": "medinī"},
+      "sense": {"dict": "mw", "headword": "medinī", "gloss": "the earth, land, soil"},
+      "meaning": {"en": "earth", "hi": "पृथ्वी"}
+     },
+     {
+      "sa": "पति",
+      "iast": "pati",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पति", "iast": "pati"},
+      "sense": {"dict": "mw", "headword": "pati", "gloss": "a master, owner, lord, ruler"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "the Lord of the earth, i.e. the Lord", "hi": "पृथ्वी के स्वामी, अर्थात् भगवान्"},
+    "epithet": true,
+    "aside": {
+     "en": "*Medinī* is the earth, a word that means 'the fertile one'; *pati* is a lord. *Medinīpati* is also an everyday title for a king.",
+     "hi": "*मेदिनी* है पृथ्वी, जिसका अर्थ है 'उपजाऊ'; *पति* है स्वामी। *मेदिनीपति* राजा के लिए भी आम उपाधि है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-medinipati", "mw-medini", "mw-pati", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "त्रिपदः", "iast": "tripadaḥ"}, {"sa": "त्रिदश", "iast": "tridaśa"}, {"sa": "अध्यक्षः", "iast": "adhyakṣaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + t → s + t",
+      "explanation": {
+       "en": "The final -ḥ of tripadaḥ becomes s before the t of tridaśa: tripadaḥ + tridaśa → tripadas tridaśa, written as one word.",
+       "hi": "त्रिपदः का अन्तिम विसर्ग आगे के 'त' (त्रिदश) के कारण 'स्' बन जाता है: त्रिपदः + त्रिदश → त्रिपदस्त्रिदश।"
+      }
+     },
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "The final a of tridaśa and the a of adhyakṣa merge into one long ā: tridaśa + adhyakṣa → tridaśādhyakṣa.",
+       "hi": "त्रिदश का अन्तिम 'अ' और अध्यक्ष का 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: त्रिदश + अध्यक्ष → त्रिदशाध्यक्ष।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + soft consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of tridaśādhyakṣaḥ becomes -o before the m of mahāśṛṅgaḥ: tridaśādhyakṣaḥ + mahāśṛṅgaḥ → tridaśādhyakṣo mahāśṛṅgaḥ.",
+       "hi": "त्रिदशाध्यक्षः का अन्तिम -अः आगे के 'म' (महाशृङ्गः) के कारण -ओ बन जाता है: त्रिदशाध्यक्षः + महाशृङ्गः → त्रिदशाध्यक्षो महाशृङ्गः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "त्रिपद",
+      "iast": "tripada",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "त्रिपद", "iast": "tripada"},
+      "formation": "tri 'three' + pada 'stride'",
+      "sense": {"dict": "mw", "headword": "tripada", "gloss": "three-footed"},
+      "meaning": {"en": "three-strided", "hi": "तीन डगों वाले"}
+     },
+     {
+      "sa": "त्रिदश",
+      "iast": "tridaśa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "त्रिदश", "iast": "tridaśa"},
+      "formation": "tri 'three' + daśa 'ten': the thirty",
+      "sense": {"dict": "mw", "headword": "tridaśa", "gloss": "the 3 × 10 (in round number for 3 × 11) deities"},
+      "meaning": {"en": "the gods", "hi": "देवता"}
+     },
+     {
+      "sa": "अध्यक्ष",
+      "iast": "adhyakṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अध्यक्ष", "iast": "adhyakṣa"},
+      "sense": {"dict": "mw", "headword": "adhyakṣa", "gloss": "an inspector, superintendent"},
+      "meaning": {"en": "overseer", "hi": "अध्यक्ष"}
+     }
+    ],
+    "meaning": {
+     "en": "Tripada, the One of the three strides; Tridaśādhyakṣa, the Lord over the thirty gods (two names of the Lord)",
+     "hi": "त्रिपद, तीन डगों वाले; त्रिदशाध्यक्ष, तीस देवताओं के स्वामी (भगवान् के दो नाम)"
+    },
+    "literal": {"en": "three-footed; overseer of the thirty", "hi": "तीन पैरों वाले; तीस के अध्यक्ष"},
+    "epithet": true,
+    "aside": {
+     "en": "Two names in one written word. *Tripada* is the One whose three strides crossed the three worlds, the dwarf of [verse 46](#v46-a1); an *adhyakṣa* is the one in charge ([verse 44](#v44-a1)).",
+     "hi": "एक लिखे शब्द में दो नाम। *त्रिपद* वे हैं जिनके तीन डगों ने तीनों लोक नाप लिए, [श्लोक ४६](#v46-a1) के वामन; *अध्यक्ष* है जो देखरेख करे ([श्लोक ४४](#v44-a1))।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Tripada: He whose three feet are the three worlds, the cosmic form", "hi": "त्रिपद: त्रिलोकी-रूप तीन पैरों वाले विश्वरूप"},
+      "note": "gita-press-vishnu-sahasranama-hindi, name ५३४ (the traditional explanation); sastry-1927 name 534 quotes the Taittirīya Brāhmaṇa: 'He who stepped (the three worlds) by his strides'. A later gloss there (Vya.) reads the three padas as Om, Tat, Sat."
+     },
+     {
+      "reading": {"en": "Tridaśādhyakṣa: the Lord of the three states (waking, dream and deep sleep), their witness", "hi": "त्रिदशाध्यक्ष: तीनों अवस्थाओं (जाग्रत, स्वप्न, सुषुप्ति) के स्वामी, उनके साक्षी"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya, name 535 (the traditional explanation): 'The Lord of three states'; swami-krishnananda-vishnu-sahasranama, name 535."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-tripada",
+     "mw-pada-step",
+     "mw-tri",
+     "mw-tridasha",
+     "mw-adhyaksha",
+     "gita-press-vishnu-sahasranama-hindi",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama"
+    ]
+   },
+   "w6": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "शृङ्ग", "iast": "śṛṅga"}],
+    "components": [
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat", "gloss": {"en": "great", "hi": "महान्"}},
+      "formation": "mahat takes the form mahā at the start of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great, large, big, huge"},
+      "meaning": {"en": "great", "hi": "विशाल"}
+     },
+     {
+      "sa": "शृङ्ग",
+      "iast": "śṛṅga",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "शृङ्ग", "iast": "śṛṅga"},
+      "sense": {"dict": "mw", "headword": "śṛṅga", "gloss": "the horn of an animal"},
+      "meaning": {"en": "horn", "hi": "सींग"}
+     }
+    ],
+    "meaning": {"en": "the Great-horned One, i.e. the Lord as the Fish (Matsya)", "hi": "विशाल सींग वाले, अर्थात् मत्स्य-रूप भगवान्"},
+    "literal": {"en": "He whose horn is great", "hi": "जिनका सींग विशाल है"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-mahashrnga", "mw-shrnga", "mw-mahat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "compound": "c8",
+    "padaccheda": [{"sa": "कृत", "iast": "kṛta"}, {"sa": "अन्त", "iast": "anta"}, {"sa": "कृत्", "iast": "kṛt"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "The final a of kṛta and the a of anta merge into one long ā: kṛta + anta → kṛtānta.", "hi": "कृत का अन्तिम 'अ' और अन्त का 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: कृत + अन्त → कृतान्त।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "कृत",
+      "iast": "kṛta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to do, to make", "hi": "करना, बनाना"}},
+      "formation": "√kṛ + kta (what is made)",
+      "sense": {"dict": "mw", "headword": "kṛta", "gloss": "done, made, accomplished"},
+      "meaning": {"en": "made", "hi": "बना हुआ"}
+     },
+     {
+      "sa": "अन्त",
+      "iast": "anta",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अन्त", "iast": "anta"},
+      "sense": {"dict": "mw", "headword": "anta", "gloss": "end, conclusion"},
+      "meaning": {"en": "end", "hi": "अन्त"}
+     },
+     {
+      "sa": "कृत्",
+      "iast": "kṛt",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make, to do", "hi": "करना"}},
+      "formation": "√kṛ + kvip (one who makes), only at the end of a compound",
+      "sense": {"dict": "mw", "headword": "kṛt", "gloss": "making, doing, performing, accomplishing"},
+      "meaning": {"en": "maker", "hi": "करने वाला"}
+     }
+    ],
+    "meaning": {"en": "He who brings what is made to its end, i.e. the Lord", "hi": "बने हुए का अन्त करने वाले, अर्थात् भगवान्"},
+    "epithet": true,
+    "aside": {
+     "en": "*Kṛta* is what is made, *anta* the end, *kṛt* the maker. *Kṛtānta* is also a name of Death, so tradition hears a second sense: the One who puts an end to Death himself.",
+     "hi": "*कृत* है बना हुआ, *अन्त* है अन्त, *कृत्* करने वाला। *कृतान्त* यम (मृत्यु) का भी नाम है, इसलिए परम्परा दूसरा अर्थ भी सुनती है: जो स्वयं मृत्यु का अन्त करते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who makes an end of Death (kṛtānta) himself", "hi": "जो स्वयं मृत्यु (कृतान्त) का अन्त करते हैं"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya, name 537 (the traditional explanation): 'Or of Death himself'; mw-krtanta: 'death personified, N. of Yama'."
+     },
+     {
+      "reading": {"en": "He who ends all the karma of those who remember Him", "hi": "स्मरण करने वालों के समस्त कर्मों का अन्त करने वाले"},
+      "note": "gita-press-vishnu-sahasranama-hindi, name ५३७ (the traditional explanation)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-krtanta", "mw-krta", "mw-anta", "mw-krt", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

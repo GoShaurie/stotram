@@ -1,0 +1,491 @@
+{
+ "id": "v4",
+ "number": 4,
+ "kind": "verse",
+ "concepts": ["guru-parampara"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "व्यासाय", "iast": "vyāsāya"},
+    {"id": "w2", "text": "विष्णुरूपाय", "iast": "viṣṇurūpāya"},
+    {"id": "w3", "text": "व्यासरूपाय", "iast": "vyāsarūpāya"},
+    {"id": "w4", "text": "विष्णवे", "iast": "viṣṇave"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "नमो", "iast": "namo"},
+    {"id": "w6", "text": "वै", "iast": "vai"},
+    {"id": "w7", "text": "ब्रह्मनिधये", "iast": "brahmanidhaye"},
+    {"id": "w8", "text": "वासिष्ठाय", "iast": "vāsiṣṭhāya"},
+    {"id": "w9", "text": "नमो", "iast": "namo"},
+    {"id": "w10", "text": "नमः", "iast": "namaḥ"}
+   ],
+   "end": "॥ ४ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w2"],
+   "iast": "viṣṇu-rūpa",
+   "type": "bahuvrīhi",
+   "vigraha": "विष्णुः रूपं यस्य सः, तस्मै",
+   "meaning": {"en": "to him whose form is Viṣṇu, i.e. Vyāsa", "hi": "उन्हें, जिनका रूप विष्णु है, अर्थात् व्यास को"}
+  },
+  "c2": {
+   "members": ["w3"],
+   "iast": "vyāsa-rūpa",
+   "type": "bahuvrīhi",
+   "vigraha": "व्यासः रूपं यस्य सः, तस्मै",
+   "meaning": {"en": "to him whose form is Vyāsa, i.e. Viṣṇu", "hi": "उन्हें, जिनका रूप व्यास है, अर्थात् विष्णु को"}
+  },
+  "c3": {
+   "members": ["w7"],
+   "iast": "brahma-nidhi",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "ब्रह्मणः निधिः, तस्मै",
+   "meaning": {"en": "to the treasure-house of the Veda", "hi": "वेद-ज्ञान के भण्डार को"}
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "व्यासाय",
+   "iast": "vyāsāya",
+   "morph": {"type": "subanta", "stem": {"sa": "व्यास", "iast": "vyāsa"}, "gender": "masculine", "case": "dative", "number": "singular"},
+   "role": "sampradāna",
+   "head": "p5"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "विष्णुरूपाय",
+   "iast": "viṣṇurūpāya",
+   "morph": {"type": "subanta", "stem": {"sa": "विष्णुरूप", "iast": "viṣṇurūpa"}, "gender": "masculine", "case": "dative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "व्यासरूपाय",
+   "iast": "vyāsarūpāya",
+   "morph": {"type": "subanta", "stem": {"sa": "व्यासरूप", "iast": "vyāsarūpa"}, "gender": "masculine", "case": "dative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p4"
+  },
+  {
+   "id": "p4",
+   "words": ["w4"],
+   "sa": "विष्णवे",
+   "iast": "viṣṇave",
+   "morph": {"type": "subanta", "stem": {"sa": "विष्णु", "iast": "viṣṇu"}, "gender": "masculine", "case": "dative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p5",
+   "words": ["w5"],
+   "sa": "नमः",
+   "iast": "namaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "नमस्", "iast": "namas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p6",
+   "words": ["w6"],
+   "sa": "वै",
+   "iast": "vai",
+   "morph": {"type": "avyaya"},
+   "role": "nipāta",
+   "head": "p5"
+  },
+  {
+   "id": "p7",
+   "words": ["w7"],
+   "sa": "ब्रह्मनिधये",
+   "iast": "brahmanidhaye",
+   "morph": {"type": "subanta", "stem": {"sa": "ब्रह्मनिधि", "iast": "brahmanidhi"}, "gender": "masculine", "case": "dative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p8",
+   "words": ["w8"],
+   "sa": "वासिष्ठाय",
+   "iast": "vāsiṣṭhāya",
+   "morph": {"type": "subanta", "stem": {"sa": "वासिष्ठ", "iast": "vāsiṣṭha"}, "gender": "masculine", "case": "dative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p9",
+   "words": ["w9"],
+   "sa": "नमः",
+   "iast": "namaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "नमस्", "iast": "namas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p10",
+   "words": ["w10"],
+   "sa": "नमः",
+   "iast": "namaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "नमस्", "iast": "namas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x1"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "अस्तु",
+   "iast": "astu",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "let (it) be, i.e. let there be a bow", "hi": "हो, अर्थात् नमस्कार हो"}
+  }
+ ],
+ "anvaya": ["p2", "p1", "p3", "p4", "p7", "p8", "p6", "p5", "x1", "p9", "p10"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "To Vyāsa,"},
+     {"refs": ["w2"], "text": "who has the form of Viṣṇu,"},
+     {"refs": ["w3"], "text": "to the one who has the form of Vyāsa,"},
+     {"refs": ["w4"], "text": "to Viṣṇu,"}
+    ],
+    [
+     {"refs": ["x1"], "text": "let there be"},
+     {"refs": ["w5"], "text": "a bow,"},
+     {"refs": ["w6"], "text": "truly;"},
+     {"refs": ["w7"], "text": "to the treasure-house of the Veda,"},
+     {"refs": ["w8"], "text": "the descendant of Vasiṣṭha,"},
+     {"refs": ["w9"], "text": "a bow,"},
+     {"refs": ["w10"], "text": "and a bow again!"}
+    ]
+   ],
+   "bhavartha": "Vyāsa and Viṣṇu are one: the sage carries the Lord's form, and the Lord has taken the sage's form. To him, the treasure-house of the Veda, born in Vasiṣṭha's line, I bow, and bow, and bow again. Honouring this teacher, I honour God."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "विष्णु-रूप"},
+     {"refs": ["w1"], "text": "व्यास को,"},
+     {"refs": ["w3"], "text": "व्यास-रूप"},
+     {"refs": ["w4"], "text": "विष्णु को,"}
+    ],
+    [
+     {"refs": ["w7"], "text": "वेद-ज्ञान के भण्डार,"},
+     {"refs": ["w8"], "text": "वसिष्ठ के वंशज को"},
+     {"refs": ["w6"], "text": "निश्चय ही"},
+     {"refs": ["w5"], "text": "नमस्कार"},
+     {"refs": ["x1"], "text": "हो;"},
+     {"refs": ["w9"], "text": "नमस्कार,"},
+     {"refs": ["w10"], "text": "फिर नमस्कार!"}
+    ]
+   ],
+   "bhavartha": "व्यास और विष्णु एक ही हैं: ऋषि में प्रभु का रूप है, और प्रभु ने ऋषि का रूप लिया है। वेद-ज्ञान के उस भण्डार, वसिष्ठ के वंशज को मैं प्रणाम करता हूँ, बार-बार प्रणाम करता हूँ। इस गुरु को प्रणाम करना ईश्वर को ही प्रणाम करना है।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3", "w4"],
+   "kind": "theology",
+   "body": {
+    "en": "The line turns back on itself like a mirror: *Vyāsa*, who has *Viṣṇu*'s form; *Viṣṇu*, who has *Vyāsa*'s form. The two names simply trade places, and that is the point. The sage who sorted the Veda into order and the Lord whom the Veda praises are not two. So bowing to the teacher who handed down these thousand names is already bowing to the One they name.",
+    "hi": "यह पंक्ति दर्पण की तरह अपने आप में लौट आती है: *व्यास*, जिनका रूप *विष्णु* का है; *विष्णु*, जिनका रूप *व्यास* का है। दोनों नाम बस आपस में जगह बदल लेते हैं, और यही इसका भाव है। वेद को क्रम में सजाने वाले ऋषि और वेद जिनकी स्तुति करता है वे प्रभु, दो नहीं हैं। इसलिए जिन गुरु से ये हज़ार नाम हम तक पहुँचे, उन्हें प्रणाम करना उन्हीं एक को प्रणाम करना है जिनके ये नाम हैं।"
+   },
+   "citations": [
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_invo.html, verse 4", "quote": "O Vyāsa in the form of Viṣṇu, O Viṣṇu in the form of Vyāsa"},
+    {"source": "mw-vyasa", "locator": "MW vyāsa, p. 1035", "quote": "regarded as the original compiler and arranger of the Vedas"},
+    {"source": "mw-vishnu", "locator": "MW viṣṇu, p. 999", "quote": "he is worshipped under a thousand names"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w7"],
+   "kind": "theology",
+   "body": {
+    "en": "A *nidhi* is a place where treasure is laid down and kept; the ocean is the *nidhi* of the waters. *Brahman* here holds two senses at once: the sacred word, the Veda, and the one Spirit that word points to. Vyāsa is the store-house of both. He gathered the Veda and set it in order, and through it he keeps the knowledge of the Absolute, a treasure held only to be given away.",
+    "hi": "*निधि* वह स्थान है जहाँ खज़ाना रखकर सँभाला जाता है; समुद्र जल की *निधि* है। यहाँ *ब्रह्म* के दो अर्थ एक साथ हैं: पवित्र वाणी, अर्थात् वेद, और वह एक परम चेतना जिसकी ओर वह वाणी संकेत करती है। व्यास दोनों के भण्डार हैं। उन्होंने वेद को इकट्ठा कर क्रम में रखा, और उसी के द्वारा वे परम सत्य का ज्ञान सँजोए हुए हैं, ऐसा खज़ाना जो बाँटने के लिए ही रखा गया है।"
+   },
+   "citations": [
+    {"source": "mw-nidhi", "locator": "MW nidhi, p. 548", "quote": "a place for deposits or storing up, a receptacle (esp. apāṃ nidhi, r˚ of waters, the ocean, sea"},
+    {"source": "mw-brahman", "locator": "MW brahman, p. 737", "quote": "the sacred word (as opp. to vāc, the word of man), the Veda"},
+    {"source": "mw-brahman", "locator": "MW brahman, p. 738", "quote": "the one universal Soul"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_invo.html, verse 4", "quote": "O treasure of Brahman"},
+    {"source": "mw-vyasa", "locator": "MW vyāsa, p. 1035", "quote": "‘arranger, compiler’"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "व्यासाय", "iast": "vyāsāya"}],
+   "components": [
+    {
+     "sa": "व्यास",
+     "iast": "vyāsa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "व्यास", "iast": "vyāsa"},
+     "sense": {"dict": "mw", "headword": "vyāsa", "gloss": "arranger, compiler; name of a celebrated sage and author"},
+     "meaning": {"en": "Vyāsa", "hi": "व्यास"}
+    }
+   ],
+   "meaning": {"en": "to Vyāsa", "hi": "व्यास को"},
+   "epithet": true,
+   "aside": {
+    "en": "*Vyāsa* means 'the arranger': the sage who set the Veda in order. See [who Vyāsa is](#v3-a1).",
+    "hi": "*व्यास* का अर्थ है 'क्रम में सजाने वाला': वह ऋषि जिन्होंने वेद को व्यवस्थित किया। देखें [व्यास कौन हैं](#v3-a1)।"
+   },
+   "confidence": "high",
+   "sources": ["mw-vyasa", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+  },
+  "w2": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "विष्णु", "iast": "viṣṇu"}, {"sa": "रूपाय", "iast": "rūpāya"}],
+   "components": [
+    {
+     "sa": "विष्णु",
+     "iast": "viṣṇu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "विष्णु", "iast": "viṣṇu"},
+     "sense": {"dict": "mw", "headword": "viṣṇu", "gloss": "name of one of the principal Hindu deities, the preserver"},
+     "meaning": {"en": "Viṣṇu", "hi": "विष्णु"}
+    },
+    {
+     "sa": "रूप",
+     "iast": "rūpa",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+     "sense": {"dict": "mw", "headword": "rūpa", "gloss": "form, shape, figure"},
+     "meaning": {"en": "form", "hi": "रूप"}
+    }
+   ],
+   "meaning": {"en": "who has the form of Viṣṇu, i.e. Vyāsa", "hi": "विष्णु-रूप, अर्थात् व्यास"},
+   "literal": {"en": "(to him) whose form is Viṣṇu", "hi": "(उन्हें) जिनका रूप विष्णु है"},
+   "confidence": "high",
+   "sources": ["mw-vishnu", "mw-rupa", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w3": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "व्यास", "iast": "vyāsa"}, {"sa": "रूपाय", "iast": "rūpāya"}],
+   "components": [
+    {
+     "sa": "व्यास",
+     "iast": "vyāsa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "व्यास", "iast": "vyāsa"},
+     "sense": {"dict": "mw", "headword": "vyāsa", "gloss": "arranger, compiler; name of a celebrated sage and author"},
+     "meaning": {"en": "Vyāsa", "hi": "व्यास"}
+    },
+    {
+     "sa": "रूप",
+     "iast": "rūpa",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+     "sense": {"dict": "mw", "headword": "rūpa", "gloss": "form, shape, figure"},
+     "meaning": {"en": "form", "hi": "रूप"}
+    }
+   ],
+   "meaning": {"en": "who has the form of Vyāsa, i.e. Viṣṇu", "hi": "व्यास-रूप, अर्थात् विष्णु"},
+   "literal": {"en": "(to him) whose form is Vyāsa", "hi": "(उन्हें) जिनका रूप व्यास है"},
+   "confidence": "high",
+   "sources": ["mw-vyasa", "mw-rupa", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "विष्णवे", "iast": "viṣṇave"}],
+   "components": [
+    {
+     "sa": "विष्णु",
+     "iast": "viṣṇu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "विष्णु", "iast": "viṣṇu"},
+     "sense": {"dict": "mw", "headword": "viṣṇu", "gloss": "name of one of the principal Hindu deities, the preserver"},
+     "meaning": {"en": "Viṣṇu", "hi": "विष्णु"}
+    }
+   ],
+   "meaning": {"en": "to Viṣṇu", "hi": "विष्णु को"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-vishnu", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "नमः", "iast": "namaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "aḥ + v → o + v",
+     "explanation": {
+      "en": "The final -aḥ of namaḥ becomes -o before the soft v of vai (next word): namaḥ + vai → namo vai.",
+      "hi": "नमः का अन्तिम '-अः' आगे के कोमल 'व' (वै) के कारण '-ओ' बन जाता है: नमः + वै → नमो वै।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "नमस्",
+     "iast": "namas",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "नम्", "iast": "nam", "gana": 1, "gloss": {"en": "to bow", "hi": "झुकना"}},
+     "sense": {"dict": "mw", "headword": "namas", "gloss": "bow, obeisance, reverential salutation, adoration"},
+     "meaning": {"en": "bow", "hi": "नमस्कार"}
+    }
+   ],
+   "meaning": {"en": "a bow, salutation (to Vyāsa)", "hi": "नमस्कार, प्रणाम (व्यास को)"},
+   "notes": {
+    "en": "namas takes the one it honours with the 'to' ending (vyāsāya, 'to Vyāsa'). No verb is written; 'let there be' (astu) is understood.",
+    "hi": "नमः के साथ जिसे प्रणाम किया जाता है उसका रूप 'को' वाला होता है (व्यासाय, 'व्यास को')। क्रिया लिखी नहीं है; 'हो' (अस्तु) समझा जाता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-namas", "mw-namo", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "वै", "iast": "vai"}],
+   "components": [
+    {
+     "sa": "वै",
+     "iast": "vai",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "वै", "iast": "vai"},
+     "sense": {"dict": "mw", "headword": "vai", "gloss": "a particle of emphasis and affirmation; indeed, truly"},
+     "meaning": {"en": "truly", "hi": "निश्चय ही"}
+    }
+   ],
+   "meaning": {"en": "truly, indeed", "hi": "निश्चय ही, सचमुच"},
+   "aside": {
+    "en": "*Vai* adds weight to the word before it: this bow is meant, wholeheartedly.",
+    "hi": "*वै* अपने से पहले वाले शब्द पर ज़ोर देता है: यह प्रणाम सच्चे मन से है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-vai", "wikisource-vishnu-sahasranama-stotram"]
+  },
+  "w7": {
+   "compound": "c3",
+   "padaccheda": [{"sa": "ब्रह्म", "iast": "brahma"}, {"sa": "निधये", "iast": "nidhaye"}],
+   "components": [
+    {
+     "sa": "ब्रह्मन्",
+     "iast": "brahman",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "ब्रह्मन्", "iast": "brahman"},
+     "sense": {"dict": "mw", "headword": "brahman", "gloss": "the sacred word, the Veda; the one universal Spirit"},
+     "meaning": {"en": "the Veda", "hi": "वेद"}
+    },
+    {
+     "sa": "निधि",
+     "iast": "nidhi",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "prefixes": ["ni"], "gloss": {"en": "to put down, to place", "hi": "रखना"}},
+     "formation": "ni + √dhā + ki (place where something is put)",
+     "sense": {"dict": "mw", "headword": "nidhi", "gloss": "a receptacle; a store, hoard, treasure"},
+     "meaning": {"en": "treasure-house", "hi": "भण्डार"}
+    }
+   ],
+   "meaning": {"en": "to the treasure-house of the Veda, i.e. Vyāsa", "hi": "वेद-ज्ञान के भण्डार को, अर्थात् व्यास को"},
+   "literal": {"en": "to the treasure-house of Brahman", "hi": "ब्रह्म के भण्डार को"},
+   "epithet": true,
+   "alternatives": [
+    {
+     "reading": {"en": "to the treasure-house of Brahman, the Absolute", "hi": "परब्रह्म के ज्ञान के भण्डार को"},
+     "note": "brahman can be the Veda (mw-brahman, 'the sacred word … the Veda') or the one universal Spirit; swami-krishnananda renders 'treasure of Brahman'."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-brahman", "mw-nidhi", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "वासिष्ठाय", "iast": "vāsiṣṭhāya"}],
+   "components": [
+    {
+     "sa": "वासिष्ठ",
+     "iast": "vāsiṣṭha",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "वसिष्ठ", "iast": "vasiṣṭha"},
+     "formation": "vasiṣṭha + aṇ (descendant)",
+     "sense": {"dict": "mw", "headword": "vāsiṣṭha", "gloss": "a son or descendant of Vasiṣṭha"},
+     "meaning": {"en": "descendant of Vasiṣṭha", "hi": "वसिष्ठ के वंशज"}
+    }
+   ],
+   "meaning": {"en": "to the descendant of Vasiṣṭha, i.e. Vyāsa", "hi": "वसिष्ठ के वंशज को, अर्थात् व्यास को"},
+   "epithet": true,
+   "aside": {
+    "en": "The lengthened first vowel turns *Vasiṣṭha* into 'one of Vasiṣṭha's line'. For the family tree, see [five generations](#v3-a2).",
+    "hi": "पहले स्वर को लम्बा करने से *वसिष्ठ* का अर्थ हो जाता है 'वसिष्ठ के कुल का'। वंश-वृक्ष के लिए देखें [पाँच पीढ़ियाँ](#v3-a2)।"
+   },
+   "confidence": "high",
+   "sources": ["mw-vaasishtha", "mw-vasishtha", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w9": {
+   "padaccheda": [{"sa": "नमः", "iast": "namaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "aḥ + n → o + n",
+     "explanation": {
+      "en": "The final -aḥ of namaḥ becomes -o before the soft n of the next namaḥ: namaḥ + namaḥ → namo namaḥ.",
+      "hi": "नमः का अन्तिम '-अः' आगे के कोमल 'न' (अगला नमः) के कारण '-ओ' बन जाता है: नमः + नमः → नमो नमः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "नमस्",
+     "iast": "namas",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "नम्", "iast": "nam", "gana": 1, "gloss": {"en": "to bow", "hi": "झुकना"}},
+     "sense": {"dict": "mw", "headword": "namas", "gloss": "bow, obeisance, reverential salutation, adoration"},
+     "meaning": {"en": "bow", "hi": "नमस्कार"}
+    }
+   ],
+   "meaning": {"en": "a bow (to Vyāsa)", "hi": "नमस्कार (व्यास को)"},
+   "confidence": "high",
+   "sources": ["mw-namas", "mw-namo", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w10": {
+   "padaccheda": [{"sa": "नमः", "iast": "namaḥ"}],
+   "components": [
+    {
+     "sa": "नमस्",
+     "iast": "namas",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "नम्", "iast": "nam", "gana": 1, "gloss": {"en": "to bow", "hi": "झुकना"}},
+     "sense": {"dict": "mw", "headword": "namas", "gloss": "bow, obeisance, reverential salutation, adoration"},
+     "meaning": {"en": "bow", "hi": "नमस्कार"}
+    }
+   ],
+   "meaning": {"en": "a bow again (to Vyāsa)", "hi": "फिर नमस्कार (व्यास को)"},
+   "aside": {
+    "en": "Three bows in one line: *namo… namo namaḥ*. Saying it again and again is the way the heart bows deeper each time.",
+    "hi": "एक पंक्ति में तीन बार प्रणाम: *नमो… नमो नमः*। बार-बार कहना ही मन का हर बार और गहराई से झुकना है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-namas", "swami-krishnananda-vishnu-sahasranama"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]}
+}

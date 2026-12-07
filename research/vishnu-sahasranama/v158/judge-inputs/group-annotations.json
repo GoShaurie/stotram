@@ -1,0 +1,537 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-vishnu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viṣṇu' (SLP1 key: vizRu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vizRu"
+   },
+   {
+    "id": "mw-yad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yad' (SLP1 key: yad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yad"
+   },
+   {
+    "id": "mw-vyasa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vyāsa' (SLP1 key: vyAsa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vyAsa"
+   },
+   {
+    "id": "mw-prap",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prāp' (SLP1 key: prAp)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=prAp"
+   },
+   {
+    "id": "mw-purusha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'puruṣa' (SLP1 key: puruza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=puruza"
+   },
+   {
+    "id": "mw-ca",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ca' (SLP1 key: ca)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ca"
+   },
+   {
+    "id": "mw-stava",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'stava' (SLP1 key: stava)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=stava"
+   },
+   {
+    "id": "mw-bhagavat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhagavat' (SLP1 key: Bagavat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Bagavat"
+   },
+   {
+    "id": "mw-ish-wish",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'iṣ' (SLP1 key: iz)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=iz"
+   },
+   {
+    "id": "mw-aap",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āp' (SLP1 key: Ap)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Ap"
+   },
+   {
+    "id": "mw-sukha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sukha' (SLP1 key: suKa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=suKa"
+   },
+   {
+    "id": "mw-shreyas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śreyas' (SLP1 key: Sreyas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Sreyas"
+   },
+   {
+    "id": "mw-kirt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kīrt' (SLP1 key: kIrt)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kIrt"
+   },
+   {
+    "id": "mw-idam",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'idam' (SLP1 key: idam)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=idam"
+   },
+   {
+    "id": "mw-kirtita",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kīrtita' (SLP1 key: kIrtita)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kIrtita"
+   },
+   {
+    "id": "mw-path",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'paṭh' (SLP1 key: paW)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=paW"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v158",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "इमं", "iast": "imaṃ"},
+     {"id": "w2", "text": "स्तवं", "iast": "stavaṃ"},
+     {"id": "w3", "text": "भगवतो", "iast": "bhagavato"},
+     {"id": "w4", "text": "विष्णोर्व्यासेन", "iast": "viṣṇorvyāsena"},
+     {"id": "w5", "text": "कीर्तितम्", "iast": "kīrtitam"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "पठेद्य", "iast": "paṭhedya"},
+     {"id": "w7", "text": "इच्छेत्पुरुषः", "iast": "icchetpuruṣaḥ"},
+     {"id": "w8", "text": "श्रेयः", "iast": "śreyaḥ"},
+     {"id": "w9", "text": "प्राप्तुं", "iast": "prāptuṃ"},
+     {"id": "w10", "text": "सुखानि", "iast": "sukhāni"},
+     {"id": "w11", "text": "च", "iast": "ca"}
+    ],
+    "end": "॥ १५८ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w3", "w4", "w5"],
+    "kind": "context",
+    "body": {
+     "en": "Who is the blessed one here? In the verse, *bhagavataḥ* goes with Viṣṇu: the hymn of the blessed Lord Viṣṇu, told by Vyāsa. Some manuscripts add a line after it that turns the title round: *etat stotraṃ bhagavatā vyāsena parikīrtitam*, 'this hymn told by the blessed Vyāsa'. Tradition holds that Vyāsa, who told the hymn, is Nārāyaṇa himself, so the One praised and the one who tells the praise are the same ([verse 4](#v4-a1)).",
+     "hi": "यहाँ 'भगवान' कौन हैं? श्लोक में *भगवतः* विष्णु के साथ जुड़ता है: भगवान विष्णु का स्तोत्र, जिसे व्यास ने कहा। कुछ पाण्डुलिपियाँ इसके बाद एक पंक्ति जोड़ती हैं जो उपाधि को पलट देती है: *एतत् स्तोत्रं भगवता व्यासेन परिकीर्तितम्*, 'यह स्तोत्र भगवान व्यास द्वारा कहा गया'। परम्परा मानती है कि स्तोत्र कहने वाले व्यास स्वयं नारायण हैं, इसलिए जिनकी स्तुति है और जो स्तुति कहते हैं, दोनों एक ही हैं ([श्लोक ४](#v4-a1))।"
+    },
+    "citations": [
+     {"source": "mbh-critical-edition-13-135", "locator": "13,135.141a", "quote": "imaṃ stavaṃ bhagavato viṣṇor vyāsena kīrtitam"},
+     {"source": "mbh-critical-edition-13-135", "locator": "appendix passage 141d*634", "quote": "etat stotraṃ bhagavatā vyāsena parikīrtitam"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "English pp. 165–166, MBh 141", "quote": "who is Nārāyana himself"},
+     {"source": "mw-bhagavat", "locator": "MW bhagavat, p. 743,3", "quote": "glorious, illustrious, divine, adorable, venerable"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w8", "w9", "w10", "w11"],
+    "kind": "theology",
+    "body": {
+     "en": "Two wishes sit side by side. *Śreyas* first means 'better', and from there the good itself: true welfare, and in the end the bliss of freedom. It stands alone, one thing, and tradition reads it here as *mokṣa*, final freedom. *Sukhāni* means joys, many of them: comforts and the good things of life. The verse names both and gives one road to both: recite this hymn. Tradition adds that it is for everyone to say with faith, for every aim.",
+     "hi": "दो चाहें साथ-साथ हैं। *श्रेयस्* का पहला अर्थ है 'बेहतर', और वहीं से स्वयं कल्याण: सच्चा हित, और अन्त में मुक्ति का आनन्द। यह अकेला, एक ही है, और परम्परा इसे यहाँ *मोक्ष* मानती है। *सुखानि* का अर्थ है अनेक सुख: आराम और जीवन की अच्छी चीज़ें। श्लोक दोनों का नाम लेता है और दोनों तक एक ही राह बताता है: इस स्तोत्र का पाठ। परम्परा जोड़ती है कि हर कोई इसे श्रद्धा से पढ़े, हर लक्ष्य के लिए।"
+    },
+    "citations": [
+     {"source": "mw-shreyas", "locator": "MW śreyas, p. 1102,2", "quote": "the bliss of final emancipation, felicity"},
+     {"source": "mw-sukha", "locator": "MW sukha, p. 1221,1", "quote": "ease, easiness, comfort, prosperity, pleasure, happiness"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "English pp. 165–166, MBh 141", "quote": "that which is the highest benefit (i.e., moksha)"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "English pp. 165–166, MBh 141", "quote": "Hence this hymn is to be recited by all with faith to achieve all the ends."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "MBh verse १४१, Hindi translation", "quote": "परम श्रेय और सुख पाना"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["w1"], "text": "This"},
+      {"refs": ["w2"], "text": "hymn"},
+      {"refs": ["w3"], "text": "of the blessed Lord"},
+      {"refs": ["w4"], "text": "Viṣṇu,"},
+      {"refs": ["w5"], "text": "told"},
+      {"refs": ["w4"], "text": "by Vyāsa,"}
+     ],
+     [
+      {"refs": ["w6"], "text": "should be recited"},
+      {"refs": ["w7"], "text": "by the person"},
+      {"refs": ["w6"], "text": "who"},
+      {"refs": ["w7"], "text": "wishes"},
+      {"refs": ["w9"], "text": "to gain"},
+      {"refs": ["w8"], "text": "the highest good"},
+      {"refs": ["w11"], "text": "and"},
+      {"refs": ["w10"], "text": "joys."}
+     ]
+    ],
+    "bhavartha": "Whoever wants to reach the highest good, and happiness as well, should recite this hymn of the blessed Lord Viṣṇu, the hymn that Vyāsa told."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["w3"], "text": "भगवान"},
+      {"refs": ["w4"], "text": "विष्णु के,"},
+      {"refs": ["w4"], "text": "व्यास द्वारा"},
+      {"refs": ["w5"], "text": "कहे गए"},
+      {"refs": ["w1"], "text": "इस"},
+      {"refs": ["w2"], "text": "स्तोत्र का"}
+     ],
+     [
+      {"refs": ["w6"], "text": "जो"},
+      {"refs": ["w8"], "text": "परम कल्याण"},
+      {"refs": ["w11"], "text": "और"},
+      {"refs": ["w10"], "text": "सुख"},
+      {"refs": ["w9"], "text": "पाना"},
+      {"refs": ["w7"], "text": "चाहता हो,"},
+      {"refs": ["w7"], "text": "वह पुरुष"},
+      {"refs": ["w6"], "text": "पाठ करे।"}
+     ]
+    ],
+    "bhavartha": "जो परम कल्याण पाना चाहता है, और साथ में सुख भी, वह भगवान विष्णु के इस स्तोत्र का पाठ करे, जिसे व्यास ने कहा है।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "इमम्", "iast": "imam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m is written as the nasal dot (ṃ) before the s of the next word (stavam): imam + stavam → imaṃ stavam.",
+       "hi": "अगले शब्द (स्तवम्) के 'स' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: इमम् + स्तवम् → इमं स्तवम्।"
+      }
+     }
+    ],
+    "meaning": {"en": "this (hymn, i.e. these thousand names)", "hi": "इस (स्तोत्र, अर्थात् इन सहस्र नामों) का"},
+    "notes": {"en": "Goes with stavam: 'this hymn', the thousand names of Viṣṇu just completed.", "hi": "स्तवम् से जुड़ता है: 'यह स्तोत्र', अभी पूरे हुए विष्णु के सहस्र नाम।"},
+    "confidence": "high",
+    "sources": ["mw-idam", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v149/w1"
+   },
+   "w2": {
+    "padaccheda": [{"sa": "स्तवम्", "iast": "stavam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m is written as the nasal dot (ṃ) before the bh of the next word (bhagavataḥ): stavam → stavaṃ.",
+       "hi": "अगले शब्द (भगवतः) के 'भ' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: स्तवम् → स्तवं।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "स्तव",
+      "iast": "stava",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "स्तु", "iast": "stu", "gana": 2, "gloss": {"en": "to praise", "hi": "स्तुति करना"}},
+      "formation": "√stu + ap (action noun)",
+      "sense": {"dict": "mw", "headword": "stava", "gloss": "praise, eulogy, song of praise, hymn"},
+      "meaning": {"en": "hymn", "hi": "स्तोत्र"}
+     }
+    ],
+    "meaning": {"en": "hymn of praise", "hi": "स्तोत्र"},
+    "confidence": "high",
+    "sources": ["mw-stava", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "भगवतः", "iast": "bhagavataḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The -aḥ ending becomes -o before the v of the next word (viṣṇoḥ): bhagavataḥ + viṣṇoḥ → bhagavato viṣṇoḥ.",
+       "hi": "अगले शब्द (विष्णोः) के 'व' से पहले '-अः' अन्त '-ओ' बन जाता है: भगवतः + विष्णोः → भगवतो विष्णोः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "भगवत्",
+      "iast": "bhagavat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "भगवत्", "iast": "bhagavat"},
+      "sense": {"dict": "mw", "headword": "bhagavat", "gloss": "glorious, illustrious, divine, adorable, venerable"},
+      "meaning": {"en": "blessed", "hi": "भगवान"}
+     }
+    ],
+    "meaning": {"en": "of the blessed Lord (Viṣṇu)", "hi": "भगवान (विष्णु) के"},
+    "notes": {"en": "Matches viṣṇoḥ: 'of the blessed Viṣṇu'. The hymn belongs to Him.", "hi": "विष्णोः से मेल खाता है: 'भगवान विष्णु का'। स्तोत्र उन्हीं का है।"},
+    "confidence": "high",
+    "sources": ["mw-bhagavat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "विष्णोः", "iast": "viṣṇoḥ"}, {"sa": "व्यासेन", "iast": "vyāsena"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "ḥ + voiced consonant → r",
+      "explanation": {
+       "en": "After o, the final ḥ of viṣṇoḥ becomes r before the v of vyāsena, and the two are written as one: viṣṇoḥ + vyāsena → viṣṇorvyāsena.",
+       "hi": "'ओ' के बाद विष्णोः का अन्तिम विसर्ग व्यासेन के 'व' से पहले 'र्' बन जाता है, और दोनों एक साथ लिखे जाते हैं: विष्णोः + व्यासेन → विष्णोर्व्यासेन।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विष्णु",
+      "iast": "viṣṇu",
+      "pos": "proper noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "विष्णु", "iast": "viṣṇu"},
+      "sense": {"dict": "mw", "headword": "viṣṇu", "gloss": "N. of one of the principal Hindū deities"},
+      "meaning": {"en": "Viṣṇu", "hi": "विष्णु"}
+     },
+     {
+      "sa": "व्यास",
+      "iast": "vyāsa",
+      "pos": "proper noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "व्यास", "iast": "vyāsa"},
+      "sense": {"dict": "mw", "headword": "vyāsa", "gloss": "'arranger, compiler', N. of a celebrated mythical sage and author"},
+      "meaning": {"en": "Vyāsa", "hi": "व्यास"}
+     }
+    ],
+    "meaning": {"en": "of Viṣṇu; by Vyāsa", "hi": "विष्णु के; व्यास द्वारा"},
+    "notes": {
+     "en": "Two words written together: viṣṇoḥ 'of Viṣṇu', whose hymn it is, and vyāsena 'by Vyāsa', who told it.",
+     "hi": "दो शब्द साथ लिखे गए हैं: विष्णोः 'विष्णु का', जिनका यह स्तोत्र है, और व्यासेन 'व्यास द्वारा', जिन्होंने इसे कहा।"
+    },
+    "aside": {
+     "en": "*Vyāsa* means 'the arranger': the sage remembered as the one who arranged the Vedas and compiled the Mahābhārata. More on him: [verse 3](#v3-a1).",
+     "hi": "*व्यास* का अर्थ है 'व्यवस्थित करने वाले': वे ऋषि जिन्होंने वेदों को व्यवस्थित किया और महाभारत संकलित किया। उनके बारे में और: [श्लोक ३](#v3-a1)।"
+    },
+    "confidence": "high",
+    "sources": ["mw-vishnu", "mw-vyasa", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "कीर्तितम्", "iast": "kīrtitam"}],
+    "components": [
+     {
+      "sa": "कीर्तित",
+      "iast": "kīrtita",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "कीर्त्", "iast": "kīrt", "gana": 10, "gloss": {"en": "to tell, to celebrate", "hi": "कहना, गुणगान करना"}},
+      "formation": "√kīrt + kta (past passive participle)",
+      "sense": {"dict": "mw", "headword": "kīrtita", "gloss": "said, mentioned, asserted; celebrated"},
+      "meaning": {"en": "told", "hi": "कहा गया"}
+     }
+    ],
+    "meaning": {"en": "told, sung (by Vyāsa)", "hi": "(व्यास द्वारा) कहा गया, गाया गया"},
+    "notes": {"en": "Describes the hymn (stavam): the hymn told by Vyāsa.", "hi": "स्तोत्र (स्तवम्) का वर्णन करता है: व्यास द्वारा कहा गया स्तोत्र।"},
+    "alternatives": [
+     {
+      "reading": {"en": "composed", "hi": "रचा गया"},
+      "note": "sastry-1927 renders 'composed by Vyasa'; swami-krishnananda 'composed and sung by Sage Vyasa'; mw-kirtita gives 'said, mentioned ... celebrated'; gita-press कहे हुए."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-kirtita", "mw-kirt", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "पठेत्", "iast": "paṭhet"}, {"sa": "यः", "iast": "yaḥ"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + voiced consonant → d",
+      "explanation": {"en": "The final t of paṭhet becomes d before the y of yaḥ: paṭhet + yaḥ → paṭhed yaḥ.", "hi": "पठेत् का अन्तिम 'त्' यः के 'य' से पहले 'द्' बन जाता है: पठेत् + यः → पठेद् यः।"}
+     },
+     {
+      "name": "visarga-lopa",
+      "rule": "aḥ + vowel other than a → a",
+      "explanation": {
+       "en": "The ḥ of yaḥ drops before the i of the next word (icchet), and the vowels stay apart: yaḥ + icchet → ya icchet.",
+       "hi": "अगले शब्द (इच्छेत्) के 'इ' से पहले यः का विसर्ग हट जाता है, और स्वर अलग ही रहते हैं: यः + इच्छेत् → य इच्छेत्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पठ्",
+      "iast": "paṭh",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "पठ्", "iast": "paṭh", "gana": 1, "gloss": {"en": "to recite", "hi": "पाठ करना"}},
+      "sense": {"dict": "mw", "headword": "paṭh", "gloss": "to read or repeat aloud, to recite, rehearse"},
+      "meaning": {"en": "should recite", "hi": "पाठ करे"}
+     },
+     {
+      "sa": "यद्",
+      "iast": "yad",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+      "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what, whichever, whatever"},
+      "meaning": {"en": "who", "hi": "जो"}
+     }
+    ],
+    "meaning": {"en": "should recite (the hymn); who (i.e. the person who)", "hi": "(स्तोत्र का) पाठ करे; जो (अर्थात् जो पुरुष)"},
+    "notes": {
+     "en": "Two words written together. Paṭhet, 'he should recite', is the main verb: what the verse asks for. Yaḥ, 'who', opens the clause 'who wishes…' and points to puruṣaḥ, the person who should recite.",
+     "hi": "दो शब्द साथ लिखे गए हैं। पठेत्, 'वह पाठ करे', मुख्य क्रिया है: श्लोक यही करने को कहता है। यः, 'जो', 'जो चाहे…' वाला अंश खोलता है और पुरुषः की ओर संकेत करता है, जिसे पाठ करना है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-path", "mw-yad", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "इच्छेत्", "iast": "icchet"}, {"sa": "पुरुषः", "iast": "puruṣaḥ"}],
+    "components": [
+     {
+      "sa": "इष्",
+      "iast": "iṣ",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "इष्", "iast": "iṣ", "gana": 6, "gloss": {"en": "to wish", "hi": "चाहना"}},
+      "sense": {"dict": "mw", "headword": "iṣ", "gloss": "to desire, wish, long for"},
+      "meaning": {"en": "wishes", "hi": "चाहे"}
+     },
+     {
+      "sa": "पुरुष",
+      "iast": "puruṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"},
+      "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "a man, male, human being; a person"},
+      "meaning": {"en": "person", "hi": "पुरुष"}
+     }
+    ],
+    "meaning": {"en": "wishes; the person (any person)", "hi": "चाहे; पुरुष (कोई भी व्यक्ति)"},
+    "notes": {
+     "en": "Two words written together: icchet, '(who) wishes', and puruṣaḥ, 'a person'. Puruṣa here is any human being, man or woman: whoever wishes.",
+     "hi": "दो शब्द साथ लिखे गए हैं: इच्छेत्, '(जो) चाहे', और पुरुषः, 'व्यक्ति'। यहाँ पुरुष कोई भी मनुष्य है: जो भी चाहे।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-ish-wish", "mw-purusha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "श्रेयः", "iast": "śreyaḥ"}],
+    "meaning": {"en": "the highest good", "hi": "परम कल्याण"},
+    "alternatives": [
+     {
+      "reading": {"en": "final freedom (mokṣa)", "hi": "मोक्ष"},
+      "note": "sastry-1927 (Śaṅkara): 'that which is the highest benefit (i.e., moksha)'; mw-shreyas also gives 'the bliss of final emancipation'. swami-krishnananda: 'ultimate welfare'; gita-press: परम श्रेय."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-shreyas", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v94/w8"
+   },
+   "w9": {
+    "padaccheda": [{"sa": "प्राप्तुम्", "iast": "prāptum"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m is written as the nasal dot (ṃ) before the s of the next word (sukhāni): prāptum → prāptuṃ.",
+       "hi": "अगले शब्द (सुखानि) के 'स' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: प्राप्तुम् → प्राप्तुं।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "प्राप्तुम्",
+      "iast": "prāptum",
+      "pos": "indeclinable",
+      "root": {"kind": "dhatu", "sa": "आप्", "iast": "āp", "gana": 5, "prefixes": ["pra"], "gloss": {"en": "to attain, to obtain", "hi": "पाना"}},
+      "formation": "pra + √āp + tumun ('to …')",
+      "sense": {"dict": "mw", "headword": "prāp", "gloss": "to attain to; reach; to obtain, receive"},
+      "meaning": {"en": "to gain", "hi": "पाना"}
+     }
+    ],
+    "meaning": {"en": "to gain, to reach", "hi": "पाना, प्राप्त करना"},
+    "confidence": "high",
+    "sources": ["mw-prap", "mw-aap", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "सुखानि", "iast": "sukhāni"}],
+    "components": [
+     {
+      "sa": "सुख",
+      "iast": "sukha",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सुख", "iast": "sukha"},
+      "sense": {"dict": "mw", "headword": "sukha", "gloss": "ease, comfort, prosperity, pleasure, happiness, joy"},
+      "meaning": {"en": "joy", "hi": "सुख"}
+     }
+    ],
+    "meaning": {"en": "joys, happiness", "hi": "सुख"},
+    "confidence": "high",
+    "sources": ["mw-sukha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w11": {
+    "padaccheda": [{"sa": "च", "iast": "ca"}],
+    "meaning": {"en": "and (joins 'the highest good' and 'joys')", "hi": "और ('परम कल्याण' और 'सुख' को जोड़ता है)"},
+    "confidence": "high",
+    "sources": ["mw-ca", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v150/w4"
+   }
+  }
+ }
+}

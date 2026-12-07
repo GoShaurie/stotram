@@ -1,0 +1,507 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-shata",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śata' (SLP1 key: Sata)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Sata"
+   },
+   {
+    "id": "mw-mahat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahat' (SLP1 key: mahat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahat"
+   },
+   {
+    "id": "mw-aneka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aneka' (SLP1 key: aneka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aneka"
+   },
+   {
+    "id": "mw-vishva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśva' (SLP1 key: viSva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSva"
+   },
+   {
+    "id": "mw-anana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ānana' (SLP1 key: Anana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Anana"
+   },
+   {
+    "id": "mw-vyakta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vyakta' (SLP1 key: vyakta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vyakta"
+   },
+   {
+    "id": "mw-amurti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'amūrti' (SLP1 key: amUrti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=amUrti"
+   },
+   {
+    "id": "mw-avyakta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'avyakta' (SLP1 key: avyakta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=avyakta"
+   },
+   {
+    "id": "mw-dipta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dīpta' (SLP1 key: dIpta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dIpta"
+   },
+   {
+    "id": "mw-mahamurti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahāmūrti' (SLP1 key: mahAmUrti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahAmUrti"
+   },
+   {
+    "id": "mw-murti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mūrti' (SLP1 key: mUrti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mUrti"
+   },
+   {
+    "id": "mw-vishvamurti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśvamūrti' (SLP1 key: viSvamUrti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSvamUrti"
+   },
+   {
+    "id": "mw-murtimat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mūrtimat' (SLP1 key: mUrtimat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mUrtimat"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v106",
+  "lines": [
+   {"words": [{"id": "w1", "text": "विश्वमूर्तिर्महामूर्तिर्दीप्तमूर्तिरमूर्तिमान्", "iast": "viśvamūrtirmahāmūrtirdīptamūrtiramūrtimān"}], "end": "।", "pada_count": 2},
+   {
+    "words": [{"id": "w2", "text": "अनेकमूर्तिरव्यक्तः", "iast": "anekamūrtiravyaktaḥ"}, {"id": "w3", "text": "शतमूर्तिः", "iast": "śatamūrtiḥ"}, {"id": "w4", "text": "शताननः", "iast": "śatānanaḥ"}],
+    "end": "॥ १०६ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1"],
+    "kind": "theology",
+    "body": {
+     "en": "Six of this verse's eight names are built on *mūrti*: a solid body, a shape, a figure, an image. The run opens big. The universe is His form, His form is great, His form blazes. Then the fourth name takes it all back: *a-mūrtimān*, the One with no form. In the traditional explanation both are true: He has no body forced on Him by past deeds, and the shining form He shows, He takes by His own will.",
+     "hi": "इस श्लोक के आठ में से छह नाम *मूर्ति* पर बने हैं: ठोस देह, आकार, आकृति, प्रतिमा। शुरुआत विशाल है: सारा विश्व उनका रूप है, उनका रूप महान है, उनका रूप दमकता है। फिर चौथा नाम सब लौटा लेता है: *अ-मूर्तिमान्*, जिनका कोई रूप नहीं। परम्परागत व्याख्या में दोनों सच हैं: कर्मों से बनी कोई देह उनकी नहीं, और जो दमकता रूप वे दिखाते हैं, उसे वे अपनी इच्छा से धरते हैं।"
+    },
+    "citations": [
+     {"source": "mw-murti", "locator": "MW mūrti, p. 824,1", "quote": "any solid body or material form"},
+     {"source": "mw-amurti", "locator": "MW amūrti, p. 82,1", "quote": "formless"},
+     {"source": "mw-vishvamurti", "locator": "MW viśvamūrti, p. 993,2", "quote": "whose body is the universe"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "names 719–720, p. 123", "quote": "Brought on by Karma"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 719, p. 123", "quote": "assumed by him at his own will, is radiant"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 77, name 720", "quote": "He who is without a body born of Karma"},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "names ७१९–७२०", "quote": "ऐसे निराकार"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w2"],
+    "kind": "theology",
+    "body": {
+     "en": "Many forms, and in the same breath the Unmanifest. *Vyakta* is 'shown, plain to the senses'; *a-vyakta* is what is never shown. In the traditional explanation the two fit: He takes form after form, coming down to help the world, yet no form can be pointed at and called 'this is He'. It is the same pull as the Unseen who is plainly seen ([verse 62](#v62-a3)).",
+     "hi": "अनेक रूप, और उसी साँस में अव्यक्त। *व्यक्त* यानी 'प्रकट, इन्द्रियों को स्पष्ट'; *अ-व्यक्त* वह जो कभी प्रकट न हो। परम्परागत व्याख्या में दोनों जुड़ जाते हैं: वे संसार की भलाई के लिए अवतार लेकर रूप पर रूप धरते हैं, फिर भी किसी रूप की ओर उँगली उठाकर नहीं कहा जा सकता कि 'यही वे हैं'। यह वही खिंचाव है जो अदृश्य और स्पष्ट दिखने वाले में था ([श्लोक 62](#v62-a3))।"
+    },
+    "citations": [
+     {"source": "mw-vyakta", "locator": "MW vyakta, p. 1029,2", "quote": "perceptible by the senses (opp. to a-vyakta, transcendental)"},
+     {"source": "mw-avyakta", "locator": "MW avyakta, p. 111,2", "quote": "undeveloped, not manifest, unapparent"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 721, p. 123", "quote": "He takes various forms at his own wish during incarnations in order to help the world."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 722, p. 123", "quote": "Though he has various forms, still he cannot be defined precisely."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 77, name 722", "quote": "cannot be clearly pointed to as 'This'"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w3", "w4"],
+    "kind": "context",
+    "body": {
+     "en": "*Śata* is a hundred, and also any number too large to count ([verse 95](#v95-a1)). So the verse closes on forms without number and faces without number. In the traditional explanation the hundred forms are made by His own thought, and He has a hundred faces because He is the form of the universe. The last name walks us back to the first: *viśva-mūrti*, the One whose form is the universe.",
+     "hi": "*शत* यानी सौ, और कोई भी इतनी बड़ी संख्या जो गिनी न जा सके ([श्लोक 95](#v95-a1))। इसलिए श्लोक अनगिनत रूपों और अनगिनत मुखों पर रुकता है। परम्परागत व्याख्या में ये सौ रूप उनके अपने संकल्प से बने हैं, और उनके सौ मुख इसलिए हैं क्योंकि वे विश्वरूप हैं। अन्तिम नाम हमें पहले नाम पर लौटा लाता है: *विश्व-मूर्ति*, सारा विश्व जिनका रूप है।"
+    },
+    "citations": [
+     {"source": "mw-shata", "locator": "MW śata, p. 1048,3", "quote": "any very large number"},
+     {"source": "mw-anana", "locator": "MW ānana, p. 139,3", "quote": "the face"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 723, p. 123", "quote": "has many forms created by his own thought"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 724, p. 123", "quote": "As he is the universal form."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 77, name 724", "quote": "indicating that He has countless forms"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [{"refs": ["x1"], "text": "He"}, {"refs": ["x2"], "text": "is"}, {"refs": ["w1"], "text": "the One whose form is the universe, the One of great form, the One of blazing form, the Formless One;"}],
+     [{"refs": ["w2"], "text": "the One of many forms, the Unmanifest,"}, {"refs": ["w3"], "text": "the One of a hundred forms,"}, {"refs": ["w4"], "text": "the One of a hundred faces."}]
+    ],
+    "bhavartha": "The whole universe is His form. His form is vast, and it blazes with light; and yet He has no form at all. He takes many forms, and still He stays unmanifest: no form shows all of Him. A hundred forms are His, and a hundred faces."
+   },
+   "hi": {
+    "lines": [
+     [{"refs": ["x1"], "text": "वे"}, {"refs": ["w1"], "text": "सारा विश्व जिनका रूप है, विशाल रूप वाले, दमकते रूप वाले, रूप से रहित;"}],
+     [{"refs": ["w2"], "text": "अनेक रूपों वाले, अव्यक्त,"}, {"refs": ["w3"], "text": "सौ रूपों वाले,"}, {"refs": ["w4"], "text": "सौ मुखों वाले"}, {"refs": ["x2"], "text": "हैं।"}]
+    ],
+    "bhavartha": "सारा विश्व उनका रूप है। उनका रूप विशाल है और प्रकाश से दमकता है; फिर भी उनका कोई रूप नहीं। वे अनेक रूप धरते हैं, फिर भी अव्यक्त रहते हैं: कोई भी रूप उन्हें पूरा नहीं दिखाता। सौ रूप उनके हैं, और सौ मुख।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [
+     {"sa": "विश्व", "iast": "viśva"},
+     {"sa": "मूर्तिः", "iast": "mūrtiḥ"},
+     {"sa": "महा", "iast": "mahā"},
+     {"sa": "मूर्तिः", "iast": "mūrtiḥ"},
+     {"sa": "दीप्त", "iast": "dīpta"},
+     {"sa": "मूर्तिः", "iast": "mūrtiḥ"},
+     {"sa": "अ", "iast": "a"},
+     {"sa": "मूर्तिमान्", "iast": "mūrtimān"}
+    ],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "iḥ + voiced consonant → ir",
+      "explanation": {
+       "en": "The final ḥ of viśvamūrtiḥ becomes r before the m of mahāmūrtiḥ: viśvamūrtiḥ + mahāmūrtiḥ → viśvamūrtirmahāmūrtiḥ.",
+       "hi": "विश्वमूर्तिः का विसर्ग आगे के 'म' (महामूर्तिः) के कारण 'र्' बन जाता है: विश्वमूर्तिः + महामूर्तिः → विश्वमूर्तिर्महामूर्तिः।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "iḥ + voiced consonant → ir",
+      "explanation": {
+       "en": "The final ḥ of mahāmūrtiḥ becomes r before the d of dīptamūrtiḥ: mahāmūrtiḥ + dīptamūrtiḥ → mahāmūrtirdīptamūrtiḥ.",
+       "hi": "महामूर्तिः का विसर्ग आगे के 'द' (दीप्तमूर्तिः) के कारण 'र्' बन जाता है: महामूर्तिः + दीप्तमूर्तिः → महामूर्तिर्दीप्तमूर्तिः।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "iḥ + vowel → ir",
+      "explanation": {
+       "en": "The final ḥ of dīptamūrtiḥ becomes r before the a of amūrtimān: dīptamūrtiḥ + amūrtimān → dīptamūrtiramūrtimān.",
+       "hi": "दीप्तमूर्तिः का विसर्ग आगे के 'अ' (अमूर्तिमान्) के कारण 'र्' बन जाता है: दीप्तमूर्तिः + अमूर्तिमान् → दीप्तमूर्तिरमूर्तिमान्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विश्व",
+      "iast": "viśva",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "विश्व", "iast": "viśva"},
+      "sense": {"dict": "mw", "headword": "viśva", "gloss": "the whole world, universe"},
+      "meaning": {"en": "universe", "hi": "विश्व"}
+     },
+     {
+      "sa": "मूर्ति",
+      "iast": "mūrti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "मूर्ति", "iast": "mūrti"},
+      "sense": {"dict": "mw", "headword": "mūrti", "gloss": "any solid body or material form"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     },
+     {
+      "sa": "महत्",
+      "iast": "mahat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great, large, big"},
+      "meaning": {"en": "great", "hi": "महान"}
+     },
+     {
+      "sa": "मूर्ति",
+      "iast": "mūrti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "मूर्ति", "iast": "mūrti"},
+      "sense": {"dict": "mw", "headword": "mūrti", "gloss": "any solid body or material form"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     },
+     {
+      "sa": "दीप्त",
+      "iast": "dīpta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "दीप्", "iast": "dīp", "gana": 4, "gloss": {"en": "to blaze, to shine", "hi": "चमकना, दमकना"}},
+      "formation": "√dīp + kta (blazing, lit)",
+      "sense": {"dict": "mw", "headword": "dīpta", "gloss": "blazing, flaming, shining, bright"},
+      "meaning": {"en": "blazing", "hi": "दमकता"}
+     },
+     {
+      "sa": "मूर्ति",
+      "iast": "mūrti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "मूर्ति", "iast": "mūrti"},
+      "sense": {"dict": "mw", "headword": "mūrti", "gloss": "any solid body or material form"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     },
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "मूर्तिमत्",
+      "iast": "mūrtimat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "मूर्ति", "iast": "mūrti"},
+      "formation": "mūrti + mat (having)",
+      "sense": {"dict": "mw", "headword": "mūrtimat", "gloss": "having a material form, corporeal, incarnate"},
+      "meaning": {"en": "having form", "hi": "रूपवाला"}
+     }
+    ],
+    "meaning": {
+     "en": "Viśvamūrti, the One whose form is the universe; Mahāmūrti, the One of great form; Dīptamūrti, the One of blazing form; Amūrtimān, the Formless One, i.e. the Lord",
+     "hi": "विश्वमूर्ति, सारा विश्व जिनका रूप है; महामूर्ति, विशाल रूप वाले; दीप्तमूर्ति, दमकते रूप वाले; अमूर्तिमान्, रूप से रहित, अर्थात् भगवान"
+    },
+    "literal": {"en": "whose form is the universe; whose form is great; whose form blazes; not having a form", "hi": "जिनका रूप विश्व है; जिनका रूप महान है; जिनका रूप दमकता है; जो रूपवाले नहीं"},
+    "epithet": true,
+    "notes": {
+     "en": "Four names in one written word: viśvamūrtiḥ, mahāmūrtiḥ, dīptamūrtiḥ and amūrtimān. viśva-mūrti can also be heard as 'having all forms'. amūrtimān is taken here as a- 'not' + mūrtimat 'having a form'.",
+     "hi": "एक लिखे शब्द में चार नाम: विश्वमूर्तिः, महामूर्तिः, दीप्तमूर्तिः और अमूर्तिमान्। विश्व-मूर्ति को 'सब रूपों वाले' भी समझा जा सकता है। अमूर्तिमान् को यहाँ अ- 'नहीं' + मूर्तिमत् 'रूपवाला' माना गया है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Viśvamūrti: the One who, as the soul of all, has the universe as His body", "hi": "विश्वमूर्ति: सबकी आत्मा होने से सारा विश्व जिनकी देह है"},
+      "note": "sastry-1927 (Śaṅkara, name 717): 'Being the universal Soul'; swami-krishnananda: 'being the soul of all, has the whole universe as His body'; gita-press: विराटस्वरूप."
+     },
+     {
+      "reading": {"en": "Mahāmūrti: of vast form as He lies on the serpent-couch of Śeṣa", "hi": "महामूर्ति: शेषनाग की शय्या पर लेटे विशाल रूप वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 718): 'When he is reclining on the Sesha couch'; swami-krishnananda likewise."
+     },
+     {
+      "reading": {"en": "Dīptamūrti: whose shining form, a form of knowledge, is taken at His own will", "hi": "दीप्तमूर्ति: अपनी इच्छा से धारण किए दमकते, ज्ञानमय रूप वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 719): 'Wisdom-formed … assumed by him at his own will, is radiant'; swami-krishnananda: 'a luminous form of knowledge'; gita-press: स्वेच्छासे धारण किये हुए देदीप्यमान स्वरूपसे युक्त."
+     },
+     {
+      "reading": {"en": "Amūrtimān: without a body brought on by past deeds", "hi": "अमूर्तिमान्: कर्मों से बनी देह से रहित"},
+      "note": "sastry-1927 (Śaṅkara, name 720): 'Having no form … Brought on by Karma'; swami-krishnananda: 'without a body born of Karma'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-vishvamurti",
+     "mw-vishva",
+     "mw-murti",
+     "mw-mahamurti",
+     "mw-mahat",
+     "mw-dipta",
+     "mw-amurti",
+     "mw-murtimat",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   },
+   "w2": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "अनेक", "iast": "aneka"}, {"sa": "मूर्तिः", "iast": "mūrtiḥ"}, {"sa": "अ", "iast": "a"}, {"sa": "व्यक्तः", "iast": "vyaktaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "iḥ + vowel → ir",
+      "explanation": {
+       "en": "The final ḥ of anekamūrtiḥ becomes r before the a of avyaktaḥ: anekamūrtiḥ + avyaktaḥ → anekamūrtiravyaktaḥ.",
+       "hi": "अनेकमूर्तिः का विसर्ग आगे के 'अ' (अव्यक्तः) के कारण 'र्' बन जाता है: अनेकमूर्तिः + अव्यक्तः → अनेकमूर्तिरव्यक्तः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "अनेक",
+      "iast": "aneka",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अनेक", "iast": "aneka"},
+      "sense": {"dict": "mw", "headword": "aneka", "gloss": "not one, many, much"},
+      "meaning": {"en": "many", "hi": "अनेक"}
+     },
+     {
+      "sa": "मूर्ति",
+      "iast": "mūrti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "मूर्ति", "iast": "mūrti"},
+      "sense": {"dict": "mw", "headword": "mūrti", "gloss": "embodiment, manifestation, incarnation"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     },
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "व्यक्त",
+      "iast": "vyakta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "अञ्ज्", "iast": "añj", "gana": 7, "prefixes": ["vi"], "gloss": {"en": "to make plain, to show", "hi": "प्रकट करना"}},
+      "formation": "vi + √añj + kta (made plain)",
+      "sense": {"dict": "mw", "headword": "vyakta", "gloss": "manifested, apparent, visible, evident"},
+      "meaning": {"en": "manifest", "hi": "प्रकट"}
+     }
+    ],
+    "meaning": {"en": "Anekamūrti, the One of many forms, and Avyakta, the Unmanifest, i.e. the Lord", "hi": "अनेकमूर्ति, अनेक रूपों वाले, और अव्यक्त, जो प्रकट नहीं होते, अर्थात् भगवान"},
+    "literal": {"en": "whose forms are many; not manifest", "hi": "जिनके रूप अनेक हैं; जो प्रकट नहीं"},
+    "epithet": true,
+    "aside": {
+     "en": "Many forms came up before as *naika-rūpa* ([verse 58](#v58-a2)); here the word is *mūrti*, a form one can see and touch.",
+     "hi": "अनेक रूपों की बात पहले *नैक-रूप* में आ चुकी है ([श्लोक 58](#v58-a2)); यहाँ शब्द *मूर्ति* है, ऐसा रूप जिसे देखा और छुआ जा सके।"
+    },
+    "notes": {
+     "en": "Two names in one written word: anekamūrtiḥ and avyaktaḥ. Elsewhere avyakta also names the unevolved first source from which the visible world develops, and the universal Spirit.",
+     "hi": "एक लिखे शब्द में दो नाम: अनेकमूर्तिः और अव्यक्तः। अन्यत्र अव्यक्त उस अविकसित मूल कारण का भी नाम है जिससे दृश्य जगत विकसित होता है, और परमात्मा का भी।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Anekamūrti: who takes many forms at will in His descents, to help the world", "hi": "अनेकमूर्ति: अवतारों में संसार की भलाई के लिए अपनी इच्छा से अनेक रूप धरने वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 721); swami-krishnananda: 'assumes several bodies in His incarnations'; gita-press: नाना अवतारों में स्वेच्छासे … बहुत मूर्तियोंको धारण करनेवाले."
+     },
+     {
+      "reading": {"en": "Avyakta: who, though of many forms, cannot be pointed out as 'this'", "hi": "अव्यक्त: अनेक रूप होते हुए भी जिनका स्वरूप किसी प्रकार व्यक्त न किया जा सके"},
+      "note": "sastry-1927 (Śaṅkara, name 722): 'cannot be defined precisely'; swami-krishnananda: 'cannot be clearly pointed to as This'; gita-press: अप्रकटस्वरूप."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-aneka", "mw-murti", "mw-avyakta", "mw-vyakta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "शत", "iast": "śata"}, {"sa": "मूर्तिः", "iast": "mūrtiḥ"}],
+    "components": [
+     {
+      "sa": "शत",
+      "iast": "śata",
+      "pos": "numeral",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "शत", "iast": "śata"},
+      "sense": {"dict": "mw", "headword": "śata", "gloss": "a hundred; any very large number"},
+      "meaning": {"en": "hundred", "hi": "सौ"}
+     },
+     {
+      "sa": "मूर्ति",
+      "iast": "mūrti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "मूर्ति", "iast": "mūrti"},
+      "sense": {"dict": "mw", "headword": "mūrti", "gloss": "a person, form, figure, appearance"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     }
+    ],
+    "meaning": {"en": "Śatamūrti, the One of a hundred forms, i.e. the Lord", "hi": "शतमूर्ति, सौ रूपों वाले, अर्थात् भगवान"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "who, being pure awareness, takes many forms made by His own thought", "hi": "शुद्ध चेतना होते हुए भी अपने संकल्प से अनेक रूप धरने वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 723): 'He, whose form is pure consciousness, has many forms created by his own thought'; swami-krishnananda likewise. gita-press: सैकड़ों मूर्तियों वाले."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shata", "mw-murti", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c8",
+    "padaccheda": [{"sa": "शत", "iast": "śata"}, {"sa": "आननः", "iast": "ānanaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside the name, the final a of śata and the long ā of ānana merge into one long ā: śata + ānana → śatānana.",
+       "hi": "नाम के भीतर शत का अन्तिम 'अ' और आनन का दीर्घ 'आ' मिलकर एक 'आ' बन जाते हैं: शत + आनन → शतानन।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "शत",
+      "iast": "śata",
+      "pos": "numeral",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "शत", "iast": "śata"},
+      "sense": {"dict": "mw", "headword": "śata", "gloss": "a hundred; any very large number"},
+      "meaning": {"en": "hundred", "hi": "सौ"}
+     },
+     {
+      "sa": "आनन",
+      "iast": "ānana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "आनन", "iast": "ānana"},
+      "sense": {"dict": "mw", "headword": "ānana", "gloss": "the mouth, the face"},
+      "meaning": {"en": "face", "hi": "मुख"}
+     }
+    ],
+    "meaning": {"en": "Śatānana, the One of a hundred faces, i.e. the Lord", "hi": "शतानन, सौ मुखों वाले, अर्थात् भगवान"},
+    "epithet": true,
+    "aside": {
+     "en": "Many heads came before, in *bahu-śiras* ([verse 42](#v42-a2)); here the count is a hundred faces.",
+     "hi": "अनेक सिरों की बात पहले *बहु-शिरस्* में आई थी ([श्लोक 42](#v42-a2)); यहाँ गिनती सौ मुखों की है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "hundred-faced because He is the form of the universe", "hi": "विश्वरूप होने से सौ मुखों वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 724): 'As he is the universal form'; swami-krishnananda: 'indicating that He has countless forms'; gita-press: सैकड़ों मुखोंवाले."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shata", "mw-anana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

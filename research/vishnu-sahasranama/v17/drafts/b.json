@@ -1,0 +1,518 @@
+{
+ "id": "v17",
+ "number": 17,
+ "kind": "verse",
+ "concepts": ["creation-and-dissolution", "bhishma-yudhishthira-dialogue"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "यतः", "iast": "yataḥ"},
+    {"id": "w2", "text": "सर्वाणि", "iast": "sarvāṇi"},
+    {"id": "w3", "text": "भूतानि", "iast": "bhūtāni"},
+    {"id": "w4", "text": "भवन्त्यादियुगागमे", "iast": "bhavantyādiyugāgame"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "यस्मिंश्च", "iast": "yasmiṃśca"},
+    {"id": "w6", "text": "प्रलयं", "iast": "pralayaṃ"},
+    {"id": "w7", "text": "यान्ति", "iast": "yānti"},
+    {"id": "w8", "text": "पुनरेव", "iast": "punareva"},
+    {"id": "w9", "text": "युगक्षये", "iast": "yugakṣaye"}
+   ],
+   "end": "॥ १७ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w4"],
+   "iast": "ādi-yuga-āgame",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "structure": "((ādi-yuga)-āgama)",
+   "vigraha": "आदि च तद् युगम् आदियुगम्, तस्य आगमः आदियुगागमः, तस्मिन्",
+   "meaning": {"en": "at the coming of the first age", "hi": "आदि युग के आने पर"},
+   "note": {
+    "en": "ādi-yuga, 'the first age', is itself a descriptive pair (the age that is first); āgama, 'coming', is the coming of that age. The ending -e gives 'at, when'. The word bhavanti that shares this display word is not part of the compound.",
+    "hi": "आदि-युग, 'पहला युग', अपने-आप में विशेषण-विशेष्य का जोड़ा है (वह युग जो पहला है); आगम, 'आना', उसी युग का आना है। अन्त का -ए 'पर, के समय' का भाव देता है। इसी शब्द में जुड़ा 'भवन्ति' समास का भाग नहीं है।"
+   }
+  },
+  "c2": {
+   "members": ["w9"],
+   "iast": "yuga-kṣaye",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "युगस्य क्षयः युगक्षयः, तस्मिन्",
+   "meaning": {"en": "when the age comes to an end", "hi": "युग के अन्त में"},
+   "note": {
+    "en": "yugasya kṣayaḥ, 'the end of the age'; the ending -e gives 'at, when'.",
+    "hi": "युगस्य क्षयः, 'युग का अन्त'; अन्त का -ए 'पर, के समय' का भाव देता है।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "यतः",
+   "iast": "yataḥ",
+   "morph": {"type": "avyaya"},
+   "role": "apādāna",
+   "head": "p4"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "सर्वाणि",
+   "iast": "sarvāṇi",
+   "morph": {"type": "subanta", "stem": {"sa": "सर्व", "iast": "sarva"}, "gender": "neuter", "case": "nominative", "number": "plural"},
+   "role": "viśeṣaṇa",
+   "head": "p3"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "भूतानि",
+   "iast": "bhūtāni",
+   "morph": {"type": "subanta", "stem": {"sa": "भूत", "iast": "bhūta"}, "gender": "neuter", "case": "nominative", "number": "plural"},
+   "role": "kartā",
+   "head": "p4"
+  },
+  {
+   "id": "p4",
+   "words": ["w4"],
+   "sa": "भवन्ति",
+   "iast": "bhavanti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p5",
+   "words": ["w4"],
+   "sa": "आदियुगागमे",
+   "iast": "ādiyugāgame",
+   "morph": {"type": "subanta", "stem": {"sa": "आदियुगागम", "iast": "ādiyugāgama"}, "gender": "masculine", "case": "locative", "number": "singular"},
+   "role": "adhikaraṇa",
+   "head": "p4"
+  },
+  {
+   "id": "p6",
+   "words": ["w5"],
+   "sa": "यस्मिन्",
+   "iast": "yasmin",
+   "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "locative", "number": "singular"},
+   "role": "adhikaraṇa",
+   "head": "p9"
+  },
+  {
+   "id": "p7",
+   "words": ["w5"],
+   "sa": "च",
+   "iast": "ca",
+   "morph": {"type": "avyaya"},
+   "role": "nipāta",
+   "head": null
+  },
+  {
+   "id": "p8",
+   "words": ["w6"],
+   "sa": "प्रलयम्",
+   "iast": "pralayam",
+   "morph": {"type": "subanta", "stem": {"sa": "प्रलय", "iast": "pralaya"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p9"
+  },
+  {
+   "id": "p9",
+   "words": ["w7"],
+   "sa": "यान्ति",
+   "iast": "yānti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "या", "iast": "yā", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p10",
+   "words": ["w8"],
+   "sa": "पुनर्",
+   "iast": "punar",
+   "morph": {"type": "avyaya"},
+   "role": "kriyā-viśeṣaṇa",
+   "head": "p9"
+  },
+  {
+   "id": "p11",
+   "words": ["w8"],
+   "sa": "एव",
+   "iast": "eva",
+   "morph": {"type": "avyaya"},
+   "role": "nipāta",
+   "head": null
+  },
+  {
+   "id": "p12",
+   "words": ["w9"],
+   "sa": "युगक्षये",
+   "iast": "yugakṣaye",
+   "morph": {"type": "subanta", "stem": {"sa": "युगक्षय", "iast": "yugakṣaya"}, "gender": "masculine", "case": "locative", "number": "singular"},
+   "role": "adhikaraṇa",
+   "head": "p9"
+  }
+ ],
+ "adhyahara": [],
+ "anvaya": ["p1", "p5", "p2", "p3", "p4", "p7", "p6", "p10", "p11", "p12", "p8", "p9"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "From whom"},
+     {"refs": ["w2"], "text": "all"},
+     {"refs": ["w3"], "text": "beings"},
+     {"refs": ["w4"], "text": "come into being"},
+     {"refs": ["w4"], "text": "when the first age dawns,"}
+    ],
+    [
+     {"refs": ["w5"], "text": "and in whom"},
+     {"refs": ["w7"], "text": "they go"},
+     {"refs": ["w8"], "text": "once again"},
+     {"refs": ["w6"], "text": "into dissolution"},
+     {"refs": ["w9"], "text": "when the age comes to an end,"}
+    ]
+   ],
+   "bhavartha": "Bhīṣma goes on telling Yudhiṣṭhira about Viṣṇu. Every living being comes out of Him when a new round of ages begins, and when that round runs out, all of them sink back into Him, once more. The world begins in Him, and in Him it comes to rest."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "जिनसे"},
+     {"refs": ["w4"], "text": "आदि युग के आने पर"},
+     {"refs": ["w2"], "text": "सभी"},
+     {"refs": ["w3"], "text": "प्राणी"},
+     {"refs": ["w4"], "text": "उत्पन्न होते हैं,"}
+    ],
+    [
+     {"refs": ["w5"], "text": "और जिनमें"},
+     {"refs": ["w9"], "text": "युग का अन्त होने पर"},
+     {"refs": ["w8"], "text": "फिर से"},
+     {"refs": ["w6"], "text": "प्रलय को"},
+     {"refs": ["w7"], "text": "प्राप्त होते हैं,"}
+    ]
+   ],
+   "bhavartha": "भीष्म युधिष्ठिर को विष्णु के बारे में बताते जा रहे हैं। युगों का नया चक्र शुरू होने पर हर प्राणी उन्हीं से निकलता है, और वह चक्र पूरा होने पर सब फिर से उन्हीं में समा जाते हैं। संसार उन्हीं से शुरू होता है और उन्हीं में विश्राम पाता है।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3", "w4"],
+   "kind": "theology",
+   "body": {
+    "en": "'From whom all beings come to be': these words reach back to the Upaniṣads, which point to the Supreme as that from which these beings are born. Here Bhīṣma gives Viṣṇu that same place.\n\nTradition reads a middle step into the verse as well: between coming out of Him and going back into Him, beings go on living in Him. Source, support and resting place: one Lord holds the whole life of the world.",
+    "hi": "'जिनसे सब प्राणी उत्पन्न होते हैं': ये शब्द उपनिषदों तक जाते हैं, जो परम सत्य को वह बताते हैं जिससे ये सब प्राणी जन्म लेते हैं। यहाँ भीष्म विष्णु को वही स्थान देते हैं।\n\nपरम्परा इस श्लोक में बीच की अवस्था भी पढ़ती है: उनसे निकलने और उन्हीं में लौटने के बीच प्राणी उन्हीं में जीते रहते हैं। उद्गम, आधार और विश्राम: संसार का पूरा जीवन एक ही प्रभु में है।"
+   },
+   "citations": [
+    {"source": "mbh-critical-edition-13-135", "locator": "13,135.011a", "quote": "yataḥ sarvāṇi bhūtāni bhavanty ādiyugāgame"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.11, bhāṣya", "quote": "The Sruti (Tai. Up., 3-10) says: \"From which these beings are born.\""},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.11, bhāṣya", "quote": "The intermediate stage of existence is also meant here."}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w5", "w6", "w7", "w8", "w9"],
+   "kind": "context",
+   "body": {
+    "en": "A *yuga* is an age of the world. There are four, from Kṛta, the first, down to Kali, each shorter and darker than the one before, and together they make one great round. The end of the age here is the great dissolution, *pralaya*, when the whole world is drawn back in.\n\nThen the verse says *punar eva*, 'once again'. This is not one ending but a rhythm: ages dawn and close, and each time beings flow out of Him and sink back into Him.",
+    "hi": "*युग* संसार का एक काल है। युग चार हैं, पहले कृत से लेकर कलि तक, हर एक पिछले से छोटा और धुँधला, और चारों मिलकर एक महान चक्र बनाते हैं। यहाँ युग का अन्त महाप्रलय है, *प्रलय*, जब पूरा संसार फिर समेट लिया जाता है।\n\nफिर श्लोक कहता है *पुनर् एव*, 'फिर से'। यह एक अन्त नहीं, एक लय है: युग आते हैं, बीतते हैं, और हर बार प्राणी उनसे निकलते हैं और उन्हीं में लौट जाते हैं।"
+   },
+   "citations": [
+    {"source": "mw-yuga", "locator": "MW yuga, p. 854,1", "quote": "an age of the world, long mundane period of years"},
+    {"source": "mw-yuga", "locator": "MW yuga, p. 854,1", "quote": "the descending numbers representing a similar physical and moral deterioration of men in each age"},
+    {"source": "mw-pralaya", "locator": "MW pralaya, p. 689,3", "quote": "the destruction of the whole world, at the end of a Kalpa"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.11, bhāṣya", "quote": "When the Yuga comes to an end, that is when Mahapralaya sets in."},
+    {"source": "mw-punar", "locator": "MW punar, p. 633,2", "quote": "again, once more"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "यतः", "iast": "yataḥ"}],
+   "components": [
+    {
+     "sa": "यतस्",
+     "iast": "yatas",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+     "formation": "yad + tasil ('from which')",
+     "sense": {"dict": "mw", "headword": "yatas", "gloss": "from which or what, whence"},
+     "meaning": {"en": "from whom", "hi": "जिससे"}
+    }
+   ],
+   "meaning": {"en": "from whom, i.e. Viṣṇu", "hi": "जिनसे, अर्थात् विष्णु से"},
+   "confidence": "high",
+   "sources": ["mw-yatas", "mw-yad", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "सर्वाणि", "iast": "sarvāṇi"}],
+   "components": [
+    {
+     "sa": "सर्व",
+     "iast": "sarva",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+     "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+     "meaning": {"en": "all", "hi": "सभी"}
+    }
+   ],
+   "meaning": {"en": "all", "hi": "सभी"},
+   "confidence": "high",
+   "sources": ["mw-sarva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "भूतानि", "iast": "bhūtāni"}],
+   "components": [
+    {
+     "sa": "भूत",
+     "iast": "bhūta",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to come into being", "hi": "होना, उत्पन्न होना"}},
+     "formation": "√bhū + kta ('what has come to be')",
+     "sense": {"dict": "mw", "headword": "bhūta", "gloss": "any living being (divine, human, animal, and even vegetable)"},
+     "meaning": {"en": "beings", "hi": "प्राणी"}
+    }
+   ],
+   "meaning": {"en": "beings, every living thing", "hi": "प्राणी, सब जीव"},
+   "aside": {
+    "en": "*Bhūta* is anything that has come to be: gods, people, animals, even plants. The same root returns in *bhavanti*, 'come to be', right after it.",
+    "hi": "*भूत* वह सब है जो अस्तित्व में आया है: देवता, मनुष्य, पशु, यहाँ तक कि पौधे भी। यही धातु ठीक बाद *भवन्ति*, 'उत्पन्न होते हैं', में लौटती है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-bhuta", "mw-bhu", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w4": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "भवन्ति", "iast": "bhavanti"}, {"sa": "आदि", "iast": "ādi"}, {"sa": "युग", "iast": "yuga"}, {"sa": "आगमे", "iast": "āgame"}],
+   "sandhi": [
+    {
+     "name": "yaṇ",
+     "rule": "i + ā → yā",
+     "explanation": {
+      "en": "The final i of bhavanti turns into y before the ā of ādi: bhavanti + ādi → bhavantyādi.",
+      "hi": "भवन्ति का अन्तिम 'इ' आगे के 'आ' (आदि) के कारण 'य्' बन जाता है: भवन्ति + आदि → भवन्त्यादि।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "भवन्ति",
+     "iast": "bhavanti",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to come into being, to arise", "hi": "होना, उत्पन्न होना"}},
+     "sense": {"dict": "mw", "headword": "bhū", "gloss": "arise, come into being"},
+     "meaning": {"en": "come into being", "hi": "उत्पन्न होते हैं"}
+    },
+    {
+     "sa": "आदि",
+     "iast": "ādi",
+     "pos": "compound-member",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+     "sense": {"dict": "mw", "headword": "ādi", "gloss": "beginning, commencement"},
+     "meaning": {"en": "first", "hi": "पहला"}
+    },
+    {
+     "sa": "युग",
+     "iast": "yuga",
+     "pos": "compound-member",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "युग", "iast": "yuga"},
+     "sense": {"dict": "mw", "headword": "yuga", "gloss": "an age of the world"},
+     "meaning": {"en": "age", "hi": "युग"}
+    },
+    {
+     "sa": "आगम",
+     "iast": "āgama",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "गम्", "iast": "gam", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to come", "hi": "आना"}},
+     "formation": "ā + √gam + ap (action noun)",
+     "sense": {"dict": "mw", "headword": "āgama", "gloss": "arrival, coming, approach"},
+     "meaning": {"en": "coming", "hi": "आगमन"}
+    }
+   ],
+   "meaning": {"en": "come into being when the first age dawns, i.e. as a new round of ages begins", "hi": "आदि युग के आने पर, अर्थात् युगों का नया चक्र शुरू होने पर, उत्पन्न होते हैं"},
+   "literal": {"en": "come to be at the coming of the first age", "hi": "आदि युग के आगमन पर होते हैं"},
+   "notes": {
+    "en": "One display word, two words of the sentence: the verb bhavanti 'they come to be' and the compound ādi-yuga-āgame 'at the coming of the first age'.",
+    "hi": "एक लिखा हुआ शब्द, वाक्य के दो शब्द: क्रिया 'भवन्ति', 'होते हैं', और समास 'आदि-युग-आगमे', 'आदि युग के आने पर'।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "at the beginning of an age", "hi": "युग के आरम्भ में"},
+     "note": "sastry-1927 and swami-krishnananda render ādiyugāgame as the beginning of the Yuga / of an age, taking ādi as 'beginning' rather than 'first'."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-bhu", "mw-adi", "mw-yuga", "mw-agama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "यस्मिन्", "iast": "yasmin"}, {"sa": "च", "iast": "ca"}],
+   "sandhi": [
+    {
+     "name": "naś chavi",
+     "rule": "n + c → ṃś + c",
+     "explanation": {
+      "en": "A final n before c becomes a nasal hum plus ś: yasmin + ca → yasmiṃś ca.",
+      "hi": "अन्तिम 'न्' आगे के 'च' से पहले अनुस्वार और 'श्' बन जाता है: यस्मिन् + च → यस्मिंश्च।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "यद्",
+     "iast": "yad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+     "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what"},
+     "meaning": {"en": "in whom", "hi": "जिनमें"}
+    },
+    {
+     "sa": "च",
+     "iast": "ca",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "च", "iast": "ca"},
+     "sense": {"dict": "mw", "headword": "ca", "gloss": "and"},
+     "meaning": {"en": "and", "hi": "और"}
+    }
+   ],
+   "meaning": {"en": "and in whom, i.e. in Viṣṇu", "hi": "और जिनमें, अर्थात् विष्णु में"},
+   "confidence": "high",
+   "sources": ["mw-yad", "mw-ca", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "प्रलयम्", "iast": "pralayam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m becomes a nasal hum (ṃ) before the y of yānti: pralayam yānti → pralayaṃ yānti.",
+      "hi": "अन्तिम 'म्' आगे के 'य' (यान्ति) से पहले अनुस्वार बन जाता है: प्रलयम् यान्ति → प्रलयं यान्ति।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "प्रलय",
+     "iast": "pralaya",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "ली", "iast": "lī", "gana": 4, "prefixes": ["pra"], "gloss": {"en": "to melt away, to dissolve", "hi": "लीन होना"}},
+     "formation": "pra + √lī + ac (action noun)",
+     "sense": {"dict": "mw", "headword": "pralaya", "gloss": "dissolution, reabsorption"},
+     "meaning": {"en": "dissolution", "hi": "प्रलय"}
+    }
+   ],
+   "meaning": {"en": "into dissolution, being drawn back in", "hi": "प्रलय को, विलय को"},
+   "confidence": "high",
+   "sources": ["mw-pralaya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "यान्ति", "iast": "yānti"}],
+   "components": [
+    {
+     "sa": "यान्ति",
+     "iast": "yānti",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "या", "iast": "yā", "gana": 2, "gloss": {"en": "to go", "hi": "जाना"}},
+     "sense": {"dict": "mw", "headword": "yā", "gloss": "to go to any state or condition"},
+     "meaning": {"en": "go", "hi": "जाते हैं"}
+    }
+   ],
+   "meaning": {"en": "(they, i.e. all beings) go", "hi": "(वे, अर्थात् सब प्राणी) प्राप्त होते हैं"},
+   "confidence": "high",
+   "sources": ["mw-ya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "पुनर्", "iast": "punar"}, {"sa": "एव", "iast": "eva"}],
+   "sandhi": [
+    {
+     "name": "r + vowel",
+     "rule": "r + e → re",
+     "explanation": {
+      "en": "The final r of punar stays and simply joins the e of eva: punar + eva → punareva.",
+      "hi": "पुनर् का अन्तिम 'र्' बना रहता है और 'एव' के 'ए' से जुड़ जाता है: पुनर् + एव → पुनरेव।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "पुनर्",
+     "iast": "punar",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "पुनर्", "iast": "punar"},
+     "sense": {"dict": "mw", "headword": "punar", "gloss": "again, once more"},
+     "meaning": {"en": "again", "hi": "फिर"}
+    },
+    {
+     "sa": "एव",
+     "iast": "eva",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "एव", "iast": "eva"},
+     "sense": {"dict": "mw", "headword": "eva", "gloss": "indeed, truly"},
+     "meaning": {"en": "indeed", "hi": "ही"}
+    }
+   ],
+   "meaning": {"en": "once again, indeed", "hi": "फिर से ही"},
+   "confidence": "high",
+   "sources": ["mw-punar", "mw-eva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w9": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "युग", "iast": "yuga"}, {"sa": "क्षये", "iast": "kṣaye"}],
+   "components": [
+    {
+     "sa": "युग",
+     "iast": "yuga",
+     "pos": "compound-member",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "युग", "iast": "yuga"},
+     "sense": {"dict": "mw", "headword": "yuga", "gloss": "an age of the world"},
+     "meaning": {"en": "age", "hi": "युग"}
+    },
+    {
+     "sa": "क्षय",
+     "iast": "kṣaya",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "क्षि", "iast": "kṣi", "gana": 1, "gloss": {"en": "to wane, to come to an end", "hi": "क्षीण होना"}},
+     "formation": "√kṣi + ac (action noun)",
+     "sense": {"dict": "mw", "headword": "kṣaya", "gloss": "end, termination"},
+     "meaning": {"en": "end", "hi": "अन्त"}
+    }
+   ],
+   "meaning": {"en": "when the age comes to an end", "hi": "युग का अन्त होने पर"},
+   "confidence": "high",
+   "sources": ["mw-yugakshaya", "mw-yuga", "mw-kshaya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  }
+ },
+ "_new_concepts": {
+  "creation-and-dissolution": {
+   "name": {"en": "Creation and dissolution", "hi": "सृष्टि और प्रलय"},
+   "description": {
+    "en": "The world is not made once and for all: it comes out of the Lord when an age begins and goes back into Him when it ends, again and again. The hymn names Him as both the source and the resting place of every being.",
+    "hi": "संसार एक ही बार नहीं बनता: युग के आरम्भ में वह प्रभु से निकलता है और युग के अन्त में फिर उन्हीं में लौट जाता है, बार-बार। यह स्तोत्र उन्हें हर प्राणी का उद्गम भी कहता है और विश्राम-स्थान भी।"
+   }
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]
+ }
+}

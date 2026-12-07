@@ -1,0 +1,571 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-avyaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'avyaya' (SLP1 key: avyaya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=avyaya"
+   },
+   {
+    "id": "mw-dakshina",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dakṣiṇa' (SLP1 key: dakziRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dakziRa"
+   },
+   {
+    "id": "mw-bhuj",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhuj' (SLP1 key: Buj)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Buj"
+   },
+   {
+    "id": "mw-kapi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kapi' (SLP1 key: kapi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kapi"
+   },
+   {
+    "id": "mw-kapila",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kapila' (SLP1 key: kapila)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kapila"
+   },
+   {
+    "id": "mw-sanat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sanāt' (SLP1 key: sanAt)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sanAt"
+   },
+   {
+    "id": "mw-sanatanatama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sanātanatama' (SLP1 key: sanAtanatama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sanAtanatama"
+   },
+   {
+    "id": "mw-svasti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'svasti' (SLP1 key: svasti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=svasti"
+   },
+   {
+    "id": "mw-svastida",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'svastida' (SLP1 key: svastida)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=svastida"
+   },
+   {
+    "id": "mw-svastikrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'svastikṛt' (SLP1 key: svastikft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=svastikft"
+   },
+   {
+    "id": "mw-sanatana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sanātana' (SLP1 key: sanAtana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sanAtana"
+   },
+   {
+    "id": "mw-svastika",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'svastika' (SLP1 key: svastika)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=svastika"
+   },
+   {
+    "id": "mw-vyaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vyaya' (SLP1 key: vyaya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vyaya"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v125",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "सनात्सनातनतमः", "iast": "sanātsanātanatamaḥ"}, {"id": "w2", "text": "कपिलः", "iast": "kapilaḥ"}, {"id": "w3", "text": "कपिरव्ययः", "iast": "kapiravyayaḥ"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "स्वस्तिदः", "iast": "svastidaḥ"},
+     {"id": "w5", "text": "स्वस्तिकृत्स्वस्ति", "iast": "svastikṛtsvasti"},
+     {"id": "w6", "text": "स्वस्तिभुक्स्वस्तिदक्षिणः", "iast": "svastibhuksvastidakṣiṇaḥ"}
+    ],
+    "end": "॥ १२५ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "सनात्", "iast": "sanāt"}, {"sa": "सनातनतमः", "iast": "sanātanatamaḥ"}],
+    "components": [
+     {
+      "sa": "सनात्",
+      "iast": "sanāt",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "सनात्", "iast": "sanāt"},
+      "sense": {"dict": "mw", "headword": "sanāt", "gloss": "from of old, always, for ever"},
+      "meaning": {"en": "from of old", "hi": "सदा से"}
+     },
+     {
+      "sa": "सनातनतम",
+      "iast": "sanātanatama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सनातन", "iast": "sanātana"},
+      "formation": "sanātana + tamap ('most')",
+      "sense": {"dict": "mw", "headword": "sanātanatama", "gloss": "most eternal or ancient"},
+      "meaning": {"en": "most ancient", "hi": "सबसे प्राचीन"}
+     }
+    ],
+    "meaning": {"en": "Sanāt, the One from of old, and Sanātanatama, the most ancient of all (i.e. Viṣṇu)", "hi": "सनात्, सदा से विद्यमान, और सनातनतम, सबसे प्राचीन (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one written word: sanāt (896) and sanātanatamaḥ (897). sanāt is a word that never changes its ending, used here as a name; the t stays unchanged before the s of sanātana.",
+     "hi": "एक लिखे शब्द में दो नाम: सनात् (८९६) और सनातनतमः (८९७)। सनात् ऐसा शब्द है जिसका रूप कभी नहीं बदलता; यहाँ यह नाम बनकर आया है। सनातन के 'स' से पहले 'त्' ज्यों का त्यों रहता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Sanāt, Time without end, a form of the Supreme", "hi": "सनात्, अनन्तकालस्वरूप"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 896 (time as the manifestation of the Supreme, with a Viṣṇu Purāṇa verse); swami-krishnananda-vishnu-sahasranama name 896; gita-press-vishnu-sahasranama-hindi name 896. The traditional explanation."
+     },
+     {
+      "reading": {"en": "Sanātanatama, more ancient than Brahmā and the oldest beings, as the cause of all", "hi": "सबके कारण होने से ब्रह्मा आदि से भी पुराने"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 897; swami-krishnananda-vishnu-sahasranama name 897; gita-press-vishnu-sahasranama-hindi name 897. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-sanat",
+     "mw-sanatana",
+     "mw-sanatanatama",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135"
+    ]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "कपिलः", "iast": "kapilaḥ"}],
+    "components": [
+     {
+      "sa": "कपिल",
+      "iast": "kapila",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "कपिल", "iast": "kapila"},
+      "sense": {"dict": "mw", "headword": "kapila", "gloss": "brown, tawny, reddish; N. of an ancient sage"},
+      "meaning": {"en": "reddish-brown", "hi": "भूरा-लाल"}
+     }
+    ],
+    "meaning": {"en": "Kapila, the reddish-brown One, the sage Kapila (i.e. Viṣṇu)", "hi": "कपिल, भूरे-लाल वर्णवाले, महर्षि कपिल (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "The sage Kapila came before as *Kapilācārya* ([verse 86](#v86-a1)). The word is also a colour, reddish-brown; tradition likens it to the fire hidden under the ocean.",
+     "hi": "महर्षि कपिल पहले *कपिलाचार्य* नाम में आ चुके हैं ([श्लोक 86](#v86-a1))। यह शब्द एक रंग भी है, भूरा-लाल; परम्परा इसे समुद्र के भीतर छिपी आग के रंग से जोड़ती है।"
+    },
+    "notes": {"en": "Name 898. The word is both a colour and the name of the ancient sage Kapila.", "hi": "नाम ८९८। यह शब्द एक रंग भी है और प्राचीन महर्षि कपिल का नाम भी।"},
+    "alternatives": [
+     {
+      "reading": {"en": "Kapila, reddish like the fire beneath the ocean", "hi": "समुद्र के भीतर की आग (वडवानल) जैसे भूरे-लाल"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 898 (the colour of the Badaba fire); swami-krishnananda-vishnu-sahasranama name 898 (a subterranean fire in the ocean, light red). The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-kapila", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "mbh-critical-edition-13-135"]
+   },
+   "w3": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "कपिः", "iast": "kapiḥ"}, {"sa": "अ", "iast": "a"}, {"sa": "व्ययः", "iast": "vyayaḥ"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "iḥ + a → ir a",
+      "explanation": {"en": "The final ḥ of kapiḥ becomes r before the a of avyayaḥ: kapiḥ + avyayaḥ → kapiravyayaḥ.", "hi": "कपिः का विसर्ग आगे के 'अ' (अव्ययः) से पहले 'र्' बन जाता है: कपिः + अव्ययः → कपिरव्ययः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "कपि",
+      "iast": "kapi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "कपि", "iast": "kapi"},
+      "sense": {"dict": "mw", "headword": "kapi", "gloss": "the sun"},
+      "meaning": {"en": "the Sun", "hi": "सूर्य"}
+     },
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "व्यय",
+      "iast": "vyaya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "इ", "iast": "i", "gana": 2, "prefixes": ["vi"], "gloss": {"en": "to go", "hi": "जाना"}},
+      "formation": "vi + √i + ac",
+      "sense": {"dict": "mw", "headword": "vyaya", "gloss": "disappearance, decay, ruin, loss"},
+      "meaning": {"en": "decay", "hi": "क्षय"}
+     }
+    ],
+    "meaning": {"en": "Kapi, the Sun, and Avyaya, the Imperishable (i.e. Viṣṇu)", "hi": "कपि, सूर्य, और अव्यय, अविनाशी (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "*Kapi* came before inside *Kapīndra* ([verse 82](#v82-a3)). Tradition reads it here as the Sun, who drinks up (*pi*) the water (*ka*) with his rays, or as the Boar.",
+     "hi": "*कपि* पहले *कपीन्द्र* के भीतर आ चुका है ([श्लोक 82](#v82-a3))। परम्परा इसे यहाँ सूर्य मानती है, जो अपनी किरणों से जल (*क*) पी (*पि*) लेते हैं, या वराह।"
+    },
+    "notes": {
+     "en": "Two names in one written word: kapiḥ (899) and avyayaḥ (900). kapi is also the everyday word for a monkey. The text is also found as kapir apyayaḥ, 'the place where all dissolves' (see the card).",
+     "hi": "एक लिखे शब्द में दो नाम: कपिः (८९९) और अव्ययः (९००)। कपि का सामान्य अर्थ बन्दर भी है। यह पाठ कपिरप्ययः भी मिलता है, 'जिनमें सब लीन होता है' (कार्ड देखें)।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Kapi, the Sun who drinks up the waters with his rays; or the Boar", "hi": "कपि, किरणों से जल पीनेवाले सूर्यदेव; या वराह"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 899 (ka 'water' + pi 'drinks'; or Varāha, the boar); swami-krishnananda-vishnu-sahasranama name 899; gita-press-vishnu-sahasranama-hindi name 899 (सूर्यदेव). The traditional explanation."
+     },
+     {
+      "reading": {"en": "Avyaya (or Apyaya), the unfailing resting place into which the universe dissolves", "hi": "अप्यय, सम्पूर्ण जगत् के लयस्थान"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 900; swami-krishnananda-vishnu-sahasranama name 900; gita-press-vishnu-sahasranama-hindi name 900, which prints the reading अप्ययः, as does mbh-kumbhakonam-13-254. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-kapi",
+     "mw-avyaya",
+     "mw-vyaya",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254",
+     "wikisource-vishnu-sahasranama-stotram"
+    ]
+   },
+   "w4": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "स्वस्ति", "iast": "svasti"}, {"sa": "दः", "iast": "daḥ"}],
+    "components": [
+     {
+      "sa": "स्वस्ति",
+      "iast": "svasti",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "स्वस्ति", "iast": "svasti"},
+      "sense": {"dict": "mw", "headword": "svasti", "gloss": "well-being, fortune, luck, success, prosperity"},
+      "meaning": {"en": "well-being", "hi": "कल्याण"}
+     },
+     {
+      "sa": "द",
+      "iast": "da",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "दा", "iast": "dā", "gana": 3, "gloss": {"en": "to give", "hi": "देना"}},
+      "formation": "√dā + ka (agent)",
+      "meaning": {"en": "giver", "hi": "देनेवाला"}
+     }
+    ],
+    "meaning": {"en": "Svastida, the giver of well-being (i.e. Viṣṇu)", "hi": "स्वस्तिद, कल्याण देनेवाले (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {"en": "Name 901.", "hi": "नाम ९०१।"},
+    "alternatives": [
+     {
+      "reading": {"en": "Svastida, who gives blessings to His devotees", "hi": "भक्तों को परमानन्दरूप मंगल देनेवाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 901; swami-krishnananda-vishnu-sahasranama name 901; gita-press-vishnu-sahasranama-hindi name 901. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-svastida", "mw-svasti", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"]
+   },
+   "w5": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "स्वस्ति", "iast": "svasti"}, {"sa": "कृत्", "iast": "kṛt"}, {"sa": "स्वस्ति", "iast": "svasti"}],
+    "components": [
+     {
+      "sa": "स्वस्ति",
+      "iast": "svasti",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "स्वस्ति", "iast": "svasti"},
+      "sense": {"dict": "mw", "headword": "svasti", "gloss": "well-being, fortune, luck, success, prosperity"},
+      "meaning": {"en": "well-being", "hi": "कल्याण"}
+     },
+     {
+      "sa": "कृत्",
+      "iast": "kṛt",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to do, to make", "hi": "करना"}},
+      "formation": "√kṛ + kvip (agent)",
+      "meaning": {"en": "maker", "hi": "करनेवाला"}
+     },
+     {
+      "sa": "स्वस्ति",
+      "iast": "svasti",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "स्वस्ति", "iast": "svasti"},
+      "sense": {"dict": "mw", "headword": "svasti", "gloss": "well-being, fortune, luck, success, prosperity"},
+      "meaning": {"en": "well-being", "hi": "कल्याण"}
+     }
+    ],
+    "meaning": {"en": "Svastikṛt, the maker of well-being, and Svasti, well-being itself (i.e. Viṣṇu)", "hi": "स्वस्तिकृत्, कल्याण करनेवाले, और स्वस्ति, स्वयं कल्याण (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one written word: svastikṛt (902) and svasti (903). The t of kṛt stays unchanged before the s of svasti. svasti keeps its bare form as a name, the One who is well-being itself.",
+     "hi": "एक लिखे शब्द में दो नाम: स्वस्तिकृत् (९०२) और स्वस्ति (९०३)। कृत् का 'त्' आगे के 'स' से पहले ज्यों का त्यों रहता है। स्वस्ति अपने मूल रूप में ही नाम बनकर आया है: वे स्वयं कल्याण हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Svasti, whose nature is auspiciousness, the supreme bliss", "hi": "कल्याणस्वरूप, परमानन्दरूप"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 903; swami-krishnananda-vishnu-sahasranama name 903; gita-press-vishnu-sahasranama-hindi name 903. The traditional explanation."
+     },
+     {
+      "reading": {"en": "Svastikṛt, who does good to those who take refuge in Him", "hi": "आश्रितजनों का कल्याण करनेवाले"},
+      "note": "gita-press-vishnu-sahasranama-hindi name 902; swami-krishnananda-vishnu-sahasranama name 902."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-svastikrt", "mw-svasti", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"]
+   },
+   "w6": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "स्वस्ति", "iast": "svasti"}, {"sa": "भुक्", "iast": "bhuk"}, {"sa": "स्वस्ति", "iast": "svasti"}, {"sa": "दक्षिणः", "iast": "dakṣiṇaḥ"}],
+    "components": [
+     {
+      "sa": "स्वस्ति",
+      "iast": "svasti",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "स्वस्ति", "iast": "svasti"},
+      "sense": {"dict": "mw", "headword": "svasti", "gloss": "well-being, fortune, luck, success, prosperity"},
+      "meaning": {"en": "well-being", "hi": "कल्याण"}
+     },
+     {
+      "sa": "भुज्",
+      "iast": "bhuj",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "भुज्", "iast": "bhuj", "gana": 7, "gloss": {"en": "to enjoy", "hi": "भोगना"}},
+      "formation": "√bhuj + kvip (agent); at the end of a word j is spoken as k",
+      "sense": {"dict": "mw", "headword": "bhuj", "gloss": "to enjoy, use, possess"},
+      "meaning": {"en": "enjoyer", "hi": "भोगनेवाला"}
+     },
+     {
+      "sa": "स्वस्ति",
+      "iast": "svasti",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "स्वस्ति", "iast": "svasti"},
+      "sense": {"dict": "mw", "headword": "svasti", "gloss": "well-being, fortune, luck, success, prosperity"},
+      "meaning": {"en": "well-being", "hi": "कल्याण"}
+     },
+     {
+      "sa": "दक्षिण",
+      "iast": "dakṣiṇa",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "दक्षिण", "iast": "dakṣiṇa"},
+      "sense": {"dict": "mw", "headword": "dakṣiṇa", "gloss": "able, clever, dexterous"},
+      "meaning": {"en": "skilled", "hi": "कुशल"}
+     }
+    ],
+    "meaning": {
+     "en": "Svastibhuk, who enjoys well-being, and Svastidakṣiṇa, skilled in bringing well-being (i.e. Viṣṇu)",
+     "hi": "स्वस्तिभुक्, कल्याण का भोग करनेवाले, और स्वस्तिदक्षिण, कल्याण करने में कुशल (अर्थात् विष्णु)"
+    },
+    "epithet": true,
+    "aside": {
+     "en": "*Dakṣiṇa*, 'skilful', came before in *Viśva-dakṣiṇa*, the One skilful in everything ([verse 74](#v74-a3)).",
+     "hi": "*दक्षिण*, 'कुशल', पहले *विश्व-दक्षिण* नाम में आ चुका है, जो हर काम में कुशल हैं ([श्लोक 74](#v74-a3))।"
+    },
+    "notes": {
+     "en": "Two names in one written word: svastibhuk (904) and svastidakṣiṇaḥ (905). The k of bhuk stays unchanged before the s of svasti.",
+     "hi": "एक लिखे शब्द में दो नाम: स्वस्तिभुक् (९०४) और स्वस्तिदक्षिणः (९०५)। भुक् का 'क्' आगे के 'स' से पहले ज्यों का त्यों रहता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Svastibhuk, who guards His devotees' well-being, or lets them enjoy it", "hi": "भक्तों के परम कल्याण की रक्षा करनेवाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 904 (enables devotees to enjoy blessings); swami-krishnananda-vishnu-sahasranama name 904 (preserves the well-being of devotees); gita-press-vishnu-sahasranama-hindi name 904. The traditional explanation."
+     },
+     {
+      "reading": {"en": "Svastidakṣiṇa, who grows in auspiciousness, or gives it quickly", "hi": "कल्याण करने में समर्थ और शीघ्र कल्याण करनेवाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 905; swami-krishnananda-vishnu-sahasranama name 905 (augments auspiciousness); gita-press-vishnu-sahasranama-hindi name 905. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-bhuj",
+     "mw-svasti",
+     "mw-dakshina",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135"
+    ]
+   }
+  },
+  "padas": [
+   {"id": "p1", "words": ["w1"], "sa": "सनात्", "iast": "sanāt", "morph": {"type": "avyaya"}, "role": "samānādhikaraṇa", "head": "x1"},
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "सनातनतमः",
+    "iast": "sanātanatamaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सनातनतम", "iast": "sanātanatama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "कपिलः",
+    "iast": "kapilaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "कपिल", "iast": "kapila"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "कपिः",
+    "iast": "kapiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "कपि", "iast": "kapi"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w3"],
+    "sa": "अव्ययः",
+    "iast": "avyayaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अव्यय", "iast": "avyaya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w4"],
+    "sa": "स्वस्तिदः",
+    "iast": "svastidaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "स्वस्तिद", "iast": "svastida"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w5"],
+    "sa": "स्वस्तिकृत्",
+    "iast": "svastikṛt",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "स्वस्तिकृत्", "iast": "svastikṛt"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "कृ", "iast": "kṛ", "gana": 8}, "prefixes": [], "suffix": "kvip"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w5"],
+    "sa": "स्वस्ति",
+    "iast": "svasti",
+    "morph": {"type": "subanta", "stem": {"sa": "स्वस्ति", "iast": "svasti"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w6"],
+    "sa": "स्वस्तिभुक्",
+    "iast": "svastibhuk",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "स्वस्तिभुज्", "iast": "svastibhuj"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "भुज्", "iast": "bhuj", "gana": 7}, "prefixes": [], "suffix": "kvip"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w6"],
+    "sa": "स्वस्तिदक्षिणः",
+    "iast": "svastidakṣiṇaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "स्वस्तिदक्षिण", "iast": "svastidakṣiṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w3"],
+    "iast": "a-vyaya",
+    "type": "bahuvrīhi",
+    "subtype": "nañ",
+    "vigraha": "न विद्यते व्ययः यस्य सः अव्ययः",
+    "meaning": {"en": "He in whom there is no wearing away, the Imperishable", "hi": "जिनका कभी क्षय नहीं होता, अविनाशी"},
+    "note": {
+     "en": "The second name in the written word kapiravyayaḥ: a 'not' joined to vyaya 'wearing away, loss', describing the One who has no loss.",
+     "hi": "लिखे शब्द कपिरव्ययः का दूसरा नाम: व्यय 'क्षय, हानि' के साथ 'न' जुड़कर उनका वर्णन करता है जिनकी कोई हानि नहीं होती।"
+    }
+   },
+   "c2": {"members": ["w4"], "iast": "svasti-da", "type": "upapada", "vigraha": "स्वस्ति ददाति इति स्वस्तिदः", "meaning": {"en": "He who gives well-being", "hi": "जो कल्याण देते हैं"}},
+   "c3": {"members": ["w5"], "iast": "svasti-kṛt", "type": "upapada", "vigraha": "स्वस्ति करोति इति स्वस्तिकृत्", "meaning": {"en": "He who brings about well-being", "hi": "जो कल्याण करते हैं"}},
+   "c4": {"members": ["w6"], "iast": "svasti-bhuj", "type": "upapada", "vigraha": "स्वस्ति भुङ्क्ते इति स्वस्तिभुक्", "meaning": {"en": "He who enjoys well-being", "hi": "जो कल्याण का भोग करते हैं"}},
+   "c5": {
+    "members": ["w6"],
+    "iast": "svasti-dakṣiṇa",
+    "type": "tatpuruṣa",
+    "subtype": "saptamī",
+    "vigraha": "स्वस्तौ दक्षिणः",
+    "meaning": {"en": "He who is skilled in (bringing) well-being", "hi": "जो कल्याण करने में कुशल हैं"},
+    "note": {
+     "en": "The second name in the written word svastibhuksvastidakṣiṇaḥ; dakṣiṇa here is 'able, skilful'.",
+     "hi": "लिखे शब्द स्वस्तिभुक्स्वस्तिदक्षिणः का दूसरा नाम; यहाँ दक्षिण का अर्थ है 'समर्थ, कुशल'।"
+    }
+   }
+  }
+ }
+}

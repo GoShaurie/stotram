@@ -1,0 +1,571 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "mw-sad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sad' (SLP1 key: sad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sad"
+   },
+   {
+    "id": "mw-matra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mātra' (SLP1 key: mAtra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mAtra"
+   },
+   {
+    "id": "mw-bhu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhū' (SLP1 key: BU)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BU"
+   },
+   {
+    "id": "mw-muc",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'muc' (SLP1 key: muc)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=muc"
+   },
+   {
+    "id": "mw-duhkha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'duḥkha' (SLP1 key: duHKa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=duHKa"
+   },
+   {
+    "id": "mw-narayana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nārāyaṇa' (SLP1 key: nArAyaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nArAyaRa"
+   },
+   {
+    "id": "mw-vrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vṛt' (SLP1 key: vft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vft"
+   },
+   {
+    "id": "mw-vimukta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vimukta' (SLP1 key: vimukta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vimukta"
+   },
+   {
+    "id": "mw-bhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhī' (SLP1 key: BI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BI"
+   },
+   {
+    "id": "mw-sukha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sukha' (SLP1 key: suKa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=suKa"
+   },
+   {
+    "id": "mw-shabda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śabda' (SLP1 key: Sabda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Sabda"
+   },
+   {
+    "id": "mw-arta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ārta' (SLP1 key: Arta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Arta"
+   },
+   {
+    "id": "mw-bhita",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhīta' (SLP1 key: BIta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BIta"
+   },
+   {
+    "id": "mw-vyadhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vyādhi' (SLP1 key: vyADi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vyADi"
+   },
+   {
+    "id": "mw-ghora",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ghora' (SLP1 key: Gora)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Gora"
+   },
+   {
+    "id": "mw-samkirt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'saṃkīrt' (SLP1 key: saMkIrt)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=saMkIrt"
+   },
+   {
+    "id": "mw-shithila",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śithila' (SLP1 key: SiTila)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SiTila"
+   },
+   {
+    "id": "mw-sukhin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sukhin' (SLP1 key: suKin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=suKin"
+   },
+   {
+    "id": "mw-vishanna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viṣaṇṇa' (SLP1 key: vizaRRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vizaRRa"
+   },
+   {
+    "id": "mw-shabdamatra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śabdamātra' (SLP1 key: SabdamAtra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SabdamAtra"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v169",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "आर्ता", "iast": "ārtā"},
+     {"id": "w2", "text": "विषण्णाः", "iast": "viṣaṇṇāḥ"},
+     {"id": "w3", "text": "शिथिलाश्च", "iast": "śithilāśca"},
+     {"id": "w4", "text": "भीता", "iast": "bhītā"},
+     {"id": "w5", "text": "घोरेषु", "iast": "ghoreṣu"},
+     {"id": "w6", "text": "च", "iast": "ca"},
+     {"id": "w7", "text": "व्याधिषु", "iast": "vyādhiṣu"},
+     {"id": "w8", "text": "वर्तमानाः", "iast": "vartamānāḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w9", "text": "सङ्कीर्त्य", "iast": "saṅkīrtya"},
+     {"id": "w10", "text": "नारायणशब्दमात्रं", "iast": "nārāyaṇaśabdamātraṃ"},
+     {"id": "w11", "text": "विमुक्तदुःखाः", "iast": "vimuktaduḥkhāḥ"},
+     {"id": "w12", "text": "सुखिनो", "iast": "sukhino"},
+     {"id": "w13", "text": "भवन्तु", "iast": "bhavantu"}
+    ],
+    "end": "॥ १६९ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w9", "w10"],
+    "kind": "theology",
+    "body": {
+     "en": "Not the thousand names, not even one verse: a single word. *Śabda* is a sound or a word, and *mātra* after it means 'nothing but', as *smaraṇa-mātra*, 'remembering alone', did in [verse 6](#v6-a1). So *nārāyaṇa-śabda-mātram* is just the sound of the name. The verb gives it a voice: *saṃ-kīrt* is to call out, proclaim, praise. Śiva weighed one name, Rāma, against the thousand ([verse 164](#v164-a2)); here the one name is Nārāyaṇa, asked of those with the least strength left.",
+     "hi": "हज़ार नाम नहीं, एक श्लोक भी नहीं: बस एक शब्द। *शब्द* ध्वनि या शब्द है, और उसके बाद *मात्र* का अर्थ है 'केवल', जैसे [श्लोक ६](#v6-a1) में *स्मरण-मात्र*, 'केवल स्मरण'। तो *नारायण-शब्द-मात्रम्* है बस उस नाम की ध्वनि। क्रिया उसे आवाज़ देती है: *सं-कीर्त्* यानी पुकारना, घोषित करना, गुण गाना। शिव ने एक नाम, राम, को हज़ार नामों के बराबर तौला था ([श्लोक १६४](#v164-a2)); यहाँ वह एक नाम नारायण है, और यह उनसे माँगा गया है जिनमें सबसे कम बल बचा है।"
+    },
+    "citations": [
+     {"source": "mw-shabda", "locator": "MW śabda, p. 1052", "quote": "a word"},
+     {"source": "mw-matra", "locator": "MW mātra, p. 804", "quote": "nothing but, entirely, only"},
+     {"source": "mw-shabdamatra", "locator": "MW śabdamātra, p. 1053", "quote": "sound only, a mere sound"},
+     {"source": "mw-samkirt", "locator": "MW saṃ-√kīrt, p. 1125", "quote": "announce, proclaim, celebrate, praise"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "vishnu_phala.html, phalaśruti verse 32", "quote": "by merely chanting the sacred name 'Nārāyaṇa'"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w13"],
+    "kind": "variant",
+    "body": {
+     "en": "The last word is a wish. *Bhavantu* means 'may they become': the verse does not report, it blesses everyone in the first line. The text is also found as *bhavanti*, 'they become', which turns the blessing into a plain statement: having called the name, they are freed from sorrow and become happy. One ending apart, the tone changes: one form prays, the other promises. Most printings have *bhavantu*.",
+     "hi": "अन्तिम शब्द एक कामना है। *भवन्तु* का अर्थ है 'वे हो जाएँ': श्लोक कोई सूचना नहीं देता, पहली पंक्ति के सब लोगों को आशीर्वाद देता है। पाठ *भवन्ति*, 'वे हो जाते हैं', रूप में भी मिलता है, जो आशीर्वाद को सीधे कथन में बदल देता है: नाम पुकारकर वे दुःख से छूटते हैं और सुखी होते हैं। अन्त में बस एक ध्वनि का अन्तर, पर स्वर बदल जाता है: एक रूप प्रार्थना करता है, दूसरा वचन देता है। अधिकतर प्रतियों में *भवन्तु* है।"
+    },
+    "citations": [
+     {"source": "wikisource-vishnu-sahasranama-stotram", "locator": "phalaśruti śloka 32", "quote": "सुखिनो भवन्तु"},
+     {"source": "stotranidhi-vishnu-sahasranama", "locator": "OCR line 822, phalaśruti 32", "quote": "सुखिनो भवंतु"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "vishnu_phala.html, phalaśruti verse 32", "quote": "सुखिनो भवन्ति"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["w1"], "text": "Those in distress,"},
+      {"refs": ["w2"], "text": "the downcast,"},
+      {"refs": ["w3"], "text": "the weak and"},
+      {"refs": ["w4"], "text": "the frightened,"},
+      {"refs": ["w6"], "text": "and"},
+      {"refs": ["w8"], "text": "those caught"},
+      {"refs": ["w5"], "text": "in terrible"},
+      {"refs": ["w7"], "text": "illnesses,"}
+     ],
+     [
+      {"refs": ["w9"], "text": "by chanting"},
+      {"refs": ["w10"], "text": "just the word 'Nārāyaṇa',"},
+      {"refs": ["w11"], "text": "freed from their sorrows,"},
+      {"refs": ["w13"], "text": "may they become"},
+      {"refs": ["w12"], "text": "happy."}
+     ]
+    ],
+    "bhavartha": "May all who are in distress, downcast, weak or afraid, and all who are caught in terrible illness, call out just one word, 'Nārāyaṇa', and so be set free from their sorrows and be happy. Nothing more is asked of them than this one name."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["w1"], "text": "पीड़ित,"},
+      {"refs": ["w2"], "text": "उदास,"},
+      {"refs": ["w3"], "text": "शिथिल और"},
+      {"refs": ["w4"], "text": "डरे हुए लोग,"},
+      {"refs": ["w6"], "text": "और"},
+      {"refs": ["w5"], "text": "भयानक"},
+      {"refs": ["w7"], "text": "रोगों में"},
+      {"refs": ["w8"], "text": "पड़े हुए लोग,"}
+     ],
+     [
+      {"refs": ["w10"], "text": "केवल 'नारायण' शब्द का"},
+      {"refs": ["w9"], "text": "कीर्तन करके"},
+      {"refs": ["w11"], "text": "दुःख से छूटकर"},
+      {"refs": ["w12"], "text": "सुखी"},
+      {"refs": ["w13"], "text": "हो जाएँ।"}
+     ]
+    ],
+    "bhavartha": "जो पीड़ित हैं, उदास हैं, शिथिल हो गए हैं या डरे हुए हैं, और जो भयानक रोगों में पड़े हैं, वे सब केवल एक शब्द 'नारायण' का कीर्तन करें, और इस तरह अपने दुःखों से छूटकर सुखी हो जाएँ। उनसे इस एक नाम से अधिक कुछ नहीं माँगा गया है।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "आर्ताः", "iast": "ārtāḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-lopa",
+      "rule": "āḥ + v → ā + v",
+      "explanation": {
+       "en": "The final ḥ of ārtāḥ drops before the v of viṣaṇṇāḥ (next word): ārtāḥ + viṣaṇṇāḥ → ārtā viṣaṇṇāḥ.",
+       "hi": "आगे के 'व' (विषण्णाः) से पहले आर्ताः का अन्तिम विसर्ग हट जाता है: आर्ताः + विषण्णाः → आर्ता विषण्णाः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "आर्त",
+      "iast": "ārta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "ऋ", "iast": "ṛ", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to go, to meet with", "hi": "जाना, प्राप्त होना"}},
+      "formation": "ā + √ṛ + kta",
+      "sense": {"dict": "mw", "headword": "ārta", "gloss": "fallen into (misfortune), struck by calamity, afflicted, pained"},
+      "meaning": {"en": "afflicted", "hi": "पीड़ित"}
+     }
+    ],
+    "meaning": {"en": "those in distress, the afflicted", "hi": "पीड़ित, दुखी लोग"},
+    "confidence": "high",
+    "sources": ["mw-arta", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "विषण्णाः", "iast": "viṣaṇṇāḥ"}],
+    "components": [
+     {
+      "sa": "विषण्ण",
+      "iast": "viṣaṇṇa",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "सद्", "iast": "sad", "gana": 1, "prefixes": ["vi"], "gloss": {"en": "to sink down, to lose heart", "hi": "धँसना, हिम्मत हारना"}},
+      "formation": "vi + √sad + kta",
+      "sense": {"dict": "mw", "headword": "viṣaṇṇa", "gloss": "dejected, sad, desponding, sorrowful, downcast"},
+      "meaning": {"en": "downcast", "hi": "उदास"}
+     }
+    ],
+    "meaning": {"en": "the downcast, those sunk in gloom", "hi": "उदास, निराश लोग"},
+    "aside": {
+     "en": "*Viṣaṇṇa* comes from *sad*, 'to sit, to sink down': the picture is of someone who has sunk under their trouble and lost heart.",
+     "hi": "*विषण्ण* *सद्* धातु से है, 'बैठना, धँसना': चित्र ऐसे व्यक्ति का है जो अपने दुःख के नीचे धँस गया है और हिम्मत हार बैठा है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-vishanna", "mw-sad", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "शिथिलाः", "iast": "śithilāḥ"}, {"sa": "च", "iast": "ca"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + c → ś + c",
+      "explanation": {"en": "The final ḥ of śithilāḥ becomes ś before the c of ca: śithilāḥ + ca → śithilāśca.", "hi": "शिथिलाः का विसर्ग आगे के 'च' से पहले 'श्' बन जाता है: शिथिलाः + च → शिथिलाश्च।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "शिथिल",
+      "iast": "śithila",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "शिथिल", "iast": "śithila"},
+      "sense": {"dict": "mw", "headword": "śithila", "gloss": "loose, slack; languid, weak, feeble"},
+      "meaning": {"en": "weak", "hi": "शिथिल"}
+     },
+     {"sa": "च", "iast": "ca", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "च", "iast": "ca"}, "meaning": {"en": "and", "hi": "और"}}
+    ],
+    "meaning": {"en": "the weak, those gone slack, and", "hi": "शिथिल (कमज़ोर) पड़ गए लोग, और"},
+    "alternatives": [{"reading": {"en": "physically broken", "hi": "शरीर से टूटे हुए"}, "note": "swami-krishnananda-vishnu-sahasranama renders śithila as 'physically broken'; MW's core sense is loose, slack, weak."}],
+    "confidence": "high",
+    "sources": ["mw-shithila", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "भीताः", "iast": "bhītāḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-lopa",
+      "rule": "āḥ + gh → ā + gh",
+      "explanation": {
+       "en": "The final ḥ of bhītāḥ drops before the gh of ghoreṣu (next word): bhītāḥ + ghoreṣu → bhītā ghoreṣu.",
+       "hi": "आगे के 'घ' (घोरेषु) से पहले भीताः का अन्तिम विसर्ग हट जाता है: भीताः + घोरेषु → भीता घोरेषु।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "भीत",
+      "iast": "bhīta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "भी", "iast": "bhī", "gana": 3, "gloss": {"en": "to fear", "hi": "डरना"}},
+      "formation": "√bhī + kta",
+      "sense": {"dict": "mw", "headword": "bhīta", "gloss": "frightened, alarmed, terrified"},
+      "meaning": {"en": "frightened", "hi": "डरा हुआ"}
+     }
+    ],
+    "meaning": {"en": "the frightened", "hi": "डरे हुए लोग"},
+    "confidence": "high",
+    "sources": ["mw-bhita", "mw-bhi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "घोरेषु", "iast": "ghoreṣu"}],
+    "components": [
+     {
+      "sa": "घोर",
+      "iast": "ghora",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "घोर", "iast": "ghora"},
+      "sense": {"dict": "mw", "headword": "ghora", "gloss": "terrific, frightful, terrible, dreadful"},
+      "meaning": {"en": "terrible", "hi": "भयानक"}
+     }
+    ],
+    "meaning": {"en": "in terrible (illnesses)", "hi": "भयानक (रोगों में)"},
+    "confidence": "high",
+    "sources": ["mw-ghora", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "च", "iast": "ca"}],
+    "meaning": {"en": "and (adds those caught in illness to the list)", "hi": "और (रोगों में पड़े लोगों को भी सूची में जोड़ता है)"},
+    "confidence": "high",
+    "sources": ["wikisource-vishnu-sahasranama-stotram", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "vishnu-sahasranama/v7/w4"
+   },
+   "w7": {
+    "padaccheda": [{"sa": "व्याधिषु", "iast": "vyādhiṣu"}],
+    "components": [
+     {
+      "sa": "व्याधि",
+      "iast": "vyādhi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "व्याधि", "iast": "vyādhi"},
+      "sense": {"dict": "mw", "headword": "vyādhi", "gloss": "disorder, disease, ailment, sickness"},
+      "meaning": {"en": "illness", "hi": "रोग"}
+     }
+    ],
+    "meaning": {"en": "in illnesses", "hi": "रोगों में"},
+    "confidence": "high",
+    "sources": ["mw-vyadhi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "वर्तमानाः", "iast": "vartamānāḥ"}],
+    "components": [
+     {
+      "sa": "वर्तमान",
+      "iast": "vartamāna",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "वृत्", "iast": "vṛt", "gana": 1, "gloss": {"en": "to be, to stay", "hi": "होना, रहना"}},
+      "formation": "√vṛt + śānac",
+      "sense": {"dict": "mw", "headword": "vṛt", "gloss": "to be, live, exist, be found, remain, stay"},
+      "meaning": {"en": "being", "hi": "पड़ा हुआ"}
+     }
+    ],
+    "meaning": {"en": "(those) who are caught (in illnesses)", "hi": "(रोगों में) पड़े हुए लोग"},
+    "confidence": "high",
+    "sources": ["mw-vrt", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "सङ्कीर्त्य", "iast": "saṅkīrtya"}],
+    "sandhi": [
+     {
+      "name": "parasavarṇa",
+      "rule": "m + k → ṅ + k",
+      "explanation": {
+       "en": "The m of the prefix sam takes the nasal of k's own group before kīrtya: sam + kīrtya → saṅkīrtya.",
+       "hi": "उपसर्ग सम् का 'म्' आगे के 'क' से पहले उसी वर्ग का नासिक्य 'ङ्' बन जाता है: सम् + कीर्त्य → सङ्कीर्त्य।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सङ्कीर्त्य",
+      "iast": "saṅkīrtya",
+      "pos": "indeclinable",
+      "root": {"kind": "dhatu", "sa": "कीर्त्", "iast": "kīrt", "gana": 10, "prefixes": ["sam"], "gloss": {"en": "to proclaim, to praise", "hi": "कीर्तन करना, गुण गाना"}},
+      "formation": "sam + √kīrt + lyap",
+      "sense": {"dict": "mw", "headword": "saṃkīrt", "gloss": "to mention or relate fully, announce, proclaim, celebrate, praise"},
+      "meaning": {"en": "having chanted", "hi": "कीर्तन करके"}
+     }
+    ],
+    "meaning": {"en": "by chanting, having called out (the name, i.e. 'Nārāyaṇa')", "hi": "('नारायण' नाम का) कीर्तन करके"},
+    "confidence": "high",
+    "sources": ["mw-samkirt", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w10": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "नारायण", "iast": "nārāyaṇa"}, {"sa": "शब्द", "iast": "śabda"}, {"sa": "मात्रम्", "iast": "mātram"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + v → ṃ + v",
+      "explanation": {
+       "en": "The final m of mātram becomes the nasal dot before the v of vimukta (next word): mātram + vimukta → mātraṃ vimukta.",
+       "hi": "मात्रम् का अन्तिम 'म्' आगे के 'व' (विमुक्त) से पहले अनुस्वार बन जाता है: मात्रम् + विमुक्त → मात्रं विमुक्त।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "नारायण",
+      "iast": "nārāyaṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "नारायण", "iast": "nārāyaṇa"},
+      "sense": {"dict": "mw", "headword": "nārāyaṇa", "gloss": "the son of the original Man, identified with Viṣṇu"},
+      "meaning": {"en": "Nārāyaṇa", "hi": "नारायण"}
+     },
+     {
+      "sa": "शब्द",
+      "iast": "śabda",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "शब्द", "iast": "śabda"},
+      "sense": {"dict": "mw", "headword": "śabda", "gloss": "sound, voice; a word"},
+      "meaning": {"en": "word", "hi": "शब्द"}
+     },
+     {
+      "sa": "मात्र",
+      "iast": "mātra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "मात्र", "iast": "mātra"},
+      "sense": {"dict": "mw", "headword": "mātra", "gloss": "nothing but, entirely, only"},
+      "meaning": {"en": "only", "hi": "केवल"}
+     }
+    ],
+    "meaning": {"en": "just the word 'Nārāyaṇa' (the name of Viṣṇu)", "hi": "केवल 'नारायण' शब्द (विष्णु का नाम)"},
+    "aside": {
+     "en": "*Nārāyaṇa* is one of the great names gathered after the thousand ([verse 137](#v137-a2)); for Nara and Nārāyaṇa as a pair, see [verse 55](#v55-a3).",
+     "hi": "*नारायण* उन बड़े नामों में से है जो हज़ार नामों के बाद एक साथ लिए गए हैं ([श्लोक १३७](#v137-a2)); नर और नारायण की जोड़ी के लिए देखें [श्लोक ५५](#v55-a3)।"
+    },
+    "confidence": "high",
+    "sources": ["mw-narayana", "mw-shabda", "mw-matra", "mw-shabdamatra", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w11": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "विमुक्त", "iast": "vimukta"}, {"sa": "दुःखाः", "iast": "duḥkhāḥ"}],
+    "components": [
+     {
+      "sa": "विमुक्त",
+      "iast": "vimukta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "मुच्", "iast": "muc", "gana": 6, "prefixes": ["vi"], "gloss": {"en": "to set loose, to free", "hi": "छोड़ना, मुक्त करना"}},
+      "formation": "vi + √muc + kta",
+      "sense": {"dict": "mw", "headword": "vimukta", "gloss": "set free, liberated"},
+      "meaning": {"en": "freed", "hi": "छूटा हुआ"}
+     },
+     {
+      "sa": "दुःख",
+      "iast": "duḥkha",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "दुःख", "iast": "duḥkha"},
+      "sense": {"dict": "mw", "headword": "duḥkha", "gloss": "uneasiness, pain, sorrow, trouble"},
+      "meaning": {"en": "sorrow", "hi": "दुःख"}
+     }
+    ],
+    "meaning": {"en": "(they, i.e. the suffering ones) freed from their sorrows", "hi": "(वे, अर्थात् दुखी लोग) दुःख से छूटकर"},
+    "literal": {"en": "whose sorrows are set loose", "hi": "जिनका दुःख छूट गया है"},
+    "confidence": "high",
+    "sources": ["mw-vimukta", "mw-duhkha", "mw-muc", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w12": {
+    "padaccheda": [{"sa": "सुखिनः", "iast": "sukhinaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + bh → o + bh",
+      "explanation": {
+       "en": "The -aḥ of sukhinaḥ becomes o before the bh of bhavantu: sukhinaḥ + bhavantu → sukhino bhavantu.",
+       "hi": "सुखिनः का -अः आगे के 'भ' (भवन्तु) से पहले 'ओ' बन जाता है: सुखिनः + भवन्तु → सुखिनो भवन्तु।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सुखिन्",
+      "iast": "sukhin",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सुख", "iast": "sukha"},
+      "formation": "sukha 'happiness' + -in 'having'",
+      "sense": {"dict": "mw", "headword": "sukhin", "gloss": "happy, joyful"},
+      "meaning": {"en": "happy", "hi": "सुखी"}
+     }
+    ],
+    "meaning": {"en": "happy (they, i.e. the suffering ones)", "hi": "सुखी (वे, अर्थात् दुखी लोग)"},
+    "confidence": "high",
+    "sources": ["mw-sukhin", "mw-sukha", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w13": {
+    "padaccheda": [{"sa": "भवन्तु", "iast": "bhavantu"}],
+    "components": [
+     {
+      "sa": "भवन्तु",
+      "iast": "bhavantu",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to become, to be", "hi": "होना"}},
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "to become, be"},
+      "meaning": {"en": "may (they) become", "hi": "हो जाएँ"}
+     }
+    ],
+    "meaning": {"en": "may (they, i.e. the suffering ones) become", "hi": "(वे, अर्थात् दुखी लोग) हो जाएँ"},
+    "alternatives": [{"reading": {"en": "they become", "hi": "हो जाते हैं"}, "note": "Reading bhavanti (swami-krishnananda-vishnu-sahasranama): a statement instead of a wish; W and N read bhavantu."}],
+    "confidence": "medium",
+    "sources": ["mw-bhu", "wikisource-vishnu-sahasranama-stotram", "stotranidhi-vishnu-sahasranama", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

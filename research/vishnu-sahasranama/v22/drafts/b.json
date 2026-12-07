@@ -1,0 +1,539 @@
+{
+ "id": "v22",
+ "number": 22,
+ "kind": "verse",
+ "concepts": ["divine-names", "bhakti"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "विष्णुं", "iast": "viṣṇuṃ"},
+    {"id": "w2", "text": "जिष्णुं", "iast": "jiṣṇuṃ"},
+    {"id": "w3", "text": "महाविष्णुं", "iast": "mahāviṣṇuṃ"},
+    {"id": "w4", "text": "प्रभविष्णुं", "iast": "prabhaviṣṇuṃ"},
+    {"id": "w5", "text": "महेश्वरम्", "iast": "maheśvaram"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w6", "text": "अनेकरूपदैत्यान्तं", "iast": "anekarūpadaityāntaṃ"},
+    {"id": "w7", "text": "नमामि", "iast": "namāmi"},
+    {"id": "w8", "text": "पुरुषोत्तमम्", "iast": "puruṣottamam"}
+   ],
+   "end": "॥ २२ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w3"],
+   "iast": "mahā-viṣṇu",
+   "type": "karmadhāraya",
+   "subtype": "viśeṣaṇa-pūrvapada",
+   "vigraha": "महान् विष्णुः",
+   "meaning": {"en": "the great Viṣṇu", "hi": "महान विष्णु"}
+  },
+  "c2": {
+   "members": ["w5"],
+   "iast": "mahā-īśvara",
+   "type": "karmadhāraya",
+   "subtype": "viśeṣaṇa-pūrvapada",
+   "vigraha": "महान् ईश्वरः",
+   "meaning": {"en": "the great Lord", "hi": "महान ईश्वर"}
+  },
+  "c3": {
+   "members": ["w6"],
+   "iast": "aneka-rūpa-daitya-anta",
+   "type": "karmadhāraya",
+   "subtype": "viśeṣaṇa-ubhayapada",
+   "structure": "((aneka-rūpa)-(daitya-anta))",
+   "vigraha": "अनेकानि रूपाणि यस्य सः अनेकरूपः, दैत्यानाम् अन्तः दैत्यान्तः; अनेकरूपः च असौ दैत्यान्तः च",
+   "meaning": {"en": "He of many forms who is the end of the demons", "hi": "अनेक रूपों वाले, जो दैत्यों का अन्त हैं"},
+   "note": {
+    "en": "Two parts joined: aneka-rūpa 'having many forms' and daitya-anta 'the end of the demons'; both describe the same Lord. The words also allow 'the end of demons of many forms', with the many forms belonging to the demons.",
+    "hi": "दो भाग जुड़े हैं: अनेक-रूप 'जिनके अनेक रूप हैं' और दैत्य-अन्त 'दैत्यों का अन्त'; दोनों एक ही प्रभु का वर्णन करते हैं। शब्द यह अर्थ भी देते हैं: 'अनेक रूपों वाले दैत्यों का अन्त', जहाँ अनेक रूप दैत्यों के हैं।"
+   }
+  },
+  "c4": {
+   "members": ["w8"],
+   "iast": "puruṣa-uttama",
+   "type": "tatpuruṣa",
+   "subtype": "saptamī",
+   "vigraha": "पुरुषेषु उत्तमः",
+   "meaning": {"en": "the highest among persons", "hi": "पुरुषों में सबसे ऊँचे"}
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "विष्णुम्",
+   "iast": "viṣṇum",
+   "morph": {"type": "subanta", "stem": {"sa": "विष्णु", "iast": "viṣṇu"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p7"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "जिष्णुम्",
+   "iast": "jiṣṇum",
+   "morph": {"type": "subanta", "stem": {"sa": "जिष्णु", "iast": "jiṣṇu"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "महाविष्णुम्",
+   "iast": "mahāviṣṇum",
+   "morph": {"type": "subanta", "stem": {"sa": "महाविष्णु", "iast": "mahāviṣṇu"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p4",
+   "words": ["w4"],
+   "sa": "प्रभविष्णुम्",
+   "iast": "prabhaviṣṇum",
+   "morph": {"type": "subanta", "stem": {"sa": "प्रभविष्णु", "iast": "prabhaviṣṇu"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p5",
+   "words": ["w5"],
+   "sa": "महेश्वरम्",
+   "iast": "maheśvaram",
+   "morph": {"type": "subanta", "stem": {"sa": "महेश्वर", "iast": "maheśvara"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p6",
+   "words": ["w6"],
+   "sa": "अनेकरूपदैत्यान्तम्",
+   "iast": "anekarūpadaityāntam",
+   "morph": {"type": "subanta", "stem": {"sa": "अनेकरूपदैत्यान्त", "iast": "anekarūpadaityānta"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p7",
+   "words": ["w7"],
+   "sa": "नमामि",
+   "iast": "namāmi",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "नम्", "iast": "nam", "gana": 1}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 1, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p8",
+   "words": ["w8"],
+   "sa": "पुरुषोत्तमम्",
+   "iast": "puruṣottamam",
+   "morph": {"type": "subanta", "stem": {"sa": "पुरुषोत्तम", "iast": "puruṣottama"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p1"
+  }
+ ],
+ "adhyahara": [],
+ "anvaya": ["p1", "p2", "p3", "p4", "p5", "p6", "p8", "p7"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "To Viṣṇu,"},
+     {"refs": ["w2"], "text": "the Winner,"},
+     {"refs": ["w3"], "text": "the Great Viṣṇu,"},
+     {"refs": ["w4"], "text": "the Mighty One,"},
+     {"refs": ["w5"], "text": "the Great Lord,"}
+    ],
+    [
+     {"refs": ["w6"], "text": "who takes many forms and is the end of the demons,"},
+     {"refs": ["w8"], "text": "the Highest Person,"},
+     {"refs": ["w7"], "text": "I bow."}
+    ]
+   ],
+   "bhavartha": "Viṣṇu, the Winner, the Great Viṣṇu, the Mighty One, the Great Lord: name after name rings out, and every one of them is His. Again and again He takes a new form, and each time the demons meet their end. To Him, the Highest Person, I bow."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "विष्णु को,"},
+     {"refs": ["w2"], "text": "विजयी (जिष्णु) को,"},
+     {"refs": ["w3"], "text": "महाविष्णु को,"},
+     {"refs": ["w4"], "text": "सर्वसमर्थ प्रभु को,"},
+     {"refs": ["w5"], "text": "महान ईश्वर को,"}
+    ],
+    [
+     {"refs": ["w6"], "text": "अनेक रूप धारण करने वाले, दैत्यों का अन्त करने वाले"},
+     {"refs": ["w8"], "text": "पुरुषोत्तम को"},
+     {"refs": ["w7"], "text": "मैं नमन करता हूँ।"}
+    ]
+   ],
+   "bhavartha": "विष्णु, विजयी, महाविष्णु, सर्वसमर्थ, महान ईश्वर: एक के बाद एक नाम गूँजता है, और हर नाम उन्हीं का है। वे बार-बार नया रूप धारण करते हैं, और हर बार दैत्यों का अन्त होता है। उन्हीं पुरुषोत्तम को मैं नमन करता हूँ।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3", "w4"],
+   "kind": "wordplay",
+   "body": {
+    "en": "Listen to the line: *viṣṇuṃ jiṣṇuṃ mahāviṣṇuṃ prabhaviṣṇuṃ*. Four words, and each ends on the same chime, *-iṣṇu*. They sound like one family, but they grow from different roots. *Viṣṇu* is probably from *viṣ*, 'to pervade': the One who fills everything. *Jiṣṇu* comes from *ji*, 'to win'. *Prabhaviṣṇu* comes from *pra-bhū*, 'to be strong, to rule'. So the rhyme ties three ideas into one name: He fills all, He wins, He rules. The name chimed this way before too ([verse 6](#v6-a3)).",
+    "hi": "पंक्ति को सुनिए: *विष्णुं जिष्णुं महाविष्णुं प्रभविष्णुं*। चार शब्द, और हर एक एक ही गूँज *-इष्णु* पर रुकता है। सुनने में ये एक परिवार लगते हैं, पर इनकी जड़ें अलग हैं। *विष्णु* सम्भवतः *विष्* से है, 'व्याप्त होना': जो सब में भरे हैं। *जिष्णु* *जि* से है, 'जीतना'। *प्रभविष्णु* *प्र-भू* से है, 'समर्थ होना, शासन करना'। इस तुक से तीन भाव एक नाम में बँध जाते हैं: वे सब में व्याप्त हैं, वे जीतते हैं, वे शासन करते हैं। यह गूँज पहले भी आई थी ([श्लोक ६](#v6-a3))।"
+   },
+   "citations": [
+    {"source": "mw-vishnu", "locator": "MW viṣṇu, p. 999,1", "quote": "prob. fr. √ viṣ, ‘All-pervader’ or ‘Worker’"},
+    {"source": "mw-jishnu", "locator": "MW jiṣṇu, p. 421,3", "quote": "victorious, triumphant, winning"},
+    {"source": "mw-ji", "locator": "MW ji, p. 420,2", "quote": "to be victorious, gain the upper hand"},
+    {"source": "mw-prabhavishnu", "locator": "MW prabhaviṣṇu, p. 684,2", "quote": "with gen. or loc. ‘lord over’"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w6"],
+   "kind": "theology",
+   "body": {
+    "en": "Many forms, and many demons ended. *Aneka-rūpa* is 'not of one form': many-formed. *Daitya-anta* is 'the end of the Daityas', the sons of Diti, the demons. Put together, the word pictures a Lord who comes down again and again in a portion of Himself, in a new form each time, to save the world from a great danger, and each time a demon falls. The same words can also be read 'the end of demons of many forms': the demons are the shape-shifters, and He ends them all.",
+    "hi": "अनेक रूप, और अनेक दैत्यों का अन्त। *अनेक-रूप* यानी 'एक रूप वाले नहीं': अनेक रूपों वाले। *दैत्य-अन्त* यानी 'दैत्यों का अन्त'; दैत्य दिति के पुत्र, असुर हैं। दोनों मिलकर उन प्रभु का चित्र बनाते हैं जो बार-बार अपने अंश से, हर बार नए रूप में उतरते हैं, ताकि संसार को किसी बड़े संकट से बचाएँ, और हर बार कोई दैत्य गिरता है। यही शब्द ऐसे भी पढ़े जा सकते हैं: 'अनेक रूपों वाले दैत्यों का अन्त': रूप बदलने वाले दैत्य हैं, और वे उन सबका अन्त करते हैं।"
+   },
+   "citations": [
+    {"source": "mw-aneka", "locator": "MW aneka, p. 42,2", "quote": "not one, many, much"},
+    {"source": "mw-anekarupa", "locator": "MW anekarūpa, p. 42,2", "quote": "multiform"},
+    {"source": "mw-daitya", "locator": "MW daitya, p. 497,1", "quote": "a son of Diti, a demon"},
+    {"source": "mw-anta", "locator": "MW anta, p. 42,3", "quote": "end of life, death, destruction"},
+    {"source": "mw-vishnu", "locator": "MW viṣṇu, p. 999,1", "quote": "his condescending to become incarnate in a portion of his essence on ten principal occasions, to deliver mankind from certain great dangers"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_invo.html, verse 22", "quote": "He of many forms, the Destroyer of demons"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a3",
+   "refs": ["w5"],
+   "kind": "theology",
+   "body": {
+    "en": "*Maheśvara*, 'the Great Lord', is best known as a name of Śiva. Here it is given to Viṣṇu, right beside His own name. The word belongs to no single god: it is simply *mahā* 'great' and *īśvara* 'lord, master', and it is used of Kṛṣṇa too. So the verse claims the highest title for the One it praises, and sets no rival name against it.",
+    "hi": "*महेश्वर*, 'महान ईश्वर', सबसे अधिक शिव के नाम के रूप में जाना जाता है। यहाँ यह विष्णु को दिया गया है, उनके अपने नाम के ठीक साथ। यह शब्द किसी एक देवता का नहीं है: यह बस *महा* 'महान' और *ईश्वर* 'स्वामी' है, और कृष्ण के लिए भी आता है। इस तरह श्लोक सबसे ऊँची उपाधि उन्हीं को देता है जिनकी स्तुति कर रहा है, और उसके सामने कोई दूसरा नाम नहीं रखता।"
+   },
+   "citations": [
+    {"source": "mw-maheshvara", "locator": "MW maheśvara, p. 802,2", "quote": "N. of various gods (esp. of Śiva and of Kṛṣṇa"},
+    {"source": "mw-ishvara", "locator": "MW īśvara, p. 171,1", "quote": "master, lord, prince, king"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_invo.html, verse 22", "quote": "the Great Lord"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "विष्णुम्", "iast": "viṣṇum"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m is written as ṃ before the consonant of the next word (jiṣṇum): viṣṇum → viṣṇuṃ.",
+      "hi": "अगले शब्द (जिष्णुम्) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: विष्णुम् → विष्णुं।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "विष्णु",
+     "iast": "viṣṇu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "विष्णु", "iast": "viṣṇu"},
+     "sense": {"dict": "mw", "headword": "viṣṇu", "gloss": "N. of one of the principal Hindū deities"},
+     "meaning": {"en": "Viṣṇu", "hi": "विष्णु"}
+    }
+   ],
+   "meaning": {"en": "to Viṣṇu", "hi": "विष्णु को"},
+   "epithet": true,
+   "aside": {
+    "en": "The name is probably from viṣ, 'to pervade': the One who fills everything. Every other word in the verse describes Him.",
+    "hi": "यह नाम सम्भवतः विष् 'व्याप्त होना' से है: जो सब में भरे हैं। श्लोक का हर दूसरा शब्द इन्हीं का वर्णन है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-vishnu", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "जिष्णुम्", "iast": "jiṣṇum"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m is written as ṃ before the consonant of the next word (mahāviṣṇum): jiṣṇum → jiṣṇuṃ.",
+      "hi": "अगले शब्द (महाविष्णुम्) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: जिष्णुम् → जिष्णुं।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "जिष्णु",
+     "iast": "jiṣṇu",
+     "pos": "adjective",
+     "root": {"kind": "dhatu", "sa": "जि", "iast": "ji", "gana": 1, "gloss": {"en": "to win, to conquer", "hi": "जीतना"}},
+     "formation": "√ji + gsnu (one who wins)",
+     "sense": {"dict": "mw", "headword": "jiṣṇu", "gloss": "victorious, triumphant, winning"},
+     "meaning": {"en": "winner", "hi": "विजयी"}
+    }
+   ],
+   "meaning": {"en": "to the Winner, i.e. Viṣṇu", "hi": "विजयी को, अर्थात् विष्णु को"},
+   "epithet": true,
+   "aside": {
+    "en": "Jiṣṇu, 'the Winner', is also a name of Indra and of Arjuna; here it is one more name of Viṣṇu.",
+    "hi": "जिष्णु, 'विजयी', इन्द्र और अर्जुन का भी नाम है; यहाँ यह विष्णु का एक और नाम है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-jishnu", "mw-ji", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w3": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "विष्णुम्", "iast": "viṣṇum"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m is written as ṃ before the consonant of the next word (prabhaviṣṇum): mahāviṣṇum → mahāviṣṇuṃ.",
+      "hi": "अगले शब्द (प्रभविष्णुम्) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: महाविष्णुम् → महाविष्णुं।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "महत्",
+     "iast": "mahat",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+     "formation": "mahat takes the form mahā at the start of a compound",
+     "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+     "meaning": {"en": "great", "hi": "महान"}
+    },
+    {
+     "sa": "विष्णु",
+     "iast": "viṣṇu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "विष्णु", "iast": "viṣṇu"},
+     "sense": {"dict": "mw", "headword": "viṣṇu", "gloss": "N. of one of the principal Hindū deities"},
+     "meaning": {"en": "Viṣṇu", "hi": "विष्णु"}
+    }
+   ],
+   "meaning": {"en": "to the Great Viṣṇu", "hi": "महाविष्णु को"},
+   "literal": {"en": "to the great Viṣṇu", "hi": "महान विष्णु को"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-mahavishnu", "mw-mahat", "mw-vishnu", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "प्रभविष्णुम्", "iast": "prabhaviṣṇum"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m is written as ṃ before the consonant of the next word (maheśvaram): prabhaviṣṇum → prabhaviṣṇuṃ.",
+      "hi": "अगले शब्द (महेश्वरम्) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: प्रभविष्णुम् → प्रभविष्णुं।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "प्रभविष्णु",
+     "iast": "prabhaviṣṇu",
+     "pos": "adjective",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["pra"], "gloss": {"en": "to be strong, to rule", "hi": "समर्थ होना, शासन करना"}},
+     "formation": "pra + √bhū + iṣṇuc (one who is mighty)",
+     "sense": {"dict": "mw", "headword": "prabhaviṣṇu", "gloss": "lord over"},
+     "meaning": {"en": "mighty", "hi": "सर्वसमर्थ"}
+    }
+   ],
+   "meaning": {"en": "to the Mighty One, the Lord over all, i.e. Viṣṇu", "hi": "सर्वसमर्थ प्रभु को, अर्थात् विष्णु को"},
+   "epithet": true,
+   "alternatives": [
+    {
+     "reading": {"en": "to the Creator", "hi": "सृष्टिकर्ता को"},
+     "note": "swami-krishnananda-vishnu-sahasranama renders prabhaviṣṇu as 'the Creator' (pra-bhū 'to come forth'); MW prabhaviṣṇu gives 'lord over', prabhavitṛ 'powerful, potent'."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-prabhavishnu", "mw-prabhavitr", "mw-bhu", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w5": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "ईश्वरम्", "iast": "īśvaram"}],
+   "sandhi": [
+    {
+     "name": "guṇa",
+     "rule": "ā + ī → e",
+     "explanation": {
+      "en": "Inside the compound, the ā of mahā and the ī of īśvara merge into e: mahā + īśvara → maheśvara.",
+      "hi": "समास के भीतर महा का 'आ' और ईश्वर का 'ई' मिलकर 'ए' बन जाते हैं: महा + ईश्वर → महेश्वर।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "महत्",
+     "iast": "mahat",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+     "formation": "mahat takes the form mahā at the start of a compound",
+     "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+     "meaning": {"en": "great", "hi": "महान"}
+    },
+    {
+     "sa": "ईश्वर",
+     "iast": "īśvara",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "ईश्वर", "iast": "īśvara"},
+     "sense": {"dict": "mw", "headword": "īśvara", "gloss": "master, lord, prince, king"},
+     "meaning": {"en": "lord", "hi": "ईश्वर"}
+    }
+   ],
+   "meaning": {"en": "to the Great Lord, i.e. Viṣṇu", "hi": "महान ईश्वर को, अर्थात् विष्णु को"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-maheshvara", "mw-ishvara", "mw-mahat", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w6": {
+   "compound": "c3",
+   "padaccheda": [{"sa": "अनेक", "iast": "aneka"}, {"sa": "रूप", "iast": "rūpa"}, {"sa": "दैत्य", "iast": "daitya"}, {"sa": "अन्तम्", "iast": "antam"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + a → ā",
+     "explanation": {
+      "en": "Inside the compound, the a of daitya and the a of anta merge into a long ā: daitya + anta → daityānta.",
+      "hi": "समास के भीतर दैत्य का 'अ' और अन्त का 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: दैत्य + अन्त → दैत्यान्त।"
+     }
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m is written as ṃ before the consonant of the next word (namāmi): anekarūpadaityāntam → anekarūpadaityāntaṃ.",
+      "hi": "अगले शब्द (नमामि) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: अनेकरूपदैत्यान्तम् → अनेकरूपदैत्यान्तं।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "अनेक",
+     "iast": "aneka",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "अनेक", "iast": "aneka"},
+     "sense": {"dict": "mw", "headword": "aneka", "gloss": "not one, many, much"},
+     "meaning": {"en": "many", "hi": "अनेक"}
+    },
+    {
+     "sa": "रूप",
+     "iast": "rūpa",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+     "sense": {"dict": "mw", "headword": "rūpa", "gloss": "form, shape, figure"},
+     "meaning": {"en": "form", "hi": "रूप"}
+    },
+    {
+     "sa": "दैत्य",
+     "iast": "daitya",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "दैत्य", "iast": "daitya"},
+     "sense": {"dict": "mw", "headword": "daitya", "gloss": "a son of Diti, a demon"},
+     "meaning": {"en": "demon", "hi": "दैत्य"}
+    },
+    {
+     "sa": "अन्त",
+     "iast": "anta",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "अन्त", "iast": "anta"},
+     "sense": {"dict": "mw", "headword": "anta", "gloss": "end of life, death, destruction"},
+     "meaning": {"en": "end", "hi": "अन्त"}
+    }
+   ],
+   "meaning": {"en": "to Him who takes many forms and is the end of the demons, i.e. Viṣṇu", "hi": "अनेक रूप धारण करने वाले, दैत्यों का अन्त करने वाले को, अर्थात् विष्णु को"},
+   "literal": {"en": "to the many-formed end of the demons", "hi": "अनेक रूपों वाले दैत्य-अन्त को"},
+   "epithet": true,
+   "alternatives": [
+    {
+     "reading": {"en": "to the end of demons of many forms", "hi": "अनेक रूपों वाले दैत्यों के अन्त को"},
+     "note": "Reading aneka-rūpa as describing the demons (anekarūpāṇāṃ daityānām antaḥ). SK and N print anekarūpa as a separate word, which supports the reading where the many forms are the Lord's."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-aneka", "mw-anekarupa", "mw-rupa", "mw-daitya", "mw-anta", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "नमामि", "iast": "namāmi"}],
+   "components": [
+    {
+     "sa": "नमामि",
+     "iast": "namāmi",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "नम्", "iast": "nam", "gana": 1, "gloss": {"en": "to bow", "hi": "झुकना, नमन करना"}},
+     "sense": {"dict": "mw", "headword": "nam", "gloss": "to bend or bow, to bow to"},
+     "meaning": {"en": "I bow", "hi": "मैं नमन करता हूँ"}
+    }
+   ],
+   "meaning": {"en": "I bow (to Him, i.e. Viṣṇu)", "hi": "(उन्हें, अर्थात् विष्णु को) मैं नमन करता हूँ"},
+   "confidence": "high",
+   "sources": ["mw-nam", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w8": {
+   "compound": "c4",
+   "padaccheda": [{"sa": "पुरुष", "iast": "puruṣa"}, {"sa": "उत्तमम्", "iast": "uttamam"}],
+   "sandhi": [
+    {
+     "name": "guṇa",
+     "rule": "a + u → o",
+     "explanation": {
+      "en": "Inside the compound, the final a of puruṣa and the u of uttama merge into o: puruṣa + uttama → puruṣottama.",
+      "hi": "समास के भीतर पुरुष का अन्तिम 'अ' और उत्तम का 'उ' मिलकर 'ओ' बन जाते हैं: पुरुष + उत्तम → पुरुषोत्तम।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "पुरुष",
+     "iast": "puruṣa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"},
+     "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "a person"},
+     "meaning": {"en": "person", "hi": "पुरुष"}
+    },
+    {
+     "sa": "उत्तम",
+     "iast": "uttama",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "उत्तम", "iast": "uttama"},
+     "sense": {"dict": "mw", "headword": "uttama", "gloss": "uppermost, highest, chief"},
+     "meaning": {"en": "highest", "hi": "सबसे ऊँचा"}
+    }
+   ],
+   "meaning": {"en": "to the Highest Person, Puruṣottama, i.e. Viṣṇu", "hi": "पुरुषोत्तम को, अर्थात् विष्णु को"},
+   "literal": {"en": "to the highest of persons", "hi": "पुरुषों में सबसे ऊँचे को"},
+   "epithet": true,
+   "aside": {
+    "en": "Puruṣottama, the Highest Person, closes the verse; see [verse 10](#v10-a1).",
+    "hi": "पुरुषोत्तम, सबसे ऊँचे पुरुष, श्लोक को पूरा करते हैं; देखें [श्लोक १०](#v10-a1)।"
+   },
+   "confidence": "high",
+   "sources": ["mw-purushottama", "mw-purusha", "mw-uttama", "swami-krishnananda-vishnu-sahasranama"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]
+ }
+}

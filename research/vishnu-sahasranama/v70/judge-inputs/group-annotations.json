@@ -1,0 +1,629 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-parama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'parama' (SLP1 key: parama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=parama"
+   },
+   {
+    "id": "mw-deva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'deva' (SLP1 key: deva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=deva"
+   },
+   {
+    "id": "mw-udbhava",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'udbhava' (SLP1 key: udBava)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=udBava"
+   },
+   {
+    "id": "mw-ishvara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'īśvara' (SLP1 key: ISvara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ISvara"
+   },
+   {
+    "id": "mw-shrii",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrī' (SLP1 key: SrI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrI"
+   },
+   {
+    "id": "mw-garbha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'garbha' (SLP1 key: garBa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=garBa"
+   },
+   {
+    "id": "mw-guha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'guha' (SLP1 key: guha)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=guha"
+   },
+   {
+    "id": "mw-kaarana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kāraṇa' (SLP1 key: kAraRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kAraRa"
+   },
+   {
+    "id": "mw-karana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'karaṇa' (SLP1 key: karaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=karaRa"
+   },
+   {
+    "id": "mw-parameshvara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'parameśvara' (SLP1 key: parameSvara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=parameSvara"
+   },
+   {
+    "id": "mw-shrigarbha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrīgarbha' (SLP1 key: SrIgarBa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrIgarBa"
+   },
+   {
+    "id": "mw-gahana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'gahana' (SLP1 key: gahana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=gahana"
+   },
+   {
+    "id": "mw-kartr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kartṛ' (SLP1 key: kartf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kartf"
+   },
+   {
+    "id": "mw-kshobhana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṣobhaṇa' (SLP1 key: kzoBaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kzoBaRa"
+   },
+   {
+    "id": "mw-vikartr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vikartṛ' (SLP1 key: vikartf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vikartf"
+   },
+   {
+    "id": "mw-guh",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'guh' (SLP1 key: guh)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=guh"
+   },
+   {
+    "id": "mw-kshubh",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṣubh' (SLP1 key: kzuB)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kzuB"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v70",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "उद्भवः", "iast": "udbhavaḥ"},
+     {"id": "w2", "text": "क्षोभणो", "iast": "kṣobhaṇo"},
+     {"id": "w3", "text": "देवः", "iast": "devaḥ"},
+     {"id": "w4", "text": "श्रीगर्भः", "iast": "śrīgarbhaḥ"},
+     {"id": "w5", "text": "परमेश्वरः", "iast": "parameśvaraḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "करणं", "iast": "karaṇaṃ"},
+     {"id": "w7", "text": "कारणं", "iast": "kāraṇaṃ"},
+     {"id": "w8", "text": "कर्ता", "iast": "kartā"},
+     {"id": "w9", "text": "विकर्ता", "iast": "vikartā"},
+     {"id": "w10", "text": "गहनो", "iast": "gahano"},
+     {"id": "w11", "text": "गुहः", "iast": "guhaḥ"}
+    ],
+    "end": "॥ ७० ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w2"],
+    "kind": "theology",
+    "body": {
+     "en": "Before anything is made, something must stir. *Kṣobhaṇa* is one who shakes, agitates, sets things moving; the same word names one of the love god's five arrows. Tradition places this name at the dawn of the world: when creation begins, the Lord enters primal matter and the living selves and sets them astir. The Viṣṇu Purāṇa says it too: Hari, by His own will, stirs the perishable and the imperishable at creation's start.",
+     "hi": "कुछ भी बनने से पहले किसी हलचल का होना ज़रूरी है। *क्षोभण* वह है जो हिलाए, उथल-पुथल करे, चीज़ों को गति दे; यही शब्द कामदेव के पाँच बाणों में से एक का नाम भी है। परम्परा इस नाम को सृष्टि के आरम्भ से जोड़ती है: सृष्टि के समय प्रभु मूल प्रकृति और जीवों में प्रवेश करके उनमें हलचल जगाते हैं। विष्णु पुराण भी यही कहता है: हरि अपनी इच्छा से सृष्टि के आरम्भ में नश्वर और अविनाशी, दोनों को क्षुब्ध करते हैं।"
+    },
+    "citations": [
+     {"source": "mw-kshobhana", "locator": "MW kṣobhaṇa, p. 331,3", "quote": "shaking, agitating, disturbing, causing emotion"},
+     {"source": "mw-kshobhana", "locator": "MW kṣobhaṇa, p. 331,3", "quote": "N. of one of the five arrows of the god of love"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "English bhāṣya, name 374", "quote": "Of Prakriti (primordial matter) and Purusha (Jivas) at the time of creation."},
+     {
+      "source": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+      "locator": "English bhāṣya, name 374",
+      "quote": "The Lord Hari mooted by his will the perishable Prakriti and the imperishable Purusha, agitates them at the time of creation."
+     },
+     {
+      "source": "swami-krishnananda-vishnu-sahasranama",
+      "locator": "Ślokas 37–72, śloka 41, name 374",
+      "quote": "One who at the time of creation entered into the Purusha through Prakriti and caused agitation."
+     }
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w6", "w7", "w8", "w9"],
+    "kind": "theology",
+    "body": {
+     "en": "Four names in a row, all words of making. *Karaṇa* is the means a thing is made with, the tool; *kāraṇa* is the cause behind it; *kartā* is the one who makes; *vi-kartā* is the one who changes things and turns them into something else. In the traditional explanation He is all four at once: the tool the world unfolds through, its cause, a maker free and His own master, and the maker of the many varied worlds.",
+     "hi": "लगातार चार नाम, चारों बनाने के शब्द। *करण* वह साधन है जिससे कुछ बनता है, औज़ार; *कारण* उसके पीछे की वजह है; *कर्ता* बनाने वाला है; *वि-कर्ता* वह है जो चीज़ों को बदलकर कुछ और बना दे। पारम्परिक व्याख्या में वे चारों एक साथ हैं: वह साधन जिससे जगत् फैलता है, उसका कारण, स्वतन्त्र और अपने स्वामी आप कर्ता, और अनेक विचित्र लोकों के रचयिता।"
+    },
+    "citations": [
+     {"source": "mw-karana", "locator": "MW karaṇa, p. 254,1", "quote": "instrument, means of action"},
+     {"source": "mw-kaarana", "locator": "MW kāraṇa, p. 274,2", "quote": "cause, reason, the cause of anything"},
+     {"source": "mw-kartr", "locator": "MW kartṛ, p. 257,3", "quote": "one who makes or does or acts or effects"},
+     {"source": "mw-vikartr", "locator": "MW vikartṛ, p. 954,2", "quote": "a transformer"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "English bhāṣya, name 378", "quote": "The instrument (Karanam). In the world-evolution."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "English bhāṣya, name 380", "quote": "He is the instrumental cause and also independent."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "English bhāṣya, name 381", "quote": "The creator of the varied (universes) (Vikartā)."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "Ślokas 37–72, śloka 41, name 380", "quote": "One who is free and is therefore one's own master."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "नाम ३८१ (विकर्ता)", "quote": "विचित्र सुवनोंकी रचना करनेवाले"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w10", "w11"],
+    "kind": "theology",
+    "body": {
+     "en": "The verse ends by going deeper in. *Gahana* is deep, dense, impossible to get through: a thicket, a cave, an abyss, darkness no eye can pierce. *Guha* comes from *guh*, 'to hide'; it is also a name of Skanda, 'raised in a secret place'. Tradition joins the two: no one can fully know His nature, His power or His deeds, and He keeps His true nature covered by His own power, *māyā*.",
+     "hi": "श्लोक और गहरे उतरकर समाप्त होता है। *गहन* का अर्थ है गहरा, घना, जिसके पार न जाया जा सके: झाड़ी, गुफा, खाई, ऐसा अँधेरा जिसे कोई आँख न भेद सके। *गुह* *गुह्* धातु से है, जिसका अर्थ है छिपाना; यह स्कन्द का नाम भी है, 'जो गुप्त स्थान में पले'। परम्परा दोनों को जोड़ती है: उनके स्वरूप, सामर्थ्य और लीला को कोई पूरा नहीं जान सकता, और वे अपनी ही शक्ति, *माया*, से अपना सच्चा स्वरूप ढके रहते हैं।"
+    },
+    "citations": [
+     {"source": "mw-gahana", "locator": "MW gahana, p. 352,1", "quote": "an inaccessible place, hiding-place, thicket, cave, wood, impenetrable darkness"},
+     {"source": "mw-gahana", "locator": "MW gahana, p. 352,1", "quote": "an abyss, depth"},
+     {"source": "mw-guh", "locator": "MW guh, p. 360,2", "quote": "to cover, conceal, hide, keep secret"},
+     {"source": "mw-guha", "locator": "MW guha, p. 360,2", "quote": "‘reared in a secret place’, N. of Skanda"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "English bhāṣya, name 382", "quote": "With regard to his nature, capability or acts."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "English bhāṣya, name 383", "quote": "He whose nature, etc., are concealed in Maya."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "Ślokas 37–72, śloka 41, name 383", "quote": "One who hides one's own nature with the help of His power of Maya."}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "the Origin,"},
+      {"refs": ["w2"], "text": "the Stirrer,"},
+      {"refs": ["w3"], "text": "God,"},
+      {"refs": ["w4"], "text": "the One who holds Śrī within,"},
+      {"refs": ["w5"], "text": "the Supreme Lord;"}
+     ],
+     [
+      {"refs": ["w6"], "text": "the Instrument,"},
+      {"refs": ["w7"], "text": "the Cause,"},
+      {"refs": ["w8"], "text": "the Doer,"},
+      {"refs": ["w9"], "text": "the Transformer,"},
+      {"refs": ["w10"], "text": "the Deep,"},
+      {"refs": ["w11"], "text": "the Hidden One."}
+     ]
+    ],
+    "bhavartha": "Everything comes forth from Him, and He sets everything astir. He is God, the shining one; all glory lies within Him; He is the highest Lord. He is the means the world is made with, its cause, its maker, and the one who changes it into its many forms. And still He is too deep to reach, and hidden."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "उद्गम,"},
+      {"refs": ["w2"], "text": "हलचल जगाने वाले,"},
+      {"refs": ["w3"], "text": "देव,"},
+      {"refs": ["w4"], "text": "श्री को भीतर धारण करने वाले,"},
+      {"refs": ["w5"], "text": "परमेश्वर;"}
+     ],
+     [
+      {"refs": ["w6"], "text": "करण (साधन),"},
+      {"refs": ["w7"], "text": "कारण,"},
+      {"refs": ["w8"], "text": "कर्ता,"},
+      {"refs": ["w9"], "text": "रूप बदलने वाले,"},
+      {"refs": ["w10"], "text": "गहन,"},
+      {"refs": ["w11"], "text": "गुह (छिपे हुए)"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "सब कुछ उन्हीं से प्रकट होता है, और वे ही सब में हलचल जगाते हैं। वे देव हैं, प्रकाशमान; सारी श्री उनके भीतर है; वे सबसे ऊँचे स्वामी हैं। जिस साधन से जगत् बनता है, वह वे हैं; उसका कारण, उसका कर्ता, और उसे अनेक रूपों में बदलने वाले भी वे ही हैं। फिर भी वे इतने गहरे हैं कि पहुँच से परे हैं, और छिपे हुए हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "उद्भवः", "iast": "udbhavaḥ"}],
+    "components": [
+     {
+      "sa": "उद्भव",
+      "iast": "udbhava",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["ud"], "gloss": {"en": "to come forth, to arise", "hi": "उत्पन्न होना"}},
+      "formation": "ud + √bhū + ap (action or place noun)",
+      "sense": {"dict": "mw", "headword": "udbhava", "gloss": "existence, generation, origin, production, birth"},
+      "meaning": {"en": "origin", "hi": "उद्गम"}
+     }
+    ],
+    "meaning": {"en": "the Origin, i.e. Viṣṇu", "hi": "उद्गम, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Udbhava* is a coming forth, a birth, and also a birthplace. Tradition takes it as the source the whole universe is made from.",
+     "hi": "*उद्भव* का अर्थ है प्रकट होना, जन्म, और जन्म का स्थान भी। परम्परा इसे वह मूल मानती है जिससे सारा जगत् बना है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the material cause of the universe", "hi": "जगत् की उत्पत्ति के उपादान कारण"},
+      "note": "sastry-1927 (name 373), swami-krishnananda (name 373) and gita-press (३७३) all give the material cause; sastry-1927 adds 'he who is free from Saṃsāra'. MW: origin, birth, birthplace."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-udbhava", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "क्षोभणः", "iast": "kṣobhaṇaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of kṣobhaṇaḥ becomes -o before the voiced d of devaḥ (next word): kṣobhaṇaḥ + devaḥ → kṣobhaṇo devaḥ.",
+       "hi": "क्षोभणः का अन्तिम '-अः' आगे के 'द' (देवः) से पहले '-ओ' बन जाता है: क्षोभणः + देवः → क्षोभणो देवः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "क्षोभण",
+      "iast": "kṣobhaṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "क्षुभ्", "iast": "kṣubh", "gana": 4, "gloss": {"en": "to shake, to be stirred (causative: to stir up)", "hi": "क्षुब्ध होना (प्रेरणार्थक: क्षुब्ध करना)"}},
+      "formation": "causative of √kṣubh + ana (one who stirs)",
+      "sense": {"dict": "mw", "headword": "kṣobhaṇa", "gloss": "shaking, agitating, disturbing, causing emotion"},
+      "meaning": {"en": "stirrer", "hi": "क्षुब्ध करने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Stirrer, who sets things in motion, i.e. Viṣṇu", "hi": "हलचल जगाने वाले, क्षुब्ध करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who stirs primal matter and the living selves at creation", "hi": "सृष्टि के समय प्रकृति और पुरुष में प्रवेश कर उन्हें क्षुब्ध करने वाले"},
+      "note": "sastry-1927 (name 374, citing the Viṣṇu Purāṇa), swami-krishnananda (name 374), gita-press (३७४). MW: shaking, agitating; also a name of Viṣṇu and of Śiva in the MBh."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-kshobhana", "mw-kshubh", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "देवः", "iast": "devaḥ"}],
+    "components": [
+     {
+      "sa": "देव",
+      "iast": "deva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "देव", "iast": "deva"},
+      "sense": {"dict": "mw", "headword": "deva", "gloss": "a deity, god"},
+      "meaning": {"en": "god", "hi": "देव"}
+     }
+    ],
+    "meaning": {"en": "God, the Divine One, i.e. Viṣṇu", "hi": "देव, दिव्य, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Deva* means heavenly, divine, a god; the word is linked with *div*, the bright sky. An Upaniṣad says there is only one *Deva*, and here He is named so.",
+     "hi": "*देव* का अर्थ है स्वर्गीय, दिव्य, देवता; यह शब्द *दिव्*, उजले आकाश, से जुड़ा है। एक उपनिषद् कहता है कि *देव* एक ही है, और यहाँ उन्हें यही नाम दिया गया है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who plays through creation and the other cosmic acts", "hi": "सृष्टि आदि लीलाओं से क्रीड़ा करने वाले"},
+      "note": "swami-krishnananda (name 375, 'Divyati'); sastry-1927 (name 375) lists sporting, wishing to conquer, shining, being praised and pervading, and quotes Śvetāśvatara Up. 6.11. MW: a deity, god."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-deva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "श्री", "iast": "śrī"}, {"sa": "गर्भः", "iast": "garbhaḥ"}],
+    "components": [
+     {
+      "sa": "श्री",
+      "iast": "śrī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "sense": {"dict": "mw", "headword": "śrī", "gloss": "light, lustre, radiance, splendour, glory, beauty"},
+      "meaning": {"en": "glory", "hi": "श्री"}
+     },
+     {
+      "sa": "गर्भ",
+      "iast": "garbha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "गर्भ", "iast": "garbha"},
+      "sense": {"dict": "mw", "headword": "garbha", "gloss": "the inside, middle, interior of anything"},
+      "meaning": {"en": "within", "hi": "भीतर"}
+     }
+    ],
+    "meaning": {"en": "He who holds Śrī (glory) within, i.e. Viṣṇu", "hi": "जिनके भीतर श्री है, अर्थात् विष्णु"},
+    "literal": {"en": "He in whose womb is Śrī", "hi": "जिनके गर्भ में श्री है"},
+    "epithet": true,
+    "aside": {
+     "en": "*Garbha* is a womb and what it holds ([verse 37](#v37-a3)). *Śrī* is glory, good fortune, and the name of Lakṣmī. Tradition reads it as all glory held within Him, in the form of the universe.",
+     "hi": "*गर्भ* कोख है, और उसमें पलने वाला भी ([श्लोक ३७](#v37-a3))। *श्री* वैभव है, सौभाग्य है, और लक्ष्मी का नाम भी। परम्परा इसे यों पढ़ती है: सारा ऐश्वर्य, जगत् के रूप में, उनके भीतर है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who holds all glory within, in the form of the universe", "hi": "सम्पूर्ण ऐश्वर्य को अपने उदर में रखने वाले"},
+      "note": "sastry-1927 (name 376), swami-krishnananda (name 376: Śrī as His manifestation as Saṃsāra), gita-press (३७६). sastry-1927's later vyākhyā: the seat of protection to Śrī. MW: N. of Viṣṇu (Hariv.)."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-shrigarbha", "mw-shrii", "mw-garbha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "परम", "iast": "parama"}, {"sa": "ईश्वरः", "iast": "īśvaraḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + ī → e",
+      "explanation": {
+       "en": "Inside the word, the final a of parama and the first ī of īśvara merge into e: parama + īśvara → parameśvara.",
+       "hi": "शब्द के भीतर परम का अन्तिम 'अ' और ईश्वर का पहला 'ई' मिलकर 'ए' बन जाते हैं: परम + ईश्वर → परमेश्वर।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "परम",
+      "iast": "parama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "परम", "iast": "parama"},
+      "sense": {"dict": "mw", "headword": "parama", "gloss": "chief, highest, primary"},
+      "meaning": {"en": "highest", "hi": "परम"}
+     },
+     {
+      "sa": "ईश्वर",
+      "iast": "īśvara",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ईश्वर", "iast": "īśvara"},
+      "sense": {"dict": "mw", "headword": "īśvara", "gloss": "master, lord, prince, king"},
+      "meaning": {"en": "lord", "hi": "ईश्वर"}
+     }
+    ],
+    "meaning": {"en": "the Supreme Lord, i.e. Viṣṇu", "hi": "परमेश्वर, सबसे ऊँचे स्वामी, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Parama*, 'highest', and *īśvara*, 'lord': the Supreme Lord. The Gītā uses the same word for the Lord who stands the same in every being.",
+     "hi": "*परम*, 'सबसे ऊँचा', और *ईश्वर*, 'स्वामी': परमेश्वर। गीता यही शब्द उस प्रभु के लिए कहती है जो सब प्राणियों में समान भाव से स्थित हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-parameshvara", "mw-parama", "mw-ishvara", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "करणम्", "iast": "karaṇam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m is written as ṃ before the k of kāraṇam (next word): karaṇam → karaṇaṃ.", "hi": "अगले शब्द (कारणम्) के 'क' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: करणम् → करणं।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "करण",
+      "iast": "karaṇa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make", "hi": "करना"}},
+      "formation": "√kṛ + lyuṭ (ana): 'that by which something is done'",
+      "sense": {"dict": "mw", "headword": "karaṇa", "gloss": "instrument, means of action"},
+      "meaning": {"en": "instrument", "hi": "साधन"}
+     }
+    ],
+    "meaning": {"en": "the Instrument, the means by which things are made, i.e. Viṣṇu", "hi": "करण, वह साधन जिससे सब बनता है, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the chief means by which the world comes into being", "hi": "संसार की उत्पत्ति के सबसे बड़े साधन"},
+      "note": "sastry-1927 (name 378: 'The instrument … In the world-evolution'), swami-krishnananda (name 378), gita-press (३७८). MW: instrument, means of action; also cause."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-karana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "कारणम्", "iast": "kāraṇam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m is written as ṃ before the k of kartā (next word): kāraṇam → kāraṇaṃ.", "hi": "अगले शब्द (कर्ता) के 'क' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: कारणम् → कारणं।"}
+     }
+    ],
+    "meaning": {"en": "the Cause, i.e. Viṣṇu", "hi": "कारण, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the material and the efficient cause of the world", "hi": "जगत् के उपादान और निमित्त कारण"},
+      "note": "gita-press (३७९); sastry-1927 (name 379) gives 'the material cause'; swami-krishnananda (name 379): 'He who causes others to act'. MW: cause, reason."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-kaarana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vedasara-shiva-stava/v7/w3"
+   },
+   "w8": {
+    "padaccheda": [{"sa": "कर्ता", "iast": "kartā"}],
+    "components": [
+     {
+      "sa": "कर्तृ",
+      "iast": "kartṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make, to do", "hi": "करना"}},
+      "formation": "√kṛ + tṛc (agent noun)",
+      "sense": {"dict": "mw", "headword": "kartṛ", "gloss": "one who makes or does or acts or effects, a doer, maker"},
+      "meaning": {"en": "doer", "hi": "कर्ता"}
+     }
+    ],
+    "meaning": {"en": "the Doer, the Maker, i.e. Viṣṇu", "hi": "कर्ता, करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who is free, His own master", "hi": "सब प्रकार से स्वतन्त्र"},
+      "note": "sastry-1927 (name 380: the instrumental cause and also independent), swami-krishnananda (name 380), gita-press (३८०). MW: doer, maker; m. the creator of the world, N. of Viṣṇu."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-kartr", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "विकर्ता", "iast": "vikartā"}],
+    "components": [
+     {
+      "sa": "विकर्तृ",
+      "iast": "vikartṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "prefixes": ["vi"], "gloss": {"en": "to change, to transform", "hi": "बदलना"}},
+      "formation": "vi + √kṛ + tṛc (agent noun)",
+      "sense": {"dict": "mw", "headword": "vikartṛ", "gloss": "a transformer"},
+      "meaning": {"en": "transformer", "hi": "रूप बदलने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Transformer, i.e. Viṣṇu", "hi": "रूप बदलने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the maker of the many varied worlds", "hi": "विचित्र भुवनों की रचना करने वाले"},
+      "note": "sastry-1927 (name 381), swami-krishnananda (name 381: 'makes this unique universe'), gita-press (३८१). sastry-1927's later vyākhyā: He takes on others' joy and sorrow. MW: a transformer."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vikartr", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "गहनः", "iast": "gahanaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of gahanaḥ becomes -o before the voiced g of guhaḥ (next word): gahanaḥ + guhaḥ → gahano guhaḥ.",
+       "hi": "गहनः का अन्तिम '-अः' आगे के 'ग' (गुहः) से पहले '-ओ' बन जाता है: गहनः + गुहः → गहनो गुहः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "गहन",
+      "iast": "gahana",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "गहन", "iast": "gahana"},
+      "sense": {"dict": "mw", "headword": "gahana", "gloss": "deep, dense, thick, impervious, impenetrable, inexplicable"},
+      "meaning": {"en": "deep", "hi": "गहन"}
+     }
+    ],
+    "meaning": {"en": "the Deep, the Unfathomable, i.e. Viṣṇu", "hi": "गहन, अथाह, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He whose nature, power and deeds no one can know", "hi": "अपने विलक्षण स्वरूप, सामर्थ्य और लीला के कारण पहचाने न जा सकने वाले"},
+      "note": "sastry-1927 (name 382), swami-krishnananda (name 382), gita-press (३८२). MW: deep, impenetrable, hard to be understood."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-gahana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w11": {
+    "padaccheda": [{"sa": "गुहः", "iast": "guhaḥ"}],
+    "components": [
+     {
+      "sa": "गुह",
+      "iast": "guha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "गुह्", "iast": "guh", "gana": 1, "gloss": {"en": "to hide", "hi": "छिपाना"}},
+      "formation": "√guh + a: 'one who hides' or 'the hidden one'",
+      "sense": {"dict": "mw", "headword": "guha", "gloss": "N. of Skanda; N. of Śiva; of Viṣṇu"},
+      "meaning": {"en": "hidden one", "hi": "छिपे हुए"}
+     }
+    ],
+    "meaning": {"en": "Guha, the Hidden One, i.e. Viṣṇu", "hi": "गुह, छिपे हुए, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who hides His own nature by His power, māyā", "hi": "माया से अपना स्वरूप छिपाने वाले"},
+      "note": "sastry-1927 (name 383), swami-krishnananda (name 383), gita-press (३८३). sastry-1927's later vyākhyā: He rests in the cave of the heart (guhā). MW: N. of Skanda ('reared in a secret place'), of Śiva, of Viṣṇu."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-guha", "mw-guh", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

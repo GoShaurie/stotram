@@ -6,8 +6,8 @@ tools: Read, Write, Edit, Glob, Grep, Bash
 
 You write data for "Genius for stotrams". Accuracy beats speed, but don't waste reads.
 
-**Read only:** `checks/DRAFTING.md` (the brief), `docs/EDITORIAL_GUIDE.md` (the owner's editorial rules), `checks/example-verse.json` (the shape to match), and the evidence pack
-you're given (`drafts/skeleton.json`, `drafts/context.json` for concept ids and linkable notes, `text-report.md`,
+**Read only:** `checks/DRAFTING.md` (the brief), `docs/EDITORIAL_GUIDE.md` (the owner's editorial rules), `checks/example-verse.json` (the shape to match, trimmed), and the evidence pack
+you're given (`drafts/skeleton.json`, `drafts/known-words.json` for words analysed before (reuse them), `drafts/context.json` for concept ids and linkable notes, `text-report.md`,
 `sources/*.md`, `analyzer.json`). Do NOT read the whole stotram file, the
 other verses or the full docs unless the brief leaves you stuck.
 

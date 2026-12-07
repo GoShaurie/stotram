@@ -1,0 +1,443 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v140",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "वेदान्तगो", "iast": "vedāntago"},
+     {"id": "w2", "text": "ब्राह्मणः", "iast": "brāhmaṇaḥ"},
+     {"id": "w3", "text": "स्यात्क्षत्रियो", "iast": "syātkṣatriyo"},
+     {"id": "w4", "text": "विजयी", "iast": "vijayī"},
+     {"id": "w5", "text": "भवेत्", "iast": "bhavet"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "वैश्यो", "iast": "vaiśyo"},
+     {"id": "w7", "text": "धनसमृद्धः", "iast": "dhanasamṛddhaḥ"},
+     {"id": "w8", "text": "स्याच्छूद्रः", "iast": "syācchūdraḥ"},
+     {"id": "w9", "text": "सुखमवाप्नुयात्", "iast": "sukhamavāpnuyāt"}
+    ],
+    "end": "॥ १४० ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [],
+  "anvaya": ["p2", "p1", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "p11", "p12"],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "vedānta-ga",
+    "type": "upapada",
+    "vigraha": "वेदान्तं गच्छति इति वेदान्तगः",
+    "meaning": {"en": "one who goes to the end of the Veda, who masters the Vedānta", "hi": "जो वेद के अन्त तक पहुँचता है, वेदान्त का पारगामी"},
+    "note": {
+     "en": "vedānta 'the end of the Veda' + ga 'one who goes, who reaches' (from √gam 'to go'). vedānta is itself veda + anta, 'the Veda's end'.",
+     "hi": "वेदान्त 'वेद का अन्त' + ग 'जाने वाला, पहुँचने वाला' (√गम् 'जाना' से)। वेदान्त स्वयं वेद + अन्त है, 'वेद का अन्त'।"
+    }
+   },
+   "c2": {
+    "members": ["w7"],
+    "iast": "dhana-samṛddha",
+    "type": "tatpuruṣa",
+    "subtype": "tṛtīyā",
+    "vigraha": "धनेन समृद्धः",
+    "meaning": {"en": "rich in wealth, prosperous", "hi": "धन से समृद्ध"},
+    "note": {
+     "en": "dhana 'wealth' + samṛddha 'thriving, well furnished': 'thriving with wealth'. The first part says what he is rich in.",
+     "hi": "धन 'सम्पत्ति' + समृद्ध 'फला-फूला, भरपूर': 'धन से भरपूर'। पहला भाग बताता है कि वह किससे समृद्ध है।"
+    }
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "वेदान्तगः",
+    "iast": "vedāntagaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वेदान्तग", "iast": "vedāntaga"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p2"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "ब्राह्मणः",
+    "iast": "brāhmaṇaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "ब्राह्मण", "iast": "brāhmaṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p3"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "स्यात्",
+    "iast": "syāt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "क्षत्रियः",
+    "iast": "kṣatriyaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "क्षत्रिय", "iast": "kṣatriya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p6"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "विजयी",
+    "iast": "vijayī",
+    "morph": {"type": "subanta", "stem": {"sa": "विजयिन्", "iast": "vijayin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p4"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "भवेत्",
+    "iast": "bhavet",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "वैश्यः",
+    "iast": "vaiśyaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वैश्य", "iast": "vaiśya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p9"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "धनसमृद्धः",
+    "iast": "dhanasamṛddhaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "धनसमृद्ध", "iast": "dhanasamṛddha"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "ऋध्", "iast": "ṛdh", "gana": 5}, "prefixes": ["sam"], "suffix": "kta"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "p7"
+   },
+   {
+    "id": "p9",
+    "words": ["w8"],
+    "sa": "स्यात्",
+    "iast": "syāt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p10",
+    "words": ["w8"],
+    "sa": "शूद्रः",
+    "iast": "śūdraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "शूद्र", "iast": "śūdra"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p12"
+   },
+   {
+    "id": "p11",
+    "words": ["w9"],
+    "sa": "सुखम्",
+    "iast": "sukham",
+    "morph": {"type": "subanta", "stem": {"sa": "सुख", "iast": "sukha"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p12"
+   },
+   {
+    "id": "p12",
+    "words": ["w9"],
+    "sa": "अवाप्नुयात्",
+    "iast": "avāpnuyāt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "आप्", "iast": "āp", "gana": 5}, "prefixes": ["ava"], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "वेदान्तगः", "iast": "vedāntagaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final aḥ of vedāntagaḥ becomes o before the b of brāhmaṇaḥ (next word): vedāntagaḥ → vedāntago.",
+       "hi": "वेदान्तगः का अन्तिम 'अः' आगे के 'ब' (ब्राह्मणः) से पहले 'ओ' बन जाता है: वेदान्तगः → वेदान्तगो।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "वेदान्त",
+      "iast": "vedānta",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वेदान्त", "iast": "vedānta"},
+      "formation": "veda 'the Veda' + anta 'end'",
+      "sense": {"dict": "mw", "headword": "vedānta", "gloss": "end of the Veda"},
+      "meaning": {"en": "the Vedānta", "hi": "वेदान्त"}
+     },
+     {
+      "sa": "ग",
+      "iast": "ga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "गम्", "iast": "gam", "gana": 1, "gloss": {"en": "to go", "hi": "जाना"}},
+      "formation": "√gam + ḍa, at the end of a compound: 'one who goes to, reaches'",
+      "sense": {"dict": "mw", "headword": "ga", "gloss": "going, moving; reaching to"},
+      "meaning": {"en": "reaching", "hi": "पहुँचने वाला"}
+     }
+    ],
+    "meaning": {"en": "a master of the Vedānta, one who knows the Veda to its end", "hi": "वेदान्त का पारगामी, वेद को अन्त तक जानने वाला"},
+    "literal": {"en": "one who has gone to the end of the Veda", "hi": "वेद के अन्त तक पहुँचा हुआ"},
+    "alternatives": [
+     {
+      "reading": {"en": "one who reaches Brahman, the goal the Vedānta teaches", "hi": "उपनिषदों के अर्थरूप परब्रह्म को पाने वाला"},
+      "note": "sastry-1927 (Śaṅkara bhāṣya): 'The end of the Vedas is Brahman'; gita-press: उपनिषदोंके अर्थरूप परब्रह्मको पा लेता है."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vedantaga", "mw-vedanta", "mw-ga", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "ब्राह्मणः", "iast": "brāhmaṇaḥ"}],
+    "components": [
+     {
+      "sa": "ब्राह्मणः",
+      "iast": "brāhmaṇaḥ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ब्राह्मण", "iast": "brāhmaṇa"},
+      "sense": {"dict": "mw", "headword": "brāhmaṇa", "gloss": "one who has divine knowledge, a Brāhman"},
+      "meaning": {"en": "a brāhmaṇa", "hi": "ब्राह्मण"}
+     }
+    ],
+    "meaning": {"en": "a brāhmaṇa, a member of the priestly class", "hi": "ब्राह्मण"},
+    "confidence": "medium",
+    "sources": ["mw-brahmana", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "स्यात्", "iast": "syāt"}, {"sa": "क्षत्रियः", "iast": "kṣatriyaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final aḥ of kṣatriyaḥ becomes o before the v of vijayī (next word): kṣatriyaḥ → kṣatriyo.",
+       "hi": "क्षत्रियः का अन्तिम 'अः' आगे के 'व' (विजयी) से पहले 'ओ' बन जाता है: क्षत्रियः → क्षत्रियो।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "स्यात्",
+      "iast": "syāt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be, to become", "hi": "होना"}},
+      "formation": "vidhiliṅ (optative), 3rd person singular, parasmaipada",
+      "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist; to become"},
+      "meaning": {"en": "will become", "hi": "हो जाता है"}
+     },
+     {
+      "sa": "क्षत्रियः",
+      "iast": "kṣatriyaḥ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "क्षत्रिय", "iast": "kṣatriya"},
+      "sense": {"dict": "mw", "headword": "kṣatriya", "gloss": "a member of the military or reigning order"},
+      "meaning": {"en": "a kṣatriya", "hi": "क्षत्रिय"}
+     }
+    ],
+    "meaning": {
+     "en": "will become (master of the Vedānta, i.e. the brāhmaṇa); a kṣatriya, a member of the ruling and warrior class",
+     "hi": "(वेदान्त का पारगामी, अर्थात् ब्राह्मण) हो जाता है; क्षत्रिय, शासक और योद्धा वर्ग का व्यक्ति"
+    },
+    "notes": {
+     "en": "Two words: syāt 'will become', which closes the brāhmaṇa's promise, and kṣatriyaḥ 'a kṣatriya', who opens the next one.",
+     "hi": "दो शब्द: स्यात् 'हो जाता है', जो ब्राह्मण का वचन पूरा करता है, और क्षत्रियः 'क्षत्रिय', जिससे अगला वचन शुरू होता है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-as", "mw-kshatriya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "विजयी", "iast": "vijayī"}],
+    "components": [
+     {
+      "sa": "विजयी",
+      "iast": "vijayī",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "जि", "iast": "ji", "gana": 1, "prefixes": ["vi"], "gloss": {"en": "to conquer, to win", "hi": "जीतना"}},
+      "formation": "vijaya 'victory' + -in 'having'",
+      "sense": {"dict": "mw", "headword": "vijayin", "gloss": "victorious, triumphant"},
+      "meaning": {"en": "victorious", "hi": "विजयी"}
+     }
+    ],
+    "meaning": {"en": "victorious", "hi": "विजयी"},
+    "confidence": "medium",
+    "sources": ["mw-vijayin", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "भवेत्", "iast": "bhavet"}],
+    "components": [
+     {
+      "sa": "भवेत्",
+      "iast": "bhavet",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to become, be", "hi": "होना"}},
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "to become, be"},
+      "meaning": {"en": "will be", "hi": "होता है"}
+     }
+    ],
+    "meaning": {"en": "will be, will become (said of the kṣatriya)", "hi": "होता है, हो जाता है (क्षत्रिय)"},
+    "confidence": "high",
+    "sources": ["mw-bhu", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "वैश्यः", "iast": "vaiśyaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "The final aḥ of vaiśyaḥ becomes o before the dh of dhana (next word): vaiśyaḥ → vaiśyo.", "hi": "वैश्यः का अन्तिम 'अः' आगे के 'ध' (धन) से पहले 'ओ' बन जाता है: वैश्यः → वैश्यो।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "वैश्यः",
+      "iast": "vaiśyaḥ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वैश्य", "iast": "vaiśya"},
+      "sense": {"dict": "mw", "headword": "vaiśya", "gloss": "man of the third class (whose business was trade as well as agriculture)"},
+      "meaning": {"en": "a vaiśya", "hi": "वैश्य"}
+     }
+    ],
+    "meaning": {"en": "a vaiśya, a member of the class of traders and farmers", "hi": "वैश्य, व्यापारी और किसान वर्ग का व्यक्ति"},
+    "confidence": "medium",
+    "sources": ["mw-vaishya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w7": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "धन", "iast": "dhana"}, {"sa": "समृद्धः", "iast": "samṛddhaḥ"}],
+    "components": [
+     {
+      "sa": "धन",
+      "iast": "dhana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "धन", "iast": "dhana"},
+      "sense": {"dict": "mw", "headword": "dhana", "gloss": "wealth, riches, money, treasure"},
+      "meaning": {"en": "wealth", "hi": "धन"}
+     },
+     {
+      "sa": "समृद्धः",
+      "iast": "samṛddhaḥ",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "ऋध्", "iast": "ṛdh", "gana": 5, "prefixes": ["sam"], "gloss": {"en": "to grow, to thrive", "hi": "बढ़ना, फलना-फूलना"}},
+      "formation": "sam + √ṛdh + kta (past participle)",
+      "sense": {"dict": "mw", "headword": "samṛddha", "gloss": "very successful or prosperous; rich, wealthy"},
+      "meaning": {"en": "rich", "hi": "समृद्ध"}
+     }
+    ],
+    "meaning": {"en": "rich in wealth, prosperous", "hi": "धन से समृद्ध"},
+    "confidence": "medium",
+    "sources": ["mw-dhana", "mw-samrddha", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "स्यात्", "iast": "syāt"}, {"sa": "शूद्रः", "iast": "śūdraḥ"}],
+    "sandhi": [
+     {
+      "name": "ścutva + chatva",
+      "rule": "t + ś → c + ch",
+      "explanation": {
+       "en": "The final t of syāt becomes c before ś, and the ś of śūdraḥ then becomes ch: syāt + śūdraḥ → syāc chūdraḥ.",
+       "hi": "स्यात् का अन्तिम 'त्' आगे के 'श' से पहले 'च्' बन जाता है, और फिर शूद्रः का 'श' 'छ' बन जाता है: स्यात् + शूद्रः → स्याच्छूद्रः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "स्यात्",
+      "iast": "syāt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be, to become", "hi": "होना"}},
+      "formation": "vidhiliṅ (optative), 3rd person singular, parasmaipada",
+      "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist; to become"},
+      "meaning": {"en": "will become", "hi": "होता है"}
+     },
+     {
+      "sa": "शूद्रः",
+      "iast": "śūdraḥ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "शूद्र", "iast": "śūdra"},
+      "sense": {"dict": "mw", "headword": "śūdra", "gloss": "a man of the fourth of the four original classes"},
+      "meaning": {"en": "a śūdra", "hi": "शूद्र"}
+     }
+    ],
+    "meaning": {"en": "will become (rich, i.e. the vaiśya); a śūdra, a member of the fourth class", "hi": "(समृद्ध, अर्थात् वैश्य) होता है; शूद्र, चौथे वर्ण का व्यक्ति"},
+    "notes": {
+     "en": "Two words: syāt 'will become', which closes the vaiśya's promise, and śūdraḥ 'a śūdra', who opens the last one.",
+     "hi": "दो शब्द: स्यात् 'होता है', जो वैश्य का वचन पूरा करता है, और शूद्रः 'शूद्र', जिससे अन्तिम वचन शुरू होता है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-as", "mw-shudra", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "सुखम्", "iast": "sukham"}, {"sa": "अवाप्नुयात्", "iast": "avāpnuyāt"}],
+    "sandhi": [
+     {
+      "name": "m before a vowel",
+      "rule": "m + vowel → m (joined)",
+      "explanation": {
+       "en": "The final m of sukham stays m before the a of avāpnuyāt and is written joined to it: sukham + avāpnuyāt → sukhamavāpnuyāt.",
+       "hi": "सुखम् का अन्तिम 'म्' आगे के 'अ' (अवाप्नुयात्) से पहले 'म्' ही रहता है और उससे जुड़कर लिखा जाता है: सुखम् + अवाप्नुयात् → सुखमवाप्नुयात्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सुखम्",
+      "iast": "sukham",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सुख", "iast": "sukha"},
+      "sense": {"dict": "mw", "headword": "sukha", "gloss": "ease, comfort, pleasure, happiness, joy"},
+      "meaning": {"en": "happiness", "hi": "सुख"}
+     },
+     {
+      "sa": "अवाप्नुयात्",
+      "iast": "avāpnuyāt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "आप्", "iast": "āp", "gana": 5, "prefixes": ["ava"], "gloss": {"en": "to reach, to obtain", "hi": "पाना"}},
+      "formation": "vidhiliṅ (optative), 3rd person singular, parasmaipada",
+      "sense": {"dict": "mw", "headword": "avāp", "gloss": "to reach, attain, obtain, gain, get"},
+      "meaning": {"en": "will gain", "hi": "पाता है"}
+     }
+    ],
+    "meaning": {"en": "will gain happiness", "hi": "सुख पाता है"},
+    "confidence": "medium",
+    "sources": ["mw-sukha", "mw-avap", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   }
+  }
+ }
+}

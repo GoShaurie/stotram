@@ -1,0 +1,531 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v124",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "अनन्तो", "iast": "ananto"},
+     {"id": "w2", "text": "हुतभुग्भोक्ता", "iast": "hutabhugbhoktā"},
+     {"id": "w3", "text": "सुखदो", "iast": "sukhado"},
+     {"id": "w4", "text": "नैकजोऽग्रजः", "iast": "naikajo'grajaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w5", "text": "अनिर्विण्णः", "iast": "anirviṇṇaḥ"}, {"id": "w6", "text": "सदामर्षी", "iast": "sadāmarṣī"}, {"id": "w7", "text": "लोकाधिष्ठानमद्भुतः", "iast": "lokādhiṣṭhānamadbhutaḥ"}],
+    "end": "॥ १२४ ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {"members": ["w1"], "iast": "an-anta", "type": "bahuvrīhi", "subtype": "nañ", "vigraha": "न विद्यते अन्तः यस्य सः", "meaning": {"en": "He who has no end", "hi": "जिनका कोई अन्त नहीं"}},
+   "c2": {"members": ["w2"], "iast": "huta-bhuj", "type": "upapada", "vigraha": "हुतं भुङ्क्ते इति", "meaning": {"en": "one who eats what is offered in the fire", "hi": "अग्नि में दी गई आहुति को खानेवाला"}},
+   "c3": {"members": ["w3"], "iast": "sukha-da", "type": "upapada", "vigraha": "सुखं ददाति इति", "meaning": {"en": "one who gives joy", "hi": "सुख देनेवाला"}},
+   "c4": {"members": ["w4"], "iast": "naika-ja", "type": "upapada", "vigraha": "नैकशः जायते इति", "meaning": {"en": "one who is born many times", "hi": "जो अनेक बार जन्म लेता है"}},
+   "c5": {"members": ["w4"], "iast": "agra-ja", "type": "upapada", "vigraha": "अग्रे जायते इति", "meaning": {"en": "one who is born first", "hi": "जो सबसे पहले जन्मा"}},
+   "c6": {"members": ["w5"], "iast": "a-nirviṇṇa", "type": "nañ-tatpuruṣa", "vigraha": "न निर्विण्णः", "meaning": {"en": "not weary, not downcast", "hi": "जो न थका है, न उदास"}},
+   "c7": {"members": ["w6"], "iast": "sadā-marṣin", "type": "tatpuruṣa", "subtype": "supsupā", "vigraha": "सदा मर्षी", "meaning": {"en": "always forgiving", "hi": "सदा क्षमा करनेवाला"}},
+   "c8": {"members": ["w7"], "iast": "loka-adhiṣṭhāna", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "लोकानाम् अधिष्ठानम्", "meaning": {"en": "the base the worlds rest on", "hi": "लोकों का आधार"}}
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "अनन्तः",
+    "iast": "anantaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अनन्त", "iast": "ananta"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "हुतभुक्",
+    "iast": "hutabhuk",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "हुतभुज्", "iast": "hutabhuj"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "भुज्", "iast": "bhuj", "gana": 7}, "prefixes": [], "suffix": "kvip"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "भोक्ता",
+    "iast": "bhoktā",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "भोक्तृ", "iast": "bhoktṛ"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "भुज्", "iast": "bhuj", "gana": 7}, "prefixes": [], "suffix": "tṛc"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "सुखदः",
+    "iast": "sukhadaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सुखद", "iast": "sukhada"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "नैकजः",
+    "iast": "naikajaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "नैकज", "iast": "naikaja"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w4"],
+    "sa": "अग्रजः",
+    "iast": "agrajaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अग्रज", "iast": "agraja"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w5"],
+    "sa": "अनिर्विण्णः",
+    "iast": "anirviṇṇaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अनिर्विण्ण", "iast": "anirviṇṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "सदामर्षी",
+    "iast": "sadāmarṣī",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "सदामर्षिन्", "iast": "sadāmarṣin"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "मृष्", "iast": "mṛṣ", "gana": 4}, "prefixes": [], "suffix": "ṇini"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "लोकाधिष्ठानम्",
+    "iast": "lokādhiṣṭhānam",
+    "morph": {"type": "subanta", "stem": {"sa": "लोकाधिष्ठान", "iast": "lokādhiṣṭhāna"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w7"],
+    "sa": "अद्भुतः",
+    "iast": "adbhutaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अद्भुत", "iast": "adbhuta"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "अनन्तः", "iast": "anantaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final aḥ of anantaḥ becomes o before the h of hutabhuk (next display word): anantaḥ + hutabhuk → ananto hutabhuk.",
+       "hi": "अनन्तः का अन्तिम 'अः' आगे के 'ह' (हुतभुक्) से पहले 'ओ' बन जाता है: अनन्तः + हुतभुक् → अनन्तो हुतभुक्।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "अन्", "iast": "an", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "without", "hi": "बिना"}},
+     {
+      "sa": "अन्त",
+      "iast": "anta",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अन्त", "iast": "anta"},
+      "sense": {"dict": "mw", "headword": "anta", "gloss": "end, limit, boundary"},
+      "meaning": {"en": "end", "hi": "अन्त"}
+     }
+    ],
+    "meaning": {"en": "Ananta, the Endless One, i.e. Viṣṇu", "hi": "अनन्त, जिनका कोई अन्त नहीं, अर्थात् विष्णु"},
+    "literal": {"en": "without end", "hi": "अन्तरहित"},
+    "epithet": true,
+    "aside": {
+     "en": "Met before as the Endless One ([verse 10](#verse-10)): no limit in space or in time. *Ananta* is also the name of Śeṣa, the great serpent.",
+     "hi": "यह नाम पहले आ चुका है ([श्लोक १०](#verse-10)): देश और काल में कोई सीमा नहीं। *अनन्त* शेषनाग का भी नाम है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Endless, because He is eternal, everywhere, and not bounded by space or time", "hi": "नित्य, सर्वव्यापी और देश-काल से अपरिच्छिन्न होने से अनन्त"},
+      "note": "sastry-1927 name 886 (Śaṅkara); swami-krishnananda name 886."
+     },
+     {"reading": {"en": "He who is in the form of the serpent Śeṣa", "hi": "शेषनाग के रूप में स्थित"}, "note": "sastry-1927 name 886, second reading."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-ananta", "mw-anta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "हुतभुक्", "iast": "hutabhuk"}, {"sa": "भोक्ता", "iast": "bhoktā"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "k + bh → g + bh",
+      "explanation": {
+       "en": "The final k of hutabhuk becomes g before the bh of bhoktā: hutabhuk + bhoktā → hutabhugbhoktā.",
+       "hi": "हुतभुक् का अन्तिम 'क्' आगे के 'भ' (भोक्ता) से पहले 'ग्' बन जाता है: हुतभुक् + भोक्ता → हुतभुग्भोक्ता।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "हुत",
+      "iast": "huta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "हु", "iast": "hu", "gana": 3, "gloss": {"en": "to offer into the fire", "hi": "अग्नि में आहुति देना"}},
+      "formation": "√hu + kta (what is offered)",
+      "sense": {"dict": "mw", "headword": "huta", "gloss": "offered in fire"},
+      "meaning": {"en": "offering", "hi": "आहुति"}
+     },
+     {
+      "sa": "भुज्",
+      "iast": "bhuj",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भुज्", "iast": "bhuj", "gana": 7, "gloss": {"en": "to eat, to enjoy", "hi": "खाना, भोगना"}},
+      "formation": "√bhuj + kvip (one who eats)",
+      "sense": {"dict": "mw", "headword": "bhuj", "gloss": "an enjoyer, eater (said of Agni)"},
+      "meaning": {"en": "eater", "hi": "खानेवाला"}
+     },
+     {
+      "sa": "भोक्तृ",
+      "iast": "bhoktṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भुज्", "iast": "bhuj", "gana": 7, "gloss": {"en": "to eat, to enjoy", "hi": "खाना, भोगना"}},
+      "formation": "√bhuj + tṛc (the one who enjoys)",
+      "sense": {"dict": "mw", "headword": "bhoktṛ", "gloss": "one who enjoys or eats, enjoyer"},
+      "meaning": {"en": "enjoyer", "hi": "भोगनेवाला"}
+     }
+    ],
+    "meaning": {"en": "Hutabhuk, the Eater of offerings, and Bhoktā, the Enjoyer, i.e. Viṣṇu", "hi": "हुतभुक्, आहुतियों को खानेवाले, और भोक्ता, भोगनेवाले, अर्थात् विष्णु"},
+    "literal": {"en": "eater of what is offered in fire; enjoyer", "hi": "अग्नि में दी गई वस्तु को खानेवाला; भोगनेवाला"},
+    "epithet": true,
+    "aside": {
+     "en": "*Huta-bhuj*, 'eater of offerings', is an everyday word for fire; the name came in the verse before ([verse 123](#verse-123)). *Bhoktā*, the Enjoyer, stood beside food in [verse 45](#v45-a1).",
+     "hi": "*हुत-भुज्*, 'आहुति खानेवाला', अग्नि का आम नाम है; यह नाम पिछले श्लोक में आया ([श्लोक १२३](#verse-123))। *भोक्ता*, भोगनेवाले, भोजन के साथ [श्लोक ४५](#v45-a1) में आए थे।"
+    },
+    "notes": {"en": "Two names in one written word: hutabhuk (887) and bhoktā (888).", "hi": "एक लिखे शब्द में दो नाम: हुतभुक् (८८७) और भोक्ता (८८८)।"},
+    "alternatives": [
+     {
+      "reading": {"en": "Hutabhuk: He who eats what is offered in the fire, in the form of the gods it is offered to", "hi": "हुतभुक्: यज्ञ में हवन की गई सामग्री को उन-उन देवताओं के रूप में खानेवाले"},
+      "note": "gita-press name 887; sastry-1927 name 887 'the consumer of oblations'."
+     },
+     {"reading": {"en": "Bhoktā: the Enjoyer of Prakṛti, unconscious nature", "hi": "भोक्ता: जड़ प्रकृति को भोगनेवाले"}, "note": "sastry-1927 name 888 (Śaṅkara); swami-krishnananda and gita-press agree."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-hutabhuj", "mw-huta", "mw-bhuj", "mw-bhoktr", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "सुखदः", "iast": "sukhadaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final aḥ of sukhadaḥ becomes o before the n of naikajaḥ (next display word): sukhadaḥ + naikajaḥ → sukhado naikajaḥ.",
+       "hi": "सुखदः का अन्तिम 'अः' आगे के 'न' (नैकजः) से पहले 'ओ' बन जाता है: सुखदः + नैकजः → सुखदो नैकजः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सुख",
+      "iast": "sukha",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सुख", "iast": "sukha"},
+      "sense": {"dict": "mw", "headword": "sukha", "gloss": "ease, easiness, comfort, prosperity, pleasure, happiness"},
+      "meaning": {"en": "joy", "hi": "सुख"}
+     },
+     {
+      "sa": "द",
+      "iast": "da",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "दा", "iast": "dā", "gana": 3, "gloss": {"en": "to give", "hi": "देना"}},
+      "formation": "√dā + ka (giving)",
+      "meaning": {"en": "giver", "hi": "देनेवाला"}
+     }
+    ],
+    "meaning": {"en": "Sukhada, the Giver of joy, i.e. Viṣṇu", "hi": "सुखद, सुख देनेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "The name came before among the *su-* names ([verse 78](#v78-a1)). Here tradition names the joy He gives His devotees: freedom.",
+     "hi": "यह नाम पहले *सु-* वाले नामों में आ चुका है ([श्लोक ७८](#v78-a1))। यहाँ परम्परा उस सुख का नाम लेती है जो वे भक्तों को देते हैं: मोक्ष।"
+    },
+    "alternatives": [
+     {"reading": {"en": "He who gives His devotees the joy of freedom", "hi": "भक्तों को मोक्ष-रूपी सुख देनेवाले"}, "note": "sastry-1927 name 889 (Śaṅkara); swami-krishnananda name 889."},
+     {"reading": {"en": "He who gives His devotees the highest joy, the sight of Him", "hi": "भक्तों को दर्शन-रूप परम सुख देनेवाले"}, "note": "gita-press name 889."},
+     {"reading": {"en": "read as a-sukhada: He who cuts off sorrow", "hi": "असुखद पढ़ने पर: दुःख का नाश करनेवाले"}, "note": "sastry-1927 name 889, second reading."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-sukhada", "mw-sukha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "नैकजः", "iast": "naikajaḥ"}, {"sa": "अग्रजः", "iast": "agrajaḥ"}],
+    "sandhi": [
+     {
+      "name": "pūrvarūpa",
+      "rule": "aḥ + a → o ऽ",
+      "explanation": {
+       "en": "The final aḥ of naikajaḥ becomes o, and the a of agrajaḥ is swallowed, marked by ऽ: naikajaḥ + agrajaḥ → naikajo'grajaḥ.",
+       "hi": "नैकजः का अन्तिम 'अः' 'ओ' बन जाता है और अग्रजः का 'अ' उसमें लीन हो जाता है, जिसे ऽ से दिखाते हैं: नैकजः + अग्रजः → नैकजोऽग्रजः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "नैक",
+      "iast": "naika",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "नैक", "iast": "naika"},
+      "sense": {"dict": "mw", "headword": "naika", "gloss": "not one, more than one, various, manifold"},
+      "meaning": {"en": "many", "hi": "अनेक"}
+     },
+     {
+      "sa": "ज",
+      "iast": "ja",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "जन्म लेना"}},
+      "formation": "√jan + ḍa (born)",
+      "sense": {"dict": "mw", "headword": "ja", "gloss": "born or descended from"},
+      "meaning": {"en": "born", "hi": "जन्मा"}
+     },
+     {
+      "sa": "अग्र",
+      "iast": "agra",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अग्र", "iast": "agra"},
+      "sense": {"dict": "mw", "headword": "agra", "gloss": "foremost, anterior, first"},
+      "meaning": {"en": "first", "hi": "पहले"}
+     },
+     {
+      "sa": "ज",
+      "iast": "ja",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "जन्म लेना"}},
+      "formation": "√jan + ḍa (born)",
+      "sense": {"dict": "mw", "headword": "ja", "gloss": "born or descended from"},
+      "meaning": {"en": "born", "hi": "जन्मा"}
+     }
+    ],
+    "meaning": {"en": "Naikaja, born many times, and Agraja, the First-born, i.e. Viṣṇu", "hi": "नैकज, अनेक बार जन्म लेनेवाले, और अग्रज, सबसे पहले जन्मे, अर्थात् विष्णु"},
+    "literal": {"en": "born not once; born first", "hi": "एक बार नहीं, अनेक बार जन्मा; पहले जन्मा"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one written word: naikajaḥ (890) and agrajaḥ (891). The Mahābhārata editions read naikadaḥ, 'giver of many things', for naikajaḥ; the recited text has naikajaḥ.",
+     "hi": "एक लिखे शब्द में दो नाम: नैकजः (८९०) और अग्रजः (८९१)। महाभारत के संस्करणों में नैकजः के स्थान पर नैकदः, 'अनेक वस्तुएँ देनेवाले', है; पाठ-परम्परा में नैकजः है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Naikaja: He who is born again and again to protect dharma", "hi": "नैकज: धर्म-रक्षा के लिए बार-बार जन्म लेनेवाले"},
+      "note": "sastry-1927 name 890 (Śaṅkara); swami-krishnananda and gita-press name 890."
+     },
+     {
+      "reading": {"en": "Naikada (variant): He who gives freedom to many devotees", "hi": "नैकद (पाठान्तर): अनेक भक्तों को मोक्ष देनेवाले"},
+      "note": "sastry-1927 name 890, later commentator (Vya.); mbh-critical-edition-13-135 and mbh-kumbhakonam-13-254 read naikadaḥ."
+     },
+     {"reading": {"en": "Agraja: the First-born, Hiraṇyagarbha", "hi": "अग्रज: सबसे पहले जन्मे हिरण्यगर्भ"}, "note": "sastry-1927 name 891 (Śaṅkara); swami-krishnananda name 891."}
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-naika",
+     "mw-ja",
+     "mw-agraja",
+     "mw-agra",
+     "mw-jan",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254"
+    ]
+   },
+   "w5": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "अनिर्विण्णः", "iast": "anirviṇṇaḥ"}],
+    "components": [
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "निर्विण्ण",
+      "iast": "nirviṇṇa",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 6, "prefixes": ["nir"], "gloss": {"en": "to grow weary, lose heart", "hi": "ऊबना, निराश होना"}},
+      "formation": "nir + √vid + kta (one who has grown weary)",
+      "sense": {"dict": "mw", "headword": "nirviṇṇa", "gloss": "despondent, depressed, sorrowful"},
+      "meaning": {"en": "weary", "hi": "थका हुआ"}
+     }
+    ],
+    "meaning": {"en": "Anirviṇṇa, the Never-Weary, who never loses heart, i.e. Viṣṇu", "hi": "अनिर्विण्ण, कभी न थकनेवाले, जो कभी मन नहीं हारते, अर्थात् विष्णु"},
+    "literal": {"en": "not downcast", "hi": "जो उदास न हो"},
+    "epithet": true,
+    "aside": {
+     "en": "Met before as the Never-Weary ([verse 76](#verse-76)). Tradition gives the reason: He has every wish fulfilled and nothing left to gain.",
+     "hi": "यह नाम पहले आ चुका है ([श्लोक ७६](#verse-76))। परम्परा कारण बताती है: उनकी हर इच्छा पूरी है, पाने को कुछ बचा नहीं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "never dejected, because all His wishes are fulfilled and nothing remains to be gained", "hi": "कभी उदास नहीं, क्योंकि सब कामनाएँ पूर्ण हैं और पाने को कुछ शेष नहीं"},
+      "note": "sastry-1927 name 892 (Śaṅkara); gita-press name 892 'पूर्णकाम'."
+     },
+     {"reading": {"en": "free from all sorrow", "hi": "सब दुःखों से रहित"}, "note": "swami-krishnananda name 892."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-anirvinna", "mw-nirvinna", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "सदामर्षी", "iast": "sadāmarṣī"}],
+    "components": [
+     {
+      "sa": "सदा",
+      "iast": "sadā",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "सदा", "iast": "sadā"},
+      "sense": {"dict": "mw", "headword": "sadā", "gloss": "always, ever"},
+      "meaning": {"en": "always", "hi": "सदा"}
+     },
+     {
+      "sa": "मर्षिन्",
+      "iast": "marṣin",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "मृष्", "iast": "mṛṣ", "gana": 4, "gloss": {"en": "to bear patiently, to forgive", "hi": "सहना, क्षमा करना"}},
+      "formation": "√mṛṣ + ṇini (one who forgives)",
+      "sense": {"dict": "mw", "headword": "marṣin", "gloss": "patient, forgiving, indulgent"},
+      "meaning": {"en": "forgiving", "hi": "क्षमाशील"}
+     }
+    ],
+    "meaning": {"en": "Sadāmarṣī, the One who always forgives, i.e. Viṣṇu", "hi": "सदामर्षी, सदा क्षमा करनेवाले, अर्थात् विष्णु"},
+    "literal": {"en": "always patient", "hi": "सदा सहनशील"},
+    "epithet": true,
+    "aside": {
+     "en": "*Marṣin* is one who bears things patiently and forgives; *sadā* is 'always'. Tradition adds to whom above all: to good people.",
+     "hi": "*मर्षिन्* वह है जो धैर्य से सहता और क्षमा करता है; *सदा* यानी 'हमेशा'। परम्परा जोड़ती है कि सबसे बढ़कर किन्हें: सज्जनों को।"
+    },
+    "notes": {
+     "en": "Split as sadā + amarṣī, the same sound could mean the opposite, 'ever impatient' (amarṣin, from amarṣa). The traditional glosses all take it as sadā + marṣī, 'ever forgiving'.",
+     "hi": "सदा + अमर्षी पढ़ने पर यही ध्वनि उलटा अर्थ दे सकती है, 'सदा असहिष्णु' (अमर्षिन्)। परम्परागत सभी व्याख्याएँ इसे सदा + मर्षी, 'सदा क्षमाशील', लेती हैं।"
+    },
+    "alternatives": [{"reading": {"en": "He who always forgives, above all good people", "hi": "सत्पुरुषों पर सदा क्षमा करनेवाले"}, "note": "sastry-1927 name 893 (Śaṅkara); swami-krishnananda and gita-press name 893."}],
+    "confidence": "medium",
+    "sources": ["mw-sada", "mw-marshin", "mw-mrsh", "mw-amarshin", "mw-amarshana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c8",
+    "padaccheda": [{"sa": "लोकाधिष्ठानम्", "iast": "lokādhiṣṭhānam"}, {"sa": "अद्भुतः", "iast": "adbhutaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the name, the final a of loka and the first a of adhiṣṭhāna merge into a long ā: loka + adhiṣṭhāna → lokādhiṣṭhāna.",
+       "hi": "नाम के भीतर लोक का अन्तिम 'अ' और अधिष्ठान का पहला 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: लोक + अधिष्ठान → लोकाधिष्ठान।"
+      }
+     },
+     {
+      "name": "m + vowel",
+      "rule": "m + a → ma",
+      "explanation": {
+       "en": "The final m of lokādhiṣṭhānam joins the a of adbhutaḥ: lokādhiṣṭhānam + adbhutaḥ → lokādhiṣṭhānamadbhutaḥ.",
+       "hi": "लोकाधिष्ठानम् का अन्तिम 'म्' आगे के 'अ' (अद्भुतः) से मिल जाता है: लोकाधिष्ठानम् + अद्भुतः → लोकाधिष्ठानमद्भुतः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "लोक",
+      "iast": "loka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "लोक", "iast": "loka"},
+      "sense": {"dict": "mw", "headword": "loka", "gloss": "the wide space or world"},
+      "meaning": {"en": "world", "hi": "लोक"}
+     },
+     {
+      "sa": "अधिष्ठान",
+      "iast": "adhiṣṭhāna",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "स्था", "iast": "sthā", "gana": 1, "prefixes": ["adhi"], "gloss": {"en": "to stand upon", "hi": "पर खड़ा होना"}},
+      "formation": "adhi + √sthā + lyuṭ",
+      "sense": {"dict": "mw", "headword": "adhiṣṭhāna", "gloss": "a basis, base"},
+      "meaning": {"en": "base", "hi": "आधार"}
+     },
+     {
+      "sa": "अद्भुत",
+      "iast": "adbhuta",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अद्भुत", "iast": "adbhuta"},
+      "sense": {"dict": "mw", "headword": "adbhuta", "gloss": "supernatural, wonderful, marvellous"},
+      "meaning": {"en": "wonderful", "hi": "अद्भुत"}
+     }
+    ],
+    "meaning": {"en": "Lokādhiṣṭhāna, the Ground the worlds rest on, and Adbhuta, the Wonderful One, i.e. Viṣṇu", "hi": "लोकाधिष्ठान, लोकों के आधार, और अद्भुत, आश्चर्यमय, अर्थात् विष्णु"},
+    "literal": {"en": "the base of the worlds; wonderful", "hi": "लोकों का आधार; अद्भुत"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one written word: lokādhiṣṭhānam (894) and adbhutaḥ (895). Lokādhiṣṭhānam keeps its own neuter form, yet still names Him. The critical edition of the epic reads adbhutam.",
+     "hi": "एक लिखे शब्द में दो नाम: लोकाधिष्ठानम् (८९४) और अद्भुतः (८९५)। लोकाधिष्ठानम् अपना नपुंसक रूप रखता है, फिर भी उन्हीं का नाम है। महाभारत के समीक्षित संस्करण में अद्भुतम् है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Lokādhiṣṭhāna: the support of the three worlds, who needs no support Himself, being Brahman", "hi": "लोकाधिष्ठान: तीनों लोकों के आधार, जो ब्रह्म होने से स्वयं किसी आधार पर नहीं टिके"},
+      "note": "sastry-1927 name 894 (Śaṅkara); swami-krishnananda name 894."
+     },
+     {"reading": {"en": "Adbhuta: wonderful in form, power and deeds", "hi": "अद्भुत: रूप, शक्ति और कर्मों में आश्चर्यमय"}, "note": "sastry-1927 name 895 (Śaṅkara, second reading)."}
+    ],
+    "confidence": "high",
+    "sources": [
+     "mw-loka",
+     "mw-adhishthana",
+     "mw-sthaa",
+     "mw-adbhuta",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135"
+    ]
+   }
+  }
+ }
+}

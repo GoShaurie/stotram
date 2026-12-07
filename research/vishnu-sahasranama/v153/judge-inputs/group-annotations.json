@@ -1,0 +1,568 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-eva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'eva' (SLP1 key: eva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=eva"
+   },
+   {
+    "id": "mw-tejas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tejas' (SLP1 key: tejas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tejas"
+   },
+   {
+    "id": "mw-kshetra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṣetra' (SLP1 key: kzetra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kzetra"
+   },
+   {
+    "id": "mw-kshetrajna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṣetrajña' (SLP1 key: kzetrajYa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kzetrajYa"
+   },
+   {
+    "id": "mw-manas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'manas' (SLP1 key: manas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=manas"
+   },
+   {
+    "id": "mw-indriya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'indriya' (SLP1 key: indriya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=indriya"
+   },
+   {
+    "id": "mw-buddhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'buddhi' (SLP1 key: budDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=budDi"
+   },
+   {
+    "id": "mw-bala",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bala' (SLP1 key: bala)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=bala"
+   },
+   {
+    "id": "mw-vasudeva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vāsudeva' (SLP1 key: vAsudeva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vAsudeva"
+   },
+   {
+    "id": "mw-sattva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sattva' (SLP1 key: sattva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sattva"
+   },
+   {
+    "id": "mw-dhrti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhṛti' (SLP1 key: Dfti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Dfti"
+   },
+   {
+    "id": "mw-atmaka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātmaka' (SLP1 key: Atmaka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atmaka"
+   },
+   {
+    "id": "mw-ah",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ah' (SLP1 key: ah)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ah"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v153",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "इन्द्रियाणि", "iast": "indriyāṇi"},
+     {"id": "w2", "text": "मनो", "iast": "mano"},
+     {"id": "w3", "text": "बुद्धिः", "iast": "buddhiḥ"},
+     {"id": "w4", "text": "सत्त्वं", "iast": "sattvaṃ"},
+     {"id": "w5", "text": "तेजो", "iast": "tejo"},
+     {"id": "w6", "text": "बलं", "iast": "balaṃ"},
+     {"id": "w7", "text": "धृतिः", "iast": "dhṛtiḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w8", "text": "वासुदेवात्मकान्याहुः", "iast": "vāsudevātmakānyāhuḥ"},
+     {"id": "w9", "text": "क्षेत्रं", "iast": "kṣetraṃ"},
+     {"id": "w10", "text": "क्षेत्रज्ञ", "iast": "kṣetrajña"},
+     {"id": "w11", "text": "एव", "iast": "eva"},
+     {"id": "w12", "text": "च", "iast": "ca"}
+    ],
+    "end": "॥ १५३ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1", "w2", "w3", "w4", "w5", "w6", "w7"],
+    "kind": "context",
+    "body": {
+     "en": "Read the list as a walk from the outside in. First the *indriyas*, the senses: eye, ear, nose, tongue, skin, and the organs that act. Then *manas*, the mind, which the old lists place just inside the senses; then *buddhi*, the power that judges and decides. Then four powers a person lives by: *sattva*, inner being; *tejas*, glow and fire; *bala*, strength; *dhṛti*, the steadiness that holds on. Every working part of a person is named, and every one is given to Vāsudeva.",
+     "hi": "इस सूची को बाहर से भीतर की यात्रा की तरह पढ़िए। पहले *इन्द्रियाँ*: आँख, कान, नाक, जीभ, त्वचा, और काम करने वाले अंग। फिर *मन*, जिसे पुरानी गिनती इन्द्रियों के ठीक भीतर रखती है; फिर *बुद्धि*, जो परखती और निर्णय करती है। फिर चार शक्तियाँ जिनसे मनुष्य जीता है: *सत्त्व*, भीतरी सत्ता; *तेज*, चमक और आग; *बल*, शक्ति; *धृति*, टिके रहने वाला धीरज। मनुष्य का हर काम करने वाला अंग गिनाया गया है, और हर एक वासुदेव को सौंपा गया है।"
+    },
+    "citations": [
+     {"source": "mbh-critical-edition-13-135", "locator": "13,135.136a", "quote": "indriyāṇi mano buddhiḥ sattvaṃ tejo balaṃ dhṛtiḥ"},
+     {"source": "mw-indriya", "locator": "MW indriya, p. 167,2", "quote": "stands manas or mind, considered as an eleventh organ"},
+     {"source": "mw-buddhi", "locator": "MW buddhi, p. 733,3", "quote": "intelligence, reason, intellect, mind, discernment, judgement"},
+     {"source": "mw-tejas", "locator": "MW tejas, p. 454,2", "quote": "glow, glare, splendour, brilliance, light, fire"},
+     {"source": "mw-dhrti", "locator": "MW dhṛti, p. 519,2", "quote": "firmness, constancy, resolution"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w8"],
+    "kind": "theology",
+    "body": {
+     "en": "*Ātmaka* at the end of a word means 'whose nature is', 'made of'. So *vāsudeva-ātmaka* can be heard two ways: these powers are Vāsudeva's own forms; or Vāsudeva is their *ātman*, the inner self of each. The name itself came up before ([verse 65](#v65-a2)). And who are 'they' in *āhuḥ*, 'they say'? The verse does not name them; tradition hears in it the voice of the Vedas.",
+     "hi": "शब्द के अन्त में *आत्मक* का अर्थ है 'जिसका स्वरूप है', 'जिससे बना है'। इसलिए *वासुदेव-आत्मक* दो तरह सुना जा सकता है: ये शक्तियाँ वासुदेव के ही रूप हैं; या वासुदेव इनकी *आत्मा* हैं, हर एक का भीतरी स्वरूप। यह नाम पहले भी आया है ([श्लोक ६५](#v65-a2))। और *आहुः*, 'वे कहते हैं', में 'वे' कौन हैं? श्लोक नाम नहीं लेता; परम्परा इसमें वेदों की वाणी सुनती है।"
+    },
+    "citations": [
+     {"source": "mw-atmaka", "locator": "MW ātmaka, p. 136,1", "quote": "having or consisting of the nature or character of (in comp.)"},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "MBh verse १३६, Hindi translation", "quote": "ऐसा वेद कहते हैं"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "p. 164, verse 136", "quote": "have Vasudeva for their soul"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "Phalaśruti verse 16", "quote": "are all declared to have Vasudeva as their inner essence"},
+     {"source": "mw-ah", "locator": "MW ah, p. 124,1", "quote": "to call, hold, consider, regard as"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["w1"], "text": "The senses,"},
+      {"refs": ["w2"], "text": "the mind,"},
+      {"refs": ["w3"], "text": "the intellect,"},
+      {"refs": ["w4"], "text": "inner being,"},
+      {"refs": ["w5"], "text": "radiance,"},
+      {"refs": ["w6"], "text": "strength,"},
+      {"refs": ["w7"], "text": "steadiness,"}
+     ],
+     [
+      {"refs": ["w9"], "text": "the field"},
+      {"refs": ["w12"], "text": "and"},
+      {"refs": ["w10"], "text": "the knower of the field"},
+      {"refs": ["w11"], "text": "as well"},
+      {"refs": ["x1"], "text": "are,"},
+      {"refs": ["w8"], "text": "they say, of the nature of Vāsudeva."}
+     ]
+    ],
+    "bhavartha": "The senses, the mind, the intellect, one's inner being, radiance, strength and steadiness: every power a person lives by has Vāsudeva as its very self, they say. So does the body, the field, and so does the one who knows the field."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["w1"], "text": "इन्द्रियाँ,"},
+      {"refs": ["w2"], "text": "मन,"},
+      {"refs": ["w3"], "text": "बुद्धि,"},
+      {"refs": ["w4"], "text": "सत्त्व (भीतरी सत्ता),"},
+      {"refs": ["w5"], "text": "तेज,"},
+      {"refs": ["w6"], "text": "बल,"},
+      {"refs": ["w7"], "text": "धीरज,"}
+     ],
+     [
+      {"refs": ["w9"], "text": "क्षेत्र (शरीर)"},
+      {"refs": ["w12"], "text": "और"},
+      {"refs": ["w10"], "text": "क्षेत्रज्ञ (उसे जानने वाला)"},
+      {"refs": ["w11"], "text": "भी"},
+      {"refs": ["w8"], "text": "वासुदेव-स्वरूप"},
+      {"refs": ["x1"], "text": "हैं,"},
+      {"refs": ["w8"], "text": "ऐसा कहते हैं।"}
+     ]
+    ],
+    "bhavartha": "इन्द्रियाँ, मन, बुद्धि, भीतरी सत्ता, तेज, बल और धीरज: जिन शक्तियों से मनुष्य जीता है, उन सबका स्वरूप वासुदेव ही हैं, ऐसा कहा गया है। शरीर रूपी क्षेत्र भी, और उस क्षेत्र को जानने वाला भी।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "इन्द्रियाणि", "iast": "indriyāṇi"}],
+    "components": [
+     {
+      "sa": "इन्द्रिय",
+      "iast": "indriya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "इन्द्रिय", "iast": "indriya"},
+      "sense": {"dict": "mw", "headword": "indriya", "gloss": "faculty of sense, sense, organ of sense"},
+      "meaning": {"en": "sense", "hi": "इन्द्रिय"}
+     }
+    ],
+    "meaning": {"en": "the senses (the organs of sense and of action)", "hi": "इन्द्रियाँ (ज्ञान और कर्म के अंग)"},
+    "confidence": "high",
+    "sources": ["mw-indriya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "मनः", "iast": "manaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga (utva)",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "Final -aḥ becomes -o before a voiced consonant, here the b of buddhiḥ (next word): manaḥ + buddhiḥ → mano buddhiḥ.",
+       "hi": "घोष व्यंजन से पहले अन्तिम '-अः' '-ओ' बन जाता है, यहाँ अगले शब्द बुद्धिः के 'ब' के कारण: मनः + बुद्धिः → मनो बुद्धिः।"
+      }
+     }
+    ],
+    "meaning": {"en": "the mind", "hi": "मन"},
+    "confidence": "high",
+    "sources": ["mw-manas", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "shiva-tandava-stotram/v3/w8"
+   },
+   "w3": {
+    "padaccheda": [{"sa": "बुद्धिः", "iast": "buddhiḥ"}],
+    "components": [
+     {
+      "sa": "बुद्धि",
+      "iast": "buddhi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "बुध्", "iast": "budh", "gana": 4, "gloss": {"en": "to know, to understand", "hi": "जानना, समझना"}},
+      "formation": "√budh + ktin",
+      "sense": {"dict": "mw", "headword": "buddhi", "gloss": "intelligence, reason, intellect, mind, discernment, judgement"},
+      "meaning": {"en": "intellect", "hi": "बुद्धि"}
+     }
+    ],
+    "meaning": {"en": "the intellect, the power that judges and decides", "hi": "बुद्धि, परखने और निर्णय करने की शक्ति"},
+    "alternatives": [{"reading": {"en": "understanding", "hi": "समझ"}, "note": "sastry-1927 renders buddhi as 'understanding'."}],
+    "confidence": "high",
+    "sources": ["mw-buddhi", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "सत्त्वम्", "iast": "sattvam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m becomes the nasal dot (ṃ) before the t of tejaḥ (next word): sattvam + tejaḥ → sattvaṃ tejaḥ.",
+       "hi": "अन्तिम 'म्' आगे के 'त' (तेजः) से पहले अनुस्वार (ं) बन जाता है: सत्त्वम् + तेजः → सत्त्वं तेजः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सत्त्व",
+      "iast": "sattva",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सत्त्व", "iast": "sattva"},
+      "formation": "sat + tva ('being-ness')",
+      "sense": {"dict": "mw", "headword": "sattva", "gloss": "true essence, nature, disposition of mind, character"},
+      "meaning": {"en": "being", "hi": "सत्ता"}
+     }
+    ],
+    "meaning": {"en": "inner being, one's true nature", "hi": "सत्त्व, भीतरी सत्ता"},
+    "aside": {
+     "en": "*Sattva* grows from *sat*, 'being': reality, a living being, and also goodness, the bright quality ([verse 81](#v81-a2)). Here it stands among a person's inner powers.",
+     "hi": "*सत्त्व* *सत्*, 'होना', से बना है: सत्ता, प्राणी, और अच्छाई, उजला गुण भी ([श्लोक ८१](#v81-a2))। यहाँ यह मनुष्य की भीतरी शक्तियों में गिना गया है।"
+    },
+    "alternatives": [
+     {"reading": {"en": "life", "hi": "जीवन, प्राण"}, "note": "sastry-1927 renders sattva as 'life'; MW also lists 'vital breath, life'."},
+     {"reading": {"en": "goodness, the bright quality", "hi": "सात्त्विक गुण"}, "note": "MW: the quality of purity or goodness, the highest of the three guṇas."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sattva", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "तेजः", "iast": "tejaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga (utva)",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "Final -aḥ becomes -o before a voiced consonant, here the b of balam (next word): tejaḥ + balam → tejo balam.",
+       "hi": "घोष व्यंजन से पहले अन्तिम '-अः' '-ओ' बन जाता है, यहाँ अगले शब्द बलम् के 'ब' के कारण: तेजः + बलम् → तेजो बलम्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "तेजस्",
+      "iast": "tejas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "तेजस्", "iast": "tejas"},
+      "sense": {"dict": "mw", "headword": "tejas", "gloss": "glow, splendour, brilliance; fiery energy, vital power"},
+      "meaning": {"en": "radiance", "hi": "तेज"}
+     }
+    ],
+    "meaning": {"en": "radiance, fiery energy", "hi": "तेज, ओज"},
+    "alternatives": [{"reading": {"en": "energy", "hi": "ऊर्जा"}, "note": "sastry-1927 has 'energy'; MW lists 'fiery energy, ardour, vital power'."}],
+    "confidence": "high",
+    "sources": ["mw-tejas", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "बलम्", "iast": "balam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m becomes the nasal dot (ṃ) before the dh of dhṛtiḥ (next word): balam + dhṛtiḥ → balaṃ dhṛtiḥ.",
+       "hi": "अन्तिम 'म्' आगे के 'ध' (धृतिः) से पहले अनुस्वार (ं) बन जाता है: बलम् + धृतिः → बलं धृतिः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "बल",
+      "iast": "bala",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "बल", "iast": "bala"},
+      "sense": {"dict": "mw", "headword": "bala", "gloss": "power, strength, might, vigour, force"},
+      "meaning": {"en": "strength", "hi": "बल"}
+     }
+    ],
+    "meaning": {"en": "strength", "hi": "बल, शक्ति"},
+    "confidence": "high",
+    "sources": ["mw-bala", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "धृतिः", "iast": "dhṛtiḥ"}],
+    "components": [
+     {
+      "sa": "धृति",
+      "iast": "dhṛti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "धृ", "iast": "dhṛ", "gana": 1, "gloss": {"en": "to hold, to bear", "hi": "धारण करना"}},
+      "formation": "√dhṛ + ktin",
+      "sense": {"dict": "mw", "headword": "dhṛti", "gloss": "firmness, constancy, resolution"},
+      "meaning": {"en": "steadiness", "hi": "धीरज"}
+     }
+    ],
+    "meaning": {"en": "steadiness, the firmness that holds on", "hi": "धीरज, टिके रहने की दृढ़ता"},
+    "alternatives": [
+     {"reading": {"en": "fortitude", "hi": "धैर्य"}, "note": "swami-krishnananda has 'fortitude'."},
+     {"reading": {"en": "memory", "hi": "स्मृति, धारणा"}, "note": "sastry-1927 renders dhṛti as 'memory' (holding in mind)."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-dhrti", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "वासुदेव", "iast": "vāsudeva"}, {"sa": "आत्मकानि", "iast": "ātmakāni"}, {"sa": "आहुः", "iast": "āhuḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside the compound, the final a of vāsudeva and the first ā of ātmaka merge into one long ā: vāsudeva + ātmaka → vāsudevātmaka.",
+       "hi": "समास के भीतर वासुदेव का अन्तिम 'अ' और आत्मक का पहला 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: वासुदेव + आत्मक → वासुदेवात्मक।"
+      }
+     },
+     {
+      "name": "yaṇ",
+      "rule": "i + ā → yā",
+      "explanation": {
+       "en": "The final i of ātmakāni becomes y before the ā of āhuḥ: vāsudevātmakāni + āhuḥ → vāsudevātmakānyāhuḥ.",
+       "hi": "आत्मकानि का अन्तिम 'इ' आगे के 'आ' (आहुः) से पहले 'य्' बन जाता है: वासुदेवात्मकानि + आहुः → वासुदेवात्मकान्याहुः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "वासुदेव",
+      "iast": "vāsudeva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वासुदेव", "iast": "vāsudeva"},
+      "sense": {"dict": "mw", "headword": "vāsudeva", "gloss": "patr. of Kṛṣṇa"},
+      "meaning": {"en": "Vāsudeva", "hi": "वासुदेव"}
+     },
+     {
+      "sa": "आत्मक",
+      "iast": "ātmaka",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "formation": "ātman + ka (at the end of a compound)",
+      "sense": {"dict": "mw", "headword": "ātmaka", "gloss": "having or consisting of the nature or character of (in comp.)"},
+      "meaning": {"en": "whose nature is", "hi": "स्वरूप वाले"}
+     },
+     {
+      "sa": "आहुः",
+      "iast": "āhuḥ",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "ब्रू", "iast": "brū", "gana": 2, "gloss": {"en": "to say, to speak", "hi": "कहना"}},
+      "formation": "āh- in place of brū, they-form of the present",
+      "sense": {"dict": "mw", "headword": "ah", "gloss": "to say, speak; to call, hold, consider, regard as"},
+      "meaning": {"en": "they say", "hi": "कहते हैं"}
+     }
+    ],
+    "meaning": {"en": "they say (these) have the nature of Vāsudeva, i.e. Viṣṇu", "hi": "वासुदेव (अर्थात् विष्णु) के स्वरूप हैं, ऐसा कहते हैं"},
+    "literal": {"en": "whose self is Vāsudeva, they say", "hi": "जिनकी आत्मा वासुदेव हैं, ऐसा कहते हैं"},
+    "notes": {
+     "en": "One written word, two words: vāsudevātmakāni (describing the whole list, neuter plural, since the list mixes genders) and āhuḥ, 'they say'. āhuḥ is the form Pāṇini allows for brū 'to speak' in the present (3.4.84: āha, āhuḥ in place of brūte-forms); the dictionary lists it under a defective root ah with perfect endings. The speakers of āhuḥ are not named.",
+     "hi": "लिखा एक शब्द, पर दो पद: वासुदेवात्मकानि (पूरी सूची का वर्णन; सूची में अलग-अलग लिंग हैं, इसलिए नपुंसक बहुवचन) और आहुः, 'कहते हैं'। पाणिनि (३.४.८४) वर्तमान में ब्रू धातु के स्थान पर आह, आहुः रूप देते हैं; शब्दकोश इसे अपूर्ण धातु 'अह्' के अन्तर्गत रखता है। 'कहने वाले' कौन हैं, यह नहीं बताया गया।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "they say (these) are forms of Vāsudeva", "hi": "ये सब श्रीवासुदेव के रूप हैं, ऐसा वेद कहते हैं"},
+      "note": "gita-press-vishnu-sahasranama-hindi: 'ये सब श्रीवासुदेवके रूप हैं, ऐसा वेद कहते हैं' (supplies the Vedas as the speakers)."
+     },
+     {
+      "reading": {"en": "have Vāsudeva as their soul, their inner essence", "hi": "जिनकी अन्तरात्मा वासुदेव हैं"},
+      "note": "sastry-1927 'have Vasudeva for their soul'; swami-krishnananda 'have Vasudeva as their inner essence'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vasudeva", "mw-atmaka", "mw-ah", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "क्षेत्रम्", "iast": "kṣetram"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m becomes the nasal dot (ṃ) before the kṣ of kṣetrajñaḥ (next word): kṣetram + kṣetrajñaḥ → kṣetraṃ kṣetrajñaḥ.",
+       "hi": "अन्तिम 'म्' आगे के 'क्ष' (क्षेत्रज्ञः) से पहले अनुस्वार (ं) बन जाता है: क्षेत्रम् + क्षेत्रज्ञः → क्षेत्रं क्षेत्रज्ञः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "क्षेत्र",
+      "iast": "kṣetra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "क्षेत्र", "iast": "kṣetra"},
+      "sense": {"dict": "mw", "headword": "kṣetra", "gloss": "a field; the body (considered as the field of the indwelling soul)"},
+      "meaning": {"en": "field", "hi": "क्षेत्र"}
+     }
+    ],
+    "meaning": {"en": "the field, i.e. the body", "hi": "क्षेत्र, अर्थात् शरीर"},
+    "literal": {"en": "the field", "hi": "खेत, क्षेत्र"},
+    "aside": {
+     "en": "The body is called a field, the ground the self lives and acts in; its pair, the knower of the field, comes next ([verse 31](#v31-a3)).",
+     "hi": "शरीर को क्षेत्र, यानी खेत, कहा गया है: वह भूमि जिसमें आत्मा रहती और कर्म करती है; इसका जोड़ा, क्षेत्रज्ञ, अगला शब्द है ([श्लोक ३१](#v31-a3))।"
+    },
+    "confidence": "high",
+    "sources": ["mw-kshetra", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w10": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "क्षेत्र", "iast": "kṣetra"}, {"sa": "ज्ञः", "iast": "jñaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga lopa",
+      "rule": "aḥ + vowel (not a) → a",
+      "explanation": {
+       "en": "Final -aḥ drops its ḥ before a vowel other than a, here the e of eva, and the gap stays: kṣetrajñaḥ + eva → kṣetrajña eva.",
+       "hi": "'अ' के अलावा किसी स्वर से पहले अन्तिम '-अः' का विसर्ग लुप्त हो जाता है, यहाँ एव के 'ए' से पहले, और बीच का अन्तर बना रहता है: क्षेत्रज्ञः + एव → क्षेत्रज्ञ एव।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "क्षेत्र", "iast": "kṣetra", "pos": "noun", "gender": "neuter", "root": {"kind": "pratipadika", "sa": "क्षेत्र", "iast": "kṣetra"}, "meaning": {"en": "field", "hi": "क्षेत्र"}},
+     {
+      "sa": "ज्ञ",
+      "iast": "jña",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "ज्ञा", "iast": "jñā", "gana": 9, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "√jñā + ka (after the word it governs)",
+      "meaning": {"en": "knower", "hi": "जानने वाला"}
+     }
+    ],
+    "meaning": {"en": "the knower of the field, i.e. the self in the body", "hi": "क्षेत्र को जानने वाला, अर्थात् शरीर में रहने वाली आत्मा"},
+    "literal": {"en": "the knower of the field", "hi": "क्षेत्र को जानने वाला"},
+    "aside": {
+     "en": "The one who knows the field: the knowing presence inside the body. This pair was met among the names ([verse 31](#v31-a3)).",
+     "hi": "क्षेत्र को जानने वाला: शरीर के भीतर जानने वाली चेतना। यह जोड़ा नामों में पहले आ चुका है ([श्लोक ३१](#v31-a3))।"
+    },
+    "confidence": "high",
+    "sources": ["mw-kshetrajna", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w11": {
+    "padaccheda": [{"sa": "एव", "iast": "eva"}],
+    "components": [
+     {
+      "sa": "एव",
+      "iast": "eva",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "एव", "iast": "eva"},
+      "sense": {"dict": "mw", "headword": "eva", "gloss": "just, exactly, very, same, only"},
+      "meaning": {"en": "too", "hi": "भी"}
+     }
+    ],
+    "meaning": {"en": "as well, too", "hi": "भी"},
+    "notes": {"en": "eva ca at the end of a list adds the last items with a light stress: 'and … as well'.", "hi": "सूची के अन्त में 'एव च' अन्तिम चीज़ों को थोड़े ज़ोर से जोड़ता है: 'और … भी'।"},
+    "confidence": "high",
+    "sources": ["mw-eva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w12": {
+    "padaccheda": [{"sa": "च", "iast": "ca"}],
+    "meaning": {"en": "and", "hi": "और"},
+    "confidence": "high",
+    "sources": ["sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "vishnu-sahasranama/v7/w4"
+   }
+  }
+ }
+}

@@ -1,0 +1,418 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v141",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "धर्मार्थी", "iast": "dharmārthī"},
+     {"id": "w2", "text": "प्राप्नुयाद्धर्ममर्थार्थी", "iast": "prāpnuyāddharmamarthārthī"},
+     {"id": "w3", "text": "चार्थमाप्नुयात्", "iast": "cārthamāpnuyāt"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "कामानवाप्नुयात्कामी", "iast": "kāmānavāpnuyātkāmī"},
+     {"id": "w5", "text": "प्रजार्थी", "iast": "prajārthī"},
+     {"id": "w6", "text": "प्राप्नुयात्प्रजाम्", "iast": "prāpnuyātprajām"}
+    ],
+    "end": "॥ १४१ ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {"members": ["w1"], "iast": "dharma-arthin", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "धर्मस्य अर्थी", "meaning": {"en": "one who seeks dharma", "hi": "धर्म चाहने वाला"}},
+   "c2": {"members": ["w2"], "iast": "artha-arthin", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "अर्थस्य अर्थी", "meaning": {"en": "one who seeks wealth", "hi": "धन चाहने वाला"}},
+   "c3": {"members": ["w5"], "iast": "prajā-arthin", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "प्रजायाः अर्थी", "meaning": {"en": "one who wants children", "hi": "संतान चाहने वाला"}}
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "धर्मार्थी",
+    "iast": "dharmārthī",
+    "morph": {"type": "subanta", "stem": {"sa": "धर्मार्थिन्", "iast": "dharmārthin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p2"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "प्राप्नुयात्",
+    "iast": "prāpnuyāt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "आप्", "iast": "āp", "gana": 5}, "prefixes": ["pra"], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "धर्मम्",
+    "iast": "dharmam",
+    "morph": {"type": "subanta", "stem": {"sa": "धर्म", "iast": "dharma"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p2"
+   },
+   {
+    "id": "p4",
+    "words": ["w2"],
+    "sa": "अर्थार्थी",
+    "iast": "arthārthī",
+    "morph": {"type": "subanta", "stem": {"sa": "अर्थार्थिन्", "iast": "arthārthin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p7"
+   },
+   {"id": "p5", "words": ["w3"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p6",
+    "words": ["w3"],
+    "sa": "अर्थम्",
+    "iast": "artham",
+    "morph": {"type": "subanta", "stem": {"sa": "अर्थ", "iast": "artha"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p7"
+   },
+   {
+    "id": "p7",
+    "words": ["w3"],
+    "sa": "आप्नुयात्",
+    "iast": "āpnuyāt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "आप्", "iast": "āp", "gana": 5}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p8",
+    "words": ["w4"],
+    "sa": "कामान्",
+    "iast": "kāmān",
+    "morph": {"type": "subanta", "stem": {"sa": "काम", "iast": "kāma"}, "gender": "masculine", "case": "accusative", "number": "plural"},
+    "role": "karma",
+    "head": "p9"
+   },
+   {
+    "id": "p9",
+    "words": ["w4"],
+    "sa": "अवाप्नुयात्",
+    "iast": "avāpnuyāt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "आप्", "iast": "āp", "gana": 5}, "prefixes": ["ava"], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p10",
+    "words": ["w4"],
+    "sa": "कामी",
+    "iast": "kāmī",
+    "morph": {"type": "subanta", "stem": {"sa": "कामिन्", "iast": "kāmin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p9"
+   },
+   {
+    "id": "p11",
+    "words": ["w5"],
+    "sa": "प्रजार्थी",
+    "iast": "prajārthī",
+    "morph": {"type": "subanta", "stem": {"sa": "प्रजार्थिन्", "iast": "prajārthin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p12"
+   },
+   {
+    "id": "p12",
+    "words": ["w6"],
+    "sa": "प्राप्नुयात्",
+    "iast": "prāpnuyāt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "आप्", "iast": "āp", "gana": 5}, "prefixes": ["pra"], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p13",
+    "words": ["w6"],
+    "sa": "प्रजाम्",
+    "iast": "prajām",
+    "morph": {"type": "subanta", "stem": {"sa": "प्रजा", "iast": "prajā"}, "gender": "feminine", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p12"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "धर्मार्थी", "iast": "dharmārthī"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "The final a of dharma and the a of arthī merge into a long ā: dharma + arthī → dharmārthī.", "hi": "धर्म का अन्तिम 'अ' और अर्थी का 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: धर्म + अर्थी → धर्मार्थी।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "धर्म",
+      "iast": "dharma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "धर्म", "iast": "dharma"},
+      "sense": {"dict": "mw", "headword": "dharma", "gloss": "virtue, morality, religion, religious merit, good works"},
+      "meaning": {"en": "dharma", "hi": "धर्म"}
+     },
+     {
+      "sa": "अर्थिन्",
+      "iast": "arthin",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अर्थिन्", "iast": "arthin"},
+      "sense": {"dict": "mw", "headword": "arthin", "gloss": "one who wants or desires anything"},
+      "meaning": {"en": "seeker", "hi": "चाहने वाला"}
+     }
+    ],
+    "meaning": {"en": "one who seeks dharma, the right way of living", "hi": "धर्म चाहने वाला"},
+    "aside": {
+     "en": "*Dharma* is right conduct, duty, the order that holds the world firm ([verse 9](#v9-a1)). Here it is the first thing a seeker may want.",
+     "hi": "*धर्म* यानी सही आचरण, कर्तव्य, वह नियम जो संसार को थामे रखता है ([श्लोक ९](#v9-a1))। यहाँ यह पहली चीज़ है जिसे कोई चाह सकता है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-dharma", "mw-arthin", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "प्राप्नुयात्", "iast": "prāpnuyāt"}, {"sa": "धर्मम्", "iast": "dharmam"}, {"sa": "अर्थार्थी", "iast": "arthārthī"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + dh → d + dh",
+      "explanation": {
+       "en": "The final t of prāpnuyāt becomes d before the dh of dharmam: prāpnuyāt + dharmam → prāpnuyād dharmam.",
+       "hi": "प्राप्नुयात् का अन्तिम 'त्' आगे के 'ध' (धर्मम्) के कारण 'द्' बन जाता है: प्राप्नुयात् + धर्मम् → प्राप्नुयाद्धर्मम्।"
+      }
+     },
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "The final a of artha and the a of arthī merge into a long ā: artha + arthī → arthārthī.", "hi": "अर्थ का अन्तिम 'अ' और अर्थी का 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: अर्थ + अर्थी → अर्थार्थी।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "प्राप्नुयात्",
+      "iast": "prāpnuyāt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "आप्", "iast": "āp", "gana": 5, "prefixes": ["pra"], "gloss": {"en": "to obtain, to gain", "hi": "पाना, प्राप्त करना"}},
+      "formation": "pra + √āp, vidhiliṅ (optative), 3rd person singular, parasmaipada",
+      "sense": {"dict": "mw", "headword": "prāp", "gloss": "to obtain, receive"},
+      "meaning": {"en": "would gain", "hi": "पाए"}
+     },
+     {
+      "sa": "धर्म",
+      "iast": "dharma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "धर्म", "iast": "dharma"},
+      "sense": {"dict": "mw", "headword": "dharma", "gloss": "virtue, morality, religion, religious merit, good works"},
+      "meaning": {"en": "dharma", "hi": "धर्म"}
+     },
+     {
+      "sa": "अर्थ",
+      "iast": "artha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अर्थ", "iast": "artha"},
+      "sense": {"dict": "mw", "headword": "artha", "gloss": "substance, wealth, property, opulence, money"},
+      "meaning": {"en": "wealth", "hi": "धन"}
+     },
+     {
+      "sa": "अर्थिन्",
+      "iast": "arthin",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अर्थिन्", "iast": "arthin"},
+      "sense": {"dict": "mw", "headword": "arthin", "gloss": "one who wants or desires anything"},
+      "meaning": {"en": "seeker", "hi": "चाहने वाला"}
+     }
+    ],
+    "meaning": {"en": "would gain dharma; (and) one who seeks wealth", "hi": "धर्म पाए; (और) धन चाहने वाला"},
+    "notes": {
+     "en": "One written word holding three: prāpnuyāt 'would gain' (finishing the first clause), dharmam 'dharma' (what is gained) and arthārthī 'one who seeks wealth' (who begins the second clause).",
+     "hi": "एक लिखे शब्द में तीन शब्द: प्राप्नुयात् 'पाए' (पहला वाक्य पूरा करता है), धर्मम् 'धर्म' (जो पाया जाता है) और अर्थार्थी 'धन चाहने वाला' (जिससे दूसरा वाक्य शुरू होता है)।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-prap", "mw-dharma", "mw-artharthin", "mw-arthin", "mbh-critical-edition-13-135", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "च", "iast": "ca"}, {"sa": "अर्थम्", "iast": "artham"}, {"sa": "आप्नुयात्", "iast": "āpnuyāt"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "The a of ca and the a of artham merge into a long ā: ca + artham → cārtham.", "hi": "च का 'अ' और अर्थम् का 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: च + अर्थम् → चार्थम्।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "च",
+      "iast": "ca",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "च", "iast": "ca"},
+      "sense": {"dict": "mw", "headword": "ca", "gloss": "and, both, also, moreover, as well as"},
+      "meaning": {"en": "and", "hi": "और"}
+     },
+     {
+      "sa": "अर्थ",
+      "iast": "artha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अर्थ", "iast": "artha"},
+      "sense": {"dict": "mw", "headword": "artha", "gloss": "substance, wealth, property, opulence, money"},
+      "meaning": {"en": "wealth", "hi": "धन"}
+     },
+     {
+      "sa": "आप्नुयात्",
+      "iast": "āpnuyāt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "आप्", "iast": "āp", "gana": 5, "gloss": {"en": "to obtain, to gain", "hi": "पाना"}},
+      "formation": "√āp, vidhiliṅ (optative), 3rd person singular, parasmaipada",
+      "sense": {"dict": "mw", "headword": "āp", "gloss": "to obtain, gain, take possession of"},
+      "meaning": {"en": "would gain", "hi": "पाए"}
+     }
+    ],
+    "meaning": {"en": "and would gain wealth", "hi": "और धन पाए"},
+    "aside": {
+     "en": "*Artha* is what one goes after: an aim, a thing, and so wealth and means ([verse 75](#v75-a2)). Here it stands for wealth.",
+     "hi": "*अर्थ* वह है जिसके पीछे मनुष्य जाता है: लक्ष्य, वस्तु, और इसलिए धन और साधन ([श्लोक ७५](#v75-a2))। यहाँ इसका अर्थ धन है।"
+    },
+    "notes": {
+     "en": "Three words: ca 'and' (joining the two clauses), artham 'wealth' and āpnuyāt 'would gain', the same verb as prāpnuyāt without its prefix.",
+     "hi": "तीन शब्द: च 'और' (दोनों वाक्यों को जोड़ता है), अर्थम् 'धन' और आप्नुयात् 'पाए', जो बिना उपसर्ग के वही क्रिया है जो प्राप्नुयात् में है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-ca", "mw-artha", "mw-aap", "mbh-critical-edition-13-135", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "कामान्", "iast": "kāmān"}, {"sa": "अवाप्नुयात्", "iast": "avāpnuyāt"}, {"sa": "कामी", "iast": "kāmī"}],
+    "components": [
+     {
+      "sa": "काम",
+      "iast": "kāma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "काम", "iast": "kāma"},
+      "sense": {"dict": "mw", "headword": "kāma", "gloss": "object of desire or of love or of pleasure"},
+      "meaning": {"en": "desires", "hi": "कामनाएँ"}
+     },
+     {
+      "sa": "अवाप्नुयात्",
+      "iast": "avāpnuyāt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "आप्", "iast": "āp", "gana": 5, "prefixes": ["ava"], "gloss": {"en": "to attain, to get", "hi": "पाना"}},
+      "formation": "ava + √āp, vidhiliṅ (optative), 3rd person singular, parasmaipada",
+      "sense": {"dict": "mw", "headword": "avāp", "gloss": "to reach, attain, obtain, gain, get"},
+      "meaning": {"en": "would gain", "hi": "पाए"}
+     },
+     {
+      "sa": "कामिन्",
+      "iast": "kāmin",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "कामिन्", "iast": "kāmin"},
+      "sense": {"dict": "mw", "headword": "kāmin", "gloss": "desirous, longing after"},
+      "meaning": {"en": "desirer", "hi": "कामना रखने वाला"}
+     }
+    ],
+    "meaning": {"en": "one who has desires would gain the things desired", "hi": "कामना रखने वाला मनचाही वस्तुएँ पाए"},
+    "aside": {
+     "en": "*Kāma* is both the wanting and the thing wanted ([verse 61](#v61-a2)). Here *kāmān* is many: the things one longs for.",
+     "hi": "*काम* चाह भी है और चाही गई वस्तु भी ([श्लोक ६१](#v61-a2))। यहाँ *कामान्* अनेक हैं: वे वस्तुएँ जिनकी चाह होती है।"
+    },
+    "notes": {
+     "en": "Three words: kāmān 'the things desired' (many of them), avāpnuyāt 'would gain', and kāmī 'one who desires', who gains them.",
+     "hi": "तीन शब्द: कामान् 'मनचाही वस्तुएँ' (अनेक), अवाप्नुयात् 'पाए', और कामी 'कामना रखने वाला', जो उन्हें पाता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "one who seeks pleasures would enjoy pleasures", "hi": "भोग चाहने वाला भोग पाए"},
+      "note": "gita-press-vishnu-sahasranama-hindi renders kāmān as भोग and swami-krishnananda as 'all pleasures'; sastry-1927 explains desires as objects the senses long for, set going by the mind."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-kama", "mw-avap", "mw-kamin", "mbh-critical-edition-13-135", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w5": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "प्रजार्थी", "iast": "prajārthī"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "ā + a → ā",
+      "explanation": {
+       "en": "The final ā of prajā and the a of arthī merge into one long ā: prajā + arthī → prajārthī.",
+       "hi": "प्रजा का अन्तिम 'आ' और अर्थी का 'अ' मिलकर एक दीर्घ 'आ' बन जाते हैं: प्रजा + अर्थी → प्रजार्थी।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "प्रजा",
+      "iast": "prajā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "प्रजा", "iast": "prajā"},
+      "sense": {"dict": "mw", "headword": "prajā", "gloss": "offspring, children, family, race, posterity, descendants"},
+      "meaning": {"en": "children", "hi": "संतान"}
+     },
+     {
+      "sa": "अर्थिन्",
+      "iast": "arthin",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अर्थिन्", "iast": "arthin"},
+      "sense": {"dict": "mw", "headword": "arthin", "gloss": "one who wants or desires anything"},
+      "meaning": {"en": "seeker", "hi": "चाहने वाला"}
+     }
+    ],
+    "meaning": {"en": "one who wants children", "hi": "संतान चाहने वाला"},
+    "confidence": "medium",
+    "sources": ["mw-praja", "mw-arthin", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "प्राप्नुयात्", "iast": "prāpnuyāt"}, {"sa": "प्रजाम्", "iast": "prajām"}],
+    "components": [
+     {
+      "sa": "प्राप्नुयात्",
+      "iast": "prāpnuyāt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "आप्", "iast": "āp", "gana": 5, "prefixes": ["pra"], "gloss": {"en": "to obtain, to gain", "hi": "पाना, प्राप्त करना"}},
+      "formation": "pra + √āp, vidhiliṅ (optative), 3rd person singular, parasmaipada",
+      "sense": {"dict": "mw", "headword": "prāp", "gloss": "to obtain, receive"},
+      "meaning": {"en": "would gain", "hi": "पाए"}
+     },
+     {
+      "sa": "प्रजा",
+      "iast": "prajā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "प्रजा", "iast": "prajā"},
+      "sense": {"dict": "mw", "headword": "prajā", "gloss": "offspring, children, family, race, posterity, descendants"},
+      "meaning": {"en": "children", "hi": "संतान"}
+     }
+    ],
+    "meaning": {"en": "would gain children", "hi": "संतान पाए"},
+    "notes": {
+     "en": "Two words: prāpnuyāt 'would gain' and prajām 'children, offspring', what is gained. Some witnesses read cāpnuyāt here, and one has prajāḥ for prajām (see the note on this line).",
+     "hi": "दो शब्द: प्राप्नुयात् 'पाए' और प्रजाम् 'संतान', जो पाई जाती है। कुछ पाठों में यहाँ चाप्नुयात् है, और एक में प्रजाम् के स्थान पर प्रजाः (इस पंक्ति की टिप्पणी देखें)।"
+    },
+    "confidence": "high",
+    "sources": ["mw-prap", "mw-praja", "mbh-kumbhakonam-13-254", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

@@ -1,0 +1,437 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v126",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "अरौद्रः", "iast": "araudraḥ"},
+     {"id": "w2", "text": "कुण्डली", "iast": "kuṇḍalī"},
+     {"id": "w3", "text": "चक्री", "iast": "cakrī"},
+     {"id": "w4", "text": "विक्रम्यूर्जितशासनः", "iast": "vikramyūrjitaśāsanaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "शब्दातिगः", "iast": "śabdātigaḥ"},
+     {"id": "w6", "text": "शब्दसहः", "iast": "śabdasahaḥ"},
+     {"id": "w7", "text": "शिशिरः", "iast": "śiśiraḥ"},
+     {"id": "w8", "text": "शर्वरीकरः", "iast": "śarvarīkaraḥ"}
+    ],
+    "end": "॥ १२६ ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {"members": ["w1"], "iast": "a-raudra", "type": "nañ-tatpuruṣa", "vigraha": "न रौद्रः", "meaning": {"en": "not fierce", "hi": "जो उग्र नहीं"}},
+   "c2": {
+    "members": ["w4"],
+    "iast": "ūrjita-śāsana",
+    "type": "bahuvrīhi",
+    "vigraha": "ऊर्जितं शासनं यस्य सः",
+    "meaning": {"en": "He whose command is mighty", "hi": "जिनका शासन प्रबल है"},
+    "note": {
+     "en": "Only the second name in this written word is a compound; vikramī, the name before it, stands on its own.",
+     "hi": "इस लिखे शब्द में केवल दूसरा नाम समास है; उससे पहले का नाम विक्रमी अलग खड़ा है।"
+    }
+   },
+   "c3": {"members": ["w5"], "iast": "śabda-atiga", "type": "upapada", "vigraha": "शब्दम् अतिगच्छति इति", "meaning": {"en": "one who goes beyond words", "hi": "जो शब्दों से परे जाता है"}},
+   "c4": {"members": ["w6"], "iast": "śabda-saha", "type": "upapada", "vigraha": "शब्दं सहते इति", "meaning": {"en": "one who bears words", "hi": "जो शब्दों को धारण करता है"}},
+   "c5": {"members": ["w8"], "iast": "śarvarī-kara", "type": "upapada", "vigraha": "शर्वरीं करोति इति", "meaning": {"en": "one who makes the night", "hi": "जो रात्रि को रचता है"}}
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "अरौद्रः",
+    "iast": "araudraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अरौद्र", "iast": "araudra"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "कुण्डली",
+    "iast": "kuṇḍalī",
+    "morph": {"type": "subanta", "stem": {"sa": "कुण्डलिन्", "iast": "kuṇḍalin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "चक्री",
+    "iast": "cakrī",
+    "morph": {"type": "subanta", "stem": {"sa": "चक्रिन्", "iast": "cakrin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "विक्रमी",
+    "iast": "vikramī",
+    "morph": {"type": "subanta", "stem": {"sa": "विक्रमिन्", "iast": "vikramin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "ऊर्जितशासनः",
+    "iast": "ūrjitaśāsanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "ऊर्जितशासन", "iast": "ūrjitaśāsana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "शब्दातिगः",
+    "iast": "śabdātigaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "शब्दातिग", "iast": "śabdātiga"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "शब्दसहः",
+    "iast": "śabdasahaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "शब्दसह", "iast": "śabdasaha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "शिशिरः",
+    "iast": "śiśiraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "शिशिर", "iast": "śiśira"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w8"],
+    "sa": "शर्वरीकरः",
+    "iast": "śarvarīkaraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "शर्वरीकर", "iast": "śarvarīkara"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "अ", "iast": "a"}, {"sa": "रौद्र", "iast": "raudra"}],
+    "components": [
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "रौद्र",
+      "iast": "raudra",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "रुद्र", "iast": "rudra"},
+      "formation": "rudra + aṇ (belonging to, like)",
+      "sense": {"dict": "mw", "headword": "raudra", "gloss": "Rudra-like, violent, impetuous, fierce, wild"},
+      "meaning": {"en": "fierce", "hi": "उग्र"}
+     }
+    ],
+    "meaning": {"en": "the Gentle One, in whom there is nothing fierce", "hi": "सौम्य, जिनमें कोई उग्रता नहीं (भगवान्)"},
+    "literal": {"en": "not fierce", "hi": "जो उग्र नहीं"},
+    "epithet": true,
+    "aside": {
+     "en": "*Raudra* is 'like Rudra': fierce and wild ([verse 42](#v42-a1)). With *a-* in front it is undone: in Him there is no fierceness at all.",
+     "hi": "*रौद्र* यानी 'रुद्र जैसा': उग्र, प्रचण्ड ([श्लोक ४२](#v42-a1))। आगे *अ-* लगते ही यह उलट जाता है: उनमें कोई उग्रता है ही नहीं।"
+    },
+    "notes": {"en": "Name 906 in the traditional count.", "hi": "पारम्परिक गणना में नाम ९०६।"},
+    "alternatives": [
+     {
+      "reading": {"en": "free from violent deeds, desire and anger, since all His wishes are fulfilled", "hi": "पूर्णकाम होने से हिंसक कर्म, राग और क्रोध से रहित"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 906; swami-krishnananda-vishnu-sahasranama name 906; gita-press-vishnu-sahasranama-hindi name ९०६ ('रुद्र ( क्रूर ) भावोंसे रहित शान्तमूर्ति'). The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-araudra", "mw-raudra", "mw-rudra", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "कुण्डली", "iast": "kuṇḍalī"}],
+    "components": [
+     {
+      "sa": "कुण्डलिन्",
+      "iast": "kuṇḍalin",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "कुण्डल", "iast": "kuṇḍala"},
+      "formation": "kuṇḍala + ini (one who has)",
+      "sense": {"dict": "mw", "headword": "kuṇḍalin", "gloss": "decorated with earrings"},
+      "meaning": {"en": "earringed", "hi": "कुण्डलधारी"}
+     }
+    ],
+    "meaning": {"en": "the Wearer of earrings, i.e. Viṣṇu", "hi": "कुण्डल धारण करने वाले, अर्थात् विष्णु"},
+    "literal": {"en": "one who has rings", "hi": "छल्लों वाले"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 907 in the traditional count. kuṇḍala is a ring or earring and also a coil; kuṇḍalin as a noun is also a snake.",
+     "hi": "पारम्परिक गणना में नाम ९०७। कुण्डल यानी छल्ला या कान का गहना, और गोल लपेट भी; कुण्डलिन् संज्ञा के रूप में साँप भी है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who has taken the form of the coiled serpent Śeṣa", "hi": "कुण्डली मारे शेषनाग के रूप वाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 907 (first gloss); swami-krishnananda-vishnu-sahasranama name 907. The traditional explanation."
+     },
+     {
+      "reading": {"en": "wearing makara-shaped earrings bright as the sun", "hi": "सूर्य के समान चमकते मकराकृति कुण्डल पहनने वाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 907 (other glosses, the earrings standing for Sāṅkhya and Yoga); gita-press-vishnu-sahasranama-hindi name ९०७."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-kundalin", "mw-kundala", "mw-kundali", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "चक्री", "iast": "cakrī"}],
+    "components": [
+     {
+      "sa": "चक्रिन्",
+      "iast": "cakrin",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "चक्र", "iast": "cakra"},
+      "formation": "cakra + ini (one who has)",
+      "sense": {"dict": "mw", "headword": "cakrin", "gloss": "bearing a discus, or (m.) 'discus-bearer', Kṛṣṇa"},
+      "meaning": {"en": "discus-bearing", "hi": "चक्रधारी"}
+     }
+    ],
+    "meaning": {"en": "the Discus-bearer, i.e. Viṣṇu", "hi": "चक्र धारण करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "The discus is Sudarśana ([verse 102](#v102-a2)). Tradition reads it as the mind, restless and swifter than the wind, held in His hand to guard all the worlds.",
+     "hi": "यह चक्र सुदर्शन है ([श्लोक १०२](#v102-a2))। परम्परा इसे मन मानती है, चंचल और वायु से भी तेज़, जिसे वे सब लोकों की रक्षा के लिए हाथ में रखते हैं।"
+    },
+    "notes": {"en": "Name 908 in the traditional count.", "hi": "पारम्परिक गणना में नाम ९०८।"},
+    "alternatives": [
+     {
+      "reading": {"en": "bearer of Sudarśana, the discus that stands for the mind, held to protect the worlds", "hi": "सब लोकों की रक्षा के लिए मन-रूपी सुदर्शन चक्र धारण करने वाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 908 (citing Viṣṇu Purāṇa 1.22.71); swami-krishnananda-vishnu-sahasranama name 908; gita-press-vishnu-sahasranama-hindi name ९०८ (सुदर्शनचक्र). The traditional explanation."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-cakrin", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "विक्रमी", "iast": "vikramī"}, {"sa": "ऊर्जितशासनः", "iast": "ūrjitaśāsanaḥ"}],
+    "sandhi": [
+     {
+      "name": "yaṇ",
+      "rule": "ī + ū → y + ū",
+      "explanation": {
+       "en": "The final ī of vikramī becomes y before the ū of ūrjitaśāsanaḥ, and the two names are written as one: vikramī + ūrjitaśāsanaḥ → vikramyūrjitaśāsanaḥ.",
+       "hi": "विक्रमी का अन्तिम 'ई' आगे के 'ऊ' (ऊर्जितशासनः) से पहले 'य्' बन जाता है, और दोनों नाम एक साथ लिखे जाते हैं: विक्रमी + ऊर्जितशासनः → विक्रम्यूर्जितशासनः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विक्रमिन्",
+      "iast": "vikramin",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "क्रम्", "iast": "kram", "gana": 1, "prefixes": ["vi"], "gloss": {"en": "to step, to stride", "hi": "कदम रखना, डग भरना"}},
+      "formation": "vi + √kram + ghañ → vikrama, + ini (one who has)",
+      "sense": {"dict": "mw", "headword": "vikramin", "gloss": "striding (said of Viṣṇu); displaying valour, courageous"},
+      "meaning": {"en": "valiant", "hi": "पराक्रमी"}
+     },
+     {
+      "sa": "ऊर्जित",
+      "iast": "ūrjita",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "ऊर्जित", "iast": "ūrjita"},
+      "sense": {"dict": "mw", "headword": "ūrjita", "gloss": "endowed with strength or power, strong, mighty, powerful"},
+      "meaning": {"en": "mighty", "hi": "प्रबल"}
+     },
+     {
+      "sa": "शासन",
+      "iast": "śāsana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "शास्", "iast": "śās", "gana": 2, "gloss": {"en": "to order, to rule", "hi": "आज्ञा देना, शासन करना"}},
+      "formation": "√śās + lyuṭ (action noun)",
+      "sense": {"dict": "mw", "headword": "śāsana", "gloss": "an order, command, edict"},
+      "meaning": {"en": "command", "hi": "शासन"}
+     }
+    ],
+    "meaning": {"en": "the Valiant One, and He whose command is mighty, i.e. Viṣṇu", "hi": "पराक्रमी, और जिनका शासन प्रबल है, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Vikramī*, the one who strides, came in [verse 38](#v38-a2). *Śāsana* is a command, a rule; tradition takes His mighty command to be the Veda and the law books, Śruti and Smṛti.",
+     "hi": "*विक्रमी*, डग भरने वाले, [श्लोक ३८](#v38-a2) में आ चुके हैं। *शासन* यानी आज्ञा, नियम; परम्परा उनके प्रबल शासन को वेद और धर्मशास्त्र, श्रुति और स्मृति, मानती है।"
+    },
+    "notes": {"en": "Two names in one written word: vikramī (909) and ūrjitaśāsanaḥ (910).", "hi": "एक लिखे शब्द में दो नाम: विक्रमी (९०९) और ऊर्जितशासनः (९१०)।"},
+    "alternatives": [
+     {
+      "reading": {"en": "Vikramī: whose valour and whose stride both set Him apart from all others", "hi": "विक्रमी: सबसे विलक्षण पराक्रम और डग वाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 909; swami-krishnananda-vishnu-sahasranama name 909; gita-press-vishnu-sahasranama-hindi name ९०९. The traditional explanation."
+     },
+     {
+      "reading": {"en": "Ūrjitaśāsana: whose commands, in the form of Śruti and Smṛti, are supreme", "hi": "ऊर्जितशासन: जिनका श्रुति-स्मृति-रूप शासन अत्यन्त श्रेष्ठ है"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 910; swami-krishnananda-vishnu-sahasranama name 910; gita-press-vishnu-sahasranama-hindi name ९१०. The traditional explanation."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-vikramin", "mw-urjita", "mw-shasana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "शब्द", "iast": "śabda"}, {"sa": "अतिग", "iast": "atiga"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the word, the final a of śabda and the first a of atiga merge into one long ā: śabda + atiga → śabdātiga.",
+       "hi": "शब्द के भीतर, 'शब्द' का अन्तिम 'अ' और 'अतिग' का पहला 'अ' मिलकर एक दीर्घ 'आ' बन जाते हैं: शब्द + अतिग → शब्दातिग।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "शब्द",
+      "iast": "śabda",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "शब्द", "iast": "śabda"},
+      "sense": {"dict": "mw", "headword": "śabda", "gloss": "sound, noise, voice; a word"},
+      "meaning": {"en": "word", "hi": "शब्द"}
+     },
+     {
+      "sa": "अतिग",
+      "iast": "atiga",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "गम्", "iast": "gam", "gana": 1, "prefixes": ["ati"], "gloss": {"en": "to go beyond", "hi": "पार जाना"}},
+      "formation": "ati + √gam + ḍa (one who goes)",
+      "sense": {"dict": "mw", "headword": "atiga", "gloss": "exceeding, overcoming, surpassing"},
+      "meaning": {"en": "beyond", "hi": "परे"}
+     }
+    ],
+    "meaning": {"en": "the One beyond words, i.e. Viṣṇu", "hi": "शब्दों से परे, अर्थात् विष्णु"},
+    "literal": {"en": "one who goes beyond words", "hi": "शब्दों के पार जाने वाले"},
+    "epithet": true,
+    "notes": {"en": "Name 911 in the traditional count.", "hi": "पारम्परिक गणना में नाम ९११।"},
+    "alternatives": [
+     {
+      "reading": {"en": "He who cannot be named by any word, having no kind or quality a word could grasp", "hi": "जिन्हें कोई शब्द नहीं कह सकता, क्योंकि उनमें शब्द से पकड़ी जाने वाली कोई जाति या गुण नहीं"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 911 (citing Taittirīya Upaniṣad 2.4 and Viṣṇu Purāṇa 1.17.22); swami-krishnananda-vishnu-sahasranama name 911; gita-press-vishnu-sahasranama-hindi name ९११. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shabda", "mw-atiga", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "शब्द", "iast": "śabda"}, {"sa": "सह", "iast": "saha"}],
+    "components": [
+     {
+      "sa": "शब्द",
+      "iast": "śabda",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "शब्द", "iast": "śabda"},
+      "sense": {"dict": "mw", "headword": "śabda", "gloss": "a word; verbal testimony, verbal authority"},
+      "meaning": {"en": "word", "hi": "शब्द"}
+     },
+     {
+      "sa": "सह",
+      "iast": "saha",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "सह्", "iast": "sah", "gana": 1, "gloss": {"en": "to bear, to endure", "hi": "सहना, धारण करना"}},
+      "formation": "√sah + ac (one who does)",
+      "sense": {"dict": "mw", "headword": "saha", "gloss": "bearing, enduring, withstanding, equal to"},
+      "meaning": {"en": "bearing", "hi": "धारण करने वाला"}
+     }
+    ],
+    "meaning": {"en": "the One all the Vedas proclaim, i.e. Viṣṇu", "hi": "जिनकी महिमा समस्त वेद गाते हैं, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 912 in the traditional count. saha at the end of a word means bearing, withstanding, or equal to. The traditional explanation takes śabda here as the Vedas and the name as the One they all bear witness to.",
+     "hi": "पारम्परिक गणना में नाम ९१२। शब्द के अन्त में 'सह' का अर्थ है धारण करने वाला, सहने वाला, या बराबरी का। परम्परा यहाँ 'शब्द' को वेद मानती है, और नाम को उस एक का, जिसकी गवाही सब वेद देते हैं।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-shabda", "mw-saha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "literal": {"en": "bearer of words", "hi": "शब्दों को धारण करने वाले"},
+    "alternatives": [
+     {
+      "reading": {"en": "He whom all the Vedas proclaim, the final meaning of every sacred word", "hi": "जिनकी महिमा समस्त वेद-शास्त्र गाते हैं"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 912; swami-krishnananda-vishnu-sahasranama name 912 ('the ultimate purport of all the Vedas'); gita-press-vishnu-sahasranama-hindi name ९१२. The traditional explanation."
+     }
+    ]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "शिशिरः", "iast": "śiśiraḥ"}],
+    "components": [
+     {
+      "sa": "शिशिर",
+      "iast": "śiśira",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "शिशिर", "iast": "śiśira"},
+      "sense": {"dict": "mw", "headword": "śiśira", "gloss": "cool, chilly, cold; the cool or dewy season"},
+      "meaning": {"en": "cool", "hi": "शीतल"}
+     }
+    ],
+    "meaning": {"en": "the Cool One, i.e. Viṣṇu", "hi": "शीतल, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Name 913 in the traditional count. śiśira is also the name of the cool, dewy season of the year.", "hi": "पारम्परिक गणना में नाम ९१३। शिशिर साल की ठंडी, ओस भरी ऋतु का नाम भी है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the cooling dew for those who burn in the three kinds of pain", "hi": "तीनों तापों से पीड़ितों को शान्ति देने वाले शीतलमूर्ति"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 913; swami-krishnananda-vishnu-sahasranama name 913; gita-press-vishnu-sahasranama-hindi name ९१३. The traditional explanation."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-shishira", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "शर्वरी", "iast": "śarvarī"}, {"sa": "कर", "iast": "kara"}],
+    "components": [
+     {
+      "sa": "शर्वरी",
+      "iast": "śarvarī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "शर्वरी", "iast": "śarvarī"},
+      "sense": {"dict": "mw", "headword": "śarvarī", "gloss": "the (star-spangled) night"},
+      "meaning": {"en": "night", "hi": "रात्रि"}
+     },
+     {
+      "sa": "कर",
+      "iast": "kara",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make, to do", "hi": "करना, बनाना"}},
+      "formation": "√kṛ + ṭa (one who makes)",
+      "sense": {"dict": "mw", "headword": "kara", "gloss": "a doer, maker, causer"},
+      "meaning": {"en": "maker", "hi": "रचने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Maker of night, i.e. Viṣṇu", "hi": "रात्रि को रचने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Name 914 in the traditional count.", "hi": "पारम्परिक गणना में नाम ९१४।"},
+    "alternatives": [
+     {
+      "reading": {"en": "maker of two nights: the Self is night to the bound, the round of births is night to the wise", "hi": "दो रातों के रचयिता: अज्ञानी के लिए आत्मा रात है, ज्ञानी के लिए संसार"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 914 (citing Gītā 2.69); swami-krishnananda-vishnu-sahasranama name 914; gita-press-vishnu-sahasranama-hindi name ९१४. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sharvari", "mw-kara-maker", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

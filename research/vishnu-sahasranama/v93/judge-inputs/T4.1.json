@@ -1,0 +1,591 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-atman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātman' (SLP1 key: Atman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atman"
+   },
+   {
+    "id": "mw-shrivatsa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrīvatsa' (SLP1 key: SrIvatsa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrIvatsa"
+   },
+   {
+    "id": "mw-shrii",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrī' (SLP1 key: SrI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrI"
+   },
+   {
+    "id": "mw-vakshas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vakṣas' (SLP1 key: vakzas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vakzas"
+   },
+   {
+    "id": "mw-krt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛt' (SLP1 key: kft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kft"
+   },
+   {
+    "id": "mw-shrimat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrīmat' (SLP1 key: SrImat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrImat"
+   },
+   {
+    "id": "mw-shiva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śiva' (SLP1 key: Siva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Siva"
+   },
+   {
+    "id": "mw-vara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vara' (SLP1 key: vara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vara"
+   },
+   {
+    "id": "mw-nivrtta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nivṛtta' (SLP1 key: nivftta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nivftta"
+   },
+   {
+    "id": "mw-vrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vṛt' (SLP1 key: vft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vft"
+   },
+   {
+    "id": "mw-kshema",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṣema' (SLP1 key: kzema)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kzema"
+   },
+   {
+    "id": "mw-nivrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nivṛt' (SLP1 key: nivft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nivft"
+   },
+   {
+    "id": "mw-shripati",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrīpati' (SLP1 key: SrIpati)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrIpati"
+   },
+   {
+    "id": "mw-anivartin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anivartin' (SLP1 key: anivartin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anivartin"
+   },
+   {
+    "id": "mw-kshemakrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṣemakṛt' (SLP1 key: kzemakft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kzemakft"
+   },
+   {
+    "id": "mw-samkship",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'saṃkṣip' (SLP1 key: saMkzip)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=saMkzip"
+   },
+   {
+    "id": "mw-shrivasa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrīvāsa' (SLP1 key: SrIvAsa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrIvAsa"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v93",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "अनिवर्ती", "iast": "anivartī"},
+     {"id": "w2", "text": "निवृत्तात्मा", "iast": "nivṛttātmā"},
+     {"id": "w3", "text": "सङ्क्षेप्ता", "iast": "saṅkṣeptā"},
+     {"id": "w4", "text": "क्षेमकृच्छिवः", "iast": "kṣemakṛcchivaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "श्रीवत्सवक्षाः", "iast": "śrīvatsavakṣāḥ"},
+     {"id": "w6", "text": "श्रीवासः", "iast": "śrīvāsaḥ"},
+     {"id": "w7", "text": "श्रीपतिः", "iast": "śrīpatiḥ"},
+     {"id": "w8", "text": "श्रीमतांवरः", "iast": "śrīmatāṃvaraḥ"}
+    ],
+    "end": "॥ ९३ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "अ", "iast": "a"}, {"sa": "निवर्ती", "iast": "nivartī"}],
+    "components": [
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "निवर्तिन्",
+      "iast": "nivartin",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "वृत्", "iast": "vṛt", "gana": 1, "prefixes": ["ni"], "gloss": {"en": "to turn back", "hi": "पीछे मुड़ना"}},
+      "formation": "ni + √vṛt + ṇini (one who does so)",
+      "meaning": {"en": "turning back", "hi": "लौटनेवाला"}
+     }
+    ],
+    "meaning": {"en": "Anivartī, He who never turns back, i.e. Viṣṇu", "hi": "अनिवर्ती, जो कभी पीछे नहीं मुड़ते, अर्थात् विष्णु"},
+    "literal": {"en": "not turning back", "hi": "पीछे न मुड़नेवाले"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who never retreats in the battle with the demons", "hi": "जो असुरों से युद्ध में पीछे नहीं हटते"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 596; swami-krishnananda-vishnu-sahasranama name 596; gita-press-vishnu-sahasranama-hindi name 596 (रणभूमिमें). The traditional explanation."
+     },
+     {
+      "reading": {"en": "He who never turns away from dharma", "hi": "जो धर्म से कभी मुँह नहीं मोड़ते"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 596 ('never turns back from Dharma, being its friend'); swami-krishnananda-vishnu-sahasranama name 596; gita-press name 596 (धर्मपालनमें)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-anivartin", "mw-vrt", "mw-nivrt", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "निवृत्त", "iast": "nivṛtta"}, {"sa": "आत्मा", "iast": "ātmā"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside the name, the final a of nivṛtta and the ā of ātmā merge into one long ā: nivṛtta + ātmā → nivṛttātmā.",
+       "hi": "नाम के भीतर निवृत्त का अन्तिम 'अ' और आत्मा का 'आ' मिलकर एक दीर्घ 'आ' बन जाते हैं: निवृत्त + आत्मा → निवृत्तात्मा।"
+      }
+     }
+    ],
+    "meaning": {"en": "Nivṛttātmā, He whose self has turned away from the world, i.e. Viṣṇu", "hi": "निवृत्तात्मा, जिनकी आत्मा संसार से विरत है, अर्थात् विष्णु"},
+    "literal": {"en": "He whose self is turned back", "hi": "जिनकी आत्मा लौटी हुई है"},
+    "epithet": true,
+    "aside": {
+     "en": "This name stood once before, in [verse 54](#v54-a1). Here it answers *anivartī* just before it (see the story).",
+     "hi": "यह नाम पहले भी आया था, [श्लोक ५४](#v54-a1) में। यहाँ यह ठीक पहले आए *अनिवर्ती* का उत्तर है (कथा देखें)।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He whose mind by its own nature is withdrawn from the objects of the senses", "hi": "जिनका मन स्वभाव से ही विषय-वासना से रहित है"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 597 ('From material pleasures naturally'); swami-krishnananda-vishnu-sahasranama name 597; gita-press-vishnu-sahasranama-hindi name 597. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-nivrtta", "mw-atman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v54/w2"
+   },
+   "w3": {
+    "padaccheda": [{"sa": "सङ्क्षेप्ता", "iast": "saṅkṣeptā"}],
+    "sandhi": [
+     {
+      "name": "parasavarṇa",
+      "rule": "m + k → ṅ + k",
+      "explanation": {
+       "en": "Inside the word, the m of the prefix sam takes the nasal of the k that follows: sam + kṣeptā → saṅkṣeptā.",
+       "hi": "शब्द के भीतर उपसर्ग 'सम्' का 'म्' आगे के 'क' के वर्ग का अनुनासिक 'ङ्' बन जाता है: सम् + क्षेप्ता → सङ्क्षेप्ता।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सङ्क्षेप्तृ",
+      "iast": "saṅkṣeptṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "क्षिप्", "iast": "kṣip", "gana": 6, "prefixes": ["sam"], "gloss": {"en": "to draw together, to contract", "hi": "समेटना, सिकोड़ना"}},
+      "formation": "sam + √kṣip + tṛc (the one who does it)",
+      "sense": {"dict": "mw", "headword": "saṃ-kṣip", "gloss": "to condense, compress, contract, abridge, shorten"},
+      "meaning": {"en": "contractor", "hi": "समेटनेवाला"}
+     }
+    ],
+    "meaning": {"en": "Saṅkṣeptā, He who draws all things together, i.e. Viṣṇu", "hi": "सङ्क्षेप्ता, सबको समेटनेवाले, अर्थात् विष्णु"},
+    "literal": {"en": "the one who throws together, who contracts", "hi": "समेटनेवाले, सिकोड़नेवाले"},
+    "epithet": true,
+    "aside": {
+     "en": "*Saṃ-kṣip* is to throw together, to fold something up small. Tradition reads the name as the One who, when the world ends, draws the wide universe back into a subtle state.",
+     "hi": "*सं-क्षिप्* है एक साथ समेटना, किसी चीज़ को छोटा करके मोड़ लेना। परम्परा इस नाम को यों पढ़ती है: प्रलय के समय वे फैले हुए जगत को समेटकर सूक्ष्म रूप में ले आते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who at the dissolution contracts the spread-out universe into a subtle state", "hi": "प्रलय में विस्तृत जगत को सूक्ष्म रूप में समेटनेवाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 598; swami-krishnananda-vishnu-sahasranama name 598; gita-press-vishnu-sahasranama-hindi name 598. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-samkship", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "क्षेमकृत्", "iast": "kṣemakṛt"}, {"sa": "शिवः", "iast": "śivaḥ"}],
+    "sandhi": [
+     {
+      "name": "ścutva + chatva",
+      "rule": "t + ś → c + ch",
+      "explanation": {
+       "en": "The final t of kṣemakṛt becomes c before the ś of śivaḥ, and that ś then turns into ch: kṣemakṛt + śivaḥ → kṣemakṛcchivaḥ.",
+       "hi": "क्षेमकृत् का अन्तिम 'त्' आगे के 'श' (शिवः) के कारण 'च्' बन जाता है, और वह 'श' फिर 'छ' हो जाता है: क्षेमकृत् + शिवः → क्षेमकृच्छिवः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "क्षेम",
+      "iast": "kṣema",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "क्षेम", "iast": "kṣema"},
+      "sense": {"dict": "mw", "headword": "kṣema", "gloss": "safety, tranquillity, peace, rest, security"},
+      "meaning": {"en": "safety", "hi": "कुशल"}
+     },
+     {
+      "sa": "कृत्",
+      "iast": "kṛt",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make, to do", "hi": "करना"}},
+      "formation": "√kṛ + kvip (one who does it, at the end of a word)",
+      "sense": {"dict": "mw", "headword": "kṛt", "gloss": "making, doing, performing, accomplishing"},
+      "meaning": {"en": "maker", "hi": "करनेवाला"}
+     },
+     {
+      "sa": "शिव",
+      "iast": "śiva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "शिव", "iast": "śiva"},
+      "sense": {"dict": "mw", "headword": "śiva", "gloss": "auspicious, propitious, gracious, favourable, benign, kind"},
+      "meaning": {"en": "auspicious", "hi": "मंगलमय"}
+     }
+    ],
+    "meaning": {"en": "Kṣemakṛt, He who brings safety, and Śiva, the Auspicious One, i.e. Viṣṇu", "hi": "क्षेमकृत्, कुशल-मंगल करनेवाले, और शिव, मंगलमय, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Two names in one written word: kṣemakṛt (599) and śivaḥ (600).", "hi": "एक लिखे शब्द में दो नाम: क्षेमकृत् (५९९) और शिवः (६००)।"},
+    "aside": {
+     "en": "Two names. *Śiva* here is the plain word 'auspicious, kind', not the god Śiva (as in [verse 33](#v33-a1)); tradition says He makes pure all who even say His name.",
+     "hi": "दो नाम। यहाँ *शिव* सीधा शब्द है, 'मंगलमय, कृपालु', देवता शिव नहीं ([श्लोक ३३](#v33-a1) की तरह); परम्परा कहती है कि वे नाम लेनेवाले मात्र को पवित्र कर देते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Kṣemakṛt, who protects what His devotees have gained", "hi": "शरणागतों की रक्षा करनेवाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 599 ('As He protects what has been acquired'); swami-krishnananda-vishnu-sahasranama name 599; gita-press-vishnu-sahasranama-hindi name 599. The traditional explanation."
+     },
+     {
+      "reading": {"en": "Śiva, who purifies those who merely say His name", "hi": "स्मरणमात्र से पवित्र करनेवाले कल्याणस्वरूप"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 600 ('The purifier … Of those that even call upon him by name'); swami-krishnananda-vishnu-sahasranama name 600; gita-press-vishnu-sahasranama-hindi name 600. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-kshemakrt", "mw-kshema", "mw-krt", "mw-shiva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "श्रीवत्स", "iast": "śrīvatsa"}, {"sa": "वक्षाः", "iast": "vakṣāḥ"}],
+    "components": [
+     {
+      "sa": "श्रीवत्स",
+      "iast": "śrīvatsa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "श्रीवत्स", "iast": "śrīvatsa"},
+      "sense": {"dict": "mw", "headword": "śrīvatsa", "gloss": "a partic. mark or curl of hair on the breast of Viṣṇu or Kṛṣṇa"},
+      "meaning": {"en": "Śrīvatsa", "hi": "श्रीवत्स"}
+     },
+     {
+      "sa": "वक्षस्",
+      "iast": "vakṣas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "वक्षस्", "iast": "vakṣas"},
+      "sense": {"dict": "mw", "headword": "vakṣas", "gloss": "the breast, bosom, chest"},
+      "meaning": {"en": "chest", "hi": "छाती"}
+     }
+    ],
+    "meaning": {"en": "Śrīvatsavakṣāḥ, He who bears the Śrīvatsa mark on His chest, i.e. Viṣṇu", "hi": "श्रीवत्सवक्षाः, जिनकी छाती पर श्रीवत्स का चिह्न है, अर्थात् विष्णु"},
+    "literal": {"en": "He whose chest has the Śrīvatsa", "hi": "जिनके वक्ष पर श्रीवत्स है"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-shrivatsa", "mw-vakshas", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "श्री", "iast": "śrī"}, {"sa": "वासः", "iast": "vāsaḥ"}],
+    "components": [
+     {
+      "sa": "श्री",
+      "iast": "śrī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "sense": {"dict": "mw", "headword": "śrī", "gloss": "N. of Lakṣmī (as goddess of prosperity or beauty and wife of Viṣṇu)"},
+      "meaning": {"en": "Śrī", "hi": "श्री"}
+     },
+     {
+      "sa": "वास",
+      "iast": "vāsa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "वस्", "iast": "vas", "gana": 1, "gloss": {"en": "to dwell", "hi": "रहना"}},
+      "formation": "√vas + ghañ (the place of it)",
+      "meaning": {"en": "home", "hi": "निवास"}
+     }
+    ],
+    "meaning": {"en": "Śrīvāsa, the home of Śrī, i.e. Viṣṇu, on whose chest Lakṣmī dwells", "hi": "श्रीवास, श्री के निवास, अर्थात् जिनमें लक्ष्मी रहती हैं"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He on whose chest Lakṣmī always dwells", "hi": "जिनके वक्षःस्थल पर लक्ष्मी सदा रहती हैं"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 602; swami-krishnananda-vishnu-sahasranama name 602; gita-press-vishnu-sahasranama-hindi name 602 (श्रीलक्ष्मीजीके वासस्थान). The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shrivasa", "mw-shrii", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "श्री", "iast": "śrī"}, {"sa": "पतिः", "iast": "patiḥ"}],
+    "components": [
+     {
+      "sa": "श्री",
+      "iast": "śrī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "sense": {"dict": "mw", "headword": "śrī", "gloss": "N. of Lakṣmī (as goddess of prosperity or beauty and wife of Viṣṇu)"},
+      "meaning": {"en": "Śrī", "hi": "श्री"}
+     },
+     {"sa": "पति", "iast": "pati", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "पति", "iast": "pati"}, "meaning": {"en": "lord", "hi": "स्वामी"}}
+    ],
+    "meaning": {"en": "Śrīpati, the Lord of Śrī, i.e. Lakṣmī's husband, Viṣṇu", "hi": "श्रीपति, श्री के स्वामी, अर्थात् लक्ष्मी के पति विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Tradition tells that when the ocean was churned, Śrī rose from it and chose Him as her husband over every god and demon.",
+     "hi": "परम्परा बताती है कि समुद्र-मन्थन के समय श्री प्रकट हुईं और उन्होंने सब देवताओं और असुरों को छोड़कर उन्हीं को पति चुना।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Lord of Śrī, the supreme Power", "hi": "परमशक्तिरूपा श्री के स्वामी"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 603 ('the Lord of Srl, the Para Sakti'); swami-krishnananda-vishnu-sahasranama name 603; gita-press-vishnu-sahasranama-hindi name 603. The traditional explanation."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-shripati", "mw-shrii", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "श्रीमताम्", "iast": "śrīmatām"}, {"sa": "वरः", "iast": "varaḥ"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of śrīmatām is written as ṃ before the v of varaḥ: śrīmatām + varaḥ → śrīmatāṃvaraḥ.",
+       "hi": "श्रीमताम् का अन्तिम 'म्' आगे के 'व' (वरः) से पहले अनुस्वार बन जाता है: श्रीमताम् + वरः → श्रीमतांवरः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "श्रीमत्",
+      "iast": "śrīmat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "formation": "śrī + matup (having it)",
+      "sense": {"dict": "mw", "headword": "śrīmat", "gloss": "possessed of fortune, fortunate, auspicious, wealthy, prosperous, eminent, illustrious"},
+      "meaning": {"en": "glorious", "hi": "श्रीमान्"}
+     },
+     {
+      "sa": "वर",
+      "iast": "vara",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "वर", "iast": "vara"},
+      "sense": {"dict": "mw", "headword": "vara", "gloss": "best, most excellent or eminent among"},
+      "meaning": {"en": "best", "hi": "श्रेष्ठ"}
+     }
+    ],
+    "meaning": {"en": "Śrīmatāṃ Vara, the best among the glorious, i.e. Viṣṇu", "hi": "श्रीमतां वर, सब श्रीमानों में श्रेष्ठ, अर्थात् विष्णु"},
+    "literal": {"en": "best of those who have śrī", "hi": "श्रीवालों में श्रेष्ठ"},
+    "epithet": true,
+    "notes": {"en": "One name (604) in two words, written together: śrīmatām 'of the glorious' and varaḥ 'the best'.", "hi": "दो शब्दों का एक नाम (६०४), साथ लिखा हुआ: श्रीमताम् 'श्रीमानों में' और वरः 'श्रेष्ठ'।"},
+    "aside": {
+     "en": "*Śrīmat* is one who has *śrī*: glory, good fortune. Tradition hears *śrī* here as the Veda, so the 'glorious' are Brahmā and the gods whose wealth is the Veda, and He is the first of them.",
+     "hi": "*श्रीमत्* वह है जिसके पास *श्री* हो: शोभा, सौभाग्य। परम्परा यहाँ *श्री* को वेद मानती है, तो 'श्रीमान्' ब्रह्मा आदि देवता हैं जिनका धन वेद है, और वे उन सबमें प्रथम हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the chief of Brahmā and the others, whose wealth is the Veda", "hi": "वेदरूपी श्री से युक्त ब्रह्मा आदि में श्रेष्ठ"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 604 ('he is the chief of Brahma and others whose possession is the Vedas'); swami-krishnananda-vishnu-sahasranama name 604; gita-press-vishnu-sahasranama-hindi name 604 (ब्रह्मादि समस्त लोकपालोंसे श्रेष्ठ). The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shrimat", "mw-vara", "mw-shrii", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "अनिवर्ती",
+    "iast": "anivartī",
+    "morph": {"type": "subanta", "stem": {"sa": "अनिवर्तिन्", "iast": "anivartin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "निवृत्तात्मा",
+    "iast": "nivṛttātmā",
+    "morph": {"type": "subanta", "stem": {"sa": "निवृत्तात्मन्", "iast": "nivṛttātman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "सङ्क्षेप्ता",
+    "iast": "saṅkṣeptā",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "सङ्क्षेप्तृ", "iast": "saṅkṣeptṛ"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "क्षिप्", "iast": "kṣip", "gana": 6}, "prefixes": ["sam"], "suffix": "tṛc"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "क्षेमकृत्",
+    "iast": "kṣemakṛt",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "क्षेमकृत्", "iast": "kṣemakṛt"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "कृ", "iast": "kṛ", "gana": 8}, "prefixes": [], "suffix": "kvip"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "शिवः",
+    "iast": "śivaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "शिव", "iast": "śiva"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "श्रीवत्सवक्षाः",
+    "iast": "śrīvatsavakṣāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीवत्सवक्षस्", "iast": "śrīvatsavakṣas"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "श्रीवासः",
+    "iast": "śrīvāsaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीवास", "iast": "śrīvāsa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "श्रीपतिः",
+    "iast": "śrīpatiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीपति", "iast": "śrīpati"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w8"],
+    "sa": "श्रीमताम्",
+    "iast": "śrīmatām",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीमत्", "iast": "śrīmat"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+    "role": "sambandha",
+    "head": "p10"
+   },
+   {
+    "id": "p10",
+    "words": ["w8"],
+    "sa": "वरः",
+    "iast": "varaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वर", "iast": "vara"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "compounds": {
+   "c1": {"members": ["w1"], "iast": "a-nivartin", "type": "nañ-tatpuruṣa", "vigraha": "न निवर्ती", "meaning": {"en": "He who does not turn back", "hi": "जो पीछे नहीं मुड़ते"}},
+   "c2": {"members": ["w2"], "iast": "nivṛtta-ātman", "type": "bahuvrīhi", "vigraha": "निवृत्तः आत्मा यस्य सः", "meaning": {"en": "He whose self has turned away", "hi": "जिनकी आत्मा विरत है"}},
+   "c3": {"members": ["w4"], "iast": "kṣema-kṛt", "type": "upapada", "vigraha": "क्षेमं करोति इति", "meaning": {"en": "He who brings safety", "hi": "जो कुशल-मंगल करते हैं"}},
+   "c4": {"members": ["w5"], "iast": "śrīvatsa-vakṣas", "type": "bahuvrīhi", "vigraha": "श्रीवत्सः वक्षसि यस्य सः", "meaning": {"en": "He on whose chest is the Śrīvatsa", "hi": "जिनकी छाती पर श्रीवत्स है"}},
+   "c5": {"members": ["w6"], "iast": "śrī-vāsa", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "श्रियः वासः", "meaning": {"en": "the home of Śrī", "hi": "श्री का निवास"}},
+   "c6": {"members": ["w7"], "iast": "śrī-pati", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "श्रियः पतिः", "meaning": {"en": "the Lord of Śrī", "hi": "श्री के स्वामी"}}
+  }
+ }
+}

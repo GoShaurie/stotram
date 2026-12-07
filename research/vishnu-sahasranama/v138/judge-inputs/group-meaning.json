@@ -1,0 +1,352 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v138",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "इतीदं", "iast": "itīdaṃ"},
+     {"id": "w2", "text": "कीर्तनीयस्य", "iast": "kīrtanīyasya"},
+     {"id": "w3", "text": "केशवस्य", "iast": "keśavasya"},
+     {"id": "w4", "text": "महात्मनः", "iast": "mahātmanaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "नाम्नां", "iast": "nāmnāṃ"},
+     {"id": "w6", "text": "सहस्रं", "iast": "sahasraṃ"},
+     {"id": "w7", "text": "दिव्यानामशेषेण", "iast": "divyānāmaśeṣeṇa"},
+     {"id": "w8", "text": "प्रकीर्तितम्", "iast": "prakīrtitam"}
+    ],
+    "end": "॥ १३८ ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w4"],
+    "iast": "mahā-ātman",
+    "type": "bahuvrīhi",
+    "vigraha": "महान् आत्मा यस्य सः महात्मा, तस्य",
+    "meaning": {"en": "of the great-souled one, i.e. Keśava", "hi": "महान् आत्मा वाले के, अर्थात् केशव के"},
+    "note": {
+     "en": "mahat 'great' + ātman 'self, soul'; at the start of the compound mahat takes the form mahā-. The whole describes Keśava: the one whose self is great.",
+     "hi": "महत् 'महान्' + आत्मन् 'आत्मा'; समास के आरम्भ में महत् का रूप 'महा' हो जाता है। पूरा शब्द केशव का वर्णन करता है: जिनकी आत्मा महान् है।"
+    }
+   }
+  },
+  "padas": [
+   {"id": "p1", "words": ["w1"], "sa": "इति", "iast": "iti", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p10"},
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "इदम्",
+    "iast": "idam",
+    "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p7"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "कीर्तनीयस्य",
+    "iast": "kīrtanīyasya",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "कीर्तनीय", "iast": "kīrtanīya"},
+     "gender": "masculine",
+     "case": "genitive",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "कीर्त्", "iast": "kīrt", "gana": 10}, "prefixes": [], "suffix": "anīya"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "p4"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "केशवस्य",
+    "iast": "keśavasya",
+    "morph": {"type": "subanta", "stem": {"sa": "केशव", "iast": "keśava"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p6"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "महात्मनः",
+    "iast": "mahātmanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महात्मन्", "iast": "mahātman"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p4"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "नाम्नाम्",
+    "iast": "nāmnām",
+    "morph": {"type": "subanta", "stem": {"sa": "नामन्", "iast": "nāman"}, "gender": "neuter", "case": "genitive", "number": "plural"},
+    "role": "sambandha",
+    "head": "p7"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "सहस्रम्",
+    "iast": "sahasram",
+    "morph": {"type": "subanta", "stem": {"sa": "सहस्र", "iast": "sahasra"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "karma",
+    "head": "p10"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "दिव्यानाम्",
+    "iast": "divyānām",
+    "morph": {"type": "subanta", "stem": {"sa": "दिव्य", "iast": "divya"}, "gender": "neuter", "case": "genitive", "number": "plural"},
+    "role": "viśeṣaṇa",
+    "head": "p6"
+   },
+   {"id": "p9", "words": ["w7"], "sa": "अशेषेण", "iast": "aśeṣeṇa", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p10"},
+   {
+    "id": "p10",
+    "words": ["w8"],
+    "sa": "प्रकीर्तितम्",
+    "iast": "prakīrtitam",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "प्रकीर्तित", "iast": "prakīrtita"},
+     "gender": "neuter",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "कीर्त्", "iast": "kīrt", "gana": 10}, "prefixes": ["pra"], "suffix": "kta"}
+    },
+    "role": "kriyā",
+    "head": null
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "इति", "iast": "iti"}, {"sa": "इदम्", "iast": "idam"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "i + i → ī",
+      "explanation": {"en": "The final i of iti and the first i of idam merge into one long ī: iti + idam → itīdam.", "hi": "इति का अन्तिम 'इ' और इदम् का पहला 'इ' मिलकर दीर्घ 'ई' बनते हैं: इति + इदम् → इतीदम्।"}
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m is written as ṃ before the consonant of the next word (kīrtanīyasya): idam → idaṃ.", "hi": "अगले शब्द (कीर्तनीयस्य) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: इदम् → इदं।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "इति",
+      "iast": "iti",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "इति", "iast": "iti"},
+      "sense": {"dict": "mw", "headword": "iti", "gloss": "in this manner, thus"},
+      "meaning": {"en": "thus", "hi": "इस प्रकार"}
+     },
+     {
+      "sa": "इदम्",
+      "iast": "idam",
+      "pos": "pronoun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+      "sense": {"dict": "mw", "headword": "idam", "gloss": "this, this here, referring to something near the speaker"},
+      "meaning": {"en": "this", "hi": "यह"}
+     }
+    ],
+    "meaning": {"en": "thus, this (thousand of names)", "hi": "इस प्रकार, यह (नामों का सहस्र)"},
+    "confidence": "medium",
+    "sources": ["mw-iti", "mw-idam", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "कीर्तनीयस्य", "iast": "kīrtanīyasya"}],
+    "components": [
+     {
+      "sa": "कीर्तनीय",
+      "iast": "kīrtanīya",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "कीर्त्", "iast": "kīrt", "gana": 10, "gloss": {"en": "to praise, to recite", "hi": "कीर्तन करना, गुण गाना"}},
+      "formation": "√kīrt + anīya: 'to be praised'",
+      "sense": {"dict": "mw", "headword": "kīrtanīya", "gloss": "to be mentioned or named or celebrated"},
+      "meaning": {"en": "praiseworthy", "hi": "कीर्तन-योग्य"}
+     }
+    ],
+    "meaning": {"en": "of (Him, i.e. Keśava) who is worthy of praise", "hi": "कीर्तन करने योग्य (केशव) के"},
+    "literal": {"en": "of the one to be praised", "hi": "जिनका कीर्तन किया जाना चाहिए, उनके"},
+    "confidence": "high",
+    "sources": ["mw-kirtaniya", "mw-kirt", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "केशवस्य", "iast": "keśavasya"}],
+    "components": [
+     {
+      "sa": "केशव",
+      "iast": "keśava",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "केशव", "iast": "keśava"},
+      "sense": {"dict": "mw", "headword": "keśava", "gloss": "N. of Viṣṇu or Kṛṣṇa"},
+      "meaning": {"en": "Keśava", "hi": "केशव"}
+     }
+    ],
+    "meaning": {"en": "of Keśava, i.e. Viṣṇu", "hi": "केशव के, अर्थात् विष्णु के"},
+    "literal": {"en": "of the one with fine hair", "hi": "सुन्दर केशों वाले के"},
+    "epithet": true,
+    "aside": {
+     "en": "*Keśava*, 'the One with fine hair', has come before among the names, along with a brighter sense tradition gives it ([verse 98](#v98-a3)).",
+     "hi": "*केशव*, 'सुन्दर केशों वाले', नामों में पहले आ चुके हैं, उस उजले अर्थ के साथ जो परम्परा इस नाम को देती है ([श्लोक ९८](#v98-a3))।"
+    },
+    "confidence": "high",
+    "sources": ["mw-keshava", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w4": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "आत्मनः", "iast": "ātmanaḥ"}],
+    "components": [
+     {
+      "sa": "महत्",
+      "iast": "mahat",
+      "pos": "compound-member",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā- at the start of this compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "the soul, principle of life and sensation"},
+      "meaning": {"en": "soul", "hi": "आत्मा"}
+     }
+    ],
+    "meaning": {"en": "of the great-souled (Keśava)", "hi": "महात्मा (केशव) के"},
+    "literal": {"en": "of the one whose soul is great", "hi": "जिनकी आत्मा महान् है, उनके"},
+    "aside": {
+     "en": "*Mahātman*, 'great-souled', was given to Viṣṇu at the start, where its deeper sense is drawn out ([verse 19](#v19-a2)).",
+     "hi": "*महात्मा*, 'महान् आत्मा वाले', आरम्भ में भी विष्णु के लिए आया है, जहाँ इसका गहरा अर्थ खोला गया है ([श्लोक १९](#v19-a2))।"
+    },
+    "confidence": "high",
+    "sources": ["mw-mahatman", "mw-mahat", "mw-atman", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "नाम्नाम्", "iast": "nāmnām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m is written as ṃ before the consonant of the next word (sahasram): nāmnām → nāmnāṃ.", "hi": "अगले शब्द (सहस्रम्) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: नाम्नाम् → नाम्नां।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "नामन्",
+      "iast": "nāman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "नामन्", "iast": "nāman"},
+      "sense": {"dict": "mw", "headword": "nāman", "gloss": "name, appellation"},
+      "meaning": {"en": "name", "hi": "नाम"}
+     }
+    ],
+    "meaning": {"en": "of names", "hi": "नामों का"},
+    "confidence": "high",
+    "sources": ["mw-naman", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "सहस्रम्", "iast": "sahasram"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m is written as ṃ before the consonant of the next word (divyānām): sahasram → sahasraṃ.",
+       "hi": "अगले शब्द (दिव्यानाम्) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: सहस्रम् → सहस्रं।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सहस्र",
+      "iast": "sahasra",
+      "pos": "numeral",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+      "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+      "meaning": {"en": "thousand", "hi": "हज़ार"}
+     }
+    ],
+    "meaning": {"en": "the thousand, the set of a thousand", "hi": "सहस्र, हज़ार (नाम)"},
+    "aside": {
+     "en": "*Sahasra*, 'a thousand', is also a word for any very large number, so 'a thousand names' can be heard as names without end ([verse 18](#v18-a2)).",
+     "hi": "*सहस्र*, 'हज़ार', किसी भी बहुत बड़ी संख्या के लिए भी आता है, इसलिए 'हज़ार नाम' को अनगिनत नाम भी सुना जा सकता है ([श्लोक १८](#v18-a2))।"
+    },
+    "confidence": "high",
+    "sources": ["mw-sahasra", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "दिव्यानाम्", "iast": "divyānām"}, {"sa": "अशेषेण", "iast": "aśeṣeṇa"}],
+    "components": [
+     {
+      "sa": "दिव्य",
+      "iast": "divya",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "दिव्य", "iast": "divya"},
+      "sense": {"dict": "mw", "headword": "divya", "gloss": "divine, heavenly, celestial"},
+      "meaning": {"en": "divine", "hi": "दिव्य"}
+     },
+     {
+      "sa": "अशेषेण",
+      "iast": "aśeṣeṇa",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "अशेष", "iast": "aśeṣa"},
+      "formation": "a (not) + śeṣa (remainder), the -eṇa form used as an adverb",
+      "sense": {"dict": "mw", "headword": "aśeṣa", "gloss": "without remainder, entire, perfect, all"},
+      "meaning": {"en": "fully", "hi": "पूरा-पूरा"}
+     }
+    ],
+    "meaning": {"en": "of divine (names), in full", "hi": "दिव्य (नामों) का, पूरा-पूरा"},
+    "literal": {"en": "of the divine ones, without remainder", "hi": "दिव्यों का, बिना कुछ शेष छोड़े"},
+    "aside": {
+     "en": "Two words written as one: *divyānām*, 'divine', and *aśeṣeṇa*, 'with nothing left over'. The same *aśeṣeṇa* came in Yudhiṣṭhira's own words ([verse 7](#v7-a1)).",
+     "hi": "दो शब्द एक साथ लिखे हैं: *दिव्यानाम्*, 'दिव्य', और *अशेषेण*, 'कुछ भी शेष छोड़े बिना'। यही *अशेषेण* युधिष्ठिर के अपने शब्दों में भी आया था ([श्लोक ७](#v7-a1))।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-divya", "mw-ashesha", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "प्रकीर्तितम्", "iast": "prakīrtitam"}],
+    "components": [
+     {
+      "sa": "प्रकीर्तित",
+      "iast": "prakīrtita",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "कीर्त्", "iast": "kīrt", "gana": 10, "prefixes": ["pra"], "gloss": {"en": "to tell, to praise", "hi": "कहना, कीर्तन करना"}},
+      "formation": "pra + √kīrt + kta: 'proclaimed'",
+      "sense": {"dict": "mw", "headword": "prakīrtita", "gloss": "announced, proclaimed, revealed, stated, said, mentioned"},
+      "meaning": {"en": "proclaimed", "hi": "कहा गया"}
+     }
+    ],
+    "meaning": {"en": "has been proclaimed", "hi": "कहा जा चुका है"},
+    "confidence": "high",
+    "sources": ["mw-prakirtita", "mw-kirt", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   }
+  }
+ }
+}

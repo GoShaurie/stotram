@@ -1,0 +1,339 @@
+{
+ "id": "v111",
+ "number": 111,
+ "kind": "verse",
+ "concepts": ["chatur-vyuha", "lord-as-veda", "cosmic-body"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "चतुर्मूर्तिश्चतुर्बाहुश्चतुर्व्यूहश्चतुर्गतिः", "iast": "caturmūrtiścaturbāhuścaturvyūhaścaturgatiḥ"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w2", "text": "चतुरात्मा", "iast": "caturātmā"},
+    {"id": "w3", "text": "चतुर्भावश्चतुर्वेदविदेकपात्", "iast": "caturbhāvaścaturvedavidekapāt"}
+   ],
+   "end": "॥ १११ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w1"],
+   "iast": "catur-mūrti",
+   "type": "bahuvrīhi",
+   "subtype": "samānādhikaraṇa",
+   "vigraha": "चतस्रो मूर्तयो यस्य सः",
+   "meaning": {"en": "He who has four forms", "hi": "जिनकी चार मूर्तियाँ हैं"}
+  },
+  "c2": {
+   "members": ["w1"],
+   "iast": "catur-bāhu",
+   "type": "bahuvrīhi",
+   "subtype": "samānādhikaraṇa",
+   "vigraha": "चत्वारो बाहवो यस्य सः",
+   "meaning": {"en": "He who has four arms", "hi": "जिनकी चार भुजाएँ हैं"}
+  },
+  "c3": {
+   "members": ["w1"],
+   "iast": "catur-vyūha",
+   "type": "bahuvrīhi",
+   "subtype": "samānādhikaraṇa",
+   "vigraha": "चत्वारो व्यूहा यस्य सः",
+   "meaning": {"en": "He who comes forth in four forms", "hi": "जो चार व्यूहों (रूपों) में प्रकट होते हैं"}
+  },
+  "c4": {
+   "members": ["w1"],
+   "iast": "catur-gati",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "चतुर्णां गतिः",
+   "meaning": {"en": "the goal of the four", "hi": "चारों की गति (लक्ष्य)"}
+  },
+  "c5": {
+   "members": ["w2"],
+   "iast": "catur-ātman",
+   "type": "bahuvrīhi",
+   "subtype": "samānādhikaraṇa",
+   "vigraha": "चत्वार आत्मानो यस्य सः",
+   "meaning": {"en": "He whose self is fourfold", "hi": "जिनका स्वरूप चार प्रकार का है"}
+  },
+  "c6": {
+   "members": ["w3"],
+   "iast": "catur-bhāva",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "चतुर्णां भावः",
+   "meaning": {"en": "the source of the four", "hi": "चारों के उद्गम"}
+  },
+  "c7": {
+   "members": ["w3"],
+   "iast": "catur-veda-vid",
+   "type": "upapada",
+   "structure": "((catur-veda)-vid)",
+   "vigraha": "चतुरो वेदान् वेत्तीति चतुर्वेदवित्",
+   "meaning": {"en": "knower of the four Vedas", "hi": "चारों वेदों को जानने वाले"},
+   "note": {
+    "en": "Inside it, catur-veda 'the four Vedas' is a number joined to a noun; -vid 'knower' at the end is a verb root used as a noun and cannot stand alone.",
+    "hi": "भीतर चतुर्-वेद 'चारों वेद' संख्या और संज्ञा का जोड़ है; अन्त का -विद् 'जानने वाला' धातु से बना है और अकेला नहीं आता।"
+   }
+  },
+  "c8": {
+   "members": ["w3"],
+   "iast": "eka-pād",
+   "type": "bahuvrīhi",
+   "subtype": "samānādhikaraṇa",
+   "vigraha": "एकः पादो यस्य सः",
+   "meaning": {"en": "He who has one foot", "hi": "जिनका एक पाद है"},
+   "note": {
+    "en": "pāda 'foot' takes the short form pād at the end of such a name after a number (as in dvi-pād, two-footed).",
+    "hi": "संख्या के बाद ऐसे नाम के अन्त में पाद 'पैर' छोटा रूप पाद् लेता है (जैसे द्वि-पाद्, दो पैरों वाला)।"
+   }
+  }
+ },
+ "padas": [
+  {"id": "p1", "words": ["w1"], "sa": "चतुर्मूर्तिः", "iast": "caturmūrtiḥ", "morph": {"type": "subanta", "stem": {"sa": "चतुर्मूर्ति", "iast": "caturmūrti"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "x1"},
+  {"id": "p2", "words": ["w1"], "sa": "चतुर्बाहुः", "iast": "caturbāhuḥ", "morph": {"type": "subanta", "stem": {"sa": "चतुर्बाहु", "iast": "caturbāhu"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "x1"},
+  {"id": "p3", "words": ["w1"], "sa": "चतुर्व्यूहः", "iast": "caturvyūhaḥ", "morph": {"type": "subanta", "stem": {"sa": "चतुर्व्यूह", "iast": "caturvyūha"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "x1"},
+  {"id": "p4", "words": ["w1"], "sa": "चतुर्गतिः", "iast": "caturgatiḥ", "morph": {"type": "subanta", "stem": {"sa": "चतुर्गति", "iast": "caturgati"}, "gender": "feminine", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "x1"},
+  {"id": "p5", "words": ["w2"], "sa": "चतुरात्मा", "iast": "caturātmā", "morph": {"type": "subanta", "stem": {"sa": "चतुरात्मन्", "iast": "caturātman"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "x1"},
+  {"id": "p6", "words": ["w3"], "sa": "चतुर्भावः", "iast": "caturbhāvaḥ", "morph": {"type": "subanta", "stem": {"sa": "चतुर्भाव", "iast": "caturbhāva"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "x1"},
+  {"id": "p7", "words": ["w3"], "sa": "चतुर्वेदवित्", "iast": "caturvedavit", "morph": {"type": "subanta", "stem": {"sa": "चतुर्वेदविद्", "iast": "caturvedavid"}, "gender": "masculine", "case": "nominative", "number": "singular", "krt": {"dhatu": {"sa": "विद्", "iast": "vid", "gana": 2}, "prefixes": [], "suffix": "kvip"}}, "role": "samānādhikaraṇa", "head": "x1"},
+  {"id": "p8", "words": ["w3"], "sa": "एकपात्", "iast": "ekapāt", "morph": {"type": "subanta", "stem": {"sa": "एकपाद्", "iast": "ekapād"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "x1"}
+ ],
+ "adhyahara": [
+  {"id": "x1", "sa": "सः", "iast": "saḥ", "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "kartā", "head": "x2", "meaning": {"en": "He, i.e. Viṣṇu, the One praised", "hi": "वे, अर्थात् विष्णु, जिनकी स्तुति हो रही है"}},
+  {"id": "x2", "sa": "अस्ति", "iast": "asti", "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"}, "role": "kriyā", "head": null, "meaning": {"en": "is", "hi": "हैं"}}
+ ],
+ "anvaya": ["x1", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "x2"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["x1"], "text": "He"},
+     {"refs": ["x2"], "text": "is"},
+     {"refs": ["w1"], "text": "the Four-formed, the Four-armed, the One who comes forth in four ways, the Goal of the four;"}
+    ],
+    [
+     {"refs": ["w2"], "text": "the Fourfold Self,"},
+     {"refs": ["w3"], "text": "the Source of the four, the Knower of the four Vedas, the One-footed."}
+    ]
+   ],
+   "bhavartha": "Four, again and again: He has four forms and four arms, He comes forth in four ways, and He is the goal the four reach. His very self is fourfold, the four arise from Him, and He knows the four Vedas. Then, after all these fours, He is the One-footed."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["x1"], "text": "वे"},
+     {"refs": ["w1"], "text": "चार मूर्तियों वाले, चार भुजाओं वाले, चार व्यूहों वाले, चारों की गति,"}
+    ],
+    [
+     {"refs": ["w2"], "text": "चार स्वरूपों वाले,"},
+     {"refs": ["w3"], "text": "चारों के उद्गम, चारों वेदों के ज्ञाता और एक पाद वाले"},
+     {"refs": ["x2"], "text": "हैं।"}
+    ]
+   ],
+   "bhavartha": "बार-बार चार: उनकी चार मूर्तियाँ हैं, चार भुजाएँ हैं, वे चार रूपों में प्रकट होते हैं, और वे ही चारों की गति हैं। उनका स्वरूप चार प्रकार का है, चारों उन्हीं से उत्पन्न होते हैं, और वे चारों वेदों को जानते हैं। इतने 'चार' के बाद अन्त में वे एकपाद हैं, एक पाद वाले।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1"],
+   "kind": "theology",
+   "body": {
+    "en": "Four forms, four arms, four ways of coming forth, the goal of four: but which fours? The words leave it open, and tradition fills them in. The four forms can be four bodies, white, red, yellow and dark blue, or Rāma with his brothers Lakṣmaṇa, Bharata and Śatrughna. The four *vyūhas* are Vāsudeva, Saṅkarṣaṇa, Pradyumna and Aniruddha ([verse 44](#v44-a3)). And the four who reach Him as their goal are the four stages of life and the four classes, each keeping its own duties.",
+    "hi": "चार मूर्तियाँ, चार भुजाएँ, चार व्यूह, चारों की गति: पर कौन-से चार? शब्द यह नहीं बताते, परम्परा इन्हें भरती है। चार मूर्तियाँ सफ़ेद, लाल, पीले और गहरे नीले रंग के चार शरीर हो सकती हैं; या राम, अपने भाइयों लक्ष्मण, भरत और शत्रुघ्न के साथ। चार *व्यूह* हैं वासुदेव, संकर्षण, प्रद्युम्न और अनिरुद्ध ([श्लोक ४४](#v44-a3))। और जिन चार की वे गति हैं, वे जीवन के चार आश्रम और चार वर्ण हैं, जो अपने-अपने धर्म का पालन करते हैं।"
+   },
+   "citations": [
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.95, name 765", "quote": "white, red, yellow and dark-blue coloured bodies"},
+    {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "verse ९५, name ७६५", "quote": "राम, लमण) भरत"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 82, name 767", "quote": "Vāsudeva, Saṃkarṣaṇa, Pradyumna and Aniruddha"},
+    {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "verse ९५, name ७६७", "quote": "बासुदेव, संकर्षण, प्रद्युम्न और"},
+    {"source": "mw-vyuha", "locator": "MW vy-ūha, p. 1041,1", "quote": "the quadruple manifestation of Puruṣottama as Vāsudeva, Saṃkarṣaṇa, Pradyumna, and Aniruddha"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.95, name 768", "quote": "States of Life (Asramas) and castes"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 82, name 768", "quote": "four orders of life (Āśramas) and four Varṇas"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w3"],
+   "kind": "theology",
+   "body": {
+    "en": "Seven names in a row open on *catur*, 'four'. Then the last one turns to *eka*, 'one'. *Eka-pād* is the One-footed, and *pāda*, a foot, also means a quarter, since a four-legged animal stands on four. Tradition reads the name through the Veda: all beings are His foot, a single part of Him. In the Gītā Kṛṣṇa says the same: He holds up this whole world with one part of Himself. With one portion, He fills the whole universe.",
+    "hi": "लगातार सात नाम *चतुर्*, 'चार', से शुरू होते हैं। फिर अन्तिम नाम *एक* पर आता है। *एक-पाद* यानी एक पैर वाले, और *पाद* (पैर) का अर्थ चौथाई भी है, क्योंकि चौपाया चार पैरों पर खड़ा होता है। परम्परा इस नाम को वेद के सहारे पढ़ती है: सब प्राणी उनका एक पाद हैं, उनका एक अंश। गीता में कृष्ण भी यही कहते हैं: वे इस पूरे जगत को अपने एक अंश से थामे हुए हैं। एक अंश से ही वे सारे विश्व में व्याप्त हैं।"
+   },
+   "citations": [
+    {"source": "mw-pada", "locator": "MW pāda, p. 617,2", "quote": "a quarter, a fourth part"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.95, name 772", "quote": "All beings are his foot."},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.95, name 772", "quote": "by one part of myself"},
+    {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "verse ९५, name ७७२", "quote": "एक पाद (अंश)से समस्त"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 82, name 772", "quote": "One with a single Pāda (foot or manifestation)"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "compound": "c1",
+   "padaccheda": [
+    {"sa": "चतुर्", "iast": "catur"}, {"sa": "मूर्तिः", "iast": "mūrtiḥ"},
+    {"sa": "चतुर्", "iast": "catur"}, {"sa": "बाहुः", "iast": "bāhuḥ"},
+    {"sa": "चतुर्", "iast": "catur"}, {"sa": "व्यूहः", "iast": "vyūhaḥ"},
+    {"sa": "चतुर्", "iast": "catur"}, {"sa": "गतिः", "iast": "gatiḥ"}
+   ],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "ḥ + c → ś",
+     "explanation": {
+      "en": "A final -ḥ becomes ś before c, three times here: caturmūrtiḥ + caturbāhuḥ → caturmūrtiś catur…, caturbāhuḥ + caturvyūhaḥ → caturbāhuś catur…, and caturvyūhaḥ + caturgatiḥ → caturvyūhaś caturgatiḥ.",
+      "hi": "अन्तिम '-ः' आगे के 'च' के कारण 'श्' बन जाता है, यहाँ तीन बार: चतुर्मूर्तिः + चतुर्बाहुः → चतुर्मूर्तिश्चतुर्…, चतुर्बाहुः + चतुर्व्यूहः → चतुर्बाहुश्चतुर्…, और चतुर्व्यूहः + चतुर्गतिः → चतुर्व्यूहश्चतुर्गतिः।"
+     }
+    }
+   ],
+   "components": [
+    {"sa": "चतुर्", "iast": "catur", "pos": "numeral", "root": {"kind": "pratipadika", "sa": "चतुर्", "iast": "catur"}, "sense": {"dict": "mw", "headword": "catur", "gloss": "4"}, "meaning": {"en": "four", "hi": "चार"}},
+    {"sa": "मूर्ति", "iast": "mūrti", "pos": "noun", "gender": "feminine", "root": {"kind": "pratipadika", "sa": "मूर्ति", "iast": "mūrti"}, "sense": {"dict": "mw", "headword": "mūrti", "gloss": "a person, form, figure, appearance"}, "meaning": {"en": "form", "hi": "मूर्ति"}},
+    {"sa": "चतुर्", "iast": "catur", "pos": "numeral", "root": {"kind": "pratipadika", "sa": "चतुर्", "iast": "catur"}, "sense": {"dict": "mw", "headword": "catur", "gloss": "4"}, "meaning": {"en": "four", "hi": "चार"}},
+    {"sa": "बाहु", "iast": "bāhu", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "बाहु", "iast": "bāhu"}, "sense": {"dict": "mw", "headword": "bāhu", "gloss": "the arm"}, "meaning": {"en": "arm", "hi": "भुजा"}},
+    {"sa": "चतुर्", "iast": "catur", "pos": "numeral", "root": {"kind": "pratipadika", "sa": "चतुर्", "iast": "catur"}, "sense": {"dict": "mw", "headword": "catur", "gloss": "4"}, "meaning": {"en": "four", "hi": "चार"}},
+    {"sa": "व्यूह", "iast": "vyūha", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "व्यूह", "iast": "vyūha"}, "sense": {"dict": "mw", "headword": "vyūha", "gloss": "form, manifestation"}, "meaning": {"en": "manifestation", "hi": "व्यूह"}},
+    {"sa": "चतुर्", "iast": "catur", "pos": "numeral", "root": {"kind": "pratipadika", "sa": "चतुर्", "iast": "catur"}, "sense": {"dict": "mw", "headword": "catur", "gloss": "4"}, "meaning": {"en": "four", "hi": "चार"}},
+    {"sa": "गति", "iast": "gati", "pos": "noun", "gender": "feminine", "root": {"kind": "pratipadika", "sa": "गति", "iast": "gati"}, "sense": {"dict": "mw", "headword": "gati", "gloss": "refuge, resource"}, "meaning": {"en": "goal", "hi": "गति"}}
+   ],
+   "meaning": {
+    "en": "the Four-formed, the Four-armed, the One who comes forth in four ways, the Goal of the four, i.e. Viṣṇu",
+    "hi": "चार मूर्तियों वाले, चार भुजाओं वाले, चार व्यूहों वाले, चारों की गति, अर्थात् विष्णु"
+   },
+   "literal": {
+    "en": "having four forms, having four arms, having four manifestations, goal of four",
+    "hi": "चार रूपों वाले, चार भुजाओं वाले, चार व्यूहों वाले, चारों का लक्ष्य"
+   },
+   "epithet": true,
+   "notes": {
+    "en": "One display word holding four names: caturmūrtiḥ, caturbāhuḥ, caturvyūhaḥ, caturgatiḥ.",
+    "hi": "एक ही शब्द में चार नाम: चतुर्मूर्तिः, चतुर्बाहुः, चतुर्व्यूहः, चतुर्गतिः।"
+   },
+   "aside": {
+    "en": "Two of these names came before: four arms ([verse 1](#v1-a2)) and four forms of coming forth ([verse 44](#v44-a3)).",
+    "hi": "इनमें से दो नाम पहले आ चुके हैं: चार भुजाएँ ([श्लोक १](#v1-a2)) और चार व्यूह ([श्लोक ४४](#v44-a3))।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "He whose four forms are Virāṭ, Sūtrātmā, Avyākṛta and Turīya (for caturmūrti)", "hi": "विराट्, सूत्रात्मा, अव्याकृत और तुरीय, इन चार रूपों वाले (चतुर्मूर्ति)"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 765), first sense, with the four colours as a second; swami-krishnananda-vishnu-sahasranama agrees. gita-press-vishnu-sahasranama-hindi instead: Rāma, Lakṣmaṇa, Bharata and Śatrughna. The traditional explanation; MW catur-mūrti: 'having 4 forms of appearance'."
+    },
+    {
+     "reading": {"en": "He who has four persons: the person in the body, in the metres, in the Vedas, and the Great Person (for caturvyūha)", "hi": "चार पुरुषों वाले: शरीर में, छन्दों में, वेदों में स्थित पुरुष और महापुरुष (चतुर्व्यूह)"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 767), citing the Aitareya Āraṇyaka; swami-krishnananda-vishnu-sahasranama and gita-press-vishnu-sahasranama-hindi name Vāsudeva, Saṅkarṣaṇa, Pradyumna and Aniruddha, as MW vy-ūha does."
+    },
+    {
+     "reading": {"en": "He who is the four highest goals: to live in His world, near Him, in His likeness, and one with Him (for caturgati)", "hi": "सालोक्य, सामीप्य, सारूप्य और सायुज्य, इन चार परम गतियों के स्वरूप (चतुर्गति)"},
+     "note": "gita-press-vishnu-sahasranama-hindi (name 768); sastry-1927-vishnu-sahasranama-shankara-bhashya and swami-krishnananda-vishnu-sahasranama: the goal of the four stages of life and four classes. MW catur-gati: 'having 4 kinds of going'."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-catur", "mw-caturmurti", "mw-murti", "mw-caturbahu", "mw-bahu", "mw-caturvyuha", "mw-vyuha", "mw-caturgati", "mw-gati", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w2": {
+   "compound": "c5",
+   "padaccheda": [{"sa": "चतुर्", "iast": "catur"}, {"sa": "आत्मा", "iast": "ātmā"}],
+   "components": [
+    {"sa": "चतुर्", "iast": "catur", "pos": "numeral", "root": {"kind": "pratipadika", "sa": "चतुर्", "iast": "catur"}, "sense": {"dict": "mw", "headword": "catur", "gloss": "4"}, "meaning": {"en": "four", "hi": "चार"}},
+    {"sa": "आत्मन्", "iast": "ātman", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"}, "sense": {"dict": "mw", "headword": "ātman", "gloss": "essence, nature, character"}, "meaning": {"en": "self", "hi": "स्वरूप"}}
+   ],
+   "meaning": {"en": "the Fourfold Self, He who has four forms, i.e. Viṣṇu", "hi": "चार स्वरूपों वाले, अर्थात् विष्णु"},
+   "literal": {"en": "whose self is four", "hi": "जिनका स्वरूप चार है"},
+   "epithet": true,
+   "aside": {
+    "en": "This name came before, read as four powers at work in His tasks ([verse 44](#v44-a3)). Here tradition hears *catura*, 'clever, clear': the Clear-minded One, free of desire and hate.",
+    "hi": "यह नाम पहले आया, जहाँ इसे उनके कामों में लगी चार शक्तियों के रूप में पढ़ा गया ([श्लोक ४४](#v44-a3))। यहाँ परम्परा इसमें *चतुर*, 'निपुण, निर्मल', सुनती है: राग-द्वेष से मुक्त निर्मल मन वाले।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "the Clear-minded One, whose mind is free of desire and hate", "hi": "राग-द्वेष से मुक्त, निर्मल मन वाले"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 769), first sense: 'The clear-minded … Having the mind free from desire, hatred, etc.'; swami-krishnananda-vishnu-sahasranama similar ('without attachment, antagonism'). Reads the first part as catura 'clever' (mw-catura). The traditional explanation."
+    },
+    {
+     "reading": {"en": "He who has the four inner faculties: mind, intellect, ego and citta", "hi": "मन, बुद्धि, अहंकार और चित्त, इन चार अन्तःकरणों वाले"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 769), second sense; gita-press-vishnu-sahasranama-hindi gives only this one."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-caturatman", "mw-catur", "mw-atman", "mw-catura", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w3": {
+   "compound": "c6",
+   "padaccheda": [
+    {"sa": "चतुर्", "iast": "catur"}, {"sa": "भावः", "iast": "bhāvaḥ"},
+    {"sa": "चतुर्", "iast": "catur"}, {"sa": "वेद", "iast": "veda"}, {"sa": "वित्", "iast": "vit"},
+    {"sa": "एक", "iast": "eka"}, {"sa": "पात्", "iast": "pāt"}
+   ],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "ḥ + c → ś",
+     "explanation": {
+      "en": "The final -ḥ of caturbhāvaḥ becomes ś before the c of caturvedavit: caturbhāvaḥ + caturvedavit → caturbhāvaścaturvedavit.",
+      "hi": "चतुर्भावः का अन्तिम '-ः' आगे के 'च' (चतुर्वेदवित्) के कारण 'श्' बन जाता है: चतुर्भावः + चतुर्वेदवित् → चतुर्भावश्चतुर्वेदवित्।"
+     }
+    },
+    {
+     "name": "jaśtva",
+     "rule": "t + e → d + e",
+     "explanation": {
+      "en": "The final t of caturvedavit becomes d before the vowel e of ekapāt: caturvedavit + ekapāt → caturvedavidekapāt.",
+      "hi": "चतुर्वेदवित् का अन्तिम 'त्' आगे के स्वर 'ए' (एकपात्) के कारण 'द्' बन जाता है: चतुर्वेदवित् + एकपात् → चतुर्वेदविदेकपात्।"
+     }
+    }
+   ],
+   "components": [
+    {"sa": "चतुर्", "iast": "catur", "pos": "numeral", "root": {"kind": "pratipadika", "sa": "चतुर्", "iast": "catur"}, "sense": {"dict": "mw", "headword": "catur", "gloss": "4"}, "meaning": {"en": "four", "hi": "चार"}},
+    {"sa": "भाव", "iast": "bhāva", "pos": "noun", "gender": "masculine", "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to become, to be", "hi": "होना"}}, "formation": "√bhū + ghañ", "sense": {"dict": "mw", "headword": "bhāva", "gloss": "place of birth"}, "meaning": {"en": "source", "hi": "उद्गम"}},
+    {"sa": "चतुर्", "iast": "catur", "pos": "numeral", "root": {"kind": "pratipadika", "sa": "चतुर्", "iast": "catur"}, "sense": {"dict": "mw", "headword": "catur", "gloss": "4"}, "meaning": {"en": "four", "hi": "चार"}},
+    {"sa": "वेद", "iast": "veda", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "वेद", "iast": "veda"}, "sense": {"dict": "mw", "headword": "veda", "gloss": "knowledge, true or sacred knowledge or lore"}, "meaning": {"en": "Veda", "hi": "वेद"}},
+    {"sa": "विद्", "iast": "vid", "pos": "noun", "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 2, "gloss": {"en": "to know", "hi": "जानना"}}, "formation": "√vid + kvip (agent: 'knower')", "meaning": {"en": "knower", "hi": "ज्ञाता"}},
+    {"sa": "एक", "iast": "eka", "pos": "numeral", "root": {"kind": "pratipadika", "sa": "एक", "iast": "eka"}, "sense": {"dict": "mw", "headword": "eka", "gloss": "one"}, "meaning": {"en": "one", "hi": "एक"}},
+    {"sa": "पाद्", "iast": "pād", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "पाद", "iast": "pāda"}, "sense": {"dict": "mw", "headword": "pāda", "gloss": "the foot"}, "meaning": {"en": "foot", "hi": "पाद"}}
+   ],
+   "meaning": {
+    "en": "the Source of the four, the Knower of the four Vedas, the One-footed, i.e. Viṣṇu",
+    "hi": "चारों के उद्गम, चारों वेदों के ज्ञाता, एक पाद वाले, अर्थात् विष्णु"
+   },
+   "literal": {
+    "en": "origin of four, knower of four Vedas, having one foot",
+    "hi": "चार का उद्गम, चार वेदों को जानने वाले, एक पैर वाले"
+   },
+   "epithet": true,
+   "notes": {
+    "en": "One display word holding three names: caturbhāvaḥ, caturvedavit, ekapāt. Which four arise from Him the words do not say; tradition names them.",
+    "hi": "एक ही शब्द में तीन नाम: चतुर्भावः, चतुर्वेदवित्, एकपात्। उनसे कौन-से चार उत्पन्न होते हैं, यह शब्द नहीं बताते; परम्परा उन्हें गिनाती है।"
+   },
+   "aside": {
+    "en": "*Bhāva* is coming to be, and also a birthplace. Tradition names the four that arise from Him: dharma, wealth, pleasure and freedom, the four aims of life.",
+    "hi": "*भाव* यानी होना, और जन्मस्थान भी। परम्परा बताती है कि उनसे कौन-से चार उत्पन्न होते हैं: धर्म, अर्थ, काम और मोक्ष, जीवन के चार पुरुषार्थ।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "the Source of the four aims of life: dharma, wealth, pleasure and freedom (for caturbhāva)", "hi": "धर्म, अर्थ, काम और मोक्ष, इन चार पुरुषार्थों के उत्पत्ति-स्थान (चतुर्भाव)"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 770), swami-krishnananda-vishnu-sahasranama and gita-press-vishnu-sahasranama-hindi agree. The traditional explanation."
+    },
+    {
+     "reading": {"en": "He who fills the whole universe with one portion of Himself (for ekapāt)", "hi": "जो एक पाद (अंश) से समस्त विश्व में व्याप्त हैं (एकपात्)"},
+     "note": "gita-press-vishnu-sahasranama-hindi (name 772); sastry-1927-vishnu-sahasranama-shankara-bhashya cites 'All beings are his foot' and Gītā 10.42. MW pāda: 'a quarter, a fourth part'."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-catur", "mw-bhaava", "mw-caturveda", "mw-veda", "mw-vedavid", "mw-eka", "mw-pada", "mw-paad", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]
+ }
+}

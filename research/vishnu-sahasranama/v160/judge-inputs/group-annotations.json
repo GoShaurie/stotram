@@ -1,0 +1,476 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-bhu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhū' (SLP1 key: BU)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BU"
+   },
+   {
+    "id": "mw-uttama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'uttama' (SLP1 key: uttama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=uttama"
+   },
+   {
+    "id": "mw-aksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'akṣa' (SLP1 key: akza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=akza"
+   },
+   {
+    "id": "mw-nabhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nābhi' (SLP1 key: nABi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nABi"
+   },
+   {
+    "id": "mw-sura",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sura' (SLP1 key: sura)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sura"
+   },
+   {
+    "id": "mw-padmanabha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'padmanābha' (SLP1 key: padmanABa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=padmanABa"
+   },
+   {
+    "id": "mw-padma",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'padma' (SLP1 key: padma)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=padma"
+   },
+   {
+    "id": "mw-janardana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'janārdana' (SLP1 key: janArdana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=janArdana"
+   },
+   {
+    "id": "mw-ard",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ard' (SLP1 key: ard)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ard"
+   },
+   {
+    "id": "mw-jana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jana' (SLP1 key: jana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jana"
+   },
+   {
+    "id": "mw-bhakta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhakta' (SLP1 key: Bakta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Bakta"
+   },
+   {
+    "id": "mw-anurakta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anurakta' (SLP1 key: anurakta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anurakta"
+   },
+   {
+    "id": "mw-pattra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pattra' (SLP1 key: pattra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pattra"
+   },
+   {
+    "id": "mw-surottama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'surottama' (SLP1 key: surottama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=surottama"
+   },
+   {
+    "id": "mw-tratr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'trātṛ' (SLP1 key: trAtf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=trAtf"
+   },
+   {
+    "id": "mw-vishala",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśāla' (SLP1 key: viSAla)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSAla"
+   },
+   {
+    "id": "mw-vishalaksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśālākṣa' (SLP1 key: viSAlAkza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSAlAkza"
+   },
+   {
+    "id": "mw-ranj",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'rañj' (SLP1 key: raYj)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=raYj"
+   },
+   {
+    "id": "mw-trai",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'trai' (SLP1 key: trE)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=trE"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v160",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "पद्मपत्रविशालाक्ष", "iast": "padmapatraviśālākṣa"}, {"id": "w2", "text": "पद्मनाभ", "iast": "padmanābha"}, {"id": "w3", "text": "सुरोत्तम", "iast": "surottama"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "भक्तानामनुरक्तानां", "iast": "bhaktānāmanuraktānāṃ"},
+     {"id": "w5", "text": "त्राता", "iast": "trātā"},
+     {"id": "w6", "text": "भव", "iast": "bhava"},
+     {"id": "w7", "text": "जनार्दन", "iast": "janārdana"}
+    ],
+    "end": "॥ १६० ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w5", "w6"],
+    "kind": "context",
+    "body": {
+     "en": "A new voice. Until now Bhīṣma has been teaching and Yudhiṣṭhira listening ([verse 139](#v139-a1)). Here Arjuna speaks. He asks no question: he calls the Lord by four names and makes one request, two words long: *trātā bhava*, 'be the protector'. *Trātṛ* grows from *trai*, 'to protect, to rescue'. In the next verse the Lord answers him. These lines are found only in some manuscripts of the epic, and the recited hymn keeps them.",
+     "hi": "एक नई आवाज़। अब तक भीष्म सिखा रहे थे और युधिष्ठिर सुन रहे थे ([श्लोक 139](#v139-a1))। यहाँ अर्जुन बोलते हैं। वे कोई प्रश्न नहीं पूछते: भगवान को चार नामों से पुकारते हैं और बस दो शब्दों की एक विनती करते हैं: *त्राता भव*, 'रक्षक बनिए'। *त्रातृ* शब्द *त्रै* से बना है, जिसका अर्थ है बचाना, रक्षा करना। अगले श्लोक में भगवान उन्हें उत्तर देते हैं। ये पंक्तियाँ महाभारत की केवल कुछ पाण्डुलिपियों में मिलती हैं, और पाठ की परम्परा इन्हें साथ रखती है।"
+    },
+    "citations": [
+     {"source": "mbh-critical-edition-13-135", "locator": "13,135.142d*635, line 0", "quote": "arjuna uvāca"},
+     {"source": "mbh-critical-edition-13-135", "locator": "13,135.142d*635, line 2", "quote": "śrībhagavān uvāca"},
+     {"source": "mbh-kumbhakonam-13-254", "locator": "13.254.145", "quote": "अर्जुन उवाच।"},
+     {"source": "wikisource-vishnu-sahasranama-stotram", "locator": "phalaśruti śloka 23", "quote": "अर्जुन उवाच।"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "phalaśruti verse 23", "quote": "Arjuna said"},
+     {"source": "mw-trai", "locator": "MW trai, p. 462", "quote": "to protect, preserve, cherish, defend, rescue from"},
+     {"source": "mw-tratr", "locator": "MW trātṛ, p. 457", "quote": "a protector, defender"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w4"],
+    "kind": "wordplay",
+    "body": {
+     "en": "Two words for the ones He is asked to guard. A *bhakta* is devoted: loyal, worshipping, serving ([verse 148](#v148-a1)). *Anurakta* goes a step further. *Rakta* comes from *rañj*, 'to be dyed, to take on colour', a verb that also means to be charmed, to fall in love. The *anurakta* has taken on that colour: drawn to Him, fond of Him. The word can also mean 'beloved', so it is heard both ways: those who love Him, and those He holds dear.",
+     "hi": "जिनकी रक्षा माँगी गई है, उनके लिए दो शब्द। *भक्त* वह है जो समर्पित है: निष्ठावान, पूजा और सेवा करने वाला ([श्लोक 148](#v148-a1))। *अनुरक्त* एक कदम आगे है। *रक्त* *रञ्ज्* से बना है, जिसका अर्थ है रंग में रंगना, और यही धातु मोहित होने, प्रेम में पड़ने का भी अर्थ देती है। *अनुरक्त* उसी रंग में रंग गया है: उनकी ओर खिंचा, उनसे प्रेम करने वाला। इस शब्द का अर्थ 'प्रिय' भी है, इसलिए यह दोनों तरह सुना जाता है: जो उनसे प्रेम करते हैं, और जो उन्हें प्रिय हैं।"
+    },
+    "citations": [
+     {"source": "mw-bhakta", "locator": "MW bhakta, p. 743", "quote": "attached or devoted to, loyal, faithful, honouring, worshipping, serving"},
+     {"source": "mw-ranj", "locator": "MW rañj, p. 861", "quote": "to be dyed or coloured"},
+     {"source": "mw-ranj", "locator": "MW rañj, p. 861", "quote": "fall in love with"},
+     {"source": "mw-anurakta", "locator": "MW anurakta, p. 37", "quote": "fond of, attached, pleased"},
+     {"source": "mw-anurakta", "locator": "MW anurakta, p. 37", "quote": "beloved."}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [{"refs": ["w1"], "text": "O You whose eyes are wide as lotus petals,"}, {"refs": ["w2"], "text": "O Padmanābha,"}, {"refs": ["w3"], "text": "best of the gods,"}],
+     [
+      {"refs": ["x1"], "text": "(You)"},
+      {"refs": ["w6"], "text": "be"},
+      {"refs": ["w5"], "text": "the protector"},
+      {"refs": ["w4"], "text": "of the devotees who love You,"},
+      {"refs": ["w7"], "text": "O Janārdana."}
+     ]
+    ],
+    "bhavartha": "Arjuna calls on the Lord by His names: You whose eyes are wide as lotus petals, You with the lotus at Your navel, best of the gods, Janārdana. Then he asks one thing: be the protector of the devotees who are given to You and love You."
+   },
+   "hi": {
+    "lines": [
+     [{"refs": ["w1"], "text": "हे कमल की पंखुड़ियों-से विशाल नेत्रों वाले,"}, {"refs": ["w2"], "text": "हे पद्मनाभ,"}, {"refs": ["w3"], "text": "हे देवताओं में श्रेष्ठ,"}],
+     [{"refs": ["w7"], "text": "हे जनार्दन,"}, {"refs": ["x1"], "text": "आप"}, {"refs": ["w4"], "text": "अपने प्रेमी भक्तों के"}, {"refs": ["w5"], "text": "रक्षक"}, {"refs": ["w6"], "text": "बनिए।"}]
+    ],
+    "bhavartha": "अर्जुन भगवान को उनके नामों से पुकारते हैं: कमल की पंखुड़ियों-से विशाल नेत्रों वाले, जिनकी नाभि में कमल है, देवताओं में श्रेष्ठ जनार्दन! फिर वे एक ही बात माँगते हैं: जो भक्त आपके हो चुके हैं और आपसे प्रेम करते हैं, उनके रक्षक बनिए।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "पद्म", "iast": "padma"}, {"sa": "पत्र", "iast": "patra"}, {"sa": "विशाल", "iast": "viśāla"}, {"sa": "अक्ष", "iast": "akṣa"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "The final a of viśāla and the first a of akṣa merge into one long ā: viśāla + akṣa → viśālākṣa.",
+       "hi": "विशाल का अन्तिम 'अ' और अक्ष का पहला 'अ' मिलकर 'आ' बन जाते हैं: विशाल + अक्ष → विशालाक्ष।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पद्म",
+      "iast": "padma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पद्म", "iast": "padma"},
+      "sense": {"dict": "mw", "headword": "padma", "gloss": "a lotus"},
+      "meaning": {"en": "lotus", "hi": "कमल"}
+     },
+     {
+      "sa": "पत्र",
+      "iast": "patra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "पत्र", "iast": "patra"},
+      "sense": {"dict": "mw", "headword": "pattra", "gloss": "a leaf, petal"},
+      "meaning": {"en": "petal", "hi": "पंखुड़ी"}
+     },
+     {
+      "sa": "विशाल",
+      "iast": "viśāla",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "विशाल", "iast": "viśāla"},
+      "sense": {"dict": "mw", "headword": "viśāla", "gloss": "spacious, extensive, broad, wide, large"},
+      "meaning": {"en": "wide", "hi": "विशाल"}
+     },
+     {
+      "sa": "अक्ष",
+      "iast": "akṣa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अक्ष", "iast": "akṣa"},
+      "sense": {"dict": "mw", "headword": "akṣa", "gloss": "the eye"},
+      "meaning": {"en": "eye", "hi": "नेत्र"}
+     }
+    ],
+    "meaning": {"en": "O You whose eyes are wide as lotus petals, i.e. Viṣṇu", "hi": "हे कमल की पंखुड़ियों-से विशाल नेत्रों वाले, अर्थात् विष्णु"},
+    "literal": {"en": "O lotus-petal-wide-eyed one", "hi": "हे कमल-पत्र-से विशाल नेत्रों वाले"},
+    "epithet": true,
+    "aside": {
+     "en": "Lotus eyes came before as *puṇḍarīkākṣa* ([verse 14](#v14-a3)); here the picture is the petal itself, long and wide.",
+     "hi": "कमल-नेत्र पहले *पुण्डरीकाक्ष* में आए थे ([श्लोक 14](#v14-a3)); यहाँ चित्र पंखुड़ी का है, लम्बी और चौड़ी।"
+    },
+    "confidence": "high",
+    "sources": ["mw-padma", "mw-pattra", "mw-vishala", "mw-aksha", "mw-vishalaksha", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "पद्म", "iast": "padma"}, {"sa": "नाभ", "iast": "nābha"}],
+    "components": [
+     {
+      "sa": "पद्म",
+      "iast": "padma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पद्म", "iast": "padma"},
+      "sense": {"dict": "mw", "headword": "padma", "gloss": "a lotus"},
+      "meaning": {"en": "lotus", "hi": "कमल"}
+     },
+     {
+      "sa": "नाभ",
+      "iast": "nābha",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "नाभि", "iast": "nābhi"},
+      "formation": "nābhi shortened to nābha at the end of the compound",
+      "sense": {"dict": "mw", "headword": "nābhi", "gloss": "the navel"},
+      "meaning": {"en": "navel", "hi": "नाभि"}
+     }
+    ],
+    "meaning": {"en": "O Padmanābha, You with the lotus at Your navel", "hi": "हे पद्मनाभ, जिनकी नाभि में कमल है"},
+    "epithet": true,
+    "aside": {"en": "The lotus that grows from His navel, the one Brahmā the creator sat in ([verse 35](#v35-a1)).", "hi": "उनकी नाभि से उगा कमल, जिसमें सृष्टिकर्ता ब्रह्मा बैठे थे ([श्लोक 35](#v35-a1))।"},
+    "confidence": "medium",
+    "sources": ["mw-padmanabha", "mw-padma", "mw-nabhi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "सुर", "iast": "sura"}, {"sa": "उत्तम", "iast": "uttama"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + u → o",
+      "explanation": {"en": "The final a of sura and the u of uttama merge into o: sura + uttama → surottama.", "hi": "सुर का अन्तिम 'अ' और उत्तम का 'उ' मिलकर 'ओ' बन जाते हैं: सुर + उत्तम → सुरोत्तम।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "सुर",
+      "iast": "sura",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "सुर", "iast": "sura"},
+      "sense": {"dict": "mw", "headword": "sura", "gloss": "a god, divinity, deity"},
+      "meaning": {"en": "god", "hi": "देवता"}
+     },
+     {
+      "sa": "उत्तम",
+      "iast": "uttama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "उत्तम", "iast": "uttama"},
+      "sense": {"dict": "mw", "headword": "uttama", "gloss": "best, excellent"},
+      "meaning": {"en": "best", "hi": "श्रेष्ठ"}
+     }
+    ],
+    "meaning": {"en": "O best of the gods, i.e. Viṣṇu", "hi": "हे देवताओं में श्रेष्ठ, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-surottama", "mw-sura", "mw-uttama", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "भक्तानाम्", "iast": "bhaktānām"}, {"sa": "अनुरक्तानाम्", "iast": "anuraktānām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + t → ṃ t",
+      "explanation": {
+       "en": "The final m of anuraktānām becomes the nasal dot ṃ before the t of trātā (next word): anuraktānām trātā → anuraktānāṃ trātā. Inside the word, the m of bhaktānām simply joins the a that follows: bhaktānāmanuraktānāṃ.",
+       "hi": "अनुरक्तानाम् का अन्तिम 'म्' आगे के 'त' (त्राता) से पहले अनुस्वार बन जाता है: अनुरक्तानां त्राता। शब्द के भीतर भक्तानाम् का 'म्' आगे के 'अ' से जुड़ जाता है: भक्तानामनुरक्तानां।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "भक्त",
+      "iast": "bhakta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "भज्", "iast": "bhaj", "gana": 1, "gloss": {"en": "to serve, to worship", "hi": "भजना, सेवा करना"}},
+      "formation": "√bhaj + kta (done-to/having-done form)",
+      "sense": {"dict": "mw", "headword": "bhakta", "gloss": "attached or devoted to, loyal, faithful, honouring, worshipping, serving"},
+      "meaning": {"en": "devotees", "hi": "भक्त"}
+     },
+     {
+      "sa": "अनुरक्त",
+      "iast": "anurakta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "रञ्ज्", "iast": "rañj", "gana": 1, "prefixes": ["anu"], "gloss": {"en": "to be coloured, to be charmed", "hi": "रंगना, अनुरक्त होना"}},
+      "formation": "anu + √rañj + kta",
+      "sense": {"dict": "mw", "headword": "anurakta", "gloss": "fond of, attached, pleased"},
+      "meaning": {"en": "loving", "hi": "प्रेमी"}
+     }
+    ],
+    "meaning": {"en": "of the devotees who love (You, i.e. the Lord)", "hi": "(आपसे, अर्थात् भगवान से) प्रेम करने वाले भक्तों के"},
+    "literal": {"en": "of the devoted, of the attached", "hi": "भक्तों के, अनुरक्तों के"},
+    "alternatives": [
+     {
+      "reading": {"en": "of the devotees who are dear (to You)", "hi": "(आपके) प्रिय भक्तों के"},
+      "note": "mw-anurakta also gives 'beloved'; the plain sense here, matching the translation, is 'fond of, attached'."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-bhakta", "mw-anurakta", "mw-ranj", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "त्राता", "iast": "trātā"}],
+    "components": [
+     {
+      "sa": "त्रातृ",
+      "iast": "trātṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "त्रै", "iast": "trai", "gana": 1, "gloss": {"en": "to protect, to rescue", "hi": "रक्षा करना, बचाना"}},
+      "formation": "√trai + tṛc (the one who does it)",
+      "sense": {"dict": "mw", "headword": "trātṛ", "gloss": "a protector, defender, one who saves from"},
+      "meaning": {"en": "protector", "hi": "रक्षक"}
+     }
+    ],
+    "meaning": {"en": "the protector", "hi": "रक्षक"},
+    "confidence": "high",
+    "sources": ["mw-tratr", "mw-trai", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "भव", "iast": "bhava"}],
+    "components": [
+     {
+      "sa": "भव",
+      "iast": "bhava",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to become, to be", "hi": "होना"}},
+      "formation": "loṭ, second person singular: a request, 'be!'",
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "to become, be"},
+      "meaning": {"en": "be", "hi": "बनिए"}
+     }
+    ],
+    "meaning": {"en": "be (You, i.e. the Lord)", "hi": "(आप, अर्थात् भगवान) बनिए"},
+    "notes": {"en": "Here bhava is the verb 'be!', a request to the one addressed, not the name Bhava.", "hi": "यहाँ भव क्रिया है, 'होइए/बनिए', सम्बोधित से विनती; यह 'भव' नाम नहीं है।"},
+    "confidence": "high",
+    "sources": ["mw-bhu", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "जन", "iast": "jana"}, {"sa": "अर्दन", "iast": "ardana"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "The final a of jana and the a of ardana merge into one long ā: jana + ardana → janārdana.", "hi": "जन का अन्तिम 'अ' और अर्दन का 'अ' मिलकर 'आ' बन जाते हैं: जन + अर्दन → जनार्दन।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "जन",
+      "iast": "jana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "जन", "iast": "jana"},
+      "sense": {"dict": "mw", "headword": "jana", "gloss": "creature, living being, man, person"},
+      "meaning": {"en": "people", "hi": "लोग"}
+     },
+     {
+      "sa": "अर्दन",
+      "iast": "ardana",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "अर्द्", "iast": "ard", "gana": 1, "gloss": {"en": "to stir up, to strike", "hi": "झकझोरना, पीड़ा देना"}},
+      "sense": {"dict": "mw", "headword": "ard", "gloss": "to make agitated, stir up"},
+      "meaning": {"en": "stirring", "hi": "झकझोरने वाला"}
+     }
+    ],
+    "meaning": {"en": "O Janārdana, i.e. Viṣṇu-Kṛṣṇa", "hi": "हे जनार्दन, अर्थात् विष्णु-कृष्ण"},
+    "epithet": true,
+    "aside": {
+     "en": "Janārdana came as a name before ([verse 43](#v43-a1)), where *ard* pulls two ways: to stir people, or to strike them down.",
+     "hi": "जनार्दन नाम पहले आ चुका है ([श्लोक 43](#v43-a1)), जहाँ *अर्द्* के दो अर्थ हैं: लोगों को झकझोरना, या उन्हें मार गिराना।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-janardana", "mw-jana", "mw-ard", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

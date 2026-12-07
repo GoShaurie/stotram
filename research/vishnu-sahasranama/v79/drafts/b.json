@@ -1,0 +1,422 @@
+{
+ "id": "v79",
+ "number": 79,
+ "kind": "verse",
+ "concepts": ["divine-names", "maya", "lord-as-time"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "स्वापनः", "iast": "svāpanaḥ"},
+    {"id": "w2", "text": "स्ववशो", "iast": "svavaśo"},
+    {"id": "w3", "text": "व्यापी", "iast": "vyāpī"},
+    {"id": "w4", "text": "नैकात्मा", "iast": "naikātmā"},
+    {"id": "w5", "text": "नैककर्मकृत्", "iast": "naikakarmakṛt"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w6", "text": "वत्सरो", "iast": "vatsaro"},
+    {"id": "w7", "text": "वत्सलो", "iast": "vatsalo"},
+    {"id": "w8", "text": "वत्सी", "iast": "vatsī"},
+    {"id": "w9", "text": "रत्नगर्भो", "iast": "ratnagarbho"},
+    {"id": "w10", "text": "धनेश्वरः", "iast": "dhaneśvaraḥ"}
+   ],
+   "end": "॥ ७९ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w2"],
+   "iast": "sva-vaśa",
+   "type": "bahuvrīhi",
+   "subtype": "samānādhikaraṇa",
+   "vigraha": "स्वः वशः यस्य सः",
+   "meaning": {"en": "He whose control is His own, the Self-ruled", "hi": "जिनका वश अपना ही है, स्वतन्त्र"}
+  },
+  "c2": {
+   "members": ["w4"],
+   "iast": "naika-ātman",
+   "type": "bahuvrīhi",
+   "subtype": "samānādhikaraṇa",
+   "vigraha": "नैके आत्मानः यस्य सः",
+   "meaning": {"en": "He whose self is not one, of manifold nature", "hi": "जिनका स्वरूप एक नहीं, अनेक स्वरूपों वाले"},
+   "note": {"en": "naika is itself na 'not' + eka 'one': 'not one', so 'many'. ātman 'self, nature' ends the name.", "hi": "नैक स्वयं न 'नहीं' + एक से बना है: 'एक नहीं', अर्थात् 'अनेक'। नाम के अन्त में आत्मन् 'स्वरूप' है।"}
+  },
+  "c3": {
+   "members": ["w5"],
+   "iast": "naika-karma-kṛt",
+   "type": "upapada",
+   "structure": "((naika-karma)-kṛt)",
+   "vigraha": "नैकानि कर्माणि = नैककर्माणि, तानि करोति इति",
+   "meaning": {"en": "the Doer of many deeds", "hi": "अनेक कर्म करने वाले"},
+   "note": {"en": "naika-karman 'deeds that are not one, many deeds' is the object of kṛt 'doer', which stands only at the end of a compound; karman shortens to karma inside it.", "hi": "नैक-कर्मन् 'जो एक नहीं, ऐसे अनेक कर्म' कृत् 'करने वाला' का कर्म है; कृत् केवल समास के अन्त में आता है, और समास के भीतर कर्मन् 'कर्म' बन जाता है।"}
+  },
+  "c4": {
+   "members": ["w9"],
+   "iast": "ratna-garbha",
+   "type": "bahuvrīhi",
+   "subtype": "vyadhikaraṇa",
+   "vigraha": "रत्नानि गर्भे यस्य सः",
+   "meaning": {"en": "He who holds jewels within, the Jewel-wombed", "hi": "जिनके गर्भ में रत्न हैं"}
+  },
+  "c5": {
+   "members": ["w10"],
+   "iast": "dhana-īśvara",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "धनानाम् ईश्वरः",
+   "meaning": {"en": "the Lord of wealth", "hi": "धन के स्वामी"}
+  }
+ },
+ "padas": [
+  {"id": "p1", "words": ["w1"], "sa": "स्वापनः", "iast": "svāpanaḥ", "morph": {"type": "subanta", "stem": {"sa": "स्वापन", "iast": "svāpana"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "x1"},
+  {"id": "p2", "words": ["w2"], "sa": "स्ववशः", "iast": "svavaśaḥ", "morph": {"type": "subanta", "stem": {"sa": "स्ववश", "iast": "svavaśa"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "x1"},
+  {"id": "p3", "words": ["w3"], "sa": "व्यापी", "iast": "vyāpī", "morph": {"type": "subanta", "stem": {"sa": "व्यापिन्", "iast": "vyāpin"}, "gender": "masculine", "case": "nominative", "number": "singular", "krt": {"dhatu": {"sa": "आप्", "iast": "āp", "gana": 5}, "prefixes": ["vi"], "suffix": "ṇini"}}, "role": "samānādhikaraṇa", "head": "x1"},
+  {"id": "p4", "words": ["w4"], "sa": "नैकात्मा", "iast": "naikātmā", "morph": {"type": "subanta", "stem": {"sa": "नैकात्मन्", "iast": "naikātman"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "x1"},
+  {"id": "p5", "words": ["w5"], "sa": "नैककर्मकृत्", "iast": "naikakarmakṛt", "morph": {"type": "subanta", "stem": {"sa": "नैककर्मकृत्", "iast": "naikakarmakṛt"}, "gender": "masculine", "case": "nominative", "number": "singular", "krt": {"dhatu": {"sa": "कृ", "iast": "kṛ", "gana": 8}, "prefixes": [], "suffix": "kvip"}}, "role": "samānādhikaraṇa", "head": "x1"},
+  {"id": "p6", "words": ["w6"], "sa": "वत्सरः", "iast": "vatsaraḥ", "morph": {"type": "subanta", "stem": {"sa": "वत्सर", "iast": "vatsara"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "x1"},
+  {"id": "p7", "words": ["w7"], "sa": "वत्सलः", "iast": "vatsalaḥ", "morph": {"type": "subanta", "stem": {"sa": "वत्सल", "iast": "vatsala"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "x1"},
+  {"id": "p8", "words": ["w8"], "sa": "वत्सी", "iast": "vatsī", "morph": {"type": "subanta", "stem": {"sa": "वत्सिन्", "iast": "vatsin"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "x1"},
+  {"id": "p9", "words": ["w9"], "sa": "रत्नगर्भः", "iast": "ratnagarbhaḥ", "morph": {"type": "subanta", "stem": {"sa": "रत्नगर्भ", "iast": "ratnagarbha"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "x1"},
+  {"id": "p10", "words": ["w10"], "sa": "धनेश्वरः", "iast": "dhaneśvaraḥ", "morph": {"type": "subanta", "stem": {"sa": "धनेश्वर", "iast": "dhaneśvara"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "x1"}
+ ],
+ "adhyahara": [
+  {"id": "x1", "sa": "सः", "iast": "saḥ", "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "kartā", "head": "x2", "meaning": {"en": "He, i.e. Viṣṇu, the One praised", "hi": "वे, अर्थात् विष्णु, जिनकी स्तुति हो रही है"}},
+  {"id": "x2", "sa": "अस्ति", "iast": "asti", "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"}, "role": "kriyā", "head": null, "meaning": {"en": "is", "hi": "हैं"}}
+ ],
+ "anvaya": ["x1", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "x2"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["x1"], "text": "He"},
+     {"refs": ["x2"], "text": "is"},
+     {"refs": ["w1"], "text": "the One who puts to sleep,"},
+     {"refs": ["w2"], "text": "the Self-ruled,"},
+     {"refs": ["w3"], "text": "the All-pervading,"},
+     {"refs": ["w4"], "text": "He whose self is not one,"},
+     {"refs": ["w5"], "text": "the Doer of many deeds;"}
+    ],
+    [
+     {"refs": ["w6"], "text": "the Year,"},
+     {"refs": ["w7"], "text": "the Loving One,"},
+     {"refs": ["w8"], "text": "the One who has calves,"},
+     {"refs": ["w9"], "text": "the One who holds jewels within,"},
+     {"refs": ["w10"], "text": "the Lord of wealth."}
+    ]
+   ],
+   "bhavartha": "He puts beings to sleep, and He answers to no will but His own. He spreads through everything. He is not one but many, and the deeds He does are many. He is the Year. He is full of tender love, and the calves, the little ones, are His. Jewels lie deep within Him, and all wealth is His to rule."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["x1"], "text": "वे"},
+     {"refs": ["w1"], "text": "सुलाने वाले,"},
+     {"refs": ["w2"], "text": "स्वतन्त्र (अपने ही वश में),"},
+     {"refs": ["w3"], "text": "सर्वव्यापी,"},
+     {"refs": ["w4"], "text": "जिनका स्वरूप एक नहीं, अनेक है,"},
+     {"refs": ["w5"], "text": "अनेक कर्म करने वाले,"}
+    ],
+    [
+     {"refs": ["w6"], "text": "वर्ष-रूप,"},
+     {"refs": ["w7"], "text": "स्नेह से भरे,"},
+     {"refs": ["w8"], "text": "बछड़ों वाले,"},
+     {"refs": ["w9"], "text": "भीतर रत्न धारण करने वाले"},
+     {"refs": ["w10"], "text": "और धन के स्वामी"},
+     {"refs": ["x2"], "text": "हैं।"}
+    ]
+   ],
+   "bhavartha": "वे प्राणियों को सुला देते हैं, और अपनी ही इच्छा के अधीन हैं, किसी और के नहीं। वे सब में फैले हुए हैं। वे एक नहीं, अनेक हैं, और उनके कर्म भी अनेक हैं। वे ही वर्ष हैं। उनका हृदय कोमल स्नेह से भरा है, और बछड़े, ये नन्हे, उन्हीं के हैं। उनके भीतर गहरे रत्न छिपे हैं, और सारा धन उन्हीं के अधीन है।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1"],
+   "kind": "theology",
+   "body": {
+    "en": "A name that lulls the world to sleep. *Svāpana* comes from *svap*, 'to sleep', in the form that means 'to make someone sleep'. In the traditional explanation the sleep is a forgetting: by His *māyā* He lets beings forget what they truly are. The same explanation also places it at the world's dissolution, when He lays every creature down in the sleep of not-knowing.",
+    "hi": "एक नाम, जो संसार को सुला देता है। *स्वापन* *स्वप्* 'सोना' से बना है, उस रूप में जिसका अर्थ है 'किसी को सुलाना'। परम्परागत व्याख्या में यह नींद एक भूल है: अपनी *माया* से वे जीवों को उनका सच्चा स्वरूप भुला देते हैं। यही व्याख्या इसे प्रलय के समय से भी जोड़ती है, जब वे सब प्राणियों को अज्ञान की नींद में सुला देते हैं।"
+   },
+   "citations": [
+    {"source": "mw-svapana", "locator": "MW svāpana, p. 1280,3", "quote": "causing to sleep, making sleepy"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.63, name 465", "quote": "He renders, through his Maya, his Egos oblivious of their nature."},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 50, name 465", "quote": "One who enfolds the Jivas in the sleep of Ajnana."},
+    {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "verse 63, name 465", "quote": "प्रलयकालमे समस्त प्राणियाँको"},
+    {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "verse 63, name 465", "quote": "अज्ञाननिद्रामें शयन करानेवाले"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w6", "w7", "w8"],
+   "kind": "wordplay",
+   "body": {
+    "en": "Say them aloud: *vatsaro vatsalo vatsī*. Three names grow from one sound, *vatsa*: a calf or a child, and also a year. *Vatsara* is the Year. *Vatsala* is the love of a cow for her calf, and so any tender love. *Vatsī* is one who has calves, little ones of his own. The traditional explanation reads them as: He in whom all dwell, loving to His devotees, the Father whose children are all beings; or Kṛṣṇa, tending the calves in Vṛndāvana.",
+    "hi": "इन्हें बोलकर देखिए: *वत्सरो वत्सलो वत्सी*। तीन नाम एक ही ध्वनि *वत्स* से निकलते हैं: बछड़ा या बच्चा, और वर्ष भी। *वत्सर* है वर्ष। *वत्सल* है गाय का अपने बछड़े के प्रति प्रेम, और फिर कोई भी कोमल प्रेम। *वत्सी* वह है जिसके बछड़े हैं, अपने नन्हे। परम्परागत व्याख्या इन्हें यों पढ़ती है: वे जिनमें सब बसते हैं, भक्तों के परम स्नेही, जगत् के पिता जिनकी संतान सब प्राणी हैं; या कृष्ण, जो वृन्दावन में बछड़ों को पालते थे।"
+   },
+   "citations": [
+    {"source": "mw-vatsa", "locator": "MW vatsa, p. 915,3", "quote": "a calf, the young of any animal, offspring, child"},
+    {"source": "mw-vatsa", "locator": "MW vatsa, p. 915,3", "quote": "a year (see tri-v˚)"},
+    {"source": "mw-vatsara", "locator": "MW vatsara, p. 916,1", "quote": "a year, Mn."},
+    {"source": "mw-vatsala", "locator": "MW vatsala, p. 916,1", "quote": "a cow longing for her calf"},
+    {"source": "mw-vatsin", "locator": "MW vatsin, p. 916,1", "quote": "having a calf, RV."},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.63, name 470", "quote": "The abode of all (Vatsarah)."},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.63, name 471", "quote": "Towards His devotees."},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.63, name 472", "quote": "All beings are his children in his aspect as the Father of the Universe."},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 50, name 470", "quote": "One in whom everything dwells."},
+    {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "verse 63, name 471", "quote": "भक्तोके परम स्नेही"},
+    {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "verse 63, name 472", "quote": "बछड़ोंका पालन"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a3",
+   "refs": ["w9", "w10"],
+   "kind": "context",
+   "body": {
+    "en": "The verse ends among riches. *Ratna* is a jewel; *garbha* is a womb, the inside of a thing. *Ratna-garbha* is 'with jewels inside', and the word also names the sea, which hides gems in its depths. The traditional explanation reads it so: He is the ocean, store of every jewel. *Dhaneśvara* is the lord (*īśvara*) of wealth (*dhana*). Both words are also names of Kubera, the treasure-lord; here they are Viṣṇu's.",
+    "hi": "श्लोक रत्नों और धन के बीच पूरा होता है। *रत्न* है मणि; *गर्भ* है कोख, किसी वस्तु का भीतरी भाग। *रत्न-गर्भ* यानी 'जिसके भीतर रत्न हैं', और यह शब्द समुद्र का भी नाम है, जिसकी गहराई में रत्न छिपे रहते हैं। परम्परागत व्याख्या इसे यों पढ़ती है: वे स्वयं समुद्र हैं, सब रत्नों का भण्डार। *धनेश्वर* है धन (*धन*) के स्वामी (*ईश्वर*)। ये दोनों शब्द कुबेर के भी नाम हैं, जो धन के स्वामी हैं; यहाँ ये विष्णु के नाम हैं।"
+   },
+   "citations": [
+    {"source": "mw-ratna", "locator": "MW ratna, p. 864,2", "quote": "a jewel, gem, treasure, precious stone"},
+    {"source": "mw-garbha", "locator": "MW garbha, p. 349,2", "quote": "the inside, middle, interior of anything"},
+    {"source": "mw-ratnagarbha", "locator": "MW ratna-garbha, p. 864,2", "quote": "filled with precious stones, containing jewels"},
+    {"source": "mw-ratnagarbha", "locator": "MW ratna-garbha, p. 864,2", "quote": "m. the sea, L."},
+    {"source": "mw-ratnagarbha", "locator": "MW ratna-garbha, p. 864,2", "quote": "N. of Kubera, L."},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.63, name 473", "quote": "This means the ocean being the store of all jewels."},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 50, name 473", "quote": "The Ocean is so called because gems are found in its depths."},
+    {"source": "mw-dhaneshvara", "locator": "MW dhaneśvara, p. 508,3", "quote": "‘treasure-lord’, N. of Kubera, MBh."},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 50, name 474", "quote": "One who is the Lord of all wealth."}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "स्वापनः", "iast": "svāpanaḥ"}],
+   "components": [
+    {
+     "sa": "स्वापन",
+     "iast": "svāpana",
+     "pos": "adjective",
+     "root": {"kind": "dhatu", "sa": "स्वप्", "iast": "svap", "gana": 2, "gloss": {"en": "to sleep", "hi": "सोना"}},
+     "formation": "√svap in its 'make (someone) sleep' form + -ana (one who does)",
+     "sense": {"dict": "mw", "headword": "svāpana", "gloss": "causing to sleep, making sleepy"},
+     "meaning": {"en": "one who puts to sleep", "hi": "सुलाने वाला"}
+    }
+   ],
+   "meaning": {"en": "the One who puts to sleep, i.e. Viṣṇu", "hi": "सुलाने वाले, अर्थात् विष्णु"},
+   "epithet": true,
+   "alternatives": [
+    {"reading": {"en": "He who, by His māyā, makes beings forget their own nature", "hi": "जो अपनी माया से जीवों को उनका स्वरूप भुला देते हैं"}, "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 465)."},
+    {"reading": {"en": "He who, at the dissolution, lays all beings in the sleep of not-knowing", "hi": "जो प्रलय के समय सब प्राणियों को अज्ञान की नींद में सुलाते हैं"}, "note": "gita-press-vishnu-sahasranama-hindi (name 465); swami-krishnananda-vishnu-sahasranama: 'enfolds the Jivas in the sleep of Ajnana'."}
+   ],
+   "confidence": "medium",
+   "sources": ["mw-svapana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w2": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "स्व", "iast": "sva"}, {"sa": "वशः", "iast": "vaśaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "aḥ + v → o + v",
+     "explanation": {"en": "The final -aḥ becomes -o before the v of vyāpī: svavaśaḥ + vyāpī → svavaśo vyāpī.", "hi": "अन्तिम '-अः' आगे के 'व' (व्यापी) से पहले '-ओ' बन जाता है: स्ववशः + व्यापी → स्ववशो व्यापी।"}
+    }
+   ],
+   "components": [
+    {"sa": "स्व", "iast": "sva", "pos": "adjective", "root": {"kind": "pratipadika", "sa": "स्व", "iast": "sva"}, "sense": {"dict": "mw", "headword": "sva", "gloss": "own, one's own"}, "meaning": {"en": "own", "hi": "अपना"}},
+    {"sa": "वश", "iast": "vaśa", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "वश", "iast": "vaśa"}, "sense": {"dict": "mw", "headword": "vaśa", "gloss": "will, wish, desire; authority, power, control"}, "meaning": {"en": "control", "hi": "वश"}}
+   ],
+   "meaning": {"en": "the Self-ruled, subject to His own will alone, i.e. Viṣṇu", "hi": "स्वतन्त्र, केवल अपने वश में रहने वाले, अर्थात् विष्णु"},
+   "literal": {"en": "whose control is His own", "hi": "जिनका वश अपना ही है"},
+   "epithet": true,
+   "aside": {"en": "*Sva* is 'own', *vaśa* 'will, control': He answers to His own will and nothing else. In the traditional explanation this is because He is the cause of the world's coming forth, its keeping and its ending.", "hi": "*स्व* यानी 'अपना', *वश* यानी 'इच्छा, अधिकार': वे केवल अपनी इच्छा के अधीन हैं, और किसी के नहीं। परम्परागत व्याख्या में, क्योंकि वे ही जगत् की उत्पत्ति, पालन और लय के कारण हैं।"},
+   "confidence": "medium",
+   "sources": ["mw-svavasha", "mw-sva", "mw-vasha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "व्यापी", "iast": "vyāpī"}],
+   "components": [
+    {
+     "sa": "व्यापिन्",
+     "iast": "vyāpin",
+     "pos": "adjective",
+     "root": {"kind": "dhatu", "sa": "आप्", "iast": "āp", "gana": 5, "prefixes": ["vi"], "gloss": {"en": "to reach through, to pervade", "hi": "व्याप्त होना"}},
+     "formation": "vi + √āp + -in (one who does)",
+     "sense": {"dict": "mw", "headword": "vyāpin", "gloss": "reaching through, pervading, spreading everywhere"},
+     "meaning": {"en": "pervading", "hi": "व्यापक"}
+    }
+   ],
+   "meaning": {"en": "the All-pervading, i.e. Viṣṇu", "hi": "सर्वव्यापी, अर्थात् विष्णु"},
+   "epithet": true,
+   "aside": {"en": "From *vi* + *āp*, 'to reach through'. He reaches through everything; the traditional explanation compares Him to space, which is everywhere at once.", "hi": "*वि* + *आप्* से, 'आर-पार पहुँचना'। वे सब में पहुँचे हुए हैं; परम्परागत व्याख्या उनकी तुलना आकाश से करती है, जो एक साथ हर जगह है।"},
+   "alternatives": [
+    {"reading": {"en": "He who, as the cause, pervades all that comes from Him", "hi": "जो कारण बनकर अपने सब कार्यों में व्याप्त हैं"}, "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 467), beside 'As the ether'."}
+   ],
+   "confidence": "medium",
+   "sources": ["mw-vyapin", "mw-vyap", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w4": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "नैक", "iast": "naika"}, {"sa": "आत्मा", "iast": "ātmā"}],
+   "sandhi": [
+    {
+     "name": "vṛddhi",
+     "rule": "a + e → ai",
+     "explanation": {"en": "na 'not' and eka 'one' merge: na + eka → naika, 'not one'.", "hi": "न 'नहीं' और एक मिलकर: न + एक → नैक, 'एक नहीं'।"}
+    },
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + ā → ā",
+     "explanation": {"en": "The a of naika and the ā of ātman merge into one long ā: naika + ātmā → naikātmā.", "hi": "नैक का 'अ' और आत्मा का 'आ' मिलकर एक लम्बा 'आ' बनते हैं: नैक + आत्मा → नैकात्मा।"}
+    }
+   ],
+   "components": [
+    {"sa": "नैक", "iast": "naika", "pos": "adjective", "root": {"kind": "pratipadika", "sa": "नैक", "iast": "naika"}, "formation": "na + eka ('not one')", "sense": {"dict": "mw", "headword": "naika", "gloss": "not one, more than one, various, manifold"}, "meaning": {"en": "many", "hi": "अनेक"}},
+    {"sa": "आत्मन्", "iast": "ātman", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"}, "sense": {"dict": "mw", "headword": "ātman", "gloss": "the individual soul, self; essence, nature"}, "meaning": {"en": "self", "hi": "स्वरूप"}}
+   ],
+   "meaning": {"en": "He of manifold nature, whose self is not one, i.e. Viṣṇu", "hi": "जिनका स्वरूप एक नहीं, अनेक है, अर्थात् विष्णु"},
+   "literal": {"en": "whose self is not one", "hi": "जिनकी आत्मा एक नहीं"},
+   "epithet": true,
+   "aside": {"en": "*Naika* is *na* + *eka*, 'not one', and so 'many'; *ātman* is self or nature. A sister name to *naika-rūpa*, 'not of one form' ([verse 58](#v58-a2)).", "hi": "*नैक* है *न* + *एक*, 'एक नहीं', अर्थात् 'अनेक'; *आत्मन्* है स्वरूप। *नैक-रूप*, 'एक रूप वाले नहीं', का सहोदर नाम ([श्लोक ५८](#v58-a2))।"},
+   "alternatives": [
+    {"reading": {"en": "He who appears in many forms, through the powers that carry out the world's coming forth and the rest", "hi": "जो जगत् की उत्पत्ति आदि करने वाली शक्तियों के रूप में अनेक रूपों में प्रकट होते हैं"}, "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 468); swami-krishnananda-vishnu-sahasranama (name 468)."},
+    {"reading": {"en": "He who takes many forms, age after age, to lift the world", "hi": "जो प्रत्येक युग में लोक-उद्धार के लिए अनेक रूप धारण करते हैं"}, "note": "gita-press-vishnu-sahasranama-hindi (name 468)."}
+   ],
+   "confidence": "medium",
+   "sources": ["mw-naikatman", "mw-naika", "mw-eka", "mw-atman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w5": {
+   "compound": "c3",
+   "padaccheda": [{"sa": "नैक", "iast": "naika"}, {"sa": "कर्म", "iast": "karma"}, {"sa": "कृत्", "iast": "kṛt"}],
+   "sandhi": [
+    {
+     "name": "vṛddhi",
+     "rule": "a + e → ai",
+     "explanation": {"en": "As in the name before, na 'not' and eka 'one' merge: na + eka → naika.", "hi": "पिछले नाम की तरह, न 'नहीं' और एक मिलकर: न + एक → नैक।"}
+    }
+   ],
+   "components": [
+    {"sa": "नैक", "iast": "naika", "pos": "adjective", "root": {"kind": "pratipadika", "sa": "नैक", "iast": "naika"}, "formation": "na + eka ('not one')", "sense": {"dict": "mw", "headword": "naika", "gloss": "not one, more than one, various, manifold"}, "meaning": {"en": "many", "hi": "अनेक"}},
+    {"sa": "कर्मन्", "iast": "karman", "pos": "noun", "gender": "neuter", "root": {"kind": "pratipadika", "sa": "कर्मन्", "iast": "karman"}, "sense": {"dict": "mw", "headword": "karman", "gloss": "act, action, performance; work, activity"}, "meaning": {"en": "deed", "hi": "कर्म"}},
+    {"sa": "कृत्", "iast": "kṛt", "pos": "adjective", "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to do, to make", "hi": "करना"}}, "formation": "√kṛ + kvip (one who does; only at the end of a compound)", "sense": {"dict": "mw", "headword": "kṛt", "gloss": "making, doing, performing, accomplishing"}, "meaning": {"en": "doer", "hi": "करने वाला"}}
+   ],
+   "meaning": {"en": "the Doer of many deeds, i.e. Viṣṇu", "hi": "अनेक कर्म करने वाले, अर्थात् विष्णु"},
+   "literal": {"en": "doer of deeds that are not one", "hi": "जो एक नहीं, ऐसे कर्मों के कर्ता"},
+   "epithet": true,
+   "aside": {"en": "Again *naika*, 'not one'. A *karma-kṛt* is a doer of deeds: His deeds are not one but many. In the traditional explanation, the making, keeping and ending of the world.", "hi": "फिर *नैक*, 'एक नहीं'। *कर्म-कृत्* है कर्म करने वाला: उनके कर्म एक नहीं, अनेक हैं। परम्परागत व्याख्या में, जगत् की उत्पत्ति, पालन और लय।"},
+   "alternatives": [
+    {"reading": {"en": "He whose many deeds are the world's coming forth, keeping and ending, and the play of His many descents", "hi": "जगत् की उत्पत्ति, स्थिति और प्रलय तथा भिन्न-भिन्न अवतारों में लीला-रूप अनेक कर्म करने वाले"}, "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 469); swami-krishnananda-vishnu-sahasranama (name 469); gita-press-vishnu-sahasranama-hindi (name 469) adds the descents."}
+   ],
+   "confidence": "medium",
+   "sources": ["mw-naika", "mw-karman", "mw-krt", "mw-karmakrt", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "वत्सरः", "iast": "vatsaraḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "aḥ + v → o + v",
+     "explanation": {"en": "The final -aḥ becomes -o before the v of vatsalaḥ: vatsaraḥ + vatsalaḥ → vatsaro vatsalaḥ.", "hi": "अन्तिम '-अः' आगे के 'व' (वत्सलः) से पहले '-ओ' बन जाता है: वत्सरः + वत्सलः → वत्सरो वत्सलः।"}
+    }
+   ],
+   "components": [
+    {"sa": "वत्सर", "iast": "vatsara", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "वत्सर", "iast": "vatsara"}, "sense": {"dict": "mw", "headword": "vatsara", "gloss": "a year; the Year personified"}, "meaning": {"en": "year", "hi": "वर्ष"}}
+   ],
+   "meaning": {"en": "the Year, i.e. Viṣṇu", "hi": "वर्ष-रूप, अर्थात् विष्णु"},
+   "epithet": true,
+   "alternatives": [
+    {"reading": {"en": "the Abode of all, He in whom everything dwells", "hi": "सबके निवास-स्थान, जिनमें सब बसते हैं"}, "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 470); swami-krishnananda-vishnu-sahasranama (name 470); gita-press-vishnu-sahasranama-hindi: सबके निवास-स्थान."}
+   ],
+   "confidence": "medium",
+   "sources": ["mw-vatsara", "mw-vatsa", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "वत्सलः", "iast": "vatsalaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "aḥ + v → o + v",
+     "explanation": {"en": "The final -aḥ becomes -o before the v of vatsī: vatsalaḥ + vatsī → vatsalo vatsī.", "hi": "अन्तिम '-अः' आगे के 'व' (वत्सी) से पहले '-ओ' बन जाता है: वत्सलः + वत्सी → वत्सलो वत्सी।"}
+    }
+   ],
+   "components": [
+    {"sa": "वत्सल", "iast": "vatsala", "pos": "adjective", "root": {"kind": "pratipadika", "sa": "वत्सल", "iast": "vatsala"}, "sense": {"dict": "mw", "headword": "vatsala", "gloss": "child-loving, affectionate towards offspring; kind, loving, tender"}, "meaning": {"en": "loving", "hi": "स्नेही"}}
+   ],
+   "meaning": {"en": "the Loving One, tender as a parent, i.e. Viṣṇu", "hi": "वत्सल, माता-पिता जैसे स्नेही, अर्थात् विष्णु"},
+   "literal": {"en": "child-loving", "hi": "संतान से प्रेम करने वाले"},
+   "epithet": true,
+   "alternatives": [
+    {"reading": {"en": "loving towards His devotees", "hi": "भक्तों के परम स्नेही"}, "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 471); swami-krishnananda-vishnu-sahasranama (name 471); gita-press-vishnu-sahasranama-hindi (name 471)."}
+   ],
+   "confidence": "medium",
+   "sources": ["mw-vatsala", "mw-vatsa", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "वत्सी", "iast": "vatsī"}],
+   "components": [
+    {"sa": "वत्सिन्", "iast": "vatsin", "pos": "adjective", "root": {"kind": "pratipadika", "sa": "वत्स", "iast": "vatsa"}, "formation": "vatsa 'calf' + -in ('having')", "sense": {"dict": "mw", "headword": "vatsin", "gloss": "having a calf"}, "meaning": {"en": "having calves", "hi": "बछड़ों वाला"}}
+   ],
+   "meaning": {"en": "the One who has calves, who has little ones, i.e. Viṣṇu", "hi": "बछड़ों वाले, जिनके नन्हे हैं, अर्थात् विष्णु"},
+   "epithet": true,
+   "alternatives": [
+    {"reading": {"en": "the Father, whose children are all beings", "hi": "जगत् के पिता, सब प्राणी जिनकी संतान हैं"}, "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 472)."},
+    {"reading": {"en": "He who looked after the calves in Vṛndāvana", "hi": "वृन्दावन में बछड़ों का पालन करने वाले"}, "note": "gita-press-vishnu-sahasranama-hindi (name 472)."},
+    {"reading": {"en": "He who protects those dear to Him", "hi": "अपने प्रियजनों की रक्षा करने वाले"}, "note": "swami-krishnananda-vishnu-sahasranama (name 472)."}
+   ],
+   "confidence": "medium",
+   "sources": ["mw-vatsin", "mw-vatsa", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w9": {
+   "compound": "c4",
+   "padaccheda": [{"sa": "रत्न", "iast": "ratna"}, {"sa": "गर्भः", "iast": "garbhaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "aḥ + dh → o + dh",
+     "explanation": {"en": "The final -aḥ becomes -o before the dh of dhaneśvaraḥ: ratnagarbhaḥ + dhaneśvaraḥ → ratnagarbho dhaneśvaraḥ.", "hi": "अन्तिम '-अः' आगे के 'ध' (धनेश्वरः) से पहले '-ओ' बन जाता है: रत्नगर्भः + धनेश्वरः → रत्नगर्भो धनेश्वरः।"}
+    }
+   ],
+   "components": [
+    {"sa": "रत्न", "iast": "ratna", "pos": "noun", "gender": "neuter", "root": {"kind": "pratipadika", "sa": "रत्न", "iast": "ratna"}, "sense": {"dict": "mw", "headword": "ratna", "gloss": "a jewel, gem, treasure, precious stone"}, "meaning": {"en": "jewel", "hi": "रत्न"}},
+    {"sa": "गर्भ", "iast": "garbha", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "गर्भ", "iast": "garbha"}, "sense": {"dict": "mw", "headword": "garbha", "gloss": "the womb; the inside, interior of anything"}, "meaning": {"en": "womb", "hi": "गर्भ"}}
+   ],
+   "meaning": {"en": "the One who holds jewels within, i.e. Viṣṇu", "hi": "भीतर रत्न धारण करने वाले, अर्थात् विष्णु"},
+   "literal": {"en": "jewel-wombed", "hi": "जिनके गर्भ में रत्न हैं"},
+   "epithet": true,
+   "alternatives": [
+    {"reading": {"en": "the Ocean, store of all jewels, whose form He takes", "hi": "रत्नों को अपने गर्भ में धारण करने वाले समुद्र-रूप"}, "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 473); swami-krishnananda-vishnu-sahasranama (name 473); gita-press-vishnu-sahasranama-hindi (name 473)."}
+   ],
+   "confidence": "medium",
+   "sources": ["mw-ratnagarbha", "mw-ratna", "mw-garbha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w10": {
+   "compound": "c5",
+   "padaccheda": [{"sa": "धन", "iast": "dhana"}, {"sa": "ईश्वरः", "iast": "īśvaraḥ"}],
+   "sandhi": [
+    {
+     "name": "guṇa",
+     "rule": "a + ī → e",
+     "explanation": {"en": "The a of dhana and the ī of īśvara merge into e: dhana + īśvaraḥ → dhaneśvaraḥ.", "hi": "धन का 'अ' और ईश्वर का 'ई' मिलकर 'ए' बनते हैं: धन + ईश्वरः → धनेश्वरः।"}
+    }
+   ],
+   "components": [
+    {"sa": "धन", "iast": "dhana", "pos": "noun", "gender": "neuter", "root": {"kind": "pratipadika", "sa": "धन", "iast": "dhana"}, "sense": {"dict": "mw", "headword": "dhana", "gloss": "wealth, riches, property, treasure"}, "meaning": {"en": "wealth", "hi": "धन"}},
+    {"sa": "ईश्वर", "iast": "īśvara", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "ईश्वर", "iast": "īśvara"}, "sense": {"dict": "mw", "headword": "īśvara", "gloss": "master, lord"}, "meaning": {"en": "lord", "hi": "स्वामी"}}
+   ],
+   "meaning": {"en": "the Lord of wealth, i.e. Viṣṇu", "hi": "धन के स्वामी, अर्थात् विष्णु"},
+   "epithet": true,
+   "alternatives": [
+    {"reading": {"en": "He who gives wealth away, as to Kucela", "hi": "जो धन बाँटते हैं, जैसे कुचेल को"}, "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 474), in the later 'Vya.' gloss, not the bhāṣya."}
+   ],
+   "confidence": "medium",
+   "sources": ["mw-dhaneshvara", "mw-dhana", "mw-ishvara", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]}
+}

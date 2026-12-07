@@ -83,7 +83,8 @@ def token_coverage(ctx, doc, verse):
         return [fail("T1.2", f"words differ from the source text at character {i}: source …{want[max(0, i - 6):i + 6]}… vs words …{got[max(0, i - 6):i + 6]}…")]
 
 
-IAST_OK = set("abcdeghijklmnoprstuvy āīūṛṝḷṃḥṅñṭḍṇśṣ'-")
+# U+0310 (m̐) is the candrabindu, e.g. śrīmām̐l lokatraya (-n before l- becomes a nasalised l); IAST has no other spelling.
+IAST_OK = set("abcdeghijklmnoprstuvy āīūṛṝḷṃḥṅñṭḍṇśṣ'-\u0310")
 ISO_FORMS = {"ṁ": "ṃ", "r̥": "ṛ", "ē": "e", "ō": "o", "̥": "ṛ (combining ring)"}
 
 

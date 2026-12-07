@@ -1,0 +1,479 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v101",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "महाक्रमो", "iast": "mahākramo"},
+     {"id": "w2", "text": "महाकर्मा", "iast": "mahākarmā"},
+     {"id": "w3", "text": "महातेजा", "iast": "mahātejā"},
+     {"id": "w4", "text": "महोरगः", "iast": "mahoragaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w5", "text": "महाक्रतुर्महायज्वा", "iast": "mahākraturmahāyajvā"}, {"id": "w6", "text": "महायज्ञो", "iast": "mahāyajño"}, {"id": "w7", "text": "महाहविः", "iast": "mahāhaviḥ"}],
+    "end": "॥ १०१ ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "mahā-krama",
+    "type": "bahuvrīhi",
+    "vigraha": "महान्तः क्रमाः यस्य सः",
+    "meaning": {"en": "He whose strides are great", "hi": "जिनके डग महान् हैं"},
+    "note": {
+     "en": "mahat 'great' takes the form mahā- at the front of a compound; the whole describes the One who has great strides.",
+     "hi": "समास के आरम्भ में महत् 'महान्' का रूप महा- हो जाता है; पूरा समास उनका वर्णन है जिनके डग महान् हैं।"
+    }
+   },
+   "c2": {
+    "members": ["w2"],
+    "iast": "mahā-karman",
+    "type": "bahuvrīhi",
+    "vigraha": "महान्ति कर्माणि यस्य सः",
+    "meaning": {"en": "He whose deeds are great", "hi": "जिनके कर्म महान् हैं"},
+    "note": {
+     "en": "karman 'deed' is neuter, but the name ends in -ā (mahākarmā), the form that describes a person: the One whose deeds are great.",
+     "hi": "कर्मन् 'कर्म' नपुंसक है, पर नाम -आ पर समाप्त होता है (महाकर्मा), जो किसी व्यक्ति का वर्णन करने वाला रूप है: जिनके कर्म महान् हैं।"
+    }
+   },
+   "c3": {
+    "members": ["w3"],
+    "iast": "mahā-tejas",
+    "type": "bahuvrīhi",
+    "vigraha": "महत् तेजः यस्य सः",
+    "meaning": {"en": "He whose splendour is great", "hi": "जिनका तेज महान् है"},
+    "note": {
+     "en": "tejas 'glow, splendour' + mahā 'great'; the long -ā of mahātejāḥ shows the word describes a person.",
+     "hi": "तेजस् 'तेज, प्रकाश' + महा 'महान्'; महातेजाः का दीर्घ -आ बताता है कि यह शब्द किसी व्यक्ति का वर्णन है।"
+    }
+   },
+   "c4": {
+    "members": ["w4"],
+    "iast": "mahā-uraga",
+    "type": "karmadhāraya",
+    "vigraha": "महान् च असौ उरगः च",
+    "meaning": {"en": "the great serpent", "hi": "महान् सर्प"},
+    "note": {"en": "mahā + uraga: the ā and u merge into o, giving mahoraga.", "hi": "महा + उरग: 'आ' और 'उ' मिलकर 'ओ' बनते हैं, और महोरग बनता है।"}
+   },
+   "c5": {
+    "members": ["w5"],
+    "iast": "mahā-kratu",
+    "type": "karmadhāraya",
+    "vigraha": "महान् च असौ क्रतुः च",
+    "meaning": {"en": "the great rite", "hi": "महान् यज्ञ-अनुष्ठान"},
+    "note": {"en": "The first of the two names inside w5.", "hi": "w5 के भीतर के दो नामों में पहला।"}
+   },
+   "c6": {
+    "members": ["w5"],
+    "iast": "mahā-yajvan",
+    "type": "karmadhāraya",
+    "vigraha": "महान् च असौ यज्वा च",
+    "meaning": {"en": "the great sacrificer", "hi": "महान् यजमान"},
+    "note": {"en": "The second of the two names inside w5.", "hi": "w5 के भीतर के दो नामों में दूसरा।"}
+   },
+   "c7": {"members": ["w6"], "iast": "mahā-yajña", "type": "karmadhāraya", "vigraha": "महान् च असौ यज्ञः च", "meaning": {"en": "the great sacrifice", "hi": "महान् यज्ञ"}},
+   "c8": {"members": ["w7"], "iast": "mahā-havis", "type": "karmadhāraya", "vigraha": "महत् च तत् हविः च", "meaning": {"en": "the great offering", "hi": "महान् हवि (आहुति)"}}
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "महाक्रमः",
+    "iast": "mahākramaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महाक्रम", "iast": "mahākrama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "महाकर्मा",
+    "iast": "mahākarmā",
+    "morph": {"type": "subanta", "stem": {"sa": "महाकर्मन्", "iast": "mahākarman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "महातेजाः",
+    "iast": "mahātejāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महातेजस्", "iast": "mahātejas"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "महोरगः",
+    "iast": "mahoragaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महोरग", "iast": "mahoraga"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "महाक्रतुः",
+    "iast": "mahākratuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महाक्रतु", "iast": "mahākratu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "महायज्वा",
+    "iast": "mahāyajvā",
+    "morph": {"type": "subanta", "stem": {"sa": "महायज्वन्", "iast": "mahāyajvan"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "महायज्ञः",
+    "iast": "mahāyajñaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महायज्ञ", "iast": "mahāyajña"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "महाहविः",
+    "iast": "mahāhaviḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महाहविस्", "iast": "mahāhavis"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "महाक्रमः", "iast": "mahākramaḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + m → o m",
+      "explanation": {
+       "en": "The final aḥ of mahākramaḥ becomes o before the m of mahākarmā (next word): mahākramaḥ + mahākarmā → mahākramo mahākarmā.",
+       "hi": "महाक्रमः का अन्तिम 'अः' आगे के 'म' (महाकर्मा) के कारण 'ओ' बन जाता है: महाक्रमः + महाकर्मा → महाक्रमो महाकर्मा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā- at the front of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "क्रम",
+      "iast": "krama",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "क्रम", "iast": "krama"},
+      "sense": {"dict": "mw", "headword": "krama", "gloss": "a step"},
+      "meaning": {"en": "stride", "hi": "डग"}
+     }
+    ],
+    "meaning": {"en": "the One of great strides, i.e. Viṣṇu", "hi": "महान् डगों वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the One who moves with great speed", "hi": "बड़े वेग से चलने वाले"},
+      "note": "gita-press (name ६७१): बड़े वेगसे चलनेवाले; sastry-1927 (Śaṅkara, name 671) and swami-krishnananda read 'great steps', quoting the far-stepping Viṣṇu."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-mahat", "mw-krama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "महाकर्मा", "iast": "mahākarmā"}],
+    "components": [
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā- at the front of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "कर्मन्",
+      "iast": "karman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "कर्मन्", "iast": "karman"},
+      "sense": {"dict": "mw", "headword": "karman", "gloss": "act, action, performance"},
+      "meaning": {"en": "deed", "hi": "कर्म"}
+     }
+    ],
+    "meaning": {"en": "the One of great deeds, i.e. Viṣṇu", "hi": "महान् कर्मों वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {"en": "Which great deeds? Tradition names the greatest of all: bringing the whole world into being.", "hi": "कौन-से महान् कर्म? परम्परा सबसे बड़े कर्म का नाम लेती है: पूरे जगत् को प्रकट करना।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the One whose great deeds are bringing forth the universe and the rest", "hi": "जगत् की उत्पत्ति आदि महान् कर्म करने वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 672): 'As the evolution, etc., of the Universe'; swami-krishnananda: 'great works such as the creation of the world'; gita-press: great deeds in His various avatāras."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-mahat", "mw-karman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "महातेजाः", "iast": "mahātejāḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-lopa",
+      "rule": "āḥ + voiced sound → ā",
+      "explanation": {
+       "en": "The final ḥ of mahātejāḥ drops before the m of mahoragaḥ (next word): mahātejāḥ + mahoragaḥ → mahātejā mahoragaḥ.",
+       "hi": "महातेजाः का अन्तिम विसर्ग आगे के 'म' (महोरगः) से पहले लुप्त हो जाता है: महातेजाः + महोरगः → महातेजा महोरगः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā- at the front of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "तेजस्",
+      "iast": "tejas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "तेजस्", "iast": "tejas"},
+      "sense": {"dict": "mw", "headword": "tejas", "gloss": "glow, glare, splendour, brilliance, light, fire"},
+      "meaning": {"en": "splendour", "hi": "तेज"}
+     }
+    ],
+    "meaning": {"en": "the One of great splendour, i.e. Viṣṇu", "hi": "महान् तेज वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Tejas* is glow, fire, brilliance. Tradition reads this as the light that lends the sun and stars their own light ([verse 15](#v15-a1)).",
+     "hi": "*तेजस्* है चमक, अग्नि, प्रकाश। परम्परा इसे वह प्रकाश मानती है जिससे सूर्य और तारे अपना प्रकाश पाते हैं ([श्लोक १५](#v15-a1))।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the One by whose light the sun and other lights shine", "hi": "जिनके तेज से सब तेजस्वी चमकते हैं"},
+      "note": "sastry-1927 (Śaṅkara, name 673), quoting Gītā 15.12; swami-krishnananda the same; gita-press: जिसके तेजसे समस्त तेजस्वी देदीप्यमान होते हैं."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-mahat", "mw-tejas", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "महोरगः", "iast": "mahoragaḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "ā + u → o",
+      "explanation": {"en": "Inside the word, the ā of mahā and the u of uraga merge into o: mahā + uraga → mahoraga.", "hi": "शब्द के भीतर महा का 'आ' और उरग का 'उ' मिलकर 'ओ' बन जाते हैं: महा + उरग → महोरग।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā- at the front of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "उरग",
+      "iast": "uraga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "उरग", "iast": "uraga"},
+      "formation": "ura (= uras, breast) + ga 'going': the one that goes on its breast",
+      "sense": {"dict": "mw", "headword": "uraga", "gloss": "a serpent, snake"},
+      "meaning": {"en": "serpent", "hi": "सर्प"}
+     }
+    ],
+    "meaning": {"en": "the great Serpent, i.e. Viṣṇu", "hi": "महान् सर्प, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {"reading": {"en": "the great serpent Vāsuki", "hi": "महान् सर्प वासुकि"}, "note": "sastry-1927 (Śaṅkara, name 674), quoting Gītā 10 'Of serpents I am Vasuki'; gita-press: वासुकिस्वरूप."},
+     {"reading": {"en": "the great serpent Ādiśeṣa", "hi": "महान् सर्प आदिशेष"}, "note": "swami-krishnananda (name 674): 'the great serpent (Ādiśeṣa)'."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-mahoraga", "mw-uraga", "mw-mahat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "महाक्रतुः", "iast": "mahākratuḥ"}, {"sa": "महायज्वा", "iast": "mahāyajvā"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "uḥ + m → ur m",
+      "explanation": {
+       "en": "After u, the final ḥ of mahākratuḥ becomes r before the m of mahāyajvā: mahākratuḥ + mahāyajvā → mahākraturmahāyajvā.",
+       "hi": "उ के बाद महाक्रतुः का अन्तिम विसर्ग आगे के 'म' (महायज्वा) के कारण 'र्' बन जाता है: महाक्रतुः + महायज्वा → महाक्रतुर्महायज्वा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā- at the front of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "क्रतु",
+      "iast": "kratu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "क्रतु", "iast": "kratu"},
+      "sense": {"dict": "mw", "headword": "kratu", "gloss": "a sacrificial rite or ceremony, sacrifice"},
+      "meaning": {"en": "rite", "hi": "यज्ञ-अनुष्ठान"}
+     },
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā- at the front of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "यज्वन्",
+      "iast": "yajvan",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यज्", "iast": "yaj", "gana": 1, "gloss": {"en": "to worship, to offer", "hi": "यजन करना, अर्पित करना"}},
+      "formation": "√yaj + -van: one who offers sacrifice",
+      "sense": {"dict": "mw", "headword": "yajvan", "gloss": "a worshipper, sacrificer"},
+      "meaning": {"en": "sacrificer", "hi": "यजमान"}
+     }
+    ],
+    "meaning": {"en": "the great Rite, the great Sacrificer, i.e. Viṣṇu", "hi": "महान् यज्ञ-अनुष्ठान, महान् यजमान, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the great rite, the chief of rites like the horse-sacrifice", "hi": "अश्वमेध जैसा श्रेष्ठ यज्ञ"},
+      "note": "For Mahākratu, sastry-1927 (Śaṅkara, name 675) quotes Manu: the Aśvamedha is the chief of sacrifices, and such sacrifices are Himself."
+     },
+     {
+      "reading": {"en": "the great sacrificer who performs sacrifices for the good of the world", "hi": "लोक-कल्याण के लिए बड़े-बड़े यज्ञ करने वाले"},
+      "note": "For Mahāyajvā, sastry-1927 (Śaṅkara, name 676); gita-press: लोकसंग्रहके लिये बड़े-बड़े यज्ञोंका अनुष्ठान करनेवाले; swami-krishnananda the same."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-mahakratu", "mw-kratu", "mw-yajvan", "mw-mahat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "महायज्ञः", "iast": "mahāyajñaḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + m → o m",
+      "explanation": {
+       "en": "The final aḥ of mahāyajñaḥ becomes o before the m of mahāhaviḥ (next word): mahāyajñaḥ + mahāhaviḥ → mahāyajño mahāhaviḥ.",
+       "hi": "महायज्ञः का अन्तिम 'अः' आगे के 'म' (महाहविः) के कारण 'ओ' बन जाता है: महायज्ञः + महाहविः → महायज्ञो महाहविः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā- at the front of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "यज्ञ",
+      "iast": "yajña",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यज्", "iast": "yaj", "gana": 1, "gloss": {"en": "to worship, to offer", "hi": "यजन करना, अर्पित करना"}},
+      "formation": "√yaj + -na (the act of worship)",
+      "sense": {"dict": "mw", "headword": "yajña", "gloss": "act of worship or devotion, offering, oblation, sacrifice"},
+      "meaning": {"en": "sacrifice", "hi": "यज्ञ"}
+     }
+    ],
+    "meaning": {"en": "the great Sacrifice, i.e. Viṣṇu", "hi": "महान् यज्ञ, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the great sacrifice, whose glories are all sacrifices, japa first among them", "hi": "जपयज्ञ आदि सभी यज्ञ जिनकी विभूतियाँ हैं, ऐसे महान् यज्ञस्वरूप"},
+      "note": "sastry-1927 (Śaṅkara, name 677), quoting Gītā 10 'Of sacrifices I am Japa sacrifice'; gita-press: जपयज्ञ आदि … समस्त यज्ञ जिनकी विभूतियाँ हैं."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-yajna", "mw-mahat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c8",
+    "padaccheda": [{"sa": "महाहविः", "iast": "mahāhaviḥ"}],
+    "components": [
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā- at the front of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "हविस्",
+      "iast": "havis",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "हविस्", "iast": "havis"},
+      "sense": {"dict": "mw", "headword": "havis", "gloss": "an oblation or burnt offering"},
+      "meaning": {"en": "offering", "hi": "आहुति"}
+     }
+    ],
+    "meaning": {"en": "the great Offering, i.e. Viṣṇu", "hi": "महान् आहुति, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the great offering: the whole universe offered into Brahman", "hi": "ब्रह्म-रूपी अग्नि में अर्पित होने वाला जगत्-रूपी हवि"},
+      "note": "sastry-1927 (Śaṅkara, name 678): 'As the whole Universe is offered as an offering in the Brahman'; swami-krishnananda and gita-press the same."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-mahahavis", "mw-havis", "mw-mahat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

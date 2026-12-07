@@ -1,0 +1,525 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-vishnu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viṣṇu' (SLP1 key: vizRu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vizRu"
+   },
+   {
+    "id": "mw-sarva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarva' (SLP1 key: sarva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarva"
+   },
+   {
+    "id": "mw-adi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ādi' (SLP1 key: Adi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Adi"
+   },
+   {
+    "id": "mw-bhu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhū' (SLP1 key: BU)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BU"
+   },
+   {
+    "id": "mw-loka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'loka' (SLP1 key: loka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=loka"
+   },
+   {
+    "id": "mw-stuvat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'stuvat' (SLP1 key: stuvat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=stuvat"
+   },
+   {
+    "id": "mw-stu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'stu' (SLP1 key: stu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=stu"
+   },
+   {
+    "id": "mw-nityam",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nityam' (SLP1 key: nityam)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nityam"
+   },
+   {
+    "id": "mw-anadinidhana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anādinidhana' (SLP1 key: anAdiniDana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anAdiniDana"
+   },
+   {
+    "id": "mw-sarvalokamaheshvara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarvalokamaheśvara' (SLP1 key: sarvalokamaheSvara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarvalokamaheSvara"
+   },
+   {
+    "id": "mw-adhyaksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'adhyakṣa' (SLP1 key: aDyakza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aDyakza"
+   },
+   {
+    "id": "mw-atiga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'atiga' (SLP1 key: atiga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=atiga"
+   },
+   {
+    "id": "mw-duhkha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'duḥkha' (SLP1 key: duHKa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=duHKa"
+   },
+   {
+    "id": "mw-aksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'akṣa' (SLP1 key: akza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=akza"
+   },
+   {
+    "id": "mw-ati",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ati' (SLP1 key: ati)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ati"
+   },
+   {
+    "id": "mw-maheshvara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'maheśvara' (SLP1 key: maheSvara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=maheSvara"
+   },
+   {
+    "id": "mw-nidhana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nidhana' (SLP1 key: niDana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=niDana"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v12",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "अनादिनिधनं", "iast": "anādinidhanaṃ"}, {"id": "w2", "text": "विष्णुं", "iast": "viṣṇuṃ"}, {"id": "w3", "text": "सर्वलोकमहेश्वरम्", "iast": "sarvalokamaheśvaram"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "लोकाध्यक्षं", "iast": "lokādhyakṣaṃ"},
+     {"id": "w5", "text": "स्तुवन्नित्यं", "iast": "stuvannityaṃ"},
+     {"id": "w6", "text": "सर्वदुःखातिगो", "iast": "sarvaduḥkhātigo"},
+     {"id": "w7", "text": "भवेत्", "iast": "bhavet"}
+    ],
+    "end": "॥ १२ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1"],
+    "kind": "theology",
+    "body": {
+     "en": "Not just a very long life. *Ādi* is a beginning; *nidhana* is any ending: a death, a destruction, even the closing passage of a sung chant. Viṣṇu has neither. Having no beginning means never being born, and what is never born is free of birth and of every change that comes after it. So the first word of the line already names the One who does not change, the thread of [verse 5](#v5-a1).",
+     "hi": "यह केवल बहुत लम्बी आयु की बात नहीं है। *आदि* आरम्भ है; *निधन* हर तरह का अन्त है: मृत्यु, विनाश, यहाँ तक कि गाए जाने वाले साम का समापन-भाग भी। विष्णु का न आदि है, न अन्त। जिसका आरम्भ नहीं, उसका जन्म नहीं; और जो जन्मा ही नहीं, वह जन्म से और उसके बाद आने वाले हर बदलाव से मुक्त है। इसलिए पंक्ति का पहला शब्द ही उस अविकारी को पुकारता है, जिसकी बात [श्लोक ५](#v5-a1) में हुई।"
+    },
+    "citations": [
+     {"source": "mw-adi", "locator": "MW ādi, p. 136,3", "quote": "beginning, commencement"},
+     {"source": "mw-nidhana", "locator": "MW nidhana, p. 548,3", "quote": "conclusion, end, death, destruction, loss, annihilation"},
+     {"source": "mw-nidhana", "locator": "MW nidhana, p. 548,3", "quote": "(in music) the concluding passage of a Sāman which is sung in chorus"},
+     {"source": "mw-anadinidhana", "locator": "MW anādinidhana, p. 28,1", "quote": "having neither beginning nor end, eternal."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.6", "quote": "Without beginning and end: devoid of modifications such as birth, etc."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w4"],
+    "kind": "theology",
+    "body": {
+     "en": "*Adhyakṣa* is the officer in charge: the inspector, the superintendent. But the word is built on *akṣa*, an organ of sense, and it can also mean an eye-witness, someone who saw it himself. So the Overseer of the worlds is no distant ruler. *Loka*, 'world', is read as what can be seen, and He watches all of it directly, by His own knowing, a witness present at every scene.",
+     "hi": "*अध्यक्ष* वह अधिकारी है जो काम सँभालता है: निरीक्षक, अधीक्षक। पर यह शब्द *अक्ष*, यानी इन्द्रिय, पर बना है, और इसका अर्थ प्रत्यक्षदर्शी भी है, जिसने स्वयं देखा हो। इसलिए लोकों के अध्यक्ष कोई दूर बैठे शासक नहीं हैं। *लोक* का अर्थ यहाँ 'जो दिखाई देता है' लिया जाता है, और वे यह सब सीधे, अपने ही ज्ञान से देखते हैं, हर दृश्य के साक्षी बनकर।"
+    },
+    "citations": [
+     {"source": "mw-adhyaksha", "locator": "MW adhyakṣa, p. 23,1", "quote": "an inspector, superintendent"},
+     {"source": "mw-adhyaksha", "locator": "MW adhyakṣa, p. 23,1", "quote": "an eye-witness"},
+     {"source": "mw-aksha", "locator": "MW akṣa, p. 3,2", "quote": "an organ of sense"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.6", "quote": "Worlds: (Loka) that which is visible, the objective side."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.6", "quote": "Observer: observes the visible universe directly by His self-knowledge (Bodha)."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w5", "w6", "w7"],
+    "kind": "context",
+    "body": {
+     "en": "The long sentence lands. It began two verses back ([verse 10](#v10-a2)): Bhīṣma pictured a person praising, worshipping and meditating ([verse 11](#v11-a1)), and held back the verb. Here it is at last: *bhavet*, 'would become'. And what that person becomes is *sarva-duḥkha-atiga*: *ati* 'beyond', *ga* 'going', one who has gone past every sorrow. The picture is of crossing, sorrow left behind like ground already walked.",
+     "hi": "लम्बा वाक्य यहाँ पूरा होता है। यह दो श्लोक पहले शुरू हुआ था ([श्लोक १०](#v10-a2)): भीष्म ने स्तुति, पूजा और ध्यान करते मनुष्य का चित्र खींचा ([श्लोक ११](#v11-a1)), और क्रिया रोके रखी। अब वह आती है: *भवेत्*, 'हो जाए'। और वह मनुष्य बनता क्या है? *सर्व-दुःख-अतिग*: *अति* 'पार', *ग* 'जाने वाला', जो हर दुःख के पार जा चुका हो। चित्र पार करने का है: दुःख पीछे छूट गया, जैसे पैरों से नापी जा चुकी धरती।"
+    },
+    "citations": [
+     {"source": "mw-atiga", "locator": "MW atiga, p. 13,3", "quote": "exceeding, overcoming, surpassing"},
+     {"source": "mw-ati", "locator": "MW ati, p. 12,2", "quote": "expresses beyond, over"},
+     {"source": "mw-bhu", "locator": "MW bhū, p. 760,1", "quote": "to become, be"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.6", "quote": "Gets beyond all grief: transcends the (three) kinds of sorrows, Adhyatma, etc."},
+     {"source": "mbh-critical-edition-13-135", "locator": "13,135.006c", "quote": "lokādhyakṣaṃ stuvan nityaṃ sarvaduḥkhātigo bhavet"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [{"refs": ["w1"], "text": "The One without beginning or end,"}, {"refs": ["w2"], "text": "Viṣṇu,"}, {"refs": ["w3"], "text": "great Lord of all the worlds,"}],
+     [
+      {"refs": ["w4"], "text": "Overseer of the worlds:"},
+      {"refs": ["x1"], "text": "that person"},
+      {"refs": ["w5"], "text": "who praises (Him) always"},
+      {"refs": ["w7"], "text": "becomes one"},
+      {"refs": ["w6"], "text": "who has passed beyond every sorrow."}
+     ]
+    ],
+    "bhavartha": "Bhīṣma finishes his answer. Viṣṇu has no beginning and no end; He is the great Lord of all the worlds and the One who watches over them. Whoever keeps praising Him, day after day, comes out beyond every sorrow."
+   },
+   "hi": {
+    "lines": [
+     [{"refs": ["w1"], "text": "आदि और अन्त से रहित,"}, {"refs": ["w2"], "text": "विष्णु,"}, {"refs": ["w3"], "text": "सब लोकों के महान ईश्वर,"}],
+     [
+      {"refs": ["w4"], "text": "लोकों के अध्यक्ष की"},
+      {"refs": ["w5"], "text": "नित्य स्तुति करता हुआ"},
+      {"refs": ["x1"], "text": "वह मनुष्य"},
+      {"refs": ["w6"], "text": "सब दुःखों के पार"},
+      {"refs": ["w7"], "text": "हो जाता है।"}
+     ]
+    ],
+    "bhavartha": "भीष्म अपना उत्तर पूरा करते हैं। विष्णु का न आदि है, न अन्त; वे सब लोकों के महान स्वामी हैं और उन सब पर दृष्टि रखते हैं। जो दिन-प्रतिदिन उनकी स्तुति करता रहता है, वह हर दुःख के पार निकल जाता है।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "अनादिनिधनम्", "iast": "anādinidhanam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m is written as ṃ before the consonant of the next word (viṣṇum): anādinidhanam → anādinidhanaṃ.",
+       "hi": "अगले शब्द (विष्णुम्) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: अनादिनिधनम् → अनादिनिधनं।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "अन्", "iast": "an", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "without", "hi": "रहित"}},
+     {
+      "sa": "आदि",
+      "iast": "ādi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+      "sense": {"dict": "mw", "headword": "ādi", "gloss": "beginning, commencement"},
+      "meaning": {"en": "beginning", "hi": "आरम्भ"}
+     },
+     {
+      "sa": "निधन",
+      "iast": "nidhana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "निधन", "iast": "nidhana"},
+      "sense": {"dict": "mw", "headword": "nidhana", "gloss": "conclusion, end, death, destruction"},
+      "meaning": {"en": "end", "hi": "अन्त"}
+     }
+    ],
+    "meaning": {"en": "(Him, i.e. Viṣṇu) who has neither beginning nor end", "hi": "आदि और अन्त से रहित (विष्णु को)"},
+    "notes": {
+     "en": "an- is the negative 'not' in its form before a vowel. The whole word describes Viṣṇu, the next word.",
+     "hi": "अन्- निषेध 'न' का वह रूप है जो स्वर से पहले आता है। पूरा शब्द अगले शब्द, विष्णु, का वर्णन है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-anadinidhana", "mw-adi", "mw-nidhana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "विष्णुम्", "iast": "viṣṇum"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m is written as ṃ before the consonant of the next word (sarvaloka…): viṣṇum → viṣṇuṃ.",
+       "hi": "अगले शब्द (सर्वलोक…) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: विष्णुम् → विष्णुं।"
+      }
+     }
+    ],
+    "meaning": {"en": "Viṣṇu (the One praised)", "hi": "विष्णु की (जिनकी स्तुति होती है)"},
+    "epithet": true,
+    "notes": {
+     "en": "The name is usually taken to mean 'the All-pervader'. The other words of the first line and lokādhyakṣa describe Him; He is the one being praised.",
+     "hi": "इस नाम का अर्थ प्रायः 'सर्वव्यापी' लिया जाता है। पहली पंक्ति के बाकी शब्द और लोकाध्यक्ष इन्हीं का वर्णन हैं; स्तुति इन्हीं की होती है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-vishnu", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "vishnu-sahasranama/v1/w2"
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "सर्वलोकमहेश्वरम्", "iast": "sarvalokamaheśvaram"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "ā + ī → e",
+      "explanation": {"en": "Inside the word, mahā 'great' and īśvara 'lord' merge: ā + ī becomes e, mahā + īśvara → maheśvara.", "hi": "शब्द के भीतर महा और ईश्वर मिलते हैं: आ + ई = ए, महा + ईश्वर → महेश्वर।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     },
+     {
+      "sa": "लोक",
+      "iast": "loka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "लोक", "iast": "loka"},
+      "sense": {"dict": "mw", "headword": "loka", "gloss": "the wide space or world"},
+      "meaning": {"en": "world", "hi": "लोक"}
+     },
+     {
+      "sa": "महेश्वर",
+      "iast": "maheśvara",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "महेश्वर", "iast": "maheśvara"},
+      "sense": {"dict": "mw", "headword": "maheśvara", "gloss": "a great lord, sovereign, chief"},
+      "meaning": {"en": "great Lord", "hi": "महान ईश्वर"}
+     }
+    ],
+    "meaning": {"en": "the great Lord of all the worlds, i.e. Viṣṇu", "hi": "सब लोकों के महान ईश्वर, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Great Lord over the lords themselves: He rules even those who rule the visible world, Brahmā among them.",
+     "hi": "स्वामियों के भी महान स्वामी: जो इस दिखाई देने वाले जगत के स्वामी हैं, ब्रह्मा आदि, उन पर भी इन्हीं का शासन है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-sarvalokamaheshvara", "mw-maheshvara", "mw-sarva", "mw-loka", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "लोकाध्यक्षम्", "iast": "lokādhyakṣam"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "Inside the word, loka and adhyakṣa merge: a + a becomes ā, loka + adhyakṣa → lokādhyakṣa.", "hi": "शब्द के भीतर लोक और अध्यक्ष मिलते हैं: अ + अ = आ, लोक + अध्यक्ष → लोकाध्यक्ष।"}
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m is written as ṃ before the consonant of the next word (stuvan): lokādhyakṣam → lokādhyakṣaṃ.",
+       "hi": "अगले शब्द (स्तुवन्) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: लोकाध्यक्षम् → लोकाध्यक्षं।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "लोक",
+      "iast": "loka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "लोक", "iast": "loka"},
+      "sense": {"dict": "mw", "headword": "loka", "gloss": "the wide space or world"},
+      "meaning": {"en": "world", "hi": "लोक"}
+     },
+     {
+      "sa": "अध्यक्ष",
+      "iast": "adhyakṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अध्यक्ष", "iast": "adhyakṣa"},
+      "sense": {"dict": "mw", "headword": "adhyakṣa", "gloss": "an inspector, superintendent"},
+      "meaning": {"en": "overseer", "hi": "अध्यक्ष"}
+     }
+    ],
+    "meaning": {"en": "the Overseer of the worlds, i.e. Viṣṇu", "hi": "लोकों के अध्यक्ष, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-adhyaksha", "mw-loka", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "स्तुवन्", "iast": "stuvan"}, {"sa": "नित्यम्", "iast": "nityam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "stuvan and nityam are simply written together, unchanged. Final m of nityam is written as ṃ before the consonant of the next word (sarva…): nityam → nityaṃ.",
+       "hi": "स्तुवन् और नित्यम् बिना बदले साथ लिखे गए हैं। अगले शब्द (सर्व…) के व्यंजन से पहले नित्यम् का अन्तिम 'म्' अनुस्वार बन जाता है: नित्यम् → नित्यं।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "स्तुवत्",
+      "iast": "stuvat",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "स्तु", "iast": "stu", "gana": 2, "gloss": {"en": "to praise", "hi": "स्तुति करना"}},
+      "formation": "śatṛ (present active participle)",
+      "sense": {"dict": "mw", "headword": "stuvat", "gloss": "praising"},
+      "meaning": {"en": "praising", "hi": "स्तुति करता हुआ"}
+     },
+     {
+      "sa": "नित्यम्",
+      "iast": "nityam",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "नित्य", "iast": "nitya"},
+      "sense": {"dict": "mw", "headword": "nityam", "gloss": "always, constantly, regularly"},
+      "meaning": {"en": "always", "hi": "नित्य"}
+     }
+    ],
+    "meaning": {"en": "praising (Him, i.e. Viṣṇu) always", "hi": "(विष्णु की) नित्य स्तुति करता हुआ"},
+    "notes": {
+     "en": "Two words written as one. stuvan 'praising' describes the person who praises; nityam 'always' says how often.",
+     "hi": "दो शब्द एक साथ लिखे गए हैं। स्तुवन् 'स्तुति करता हुआ' स्तुति करने वाले का वर्णन है; नित्यम् 'सदा' बताता है कि कितनी बार।"
+    },
+    "confidence": "high",
+    "sources": ["mw-stuvat", "mw-stu", "mw-nityam", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "सर्वदुःखातिगः", "iast": "sarvaduḥkhātigaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "Inside the word, duḥkha and atiga merge: a + a becomes ā, duḥkha + atiga → duḥkhātiga.", "hi": "शब्द के भीतर दुःख और अतिग मिलते हैं: अ + अ = आ, दुःख + अतिग → दुःखातिग।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + soft consonant → o",
+      "explanation": {
+       "en": "The final -aḥ becomes -o before the soft consonant bh of the next word (bhavet): sarvaduḥkhātigaḥ → sarvaduḥkhātigo.",
+       "hi": "अगले शब्द (भवेत्) के कोमल व्यंजन 'भ' से पहले अन्तिम '-अः' '-ओ' बन जाता है: सर्वदुःखातिगः → सर्वदुःखातिगो।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     },
+     {
+      "sa": "दुःख",
+      "iast": "duḥkha",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "दुःख", "iast": "duḥkha"},
+      "sense": {"dict": "mw", "headword": "duḥkha", "gloss": "uneasiness, pain, sorrow, trouble, difficulty"},
+      "meaning": {"en": "sorrow", "hi": "दुःख"}
+     },
+     {
+      "sa": "अतिग",
+      "iast": "atiga",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "गम्", "iast": "gam", "gana": 1, "prefixes": ["ati"], "gloss": {"en": "to go", "hi": "जाना"}},
+      "formation": "ati + √gam + ḍa (agent)",
+      "sense": {"dict": "mw", "headword": "atiga", "gloss": "exceeding, overcoming, surpassing"},
+      "meaning": {"en": "going beyond", "hi": "पार जाने वाला"}
+     }
+    ],
+    "meaning": {"en": "(that person) gone beyond all sorrows", "hi": "सब दुःखों के पार गया हुआ (वह मनुष्य)"},
+    "confidence": "medium",
+    "sources": ["mw-atiga", "mw-duhkha", "mw-sarva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "भवेत्", "iast": "bhavet"}],
+    "components": [
+     {
+      "sa": "भवेत्",
+      "iast": "bhavet",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to become, be", "hi": "होना"}},
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "to become, be"},
+      "meaning": {"en": "would become", "hi": "हो जाए"}
+     }
+    ],
+    "meaning": {"en": "(that person) becomes, would become", "hi": "(वह मनुष्य) हो जाता है"},
+    "notes": {
+     "en": "The verb the whole sentence has waited for since verse 10. Its form states what follows when the praising is done: 'would become', 'becomes'.",
+     "hi": "वह क्रिया जिसकी प्रतीक्षा पूरा वाक्य श्लोक १० से कर रहा था। इसका रूप बताता है कि स्तुति करने पर क्या होता है: 'हो जाए', 'हो जाता है'।"
+    },
+    "confidence": "high",
+    "sources": ["mw-bhu", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

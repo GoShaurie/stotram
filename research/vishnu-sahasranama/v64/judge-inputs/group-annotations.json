@@ -1,0 +1,558 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-nidhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nidhi' (SLP1 key: niDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=niDi"
+   },
+   {
+    "id": "mw-jan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jan' (SLP1 key: jan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jan"
+   },
+   {
+    "id": "mw-pranada",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prāṇada' (SLP1 key: prARada)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=prARada"
+   },
+   {
+    "id": "mw-prana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prāṇa' (SLP1 key: prARa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=prARa"
+   },
+   {
+    "id": "mw-acyuta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'acyuta' (SLP1 key: acyuta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=acyuta"
+   },
+   {
+    "id": "mw-sthaa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sthā' (SLP1 key: sTA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sTA"
+   },
+   {
+    "id": "mw-apamnidhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'apāṃnidhi' (SLP1 key: apAMniDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=apAMniDi"
+   },
+   {
+    "id": "mw-apramatta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'apramatta' (SLP1 key: apramatta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=apramatta"
+   },
+   {
+    "id": "mw-pran",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prāṇ' (SLP1 key: prAR)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=prAR"
+   },
+   {
+    "id": "mw-prathita",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prathita' (SLP1 key: praTita)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=praTita"
+   },
+   {
+    "id": "mw-pratishthita",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pratiṣṭhita' (SLP1 key: pratizWita)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pratizWita"
+   },
+   {
+    "id": "mw-adhishthana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'adhiṣṭhāna' (SLP1 key: aDizWAna)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aDizWAna"
+   },
+   {
+    "id": "mw-anuja",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anuja' (SLP1 key: anuja)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anuja"
+   },
+   {
+    "id": "mw-ap",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ap' (SLP1 key: ap)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ap"
+   },
+   {
+    "id": "mw-cyuta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'cyuta' (SLP1 key: cyuta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=cyuta"
+   },
+   {
+    "id": "mw-pramatta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pramatta' (SLP1 key: pramatta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pramatta"
+   },
+   {
+    "id": "mw-prath",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prath' (SLP1 key: praT)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=praT"
+   },
+   {
+    "id": "mw-vasava",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vāsava' (SLP1 key: vAsava)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vAsava"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v64",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "अच्युतः", "iast": "acyutaḥ"},
+     {"id": "w2", "text": "प्रथितः", "iast": "prathitaḥ"},
+     {"id": "w3", "text": "प्राणः", "iast": "prāṇaḥ"},
+     {"id": "w4", "text": "प्राणदो", "iast": "prāṇado"},
+     {"id": "w5", "text": "वासवानुजः", "iast": "vāsavānujaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {"words": [{"id": "w6", "text": "अपांनिधिरधिष्ठानमप्रमत्तः", "iast": "apāṃnidhiradhiṣṭhānamapramattaḥ"}, {"id": "w7", "text": "प्रतिष्ठितः", "iast": "pratiṣṭhitaḥ"}], "end": "॥ ६४ ॥", "pada_count": 2}
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w3", "w4"],
+    "kind": "theology",
+    "body": {
+     "en": "These two names came once before, the other way round ([verse 37](#v37-a2)). Here *prāṇa* comes first: in the traditional explanation He is the life-energy in every being, and a Vedic text says, 'I am, indeed, Prāṇa.' Then *prāṇa-da* turns two ways. The *da* can be 'giving', and tradition also hears it as 'cutting': He gives life to the gods and takes the life of the demons. Breath given, breath withdrawn, both in one hand.",
+     "hi": "ये दोनों नाम पहले भी आ चुके हैं, उलटे क्रम में ([श्लोक ३७](#v37-a2))। यहाँ *प्राण* पहले है: पारम्परिक व्याख्या में वे हर प्राणी के भीतर की जीवन-शक्ति हैं, और एक वैदिक वचन कहता है, 'मैं ही प्राण हूँ।' फिर *प्राण-द* दो ओर मुड़ता है। *द* का अर्थ 'देनेवाला' है, और परम्परा इसे 'काटनेवाला' भी सुनती है: वे देवताओं को जीवन देते हैं और असुरों का जीवन हर लेते हैं। साँस देना और साँस लौटा लेना, दोनों एक ही हाथ में।"
+    },
+    "citations": [
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.48, names 320–321", "quote": "The Sruti (Ai. Ar., 2-2-3) says: \"I am, indeed, Prana.\""},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.48, name 321", "quote": "Of the Devas; or he destroys (Da to kill) the life of Asuras."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 35, name 321", "quote": "One who bestows Prāṇa, that is, strength, on Devas and Asuras and also destroys them by withdrawing it."},
+     {"source": "mw-pranada", "locator": "MW prāṇa-da, p. 705,2", "quote": "life-giving, saving or preserving life"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w5"],
+    "kind": "context",
+    "body": {
+     "en": "Here the Lord of all is called someone's younger brother. *Vāsava* is Indra, named as chief of the Vasus; *anuja* is 'born after', a younger brother. Tradition explains it: He was born to the sage Kaśyapa from Aditi, so Indra was the elder. That birth was His descent as Vāmana, the dwarf whose story is told at [verse 46](#v46-a1). The Highest came down and took the younger brother's place.",
+     "hi": "यहाँ सबके स्वामी को किसी का छोटा भाई कहा गया है। *वासव* इन्द्र हैं, जो वसुओं के प्रमुख कहलाते हैं; *अनुज* का अर्थ है 'बाद में जन्मा', छोटा भाई। परम्परा इसे समझाती है: वे ऋषि कश्यप से अदिति के गर्भ में जन्मे, इसलिए इन्द्र बड़े भाई हुए। यह जन्म उनका वामन-अवतार था, जिसकी कथा [श्लोक ४६](#v46-a1) में है। सबसे ऊँचे ने उतरकर छोटे भाई का स्थान लिया।"
+    },
+    "citations": [
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.48, name 322", "quote": "As he was born to Kasyapa by Aditi."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 35, name 322", "quote": "One who was born as younger brother of Indra (Vasava) in His incarnation as Vamana."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "verse 48, name 322", "quote": "वामनावतारमें कइ्यपजीद्वारा अदितिसे"},
+     {"source": "mw-vasava", "locator": "MW vāsava, p. 948,1", "quote": "N. of Indra (as chief of the Vasus)"},
+     {"source": "mw-anuja", "locator": "MW anu-ja, p. 32,2", "quote": "a younger brother"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w6", "w7"],
+    "kind": "theology",
+    "body": {
+     "en": "Everything rests on something. *Adhiṣṭhāna* is a base, the ground a thing stands on; tradition reads it as the ground all beings stand on, and in the Gītā He says, 'All beings are in me.' The line then ends on *pratiṣṭhita*, firmly set. Set on what? Tradition answers with the Upaniṣad: the Infinite rests in its own greatness. All things rest on Him; He rests on Himself alone.",
+     "hi": "हर चीज़ किसी पर टिकी है। *अधिष्ठान* आधार है, वह भूमि जिस पर कोई चीज़ खड़ी होती है; परम्परा इसे सब प्राणियों का आधार मानती है, और गीता में वे कहते हैं, 'सब प्राणी मुझमें हैं।' फिर पंक्ति *प्रतिष्ठित* पर रुकती है: दृढ़ता से स्थित। किस पर? परम्परा उपनिषद् से उत्तर देती है: अनन्त अपनी ही महिमा में स्थित है। सब कुछ उन पर टिका है; वे केवल अपने आप पर।"
+    },
+    "citations": [
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.48, name 324", "quote": "Lord (Bh. Gita, 9-4) says: \"All beings are in me.\""},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.48, name 326", "quote": "It abideth in His glory."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 35, name 326", "quote": "One who is supported and established in His own greatness."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "verse 48, name 324", "quote": "उपादानकारणरूपसे सब भूतोंके आश्रय"},
+     {"source": "mw-adhishthana", "locator": "MW adhi-ṣṭhāna, p. 22,2", "quote": "a basis, base"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "Acyuta, the One who never falls;"},
+      {"refs": ["w2"], "text": "Prathita, the Far-famed;"},
+      {"refs": ["w3"], "text": "Prāṇa, the Breath of life;"},
+      {"refs": ["w4"], "text": "Prāṇada, the Giver of life;"},
+      {"refs": ["w5"], "text": "Vāsavānuja, the younger brother of Indra;"}
+     ],
+     [{"refs": ["w6"], "text": "Apāṃnidhi, the Ocean, storehouse of the waters; Adhiṣṭhāna, the Base of all; Apramatta, the Ever-watchful;"}, {"refs": ["w7"], "text": "and Pratiṣṭhita, the Firmly Set."}]
+    ],
+    "bhavartha": "He is Acyuta, who never slips from what He is, and He is known far and wide. He is the breath of life, and He is the one who gives it. He is the younger brother of Indra. He is the ocean that holds the waters, the base on which everything stands, never careless for a moment, and firmly set in Himself."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "अच्युत (कभी न गिरनेवाले),"},
+      {"refs": ["w2"], "text": "प्रथित (प्रसिद्ध),"},
+      {"refs": ["w3"], "text": "प्राण (जीवन की साँस),"},
+      {"refs": ["w4"], "text": "प्राणद (प्राण देनेवाले),"},
+      {"refs": ["w5"], "text": "वासवानुज (इन्द्र के छोटे भाई),"}
+     ],
+     [
+      {"refs": ["w6"], "text": "अपांनिधि (जल के भण्डार, समुद्र), अधिष्ठान (सबके आधार), अप्रमत्त (सदा सावधान)"},
+      {"refs": ["w7"], "text": "और प्रतिष्ठित (दृढ़ता से स्थित)"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "वे अच्युत हैं, जो अपने स्वरूप से कभी नहीं डिगते, और वे सब ओर प्रसिद्ध हैं। वे स्वयं जीवन की साँस हैं, और वही उसे देनेवाले भी हैं। वे इन्द्र के छोटे भाई हैं। वे जल का भण्डार समुद्र हैं, वह आधार जिस पर सब कुछ टिका है, एक क्षण भी असावधान नहीं होते, और अपने आप में दृढ़ता से स्थित हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "अच्युतः", "iast": "acyutaḥ"}],
+    "components": [
+     {
+      "sa": "अच्युत",
+      "iast": "acyuta",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "च्यु", "iast": "cyu", "gana": 1, "gloss": {"en": "to fall, to slip away", "hi": "गिरना, डिगना"}},
+      "formation": "a- (not) + cyuta (fallen, √cyu + kta)",
+      "sense": {"dict": "mw", "headword": "acyuta", "gloss": "not fallen"},
+      "meaning": {"en": "unfallen", "hi": "अच्युत"}
+     }
+    ],
+    "meaning": {"en": "Acyuta, the One who never falls (from what He is), i.e. Viṣṇu", "hi": "अच्युत, जो (अपने स्वरूप से) कभी नहीं गिरते, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "This name came already as the hundredth of the thousand; its meaning is opened up at [verse 40](#v40-a1). Here it returns to begin a new line of names.",
+     "hi": "यह नाम पहले सौवें नाम के रूप में आ चुका है; इसका अर्थ [श्लोक ४०](#v40-a1) में खोला गया है। यहाँ यह नामों की एक नई पंक्ति शुरू करता है।"
+    },
+    "notes": {"en": "Name 318 in the traditional count; the same name is 100 at verse 40.", "hi": "परम्परागत गिनती में नाम ३१८; यही नाम श्लोक ४० में १०० वाँ है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "He who is free from the six changes, birth, death and the rest", "hi": "जन्म, मृत्यु आदि छह विकारों से रहित"},
+      "note": "sastry-1927 name 318; swami-krishnananda and gita-press ('छः भावविकारोसे रहित', OCR) agree."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-acyuta", "mw-cyuta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "प्रथितः", "iast": "prathitaḥ"}],
+    "components": [
+     {
+      "sa": "प्रथित",
+      "iast": "prathita",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "प्रथ्", "iast": "prath", "gana": 1, "gloss": {"en": "to spread, to become known", "hi": "फैलना, प्रसिद्ध होना"}},
+      "formation": "√prath + kta",
+      "sense": {"dict": "mw", "headword": "prathita", "gloss": "known, celebrated"},
+      "meaning": {"en": "famed", "hi": "प्रसिद्ध"}
+     }
+    ],
+    "meaning": {"en": "Prathita, the Far-famed One, i.e. Viṣṇu", "hi": "प्रथित, सब ओर प्रसिद्ध, अर्थात् विष्णु"},
+    "literal": {"en": "spread abroad, made known", "hi": "फैला हुआ, प्रकट"},
+    "epithet": true,
+    "notes": {"en": "Name 319. The root prath first means to spread out; a name or a fame that has spread is prathita.", "hi": "नाम ३१९। प्रथ् धातु का पहला अर्थ फैलना है; जो नाम या यश फैल गया हो, वह प्रथित है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "famous for His works: making the world and the rest", "hi": "जगत् की उत्पत्ति आदि कर्मों के कारण प्रसिद्ध"},
+      "note": "sastry-1927 name 319; swami-krishnananda and gita-press agree."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-prathita", "mw-prath", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "प्राणः", "iast": "prāṇaḥ"}],
+    "components": [
+     {
+      "sa": "प्राण",
+      "iast": "prāṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "अन्", "iast": "an", "gana": 2, "prefixes": ["pra"], "gloss": {"en": "to breathe", "hi": "साँस लेना"}},
+      "formation": "pra + √an + ghañ",
+      "sense": {"dict": "mw", "headword": "prāṇa", "gloss": "the breath of life, breath"},
+      "meaning": {"en": "breath", "hi": "प्राण"}
+     }
+    ],
+    "meaning": {"en": "Prāṇa, the Breath of life, i.e. Viṣṇu", "hi": "प्राण, जीवन की साँस, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Name 320. The same name stood at verse 37 (name 66), there after Prāṇada; here before it.", "hi": "नाम ३२०। यही नाम श्लोक ३७ (नाम ६६) में प्राणद के बाद आया था; यहाँ उससे पहले है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the life-energy of all beings, as the Self that runs through all (Hiraṇyagarbha)", "hi": "हिरण्यगर्भ-रूप से सब प्राणियों को जीवित रखनेवाले"},
+      "note": "sastry-1927 name 320 (Sūtrātman); swami-krishnananda and gita-press read it as Hiraṇyagarbha."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-prana", "mw-pran", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "प्राण", "iast": "prāṇa"}, {"sa": "दः", "iast": "daḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "prāṇadaḥ ends in -aḥ, which becomes -o before the voiced v of vāsavānujaḥ: prāṇadaḥ + vāsavānujaḥ → prāṇado vāsavānujaḥ.",
+       "hi": "प्राणदः का अन्तिम '-अः' आगे के घोष 'व' (वासवानुजः) के कारण '-ओ' बन जाता है: प्राणदः + वासवानुजः → प्राणदो वासवानुजः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "प्राण",
+      "iast": "prāṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "अन्", "iast": "an", "gana": 2, "prefixes": ["pra"], "gloss": {"en": "to breathe", "hi": "साँस लेना"}},
+      "formation": "pra + √an + ghañ",
+      "sense": {"dict": "mw", "headword": "prāṇa", "gloss": "the breath of life, breath"},
+      "meaning": {"en": "breath", "hi": "प्राण"}
+     },
+     {
+      "sa": "द",
+      "iast": "da",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "दा", "iast": "dā", "gana": 3, "gloss": {"en": "to give", "hi": "देना"}},
+      "formation": "√dā + ka (at the end of a word: 'giving')",
+      "meaning": {"en": "giving", "hi": "देनेवाला"}
+     }
+    ],
+    "meaning": {"en": "Prāṇada, the Giver of life, i.e. Viṣṇu", "hi": "प्राणद, प्राण देनेवाले, अर्थात् विष्णु"},
+    "literal": {"en": "breath-giving", "hi": "प्राण देनेवाला"},
+    "epithet": true,
+    "notes": {"en": "Name 321; the same name is 65 at verse 37.", "hi": "नाम ३२१; यही नाम श्लोक ३७ में ६५ वाँ है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "He who gives life to the gods, or takes the life of the demons", "hi": "देवताओं को प्राण देनेवाले, या असुरों के प्राण हरनेवाले"},
+      "note": "sastry-1927 name 321 (da 'to kill'); swami-krishnananda: gives strength to Devas and Asuras and destroys them by withdrawing it."
+     },
+     {"reading": {"en": "He who feeds and keeps all", "hi": "सबका भरण-पोषण करनेवाले"}, "note": "gita-press name 321."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-pranada", "mw-prana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "वासव", "iast": "vāsava"}, {"sa": "अनुजः", "iast": "anujaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "The final a of vāsava and the first a of anuja merge into one long ā: vāsava + anuja → vāsavānuja.",
+       "hi": "वासव का अन्तिम 'अ' और अनुज का 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: वासव + अनुज → वासवानुज।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "वासव",
+      "iast": "vāsava",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वासव", "iast": "vāsava"},
+      "sense": {"dict": "mw", "headword": "vāsava", "gloss": "N. of Indra (as chief of the Vasus)"},
+      "meaning": {"en": "Indra", "hi": "इन्द्र"}
+     },
+     {
+      "sa": "अनुज",
+      "iast": "anuja",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "prefixes": ["anu"], "gloss": {"en": "to be born", "hi": "जन्म लेना"}},
+      "formation": "anu + √jan + ḍa ('born after')",
+      "sense": {"dict": "mw", "headword": "anu-ja", "gloss": "a younger brother"},
+      "meaning": {"en": "younger brother", "hi": "छोटा भाई"}
+     }
+    ],
+    "meaning": {"en": "Vāsavānuja, the younger brother of Indra, i.e. Viṣṇu", "hi": "वासवानुज, इन्द्र के छोटे भाई, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Name 322. Vāsava, Indra's name as chief of the Vasus, is a further form made from vasu.", "hi": "नाम ३२२। वासव, वसुओं के प्रमुख के रूप में इन्द्र का नाम, वसु शब्द से बना है।"},
+    "confidence": "medium",
+    "sources": ["mw-vasava", "mw-anuja", "mw-jan", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "अपाम्", "iast": "apām"}, {"sa": "निधिः", "iast": "nidhiḥ"}, {"sa": "अधिष्ठानम्", "iast": "adhiṣṭhānam"}, {"sa": "अप्रमत्तः", "iast": "apramattaḥ"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "The final m of apām becomes ṃ before the n of nidhi: apām + nidhi → apāṃnidhi.", "hi": "अपाम् का अन्तिम 'म्' आगे के 'न' (निधि) से पहले अनुस्वार बन जाता है: अपाम् + निधि → अपांनिधि।"}
+     },
+     {
+      "name": "visarga → r",
+      "rule": "iḥ + a → ir a",
+      "explanation": {
+       "en": "The final ḥ of nidhiḥ, after i and before the a of adhiṣṭhānam, becomes r: nidhiḥ + adhiṣṭhānam → nidhiradhiṣṭhānam.",
+       "hi": "निधिः का अन्तिम ':' 'इ' के बाद और अधिष्ठानम् के 'अ' से पहले 'र्' बन जाता है: निधिः + अधिष्ठानम् → निधिरधिष्ठानम्।"
+      }
+     },
+     {
+      "name": "m + vowel",
+      "rule": "m + a → ma",
+      "explanation": {
+       "en": "The final m of adhiṣṭhānam joins the a of apramattaḥ: adhiṣṭhānam + apramattaḥ → adhiṣṭhānamapramattaḥ.",
+       "hi": "अधिष्ठानम् का अन्तिम 'म्' आगे के 'अ' (अप्रमत्तः) से मिल जाता है: अधिष्ठानम् + अप्रमत्तः → अधिष्ठानमप्रमत्तः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "अप्",
+      "iast": "ap",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "अप्", "iast": "ap"},
+      "sense": {"dict": "mw", "headword": "ap", "gloss": "water"},
+      "meaning": {"en": "waters", "hi": "जल"}
+     },
+     {
+      "sa": "निधि",
+      "iast": "nidhi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "prefixes": ["ni"], "gloss": {"en": "to put, to place", "hi": "रखना"}},
+      "formation": "ni + √dhā + ki",
+      "sense": {"dict": "mw", "headword": "nidhi", "gloss": "a place for deposits or storing up, a receptacle"},
+      "meaning": {"en": "storehouse", "hi": "भण्डार"}
+     },
+     {
+      "sa": "अधिष्ठान",
+      "iast": "adhiṣṭhāna",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "स्था", "iast": "sthā", "gana": 1, "prefixes": ["adhi"], "gloss": {"en": "to stand upon", "hi": "पर खड़ा होना"}},
+      "formation": "adhi + √sthā + lyuṭ",
+      "sense": {"dict": "mw", "headword": "adhiṣṭhāna", "gloss": "a basis, base"},
+      "meaning": {"en": "base", "hi": "आधार"}
+     },
+     {
+      "sa": "अप्रमत्त",
+      "iast": "apramatta",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "मद्", "iast": "mad", "gana": 4, "prefixes": ["pra"], "gloss": {"en": "to be careless", "hi": "असावधान होना"}},
+      "formation": "a- (not) + pramatta (careless, pra + √mad + kta)",
+      "sense": {"dict": "mw", "headword": "apramatta", "gloss": "not careless, careful, attentive, vigilant"},
+      "meaning": {"en": "watchful", "hi": "सावधान"}
+     }
+    ],
+    "meaning": {
+     "en": "Apāṃnidhi, the Ocean, storehouse of the waters; Adhiṣṭhāna, the Base of all; and Apramatta, the Ever-watchful, i.e. Viṣṇu",
+     "hi": "अपांनिधि, जल के भण्डार समुद्र; अधिष्ठान, सबके आधार; और अप्रमत्त, सदा सावधान, अर्थात् विष्णु"
+    },
+    "literal": {"en": "storehouse of the waters; base; not careless", "hi": "जल का भण्डार; आधार; जो असावधान नहीं"},
+    "epithet": true,
+    "aside": {
+     "en": "*Apāṃ nidhi*, 'storehouse of the waters', is an old name for the ocean; a *nidhi* is a treasure and the place it is kept ([verse 4](#v4-a2)). In the Gītā He says, 'Of lakes I am the ocean.'",
+     "hi": "*अपां निधि*, 'जल का भण्डार', समुद्र का पुराना नाम है; *निधि* खज़ाना भी है और वह जगह भी जहाँ वह रखा जाता है ([श्लोक ४](#v4-a2))। गीता में वे कहते हैं, 'जलाशयों में मैं समुद्र हूँ।'"
+    },
+    "notes": {
+     "en": "Three names in one written word: apāṃnidhiḥ (323), adhiṣṭhānam (324) and apramattaḥ (325). Adhiṣṭhānam keeps its own neuter form, yet still names Him.",
+     "hi": "एक लिखे शब्द में तीन नाम: अपांनिधिः (३२३), अधिष्ठानम् (३२४) और अप्रमत्तः (३२५)। अधिष्ठानम् अपना नपुंसक रूप रखता है, फिर भी उन्हीं का नाम है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Adhiṣṭhāna: the support of all beings, as the stuff the world is made of", "hi": "अधिष्ठान: उपादान-कारण के रूप में सब भूतों के आश्रय"},
+      "note": "sastry-1927 name 324; gita-press name 324; swami-krishnananda 'the seat or support for everything'."
+     },
+     {
+      "reading": {"en": "Apramatta: never careless in giving each person the fruit of their actions", "hi": "अप्रमत्त: कर्मों के अनुसार फल देने में कभी प्रमाद न करनेवाले"},
+      "note": "sastry-1927 name 325; swami-krishnananda and gita-press agree."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-apamnidhi",
+     "mw-ap",
+     "mw-nidhi",
+     "mw-adhishthana",
+     "mw-apramatta",
+     "mw-pramatta",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "प्रतिष्ठितः", "iast": "pratiṣṭhitaḥ"}],
+    "components": [
+     {
+      "sa": "प्रतिष्ठित",
+      "iast": "pratiṣṭhita",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "स्था", "iast": "sthā", "gana": 1, "prefixes": ["prati"], "gloss": {"en": "to stand firm", "hi": "दृढ़ता से खड़ा होना"}},
+      "formation": "prati + √sthā + kta",
+      "sense": {"dict": "mw", "headword": "pratiṣṭhita", "gloss": "fixed, firm, rooted, founded"},
+      "meaning": {"en": "firmly set", "hi": "दृढ़ स्थित"}
+     }
+    ],
+    "meaning": {"en": "Pratiṣṭhita, the Firmly Set One, i.e. Viṣṇu", "hi": "प्रतिष्ठित, दृढ़ता से स्थित, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Name 326, the last of this verse.", "hi": "नाम ३२६, इस श्लोक का अन्तिम नाम।"},
+    "alternatives": [
+     {"reading": {"en": "established in His own greatness", "hi": "अपनी महिमा में स्थित"}, "note": "sastry-1927 name 326 (quoting the Chāndogya Upaniṣad 7.24.1); swami-krishnananda and gita-press agree."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-pratishthita", "mw-sthaa", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

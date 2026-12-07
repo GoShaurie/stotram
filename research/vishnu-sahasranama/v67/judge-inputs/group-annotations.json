@@ -1,0 +1,602 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-atman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātman' (SLP1 key: Atman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atman"
+   },
+   {
+    "id": "mw-aksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'akṣa' (SLP1 key: akza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=akza"
+   },
+   {
+    "id": "mw-mahat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahat' (SLP1 key: mahat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahat"
+   },
+   {
+    "id": "mw-nabhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nābhi' (SLP1 key: nABi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nABi"
+   },
+   {
+    "id": "mw-padmanabha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'padmanābha' (SLP1 key: padmanABa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=padmanABa"
+   },
+   {
+    "id": "mw-padma",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'padma' (SLP1 key: padma)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=padma"
+   },
+   {
+    "id": "mw-bhrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhṛt' (SLP1 key: Bft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Bft"
+   },
+   {
+    "id": "mw-garbha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'garbha' (SLP1 key: garBa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=garBa"
+   },
+   {
+    "id": "mw-rddhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ṛddhi' (SLP1 key: fdDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=fdDi"
+   },
+   {
+    "id": "mw-rddha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ṛddha' (SLP1 key: fdDa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=fdDa"
+   },
+   {
+    "id": "mw-aravinda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aravinda' (SLP1 key: aravinda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aravinda"
+   },
+   {
+    "id": "mw-garudadhvaja",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'garuḍadhvaja' (SLP1 key: garuqaDvaja)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=garuqaDvaja"
+   },
+   {
+    "id": "mw-maharddhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'maharddhi' (SLP1 key: mahardDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahardDi"
+   },
+   {
+    "id": "mw-padmagarbha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'padmagarbha' (SLP1 key: padmagarBa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=padmagarBa"
+   },
+   {
+    "id": "mw-sharirabhrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śarīrabhṛt' (SLP1 key: SarIraBft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SarIraBft"
+   },
+   {
+    "id": "mw-vrddha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vṛddhā' (SLP1 key: vfdDA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vfdDA"
+   },
+   {
+    "id": "mw-dhvaja",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhvaja' (SLP1 key: Dvaja)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Dvaja"
+   },
+   {
+    "id": "mw-garuda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'garuḍa' (SLP1 key: garuqa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=garuqa"
+   },
+   {
+    "id": "mw-mahaksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahākṣa' (SLP1 key: mahAkza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahAkza"
+   },
+   {
+    "id": "mw-sharira",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śarīra' (SLP1 key: SarIra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SarIra"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v67",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "पद्मनाभोऽरविन्दाक्षः", "iast": "padmanābho'ravindākṣaḥ"}, {"id": "w2", "text": "पद्मगर्भः", "iast": "padmagarbhaḥ"}, {"id": "w3", "text": "शरीरभृत्", "iast": "śarīrabhṛt"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "महर्द्धिरृद्धो", "iast": "maharddhirṛddho"},
+     {"id": "w5", "text": "वृद्धात्मा", "iast": "vṛddhātmā"},
+     {"id": "w6", "text": "महाक्षो", "iast": "mahākṣo"},
+     {"id": "w7", "text": "गरुडध्वजः", "iast": "garuḍadhvajaḥ"}
+    ],
+    "end": "॥ ६७ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1", "w2"],
+    "kind": "theology",
+    "body": {
+     "en": "Three lotuses in a row. Padmanābha has a lotus at His navel ([verse 35](#v35-a1)); Aravindākṣa has eyes like lotuses; Padmagarbha is the One within the lotus. In the traditional explanation the third lotus moves inside us: it is the lotus of the heart, and He is the One seated at its centre, where He is worshipped and meditated on. The names walk from the picture we see to the place we look within.",
+     "hi": "एक के बाद एक तीन कमल। पद्मनाभ की नाभि में कमल है ([श्लोक ३५](#v35-a1)); अरविन्दाक्ष के नेत्र कमल जैसे हैं; पद्मगर्भ वह है जो कमल के भीतर है। पारम्परिक व्याख्या में यह तीसरा कमल हमारे भीतर आ जाता है: यह हृदय का कमल है, और वे उसके बीच विराजमान हैं, जहाँ उनकी पूजा और ध्यान किया जाता है। नाम बाहर दिखने वाले रूप से चलकर भीतर देखने की जगह तक पहुँचते हैं।"
+    },
+    "citations": [
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "English bhāṣya, name 348", "quote": "As he is meditated upon in the centre of the lotus of the heart."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 38, name 348", "quote": "One who is fit to be worshipped in the middle of the heart-lotus."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "verse 51, name 348", "quote": "हृदयकमलमें ध्यान करनेयोग्य"},
+     {"source": "mw-padmagarbha", "locator": "MW padma-garbha, p. 584,3", "quote": "of Viṣṇu, Hariv."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w3"],
+    "kind": "theology",
+    "body": {
+     "en": "*Bhṛt* is one who bears: who carries, holds and wears, and also one who feeds and keeps. So *śarīra-bhṛt* points two ways. It can mean one who has a body, as every living being does. Or it can mean the One who holds up all bodies. The traditional explanation takes the second: He keeps every body alive as its food and its breath, and through His Māyā He holds up every form there is.",
+     "hi": "*भृत्* वह है जो धारण करे: उठाए, थामे, पहने, और खिलाए-पाले भी। इसलिए *शरीर-भृत्* दो ओर संकेत करता है। इसका अर्थ हो सकता है शरीर वाला, जैसा हर प्राणी है। या वह जो सब शरीरों को थामे रखता है। पारम्परिक व्याख्या दूसरा अर्थ लेती है: वे अन्न और प्राण बनकर हर शरीर को जीवित रखते हैं, और अपनी माया से हर रूप को धारण करते हैं।"
+    },
+    "citations": [
+     {"source": "mw-bhrt", "locator": "MW bhṛt, p. 764,3", "quote": "bearing, carrying, bringing, procuring, possessing, wearing"},
+     {"source": "mw-sharirabhrt", "locator": "MW śarīra-bhṛt, p. 1058,1", "quote": "‘endowed with a body’"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "English bhāṣya, name 349", "quote": "Through food and life-energy (Prana). Or he who supports all forms through His Maya."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 38, name 349", "quote": "strengthening them in the form of Anna (Food) and Prāṇa"},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "verse 51, name 349", "quote": "अन्नरूपसे सबके शरीरोंका भरण"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w4", "w5"],
+    "kind": "wordplay",
+    "body": {
+     "en": "Hear it grow: *maharddhir ṛddho vṛddhātmā*. *Ṛddhi* is increase, plenty, success, and also power; *mahā-ṛddhi* is the One whose power and wealth are great. *Ṛddha* is the one who has grown full and thrives. Then *vṛddha*, grown large, grown old: *vṛddhātmā* is the Ancient Self. In the traditional explanation the great power is His glory showing in all things, and the One who has grown is spread out as the whole universe.",
+     "hi": "बढ़त को सुनिए: *महर्द्धिर् ऋद्धो वृद्धात्मा*। *ऋद्धि* है बढ़ना, भरपूरी, सफलता, और शक्ति भी; *महा-ऋद्धि* वे हैं जिनका ऐश्वर्य महान् है। *ऋद्ध* वह है जो भरपूर बढ़ा और फला-फूला है। फिर *वृद्ध*, बड़ा हुआ, पुराना: *वृद्धात्मा* पुरातन आत्मा हैं। पारम्परिक व्याख्या में यह महान् ऐश्वर्य सब वस्तुओं में झलकती उनकी विभूति है, और जो बढ़ा है वह पूरे विश्व के रूप में फैला हुआ है।"
+    },
+    "citations": [
+     {"source": "mw-rddhi", "locator": "MW ṛddhi, p. 226,2", "quote": "increase, growth, prosperity, success"},
+     {"source": "mw-rddha", "locator": "MW ṛddha, p. 226,1", "quote": "increased, thriving, prosperous, abundant"},
+     {"source": "mw-vrddha", "locator": "MW vṛddha, p. 1010,2", "quote": "grown up, full-grown, advanced in years, aged, old"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "English bhāṣya, names 350–352", "quote": "The expanse (Riddhah). Of the Universe."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 38, name 351", "quote": "One who is seen as standing in the form of the world."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "verse 51, name 350", "quote": "महान्‌ विभूतिवाले"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "the One with a lotus at His navel,"},
+      {"refs": ["w1"], "text": "the lotus-eyed,"},
+      {"refs": ["w2"], "text": "the One who dwells within the lotus,"},
+      {"refs": ["w3"], "text": "the bearer of bodies;"}
+     ],
+     [
+      {"refs": ["w4"], "text": "the One of great power,"},
+      {"refs": ["w4"], "text": "the thriving One,"},
+      {"refs": ["w5"], "text": "the Ancient Self,"},
+      {"refs": ["w6"], "text": "the great-eyed,"},
+      {"refs": ["w7"], "text": "the One whose banner bears Garuḍa."}
+     ]
+    ],
+    "bhavartha": "A lotus rises from His navel, His eyes are like lotuses, and He lives within the lotus; He carries and keeps every body. His power is vast, He is full and thriving, His Self is ancient, His eyes are wide, and Garuḍa, the great bird, rides on His banner. Each name is one more look at the same Lord."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "नाभि में कमल वाले,"},
+      {"refs": ["w1"], "text": "कमल-नयन,"},
+      {"refs": ["w2"], "text": "कमल के भीतर निवास करने वाले,"},
+      {"refs": ["w3"], "text": "शरीरों को धारण करने वाले,"}
+     ],
+     [
+      {"refs": ["w4"], "text": "महान् ऐश्वर्य वाले,"},
+      {"refs": ["w4"], "text": "समृद्ध,"},
+      {"refs": ["w5"], "text": "पुरातन आत्मा वाले,"},
+      {"refs": ["w6"], "text": "विशाल नेत्रों वाले"},
+      {"refs": ["w7"], "text": "और गरुड़ की ध्वजा वाले"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "उनकी नाभि से कमल उगता है, उनके नेत्र कमल जैसे हैं और वे कमल के भीतर निवास करते हैं; वे हर शरीर को धारण करते और पालते हैं। उनका ऐश्वर्य अपार है, वे भरपूर और समृद्ध हैं, उनकी आत्मा पुरातन है, उनके नेत्र विशाल हैं, और उनकी ध्वजा पर महान् पक्षी गरुड़ विराजते हैं। हर नाम उसी एक प्रभु को एक और दृष्टि से देखता है।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "पद्म", "iast": "padma"}, {"sa": "नाभः", "iast": "nābhaḥ"}, {"sa": "अरविन्द", "iast": "aravinda"}, {"sa": "अक्षः", "iast": "akṣaḥ"}],
+    "sandhi": [
+     {
+      "name": "pūrvarūpa",
+      "rule": "aḥ + a → o ’",
+      "explanation": {
+       "en": "padmanābhaḥ + aravindākṣaḥ: the -aḥ ending becomes o, and the a that follows merges into it, marked by ’ (ऽ): padmanābho'ravindākṣaḥ.",
+       "hi": "पद्मनाभः + अरविन्दाक्षः: अन्त का '-अः' 'ओ' बन जाता है और आगे का 'अ' उसी में मिल जाता है, जिसे ऽ से दिखाते हैं: पद्मनाभोऽरविन्दाक्षः।"
+      }
+     },
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "aravinda + akṣa: two short a's join into one long ā: aravindākṣa.", "hi": "अरविन्द + अक्ष: दो छोटे 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: अरविन्दाक्ष।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "पद्म",
+      "iast": "padma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पद्म", "iast": "padma"},
+      "sense": {"dict": "mw", "headword": "padma", "gloss": "a lotus"},
+      "meaning": {"en": "lotus", "hi": "कमल"}
+     },
+     {
+      "sa": "नाभ",
+      "iast": "nābha",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "नाभि", "iast": "nābhi"},
+      "formation": "nābhi, shortened to nābha at the end of the name",
+      "sense": {"dict": "mw", "headword": "nābhi", "gloss": "the navel"},
+      "meaning": {"en": "navel", "hi": "नाभि"}
+     },
+     {
+      "sa": "अरविन्द",
+      "iast": "aravinda",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अरविन्द", "iast": "aravinda"},
+      "sense": {"dict": "mw", "headword": "aravinda", "gloss": "a lotus"},
+      "meaning": {"en": "lotus", "hi": "कमल"}
+     },
+     {
+      "sa": "अक्ष",
+      "iast": "akṣa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अक्षि", "iast": "akṣi"},
+      "formation": "akṣi, taking the form akṣa at the end of the name",
+      "sense": {"dict": "mw", "headword": "akṣa", "gloss": "the eye"},
+      "meaning": {"en": "eye", "hi": "नेत्र"}
+     }
+    ],
+    "meaning": {"en": "He who has a lotus at His navel, the lotus-eyed, i.e. Viṣṇu (two names)", "hi": "जिनकी नाभि में कमल है, कमल-नयन, अर्थात् विष्णु (दो नाम)"},
+    "epithet": true,
+    "aside": {
+     "en": "Padmanābha came earlier ([verse 35](#v35-a1)): the lotus at His navel. Aravindākṣa, 'lotus-eyed', paints the same eyes as Puṇḍarīkākṣa ([verse 14](#v14-a3)).",
+     "hi": "पद्मनाभ पहले आ चुका है ([श्लोक ३५](#v35-a1)): नाभि का कमल। अरविन्दाक्ष, 'कमल-नयन', वही नेत्र दिखाता है जो पुण्डरीकाक्ष ([श्लोक १४](#v14-a3))।"
+    },
+    "notes": {"en": "One written word, two names (346 and 347 in the traditional count): padmanābhaḥ and aravindākṣaḥ.", "hi": "एक लिखित शब्द, दो नाम (पारम्परिक गणना में ३४६ और ३४७): पद्मनाभः और अरविन्दाक्षः।"},
+    "alternatives": [
+     {
+      "reading": {"en": "He who dwells at the centre of the heart-lotus", "hi": "हृदय-कमल के मध्य निवास करने वाले"},
+      "note": "Padmanābha read inward: sastry-1927 (Śaṅkara: 'Seated in the pericarp of the lotus'), swami-krishnananda and gita-press (heart-lotus)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-padmanabha", "mw-padma", "mw-nabhi", "mw-aravinda", "mw-aksha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "पद्म", "iast": "padma"}, {"sa": "गर्भः", "iast": "garbhaḥ"}],
+    "components": [
+     {
+      "sa": "पद्म",
+      "iast": "padma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पद्म", "iast": "padma"},
+      "sense": {"dict": "mw", "headword": "padma", "gloss": "a lotus"},
+      "meaning": {"en": "lotus", "hi": "कमल"}
+     },
+     {
+      "sa": "गर्भ",
+      "iast": "garbha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "गर्भ", "iast": "garbha"},
+      "sense": {"dict": "mw", "headword": "garbha", "gloss": "the inside, middle, interior of anything"},
+      "meaning": {"en": "inside", "hi": "भीतर"}
+     }
+    ],
+    "meaning": {"en": "He who dwells within the lotus, i.e. Viṣṇu", "hi": "कमल के भीतर निवास करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who is meditated on at the centre of the heart-lotus", "hi": "हृदय-कमल के मध्य ध्यान करने योग्य"},
+      "note": "sastry-1927 (Śaṅkara), swami-krishnananda and gita-press take the lotus as the lotus of the heart."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-padmagarbha", "mw-padma", "mw-garbha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "शरीर", "iast": "śarīra"}, {"sa": "भृत्", "iast": "bhṛt"}],
+    "components": [
+     {
+      "sa": "शरीर",
+      "iast": "śarīra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "शरीर", "iast": "śarīra"},
+      "sense": {"dict": "mw", "headword": "śarīra", "gloss": "the body, bodily frame"},
+      "meaning": {"en": "body", "hi": "शरीर"}
+     },
+     {
+      "sa": "भृत्",
+      "iast": "bhṛt",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "भृ", "iast": "bhṛ", "gana": 3, "gloss": {"en": "to bear, to support", "hi": "धारण करना, पालना"}},
+      "formation": "kvip (agent noun at the end of a compound)",
+      "sense": {"dict": "mw", "headword": "bhṛt", "gloss": "bearing, carrying, nourishing, supporting"},
+      "meaning": {"en": "bearer", "hi": "धारण करने वाला"}
+     }
+    ],
+    "meaning": {"en": "the bearer of bodies, i.e. Viṣṇu", "hi": "शरीरों को धारण करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {"reading": {"en": "one who has a body, embodied", "hi": "शरीरधारी"}, "note": "mw-sharirabhrt: 'endowed with a body'."},
+     {"reading": {"en": "He who nourishes all bodies as food and breath", "hi": "अन्न और प्राण बनकर सब शरीरों का पोषण करने वाले"}, "note": "sastry-1927 (Śaṅkara), swami-krishnananda, gita-press."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sharirabhrt", "mw-sharira", "mw-bhrt", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "ऋद्धिः", "iast": "ṛddhiḥ"}, {"sa": "ऋद्धः", "iast": "ṛddhaḥ"}],
+    "sandhi": [
+     {"name": "guṇa", "rule": "ā + ṛ → ar", "explanation": {"en": "mahā + ṛddhi: ā and ṛ join as ar: maharddhi.", "hi": "महा + ऋद्धि: 'आ' और 'ऋ' मिलकर 'अर्' बनते हैं: महर्द्धि।"}},
+     {
+      "name": "rutva",
+      "rule": "iḥ + ṛ → ir ṛ",
+      "explanation": {
+       "en": "maharddhiḥ + ṛddhaḥ: before a vowel the final ḥ after i turns into r, which is then written joined to the ṛ: maharddhir ṛddhaḥ, महर्द्धिरृद्धः.",
+       "hi": "महर्द्धिः + ऋद्धः: 'इ' के बाद का विसर्ग स्वर से पहले 'र्' बन जाता है, जो आगे के 'ऋ' से जुड़कर लिखा जाता है: महर्द्धिरृद्धः।"
+      }
+     },
+     {
+      "name": "utva",
+      "rule": "aḥ + v → o v",
+      "explanation": {"en": "ṛddhaḥ + vṛddhātmā: before a soft consonant like v, -aḥ becomes -o: ṛddho vṛddhātmā.", "hi": "ऋद्धः + वृद्धात्मा: 'व' जैसे कोमल व्यंजन से पहले '-अः' '-ओ' बन जाता है: ऋद्धो वृद्धात्मा।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat, in the form mahā at the start of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "ऋद्धि",
+      "iast": "ṛddhi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "ऋद्धि", "iast": "ṛddhi"},
+      "sense": {"dict": "mw", "headword": "ṛddhi", "gloss": "prosperity, wealth, supernatural power"},
+      "meaning": {"en": "power", "hi": "ऐश्वर्य"}
+     },
+     {
+      "sa": "ऋद्ध",
+      "iast": "ṛddha",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "ऋध्", "iast": "ṛdh", "gana": 5, "gloss": {"en": "to grow, to thrive", "hi": "बढ़ना, समृद्ध होना"}},
+      "formation": "kta (past participle)",
+      "sense": {"dict": "mw", "headword": "ṛddha", "gloss": "increased, thriving, prosperous"},
+      "meaning": {"en": "thriving", "hi": "समृद्ध"}
+     }
+    ],
+    "meaning": {"en": "the One of great power, the thriving One, i.e. Viṣṇu (two names)", "hi": "महान् ऐश्वर्य वाले, समृद्ध, अर्थात् विष्णु (दो नाम)"},
+    "epithet": true,
+    "notes": {
+     "en": "One written word, two names (350 and 351 in the traditional count): maharddhiḥ and ṛddhaḥ. The r before ṛ is the ending of the first name, not part of the second.",
+     "hi": "एक लिखित शब्द, दो नाम (पारम्परिक गणना में ३५० और ३५१): महर्द्धिः और ऋद्धः। 'ऋ' से पहले का 'र्' पहले नाम का अन्त है, दूसरे का भाग नहीं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the great manifestation; the One spread out as the universe", "hi": "महान् विभूति वाले; विश्व के रूप में फैले हुए"},
+      "note": "sastry-1927 (Śaṅkara: 'The great manifestation', 'The expanse … Of the Universe'), swami-krishnananda (351), gita-press (350: महान् विभूतिवाले)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-maharddhi", "mw-mahat", "mw-rddhi", "mw-rddha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "वृद्ध", "iast": "vṛddha"}, {"sa": "आत्मा", "iast": "ātmā"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "vṛddha + ātmā: a and ā join into one long ā: vṛddhātmā.", "hi": "वृद्ध + आत्मा: 'अ' और 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: वृद्धात्मा।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "वृद्ध",
+      "iast": "vṛddha",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "वृध्", "iast": "vṛdh", "gana": 1, "gloss": {"en": "to grow", "hi": "बढ़ना"}},
+      "formation": "kta (past participle)",
+      "sense": {"dict": "mw", "headword": "vṛddha", "gloss": "grown up, full-grown, aged, old"},
+      "meaning": {"en": "ancient", "hi": "पुरातन"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "the soul, self"},
+      "meaning": {"en": "self", "hi": "आत्मा"}
+     }
+    ],
+    "meaning": {"en": "He whose Self is ancient, i.e. Viṣṇu", "hi": "जिनकी आत्मा पुरातन है, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "He whose body is ancient", "hi": "जिनका शरीर पुरातन है"}, "note": "swami-krishnananda takes ātman here as the body; mw-atman also lists 'the person or whole body'."}],
+    "confidence": "medium",
+    "sources": ["mw-vrddha", "mw-atman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "अक्षः", "iast": "akṣaḥ"}],
+    "sandhi": [
+     {"name": "savarṇa-dīrgha", "rule": "ā + a → ā", "explanation": {"en": "mahā + akṣa: ā and a join into one long ā: mahākṣa.", "hi": "महा + अक्ष: 'आ' और 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: महाक्ष।"}},
+     {
+      "name": "utva",
+      "rule": "aḥ + g → o g",
+      "explanation": {
+       "en": "mahākṣaḥ + garuḍadhvajaḥ: before a soft consonant like g, -aḥ becomes -o: mahākṣo garuḍadhvajaḥ.",
+       "hi": "महाक्षः + गरुडध्वजः: 'ग' जैसे कोमल व्यंजन से पहले '-अः' '-ओ' बन जाता है: महाक्षो गरुडध्वजः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat, in the form mahā at the start of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "विशाल"}
+     },
+     {
+      "sa": "अक्ष",
+      "iast": "akṣa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अक्षि", "iast": "akṣi"},
+      "formation": "akṣi, taking the form akṣa at the end of the name",
+      "sense": {"dict": "mw", "headword": "akṣa", "gloss": "the eye"},
+      "meaning": {"en": "eye", "hi": "नेत्र"}
+     }
+    ],
+    "meaning": {"en": "the great-eyed One, i.e. Viṣṇu", "hi": "विशाल नेत्रों वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He whose great vehicle is Garuḍa", "hi": "जिनका महान् वाहन गरुड़ है"},
+      "note": "Only the later vyākhyā printed in sastry-1927 (marked Vya., not Śaṅkara): 'The great Garuda is his vehicle'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-mahaksha", "mw-aksha", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w7": {
+    "compound": "c8",
+    "padaccheda": [{"sa": "गरुड", "iast": "garuḍa"}, {"sa": "ध्वजः", "iast": "dhvajaḥ"}],
+    "components": [
+     {
+      "sa": "गरुड",
+      "iast": "garuḍa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "गरुड", "iast": "garuḍa"},
+      "sense": {"dict": "mw", "headword": "garuḍa", "gloss": "N. of a mythical bird, vehicle of Viṣṇu"},
+      "meaning": {"en": "Garuḍa", "hi": "गरुड़"}
+     },
+     {
+      "sa": "ध्वज",
+      "iast": "dhvaja",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ध्वज", "iast": "dhvaja"},
+      "sense": {"dict": "mw", "headword": "dhvaja", "gloss": "a banner, flag, standard"},
+      "meaning": {"en": "banner", "hi": "ध्वजा"}
+     }
+    ],
+    "meaning": {"en": "He whose banner bears Garuḍa, i.e. Viṣṇu", "hi": "जिनकी ध्वजा पर गरुड़ हैं, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {"en": "Garuḍa is the great bird who carries Viṣṇu; here he is also the emblem on the Lord's banner.", "hi": "गरुड़ वह महान् पक्षी है जो विष्णु का वाहन है; यहाँ वही प्रभु की ध्वजा का चिह्न भी है।"},
+    "confidence": "medium",
+    "sources": ["mw-garudadhvaja", "mw-garuda", "mw-dhvaja", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

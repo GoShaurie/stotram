@@ -1,0 +1,684 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-sarva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarva' (SLP1 key: sarva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarva"
+   },
+   {
+    "id": "mw-han",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'han' (SLP1 key: han)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=han"
+   },
+   {
+    "id": "mw-atman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātman' (SLP1 key: Atman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atman"
+   },
+   {
+    "id": "mw-shru",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śru' (SLP1 key: Sru)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Sru"
+   },
+   {
+    "id": "mw-ari",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ari' (SLP1 key: ari)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ari"
+   },
+   {
+    "id": "mw-sura",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sura' (SLP1 key: sura)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sura"
+   },
+   {
+    "id": "mw-simha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'siṃha' (SLP1 key: siMha)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=siMha"
+   },
+   {
+    "id": "mw-dha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhā' (SLP1 key: DA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=DA"
+   },
+   {
+    "id": "mw-aja",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aja' (SLP1 key: aja)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aja"
+   },
+   {
+    "id": "mw-amrtyu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'amṛtyu' (SLP1 key: amftyu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=amftyu"
+   },
+   {
+    "id": "mw-durmarshana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'durmarṣaṇa' (SLP1 key: durmarzaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=durmarzaRa"
+   },
+   {
+    "id": "mw-samdhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'saṃdhi' (SLP1 key: saMDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=saMDi"
+   },
+   {
+    "id": "mw-sthira",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sthira' (SLP1 key: sTira)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sTira"
+   },
+   {
+    "id": "mw-drsh",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dṛś' (SLP1 key: dfS)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dfS"
+   },
+   {
+    "id": "mw-samdhatr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'saṃdhātṛ' (SLP1 key: saMDAtf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=saMDAtf"
+   },
+   {
+    "id": "mw-samdhimat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'saṃdhimat' (SLP1 key: saMDimat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=saMDimat"
+   },
+   {
+    "id": "mw-sarvadrsh",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarvadṛś' (SLP1 key: sarvadfS)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarvadfS"
+   },
+   {
+    "id": "mw-shastr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śāstṛ' (SLP1 key: SAstf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SAstf"
+   },
+   {
+    "id": "mw-surari",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'surāri' (SLP1 key: surAri)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=surAri"
+   },
+   {
+    "id": "mw-vishruta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśruta' (SLP1 key: viSruta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSruta"
+   },
+   {
+    "id": "mw-mrsh",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mṛṣ' (SLP1 key: mfz)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mfz"
+   },
+   {
+    "id": "mw-mrtyu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mṛtyu' (SLP1 key: mftyu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mftyu"
+   },
+   {
+    "id": "mw-shas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śās' (SLP1 key: SAs)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SAs"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v51",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "अमृत्युः", "iast": "amṛtyuḥ"},
+     {"id": "w2", "text": "सर्वदृक्", "iast": "sarvadṛk"},
+     {"id": "w3", "text": "सिंहः", "iast": "siṃhaḥ"},
+     {"id": "w4", "text": "सन्धाता", "iast": "sandhātā"},
+     {"id": "w5", "text": "सन्धिमान्", "iast": "sandhimān"},
+     {"id": "w6", "text": "स्थिरः", "iast": "sthiraḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w7", "text": "अजो", "iast": "ajo"},
+     {"id": "w8", "text": "दुर्मर्षणः", "iast": "durmarṣaṇaḥ"},
+     {"id": "w9", "text": "शास्ता", "iast": "śāstā"},
+     {"id": "w10", "text": "विश्रुतात्मा", "iast": "viśrutātmā"},
+     {"id": "w11", "text": "सुरारिहा", "iast": "surārihā"}
+    ],
+    "end": "॥ ५१ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w3"],
+    "kind": "wordplay",
+    "body": {
+     "en": "Why call God a lion? *Siṃha* is the lion, and the word likely grows from *sah*, 'to overpower': the powerful one. Tradition hears a fiercer root in it, *han*, 'to strike down', and the old word for harm, *hiṃsā*: this Lion is the one who destroys the wicked. A later reading goes further and sees here the man-lion, Narasiṃha, met in [verse 32](#v32-a3), and finds His story in the rest of the verse.",
+     "hi": "भगवान को सिंह क्यों कहा? *सिंह* शेर है, और यह शब्द सम्भवतः *सह्* से बना है, 'दबा लेना, जीत लेना': अर्थात् बलवान। परम्परा इसमें एक और कठोर धातु सुनती है, *हन्*, 'मार गिराना', और हिंसा का पुराना शब्द *हिंसा*: यह सिंह दुष्टों का नाश करने वाला है। एक बाद की व्याख्या-परम्परा इससे आगे जाकर यहाँ नर-सिंह, नरसिंह को देखती है, जिनसे हम [श्लोक ३२](#v32-a3) में मिले थे, और पूरे श्लोक में उन्हीं की कथा पाती है।"
+    },
+    "citations": [
+     {"source": "mw-simha", "locator": "MW siṃha, p. 1213", "quote": "prob. fr. √ sah) ‘the powerful one’, a lion"},
+     {
+      "source": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+      "locator": "name 200, English bhāṣya p. 60",
+      "quote": "The etymology of Simha' is from the root han to kill. Vya. The man-lion incarnation."
+     },
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "vishnu_1.html, name 200", "quote": "One who does Hiṃsā (destruction)."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "p. 24, name 200", "quote": "२०० सिंहः-दुष्टोंका विनाश करनेवाले"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w4", "w5"],
+    "kind": "theology",
+    "body": {
+     "en": "Two names grown from one word, *sandhi*: a joining, a joint, a seam, and also a pact of peace. *Sandhātā* is the one who joins; *sandhimān* is the one who has the joining. Tradition reads the pair as the two ends of every deed. He ties each person to the fruit of what they have done, and He Himself is the one who receives those fruits. The second name can also simply mean 'at peace'.",
+     "hi": "एक ही शब्द *सन्धि* से निकले दो नाम: जोड़, गाँठ, सिलाई, और मेल-मिलाप की सन्धि भी। *सन्धाता* वह है जो जोड़ता है; *सन्धिमान्* वह है जिसके पास जोड़ है। परम्परा इस जोड़ी को हर कर्म के दो सिरे मानती है। वे हर व्यक्ति को उसके किए कर्म के फल से जोड़ते हैं, और वे स्वयं ही उन फलों को ग्रहण करने वाले हैं। दूसरे नाम का सीधा अर्थ 'शान्ति में स्थित' भी हो सकता है।"
+    },
+    "citations": [
+     {"source": "mw-samdhi", "locator": "MW saṃdhi, p. 1144", "quote": "junction, connection, combination, union with"},
+     {"source": "mw-samdhatr", "locator": "MW saṃdhātṛ, p. 1144", "quote": "one who puts together or joins"},
+     {"source": "mw-samdhimat", "locator": "MW saṃdhimat, p. 1145", "quote": "being or existing in peace (said of Viṣṇu), MBh."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "names 201–202, English bhāṣya pp. 60–61", "quote": "Because he joins men to the (respective) results of their acts."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "vishnu_1.html, name 202", "quote": "One who is Himself the enjoyer of the fruits of actions."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "p. 24, name 201", "quote": "सन्धाता-पुरुषोंको उनके कमंकि फसे संयुक्त"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w11"],
+    "kind": "mythology",
+    "body": {
+     "en": "*Sura* is a god, *ari* an enemy, *-hā* the one who slays. The plain name covers every demon the Lord ever struck down. A later traditional reading hears one story running through the whole verse: Narasiṃha. He is the Lion; the Unborn, because He came out of a pillar and not from a womb; and the slayer of the gods' foe Hiraṇyakaśipu, struck down by His two hands shining with nails.",
+     "hi": "*सुर* देवता, *अरि* शत्रु, *-हा* मारने वाला। सीधा नाम उन सभी दैत्यों पर लागू होता है जिन्हें प्रभु ने कभी मारा। एक बाद की पारम्परिक व्याख्या पूरे श्लोक में एक ही कथा सुनती है: नरसिंह की। वे सिंह हैं; अजन्मा हैं, क्योंकि वे गर्भ से नहीं, खम्भे से प्रकट हुए; और वे देवताओं के शत्रु हिरण्यकशिपु के संहारक हैं, जिसे उन्होंने नखों से चमकते अपने दोनों हाथों से मार गिराया।"
+    },
+    "citations": [
+     {"source": "mw-surari", "locator": "MW surāri, p. 1235", "quote": "an enemy of the gods, an Asura"},
+     {"source": "mw-han", "locator": "MW han, p. 1287", "quote": "killing, a killer, slayer (only ifc.; see ari-, tamo-han &c.)"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 204, English bhāṣya p. 61", "quote": "He appeared from the post and was not born from the womb"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 205, English bhāṣya p. 61", "quote": "To his enemies, the Asuras."},
+     {
+      "source": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+      "locator": "name 208, English bhāṣya p. 61",
+      "quote": "He destroyed Hiranyakasipu by his two hands joined, shining with the group of finger-nails."
+     }
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "the Deathless,"},
+      {"refs": ["w2"], "text": "the All-seeing,"},
+      {"refs": ["w3"], "text": "the Lion,"},
+      {"refs": ["w4"], "text": "the Joiner,"},
+      {"refs": ["w5"], "text": "the Enjoyer of the fruits of deeds,"},
+      {"refs": ["w6"], "text": "the Steady;"}
+     ],
+     [
+      {"refs": ["w7"], "text": "the Unborn,"},
+      {"refs": ["w8"], "text": "the One no one can bear,"},
+      {"refs": ["w9"], "text": "the Ruler,"},
+      {"refs": ["w10"], "text": "the One whose Self is famed far and wide,"},
+      {"refs": ["w11"], "text": "the Slayer of the gods' enemies."}
+     ]
+    ],
+    "bhavartha": "He never dies, and He sees all things. He is the Lion. He joins each deed to its fruit and enjoys those fruits, and He stays steady, always the same. He was never born; no one can bear Him; He rules over all. His Self is known far and wide, and He strikes down the enemies of the gods."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "मृत्यु-रहित,"},
+      {"refs": ["w2"], "text": "सब कुछ देखने वाले,"},
+      {"refs": ["w3"], "text": "सिंह,"},
+      {"refs": ["w4"], "text": "जोड़ने वाले,"},
+      {"refs": ["w5"], "text": "कर्मफलों को भोगने वाले,"},
+      {"refs": ["w6"], "text": "स्थिर,"}
+     ],
+     [
+      {"refs": ["w7"], "text": "अजन्मा,"},
+      {"refs": ["w8"], "text": "जिन्हें कोई सह नहीं सकता,"},
+      {"refs": ["w9"], "text": "शासक,"},
+      {"refs": ["w10"], "text": "जिनका स्वरूप दूर-दूर तक प्रसिद्ध है,"},
+      {"refs": ["w11"], "text": "देवताओं के शत्रुओं को मारने वाले"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "वे कभी मरते नहीं, और सब कुछ देखते हैं। वे सिंह हैं। वे हर कर्म को उसके फल से जोड़ते हैं और उन फलों को भोगते हैं, और सदा एक-से, स्थिर रहते हैं। उनका कभी जन्म नहीं हुआ; उन्हें कोई सह नहीं सकता; वे सब पर शासन करते हैं। उनका स्वरूप दूर-दूर तक प्रसिद्ध है, और वे देवताओं के शत्रुओं का नाश करते हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "अ", "iast": "a"}, {"sa": "मृत्यु", "iast": "mṛtyu"}],
+    "components": [
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "without", "hi": "रहित"}},
+     {
+      "sa": "मृत्यु",
+      "iast": "mṛtyu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "मृत्यु", "iast": "mṛtyu"},
+      "sense": {"dict": "mw", "headword": "mṛtyu", "gloss": "death, dying"},
+      "meaning": {"en": "death", "hi": "मृत्यु"}
+     }
+    ],
+    "meaning": {"en": "the Deathless, i.e. Viṣṇu", "hi": "मृत्यु-रहित, अर्थात् विष्णु"},
+    "literal": {"en": "without death", "hi": "मृत्यु से रहित"},
+    "epithet": true,
+    "aside": {"en": "Death cannot touch Him. Tradition adds that He is free even from what causes death.", "hi": "मृत्यु उन्हें छू नहीं सकती। परम्परा जोड़ती है कि वे मृत्यु के कारण से भी मुक्त हैं।"},
+    "alternatives": [
+     {
+      "reading": {"en": "free from death or from its cause", "hi": "मृत्यु या उसके कारण से रहित"},
+      "note": "sastry-1927 (name 198): 'Free from death (Amrityuh). Or its cause.'; swami-krishnananda: 'without death or its cause'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-amrtyu", "mw-mrtyu", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "दृश्", "iast": "dṛś"}],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "everything", "hi": "सब कुछ"}
+     },
+     {
+      "sa": "दृश्",
+      "iast": "dṛś",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "दृश्", "iast": "dṛś", "gana": 1, "gloss": {"en": "to see", "hi": "देखना"}},
+      "formation": "√dṛś + kvin (one who sees)",
+      "sense": {"dict": "mw", "headword": "dṛś", "gloss": "seeing, viewing, looking at"},
+      "meaning": {"en": "seer", "hi": "देखने वाला"}
+     }
+    ],
+    "meaning": {"en": "the All-seeing, i.e. Viṣṇu", "hi": "सब कुछ देखने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Nothing is hidden from Him. Tradition says He sees, by His own light, every deed of every being, good or bad.",
+     "hi": "उनसे कुछ छिपा नहीं। परम्परा कहती है कि वे अपने ही प्रकाश से हर प्राणी का हर कर्म, अच्छा या बुरा, देखते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the one who sees the deeds of all beings", "hi": "सब जीवों के कर्मों को देखने वाले"},
+      "note": "sastry-1927 (name 199): 'cognises through his innate light the actions of all beings, good or bad'; swami-krishnananda: 'sees the Karmas of all Jīvas'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sarvadrsh", "mw-drsh", "mw-sarva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "सिंहः", "iast": "siṃhaḥ"}],
+    "components": [
+     {
+      "sa": "सिंह",
+      "iast": "siṃha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "सिंह", "iast": "siṃha"},
+      "sense": {"dict": "mw", "headword": "siṃha", "gloss": "the powerful one, a lion"},
+      "meaning": {"en": "lion", "hi": "सिंह"}
+     }
+    ],
+    "meaning": {"en": "the Lion, i.e. Viṣṇu", "hi": "सिंह, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the destroyer (of the wicked)", "hi": "दुष्टों का विनाश करने वाले"},
+      "note": "sastry-1927 (name 200) derives siṃha from han 'to kill'; swami-krishnananda: 'One who does Hiṃsā'; gita-press: दुष्टोंका विनाश करनेवाले."
+     },
+     {"reading": {"en": "the Man-Lion, Narasiṃha", "hi": "नरसिंह"}, "note": "The later vyākhyā in sastry-1927 (name 200, marked Vya.): 'The man-lion incarnation.'"}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-simha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "सन्धाता", "iast": "sandhātā"}],
+    "components": [
+     {
+      "sa": "सन्धातृ",
+      "iast": "sandhātṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "prefixes": ["sam"], "gloss": {"en": "to put together, to join", "hi": "जोड़ना"}},
+      "formation": "sam + √dhā + tṛc (the one who does it)",
+      "sense": {"dict": "mw", "headword": "saṃdhātṛ", "gloss": "one who puts together or joins"},
+      "meaning": {"en": "joiner", "hi": "जोड़ने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Joiner, i.e. Viṣṇu", "hi": "जोड़ने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the one who joins people to the fruits of their deeds", "hi": "मनुष्यों को उनके कर्मों के फल से जोड़ने वाले"},
+      "note": "sastry-1927 (name 201): 'he joins men to the (respective) results of their acts'; swami-krishnananda and gita-press agree."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-samdhatr", "mw-dha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "सन्धिमान्", "iast": "sandhimān"}],
+    "components": [
+     {
+      "sa": "सन्धिमत्",
+      "iast": "sandhimat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सन्धि", "iast": "sandhi"},
+      "formation": "sandhi + matup (having)",
+      "sense": {"dict": "mw", "headword": "saṃdhimat", "gloss": "being or existing in peace (said of Viṣṇu)"},
+      "meaning": {"en": "having the joining", "hi": "जोड़ वाला"}
+     }
+    ],
+    "meaning": {"en": "the Enjoyer of the fruits of deeds, i.e. Viṣṇu", "hi": "कर्मफलों को भोगने वाले, अर्थात् विष्णु"},
+    "literal": {"en": "having a joining", "hi": "सन्धि (जोड़) वाले"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the one who receives the fruits of deeds", "hi": "कर्मफलों को भोगने वाले"},
+      "note": "sastry-1927 (name 202): 'Being the enjoyer of the results too'; swami-krishnananda: 'Himself the enjoyer of the fruits of actions'; gita-press: यज्ञ और तपों को भोगने वाले."
+     },
+     {"reading": {"en": "the One at peace", "hi": "शान्ति में स्थित"}, "note": "mw-samdhimat: 'being or existing in peace (said of Viṣṇu), MBh.'"}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-samdhimat", "mw-samdhi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "स्थिरः", "iast": "sthiraḥ"}],
+    "components": [
+     {
+      "sa": "स्थिर",
+      "iast": "sthira",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "स्थिर", "iast": "sthira"},
+      "sense": {"dict": "mw", "headword": "sthira", "gloss": "unfluctuating, durable, lasting, permanent, changeless"},
+      "meaning": {"en": "steady", "hi": "स्थिर"}
+     }
+    ],
+    "meaning": {"en": "the Steady, i.e. Viṣṇu", "hi": "स्थिर, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Sthira* is firm, steady, lasting. Tradition reads it as the One who is always the same, never changing.",
+     "hi": "*स्थिर* यानी दृढ़, अटल, टिकाऊ। परम्परा इसे उनका नाम मानती है जो सदा एक-से रहते हैं, कभी बदलते नहीं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-sthira", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "अजः", "iast": "ajaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + d → o + d",
+      "explanation": {
+       "en": "The final -aḥ of ajaḥ becomes -o before the d of durmarṣaṇaḥ (next word): ajaḥ + durmarṣaṇaḥ → ajo durmarṣaṇaḥ.",
+       "hi": "अजः का अन्तिम '-अः' आगे के 'द' (दुर्मर्षणः) के कारण '-ओ' बन जाता है: अजः + दुर्मर्षणः → अजो दुर्मर्षणः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "अज",
+      "iast": "aja",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अज", "iast": "aja"},
+      "sense": {"dict": "mw", "headword": "a-ja", "gloss": "not born, existing from all eternity"},
+      "meaning": {"en": "unborn", "hi": "अजन्मा"}
+     }
+    ],
+    "meaning": {"en": "the Unborn, i.e. Viṣṇu", "hi": "अजन्मा, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Aja* was a name already in [verse 40](#verse-40). Here tradition also hears *aj*, 'to go, to drive': the One who goes into His devotees' hearts and drives out what is bad.",
+     "hi": "*अज* नाम [श्लोक ४०](#verse-40) में भी आया था। यहाँ परम्परा इसमें *अज्*, 'जाना, हाँकना' भी सुनती है: जो भक्तों के हृदय में जाते हैं और बुराइयों को दूर हटाते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Mover, who goes into devotees' hearts", "hi": "भक्तों के हृदय में जाने वाले"},
+      "note": "sastry-1927 (name 204): 'The mover (Ajah). Or He who moves.'; gita-press: भक्तोंके हृदयोंमें जानेवाळे; swami-krishnananda: 'goes into the hearts of devotees or destroys Asuras'. mw-aja also gives 'a driver, mover'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-aja", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "दुर्मर्षणः", "iast": "durmarṣaṇaḥ"}],
+    "components": [
+     {
+      "sa": "दुर्मर्षण",
+      "iast": "durmarṣaṇa",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "मृष्", "iast": "mṛṣ", "gana": 4, "prefixes": ["dus"], "gloss": {"en": "to bear, to put up with", "hi": "सहना"}},
+      "formation": "dur- 'hard' + √mṛṣ + yuc: hard to bear",
+      "sense": {"dict": "mw", "headword": "durmarṣaṇa", "gloss": "unmanageable, unbearable, insupportable"},
+      "meaning": {"en": "unbearable", "hi": "असहनीय"}
+     }
+    ],
+    "meaning": {"en": "the One too mighty to bear, i.e. Viṣṇu", "hi": "जिन्हें कोई सह नहीं सकता, अर्थात् विष्णु"},
+    "literal": {"en": "hard to bear", "hi": "जिसे सहना कठिन है"},
+    "epithet": true,
+    "aside": {
+     "en": "*Marṣaṇa* is bearing, putting up with; *dur-* makes it hard. Tradition adds whose might is too much to bear: the demons, His enemies.",
+     "hi": "*मर्षण* यानी सहना; *दुर्-* उसे कठिन बना देता है। परम्परा जोड़ती है कि किनके लिए: दैत्यों के लिए, उनके शत्रुओं के लिए।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the One the demons cannot bear", "hi": "जिन्हें असुर सह नहीं पाते"},
+      "note": "sastry-1927 (name 205): 'The unbearable (Durmarshanah). To his enemies, the Asuras.'; swami-krishnananda: 'One whose might the Asuras cannot bear'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-durmarshana", "mw-mrsh", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "शास्ता", "iast": "śāstā"}],
+    "components": [
+     {
+      "sa": "शास्तृ",
+      "iast": "śāstṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "शास्", "iast": "śās", "gana": 2, "gloss": {"en": "to rule, to teach", "hi": "शासन करना, सिखाना"}},
+      "formation": "√śās + tṛc (the one who does it)",
+      "sense": {"dict": "mw", "headword": "śāstṛ", "gloss": "a ruler, commander"},
+      "meaning": {"en": "ruler", "hi": "शासक"}
+     }
+    ],
+    "meaning": {"en": "the Ruler, i.e. Viṣṇu", "hi": "शासक, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "A *śāstā* rules, and also teaches. Tradition joins the two: He guides everyone through the scriptures.",
+     "hi": "*शास्ता* शासन भी करता है और शिक्षा भी देता है। परम्परा दोनों को जोड़ती है: वे शास्त्रों के द्वारा सबका मार्गदर्शन करते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Teacher who directs all through scripture", "hi": "शास्त्रों द्वारा सबको शिक्षा देने वाले"},
+      "note": "sastry-1927 (name 206): 'He ordains all by (means of) Sruti and Smriti'; swami-krishnananda: 'instructs and directs all through the scriptures'; mw-shastr also gives 'a teacher, instructor'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shastr", "mw-shas", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w10": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "विश्रुत", "iast": "viśruta"}, {"sa": "आत्मन्", "iast": "ātman"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside the word, the final a of viśruta and the first ā of ātman merge into one long ā: viśruta + ātmā → viśrutātmā.",
+       "hi": "शब्द के भीतर विश्रुत का अन्तिम 'अ' और आत्मन् का पहला 'आ' मिलकर एक दीर्घ 'आ' बन जाते हैं: विश्रुत + आत्मा → विश्रुतात्मा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विश्रुत",
+      "iast": "viśruta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "श्रु", "iast": "śru", "gana": 5, "prefixes": ["vi"], "gloss": {"en": "to hear", "hi": "सुनना"}},
+      "formation": "vi + √śru + kta (heard, known)",
+      "sense": {"dict": "mw", "headword": "viśruta", "gloss": "heard of far and wide, famous, celebrated"},
+      "meaning": {"en": "famed", "hi": "प्रसिद्ध"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "essence, nature"},
+      "meaning": {"en": "self", "hi": "स्वरूप"}
+     }
+    ],
+    "meaning": {"en": "the One whose Self is famed far and wide, i.e. Viṣṇu", "hi": "जिनका स्वरूप दूर-दूर तक प्रसिद्ध है, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Viśruta* is 'heard far and wide'. Tradition says His Self is the one the scriptures make known, through words like truth and knowledge.",
+     "hi": "*विश्रुत* यानी 'दूर-दूर तक सुना हुआ'। परम्परा कहती है कि उनका स्वरूप वही है जिसे शास्त्र सत्य और ज्ञान जैसे शब्दों से बताते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "whose Self, marked by truth and knowledge, is declared in the Veda", "hi": "जिनका सत्य-ज्ञान रूप स्वरूप वेदों में विशेष रूप से बताया गया है"},
+      "note": "sastry-1927 (name 207): 'Self characterised by truth, wisdom, etc., and He who is specially declared (in the Srutis)'; gita-press: वेद-शास्त्रोंमें विशेषरूपसे प्रसिद्ध."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vishruta", "mw-atman", "mw-shru", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w11": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "सुर", "iast": "sura"}, {"sa": "अरि", "iast": "ari"}, {"sa": "हन्", "iast": "han"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the word, the final a of sura and the first a of ari merge into one long ā: sura + ari → surāri.",
+       "hi": "शब्द के भीतर सुर का अन्तिम 'अ' और अरि का पहला 'अ' मिलकर एक दीर्घ 'आ' बन जाते हैं: सुर + अरि → सुरारि।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सुर",
+      "iast": "sura",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "सुर", "iast": "sura"},
+      "sense": {"dict": "mw", "headword": "sura", "gloss": "a god, divinity, deity"},
+      "meaning": {"en": "god", "hi": "देवता"}
+     },
+     {
+      "sa": "अरि",
+      "iast": "ari",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अरि", "iast": "ari"},
+      "sense": {"dict": "mw", "headword": "ari", "gloss": "an enemy"},
+      "meaning": {"en": "enemy", "hi": "शत्रु"}
+     },
+     {
+      "sa": "हन्",
+      "iast": "han",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "हन्", "iast": "han", "gana": 2, "gloss": {"en": "to slay", "hi": "मारना"}},
+      "formation": "√han + kvip (one who slays)",
+      "sense": {"dict": "mw", "headword": "han", "gloss": "killing, a killer, slayer"},
+      "meaning": {"en": "slayer", "hi": "मारने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Slayer of the gods' enemies, i.e. Viṣṇu", "hi": "देवताओं के शत्रुओं को मारने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the slayer of Hiraṇyakaśipu (as Narasiṃha)", "hi": "हिरण्यकशिपु के संहारक (नरसिंह रूप में)"},
+      "note": "The later vyākhyā in sastry-1927 (name 208, marked Vya.): 'He destroyed Hiranyakasipu by his two hands joined'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-surari", "mw-sura", "mw-ari", "mw-han", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

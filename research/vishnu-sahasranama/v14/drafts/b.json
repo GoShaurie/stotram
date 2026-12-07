@@ -1,0 +1,525 @@
+{
+ "id": "v14",
+ "number": 14,
+ "kind": "verse",
+ "concepts": ["bhishma-yudhishthira-dialogue", "japa", "bhakti"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "एष", "iast": "eṣa"},
+    {"id": "w2", "text": "मे", "iast": "me"},
+    {"id": "w3", "text": "सर्वधर्माणां", "iast": "sarvadharmāṇāṃ"},
+    {"id": "w4", "text": "धर्मोऽधिकतमो", "iast": "dharmo'dhikatamo"},
+    {"id": "w5", "text": "मतः", "iast": "mataḥ"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w6", "text": "यद्भक्त्या", "iast": "yadbhaktyā"},
+    {"id": "w7", "text": "पुण्डरीकाक्षं", "iast": "puṇḍarīkākṣaṃ"},
+    {"id": "w8", "text": "स्तवैरर्चेन्नरः", "iast": "stavairarcennaraḥ"},
+    {"id": "w9", "text": "सदा", "iast": "sadā"}
+   ],
+   "end": "॥ १४ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w3"],
+   "iast": "sarva-dharma",
+   "type": "karmadhāraya",
+   "vigraha": "सर्वे धर्माः, तेषाम्",
+   "meaning": {"en": "of all dharmas", "hi": "सब धर्मों में"},
+   "note": {"en": "sarva 'all' describes dharma; the ending of the whole shows 'out of, among' all of them.", "hi": "सर्व 'सब' धर्म का विशेषण है; पूरे शब्द का अन्त 'सब में से' का भाव देता है।"}
+  },
+  "c2": {
+   "members": ["w7"],
+   "iast": "puṇḍarīka-akṣa",
+   "type": "bahuvrīhi",
+   "vigraha": "पुण्डरीके इव अक्षिणी यस्य सः, तम्",
+   "meaning": {"en": "Him whose eyes are like white lotuses, i.e. Viṣṇu", "hi": "जिनके नेत्र श्वेत कमल जैसे हैं, उन (विष्णु) को"},
+   "note": {"en": "At the end of a compound akṣi 'eye' takes the form akṣa. The compound names the one who has such eyes, Viṣṇu.", "hi": "समास के अन्त में अक्षि 'आँख' अक्ष रूप ले लेता है। यह समास ऐसे नेत्रों वाले को, अर्थात् विष्णु को, बताता है।"}
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "एषः",
+   "iast": "eṣaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "एतद्", "iast": "etad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "मे",
+   "iast": "me",
+   "morph": {"type": "subanta", "stem": {"sa": "अस्मद्", "iast": "asmad"}, "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p6"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "सर्वधर्माणाम्",
+   "iast": "sarvadharmāṇām",
+   "morph": {"type": "subanta", "stem": {"sa": "सर्वधर्म", "iast": "sarvadharma"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+   "role": "sambandha",
+   "head": "p5"
+  },
+  {
+   "id": "p4",
+   "words": ["w4"],
+   "sa": "धर्मः",
+   "iast": "dharmaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "धर्म", "iast": "dharma"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p5",
+   "words": ["w4"],
+   "sa": "अधिकतमः",
+   "iast": "adhikatamaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "अधिकतम", "iast": "adhikatama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p4"
+  },
+  {
+   "id": "p6",
+   "words": ["w5"],
+   "sa": "मतः",
+   "iast": "mataḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "मत", "iast": "mata"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p4"
+  },
+  {
+   "id": "p7",
+   "words": ["w6"],
+   "sa": "यत्",
+   "iast": "yat",
+   "morph": {"type": "avyaya"},
+   "role": "nipāta",
+   "head": null
+  },
+  {
+   "id": "p8",
+   "words": ["w6"],
+   "sa": "भक्त्या",
+   "iast": "bhaktyā",
+   "morph": {"type": "subanta", "stem": {"sa": "भक्ति", "iast": "bhakti"}, "gender": "feminine", "case": "instrumental", "number": "singular"},
+   "role": "karaṇa",
+   "head": "p11"
+  },
+  {
+   "id": "p9",
+   "words": ["w7"],
+   "sa": "पुण्डरीकाक्षम्",
+   "iast": "puṇḍarīkākṣam",
+   "morph": {"type": "subanta", "stem": {"sa": "पुण्डरीकाक्ष", "iast": "puṇḍarīkākṣa"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p11"
+  },
+  {
+   "id": "p10",
+   "words": ["w8"],
+   "sa": "स्तवैः",
+   "iast": "stavaiḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "स्तव", "iast": "stava"}, "gender": "masculine", "case": "instrumental", "number": "plural"},
+   "role": "karaṇa",
+   "head": "p11"
+  },
+  {
+   "id": "p11",
+   "words": ["w8"],
+   "sa": "अर्चेत्",
+   "iast": "arcet",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अर्च्", "iast": "arc", "gana": 1}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p12",
+   "words": ["w8"],
+   "sa": "नरः",
+   "iast": "naraḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "नर", "iast": "nara"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p11"
+  },
+  {
+   "id": "p13",
+   "words": ["w9"],
+   "sa": "सदा",
+   "iast": "sadā",
+   "morph": {"type": "avyaya"},
+   "role": "kriyā-viśeṣaṇa",
+   "head": "p11"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "अस्ति",
+   "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "is", "hi": "है"}
+  }
+ ],
+ "anvaya": ["p1", "p3", "p5", "p4", "p2", "p6", "x1", "p7", "p12", "p8", "p10", "p9", "p13", "p11"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "This,"},
+     {"refs": ["w2"], "text": "I"},
+     {"refs": ["w5"], "text": "hold,"},
+     {"refs": ["x1"], "text": "is"},
+     {"refs": ["w4"], "text": "the highest dharma"},
+     {"refs": ["w3"], "text": "of all dharmas:"}
+    ],
+    [
+     {"refs": ["w6"], "text": "that with devotion"},
+     {"refs": ["w8"], "text": "a person should"},
+     {"refs": ["w9"], "text": "always"},
+     {"refs": ["w8"], "text": "worship"},
+     {"refs": ["w7"], "text": "the Lotus-eyed Lord, Viṣṇu,"},
+     {"refs": ["w8"], "text": "with hymns of praise."}
+    ]
+   ],
+   "bhavartha": "Bhīṣma gives Yudhiṣṭhira his answer. Of all the paths of dharma, this is the one he holds highest: to worship the lotus-eyed Lord, Viṣṇu, with a loving heart and with songs of praise, and to do it always. Love, put into words of praise again and again: that is the highest dharma."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "मेरे"},
+     {"refs": ["w5"], "text": "मत में"},
+     {"refs": ["w3"], "text": "सब धर्मों में"},
+     {"refs": ["w1"], "text": "यही"},
+     {"refs": ["w4"], "text": "सबसे श्रेष्ठ धर्म"},
+     {"refs": ["x1"], "text": "है,"}
+    ],
+    [
+     {"refs": ["w6"], "text": "कि भक्ति से"},
+     {"refs": ["w8"], "text": "मनुष्य स्तोत्रों द्वारा"},
+     {"refs": ["w7"], "text": "कमलनयन (विष्णु) की"},
+     {"refs": ["w9"], "text": "सदा"},
+     {"refs": ["w8"], "text": "पूजा करे।"}
+    ]
+   ],
+   "bhavartha": "भीष्म युधिष्ठिर को उत्तर देते हैं। सब धर्मों में से वे इसी को सबसे श्रेष्ठ मानते हैं: मनुष्य प्रेम-भरे मन से, स्तुति के गीतों द्वारा, कमलनयन भगवान् विष्णु की सदा पूजा करे। बार-बार स्तुति के शब्दों में ढला प्रेम: यही सबसे बड़ा धर्म है।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w8", "w9"],
+   "kind": "theology",
+   "body": {
+    "en": "Why should praise rank above every other dharma? Tradition gives a practical answer. This worship harms no living being. It needs no money and no one else's help. It has no strict rules of place or time: anyone can sing it, anywhere, at any hour. That is why *sadā*, 'always', can stand in the verse at all. In the Gītā Kṛṣṇa says it too: of all sacrifices, He is the sacrifice of repeating His name (*japa-yajña*).",
+    "hi": "स्तुति हर दूसरे धर्म से ऊपर क्यों? परम्परा इसका सीधा उत्तर देती है। इस पूजा में किसी प्राणी को कष्ट नहीं होता। इसमें न धन चाहिए, न किसी दूसरे की सहायता। इसके लिए स्थान या समय का कोई कड़ा नियम नहीं: कोई भी, कहीं भी, किसी भी घड़ी इसे गा सकता है। इसीलिए श्लोक में *सदा* 'हमेशा' कहा जा सका। गीता में कृष्ण भी यही कहते हैं: सब यज्ञों में मैं नाम-जप का यज्ञ (*जप-यज्ञ*) हूँ।"
+   },
+   "citations": [
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "verse 8, English translation of the bhāṣya", "quote": "its having no necessity to do harm, etc. (to other creatures), in its not requiring the help of other persons or money, and in its not having strict rules as to place, time, etc."},
+    {"source": "mbh-critical-edition-bhagavad-gita", "locator": "06,032.025c (BhG 10.25)", "quote": "yajñānāṃ japayajño 'smi"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w7"],
+   "kind": "theology",
+   "body": {
+    "en": "*Puṇḍarīka* is a lotus, above all the white lotus; at the end of a compound *akṣa* stands for the eye. So *Puṇḍarīkākṣa* is the One whose eyes are like white lotuses, a name of Viṣṇu. But *akṣa* can also be read as 'shining', and then the name turns inward: the Lord who shines in the lotus of the heart. The eyes we picture outside are the light we find within.",
+    "hi": "*पुण्डरीक* कमल है, विशेषकर श्वेत कमल; समास के अन्त में *अक्ष* का अर्थ आँख है। तो *पुण्डरीकाक्ष* वे हैं जिनके नेत्र श्वेत कमल जैसे हैं, यह विष्णु का नाम है। पर *अक्ष* को 'चमकने वाला' भी पढ़ा जाता है, और तब नाम भीतर की ओर मुड़ जाता है: वे भगवान् जो हृदय-कमल में चमकते हैं। जिन आँखों का हम बाहर ध्यान करते हैं, वही भीतर का प्रकाश हैं।"
+   },
+   "citations": [
+    {"source": "mw-pundarika", "locator": "MW puṇḍarīka, p. 631,3", "quote": "a lotus-flower (esp. a white lotus"},
+    {"source": "mw-aksha", "locator": "MW akṣa, p. 3,3", "quote": "[only ifc. (f(ī). ) for akṣi], the eye."},
+    {"source": "mw-pundarikaksha", "locator": "MW puṇḍarīkākṣa, p. 631,3", "quote": "N. of Viṣṇu or Kṛṣṇa"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "verse 8, English translation of the bhāṣya", "quote": "Vasudeva shining (aksha) in the lotus of the heart"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "एषः", "iast": "eṣaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga-lopa",
+     "rule": "eṣaḥ + consonant → eṣa",
+     "explanation": {"en": "eṣaḥ drops its final ḥ before a consonant, here the m of me (next word): eṣaḥ me → eṣa me.", "hi": "आगे व्यंजन (मे का 'म') होने पर एषः का विसर्ग हट जाता है: एषः मे → एष मे।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "एतद्",
+     "iast": "etad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "एतद्", "iast": "etad"},
+     "sense": {"dict": "mw", "headword": "etad", "gloss": "this, this here"},
+     "meaning": {"en": "this", "hi": "यह"}
+    }
+   ],
+   "meaning": {"en": "this (that I am about to name)", "hi": "यह (जो आगे कहा जा रहा है)"},
+   "notes": {"en": "Points forward to the 'that…' of the second line: this, namely that a person should worship.", "hi": "दूसरी पंक्ति के 'कि…' की ओर संकेत करता है: यह, अर्थात् यह कि मनुष्य पूजा करे।"},
+   "confidence": "high",
+   "sources": ["mw-etad", "mw-esha", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "मे", "iast": "me"}],
+   "components": [
+    {
+     "sa": "अस्मद्",
+     "iast": "asmad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "अस्मद्", "iast": "asmad"},
+     "sense": {"dict": "mw", "headword": "mad", "gloss": "base of the first pers. pron. in the sg. number"},
+     "meaning": {"en": "me", "hi": "मेरा"}
+    }
+   ],
+   "meaning": {"en": "by me, in my view (Bhīṣma speaking)", "hi": "मेरे द्वारा, मेरे मत में (भीष्म कह रहे हैं)"},
+   "confidence": "high",
+   "sources": ["mw-mad", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+  },
+  "w3": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "धर्माणाम्", "iast": "dharmāṇām"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "Final m becomes ṃ before the dh of dharmaḥ (next word): dharmāṇām → dharmāṇāṃ.", "hi": "आगे के 'ध' (धर्मः) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: धर्माणाम् → धर्माणां।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "सर्व",
+     "iast": "sarva",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+     "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+     "meaning": {"en": "all", "hi": "सब"}
+    },
+    {
+     "sa": "धर्म",
+     "iast": "dharma",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "धर्म", "iast": "dharma"},
+     "sense": {"dict": "mw", "headword": "dharma", "gloss": "prescribed conduct, duty; virtue, religion"},
+     "meaning": {"en": "dharmas", "hi": "धर्म"}
+    }
+   ],
+   "meaning": {"en": "of all dharmas, out of all of them", "hi": "सब धर्मों में"},
+   "confidence": "high",
+   "sources": ["mw-sarva", "mw-dharma", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "धर्मः", "iast": "dharmaḥ"}, {"sa": "अधिकतमः", "iast": "adhikatamaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga → o, pūrvarūpa",
+     "rule": "aḥ + a → o '",
+     "explanation": {"en": "dharmaḥ before the a of adhikatamaḥ becomes dharmo, and that a is swallowed (marked ऽ): dharmaḥ adhikatamaḥ → dharmo'dhikatamaḥ.", "hi": "अधिकतमः के 'अ' से पहले धर्मः 'धर्मो' हो जाता है और वह 'अ' लुप्त हो जाता है (ऽ चिह्न): धर्मः अधिकतमः → धर्मोऽधिकतमः।"}
+    },
+    {
+     "name": "visarga → o",
+     "rule": "aḥ + voiced consonant → o",
+     "explanation": {"en": "adhikatamaḥ becomes adhikatamo before the m of mataḥ (next word).", "hi": "आगे के 'म' (मतः) से पहले अधिकतमः 'अधिकतमो' हो जाता है।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "धर्म",
+     "iast": "dharma",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "धर्म", "iast": "dharma"},
+     "sense": {"dict": "mw", "headword": "dharma", "gloss": "virtue, morality, religion, religious merit, good works"},
+     "meaning": {"en": "dharma", "hi": "धर्म"}
+    },
+    {
+     "sa": "अधिकतम",
+     "iast": "adhikatama",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "अधिक", "iast": "adhika"},
+     "formation": "adhika + tamap (degree 'most')",
+     "sense": {"dict": "mw", "headword": "adhika", "gloss": "surpassing, superior, excellent"},
+     "meaning": {"en": "highest", "hi": "सबसे श्रेष्ठ"}
+    }
+   ],
+   "meaning": {"en": "the highest dharma", "hi": "सबसे श्रेष्ठ धर्म"},
+   "aside": {"en": "*Adhika* already means 'more, surpassing'; the ending *-tama* adds 'most'. So this dharma is not just greater than others but the very greatest of them.", "hi": "*अधिक* का अर्थ ही है 'बढ़कर'; अन्त का *-तम* 'सबसे' जोड़ता है। यह धर्म दूसरों से बड़ा ही नहीं, उन सबमें सबसे बड़ा है।"},
+   "confidence": "high",
+   "sources": ["mw-dharma", "mw-adhika", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "मतः", "iast": "mataḥ"}],
+   "components": [
+    {
+     "sa": "मत",
+     "iast": "mata",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "मन्", "iast": "man", "gana": 4, "gloss": {"en": "to think, to regard as", "hi": "सोचना, मानना"}},
+     "formation": "kta (past passive participle)",
+     "sense": {"dict": "mw", "headword": "mata", "gloss": "regarded or considered as"},
+     "meaning": {"en": "held", "hi": "माना गया"}
+    }
+   ],
+   "meaning": {"en": "is held (by me), is regarded (as)", "hi": "माना गया (है), मत में"},
+   "confidence": "high",
+   "sources": ["mw-mata", "mw-man", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "यत्", "iast": "yat"}, {"sa": "भक्त्या", "iast": "bhaktyā"}],
+   "sandhi": [
+    {
+     "name": "jaśtva",
+     "rule": "t + voiced consonant → d",
+     "explanation": {"en": "Final t of yat becomes d before the voiced bh of bhaktyā: yat bhaktyā → yadbhaktyā.", "hi": "भक्त्या के घोष 'भ' से पहले यत् का 'त्' 'द्' बन जाता है: यत् भक्त्या → यद्भक्त्या।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "यत्",
+     "iast": "yat",
+     "pos": "indeclinable",
+     "sense": {"dict": "mw", "headword": "yad", "gloss": "that, esp. after verbs of saying, thinking"},
+     "meaning": {"en": "that", "hi": "कि"}
+    },
+    {
+     "sa": "भक्ति",
+     "iast": "bhakti",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "dhatu", "sa": "भज्", "iast": "bhaj", "gana": 1, "gloss": {"en": "to share in, to love", "hi": "भजना"}},
+     "formation": "√bhaj + ktin (action noun)",
+     "sense": {"dict": "mw", "headword": "bhakti", "gloss": "attachment, devotion, fondness for, devotion to"},
+     "meaning": {"en": "devotion", "hi": "भक्ति"}
+    }
+   ],
+   "meaning": {"en": "that with devotion", "hi": "कि भक्ति से"},
+   "notes": {"en": "yat opens the clause that spells out 'this' (eṣaḥ) of the first line.", "hi": "यत् उस वाक्य को खोलता है जो पहली पंक्ति के 'यह' (एषः) को खोलकर बताता है।"},
+   "confidence": "high",
+   "sources": ["mw-yad", "mw-bhakti", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+  },
+  "w7": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "पुण्डरीक", "iast": "puṇḍarīka"}, {"sa": "अक्षम्", "iast": "akṣam"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + a → ā",
+     "explanation": {"en": "Inside the compound, the final a of puṇḍarīka and the first a of akṣa merge into ā: puṇḍarīka + akṣa → puṇḍarīkākṣa.", "hi": "समास के भीतर पुण्डरीक का अन्तिम 'अ' और अक्ष का 'अ' मिलकर 'आ' बनते हैं: पुण्डरीक + अक्ष → पुण्डरीकाक्ष।"}
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "Final m becomes ṃ before the s of stavaiḥ (next word): puṇḍarīkākṣam → puṇḍarīkākṣaṃ.", "hi": "आगे के 'स' (स्तवैः) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: पुण्डरीकाक्षम् → पुण्डरीकाक्षं।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "पुण्डरीक",
+     "iast": "puṇḍarīka",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "पुण्डरीक", "iast": "puṇḍarīka"},
+     "sense": {"dict": "mw", "headword": "puṇḍarīka", "gloss": "a lotus-flower (esp. a white lotus)"},
+     "meaning": {"en": "white lotus", "hi": "श्वेत कमल"}
+    },
+    {
+     "sa": "अक्ष",
+     "iast": "akṣa",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अक्षि", "iast": "akṣi"},
+     "sense": {"dict": "mw", "headword": "akṣa", "gloss": "[only ifc. for akṣi], the eye"},
+     "meaning": {"en": "eye", "hi": "नेत्र"}
+    }
+   ],
+   "meaning": {"en": "the Lotus-eyed Lord, i.e. Viṣṇu", "hi": "कमलनयन भगवान्, अर्थात् विष्णु को"},
+   "literal": {"en": "(Him) whose eyes are white lotuses", "hi": "(उन्हें) जिनके नेत्र श्वेत कमल हैं"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-pundarikaksha", "mw-pundarika", "mw-aksha", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "स्तवैः", "iast": "stavaiḥ"}, {"sa": "अर्चेत्", "iast": "arcet"}, {"sa": "नरः", "iast": "naraḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga → r",
+     "rule": "aiḥ + vowel → air",
+     "explanation": {"en": "The ḥ of stavaiḥ becomes r before the a of arcet: stavaiḥ arcet → stavair arcet.", "hi": "अर्चेत् के 'अ' से पहले स्तवैः का विसर्ग 'र्' बन जाता है: स्तवैः अर्चेत् → स्तवैरर्चेत्।"}
+    },
+    {
+     "name": "anunāsika",
+     "rule": "t + n → n + n",
+     "explanation": {"en": "The final t of arcet becomes n before the n of naraḥ: arcet naraḥ → arcen naraḥ.", "hi": "नरः के 'न' से पहले अर्चेत् का 'त्' 'न्' बन जाता है: अर्चेत् नरः → अर्चेन्नरः।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "स्तव",
+     "iast": "stava",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "स्तु", "iast": "stu", "gana": 2, "gloss": {"en": "to praise", "hi": "स्तुति करना"}},
+     "formation": "√stu + ap (action noun)",
+     "sense": {"dict": "mw", "headword": "stava", "gloss": "praise, eulogy, song of praise, hymn"},
+     "meaning": {"en": "hymns", "hi": "स्तोत्र"}
+    },
+    {
+     "sa": "अर्चेत्",
+     "iast": "arcet",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "अर्च्", "iast": "arc", "gana": 1, "gloss": {"en": "to honour, to worship", "hi": "पूजना"}},
+     "formation": "vidhiliṅ, 3rd person singular (a rule: 'one should…')",
+     "sense": {"dict": "mw", "headword": "arc", "gloss": "to honour or treat with respect"},
+     "meaning": {"en": "should worship", "hi": "पूजा करे"}
+    },
+    {
+     "sa": "नर",
+     "iast": "nara",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "नर", "iast": "nara"},
+     "sense": {"dict": "mw", "headword": "nara", "gloss": "a man, a male, a person"},
+     "meaning": {"en": "person", "hi": "मनुष्य"}
+    }
+   ],
+   "meaning": {"en": "a person should worship (Him) with hymns", "hi": "मनुष्य स्तोत्रों द्वारा (उनकी) पूजा करे"},
+   "aside": {"en": "Three words run together into one sound: *stavaiḥ* 'with hymns', *arcet* 'should worship', *naraḥ* 'a person'. *Nara* means any person, not a priest or a scholar.", "hi": "तीन शब्द मिलकर एक ध्वनि बन गए हैं: *स्तवैः* 'स्तोत्रों से', *अर्चेत्* 'पूजा करे', *नरः* 'मनुष्य'। *नर* कोई भी मनुष्य है, केवल पुरोहित या विद्वान नहीं।"},
+   "confidence": "high",
+   "sources": ["mw-stava", "mw-arc", "mw-nara", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+  },
+  "w9": {
+   "padaccheda": [{"sa": "सदा", "iast": "sadā"}],
+   "components": [{"sa": "सदा", "iast": "sadā", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "sadā", "gloss": "always, ever, every time, continually"}, "meaning": {"en": "always", "hi": "सदा"}}],
+   "meaning": {"en": "always, at all times", "hi": "सदा, हमेशा"},
+   "notes": {"en": "Goes with the worship in arcet: a practice for every day, not a one-time rite.", "hi": "अर्चेत् की पूजा से जुड़ता है: हर दिन का अभ्यास, एक बार का अनुष्ठान नहीं।"},
+   "confidence": "high",
+   "sources": ["mw-sada", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]
+ },
+ "_new_concepts": {
+  "bhakti": {
+   "name": {"en": "Devotion", "hi": "भक्ति"},
+   "description": {"en": "Loving devotion to God, shown in the heart, in words of praise and in worship.", "hi": "भगवान् के प्रति प्रेम-भरी भक्ति, जो मन में, स्तुति के शब्दों में और पूजा में प्रकट होती है।"}
+  }
+ }
+}

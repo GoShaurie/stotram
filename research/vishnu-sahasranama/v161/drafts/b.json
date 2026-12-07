@@ -1,0 +1,546 @@
+{
+ "id": "v161",
+ "number": 161,
+ "kind": "verse",
+ "concepts": ["phalashruti", "divine-names"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "यो", "iast": "yo"},
+    {"id": "w2", "text": "मां", "iast": "māṃ"},
+    {"id": "w3", "text": "नामसहस्रेण", "iast": "nāmasahasreṇa"},
+    {"id": "w4", "text": "स्तोतुमिच्छति", "iast": "stotumicchati"},
+    {"id": "w5", "text": "पाण्डव", "iast": "pāṇḍava"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w6", "text": "सोऽहमेकेन", "iast": "so'hamekena"},
+    {"id": "w7", "text": "श्लोकेन", "iast": "ślokena"},
+    {"id": "w8", "text": "स्तुत", "iast": "stuta"},
+    {"id": "w9", "text": "एव", "iast": "eva"},
+    {"id": "w10", "text": "न", "iast": "na"},
+    {"id": "w11", "text": "संशयः", "iast": "saṃśayaḥ"}
+   ],
+   "end": "॥ १६१ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w3"],
+   "iast": "nāma-sahasra",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "नाम्नां सहस्रम्, तेन",
+   "meaning": {"en": "with a thousand names", "hi": "हज़ार नामों से"},
+   "note": {
+    "en": "'A thousand of names': nāman 'name' drops its final n at the start of the word, and the ending on sahasra, 'thousand', means 'with, by means of'.",
+    "hi": "'नामों का हज़ार': नामन् 'नाम' शब्द के आरम्भ में अपना अन्तिम 'न्' छोड़ देता है, और सहस्र 'हज़ार' पर लगा अन्त 'से, के द्वारा' का अर्थ देता है।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "यः",
+   "iast": "yaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p5"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "माम्",
+   "iast": "mām",
+   "morph": {"type": "subanta", "stem": {"sa": "अस्मद्", "iast": "asmad"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p4"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "नामसहस्रेण",
+   "iast": "nāmasahasreṇa",
+   "morph": {"type": "subanta", "stem": {"sa": "नामसहस्र", "iast": "nāmasahasra"}, "gender": "neuter", "case": "instrumental", "number": "singular"},
+   "role": "karaṇa",
+   "head": "p4"
+  },
+  {
+   "id": "p4",
+   "words": ["w4"],
+   "sa": "स्तोतुम्",
+   "iast": "stotum",
+   "morph": {"type": "avyaya", "krt": {"dhatu": {"sa": "स्तु", "iast": "stu", "gana": 2}, "prefixes": [], "suffix": "tumun"}},
+   "role": "karma",
+   "head": "p5"
+  },
+  {
+   "id": "p5",
+   "words": ["w4"],
+   "sa": "इच्छति",
+   "iast": "icchati",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "इष्", "iast": "iṣ", "gana": 6}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p6",
+   "words": ["w5"],
+   "sa": "पाण्डव",
+   "iast": "pāṇḍava",
+   "morph": {"type": "subanta", "stem": {"sa": "पाण्डव", "iast": "pāṇḍava"}, "gender": "masculine", "case": "vocative", "number": "singular"},
+   "role": "sambodhana",
+   "head": null
+  },
+  {
+   "id": "p7",
+   "words": ["w6"],
+   "sa": "सः",
+   "iast": "saḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p8"
+  },
+  {
+   "id": "p8",
+   "words": ["w6"],
+   "sa": "अहम्",
+   "iast": "aham",
+   "morph": {"type": "subanta", "stem": {"sa": "अस्मद्", "iast": "asmad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p9",
+   "words": ["w6"],
+   "sa": "एकेन",
+   "iast": "ekena",
+   "morph": {"type": "subanta", "stem": {"sa": "एक", "iast": "eka"}, "gender": "masculine", "case": "instrumental", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p10"
+  },
+  {
+   "id": "p10",
+   "words": ["w7"],
+   "sa": "श्लोकेन",
+   "iast": "ślokena",
+   "morph": {"type": "subanta", "stem": {"sa": "श्लोक", "iast": "śloka"}, "gender": "masculine", "case": "instrumental", "number": "singular"},
+   "role": "karaṇa",
+   "head": "p11"
+  },
+  {
+   "id": "p11",
+   "words": ["w8"],
+   "sa": "स्तुतः",
+   "iast": "stutaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "स्तुत", "iast": "stuta"}, "gender": "masculine", "case": "nominative", "number": "singular", "krt": {"dhatu": {"sa": "स्तु", "iast": "stu", "gana": 2}, "prefixes": [], "suffix": "kta"}},
+   "role": "samānādhikaraṇa",
+   "head": "p8"
+  },
+  {
+   "id": "p12",
+   "words": ["w9"],
+   "sa": "एव",
+   "iast": "eva",
+   "morph": {"type": "avyaya"},
+   "role": "nipāta",
+   "head": null
+  },
+  {
+   "id": "p13",
+   "words": ["w10"],
+   "sa": "न",
+   "iast": "na",
+   "morph": {"type": "avyaya"},
+   "role": "nipāta",
+   "head": null
+  },
+  {
+   "id": "p14",
+   "words": ["w11"],
+   "sa": "संशयः",
+   "iast": "saṃśayaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "संशय", "iast": "saṃśaya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x2"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "अस्मि",
+   "iast": "asmi",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 1, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "(I) am", "hi": "(मैं) हूँ"}
+  },
+  {
+   "id": "x2",
+   "sa": "अस्ति",
+   "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "there is", "hi": "है"}
+  }
+ ],
+ "anvaya": ["p6", "p1", "p2", "p3", "p4", "p5", "p7", "p8", "p9", "p10", "p11", "p12", "x1", "p13", "p14", "x2"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "Whoever"},
+     {"refs": ["w4"], "text": "wishes to praise"},
+     {"refs": ["w2"], "text": "Me"},
+     {"refs": ["w3"], "text": "with a thousand names,"},
+     {"refs": ["w5"], "text": "O son of Pāṇḍu,"}
+    ],
+    [
+     {"refs": ["w6"], "text": "I, that very One,"},
+     {"refs": ["x1"], "text": "am"},
+     {"refs": ["w9"], "text": "truly"},
+     {"refs": ["w8"], "text": "praised"},
+     {"refs": ["w6"], "text": "by a single"},
+     {"refs": ["w7"], "text": "verse;"},
+     {"refs": ["x2"], "text": "there is"},
+     {"refs": ["w10"], "text": "no"},
+     {"refs": ["w11"], "text": "doubt."}
+    ]
+   ],
+   "bhavartha": "The Lord says to Arjuna: whoever wishes to praise Me with the thousand names, by that person I, the very One those names praise, am truly praised with a single verse. Of this there is no doubt."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w5"], "text": "हे पाण्डुपुत्र,"},
+     {"refs": ["w1"], "text": "जो कोई"},
+     {"refs": ["w3"], "text": "हज़ार नामों से"},
+     {"refs": ["w2"], "text": "मेरी"},
+     {"refs": ["w4"], "text": "स्तुति करना चाहता है,"}
+    ],
+    [
+     {"refs": ["w6"], "text": "वही मैं"},
+     {"refs": ["w6"], "text": "एक"},
+     {"refs": ["w7"], "text": "श्लोक से"},
+     {"refs": ["w8"], "text": "स्तुत"},
+     {"refs": ["x1"], "text": "हो"},
+     {"refs": ["w9"], "text": "ही"},
+     {"refs": ["x1"], "text": "जाता हूँ;"},
+     {"refs": ["w11"], "text": "इसमें संशय"},
+     {"refs": ["w10"], "text": "नहीं"},
+     {"refs": ["x2"], "text": "है।"}
+    ]
+   ],
+   "bhavartha": "भगवान अर्जुन से कहते हैं: जो कोई हज़ार नामों से मेरी स्तुति करना चाहता है, उससे मैं एक ही श्लोक से स्तुत हो जाता हूँ, मैं, वही जिसकी स्तुति वे सब नाम करते हैं। इसमें कोई संशय नहीं।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3", "w4", "w5"],
+   "kind": "context",
+   "body": {
+    "en": "A new voice. The names were taught by Bhīṣma ([verse 18](#v18-a1)), but here the speaker line reads *śrī-bhagavān uvāca*, 'the Lord said', and the Lord speaks of Himself: 'Me'. He turns to a *Pāṇḍava*, a son of Pāṇḍu, here Arjuna. The line is not in every copy of the epic: the critical edition prints it among lines found only in some manuscripts, while the southern Kumbhakonam text counts it as a verse of the chapter.",
+    "hi": "एक नई आवाज़। ये नाम भीष्म ने सिखाए थे ([श्लोक 18](#v18-a1)), पर यहाँ वक्ता की पंक्ति है *श्रीभगवानुवाच*, 'भगवान ने कहा', और भगवान अपनी ही बात करते हैं: 'मुझे'। वे एक *पाण्डव*, पाण्डु के पुत्र, यहाँ अर्जुन, से कहते हैं। यह पंक्ति महाभारत की हर प्रति में नहीं है: आलोचनात्मक संस्करण इसे उन पंक्तियों में छापता है जो कुछ ही पाण्डुलिपियों में मिलती हैं, जबकि दक्षिणी कुम्भकोणम पाठ इसे अध्याय का एक श्लोक गिनता है।"
+   },
+   "citations": [
+    {"source": "mbh-critical-edition-13-135", "locator": "13,135.142d*635, lines 2–4", "quote": "śrībhagavān uvāca"},
+    {"source": "mbh-critical-edition-13-135", "locator": "editor's note on appendix passages", "quote": "appendix passages are lines found only in some manuscripts"},
+    {"source": "mbh-kumbhakonam-13-254", "locator": "13.254.146", "quote": "यो मां नामसहस्रेण स्तोतुमिच्छति पाण्डव।"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "phalaśruti verse 24", "quote": "O Arjuna (son of Pandu)!"},
+    {"source": "mw-pandava", "locator": "MW pāṇḍava, p. 616,2", "quote": "a son or descendant of Pāṇḍu"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w6", "w7", "w8", "w9", "w10", "w11"],
+   "kind": "theology",
+   "body": {
+    "en": "A thousand names on one side, one verse on the other. Look at the first line's verb: not 'whoever praises', but 'whoever *wishes* to praise', *icchati*. To that wish the Lord answers *so 'ham*, 'I, that very one', the same One all the names point to, already *stuta eva*, 'truly praised', by a single *śloka*. Then He seals it: *na saṃśayaḥ*, 'no doubt'. In recitation these closing words are often said once more, ending in *oṃ nama iti*.",
+    "hi": "एक ओर हज़ार नाम, दूसरी ओर एक श्लोक। पहली पंक्ति की क्रिया देखिए: 'जो स्तुति करता है' नहीं, बल्कि 'जो स्तुति करना *चाहता* है', *इच्छति*। उस चाह को भगवान उत्तर देते हैं *सोऽहम्*, 'वही मैं', वही जिनकी ओर सारे नाम इशारा करते हैं, एक ही *श्लोक* से *स्तुत एव*, 'सचमुच स्तुत'। फिर वे मुहर लगाते हैं: *न संशयः*, 'कोई संशय नहीं'। पाठ में ये अन्तिम शब्द प्रायः एक बार फिर, *ॐ नम इति* के साथ, बोले जाते हैं।"
+   },
+   "citations": [
+    {"source": "mw-tad", "locator": "MW tad, p. 434,1", "quote": "so 'ham, ‘I that very person, I myself’"},
+    {"source": "mw-ish-wish", "locator": "MW 3. iṣ, p. 169,1", "quote": "to desire, wish, long for, request"},
+    {"source": "mw-stuta", "locator": "MW stuta, p. 1259,1", "quote": "praised, eulogized, hymned, glorified, celebrated"},
+    {"source": "mw-samshaya", "locator": "MW saṃśaya, p. 1117,3", "quote": "‘there is no doubt’"},
+    {"source": "wikisource-vishnu-sahasranama-stotram", "locator": "phalaśruti śloka 24", "quote": "स्तुत एव न संशय ॐ नम इति।"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "phalaśruti verse 24", "quote": "(स्तुत एव न संशय ॐ नम इति ।)"},
+    {"source": "mbh-kumbhakonam-13-254", "locator": "13.254.146", "quote": "स्तुत एव न संशय ओं नम इति।।"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "यः", "iast": "yaḥ"}],
+   "sandhi": [
+    {
+     "name": "utva",
+     "rule": "aḥ + voiced consonant → o",
+     "explanation": {"en": "The ending aḥ becomes o before the m of mām (next word): yaḥ + mām → yo mām.", "hi": "'अः' आगे के 'म' (माम्) से पहले 'ओ' बन जाता है: यः + माम् → यो माम्।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "यद्",
+     "iast": "yad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+     "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what, whichever, whatever"},
+     "meaning": {"en": "who", "hi": "जो"}
+    }
+   ],
+   "meaning": {"en": "whoever", "hi": "जो कोई"},
+   "confidence": "high",
+   "sources": ["mw-yad", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "माम्", "iast": "mām"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "Final m becomes the nasal dot before the n of nāma (next word): mām + nāma → māṃ nāma.", "hi": "अन्तिम 'म्' आगे के 'न' (नाम) से पहले अनुस्वार बन जाता है: माम् + नाम → मां नाम।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "अस्मद्",
+     "iast": "asmad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "अस्मद्", "iast": "asmad"},
+     "sense": {"dict": "mw", "headword": "asmad", "gloss": "base of the first person"},
+     "meaning": {"en": "I", "hi": "मैं"}
+    }
+   ],
+   "meaning": {"en": "Me, i.e. the Lord", "hi": "मुझे, अर्थात् भगवान को"},
+   "confidence": "high",
+   "sources": ["mw-asmad", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+  },
+  "w3": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "नाम", "iast": "nāma"}, {"sa": "सहस्रेण", "iast": "sahasreṇa"}],
+   "components": [
+    {
+     "sa": "नामन्",
+     "iast": "nāman",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "नामन्", "iast": "nāman"},
+     "formation": "the final n drops at the start of a compound: nāman → nāma",
+     "sense": {"dict": "mw", "headword": "nāman", "gloss": "name, appellation"},
+     "meaning": {"en": "names", "hi": "नाम"}
+    },
+    {
+     "sa": "सहस्र",
+     "iast": "sahasra",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+     "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+     "meaning": {"en": "thousand", "hi": "हज़ार"}
+    }
+   ],
+   "meaning": {"en": "with a thousand names, i.e. the names of this hymn", "hi": "हज़ार नामों से, अर्थात् इस स्तोत्र के नामों से"},
+   "aside": {
+    "en": "The thousand names are this hymn's own list, which opens with *viśvam*, 'the universe' ([verse 30](#v30-a1)).",
+    "hi": "हज़ार नाम इसी स्तोत्र की नामावली है, जो *विश्वम्*, 'विश्व', से आरम्भ होती है ([श्लोक 30](#v30-a1))।"
+   },
+   "confidence": "high",
+   "sources": ["mw-naman", "mw-sahasra", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "स्तोतुम्", "iast": "stotum"}, {"sa": "इच्छति", "iast": "icchati"}],
+   "sandhi": [
+    {
+     "name": "m + vowel",
+     "rule": "m + i → mi",
+     "explanation": {"en": "Final m stays m before a vowel and joins it: stotum + icchati → stotumicchati.", "hi": "स्वर से पहले अन्तिम 'म्' वैसा ही रहकर उससे जुड़ जाता है: स्तोतुम् + इच्छति → स्तोतुमिच्छति।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "स्तोतुम्",
+     "iast": "stotum",
+     "pos": "infinitive",
+     "root": {"kind": "dhatu", "sa": "स्तु", "iast": "stu", "gana": 2, "gloss": {"en": "to praise", "hi": "स्तुति करना"}},
+     "formation": "tumun: 'to do'",
+     "sense": {"dict": "mw", "headword": "stu", "gloss": "to praise, laud, eulogize, extol"},
+     "meaning": {"en": "to praise", "hi": "स्तुति करना"}
+    },
+    {
+     "sa": "इच्छति",
+     "iast": "icchati",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "इष्", "iast": "iṣ", "gana": 6, "gloss": {"en": "to wish", "hi": "चाहना"}},
+     "sense": {"dict": "mw", "headword": "iṣ", "gloss": "to desire, wish, long for, request"},
+     "meaning": {"en": "wishes", "hi": "चाहता है"}
+    }
+   ],
+   "meaning": {"en": "wishes to praise", "hi": "स्तुति करना चाहता है"},
+   "confidence": "high",
+   "sources": ["mw-stu", "mw-ish-wish", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "पाण्डव", "iast": "pāṇḍava"}],
+   "components": [
+    {
+     "sa": "पाण्डव",
+     "iast": "pāṇḍava",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "पाण्डव", "iast": "pāṇḍava"},
+     "formation": "made from Pāṇḍu: 'son of Pāṇḍu'",
+     "sense": {"dict": "mw", "headword": "pāṇḍava", "gloss": "a son or descendant of Pāṇḍu"},
+     "meaning": {"en": "son of Pāṇḍu", "hi": "पाण्डुपुत्र"}
+    }
+   ],
+   "meaning": {"en": "O son of Pāṇḍu, i.e. Arjuna", "hi": "हे पाण्डुपुत्र, अर्थात् अर्जुन"},
+   "confidence": "medium",
+   "sources": ["mw-pandava", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "सः", "iast": "saḥ"}, {"sa": "अहम्", "iast": "aham"}, {"sa": "एकेन", "iast": "ekena"}],
+   "sandhi": [
+    {
+     "name": "utva + pūrvarūpa",
+     "rule": "aḥ + a → o + ' (a dropped)",
+     "explanation": {"en": "saḥ becomes so before the a of aham, and that a is swallowed, shown by the mark ऽ: saḥ + aham → so'ham.", "hi": "'सः' आगे के 'अ' (अहम्) से पहले 'सो' बनता है, और वह 'अ' लुप्त हो जाता है, जिसे ऽ चिह्न दिखाता है: सः + अहम् → सोऽहम्।"}
+    },
+    {
+     "name": "m before a vowel",
+     "rule": "m + e → me",
+     "explanation": {"en": "Final m stays m before a vowel and joins it: aham + ekena → ahamekena.", "hi": "स्वर से पहले अन्तिम 'म्' वैसा ही रहकर उससे जुड़ जाता है: अहम् + एकेन → अहमेकेन।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "तद्",
+     "iast": "tad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+     "sense": {"dict": "mw", "headword": "tad", "gloss": "he, she, it, that, this"},
+     "meaning": {"en": "that very", "hi": "वही"}
+    },
+    {
+     "sa": "अस्मद्",
+     "iast": "asmad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "अस्मद्", "iast": "asmad"},
+     "sense": {"dict": "mw", "headword": "asmad", "gloss": "base of the first person"},
+     "meaning": {"en": "I", "hi": "मैं"}
+    },
+    {
+     "sa": "एक",
+     "iast": "eka",
+     "pos": "numeral",
+     "root": {"kind": "pratipadika", "sa": "एक", "iast": "eka"},
+     "sense": {"dict": "mw", "headword": "eka", "gloss": "one"},
+     "meaning": {"en": "one", "hi": "एक"}
+    }
+   ],
+   "meaning": {"en": "I, that very One, i.e. the Lord … by a single", "hi": "वही मैं, अर्थात् भगवान … एक"},
+   "notes": {
+    "en": "saḥ with aham means 'I, that very one, I myself': the same One the thousand names praise. ekena 'by one' goes with ślokena 'verse'. The one who praises is the 'whoever' of the first line, left unsaid here.",
+    "hi": "अहम् के साथ सः का अर्थ है 'वही मैं, मैं स्वयं': वही जिनकी स्तुति हज़ार नाम करते हैं। एकेन 'एक से' श्लोकेन 'श्लोक से' के साथ जाता है। स्तुति करने वाला पहली पंक्ति का 'जो कोई' है, जो यहाँ फिर से नहीं कहा गया।"
+   },
+   "confidence": "high",
+   "sources": ["mw-tad", "mw-asmad", "mw-eka", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "श्लोकेन", "iast": "ślokena"}],
+   "components": [
+    {
+     "sa": "श्लोक",
+     "iast": "śloka",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "श्लोक", "iast": "śloka"},
+     "sense": {"dict": "mw", "headword": "śloka", "gloss": "a stanza"},
+     "meaning": {"en": "verse", "hi": "श्लोक"}
+    }
+   ],
+   "meaning": {"en": "by a verse", "hi": "श्लोक से"},
+   "alternatives": [
+    {"reading": {"en": "by a hymn of praise", "hi": "स्तुति-गीत से"}, "note": "MW also gives śloka as 'praise, hymn of praise'; here the sense is a single stanza, as against the thousand names."}
+   ],
+   "confidence": "high",
+   "sources": ["mw-shloka", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "स्तुतः", "iast": "stutaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga-lopa",
+     "rule": "aḥ + e → a e",
+     "explanation": {"en": "The final aḥ loses its ḥ before the vowel of eva (next word), and the two stay apart: stutaḥ + eva → stuta eva.", "hi": "अन्तिम 'अः' का विसर्ग आगे के स्वर (एव) से पहले गिर जाता है, और दोनों अलग रहते हैं: स्तुतः + एव → स्तुत एव।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "स्तुत",
+     "iast": "stuta",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "स्तु", "iast": "stu", "gana": 2, "gloss": {"en": "to praise", "hi": "स्तुति करना"}},
+     "formation": "kta: 'done to'",
+     "sense": {"dict": "mw", "headword": "stuta", "gloss": "praised, eulogized, hymned"},
+     "meaning": {"en": "praised", "hi": "स्तुत"}
+    }
+   ],
+   "meaning": {"en": "praised", "hi": "स्तुत, जिसकी स्तुति हो गई"},
+   "confidence": "high",
+   "sources": ["mw-stuta", "mw-stu", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w9": {
+   "padaccheda": [{"sa": "एव", "iast": "eva"}],
+   "components": [
+    {
+     "sa": "एव",
+     "iast": "eva",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "एव", "iast": "eva"},
+     "sense": {"dict": "mw", "headword": "eva", "gloss": "indeed, truly, really"},
+     "meaning": {"en": "truly", "hi": "ही"}
+    }
+   ],
+   "meaning": {"en": "truly, indeed", "hi": "ही, सचमुच"},
+   "confidence": "medium",
+   "sources": ["mw-eva", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w10": {
+   "padaccheda": [{"sa": "न", "iast": "na"}],
+   "components": [{"sa": "न", "iast": "na", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"}, "meaning": {"en": "no", "hi": "नहीं"}}],
+   "meaning": {"en": "no", "hi": "नहीं"},
+   "confidence": "high",
+   "sources": ["mw-na-not", "mw-samshaya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w11": {
+   "padaccheda": [{"sa": "संशयः", "iast": "saṃśayaḥ"}],
+   "components": [
+    {
+     "sa": "संशय",
+     "iast": "saṃśaya",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "शी", "iast": "śī", "gana": 2, "prefixes": ["sam"], "gloss": {"en": "to lie down", "hi": "लेटना"}},
+     "formation": "sam + √śī + ac",
+     "sense": {"dict": "mw", "headword": "saṃśaya", "gloss": "uncertainty, irresolution, hesitation, doubt"},
+     "meaning": {"en": "doubt", "hi": "संशय"}
+    }
+   ],
+   "meaning": {"en": "doubt", "hi": "संशय, सन्देह"},
+   "confidence": "high",
+   "sources": ["mw-samshaya", "swami-krishnananda-vishnu-sahasranama"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-07", "by": "ai", "action": "Drafted from evidence pack."}]},
+ "_new_concepts": {}
+}

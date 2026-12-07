@@ -382,6 +382,18 @@ def write_context(doc: dict, ev: Path) -> None:
     (ev / "drafts" / "context.json").write_text(json.dumps(ctx_, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def write_known_words(doc: dict, vid: str, ev: Path) -> None:
+    """Earlier analyses of this verse's words (anywhere in the library), for drafters to copy and adapt."""
+    from .lexicon import dumps, known_words
+    known = known_words(doc, find_verse(doc, vid))
+    out = {"how_to": "Words analysed before. Copy padaccheda/components when the form and sense are the same; "
+                     "redo sandhi (it depends on the next word) and meaning for this verse's context; cite sources from THIS evidence pack (not the old ones).",
+           "words": known}
+    (ev / "drafts" / "known-words.json").write_text(dumps(out) + "\n", encoding="utf-8")
+    if known:
+        print(f"known words: {len(known)} ({', '.join(known)}) → drafts/known-words.json")
+
+
 def merge_new(doc: dict, draft: dict) -> None:
     """Register sources and concepts a draft proposes (_new_sources, _new_concepts)."""
     known = {s_["id"] for s_ in doc["sources"]}
@@ -428,6 +440,7 @@ def cmd_prepare(a):
         cmd_lock(a)
     cmd_evidence(a)
     write_context(load(path), ev)
+    write_known_words(load(path), a.verse, ev)
     a.auto, a.stems, a.register = True, None, True  # local Monier-Williams entries for the verse's stems
     cmd_dict(a)
     print(" ".join(f"{w['id']}={w['iast']}" for l in lines for w in l["words"]))
@@ -561,7 +574,21 @@ def _word_signature(draft: dict, wid: str) -> dict:
 # --- judges ---------------------------------------------------------------------------------
 
 
+DICT_CHECKS = {"T4.1", "T4.2", "T4.3", "T4.4"}  # rubrics that read dictionary entries (mw-*.md)
+
+
+def judge_evidence(ev: Path, verse: dict, checks: list[str]):
+    """The evidence a judge reads: the whole sources folder for dictionary checks, otherwise only the text/commentary
+    excerpts plus the dictionary entries the annotations cite."""
+    folder = ev / "sources"
+    if DICT_CHECKS & set(checks):
+        return str(folder.relative_to(ROOT))
+    cited = {c["source"] for an in verse.get("annotations", []) for c in an.get("citations", [])}
+    return [str(f.relative_to(ROOT)) for f in sorted(folder.glob("*.md")) if not f.stem.startswith("mw-") or f.stem in cited]
+
+
 def cmd_judge_tasks(a):
+    from .lexicon import dumps
     path = Path(a.file)
     doc, ctx = load(path), Context(path)
     verse = find_verse(doc, a.verse)
@@ -569,29 +596,29 @@ def cmd_judge_tasks(a):
     folder = ctx.evidence_dir(doc, verse) / "judge-inputs"
     folder.mkdir(parents=True, exist_ok=True)
     tasks = []
-    evidence = str((ctx.evidence_dir(doc, verse) / "sources").relative_to(ROOT))
+    ev = ctx.evidence_dir(doc, verse)
     spot = [c for c in (a.spot or "").split(",") if c]
     for cid in spot:  # single-check judges that run alongside the groups (grouped judges miss subtle issues)
         if cid in pending:
             f = folder / f"{cid}.json"
-            f.write_text(json.dumps(judges.judge_input(doc, verse, cid), ensure_ascii=False, indent=2) + "\n")
-            tasks.append({"check": cid, "rubric": f"checks/judges/{cid}.md", "input": str(f.relative_to(ROOT)), "evidence": evidence})
+            f.write_text(dumps(judges.judge_input(doc, verse, cid)) + "\n")
+            tasks.append({"check": cid, "rubric": f"checks/judges/{cid}.md", "input": str(f.relative_to(ROOT)), "evidence": judge_evidence(ev, verse, [cid])})
     if a.grouped:
         for group, members in judges.GROUPS.items():
             todo = [c for c in members if c in pending and c not in spot]
             if not todo:
                 continue
             f = folder / f"group-{group}.json"
-            f.write_text(json.dumps(judges.group_input(doc, verse, group, todo), ensure_ascii=False, indent=2) + "\n")
-            tasks.append({"group": group, "checks": todo, "input": str(f.relative_to(ROOT)), "evidence": evidence})
-        print(json.dumps(tasks, indent=2))
+            f.write_text(dumps(judges.group_input(doc, verse, group, todo)) + "\n")
+            tasks.append({"group": group, "checks": todo, "input": str(f.relative_to(ROOT)), "evidence": judge_evidence(ev, verse, todo)})
+        print(dumps(tasks))
         return
     for cid in (c for c in pending if c not in spot):
         f = folder / f"{cid}.json"
-        f.write_text(json.dumps(judges.judge_input(doc, verse, cid), ensure_ascii=False, indent=2) + "\n")
+        f.write_text(dumps(judges.judge_input(doc, verse, cid)) + "\n")
         tasks.append({"check": cid, "rubric": f"checks/judges/{cid}.md", "input": str(f.relative_to(ROOT)),
-                      "evidence": str((ctx.evidence_dir(doc, verse) / "sources").relative_to(ROOT))})
-    print(json.dumps(tasks, indent=2))
+                      "evidence": judge_evidence(ev, verse, [cid])})
+    print(dumps(tasks))
 
 
 def cmd_judge_record(a):

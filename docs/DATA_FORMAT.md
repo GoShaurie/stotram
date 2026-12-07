@@ -120,6 +120,8 @@ A **pada** is a syntactic unit after sandhi is undone, in its pausa form. One di
 | `tinanta` | `dhatu {sa, iast, gana}`, `prefixes`, `sanadi` (ṇic · san · yaṅ · nāmadhātu), `lakara` (laṭ liṭ luṭ lṛṭ leṭ loṭ laṅ vidhiliṅ āśīrliṅ luṅ lṛṅ), `prayoga` (kartari · karmaṇi · bhāve), `person`, `number`, `pada` (parasmaipada · ātmanepada) |
 | `avyaya` | optional `krt {dhatu, prefixes, suffix}` for absolutives and infinitives (ktvā, lyap, tumun…) |
 
+A verb made from a noun (nāmadhātu: *namasya* "bow" from *namas*) has no gaṇa; its `dhatu` gives the noun instead: `{sa, iast, nama: {sa, iast}}` (e.g. `{"iast": "namasya", "nama": {"iast": "namas"}}`), in `tinanta` and in `krt` alike.
+
 - `role`: kriyā · kartā · karma · karaṇa · sampradāna · apādāna · adhikaraṇa · sambandha · sambodhana · viśeṣaṇa (adjective, agrees in gender/case/number) · samānādhikaraṇa (apposition, agrees in case) · kriyā-viśeṣaṇa · pūrvakāla (absolutive) · nipāta. `head` is the pada or adhyāhāra id it depends on; `null` only for kriyā, sambodhana and nipāta.
 - `irregular: { "note": "…" }` marks a poetic/ārṣa form the generator can't reproduce; the checks then flag instead of fail.
 - **Adhyāhāra** items are words the reader supplies (an implied *asti*, *namaḥ*, a correlative *saḥ*). They never appear in the text, are declared with their own morphology/role/head, and get their own translation segment.
@@ -224,6 +226,7 @@ The validator checks every internal link resolves.
 - Generated JSON Schema / Zod types from one definition
 
 ## Changelog
+- **0.3.7** (2026-12-05): optional `dhatu.nama {sa, iast}`: the noun a verb made from a noun comes from (*namasya* ← *namas*). Such a verb needs no gaṇa (T1.8), and T2.4 generates its forms from the noun. No other shape change.
 - **0.3.6** (2026-12-04): optional `tagline` (en/hi): one short, crisp line saying what the hymn is about ("Shiva's cosmic Tandava dance", "Who is Shiva?"), shown on the front-page tiles instead of the summary. The validator warns when it is missing or over 48 characters.
 - **0.3.5** (2026-11-24): optional `lines[].meter_irregular` (plain string, data only): why a line doesn't scan when every witness has the same reading (e.g. Rudrāṣṭakam 7a, *na yāvad umā°*). T3.1 then flags the line for a human instead of failing it. The validator rejects an empty note.
 - **0.3.4** (2026-11-18): optional `concepts.*.story` (rich text, en/hi), `story_citations` and `echoes` (famous lines from other stotrams, scripture and pre-modern bhajans on the same theme: `text` exactly as printed, `lang`, `iast` for Sanskrit, `meaning` en/hi, `source`, `locator`). Shown on the theme cards; a story citation or echo appears only when its source is `ancient`. Concept descriptions may now use rich text. The validator checks echo/story sources and warns on a story over 900 characters or a Sanskrit echo without IAST.

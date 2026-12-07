@@ -1,0 +1,481 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-bandhana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bandhana' (SLP1 key: banDana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=banDana"
+   },
+   {
+    "id": "mw-bandh",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bandh' (SLP1 key: banD)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=banD"
+   },
+   {
+    "id": "mw-muc",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'muc' (SLP1 key: muc)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=muc"
+   },
+   {
+    "id": "mw-bhaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhaya' (SLP1 key: Baya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Baya"
+   },
+   {
+    "id": "mw-bhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhī' (SLP1 key: BI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BI"
+   },
+   {
+    "id": "mw-roga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'roga' (SLP1 key: roga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=roga"
+   },
+   {
+    "id": "mw-apad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āpad' (SLP1 key: Apad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Apad"
+   },
+   {
+    "id": "mw-apanna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āpanna' (SLP1 key: Apanna)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Apanna"
+   },
+   {
+    "id": "mw-arta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ārta' (SLP1 key: Arta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Arta"
+   },
+   {
+    "id": "mw-baddha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'baddha' (SLP1 key: badDa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=badDa"
+   },
+   {
+    "id": "mw-bhita",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhīta' (SLP1 key: BIta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BIta"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v145",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "रोगार्तो", "iast": "rogārto"},
+     {"id": "w2", "text": "मुच्यते", "iast": "mucyate"},
+     {"id": "w3", "text": "रोगाद्बद्धो", "iast": "rogādbaddho"},
+     {"id": "w4", "text": "मुच्येत", "iast": "mucyeta"},
+     {"id": "w5", "text": "बन्धनात्", "iast": "bandhanāt"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "भयान्मुच्येत", "iast": "bhayānmucyeta"},
+     {"id": "w7", "text": "भीतस्तु", "iast": "bhītastu"},
+     {"id": "w8", "text": "मुच्येतापन्न", "iast": "mucyetāpanna"},
+     {"id": "w9", "text": "आपदः", "iast": "āpadaḥ"}
+    ],
+    "end": "॥ १४५ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w3", "w4", "w5"],
+    "kind": "wordplay",
+    "body": {
+     "en": "Plainly, *baddha* is someone tied up or locked away, and *bandhana* is the rope, the chain, the prison. But *bandhana* also names the bond of life in this world, the opposite of final freedom, and [verse 6](#v6-a2) used it for the round of birth and death. The verb here, *muc*, 'to set free', is the same one that, in its wishing form, means longing for that final freedom. The picture is a prisoner walking out; the word leaves room for more.",
+     "hi": "सीधे अर्थ में *बद्ध* वह है जो बँधा हो या बन्दी हो, और *बन्धन* रस्सी, ज़ंजीर, कारागार। पर *बन्धन* संसार के उस बन्धन को भी कहते हैं जो अन्तिम मुक्ति का उलटा है, और [श्लोक ६](#v6-a2) में यही शब्द जन्म-मरण के चक्र के लिए आया था। यहाँ की क्रिया *मुच्*, 'छुड़ाना', वही धातु है जिसका इच्छा वाला रूप उस अन्तिम मुक्ति की चाह का अर्थ देता है। चित्र एक बन्दी के छूटने का है; शब्द इससे आगे की ओर भी इशारा करता है।"
+    },
+    "citations": [
+     {"source": "mw-baddha", "locator": "MW baddha, p. 720,2", "quote": "captured, imprisoned, caught, confined"},
+     {"source": "mw-bandhana", "locator": "MW bandhana, p. 721,1", "quote": "(in phil.) mundane bondage (opp. to final liberation)"},
+     {"source": "mw-bandh", "locator": "MW bandh, p. 720,1", "quote": "to catch, take or hold captive"},
+     {"source": "mw-muc", "locator": "MW muc, p. 820,3", "quote": "to desire final liberation or beatitude"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w6", "w7", "w8", "w9"],
+    "kind": "wordplay",
+    "body": {
+     "en": "Each sufferer is named by his own trouble. *Bhaya* is fear and *bhīta* the one who is afraid: both grow from *bhī*, 'to fear'. *Āpad* is misfortune, and *āpanna* the one who has fallen into it: both grow from *ā-pad*, 'to fall into trouble'. The first line does the same: the *roga-ārta*, struck by *roga*, illness, is freed from *roga*. Four times the verse names a trouble and the one caught in it, and four times he goes free.",
+     "hi": "हर दुखी को उसके अपने संकट के नाम से पुकारा गया है। *भय* डर है और *भीत* डरा हुआ: दोनों *भी*, 'डरना', से बने हैं। *आपद्* विपत्ति है और *आपन्न* वह जो उसमें पड़ गया: दोनों *आ-पद्*, 'संकट में पड़ना', से बने हैं। पहली पंक्ति भी यही करती है: *रोग-आर्त*, जिसे *रोग* ने घेरा है, *रोग* से छूटता है। चार बार श्लोक एक संकट और उसमें फँसे व्यक्ति का नाम लेता है, और चारों बार वह छूट जाता है।"
+    },
+    "citations": [
+     {"source": "mw-bhaya", "locator": "MW bhaya, p. 747,1", "quote": "fear, alarm, dread apprehension"},
+     {"source": "mw-bhita", "locator": "MW bhīta, p. 758,1", "quote": "frightened, alarmed, terrified, timid"},
+     {"source": "mw-apad", "locator": "MW āpad, p. 142,3", "quote": "to get into trouble, fall into misfortune"},
+     {"source": "mw-apanna", "locator": "MW āpanna, p. 143,1", "quote": "afflicted, unfortunate"},
+     {"source": "mw-arta", "locator": "MW ārta, p. 149,2", "quote": "oppressed, suffering, sick, unhappy"}
+    ],
+    "confidence": "high"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["w1"], "text": "The one struck by illness"},
+      {"refs": ["w2"], "text": "is freed"},
+      {"refs": ["w3"], "text": "from illness;"},
+      {"refs": ["w3"], "text": "the one who is bound"},
+      {"refs": ["w4"], "text": "will be freed"},
+      {"refs": ["w5"], "text": "from his bonds;"}
+     ],
+     [
+      {"refs": ["w7"], "text": "and the frightened one"},
+      {"refs": ["w6"], "text": "will be freed from fear;"},
+      {"refs": ["w8"], "text": "the one fallen into trouble will be freed"},
+      {"refs": ["w9"], "text": "from that trouble."}
+     ]
+    ],
+    "bhavartha": "Bhīṣma's promise goes on, in four short pairs. The sick are set free from sickness, and the bound from their bonds. The frightened are set free from fear, and those who have fallen into trouble come out of it. Each one is named by what holds him, and each one goes free."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["w1"], "text": "रोग से पीड़ित व्यक्ति"},
+      {"refs": ["w3"], "text": "रोग से"},
+      {"refs": ["w2"], "text": "छूट जाता है,"},
+      {"refs": ["w3"], "text": "बँधा हुआ"},
+      {"refs": ["w5"], "text": "बन्धन से"},
+      {"refs": ["w4"], "text": "छूट जाएगा;"}
+     ],
+     [
+      {"refs": ["w7"], "text": "और डरा हुआ"},
+      {"refs": ["w6"], "text": "भय से छूट जाएगा,"},
+      {"refs": ["w8"], "text": "विपत्ति में पड़ा हुआ"},
+      {"refs": ["w9"], "text": "उस विपत्ति से"},
+      {"refs": ["w8"], "text": "छूट जाएगा।"}
+     ]
+    ],
+    "bhavartha": "भीष्म का वचन आगे बढ़ता है, चार छोटे जोड़ों में। रोगी रोग से छूट जाता है, और बँधा हुआ अपने बन्धन से। डरा हुआ भय से छूट जाता है, और जो विपत्ति में पड़ा है, वह उससे बाहर निकल आता है। हर एक को उसी से पहचाना गया है जिसने उसे पकड़ रखा है, और हर एक मुक्त हो जाता है।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "रोग", "iast": "roga"}, {"sa": "आर्तः", "iast": "ārtaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "The final a of roga and the first ā of ārta merge into one long ā: roga + ārta → rogārta.", "hi": "रोग का अन्तिम 'अ' और आर्त का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: रोग + आर्त → रोगार्त।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "rogārtaḥ becomes rogārto before the m of mucyate (next word).", "hi": "आगे के मुच्यते के 'म' के कारण रोगार्तः का अन्त 'ओ' बन जाता है: रोगार्तो।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "रोग",
+      "iast": "roga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "रोग", "iast": "roga"},
+      "sense": {"dict": "mw", "headword": "roga", "gloss": "disease, infirmity, sickness"},
+      "meaning": {"en": "illness", "hi": "रोग"}
+     },
+     {
+      "sa": "आर्त",
+      "iast": "ārta",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "आर्त", "iast": "ārta"},
+      "sense": {"dict": "mw", "headword": "ārta", "gloss": "afflicted, pained, disturbed"},
+      "meaning": {"en": "struck", "hi": "पीड़ित"}
+     }
+    ],
+    "meaning": {"en": "the one struck by illness, the sick person", "hi": "रोग से पीड़ित व्यक्ति, रोगी"},
+    "aside": {
+     "en": "The verse before promised a body free of illness, *a-roga* ([verse 144](#v144-a2)). Here the one already ill is set free from it.",
+     "hi": "पिछले श्लोक ने रोग-रहित, *अ-रोग*, होने का वचन दिया था ([श्लोक १४४](#v144-a2))। यहाँ जो पहले से रोगी है, वह रोग से छूटता है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-roga", "mw-arta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "मुच्यते", "iast": "mucyate"}],
+    "components": [
+     {
+      "sa": "मुच्यते",
+      "iast": "mucyate",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "मुच्", "iast": "muc", "gana": 6, "gloss": {"en": "to set free, to release", "hi": "छोड़ना, मुक्त करना"}},
+      "formation": "passive, present: 'is set free'",
+      "sense": {"dict": "mw", "headword": "muc", "gloss": "to be loosed, to be set free or released"},
+      "meaning": {"en": "is freed", "hi": "छूटता है"}
+     }
+    ],
+    "meaning": {"en": "is set free", "hi": "छूट जाता है"},
+    "confidence": "high",
+    "sources": ["mw-muc", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "रोगात्", "iast": "rogāt"}, {"sa": "बद्धः", "iast": "baddhaḥ"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + b → d + b",
+      "explanation": {"en": "The t of rogāt becomes d before the b of baddhaḥ: rogāt + baddhaḥ → rogād baddhaḥ.", "hi": "रोगात् का 'त्' आगे के 'ब' के कारण 'द्' बन जाता है: रोगात् + बद्धः → रोगाद्बद्धः।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "baddhaḥ becomes baddho before the m of mucyeta (next word).", "hi": "आगे के मुच्येत के 'म' के कारण बद्धः का अन्त 'ओ' बन जाता है: बद्धो।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "रोगात्",
+      "iast": "rogāt",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "रोग", "iast": "roga"},
+      "sense": {"dict": "mw", "headword": "roga", "gloss": "disease, infirmity, sickness"},
+      "meaning": {"en": "from illness", "hi": "रोग से"}
+     },
+     {
+      "sa": "बद्ध",
+      "iast": "baddha",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "बन्ध्", "iast": "bandh", "gana": 9, "gloss": {"en": "to bind, to tie", "hi": "बाँधना"}},
+      "formation": "kta (past passive participle): 'bound'",
+      "sense": {"dict": "mw", "headword": "baddha", "gloss": "bound, tied, fixed, fastened, chained, fettered"},
+      "meaning": {"en": "bound", "hi": "बँधा हुआ"}
+     }
+    ],
+    "meaning": {"en": "from illness; the one who is bound", "hi": "रोग से; बँधा हुआ व्यक्ति"},
+    "confidence": "medium",
+    "sources": ["mw-roga", "mw-baddha", "mw-bandh", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "मुच्येत", "iast": "mucyeta"}],
+    "components": [
+     {
+      "sa": "मुच्येत",
+      "iast": "mucyeta",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "मुच्", "iast": "muc", "gana": 6, "gloss": {"en": "to set free, to release", "hi": "छोड़ना, मुक्त करना"}},
+      "formation": "passive, vidhiliṅ: 'would be set free'",
+      "sense": {"dict": "mw", "headword": "muc", "gloss": "to be loosed, to be set free or released"},
+      "meaning": {"en": "will be freed", "hi": "छूट जाएगा"}
+     }
+    ],
+    "meaning": {"en": "will be set free", "hi": "छूट जाएगा"},
+    "notes": {
+     "en": "mucyeta is the 'would, should' form of mucyate. In a promise like this it reads as a plain 'will be freed'; the verse uses mucyate once and mucyeta three times with no change in sense.",
+     "hi": "मुच्येत, मुच्यते का 'छूटे, छूटना चाहिए' वाला रूप है। ऐसे वचन में इसका अर्थ सीधा 'छूट जाएगा' है; श्लोक एक बार मुच्यते और तीन बार मुच्येत कहता है, अर्थ में कोई अन्तर नहीं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-muc", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "बन्धनात्", "iast": "bandhanāt"}],
+    "components": [
+     {
+      "sa": "बन्धन",
+      "iast": "bandhana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "बन्ध्", "iast": "bandh", "gana": 9, "gloss": {"en": "to bind, to tie", "hi": "बाँधना"}},
+      "formation": "lyuṭ (action noun): 'binding, a bond'",
+      "sense": {"dict": "mw", "headword": "bandhana", "gloss": "a bond, tie, rope, cord, tether"},
+      "meaning": {"en": "bonds", "hi": "बन्धन"}
+     }
+    ],
+    "meaning": {"en": "from bonds, from captivity", "hi": "बन्धन से"},
+    "confidence": "medium",
+    "sources": ["mw-bandhana", "mw-bandh", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "भयात्", "iast": "bhayāt"}, {"sa": "मुच्येत", "iast": "mucyeta"}],
+    "sandhi": [
+     {
+      "name": "anunāsika",
+      "rule": "t + m → n + m",
+      "explanation": {"en": "The t of bhayāt becomes n before the m of mucyeta: bhayāt + mucyeta → bhayān mucyeta.", "hi": "भयात् का 'त्' आगे के 'म' के कारण 'न्' बन जाता है: भयात् + मुच्येत → भयान्मुच्येत।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "भयात्",
+      "iast": "bhayāt",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भय", "iast": "bhaya"},
+      "sense": {"dict": "mw", "headword": "bhaya", "gloss": "fear, alarm, dread"},
+      "meaning": {"en": "from fear", "hi": "भय से"}
+     },
+     {
+      "sa": "मुच्येत",
+      "iast": "mucyeta",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "मुच्", "iast": "muc", "gana": 6, "gloss": {"en": "to set free, to release", "hi": "छोड़ना, मुक्त करना"}},
+      "formation": "passive, vidhiliṅ: 'would be set free'",
+      "sense": {"dict": "mw", "headword": "muc", "gloss": "to be loosed, to be set free or released"},
+      "meaning": {"en": "will be freed", "hi": "छूट जाएगा"}
+     }
+    ],
+    "meaning": {"en": "will be set free from fear", "hi": "भय से छूट जाएगा"},
+    "confidence": "high",
+    "sources": ["mw-bhaya", "mw-muc", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "भीतः", "iast": "bhītaḥ"}, {"sa": "तु", "iast": "tu"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + t → s + t",
+      "explanation": {"en": "The final ḥ of bhītaḥ becomes s before the t of tu: bhītaḥ + tu → bhītas tu.", "hi": "भीतः का विसर्ग आगे के 'त' के कारण 'स्' बन जाता है: भीतः + तु → भीतस्तु।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "भीत",
+      "iast": "bhīta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "भी", "iast": "bhī", "gana": 3, "gloss": {"en": "to fear", "hi": "डरना"}},
+      "formation": "kta (past participle): 'afraid'",
+      "sense": {"dict": "mw", "headword": "bhīta", "gloss": "frightened, alarmed, terrified, timid"},
+      "meaning": {"en": "frightened", "hi": "डरा हुआ"}
+     },
+     {"sa": "तु", "iast": "tu", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "तु", "iast": "tu"}, "meaning": {"en": "and", "hi": "और"}}
+    ],
+    "meaning": {"en": "and the frightened one", "hi": "और डरा हुआ व्यक्ति"},
+    "notes": {
+     "en": "tu often means 'but'; here it simply carries the list on, 'and'. The text is also found as bhītaś ca, 'and the frightened one', with the same sense.",
+     "hi": "तु प्रायः 'पर' होता है; यहाँ यह सूची को आगे बढ़ाता है, 'और'। यह पाठ भीतश्च, 'और डरा हुआ', रूप में भी मिलता है; अर्थ वही है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-bhita", "mw-bhi", "mbh-critical-edition-13-135", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "मुच्येत", "iast": "mucyeta"}, {"sa": "आपन्नः", "iast": "āpannaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "The final a of mucyeta and the first ā of āpannaḥ merge into one long ā: mucyeta + āpannaḥ → mucyetāpannaḥ.",
+       "hi": "मुच्येत का अन्तिम 'अ' और आपन्नः का 'आ' मिलकर दीर्घ 'आ' बनते हैं: मुच्येत + आपन्नः → मुच्येतापन्नः।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + vowel (not a) → a",
+      "explanation": {
+       "en": "The final ḥ of āpannaḥ drops before the ā of āpadaḥ (next word), and the two vowels stay apart: āpanna āpadaḥ.",
+       "hi": "आगे के आपदः के 'आ' के कारण आपन्नः का विसर्ग लुप्त हो जाता है, और दोनों स्वर अलग रहते हैं: आपन्न आपदः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "मुच्येत",
+      "iast": "mucyeta",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "मुच्", "iast": "muc", "gana": 6, "gloss": {"en": "to set free, to release", "hi": "छोड़ना, मुक्त करना"}},
+      "formation": "passive, vidhiliṅ: 'would be set free'",
+      "sense": {"dict": "mw", "headword": "muc", "gloss": "to be loosed, to be set free or released"},
+      "meaning": {"en": "will be freed", "hi": "छूट जाएगा"}
+     },
+     {
+      "sa": "आपन्न",
+      "iast": "āpanna",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "पद्", "iast": "pad", "gana": 4, "prefixes": ["ā"], "gloss": {"en": "to fall into (trouble)", "hi": "(संकट में) पड़ना"}},
+      "formation": "ā + √pad + kta (past participle): 'fallen into'",
+      "sense": {"dict": "mw", "headword": "āpanna", "gloss": "afflicted, unfortunate"},
+      "meaning": {"en": "fallen (into trouble)", "hi": "(विपत्ति में) पड़ा हुआ"}
+     }
+    ],
+    "meaning": {"en": "the one fallen into trouble will be set free", "hi": "विपत्ति में पड़ा हुआ छूट जाएगा"},
+    "confidence": "medium",
+    "sources": ["mw-muc", "mw-apanna", "mw-apad", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "आपदः", "iast": "āpadaḥ"}],
+    "components": [
+     {
+      "sa": "आपद्",
+      "iast": "āpad",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "पद्", "iast": "pad", "gana": 4, "prefixes": ["ā"], "gloss": {"en": "to fall into (trouble)", "hi": "(संकट में) पड़ना"}},
+      "formation": "ā + √pad + kvip (root noun): 'a falling into trouble'",
+      "sense": {"dict": "mw", "headword": "āpad", "gloss": "misfortune, calamity, distress"},
+      "meaning": {"en": "trouble", "hi": "विपत्ति"}
+     }
+    ],
+    "meaning": {"en": "from (that) trouble", "hi": "(उस) विपत्ति से"},
+    "confidence": "medium",
+    "sources": ["mw-apad", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

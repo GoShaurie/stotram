@@ -1,0 +1,586 @@
+{
+ "id": "v159",
+ "number": 159,
+ "kind": "verse",
+ "concepts": ["phalashruti", "creation-and-dissolution", "bhakti", "bhishma-yudhishthira-dialogue"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "विश्वेश्वरमजं", "iast": "viśveśvaramajaṃ"},
+    {"id": "w2", "text": "देवं", "iast": "devaṃ"},
+    {"id": "w3", "text": "जगतः", "iast": "jagataḥ"},
+    {"id": "w4", "text": "प्रभवाप्ययम्", "iast": "prabhavāpyayam"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "भजन्ति", "iast": "bhajanti"},
+    {"id": "w6", "text": "ये", "iast": "ye"},
+    {"id": "w7", "text": "पुष्कराक्षं", "iast": "puṣkarākṣaṃ"},
+    {"id": "w8", "text": "न", "iast": "na"},
+    {"id": "w9", "text": "ते", "iast": "te"},
+    {"id": "w10", "text": "यान्ति", "iast": "yānti"},
+    {"id": "w11", "text": "पराभवम्", "iast": "parābhavam"}
+   ],
+   "end": "॥ १५९ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w1"],
+   "iast": "viśva-īśvara",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "विश्वस्य ईश्वरः",
+   "meaning": {"en": "the Lord of the universe", "hi": "विश्व के ईश्वर"}
+  },
+  "c2": {
+   "members": ["w4"],
+   "iast": "prabhava-apyaya",
+   "type": "dvandva",
+   "subtype": "samāhāra",
+   "vigraha": "प्रभवश्च अप्ययश्च, तयोः समाहारः",
+   "meaning": {"en": "the coming forth and the going back (taken as one whole)", "hi": "उत्पत्ति और लय (एक साथ, एक इकाई के रूप में)"},
+   "note": {
+    "en": "Two opposite words joined and treated as one thing: the world's beginning and its end together. The joined word stands beside devam 'God' to say what He is.",
+    "hi": "दो विपरीत शब्द जुड़कर एक इकाई बने हैं: जगत् का आरम्भ और अन्त एक साथ। यह जुड़ा शब्द 'देवम्' (देव) के साथ खड़ा होकर बताता है कि वे क्या हैं।"
+   }
+  },
+  "c3": {
+   "members": ["w7"],
+   "iast": "puṣkara-akṣa",
+   "type": "bahuvrīhi",
+   "vigraha": "पुष्करे इव अक्षिणी यस्य सः, तम्",
+   "meaning": {"en": "Him whose eyes are like lotuses", "hi": "उन्हें, जिनकी आँखें कमल जैसी हैं"}
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "विश्वेश्वरम्",
+   "iast": "viśveśvaram",
+   "morph": {"type": "subanta", "stem": {"sa": "विश्वेश्वर", "iast": "viśveśvara"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p3"
+  },
+  {
+   "id": "p2",
+   "words": ["w1"],
+   "sa": "अजम्",
+   "iast": "ajam",
+   "morph": {"type": "subanta", "stem": {"sa": "अज", "iast": "aja"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p3"
+  },
+  {
+   "id": "p3",
+   "words": ["w2"],
+   "sa": "देवम्",
+   "iast": "devam",
+   "morph": {"type": "subanta", "stem": {"sa": "देव", "iast": "deva"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p6"
+  },
+  {
+   "id": "p4",
+   "words": ["w3"],
+   "sa": "जगतः",
+   "iast": "jagataḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "जगत्", "iast": "jagat"}, "gender": "neuter", "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p5"
+  },
+  {
+   "id": "p5",
+   "words": ["w4"],
+   "sa": "प्रभवाप्ययम्",
+   "iast": "prabhavāpyayam",
+   "morph": {"type": "subanta", "stem": {"sa": "प्रभवाप्यय", "iast": "prabhavāpyaya"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p3"
+  },
+  {
+   "id": "p6",
+   "words": ["w5"],
+   "sa": "भजन्ति",
+   "iast": "bhajanti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "भज्", "iast": "bhaj", "gana": 1}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p7",
+   "words": ["w6"],
+   "sa": "ये",
+   "iast": "ye",
+   "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+   "role": "kartā",
+   "head": "p6"
+  },
+  {
+   "id": "p8",
+   "words": ["w7"],
+   "sa": "पुष्कराक्षम्",
+   "iast": "puṣkarākṣam",
+   "morph": {"type": "subanta", "stem": {"sa": "पुष्कराक्ष", "iast": "puṣkarākṣa"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p3"
+  },
+  {
+   "id": "p9",
+   "words": ["w8"],
+   "sa": "न",
+   "iast": "na",
+   "morph": {"type": "avyaya"},
+   "role": "nipāta",
+   "head": "p11"
+  },
+  {
+   "id": "p10",
+   "words": ["w9"],
+   "sa": "ते",
+   "iast": "te",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+   "role": "kartā",
+   "head": "p11"
+  },
+  {
+   "id": "p11",
+   "words": ["w10"],
+   "sa": "यान्ति",
+   "iast": "yānti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "या", "iast": "yā", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p12",
+   "words": ["w11"],
+   "sa": "पराभवम्",
+   "iast": "parābhavam",
+   "morph": {"type": "subanta", "stem": {"sa": "पराभव", "iast": "parābhava"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p11"
+  }
+ ],
+ "adhyahara": [],
+ "anvaya": ["p7", "p1", "p2", "p3", "p4", "p5", "p8", "p6", "p10", "p12", "p9", "p11"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "The Lord of the universe, the Unborn,"},
+     {"refs": ["w2"], "text": "the God"},
+     {"refs": ["w4"], "text": "who is the source and the end"},
+     {"refs": ["w3"], "text": "of the world:"}
+    ],
+    [
+     {"refs": ["w6"], "text": "those who"},
+     {"refs": ["w5"], "text": "worship"},
+     {"refs": ["w7"], "text": "Him, the Lotus-eyed,"},
+     {"refs": ["w9"], "text": "they"},
+     {"refs": ["w8"], "text": "do not"},
+     {"refs": ["w10"], "text": "meet"},
+     {"refs": ["w11"], "text": "defeat."}
+    ]
+   ],
+   "bhavartha": "The Lord of the whole universe was never born. The world comes forth from Him and goes back into Him. Whoever worships Him, the Lotus-eyed God, does not meet defeat."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "विश्व के ईश्वर, अजन्मा,"},
+     {"refs": ["w3"], "text": "जगत् की"},
+     {"refs": ["w4"], "text": "उत्पत्ति और लय-रूप"},
+     {"refs": ["w2"], "text": "देव,"}
+    ],
+    [
+     {"refs": ["w6"], "text": "जो"},
+     {"refs": ["w7"], "text": "उन कमल-नयन को"},
+     {"refs": ["w5"], "text": "भजते हैं,"},
+     {"refs": ["w9"], "text": "वे"},
+     {"refs": ["w11"], "text": "पराभव (हार) को"},
+     {"refs": ["w8"], "text": "नहीं"},
+     {"refs": ["w10"], "text": "प्राप्त होते।"}
+    ]
+   ],
+   "bhavartha": "सारे विश्व के स्वामी कभी जन्मे नहीं। जगत् उन्हीं से उपजता है और उन्हीं में लौट जाता है। जो उन कमल-नयन देव को भजता है, उसकी हार नहीं होती।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w4"],
+   "kind": "variant",
+   "body": {
+    "en": "Two readings, two pictures. Here the text has *prabhava-apyayam*: *prabhava* is coming forth, *apyaya* going back in, so He is where the world begins and where it ends. The text is also found as *jagataḥ prabhum avyayam*, 'the Lord of the world, who never wastes away', *a-vyaya* meaning 'not liable to change'. One reading sets the world's start and finish in Him; the other shows the world's ruler, who never declines.",
+    "hi": "दो पाठ, दो चित्र। यहाँ पाठ है *प्रभव-अप्ययम्*: *प्रभव* यानी निकलना, उपजना, *अप्यय* यानी वापस भीतर समा जाना; जगत् उन्हीं से शुरू होता है और उन्हीं में समाप्त होता है। यह पाठ *जगतः प्रभुम् अव्ययम्* के रूप में भी मिलता है: 'जगत् के स्वामी, जो कभी क्षीण नहीं होते', *अ-व्यय* यानी 'जो बदलता नहीं'। एक पाठ जगत् का आरम्भ और अन्त उनमें रखता है; दूसरा जगत् के उस शासक को दिखाता है जो स्वयं कभी नहीं घटता।"
+   },
+   "citations": [
+    {"source": "mbh-critical-edition-13-135", "locator": "13,135.142a", "quote": "jagataḥ prabhavāpyayam"},
+    {"source": "mbh-kumbhakonam-13-254", "locator": "13.254.144", "quote": "जगतः प्रभवाप्ययम्"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.142, Sanskrit appendix", "quote": "जगतः प्रभवाप्ययम्"},
+    {"source": "wikisource-vishnu-sahasranama-stotram", "locator": "phalaśruti śloka 22", "quote": "जगतः प्रभुमव्ययम्"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "phalaśruti verse 22", "quote": "जगतः प्रभुमव्ययम्"},
+    {"source": "stotranidhi-vishnu-sahasranama", "locator": "OCR line 751, phalaśruti 22", "quote": "जगतः प्रभुमव्ययम्"},
+    {"source": "mw-apyaya", "locator": "MW apyaya, p. 55", "quote": "entering into, vanishing (the contrary of prabhava or utpatti)"},
+    {"source": "mw-avyaya", "locator": "MW avyaya, p. 111", "quote": "not liable to change, imperishable, undecaying"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a2",
+   "refs": ["w8", "w9", "w10", "w11"],
+   "kind": "context",
+   "body": {
+    "en": "In the epic, this is where the chapter of Bhīṣma's talk with Yudhiṣṭhira closes, and the verse's promise is its last word: those who worship the Lotus-eyed do not meet *parābhava*. The word is wide: defeat, being put down, shame, ruin. The text is also found with this line said a second time and sealed with *oṃ nama iti*, 'Om, a bow', so the promise rings out twice.",
+    "hi": "महाभारत में भीष्म और युधिष्ठिर के संवाद का यह अध्याय यहीं पूरा होता है, और इस श्लोक का वचन ही उसका अन्तिम शब्द है: जो कमल-नयन को भजते हैं, वे *पराभव* नहीं पाते। यह शब्द चौड़ा है: हार, नीचा दिखाया जाना, अपमान, विनाश। यह पाठ इस पंक्ति को दोबारा कहकर और *ओं नम इति*, 'ॐ, नमस्कार', जोड़कर भी मिलता है, ताकि वचन दो बार गूँजे।"
+   },
+   "citations": [
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.142, English p. 165", "quote": "Thus ends the 149th chapter consisting of the Divine Hymn, Sahasranama of Vishnu, in the dialogue between Bhishma and Yudhishthira"},
+    {"source": "mw-parabhava", "locator": "MW parābhava, p. 590", "quote": "overthrow, defeat, humiliation, mortification, contempt, injury, destruction, ruin"},
+    {"source": "wikisource-vishnu-sahasranama-stotram", "locator": "phalaśruti śloka 22", "quote": "न ते यान्ति पराभवम् ॐ नम इति"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "phalaśruti verse 22", "quote": "न ते यान्ति पराभवं ॐ नम इति"},
+    {"source": "mbh-kumbhakonam-13-254", "locator": "13.254.144", "quote": "न ते यान्ति पराभवम् ओं नम इति"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "विश्वेश्वरम्", "iast": "viśveśvaram"}, {"sa": "अजम्", "iast": "ajam"}],
+   "sandhi": [
+    {
+     "name": "guṇa",
+     "rule": "a + ī → e",
+     "explanation": {
+      "en": "Inside the word, the final a of viśva and the first ī of īśvara merge into e: viśva + īśvara → viśveśvara.",
+      "hi": "शब्द के भीतर विश्व का अन्तिम 'अ' और ईश्वर का पहला 'ई' मिलकर 'ए' बन जाते हैं: विश्व + ईश्वर → विश्वेश्वर।"
+     }
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "The final m of ajam becomes the nasal dot before the d of devam (next word): ajam + devam → ajaṃ devam. The m of viśveśvaram simply runs into the a of ajam.",
+      "hi": "अजम् का अन्तिम 'म्' आगे के 'द' (देवम्) से पहले अनुस्वार बन जाता है: अजम् + देवम् → अजं देवम्। विश्वेश्वरम् का 'म्' सीधे अजम् के 'अ' से जुड़ जाता है।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "विश्व",
+     "iast": "viśva",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "विश्व", "iast": "viśva"},
+     "sense": {"dict": "mw", "headword": "viśva", "gloss": "the whole world, universe"},
+     "meaning": {"en": "universe", "hi": "विश्व"}
+    },
+    {
+     "sa": "ईश्वर",
+     "iast": "īśvara",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "ईश्वर", "iast": "īśvara"},
+     "sense": {"dict": "mw", "headword": "īśvara", "gloss": "master, lord"},
+     "meaning": {"en": "lord", "hi": "स्वामी"}
+    },
+    {
+     "sa": "अज",
+     "iast": "aja",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "अज", "iast": "aja"},
+     "formation": "a- 'not' + ja 'born'",
+     "sense": {"dict": "mw", "headword": "a-ja", "gloss": "not born, existing from all eternity"},
+     "meaning": {"en": "unborn", "hi": "अजन्मा"}
+    }
+   ],
+   "meaning": {"en": "the Lord of the universe, the Unborn, i.e. Viṣṇu", "hi": "विश्व के ईश्वर, अजन्मा, अर्थात् विष्णु"},
+   "epithet": true,
+   "notes": {
+    "en": "Two words in one written word: viśveśvaram 'the Lord of the universe' and ajam 'the Unborn'. Both describe devam 'God', the One worshipped.",
+    "hi": "एक लिखे शब्द में दो शब्द: विश्वेश्वरम् 'विश्व के ईश्वर' और अजम् 'अजन्मा'। दोनों 'देवम्' (देव) का वर्णन करते हैं, जिन्हें भजा जाता है।"
+   },
+   "aside": {
+    "en": "*Aja*, the Unborn, is also one of the thousand names ([verse 40](#verse-40)). Here it comes back in the promise, beside *viśva-īśvara*, the Lord of all.",
+    "hi": "*अज*, अजन्मा, सहस्र नामों में भी एक नाम है ([श्लोक ४०](#verse-40))। यहाँ वह वचन में लौटता है, *विश्व-ईश्वर*, सबके स्वामी, के साथ।"
+   },
+   "confidence": "high",
+   "sources": ["mw-vishveshvara", "mw-vishva", "mw-ishvara", "mw-aja", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "gita-press-vishnu-sahasranama-shankara-bhashya"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "देवम्", "iast": "devam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "The final m becomes the nasal dot before the j of jagataḥ (next word): devam + jagataḥ → devaṃ jagataḥ.",
+      "hi": "अन्तिम 'म्' आगे के 'ज' (जगतः) से पहले अनुस्वार बन जाता है: देवम् + जगतः → देवं जगतः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "देव",
+     "iast": "deva",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "देव", "iast": "deva"},
+     "sense": {"dict": "mw", "headword": "deva", "gloss": "a deity, god"},
+     "meaning": {"en": "God", "hi": "देव"}
+    }
+   ],
+   "meaning": {"en": "God, the divine One, i.e. Viṣṇu", "hi": "देव, अर्थात् विष्णु"},
+   "notes": {
+    "en": "The one noun the other descriptions gather around: worship is directed to this God, who is Lord of all, unborn, the world's source and end, and lotus-eyed.",
+    "hi": "वह मुख्य शब्द जिसके चारों ओर बाकी वर्णन जुड़ते हैं: भजन इन्हीं देव का है, जो सबके स्वामी, अजन्मा, जगत् के आरम्भ और अन्त, और कमल-नयन हैं।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "the Shining One, full of blazing light", "hi": "प्रकाशमान, तेज से दीप्त"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya renders devam as 'possessed of blazing effulgence' (deva from div, to shine, per mw-deva)."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-deva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-shankara-bhashya"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "जगतः", "iast": "jagataḥ"}],
+   "components": [
+    {
+     "sa": "जगत्",
+     "iast": "jagat",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "जगत्", "iast": "jagat"},
+     "sense": {"dict": "mw", "headword": "jagat", "gloss": "the world, esp. this world, earth"},
+     "meaning": {"en": "world", "hi": "जगत्"}
+    }
+   ],
+   "meaning": {"en": "of the world", "hi": "जगत् की"},
+   "notes": {
+    "en": "The -aḥ ending here means 'of': the world's coming forth and going back.",
+    "hi": "यहाँ '-अः' अन्त का अर्थ है 'का/की': जगत् की उत्पत्ति और लय।"
+   },
+   "confidence": "high",
+   "sources": ["mw-jagat", "mbh-critical-edition-13-135", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w4": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "प्रभव", "iast": "prabhava"}, {"sa": "अप्ययम्", "iast": "apyayam"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + a → ā",
+     "explanation": {
+      "en": "Inside the word, the final a of prabhava and the first a of apyaya merge into a long ā: prabhava + apyaya → prabhavāpyaya.",
+      "hi": "शब्द के भीतर प्रभव का अन्तिम 'अ' और अप्यय का पहला 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: प्रभव + अप्यय → प्रभवाप्यय।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "प्रभव",
+     "iast": "prabhava",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["pra"], "gloss": {"en": "to come forth, to arise", "hi": "उत्पन्न होना"}},
+     "formation": "pra + √bhū + ap (action noun)",
+     "sense": {"dict": "mw", "headword": "pra-bhava", "gloss": "production, source, origin, cause of existence"},
+     "meaning": {"en": "source", "hi": "उत्पत्ति"}
+    },
+    {
+     "sa": "अप्यय",
+     "iast": "apyaya",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "इ", "iast": "i", "gana": 2, "prefixes": ["api"], "gloss": {"en": "to go into", "hi": "भीतर जाना"}},
+     "formation": "api + √i + ac (action noun)",
+     "sense": {"dict": "mw", "headword": "apy-aya", "gloss": "entering into, vanishing (the contrary of prabhava or utpatti)"},
+     "meaning": {"en": "end", "hi": "लय"}
+    }
+   ],
+   "meaning": {"en": "the source and the end (of the world), i.e. Viṣṇu, from whom it comes forth and into whom it goes back", "hi": "(जगत् की) उत्पत्ति और लय, अर्थात् विष्णु, जिनसे जगत् उपजता है और जिनमें लौट जाता है"},
+   "literal": {"en": "coming forth and going in", "hi": "उपजना और समा जाना"},
+   "notes": {
+    "en": "Two opposite words joined into one: prabhava 'coming forth' and apyaya 'going back in, vanishing'. Together with jagataḥ they say that the world begins and ends in Him.",
+    "hi": "दो विपरीत शब्द एक में जुड़े: प्रभव 'उपजना' और अप्यय 'वापस समा जाना, लुप्त होना'। 'जगतः' के साथ ये कहते हैं कि जगत् उन्हीं में शुरू होता है और उन्हीं में समाप्त होता है।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "(the world's) imperishable Lord", "hi": "(जगत् के) अविनाशी स्वामी"},
+     "note": "Variant prabhum avyayam in wikisource-vishnu-sahasranama-stotram, swami-krishnananda-vishnu-sahasranama (Devanagari) and stotranidhi-vishnu-sahasranama; see note a1."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-prabhava", "mw-apyaya", "mbh-critical-edition-13-135", "gita-press-vishnu-sahasranama-hindi", "gita-press-vishnu-sahasranama-shankara-bhashya"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "भजन्ति", "iast": "bhajanti"}],
+   "components": [
+    {
+     "sa": "भजन्ति",
+     "iast": "bhajanti",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "भज्", "iast": "bhaj", "gana": 1, "gloss": {"en": "to worship, to love", "hi": "भजना"}},
+     "sense": {"dict": "mw", "headword": "bhaj", "gloss": "to serve, honour, revere, love, adore"},
+     "meaning": {"en": "worship", "hi": "भजते हैं"}
+    }
+   ],
+   "meaning": {"en": "(they) worship, turn to (Him) in love", "hi": "भजते हैं"},
+   "notes": {
+    "en": "bhaj first means to share, to take one's part; from there, to turn to someone, serve and love them. The same root gives bhakti, devotion.",
+    "hi": "भज् का पहला अर्थ है बाँटना, अपना भाग लेना; वहीं से किसी की ओर मुड़ना, उसकी सेवा और प्रेम करना। इसी धातु से 'भक्ति' बनता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-bhaj", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "ये", "iast": "ye"}],
+   "components": [{"sa": "ये", "iast": "ye", "pos": "pronoun", "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"}, "meaning": {"en": "those who", "hi": "जो"}}],
+   "meaning": {"en": "those who (worship Him)", "hi": "जो लोग (उन्हें भजते हैं)"},
+   "notes": {
+    "en": "This 'those who' is answered by te 'they' later in the line: those who worship, they do not meet defeat.",
+    "hi": "'ये' (जो) का उत्तर इसी पंक्ति का 'ते' (वे) देता है: जो भजते हैं, वे पराभव नहीं पाते।"
+   },
+   "confidence": "high",
+   "sources": ["sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"]
+  },
+  "w7": {
+   "compound": "c3",
+   "padaccheda": [{"sa": "पुष्कर", "iast": "puṣkara"}, {"sa": "अक्षम्", "iast": "akṣam"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + a → ā",
+     "explanation": {
+      "en": "Inside the word, the final a of puṣkara and the first a of akṣa merge into a long ā: puṣkara + akṣa → puṣkarākṣa.",
+      "hi": "शब्द के भीतर पुष्कर का अन्तिम 'अ' और अक्ष का पहला 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: पुष्कर + अक्ष → पुष्कराक्ष।"
+     }
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "The final m becomes the nasal dot before the n of na (next word): puṣkarākṣam + na → puṣkarākṣaṃ na.",
+      "hi": "अन्तिम 'म्' आगे के 'न' से पहले अनुस्वार बन जाता है: पुष्कराक्षम् + न → पुष्कराक्षं न।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "पुष्कर",
+     "iast": "puṣkara",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "पुष्कर", "iast": "puṣkara"},
+     "sense": {"dict": "mw", "headword": "puṣkara", "gloss": "a blue lotus-flower, a lotus"},
+     "meaning": {"en": "lotus", "hi": "कमल"}
+    },
+    {
+     "sa": "अक्ष",
+     "iast": "akṣa",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अक्ष", "iast": "akṣa"},
+     "formation": "akṣi 'eye' takes the form akṣa at the end of a compound",
+     "sense": {"dict": "mw", "headword": "akṣa", "gloss": "the eye"},
+     "meaning": {"en": "eye", "hi": "आँख"}
+    }
+   ],
+   "meaning": {"en": "Him, the Lotus-eyed, i.e. Viṣṇu", "hi": "उन कमल-नयन को, अर्थात् विष्णु को"},
+   "literal": {"en": "whose eyes are lotuses", "hi": "जिनकी आँखें कमल हैं"},
+   "epithet": true,
+   "aside": {
+    "en": "The Lotus-eyed is one of the thousand names ([verse 34](#verse-34)): the same picture as *puṇḍarīkākṣa*, eyes like lotuses ([verse 14](#v14-a3)).",
+    "hi": "कमल-नयन सहस्र नामों में एक नाम है ([श्लोक ३४](#verse-34)): वही चित्र जो *पुण्डरीकाक्ष* में है, कमल-सी आँखें ([श्लोक १४](#v14-a3))।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "whose eyes are like lotus petals", "hi": "जिनकी आँखें कमल-पंखुड़ियों जैसी हैं"},
+     "note": "gita-press-vishnu-sahasranama-shankara-bhashya renders it पुण्डरीकाक्ष; swami-krishnananda-vishnu-sahasranama 'lotus-eyed'."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-pushkaraksha", "mw-pushkara", "mw-aksha", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "न", "iast": "na"}],
+   "components": [{"sa": "न", "iast": "na", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"}, "meaning": {"en": "not", "hi": "नहीं"}}],
+   "meaning": {"en": "not", "hi": "नहीं"},
+   "notes": {
+    "en": "Negates yānti: they do not go to defeat.",
+    "hi": "यान्ति का निषेध: वे पराभव को नहीं जाते।"
+   },
+   "confidence": "high",
+   "sources": ["mw-na-not", "mbh-critical-edition-13-135", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w9": {
+   "padaccheda": [{"sa": "ते", "iast": "te"}],
+   "components": [{"sa": "ते", "iast": "te", "pos": "pronoun", "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"}, "meaning": {"en": "they", "hi": "वे"}}],
+   "meaning": {"en": "they (those who worship Him)", "hi": "वे (जो उन्हें भजते हैं)"},
+   "notes": {
+    "en": "Answers 'those who' (w6) earlier in the line.",
+    "hi": "इसी पंक्ति के 'ये' (जो) का उत्तर।"
+   },
+   "confidence": "high",
+   "sources": ["sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"]
+  },
+  "w10": {
+   "padaccheda": [{"sa": "यान्ति", "iast": "yānti"}],
+   "components": [
+    {
+     "sa": "यान्ति",
+     "iast": "yānti",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "या", "iast": "yā", "gana": 2, "gloss": {"en": "to go", "hi": "जाना"}},
+     "sense": {"dict": "mw", "headword": "yā", "gloss": "to go to any state or condition, become"},
+     "meaning": {"en": "go", "hi": "जाते हैं"}
+    }
+   ],
+   "meaning": {"en": "go (to), meet", "hi": "प्राप्त होते हैं"},
+   "notes": {
+    "en": "With a word for a state, 'to go' means to fall into it: to 'go to defeat' is to be defeated.",
+    "hi": "किसी दशा के शब्द के साथ 'जाना' का अर्थ है उस दशा में पड़ना: 'पराभव को जाना' यानी हार जाना।"
+   },
+   "confidence": "high",
+   "sources": ["mw-ya", "mbh-critical-edition-13-135", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w11": {
+   "padaccheda": [{"sa": "पराभवम्", "iast": "parābhavam"}],
+   "components": [
+    {
+     "sa": "पराभव",
+     "iast": "parābhava",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["parā"], "gloss": {"en": "to be overcome", "hi": "हार जाना"}},
+     "formation": "parā + √bhū + ap (action noun)",
+     "sense": {"dict": "mw", "headword": "parā-bhava", "gloss": "overthrow, defeat, humiliation"},
+     "meaning": {"en": "defeat", "hi": "हार"}
+    }
+   ],
+   "meaning": {"en": "defeat", "hi": "पराभव, हार"},
+   "notes": {
+    "en": "parā 'away, down' with bhū 'to be': being put down. The word covers defeat, humiliation and ruin.",
+    "hi": "परा 'दूर, नीचे' और भू 'होना': नीचा हो जाना। यह शब्द हार, अपमान और विनाश, सबको समेटता है।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "any setback or humiliation", "hi": "कोई भी अपमान या विफलता"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya: 'any discomfiture'; swami-krishnananda-vishnu-sahasranama: 'defeat or humiliation'."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-parabhava", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-07", "by": "ai", "action": "Drafted from evidence pack."}]}
+}

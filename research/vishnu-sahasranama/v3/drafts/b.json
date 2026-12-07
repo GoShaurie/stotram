@@ -1,0 +1,522 @@
+{
+ "id": "v3",
+ "number": 3,
+ "kind": "verse",
+ "concepts": ["vyasa"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "व्यासं", "iast": "vyāsaṃ"},
+    {"id": "w2", "text": "वसिष्ठनप्तारं", "iast": "vasiṣṭhanaptāraṃ"},
+    {"id": "w3", "text": "शक्तेः", "iast": "śakteḥ"},
+    {"id": "w4", "text": "पौत्रमकल्मषम्", "iast": "pautramakalmaṣam"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "पराशरात्मजं", "iast": "parāśarātmajaṃ"},
+    {"id": "w6", "text": "वन्दे", "iast": "vande"},
+    {"id": "w7", "text": "शुकतातं", "iast": "śukatātaṃ"},
+    {"id": "w8", "text": "तपोनिधिम्", "iast": "taponidhim"}
+   ],
+   "end": "॥ ३ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w2"],
+   "iast": "vasiṣṭha-naptṛ",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "वसिष्ठस्य नप्ता",
+   "meaning": {"en": "the descendant (great-grandson) of Vasiṣṭha", "hi": "वसिष्ठ के वंशज (प्रपौत्र)"}
+  },
+  "c2": {
+   "members": ["w5"],
+   "iast": "parāśara-ātmaja",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "पराशरस्य आत्मजः",
+   "meaning": {"en": "the son of Parāśara", "hi": "पराशर के पुत्र"}
+  },
+  "c3": {
+   "members": ["w7"],
+   "iast": "śuka-tāta",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "शुकस्य तातः",
+   "meaning": {"en": "the father of Śuka", "hi": "शुक के पिता"}
+  },
+  "c4": {
+   "members": ["w8"],
+   "iast": "tapas-nidhi",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "तपसां निधिः",
+   "meaning": {"en": "a treasure of tapas (spiritual discipline)", "hi": "तप के भण्डार"}
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "व्यासम्",
+   "iast": "vyāsam",
+   "morph": {"type": "subanta", "stem": {"sa": "व्यास", "iast": "vyāsa"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p6"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "वसिष्ठनप्तारम्",
+   "iast": "vasiṣṭhanaptāram",
+   "morph": {"type": "subanta", "stem": {"sa": "वसिष्ठनप्तृ", "iast": "vasiṣṭhanaptṛ"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "शक्तेः",
+   "iast": "śakteḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "शक्ति", "iast": "śakti"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p4"
+  },
+  {
+   "id": "p4",
+   "words": ["w4"],
+   "sa": "पौत्रम्",
+   "iast": "pautram",
+   "morph": {"type": "subanta", "stem": {"sa": "पौत्र", "iast": "pautra"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p5",
+   "words": ["w4"],
+   "sa": "अकल्मषम्",
+   "iast": "akalmaṣam",
+   "morph": {"type": "subanta", "stem": {"sa": "अकल्मष", "iast": "akalmaṣa"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p6",
+   "words": ["w6"],
+   "sa": "वन्दे",
+   "iast": "vande",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "वन्द्", "iast": "vand", "gana": 1}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 1, "number": "singular", "pada": "ātmanepada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p7",
+   "words": ["w5"],
+   "sa": "पराशरात्मजम्",
+   "iast": "parāśarātmajam",
+   "morph": {"type": "subanta", "stem": {"sa": "पराशरात्मज", "iast": "parāśarātmaja"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p8",
+   "words": ["w7"],
+   "sa": "शुकतातम्",
+   "iast": "śukatātam",
+   "morph": {"type": "subanta", "stem": {"sa": "शुकतात", "iast": "śukatāta"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p9",
+   "words": ["w8"],
+   "sa": "तपोनिधिम्",
+   "iast": "taponidhim",
+   "morph": {"type": "subanta", "stem": {"sa": "तपोनिधि", "iast": "taponidhi"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p1"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "अहम्",
+   "iast": "aham",
+   "morph": {"type": "subanta", "stem": {"sa": "अस्मद्", "iast": "asmad"}, "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p6",
+   "meaning": {"en": "I (the one reciting)", "hi": "मैं (पाठ करने वाला)"}
+  }
+ ],
+ "anvaya": ["x1", "p2", "p3", "p4", "p5", "p7", "p8", "p9", "p1", "p6"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "Vyāsa,"},
+     {"refs": ["w2"], "text": "great-grandson of Vasiṣṭha,"},
+     {"refs": ["w3"], "text": "Śakti's"},
+     {"refs": ["w4"], "text": "spotless grandson,"}
+    ],
+    [
+     {"refs": ["w5"], "text": "the son of Parāśara:"},
+     {"refs": ["x1"], "text": "I"},
+     {"refs": ["w6"], "text": "bow to"},
+     {"refs": ["w7"], "text": "the father of Śuka,"},
+     {"refs": ["w8"], "text": "a treasure of tapas."}
+    ]
+   ],
+   "bhavartha": "I bow to Vyāsa. Four generations of seers stand behind him: Vasiṣṭha, then Śakti, then Parāśara, his father; and after him comes his own son, Śuka. He himself is without a stain, and the power of his long, hard discipline is stored up in him like treasure. Before the thousand names of Viṣṇu begin, I honour the sage who handed them down."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "व्यास,"},
+     {"refs": ["w2"], "text": "वसिष्ठ के प्रपौत्र,"},
+     {"refs": ["w3"], "text": "शक्ति के"},
+     {"refs": ["w4"], "text": "निष्कलंक पौत्र,"}
+    ],
+    [
+     {"refs": ["w5"], "text": "पराशर के पुत्र,"},
+     {"refs": ["w7"], "text": "शुक के पिता"},
+     {"refs": ["w8"], "text": "और तप के भण्डार को"},
+     {"refs": ["x1"], "text": "मैं"},
+     {"refs": ["w6"], "text": "प्रणाम करता हूँ।"}
+    ]
+   ],
+   "bhavartha": "मैं व्यास को प्रणाम करता हूँ। उनके पीछे ऋषियों की चार पीढ़ियाँ खड़ी हैं: वसिष्ठ, फिर शक्ति, फिर उनके पिता पराशर; और उनके बाद उनके अपने पुत्र शुक। वे स्वयं हर दाग़ से रहित हैं, और उनकी लम्बी, कठिन तपस्या उनमें खज़ाने की तरह भरी है। विष्णु के सहस्र नाम आरम्भ होने से पहले, मैं उस ऋषि को नमन करता हूँ जिन्होंने ये नाम हम तक पहुँचाए।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w2", "w3", "w4", "w5"],
+   "kind": "context",
+   "body": {
+    "en": "Read the first line as a family tree, from the top down. Vasiṣṭha, the great seer of the Veda. His eldest son, Śakti. Śakti's son, Parāśara. And Parāśara's son, Vyāsa. The second line then steps one rung further: Vyāsa is 'father of Śuka'. Five generations of sages, and the one in the middle is the man being honoured. The word for Vasiṣṭha's link, *naptṛ*, usually means grandson; here it stretches to its older sense, 'descendant', since Vyāsa is a great-grandson.",
+    "hi": "पहली पंक्ति को ऊपर से नीचे एक वंश-वृक्ष की तरह पढ़िए। वसिष्ठ, वेद के महान ऋषि। उनके ज्येष्ठ पुत्र शक्ति। शक्ति के पुत्र पराशर। और पराशर के पुत्र व्यास। दूसरी पंक्ति एक सीढ़ी और नीचे उतरती है: व्यास 'शुक के पिता' हैं। ऋषियों की पाँच पीढ़ियाँ, और बीच में वही हैं जिन्हें प्रणाम किया जा रहा है। वसिष्ठ से नाता बताने वाला शब्द *नप्तृ* प्रायः पोते को कहता है; यहाँ उसका पुराना, व्यापक अर्थ है, 'वंशज', क्योंकि व्यास प्रपौत्र हैं।"
+   },
+   "citations": [
+    {"source": "mw-shakti", "locator": "MW śakti, p. 1044,3", "quote": "the eldest of Vasiṣṭha's hundred sons"},
+    {"source": "mw-parashara", "locator": "MW parāśara, p. 591,1", "quote": "of a son of Śakti and grandson of V˚ (according to MBh. the father of Vyāsa"},
+    {"source": "mw-shuka", "locator": "MW śuka, p. 1079,2", "quote": "N. of a son of Vyāsa"},
+    {"source": "mw-napat", "locator": "MW napāt/naptṛ, p. 527,2", "quote": "descendant, offspring, son"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_invo.html, verse 3", "quote": "the great-grandson of Vasiṣṭha, the grandson of Śakti"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a2",
+   "refs": ["w1"],
+   "kind": "theology",
+   "body": {
+    "en": "*Vyāsa* is a title before it is a name. *Vi-āsa* means spreading out and setting in order: Vyāsa is 'the arranger', the sage who put the Vedas in order and gave us the Mahābhārata. The thousand names of Viṣṇu are found inside that epic, so the hymn opens by bowing to the one through whom it came.",
+    "hi": "*व्यास* नाम से पहले एक उपाधि है। *वि-आस* का अर्थ है फैलाना और क्रम में रखना: व्यास 'व्यवस्था करने वाले' हैं, वे ऋषि जिन्होंने वेदों को क्रम दिया और हमें महाभारत दिया। विष्णु के सहस्र नाम उसी महाकाव्य के भीतर मिलते हैं, इसलिए स्तोत्र उन्हीं को प्रणाम करके आरम्भ होता है जिनके द्वारा यह हम तक आया।"
+   },
+   "citations": [
+    {"source": "mw-vyasa", "locator": "MW vyāsa, p. 1035,2", "quote": "‘arranger, compiler’"},
+    {"source": "mw-vyasa", "locator": "MW vyāsa, p. 1035,2", "quote": "regarded as the original compiler and arranger of the Vedas"},
+    {"source": "mw-vyasa", "locator": "MW vyāsa, p. 1035,2", "quote": "he was also the supposed compiler of the Mahā-bhārata"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "व्यासम्", "iast": "vyāsam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "The final m of vyāsam becomes ṃ before the v of vasiṣṭha (next word): vyāsam + vasiṣṭha → vyāsaṃ vasiṣṭha.",
+      "hi": "व्यासम् का अन्तिम 'म्' आगे के व्यंजन 'व' (वसिष्ठ) से पहले अनुस्वार बन जाता है: व्यासम् + वसिष्ठ → व्यासं वसिष्ठ।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "व्यास",
+     "iast": "vyāsa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "व्यास", "iast": "vyāsa"},
+     "sense": {"dict": "mw", "headword": "vyāsa", "gloss": "‘arranger, compiler’, N. of a celebrated mythical sage and author"},
+     "meaning": {"en": "Vyāsa", "hi": "व्यास"}
+    }
+   ],
+   "meaning": {"en": "(to) Vyāsa, the sage who arranged the Vedas", "hi": "व्यास को, वेदों को क्रम देने वाले ऋषि को"},
+   "epithet": true,
+   "notes": {
+    "en": "The name means 'arranger' (vi + ās, to spread out, set apart). It is the one bowed to (the object of vande); every other word in the verse describes him.",
+    "hi": "नाम का अर्थ है 'व्यवस्था करने वाला' (वि + अस्, फैलाना, अलग-अलग करना)। प्रणाम इन्हीं को है (वन्दे का कर्म); श्लोक का हर दूसरा शब्द इन्हीं का वर्णन है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-vyasa", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w2": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "वसिष्ठ", "iast": "vasiṣṭha"}, {"sa": "नप्तारम्", "iast": "naptāram"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "The final m of naptāram becomes ṃ before the ś of śakteḥ (next word): naptāram + śakteḥ → naptāraṃ śakteḥ.",
+      "hi": "नप्तारम् का अन्तिम 'म्' आगे के 'श' (शक्तेः) से पहले अनुस्वार बन जाता है: नप्तारम् + शक्तेः → नप्तारं शक्तेः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "वसिष्ठ",
+     "iast": "vasiṣṭha",
+     "pos": "compound-member",
+     "root": {"kind": "pratipadika", "sa": "वसिष्ठ", "iast": "vasiṣṭha"},
+     "sense": {"dict": "mw", "headword": "vasiṣṭha", "gloss": "N. of a celebrated Vedic Ṛṣi or sage"},
+     "meaning": {"en": "Vasiṣṭha", "hi": "वसिष्ठ"}
+    },
+    {
+     "sa": "नप्तृ",
+     "iast": "naptṛ",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "नप्तृ", "iast": "naptṛ"},
+     "sense": {"dict": "mw", "headword": "napāt", "gloss": "descendant, offspring, son; grandson"},
+     "meaning": {"en": "descendant", "hi": "वंशज"}
+    }
+   ],
+   "meaning": {"en": "the great-grandson of Vasiṣṭha", "hi": "वसिष्ठ के प्रपौत्र"},
+   "literal": {"en": "Vasiṣṭha's descendant (grandson)", "hi": "वसिष्ठ के वंशज (नाती-पोते)"},
+   "notes": {
+    "en": "naptṛ usually means grandson, but its older sense is any descendant. Vyāsa is Vasiṣṭha's great-grandson (Vasiṣṭha → Śakti → Parāśara → Vyāsa), so the wider sense is meant.",
+    "hi": "नप्तृ का सामान्य अर्थ पोता है, पर इसका पुराना अर्थ कोई भी वंशज है। व्यास वसिष्ठ के प्रपौत्र हैं (वसिष्ठ → शक्ति → पराशर → व्यास), इसलिए यहाँ व्यापक अर्थ लिया गया है।"
+   },
+   "confidence": "medium",
+   "sources": ["mw-napat", "mw-vasishtha", "mw-parashara", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "शक्तेः", "iast": "śakteḥ"}],
+   "components": [
+    {
+     "sa": "शक्ति",
+     "iast": "śakti",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "शक्ति", "iast": "śakti"},
+     "sense": {"dict": "mw", "headword": "śakti", "gloss": "m. N. of a Muni or sage (the eldest of Vasiṣṭha's hundred sons)"},
+     "meaning": {"en": "Śakti", "hi": "शक्ति"}
+    }
+   ],
+   "meaning": {"en": "of Śakti, the sage, Vasiṣṭha's eldest son", "hi": "शक्ति के, अर्थात् वसिष्ठ के ज्येष्ठ पुत्र ऋषि शक्ति के"},
+   "aside": {
+    "en": "Not the goddess Śakti here: this Śakti is a man, a sage, the eldest of Vasiṣṭha's sons and the father of Parāśara.",
+    "hi": "यहाँ देवी शक्ति नहीं: ये शक्ति एक ऋषि हैं, वसिष्ठ के पुत्रों में ज्येष्ठ और पराशर के पिता।"
+   },
+   "confidence": "high",
+   "sources": ["mw-shakti", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "पौत्रम्", "iast": "pautram"}, {"sa": "अकल्मषम्", "iast": "akalmaṣam"}],
+   "sandhi": [
+    {
+     "name": "m before vowel",
+     "rule": "m + a → ma",
+     "explanation": {
+      "en": "Before a vowel the final m stays m and joins the next word: pautram + akalmaṣam → pautramakalmaṣam.",
+      "hi": "स्वर से पहले अन्तिम 'म्' म् ही रहता है और अगले शब्द से जुड़ जाता है: पौत्रम् + अकल्मषम् → पौत्रमकल्मषम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "पौत्र",
+     "iast": "pautra",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "पुत्र", "iast": "putra"},
+     "formation": "putra + aṇ (descendant noun)",
+     "sense": {"dict": "mw", "headword": "pautra", "gloss": "a son's son, grandson"},
+     "meaning": {"en": "grandson", "hi": "पौत्र"}
+    },
+    {
+     "sa": "अकल्मष",
+     "iast": "akalmaṣa",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "कल्मष", "iast": "kalmaṣa"},
+     "formation": "a- (not) + kalmaṣa (stain)",
+     "sense": {"dict": "mw", "headword": "akalmaṣa", "gloss": "spotless"},
+     "meaning": {"en": "spotless", "hi": "निष्कलंक"}
+    }
+   ],
+   "meaning": {"en": "the spotless grandson (of Śakti), i.e. Vyāsa", "hi": "(शक्ति के) निष्कलंक पौत्र, अर्थात् व्यास"},
+   "aside": {
+    "en": "*Kalmaṣa* is a stain: dirt, darkness, sin. The *a-* in front takes it away. Not a speck on him.",
+    "hi": "*कल्मष* यानी दाग़: मैल, अँधेरा, पाप। आगे का *अ-* उसे हटा देता है। उन पर कोई धब्बा नहीं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-pautra", "mw-akalmasha", "mw-kalmasha", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w5": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "पराशर", "iast": "parāśara"}, {"sa": "आत्मजम्", "iast": "ātmajam"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + ā → ā",
+     "explanation": {
+      "en": "Inside the compound, the final a of parāśara and the first ā of ātmaja merge into one long ā: parāśara + ātmaja → parāśarātmaja.",
+      "hi": "समास के भीतर पराशर का अन्तिम 'अ' और आत्मज का पहला 'आ' मिलकर एक दीर्घ 'आ' बन जाते हैं: पराशर + आत्मज → पराशरात्मज।"
+     }
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "The final m becomes ṃ before the v of vande (next word): parāśarātmajam + vande → parāśarātmajaṃ vande.",
+      "hi": "अन्तिम 'म्' आगे के 'व' (वन्दे) से पहले अनुस्वार बन जाता है: पराशरात्मजम् + वन्दे → पराशरात्मजं वन्दे।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "पराशर",
+     "iast": "parāśara",
+     "pos": "compound-member",
+     "root": {"kind": "pratipadika", "sa": "पराशर", "iast": "parāśara"},
+     "sense": {"dict": "mw", "headword": "parāśara", "gloss": "N. of a son of Śakti and grandson of Vasiṣṭha; the father of Vyāsa"},
+     "meaning": {"en": "Parāśara", "hi": "पराशर"}
+    },
+    {
+     "sa": "आत्मज",
+     "iast": "ātmaja",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "जन्म लेना"}},
+     "formation": "ātman + ja (born from)",
+     "sense": {"dict": "mw", "headword": "ātmaja", "gloss": "‘born from or begotten by one's self’, a son"},
+     "meaning": {"en": "son", "hi": "पुत्र"}
+    }
+   ],
+   "meaning": {"en": "the son of Parāśara", "hi": "पराशर के पुत्र"},
+   "literal": {"en": "born of Parāśara's own self", "hi": "पराशर के अपने आत्मा से जन्मे"},
+   "confidence": "high",
+   "sources": ["mw-parashara", "mw-atmaja", "mw-vyasa", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "वन्दे", "iast": "vande"}],
+   "components": [
+    {
+     "sa": "वन्दे",
+     "iast": "vande",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "वन्द्", "iast": "vand", "gana": 1, "gloss": {"en": "to bow, to honour", "hi": "वन्दना करना, प्रणाम करना"}},
+     "sense": {"dict": "mw", "headword": "vand", "gloss": "to show honour, do homage, salute respectfully or deferentially, venerate, worship, adore"},
+     "meaning": {"en": "I bow", "hi": "प्रणाम करता हूँ"}
+    }
+   ],
+   "meaning": {"en": "I bow to, I honour", "hi": "प्रणाम करता हूँ, वन्दना करता हूँ"},
+   "notes": {
+    "en": "The 'I' form of √vand, 'to honour, to bow'. It is the only verb in the verse, set in the middle of the second line; all the other words describe Vyāsa, the one bowed to.",
+    "hi": "√वन्द् का 'मैं' वाला रूप। श्लोक की यही एकमात्र क्रिया है, दूसरी पंक्ति के बीच में; बाकी सब शब्द व्यास का वर्णन करते हैं, जिन्हें प्रणाम किया जा रहा है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-vand", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w7": {
+   "compound": "c3",
+   "padaccheda": [{"sa": "शुक", "iast": "śuka"}, {"sa": "तातम्", "iast": "tātam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "The final m becomes ṃ before the t of taponidhim (next word): śukatātam + taponidhim → śukatātaṃ taponidhim.",
+      "hi": "अन्तिम 'म्' आगे के 'त' (तपोनिधिम्) से पहले अनुस्वार बन जाता है: शुकतातम् + तपोनिधिम् → शुकतातं तपोनिधिम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "शुक",
+     "iast": "śuka",
+     "pos": "compound-member",
+     "root": {"kind": "pratipadika", "sa": "शुक", "iast": "śuka"},
+     "sense": {"dict": "mw", "headword": "śuka", "gloss": "N. of a son of Vyāsa (narrator of the Bhāgavata-Purāṇa to king Parikṣit)"},
+     "meaning": {"en": "Śuka", "hi": "शुक"}
+    },
+    {
+     "sa": "तात",
+     "iast": "tāta",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "तात", "iast": "tāta"},
+     "sense": {"dict": "mw", "headword": "tāta", "gloss": "a father"},
+     "meaning": {"en": "father", "hi": "पिता"}
+    }
+   ],
+   "meaning": {"en": "the father of Śuka", "hi": "शुक के पिता"},
+   "aside": {
+    "en": "Śuka, Vyāsa's son, is the sage who told the Bhāgavata Purāṇa to King Parīkṣit.",
+    "hi": "व्यास के पुत्र शुक वही ऋषि हैं जिन्होंने राजा परीक्षित को भागवत पुराण सुनाया।"
+   },
+   "confidence": "high",
+   "sources": ["mw-shuka", "mw-tata", "mw-vyasa", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w8": {
+   "compound": "c4",
+   "padaccheda": [{"sa": "तपस्", "iast": "tapas"}, {"sa": "निधिम्", "iast": "nidhim"}],
+   "sandhi": [
+    {
+     "name": "visarga-utva",
+     "rule": "as + voiced consonant → o",
+     "explanation": {
+      "en": "Inside the compound, the final -as of tapas becomes o before the n of nidhi: tapas + nidhi → taponidhi.",
+      "hi": "समास के भीतर तपस् का अन्तिम '-अस्' आगे के 'न' (निधि) से पहले 'ओ' बन जाता है: तपस् + निधि → तपोनिधि।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "तपस्",
+     "iast": "tapas",
+     "pos": "compound-member",
+     "root": {"kind": "dhatu", "sa": "तप्", "iast": "tap", "gana": 1, "gloss": {"en": "to heat, to practise austerity", "hi": "तपना, तप करना"}},
+     "sense": {"dict": "mw", "headword": "tapas", "gloss": "religious austerity, bodily mortification, penance, severe meditation"},
+     "meaning": {"en": "austerity", "hi": "तप"}
+    },
+    {
+     "sa": "निधि",
+     "iast": "nidhi",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "prefixes": ["ni"], "gloss": {"en": "to put down, to store", "hi": "रखना, संचित करना"}},
+     "sense": {"dict": "mw", "headword": "nidhi", "gloss": "a store, hoard, treasure"},
+     "meaning": {"en": "treasure", "hi": "भण्डार"}
+    }
+   ],
+   "meaning": {"en": "a treasure of tapas (spiritual discipline), i.e. Vyāsa", "hi": "तप के भण्डार, अर्थात् व्यास"},
+   "aside": {
+    "en": "*Tapas* is the heat of hard spiritual discipline; *nidhi* is a treasure store, the word that calls the ocean 'the store of waters'. In Vyāsa, that discipline is stored up like wealth.",
+    "hi": "*तपस्* कठोर साधना की तपन है; *निधि* खज़ाना है, वही शब्द जो सागर को 'जल का भण्डार' कहता है। व्यास में यह साधना धन की तरह संचित है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-taponidhi", "mw-tapas", "mw-nidhi", "swami-krishnananda-vishnu-sahasranama"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]},
+ "_new_concepts": {
+  "vyasa": {
+   "name": {"en": "Vyāsa, the arranger", "hi": "व्यास, वेदों के व्यवस्थापक"},
+   "description": {
+    "en": "Vyāsa is the sage who arranged the Vedas and composed the Mahābhārata, in which the thousand names of Viṣṇu are found. Reciters bow to him first, as the one through whom the hymn came down.",
+    "hi": "व्यास वे ऋषि हैं जिन्होंने वेदों को क्रम दिया और महाभारत रचा, जिसमें विष्णु के सहस्र नाम मिलते हैं। पाठ करने वाले पहले उन्हें प्रणाम करते हैं, क्योंकि यह स्तोत्र उन्हीं के द्वारा हम तक आया।"
+   }
+  }
+ }
+}

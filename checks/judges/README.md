@@ -6,7 +6,10 @@ excerpts, never the drafter's reasoning, other verdicts or earlier reports.
 
 ## Inputs
 - `research/<stotram>/<verse>/judge-inputs/<CHECK>.json`: only the fields this check reads (from `checks judge-tasks`)
-- `research/<stotram>/<verse>/sources/*.md`: evidence excerpts (source texts, translations, dictionary entries)
+- Evidence excerpts from `research/<stotram>/<verse>/sources/`: the whole folder for dictionary-reading checks (T4.1–T4.4),
+  otherwise a list of files (text/commentary excerpts plus the dictionary entries the notes cite). Read only what you're given.
+- A word carrying `same_as: "<stotram>/<verse>/<word>"` has `components` (and `padaccheda`) identical to an entry already verified
+  there; they're left out on purpose. Don't flag them as missing.
 - `research/<stotram>/<verse>/analyzer.json`: Vidyut analyses (hints, not truth)
 
 ## Output

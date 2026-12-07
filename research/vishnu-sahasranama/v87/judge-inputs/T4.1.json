@@ -1,0 +1,686 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-dhara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhara' (SLP1 key: Dara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Dara"
+   },
+   {
+    "id": "mw-sena",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'senā' (SLP1 key: senA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=senA"
+   },
+   {
+    "id": "mw-mahat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahat' (SLP1 key: mahat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahat"
+   },
+   {
+    "id": "mw-gada",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'gadā' (SLP1 key: gadA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=gadA"
+   },
+   {
+    "id": "mw-go",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'go' (SLP1 key: go)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=go"
+   },
+   {
+    "id": "mw-cakra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'cakra' (SLP1 key: cakra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=cakra"
+   },
+   {
+    "id": "mw-govinda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'govinda' (SLP1 key: govinda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=govinda"
+   },
+   {
+    "id": "mw-gahana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'gahana' (SLP1 key: gahana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=gahana"
+   },
+   {
+    "id": "mw-vinda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vinda' (SLP1 key: vinda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vinda"
+   },
+   {
+    "id": "mw-guh",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'guh' (SLP1 key: guh)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=guh"
+   },
+   {
+    "id": "mw-gup",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'gup' (SLP1 key: gup)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=gup"
+   },
+   {
+    "id": "mw-gadadhara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'gadādhara' (SLP1 key: gadADara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=gadADara"
+   },
+   {
+    "id": "mw-gupta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'gupta' (SLP1 key: gupta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=gupta"
+   },
+   {
+    "id": "mw-sushena",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'suṣeṇa' (SLP1 key: suzeRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=suzeRa"
+   },
+   {
+    "id": "mw-angada",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aṅgada' (SLP1 key: aNgada)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aNgada"
+   },
+   {
+    "id": "mw-gabhira",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'gabhīra' (SLP1 key: gaBIra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=gaBIra"
+   },
+   {
+    "id": "mw-guhya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'guhya' (SLP1 key: guhya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=guhya"
+   },
+   {
+    "id": "mw-kanaka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kanaka' (SLP1 key: kanaka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kanaka"
+   },
+   {
+    "id": "mw-mahavaraha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahāvarāha' (SLP1 key: mahAvarAha)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahAvarAha"
+   },
+   {
+    "id": "mw-varaha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'varāha' (SLP1 key: varAha)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=varAha"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v87",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "महावराहो", "iast": "mahāvarāho"},
+     {"id": "w2", "text": "गोविन्दः", "iast": "govindaḥ"},
+     {"id": "w3", "text": "सुषेणः", "iast": "suṣeṇaḥ"},
+     {"id": "w4", "text": "कनकाङ्गदी", "iast": "kanakāṅgadī"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "गुह्यो", "iast": "guhyo"},
+     {"id": "w6", "text": "गभीरो", "iast": "gabhīro"},
+     {"id": "w7", "text": "गहनो", "iast": "gahano"},
+     {"id": "w8", "text": "गुप्तश्चक्रगदाधरः", "iast": "guptaścakragadādharaḥ"}
+    ],
+    "end": "॥ ८७ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "वराहः", "iast": "varāhaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of mahāvarāhaḥ becomes -o before the voiced g of govindaḥ (next word): mahāvarāhaḥ + govindaḥ → mahāvarāho govindaḥ.",
+       "hi": "महावराहः का अन्तिम '-अः' आगे के 'ग' (गोविन्दः) से पहले '-ओ' बन जाता है: महावराहः + गोविन्दः → महावराहो गोविन्दः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "महत्",
+      "iast": "mahat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great, large, big"},
+      "meaning": {"en": "great", "hi": "विशाल"}
+     },
+     {
+      "sa": "वराह",
+      "iast": "varāha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वराह", "iast": "varāha"},
+      "sense": {"dict": "mw", "headword": "varāha", "gloss": "a boar, wild boar"},
+      "meaning": {"en": "boar", "hi": "वराह"}
+     }
+    ],
+    "meaning": {"en": "the Great Boar, i.e. Viṣṇu who came as the Boar", "hi": "महावराह, अर्थात् वराह-रूप में आए विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "The Boar is the form in which the Lord raised the earth from the flood waters; tradition has already met Him in another name ([verse 40](#v40-a2)).",
+     "hi": "वराह वह रूप है जिसमें भगवान ने पृथ्वी को प्रलय के जल से ऊपर उठाया; परम्परा उन्हें एक और नाम में पहले ही देख चुकी है ([श्लोक ४०](#v40-a2))।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "who took the form of the Great Boar to slay Hiraṇyākṣa", "hi": "हिरण्याक्ष का वध करने के लिए महावराह-रूप धारण करने वाले"},
+      "note": "gita-press (५३८): हिरण्याक्षका वध करनेके लिये महावराहरूप धारण करनेवाळे; swami-krishnananda (538): the great Cosmic Boar."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-mahavaraha", "mw-mahat", "mw-varaha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "गो", "iast": "go"}, {"sa": "विन्दः", "iast": "vindaḥ"}],
+    "components": [
+     {
+      "sa": "गो",
+      "iast": "go",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "गो", "iast": "go"},
+      "sense": {"dict": "mw", "headword": "go", "gloss": "a cow; the earth; speech"},
+      "meaning": {"en": "go (earth, cows, speech)", "hi": "गो (पृथ्वी, गाय, वाणी)"}
+     },
+     {
+      "sa": "विन्द",
+      "iast": "vinda",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 6, "gloss": {"en": "to find", "hi": "पाना"}},
+      "formation": "√vid (vindati) + śa (agent)",
+      "sense": {"dict": "mw", "headword": "vinda", "gloss": "finding, getting, gaining"},
+      "meaning": {"en": "finder", "hi": "पाने वाला"}
+     }
+    ],
+    "meaning": {"en": "Govinda, the finder of go (the earth, the cows, the sacred word), i.e. Viṣṇu", "hi": "गोविन्द, गो (पृथ्वी, गायों, पावन वाणी) को पाने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "The name came before, with its three senses of *go* ([verse 49](#v49-a3)). Here, right after the Boar, it is also heard as the One who found the lost earth again.",
+     "hi": "यह नाम पहले *गो* के तीन अर्थों के साथ आ चुका है ([श्लोक ४९](#v49-a3))। यहाँ वराह के ठीक बाद इसे खोई पृथ्वी को फिर से पाने वाले के रूप में भी सुना जाता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who is known through the words of the Vedānta", "hi": "वेदान्त की वाणी से जाने जाने वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 539): go = speech or the maxims of Vedānta; swami-krishnananda (539) agrees."
+     },
+     {
+      "reading": {"en": "He who found the lost earth again", "hi": "नष्ट हुई पृथ्वी को फिर से पाने वाले"},
+      "note": "gita-press (५३९): नष्ट हुई पृथ्वीको पुनः प्राप्त कर ळेनेवाळे; sastry-1927 (Vya., a later commentator): he held up the earth merged in the ocean."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-govinda", "mw-go", "mw-vinda", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "सु", "iast": "su"}, {"sa": "सेनः", "iast": "senaḥ"}],
+    "components": [
+     {"sa": "सु", "iast": "su", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "सु", "iast": "su"}, "meaning": {"en": "fine", "hi": "सुन्दर"}},
+     {
+      "sa": "सेना",
+      "iast": "senā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "सेना", "iast": "senā"},
+      "sense": {"dict": "mw", "headword": "senā", "gloss": "an army, armament, battle-array, armed force"},
+      "meaning": {"en": "army", "hi": "सेना"}
+     }
+    ],
+    "meaning": {"en": "the One with a fine army, i.e. Viṣṇu", "hi": "सुन्दर सेना वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "su + senā: the s of senā turns to ṣ after u, and the n then turns to ṇ, giving suṣeṇa.", "hi": "सु + सेना: 'उ' के बाद सेना का 'स' 'ष' बनता है और फिर 'न' 'ण', जिससे सुषेण बनता है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "having a fine weapon", "hi": "उत्तम शस्त्र वाले"},
+      "note": "mw-sushena: 'having a good missile (said of Kṛṣṇa and Indra)'; mw-sena: senā 'a missile, dart, spear' in the oldest texts."
+     },
+     {
+      "reading": {"en": "He who has His eternal companions as an armed guard", "hi": "नित्य पार्षदों की सेना से घिरे"},
+      "note": "swami-krishnananda (540), gita-press (५४०); sastry-1927 (Vya., a later commentator) agrees. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sushena", "mw-sena", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "कनक", "iast": "kanaka"}, {"sa": "अङ्गदी", "iast": "aṅgadī"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "The final a of kanaka and the first a of aṅgadī merge into one long ā: kanaka + aṅgadī → kanakāṅgadī.",
+       "hi": "कनक का अन्तिम 'अ' और अङ्गदी का पहला 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: कनक + अङ्गदी → कनकाङ्गदी।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "कनक",
+      "iast": "kanaka",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "कनक", "iast": "kanaka"},
+      "sense": {"dict": "mw", "headword": "kanaka", "gloss": "gold"},
+      "meaning": {"en": "gold", "hi": "सोना"}
+     },
+     {
+      "sa": "अङ्गदिन्",
+      "iast": "aṅgadin",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अङ्गद", "iast": "aṅgada", "gloss": {"en": "an armlet", "hi": "बाजूबंद"}},
+      "formation": "aṅgada + in (one who has)",
+      "sense": {"dict": "mw", "headword": "aṅgada", "gloss": "a bracelet worn on the upper arm"},
+      "meaning": {"en": "armlet-wearer", "hi": "बाजूबंदधारी"}
+     }
+    ],
+    "meaning": {"en": "the One who wears golden armlets, i.e. Viṣṇu", "hi": "सोने के बाजूबंद पहनने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-kanaka", "mw-angada", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "गुह्यः", "iast": "guhyaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of guhyaḥ becomes -o before the voiced g of gabhīraḥ (next word): guhyaḥ + gabhīraḥ → guhyo gabhīraḥ.",
+       "hi": "गुह्यः का अन्तिम '-अः' आगे के 'ग' (गभीरः) से पहले '-ओ' बन जाता है: गुह्यः + गभीरः → गुह्यो गभीरः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "गुह्य",
+      "iast": "guhya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "गुह्", "iast": "guh", "gana": 1, "gloss": {"en": "to hide", "hi": "छिपाना"}},
+      "formation": "√guh + kyap ('to be hidden')",
+      "sense": {"dict": "mw", "headword": "guhya", "gloss": "secret, mysterious, mystical"},
+      "meaning": {"en": "secret", "hi": "रहस्यमय"}
+     }
+    ],
+    "meaning": {"en": "the Secret One, the Hidden, i.e. Viṣṇu", "hi": "रहस्यमय, गूढ़, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who is known through the secret teaching of the Upaniṣads, or who dwells in the cave of the heart", "hi": "उपनिषदों की गुप्त विद्या से जाने जाने वाले, या हृदय की गुफा में छिपे रहने वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 542), swami-krishnananda (542); gita-press (५४२): हृदय-आकाश में छिपे रहनेवाले. The traditional explanation."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-guhya", "mw-guh", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "गभीरः", "iast": "gabhīraḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of gabhīraḥ becomes -o before the voiced g of gahanaḥ (next word): gabhīraḥ + gahanaḥ → gabhīro gahanaḥ.",
+       "hi": "गभीरः का अन्तिम '-अः' आगे के 'ग' (गहनः) से पहले '-ओ' बन जाता है: गभीरः + गहनः → गभीरो गहनः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "गभीर",
+      "iast": "gabhīra",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "गभीर", "iast": "gabhīra"},
+      "sense": {"dict": "mw", "headword": "gabhīra", "gloss": "deep, profound"},
+      "meaning": {"en": "deep", "hi": "गहरा"}
+     }
+    ],
+    "meaning": {"en": "the Deep, the Profound One, i.e. Viṣṇu", "hi": "गहरे, गम्भीर, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who is deep in wisdom, lordship, strength and valour", "hi": "ज्ञान, ऐश्वर्य, बल और वीरता में अत्यन्त गम्भीर"},
+      "note": "sastry-1927 (Śaṅkara, name 543), swami-krishnananda (543); gita-press (५४३): अतिशय गम्भीर स्वभाववाले. The traditional explanation."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-gabhira", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "गहनः", "iast": "gahanaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of gahanaḥ becomes -o before the voiced g of guptaḥ (next word): gahanaḥ + guptaḥ → gahano guptaḥ.",
+       "hi": "गहनः का अन्तिम '-अः' आगे के 'ग' (गुप्तः) से पहले '-ओ' बन जाता है: गहनः + गुप्तः → गहनो गुप्तः।"
+      }
+     }
+    ],
+    "meaning": {"en": "the Unfathomable, the One hard to enter, i.e. Viṣṇu", "hi": "अथाह, जिनमें प्रवेश कठिन है, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the witness of waking, dream and deep sleep, and of their coming and going", "hi": "जागने, स्वप्न और गहरी नींद के, और उनके आने-जाने के साक्षी"},
+      "note": "sastry-1927 (Śaṅkara, name 544), swami-krishnananda (544). The traditional explanation."
+     },
+     {
+      "reading": {"en": "He whose nature is very hard to enter", "hi": "जिनके स्वरूप में प्रवेश करना अत्यन्त कठिन है"},
+      "note": "gita-press (५४४); swami-krishnananda (544): 'One who could be entered into only with great difficulty'."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-gahana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v70/w10"
+   },
+   "w8": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "गुप्तः", "iast": "guptaḥ"}, {"sa": "चक्र", "iast": "cakra"}, {"sa": "गदा", "iast": "gadā"}, {"sa": "धरः", "iast": "dharaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + c → ś + c",
+      "explanation": {
+       "en": "The final ḥ of guptaḥ becomes ś before the c of cakra: guptaḥ + cakragadādharaḥ → guptaścakragadādharaḥ.",
+       "hi": "गुप्तः का अन्तिम विसर्ग आगे के 'च' (चक्र) से पहले 'श्' बन जाता है: गुप्तः + चक्रगदाधरः → गुप्तश्चक्रगदाधरः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "गुप्त",
+      "iast": "gupta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "गुप्", "iast": "gup", "gana": 1, "gloss": {"en": "to guard, to hide", "hi": "रक्षा करना, छिपाना"}},
+      "formation": "√gup + kta (done-to form: 'guarded')",
+      "sense": {"dict": "mw", "headword": "gupta", "gloss": "hidden, concealed, kept secret"},
+      "meaning": {"en": "concealed", "hi": "छिपा"}
+     },
+     {
+      "sa": "चक्र",
+      "iast": "cakra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "चक्र", "iast": "cakra"},
+      "sense": {"dict": "mw", "headword": "cakra", "gloss": "a discus or sharp circular missile weapon (esp. that of Viṣṇu)"},
+      "meaning": {"en": "discus", "hi": "चक्र"}
+     },
+     {
+      "sa": "गदा",
+      "iast": "gadā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "गदा", "iast": "gadā"},
+      "sense": {"dict": "mw", "headword": "gadā", "gloss": "a mace, club"},
+      "meaning": {"en": "mace", "hi": "गदा"}
+     },
+     {
+      "sa": "धर",
+      "iast": "dhara",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "धृ", "iast": "dhṛ", "gana": 1, "gloss": {"en": "to hold, to bear", "hi": "धारण करना"}},
+      "formation": "√dhṛ + ac (agent)",
+      "sense": {"dict": "mw", "headword": "dhara", "gloss": "holding, bearing, carrying, wearing"},
+      "meaning": {"en": "holder", "hi": "धारक"}
+     }
+    ],
+    "meaning": {"en": "Gupta, the Concealed, and Cakragadādhara, the Bearer of discus and mace, i.e. Viṣṇu", "hi": "गुप्त, छिपे हुए, और चक्रगदाधर, चक्र और गदा धारण करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one written word: guptaḥ (name 545) and cakragadādharaḥ (name 546). The critical edition prints them apart as guptaś cakragadādharaḥ.",
+     "hi": "एक लिखे शब्द में दो नाम: गुप्तः (नाम ५४५) और चक्रगदाधरः (नाम ५४६)। आलोचनात्मक संस्करण इन्हें अलग छापता है: guptaś cakragadādharaḥ।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Gupta: He who is beyond the reach of mind and speech", "hi": "गुप्त: वाणी और मन से न जाने जा सकने वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 545), swami-krishnananda (545), gita-press (५४५). The traditional explanation."
+     },
+     {"reading": {"en": "Agupta: He whose glory is not hidden (reading gahano 'guptaḥ)", "hi": "अगुप्त: जिनकी महिमा छिपी नहीं है"}, "note": "sastry-1927 (Vya., a later commentator, not Śaṅkara)."},
+     {
+      "reading": {"en": "who holds the discus (the mind) and the mace (the intellect) to protect the world", "hi": "जगत् की रक्षा के लिए चक्र (मन) और गदा (बुद्धि) धारण करने वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 546, quoting a verse); gita-press (५४६): to protect His devotees."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-gupta",
+     "mw-gup",
+     "mw-cakra",
+     "mw-gada",
+     "mw-dhara",
+     "mw-gadadhara",
+     "mbh-critical-edition-13-135",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "महावराहः",
+    "iast": "mahāvarāhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महावराह", "iast": "mahāvarāha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "गोविन्दः",
+    "iast": "govindaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "गोविन्द", "iast": "govinda"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "सुषेणः",
+    "iast": "suṣeṇaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सुषेण", "iast": "suṣeṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "कनकाङ्गदी",
+    "iast": "kanakāṅgadī",
+    "morph": {"type": "subanta", "stem": {"sa": "कनकाङ्गदिन्", "iast": "kanakāṅgadin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "गुह्यः",
+    "iast": "guhyaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "गुह्य", "iast": "guhya"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "गुह्", "iast": "guh", "gana": 1}, "prefixes": [], "suffix": "kyap"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "गभीरः",
+    "iast": "gabhīraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "गभीर", "iast": "gabhīra"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "गहनः",
+    "iast": "gahanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "गहन", "iast": "gahana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "गुप्तः",
+    "iast": "guptaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "गुप्त", "iast": "gupta"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "गुप्", "iast": "gup", "gana": 1}, "prefixes": [], "suffix": "kta"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w8"],
+    "sa": "चक्रगदाधरः",
+    "iast": "cakragadādharaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "चक्रगदाधर", "iast": "cakragadādhara"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "धृ", "iast": "dhṛ", "gana": 1}, "prefixes": [], "suffix": "ac"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "mahā-varāha",
+    "type": "karmadhāraya",
+    "vigraha": "महान् च असौ वराहः च",
+    "meaning": {"en": "the great boar", "hi": "विशाल वराह"},
+    "note": {"en": "mahā, the form mahat 'great' takes at the start of a compound, + varāha 'boar'.", "hi": "महा (समास के आरम्भ में महत् 'बड़ा' का रूप) + वराह 'सूअर, वराह'।"}
+   },
+   "c2": {
+    "members": ["w2"],
+    "iast": "go-vinda",
+    "type": "upapada",
+    "vigraha": "गां विन्दति इति गोविन्दः",
+    "meaning": {"en": "the one who finds go (the earth, the cows, the sacred word)", "hi": "गो (पृथ्वी, गायों, पावन वाणी) को पाने वाले"},
+    "note": {"en": "go 'cow, earth, speech' + vinda 'finding', from vid 'to find'.", "hi": "गो 'गाय, पृथ्वी, वाणी' + विन्द 'पाने वाला' (विद् 'पाना' से)।"}
+   },
+   "c3": {
+    "members": ["w3"],
+    "iast": "su-senā",
+    "type": "bahuvrīhi",
+    "vigraha": "शोभना सेना यस्य सः",
+    "meaning": {"en": "He whose army is fine", "hi": "जिनकी सेना सुन्दर है, वे"},
+    "note": {
+     "en": "su 'good, fine' + senā 'army' (also 'spear'). After u the s turns to ṣ and the n then to ṇ, and senā ends in short -a as the name of a person: suṣeṇa.",
+     "hi": "सु 'अच्छा, सुन्दर' + सेना 'सेना' (भाला भी)। 'उ' के बाद 'स' 'ष' बनता है और फिर 'न' 'ण'; व्यक्ति के नाम में सेना का अन्त छोटा 'अ' हो जाता है: सुषेण।"
+    }
+   },
+   "c4": {
+    "members": ["w4"],
+    "iast": "kanaka-aṅgada",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "कनकस्य अङ्गदे",
+    "meaning": {"en": "armlets of gold", "hi": "सोने के बाजूबंद"},
+    "note": {
+     "en": "kanaka 'gold' + aṅgada 'armlet'; the ending -in added to the whole makes it 'the one who has (golden armlets)': kanakāṅgadin, kanakāṅgadī.",
+     "hi": "कनक 'सोना' + अङ्गद 'बाजूबंद'; पूरे शब्द पर लगा '-इन्' इसे 'जिसके (सोने के बाजूबंद) हैं, वह' बनाता है: कनकाङ्गदिन्, कनकाङ्गदी।"
+    }
+   },
+   "c5": {
+    "members": ["w8"],
+    "iast": "cakra-gadā-dhara",
+    "type": "upapada",
+    "structure": "((cakra-gadā)-dhara)",
+    "vigraha": "चक्रं च गदा च चक्रगदे, ते धरति इति चक्रगदाधरः",
+    "meaning": {"en": "the one who holds the discus and the mace", "hi": "चक्र और गदा धारण करने वाले"},
+    "note": {
+     "en": "cakra 'discus' and gadā 'mace' are first joined as a pair, then + dhara 'holder', from dhṛ 'to hold'. Only the second of the two names in the written word is a compound; guptaḥ stands on its own.",
+     "hi": "चक्र 'चक्र' और गदा 'गदा' पहले जोड़ी बनकर जुड़ते हैं, फिर + धर 'धारण करने वाला' (धृ 'धारण करना' से)। लिखे शब्द के दो नामों में से केवल दूसरा समास है; गुप्तः अलग नाम है।"
+    }
+   }
+  }
+ }
+}

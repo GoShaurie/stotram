@@ -1,0 +1,396 @@
+{
+ "id": "v5",
+ "number": 5,
+ "kind": "verse",
+ "concepts": ["paramatman"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "अविकाराय", "iast": "avikārāya"},
+    {"id": "w2", "text": "शुद्धाय", "iast": "śuddhāya"},
+    {"id": "w3", "text": "नित्याय", "iast": "nityāya"},
+    {"id": "w4", "text": "परमात्मने", "iast": "paramātmane"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "सदैकरूपरूपाय", "iast": "sadaikarūparūpāya"},
+    {"id": "w6", "text": "विष्णवे", "iast": "viṣṇave"},
+    {"id": "w7", "text": "सर्वजिष्णवे", "iast": "sarvajiṣṇave"}
+   ],
+   "end": "॥ ५ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w1"],
+   "iast": "a-vikāra",
+   "type": "nañ-tatpuruṣa",
+   "vigraha": "न विकारः यस्य सः अविकारः, तस्मै",
+   "meaning": {"en": "to Him who has no change, i.e. Viṣṇu", "hi": "जिनमें कोई विकार नहीं, उन (विष्णु) को"},
+   "note": {
+    "en": "a- 'not' + vikāra 'change'. Used as a describing word: the one in whom there is no change.",
+    "hi": "अ 'नहीं' + विकार 'बदलाव'। विशेषण की तरह: वह जिसमें कोई बदलाव नहीं।"
+   }
+  },
+  "c2": {
+   "members": ["w4"],
+   "iast": "parama-ātman",
+   "type": "karmadhāraya",
+   "vigraha": "परमः आत्मा परमात्मा, तस्मै",
+   "meaning": {"en": "to the Supreme Self", "hi": "परमात्मा को"},
+   "note": {
+    "en": "parama 'highest' describes ātman 'self': the highest Self.",
+    "hi": "परम 'सबसे ऊँचा' आत्मा का विशेषण है: सबसे ऊँचा आत्मा।"
+   }
+  },
+  "c3": {
+   "members": ["w5"],
+   "iast": "sadā-eka-rūpa-rūpa",
+   "type": "bahuvrīhi",
+   "structure": "(((sadā-eka)-rūpa)-rūpa)",
+   "vigraha": "सदा एकं रूपं यस्य तत् सदैकरूपम्; सदैकरूपं रूपं यस्य सः, तस्मै",
+   "meaning": {"en": "to Him whose form is always one and the same, i.e. Viṣṇu", "hi": "जिनका रूप सदा एक-सा रहता है, उन (विष्णु) को"},
+   "note": {
+    "en": "sadā 'always' + eka 'one' + rūpa 'form' gives 'always of one form'; the second rūpa makes the whole a description of Him whose very form is that changeless oneness.",
+    "hi": "सदा + एक + रूप से 'सदा एक रूप वाला'; दूसरा 'रूप' पूरे को उनका वर्णन बना देता है जिनका स्वरूप ही यह अटल एकता है।"
+   }
+  },
+  "c4": {
+   "members": ["w7"],
+   "iast": "sarva-jiṣṇu",
+   "type": "tatpuruṣa",
+   "subtype": "dvitīyā",
+   "vigraha": "सर्वं जिष्णुः सर्वजिष्णुः, तस्मै",
+   "meaning": {"en": "to the conqueror of all", "hi": "सबको जीतने वाले को"},
+   "note": {
+    "en": "sarva 'all' is what jiṣṇu 'the winner' wins: He who conquers everything.",
+    "hi": "सर्व 'सब' वह है जिसे जिष्णु 'विजेता' जीतता है: जो सब कुछ जीत लेते हैं।"
+   }
+  }
+ },
+ "padas": [
+  {"id": "p1", "words": ["w1"], "sa": "अविकाराय", "iast": "avikārāya", "morph": {"type": "subanta", "stem": {"sa": "अविकार", "iast": "avikāra"}, "gender": "masculine", "case": "dative", "number": "singular"}, "role": "viśeṣaṇa", "head": "p6"},
+  {"id": "p2", "words": ["w2"], "sa": "शुद्धाय", "iast": "śuddhāya", "morph": {"type": "subanta", "stem": {"sa": "शुद्ध", "iast": "śuddha"}, "gender": "masculine", "case": "dative", "number": "singular"}, "role": "viśeṣaṇa", "head": "p6"},
+  {"id": "p3", "words": ["w3"], "sa": "नित्याय", "iast": "nityāya", "morph": {"type": "subanta", "stem": {"sa": "नित्य", "iast": "nitya"}, "gender": "masculine", "case": "dative", "number": "singular"}, "role": "viśeṣaṇa", "head": "p6"},
+  {"id": "p4", "words": ["w4"], "sa": "परमात्मने", "iast": "paramātmane", "morph": {"type": "subanta", "stem": {"sa": "परमात्मन्", "iast": "paramātman"}, "gender": "masculine", "case": "dative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "p6"},
+  {"id": "p5", "words": ["w5"], "sa": "सदैकरूपरूपाय", "iast": "sadaikarūparūpāya", "morph": {"type": "subanta", "stem": {"sa": "सदैकरूपरूप", "iast": "sadaikarūparūpa"}, "gender": "masculine", "case": "dative", "number": "singular"}, "role": "viśeṣaṇa", "head": "p6"},
+  {"id": "p6", "words": ["w6"], "sa": "विष्णवे", "iast": "viṣṇave", "morph": {"type": "subanta", "stem": {"sa": "विष्णु", "iast": "viṣṇu"}, "gender": "masculine", "case": "dative", "number": "singular"}, "role": "sampradāna", "head": "x1"},
+  {"id": "p7", "words": ["w7"], "sa": "सर्वजिष्णवे", "iast": "sarvajiṣṇave", "morph": {"type": "subanta", "stem": {"sa": "सर्वजिष्णु", "iast": "sarvajiṣṇu"}, "gender": "masculine", "case": "dative", "number": "singular"}, "role": "viśeṣaṇa", "head": "p6"}
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "नमः",
+   "iast": "namaḥ",
+   "morph": {"type": "avyaya"},
+   "role": "nipāta",
+   "head": null,
+   "meaning": {"en": "(I offer my) bow, salutation", "hi": "नमस्कार"}
+  }
+ ],
+ "anvaya": ["p1", "p2", "p3", "p4", "p5", "p7", "p6", "x1"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "To the One who never changes,"},
+     {"refs": ["w2"], "text": "the pure,"},
+     {"refs": ["w3"], "text": "the eternal,"},
+     {"refs": ["w4"], "text": "the Supreme Self,"}
+    ],
+    [
+     {"refs": ["w5"], "text": "whose form stays always one and the same,"},
+     {"refs": ["w6"], "text": "to Viṣṇu,"},
+     {"refs": ["w7"], "text": "who wins over all,"},
+     {"refs": ["x1"], "text": "I bow."}
+    ]
+   ],
+   "bhavartha": "I bow to Viṣṇu. Nothing in Him ever changes, nothing stains Him, and He never ends. He is the Supreme Self, always one and the same, and He is the winner over everything. All around us things shift and pass; He alone stays as He is."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "जिनमें कभी कोई बदलाव नहीं आता,"},
+     {"refs": ["w2"], "text": "जो शुद्ध हैं,"},
+     {"refs": ["w3"], "text": "जो नित्य हैं,"},
+     {"refs": ["w4"], "text": "उन परमात्मा,"}
+    ],
+    [
+     {"refs": ["w5"], "text": "सदा एक ही रूप वाले,"},
+     {"refs": ["w7"], "text": "सबको जीतने वाले"},
+     {"refs": ["w6"], "text": "विष्णु को"},
+     {"refs": ["x1"], "text": "मेरा नमस्कार है।"}
+    ]
+   ],
+   "bhavartha": "मैं विष्णु को नमन करता हूँ। उनमें कभी कोई बदलाव नहीं आता, कोई मैल उन्हें छू नहीं पाता, और उनका कभी अन्त नहीं होता। वे परमात्मा हैं, सदा एक-से, और सब पर विजय पाने वाले। हमारे चारों ओर सब कुछ बदलता और बीतता है; केवल वे जैसे हैं वैसे ही रहते हैं।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1"],
+   "kind": "theology",
+   "body": {
+    "en": "*Vikāra* is any change from a thing's natural state, and the word reaches far: a change of shape, but also sickness, injury, a stirring of feeling or passion, even turning hostile. Put *a-* 'not' in front and every one of these falls away at once. Nothing can alter Him, make Him ill, shake Him with anger or desire, or turn Him against anyone. One small word rules out a whole list.",
+    "hi": "*विकार* यानी किसी चीज़ का अपनी सहज दशा से बदल जाना, और यह शब्द बहुत दूर तक जाता है: रूप का बदलना, पर साथ ही रोग, चोट, मन की हलचल या आवेग, यहाँ तक कि विरोधी हो जाना भी। आगे *अ* 'नहीं' लगा दें, तो ये सब एक साथ हट जाते हैं। उन्हें न कुछ बदल सकता है, न रोगी कर सकता है, न क्रोध या कामना से हिला सकता है, न किसी के विरुद्ध कर सकता है। एक छोटा-सा शब्द पूरी सूची को मिटा देता है।"
+   },
+   "citations": [
+    {"source": "mw-vikara", "locator": "MW vikāra, p. 954,2", "quote": "change of form or nature, alteration or deviation from any natural state"},
+    {"source": "mw-vikara", "locator": "MW vikāra, p. 954,2", "quote": "disease, sickness, hurt, injury, (or) perturbation, emotion, agitation, passion"},
+    {"source": "mw-vikara", "locator": "MW vikāra, p. 954,3", "quote": "change of sentiment, hostility, defection"},
+    {"source": "mw-avikara", "locator": "MW a-vikāra, p. 107,3", "quote": "unchangeable, immutable"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w5"],
+   "kind": "theology",
+   "body": {
+    "en": "Look at the word: *rūpa*, 'form', comes twice. *Sadā* 'always', *eka* 'one', *rūpa* 'form': 'always of one form'. Then *rūpa* again, as if to say: that unbroken sameness is His very form. Added after a description, *rūpa* can simply press it home, 'truly, wholly so'. The doubled word does what it says: it repeats itself, the way He stays the same.",
+    "hi": "शब्द को देखिए: *रूप* दो बार आता है। *सदा*, *एक*, *रूप*: 'सदा एक रूप वाला'। फिर से *रूप*, मानो कहा जा रहा हो: यह अटूट एक-सापन ही उनका स्वरूप है। किसी वर्णन के बाद जुड़कर *रूप* उसी बात पर ज़ोर देता है, 'सचमुच, पूरी तरह ऐसा'। दोहराया गया शब्द वही करता है जो कहता है: वह स्वयं को दोहराता है, जैसे वे सदा एक-से बने रहते हैं।"
+   },
+   "citations": [
+    {"source": "mw-sadaikaruparupa", "locator": "MW sadaika-rūpa-rūpa, p. 1139,3", "quote": "continuing the same"},
+    {"source": "mw-sada", "locator": "MW sadā, p. 1139,2", "quote": "always, ever, every time, continually"},
+    {"source": "mw-eka", "locator": "MW eka, p. 227,3", "quote": "the same, one and the same, identical"},
+    {"source": "mw-rupa", "locator": "MW rūpa, p. 885,3", "quote": "sometimes used after an adj. or p.p. to emphasize its meaning or almost redundantly"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_invo.html, verse 5", "quote": "ever of one form"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a3",
+   "refs": ["w6", "w7"],
+   "kind": "context",
+   "body": {
+    "en": "Hear the line end: *viṣṇave, sarva-jiṣṇave*. The two names chime, *-ṣṇave* answering *-ṣṇave*. *Viṣṇu* most likely means 'the one who pervades all' or 'the worker'; *jiṣṇu* means 'the winner', and is itself a name of Viṣṇu (and of Arjuna in the epic). Side by side they paint one Lord who fills everything and wins over everything.",
+    "hi": "पंक्ति का अन्त सुनिए: *विष्णवे, सर्व-जिष्णवे*। दोनों नाम एक-से बजते हैं, *-ष्णवे* के उत्तर में *-ष्णवे*। *विष्णु* का अर्थ सम्भवतः 'सबमें व्याप्त' या 'कर्ता' है; *जिष्णु* का अर्थ है 'विजेता', और यह स्वयं विष्णु का नाम है (और महाभारत में अर्जुन का भी)। साथ रखने पर दोनों एक ही प्रभु का चित्र बनाते हैं जो सब कुछ भरते हैं और सब पर विजय पाते हैं।"
+   },
+   "citations": [
+    {"source": "mw-vishnu", "locator": "MW viṣṇu, p. 999,1", "quote": "prob. fr. √ viṣ, ‘All-pervader’ or ‘Worker’"},
+    {"source": "mw-jishnu", "locator": "MW jiṣṇu, p. 421,3", "quote": "victorious, triumphant, winning"},
+    {"source": "mw-jishnu", "locator": "MW jiṣṇu, p. 421,3", "quote": "Arjuna (son of Pāṇḍu)"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "अविकाराय", "iast": "avikārāya"}],
+   "components": [
+    {
+     "sa": "अ",
+     "iast": "a",
+     "pos": "prefix",
+     "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"},
+     "meaning": {"en": "not", "hi": "नहीं"}
+    },
+    {
+     "sa": "विकार",
+     "iast": "vikāra",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "prefixes": ["vi"], "gloss": {"en": "to make, to do", "hi": "करना"}},
+     "formation": "vi + √kṛ + ghañ (action noun)",
+     "sense": {"dict": "mw", "headword": "vikāra", "gloss": "change of form or nature, alteration"},
+     "meaning": {"en": "change", "hi": "बदलाव"}
+    }
+   ],
+   "meaning": {"en": "to Him who never changes, i.e. Viṣṇu", "hi": "जिनमें कभी कोई बदलाव नहीं आता, उन (अर्थात् विष्णु) को"},
+   "confidence": "high",
+   "sources": ["mw-avikara", "mw-vikara", "mw-kr", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "शुद्धाय", "iast": "śuddhāya"}],
+   "components": [
+    {
+     "sa": "शुद्ध",
+     "iast": "śuddha",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "शुध्", "iast": "śudh", "gana": 4, "gloss": {"en": "to become pure", "hi": "शुद्ध होना"}},
+     "formation": "√śudh + kta (past participle)",
+     "sense": {"dict": "mw", "headword": "śuddha", "gloss": "cleansed, cleared, clean, pure"},
+     "meaning": {"en": "pure", "hi": "शुद्ध"}
+    }
+   ],
+   "meaning": {"en": "(to Him, i.e. Viṣṇu) who is pure", "hi": "(उन को, अर्थात् विष्णु को) जो शुद्ध हैं"},
+   "aside": {
+    "en": "*Śuddha* is pure as in clean and clear, and also pure as in unmixed: nothing else blended in.",
+    "hi": "*शुद्ध* यानी निर्मल और साफ़, और साथ ही बिना मिलावट का: जिसमें और कुछ घुला न हो।"
+   },
+   "confidence": "high",
+   "sources": ["mw-shuddha", "mw-shudh", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "नित्याय", "iast": "nityāya"}],
+   "components": [
+    {
+     "sa": "नित्य",
+     "iast": "nitya",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "नित्य", "iast": "nitya"},
+     "sense": {"dict": "mw", "headword": "nitya", "gloss": "continual, perpetual, eternal"},
+     "meaning": {"en": "eternal", "hi": "नित्य"}
+    }
+   ],
+   "meaning": {"en": "(to Him, i.e. Viṣṇu) who is eternal", "hi": "(उन को, अर्थात् विष्णु को) जो नित्य, अविनाशी हैं"},
+   "confidence": "high",
+   "sources": ["mw-nitya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w4": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "परम", "iast": "parama"}, {"sa": "आत्मने", "iast": "ātmane"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + ā → ā",
+     "explanation": {
+      "en": "Inside the word, the final a of parama and the first ā of ātman merge into one long ā: parama + ātman → paramātman.",
+      "hi": "शब्द के भीतर परम का अन्तिम 'अ' और आत्मन् का 'आ' मिलकर एक 'आ' बन जाते हैं: परम + आत्मन् → परमात्मन्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "परम",
+     "iast": "parama",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "परम", "iast": "parama"},
+     "sense": {"dict": "mw", "headword": "parama", "gloss": "chief, highest, primary"},
+     "meaning": {"en": "highest", "hi": "परम"}
+    },
+    {
+     "sa": "आत्मन्",
+     "iast": "ātman",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+     "sense": {"dict": "mw", "headword": "ātman", "gloss": "the soul, principle of life and sensation"},
+     "meaning": {"en": "Self", "hi": "आत्मा"}
+    }
+   ],
+   "meaning": {"en": "to the Supreme Self, i.e. Viṣṇu", "hi": "परमात्मा को, अर्थात् विष्णु को"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-paramatman", "mw-parama", "mw-atman", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w5": {
+   "compound": "c3",
+   "padaccheda": [{"sa": "सदा", "iast": "sadā"}, {"sa": "एक", "iast": "eka"}, {"sa": "रूप", "iast": "rūpa"}, {"sa": "रूपाय", "iast": "rūpāya"}],
+   "sandhi": [
+    {
+     "name": "vṛddhi",
+     "rule": "ā + e → ai",
+     "explanation": {
+      "en": "Inside the word, the ā of sadā and the e of eka merge into ai: sadā + eka → sadaika.",
+      "hi": "शब्द के भीतर सदा का 'आ' और एक का 'ए' मिलकर 'ऐ' बन जाते हैं: सदा + एक → सदैक।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "सदा",
+     "iast": "sadā",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "सदा", "iast": "sadā"},
+     "sense": {"dict": "mw", "headword": "sadā", "gloss": "always, ever"},
+     "meaning": {"en": "always", "hi": "सदा"}
+    },
+    {
+     "sa": "एक",
+     "iast": "eka",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "एक", "iast": "eka"},
+     "sense": {"dict": "mw", "headword": "eka", "gloss": "the same, one and the same"},
+     "meaning": {"en": "one", "hi": "एक"}
+    },
+    {
+     "sa": "रूप",
+     "iast": "rūpa",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+     "sense": {"dict": "mw", "headword": "rūpa", "gloss": "form, shape, figure"},
+     "meaning": {"en": "form", "hi": "रूप"}
+    },
+    {
+     "sa": "रूप",
+     "iast": "rūpa",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+     "sense": {"dict": "mw", "headword": "rūpa", "gloss": "nature, character"},
+     "meaning": {"en": "nature", "hi": "स्वरूप"}
+    }
+   ],
+   "meaning": {"en": "(to Him, i.e. Viṣṇu) whose form is always one and the same", "hi": "(उन को, अर्थात् विष्णु को) जिनका रूप सदा एक-सा रहता है"},
+   "literal": {"en": "whose form is that of being always of one form", "hi": "जिनका स्वरूप सदा एक रूप वाला है"},
+   "confidence": "high",
+   "sources": ["mw-sadaikaruparupa", "mw-sada", "mw-eka", "mw-rupa", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "विष्णवे", "iast": "viṣṇave"}],
+   "components": [
+    {
+     "sa": "विष्णु",
+     "iast": "viṣṇu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "विष्णु", "iast": "viṣṇu"},
+     "sense": {"dict": "mw", "headword": "viṣṇu", "gloss": "N. of one of the principal Hindū deities"},
+     "meaning": {"en": "Viṣṇu", "hi": "विष्णु"}
+    }
+   ],
+   "meaning": {"en": "to Viṣṇu", "hi": "विष्णु को"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-vishnu", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w7": {
+   "compound": "c4",
+   "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "जिष्णवे", "iast": "jiṣṇave"}],
+   "components": [
+    {
+     "sa": "सर्व",
+     "iast": "sarva",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+     "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+     "meaning": {"en": "all", "hi": "सब"}
+    },
+    {
+     "sa": "जिष्णु",
+     "iast": "jiṣṇu",
+     "pos": "adjective",
+     "root": {"kind": "dhatu", "sa": "जि", "iast": "ji", "gana": 1, "gloss": {"en": "to win, to conquer", "hi": "जीतना"}},
+     "formation": "√ji + ksnu (one who tends to do)",
+     "sense": {"dict": "mw", "headword": "jiṣṇu", "gloss": "victorious, triumphant, winning"},
+     "meaning": {"en": "winner", "hi": "विजेता"}
+    }
+   ],
+   "meaning": {"en": "(to Him, i.e. Viṣṇu) who wins over all", "hi": "(उन को, अर्थात् विष्णु को) जो सब पर विजय पाते हैं"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-jishnu", "mw-sarva", "mw-ji", "swami-krishnananda-vishnu-sahasranama"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]
+ },
+ "_new_concepts": {
+  "paramatman": {
+   "name": {"en": "The Supreme Self", "hi": "परमात्मा"},
+   "description": {
+    "en": "The highest Self, beyond all change: pure, eternal and always the same. The hymn bows to Viṣṇu as this Self.",
+    "hi": "सबसे ऊँचा आत्मा, हर बदलाव से परे: शुद्ध, नित्य और सदा एक-सा। यह स्तोत्र विष्णु को इसी परमात्मा के रूप में नमन करता है।"
+   }
+  }
+ }
+}

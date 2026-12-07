@@ -1,0 +1,502 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v164",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "श्रीराम", "iast": "śrīrāma"},
+     {"id": "w2", "text": "राम", "iast": "rāma"},
+     {"id": "w3", "text": "रामेति", "iast": "rāmeti"},
+     {"id": "w4", "text": "रमे", "iast": "rame"},
+     {"id": "w5", "text": "रामे", "iast": "rāme"},
+     {"id": "w6", "text": "मनोरमे", "iast": "manorame"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w7", "text": "सहस्रनाम", "iast": "sahasranāma"},
+     {"id": "w8", "text": "तत्तुल्यं", "iast": "tattulyaṃ"},
+     {"id": "w9", "text": "रामनाम", "iast": "rāmanāma"},
+     {"id": "w10", "text": "वरानने", "iast": "varānane"}
+    ],
+    "end": "॥ १६४ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "अस्ति",
+    "iast": "asti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "is", "hi": "है"}
+   }
+  ],
+  "anvaya": ["p11", "p1", "p2", "p3", "p4", "p7", "p6", "p5", "p10", "p8", "p9", "x1"],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "śrī-rāma",
+    "type": "karmadhāraya",
+    "subtype": "madhyamapadalopī",
+    "vigraha": "श्रीयुक्तः रामः",
+    "meaning": {"en": "holy Rāma, glorious Rāma", "hi": "श्रीयुक्त राम, पूज्य राम"},
+    "note": {"en": "śrī is the word of honour put before a holy name: Śrī Rāma.", "hi": "श्री सम्मान का शब्द है जो पवित्र नाम के आगे लगता है: श्रीराम।"}
+   },
+   "c2": {
+    "members": ["w6"],
+    "iast": "manas-rama",
+    "type": "upapada",
+    "vigraha": "मनः रमयति इति मनोरमः, तस्मिन्",
+    "meaning": {"en": "(in Him) who delights the mind", "hi": "(उनमें) जो मन को आनन्द देते हैं"},
+    "note": {"en": "manas 'mind' + rama 'one who delights': the one who gladdens the mind. Here it describes Rāma.", "hi": "मनस् 'मन' + रम 'आनन्द देने वाला': जो मन को प्रसन्न करे। यहाँ यह राम का वर्णन है।"}
+   },
+   "c3": {
+    "members": ["w7"],
+    "iast": "sahasra-nāman",
+    "type": "dvigu",
+    "subtype": "samāhāra",
+    "vigraha": "सहस्रं नाम्नां समाहारः",
+    "meaning": {"en": "the thousand names, taken as one whole", "hi": "हज़ार नाम, एक समूह के रूप में"},
+    "note": {"en": "A number joined to a noun to name a set: the thousand names of Viṣṇu, the whole hymn.", "hi": "संख्या और संज्ञा मिलकर एक समूह का नाम बनाते हैं: विष्णु के हज़ार नाम, पूरा स्तोत्र।"}
+   },
+   "c4": {
+    "members": ["w8"],
+    "iast": "tat-tulya",
+    "type": "tatpuruṣa",
+    "subtype": "tṛtīyā",
+    "vigraha": "तेन तुल्यम्",
+    "meaning": {"en": "equal to that (the thousand names)", "hi": "उसके (सहस्रनाम के) बराबर"},
+    "note": {"en": "tat 'that' points back to sahasranāma, the word just before; tulya 'equal'.", "hi": "तत् 'वह' ठीक पहले के शब्द सहस्रनाम की ओर संकेत करता है; तुल्य 'बराबर'।"}
+   },
+   "c5": {
+    "members": ["w9"],
+    "iast": "rāma-nāman",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "रामस्य नाम",
+    "meaning": {"en": "the name of Rāma", "hi": "राम का नाम"},
+    "note": {"en": "Rāma's name: the one name set against the thousand.", "hi": "राम का नाम: वह एक नाम जो हज़ार के सामने रखा गया है।"}
+   },
+   "c6": {
+    "members": ["w10"],
+    "iast": "vara-ānana",
+    "type": "bahuvrīhi",
+    "vigraha": "वरम् आननं यस्याः सा वरानना, तत्सम्बुद्धौ",
+    "meaning": {"en": "O lovely-faced one (Pārvatī)", "hi": "हे सुमुखी (पार्वती)"},
+    "note": {"en": "vara 'best, lovely' + ānana 'face': she whose face is lovely. Śiva's address to Pārvatī.", "hi": "वर 'श्रेष्ठ, सुन्दर' + आनन 'मुख': जिसका मुख सुन्दर है। शिव का पार्वती को सम्बोधन।"}
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "श्रीराम",
+    "iast": "śrīrāma",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीराम", "iast": "śrīrāma"}, "gender": "masculine", "case": "vocative", "number": "singular"},
+    "role": "sambodhana",
+    "head": null
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "राम",
+    "iast": "rāma",
+    "morph": {"type": "subanta", "stem": {"sa": "राम", "iast": "rāma"}, "gender": "masculine", "case": "vocative", "number": "singular"},
+    "role": "sambodhana",
+    "head": null
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "राम",
+    "iast": "rāma",
+    "morph": {"type": "subanta", "stem": {"sa": "राम", "iast": "rāma"}, "gender": "masculine", "case": "vocative", "number": "singular"},
+    "role": "sambodhana",
+    "head": null
+   },
+   {"id": "p4", "words": ["w3"], "sa": "इति", "iast": "iti", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p5"},
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "रमे",
+    "iast": "rame",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "रम्", "iast": "ram", "gana": 1}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 1, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "रामे",
+    "iast": "rāme",
+    "morph": {"type": "subanta", "stem": {"sa": "राम", "iast": "rāma"}, "gender": "masculine", "case": "locative", "number": "singular"},
+    "role": "adhikaraṇa",
+    "head": "p5"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "मनोरमे",
+    "iast": "manorame",
+    "morph": {"type": "subanta", "stem": {"sa": "मनोरम", "iast": "manorama"}, "gender": "masculine", "case": "locative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p6"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "सहस्रनाम",
+    "iast": "sahasranāma",
+    "morph": {"type": "subanta", "stem": {"sa": "सहस्रनामन्", "iast": "sahasranāman"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p9"
+   },
+   {
+    "id": "p9",
+    "words": ["w8"],
+    "sa": "तत्तुल्यम्",
+    "iast": "tattulyam",
+    "morph": {"type": "subanta", "stem": {"sa": "तत्तुल्य", "iast": "tattulya"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p10"
+   },
+   {
+    "id": "p10",
+    "words": ["w9"],
+    "sa": "रामनाम",
+    "iast": "rāmanāma",
+    "morph": {"type": "subanta", "stem": {"sa": "रामनामन्", "iast": "rāmanāman"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x1"
+   },
+   {
+    "id": "p11",
+    "words": ["w10"],
+    "sa": "वरानने",
+    "iast": "varānane",
+    "morph": {"type": "subanta", "stem": {"sa": "वरानना", "iast": "varānanā"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+    "role": "sambodhana",
+    "head": null
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "श्रीराम", "iast": "śrīrāma"}],
+    "components": [
+     {
+      "sa": "श्री",
+      "iast": "śrī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "sense": {"dict": "mw", "headword": "śrī", "gloss": "used as an honorific prefix (= 'sacred', 'holy') to the names of deities"},
+      "meaning": {"en": "holy", "hi": "श्री"}
+     },
+     {
+      "sa": "राम",
+      "iast": "rāma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "राम", "iast": "rāma"},
+      "sense": {"dict": "mw", "headword": "śrīrāma", "gloss": "the divine Rāma i.e. Rāma-candra"},
+      "meaning": {"en": "Rāma", "hi": "राम"}
+     }
+    ],
+    "meaning": {"en": "'Śrī Rāma', O holy Rāma (Viṣṇu as Rāma)", "hi": "'श्रीराम', हे श्रीराम (राम-रूप विष्णु)"},
+    "epithet": true,
+    "notes": {
+     "en": "The chant begins with Rāma's name called out with the word of honour śrī. The text is also found as rāma rāmeti rāmeti, without śrī; the sense is the same.",
+     "hi": "जप राम के नाम से आरम्भ होता है, आदर-सूचक 'श्री' के साथ। यह पाठ 'राम रामेति रामेति' रूप में भी मिलता है, बिना 'श्री' के; अर्थ वही है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-shrirama", "mw-shrii", "swami-krishnananda-vishnu-sahasranama", "stotranidhi-vishnu-sahasranama"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "राम", "iast": "rāma"}],
+    "components": [
+     {
+      "sa": "राम",
+      "iast": "rāma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "राम", "iast": "rāma"},
+      "sense": {"dict": "mw", "headword": "rāma", "gloss": "pleasing, pleasant, charming, lovely, beautiful"},
+      "meaning": {"en": "Rāma", "hi": "राम"}
+     }
+    ],
+    "meaning": {"en": "'Rāma', O Rāma (Viṣṇu as Rāma)", "hi": "'राम', हे राम (राम-रूप विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "*Rāma* grows from *ram*, 'to delight': the One who delights. The name is also among the thousand ([verse 72](#v72-a1)).",
+     "hi": "*राम* *रम्* से बना है, 'आनन्दित होना': जो आनन्द देते हैं। यह नाम हज़ार नामों में भी है ([श्लोक 72](#v72-a1))।"
+    },
+    "confidence": "high",
+    "sources": ["mw-rama", "mw-ram", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "राम", "iast": "rāma"}, {"sa": "इति", "iast": "iti"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + i → e",
+      "explanation": {"en": "The final a of rāma and the i of iti merge into e: rāma + iti → rāmeti.", "hi": "राम का अन्तिम 'अ' और इति का 'इ' मिलकर 'ए' बन जाते हैं: राम + इति → रामेति।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "राम",
+      "iast": "rāma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "राम", "iast": "rāma"},
+      "sense": {"dict": "mw", "headword": "rāma", "gloss": "pleasing, pleasant, charming, lovely, beautiful"},
+      "meaning": {"en": "Rāma", "hi": "राम"}
+     },
+     {
+      "sa": "इति",
+      "iast": "iti",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "इति", "iast": "iti"},
+      "sense": {"dict": "mw", "headword": "iti", "gloss": "in this manner, thus"},
+      "meaning": {"en": "thus", "hi": "इस प्रकार"}
+     }
+    ],
+    "meaning": {"en": "'Rāma': thus (Śiva calls the name)", "hi": "'राम': इस प्रकार (शिव नाम लेते हैं)"},
+    "epithet": true,
+    "notes": {
+     "en": "iti 'thus' closes the quoted words: 'Śrī Rāma, Rāma, Rāma' are the very words said, and the next word tells what the speaker does with them.",
+     "hi": "इति 'इस प्रकार' उद्धृत शब्दों को बन्द करता है: 'श्रीराम, राम, राम' वही शब्द हैं जो बोले जाते हैं, और अगला शब्द बताता है कि बोलने वाला उनसे क्या करता है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-iti", "mw-rama", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "रमे", "iast": "rame"}],
+    "components": [
+     {
+      "sa": "रमे",
+      "iast": "rame",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "रम्", "iast": "ram", "gana": 1, "gloss": {"en": "to delight in, to rejoice", "hi": "रमना, आनन्दित होना"}},
+      "sense": {"dict": "mw", "headword": "ram", "gloss": "to be glad or pleased, rejoice at, delight in"},
+      "meaning": {"en": "I delight", "hi": "मैं रमता हूँ"}
+     }
+    ],
+    "meaning": {"en": "I (Śiva) delight", "hi": "मैं (शिव) रमता हूँ"},
+    "notes": {
+     "en": "The verb of the first line: 'I delight', said by Śiva. The thing delighted in comes with the -e ending meaning 'in': rāme, 'in Rāma'.",
+     "hi": "पहली पंक्ति की क्रिया: 'मैं रमता हूँ', शिव के मुख से। जिसमें आनन्द है, वह '-ए' अन्त से आता है जिसका अर्थ है 'में': रामे, 'राम में'।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "O delightful one (Pārvatī)", "hi": "हे रमणीय (पार्वती)"},
+      "note": "rame can also be the address form of ramā, 'delightful, dear', spoken to Pārvatī; then rame, rāme and manorame are three loving names for her and the first line has no verb."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-ram", "mw-rama-delight", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "रामे", "iast": "rāme"}],
+    "components": [
+     {
+      "sa": "राम",
+      "iast": "rāma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "राम", "iast": "rāma"},
+      "sense": {"dict": "mw", "headword": "rāma", "gloss": "pleasing, pleasant, charming, lovely, beautiful"},
+      "meaning": {"en": "Rāma", "hi": "राम"}
+     }
+    ],
+    "meaning": {"en": "in Rāma (Viṣṇu as Rāma)", "hi": "राम में (राम-रूप विष्णु में)"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "O lovely one (Pārvatī)", "hi": "हे सुन्दरी (पार्वती)"}, "note": "rāme can also be the address form of rāmā, 'lovely woman', spoken to Pārvatī."}],
+    "confidence": "medium",
+    "sources": ["mw-rama", "mw-shrirama", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "मनस्", "iast": "manas"}, {"sa": "रमे", "iast": "rame"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "-as + voiced consonant → -o",
+      "explanation": {
+       "en": "Inside the word, the final -as of manas becomes -o before the r of rama: manas + rama → manorama.",
+       "hi": "शब्द के भीतर मनस् का अन्तिम '-अस्' आगे के 'र' (रम) से पहले '-ओ' बन जाता है: मनस् + रम → मनोरम।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "मनस्",
+      "iast": "manas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "मनस्", "iast": "manas"},
+      "sense": {"dict": "mw", "headword": "manas", "gloss": "mind"},
+      "meaning": {"en": "mind", "hi": "मन"}
+     },
+     {
+      "sa": "रम",
+      "iast": "rama",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "रम्", "iast": "ram", "gana": 1, "gloss": {"en": "to delight", "hi": "आनन्द देना"}},
+      "sense": {"dict": "mw", "headword": "rama", "gloss": "pleasing, delighting, rejoicing"},
+      "meaning": {"en": "delighting", "hi": "आनन्द देने वाला"}
+     }
+    ],
+    "meaning": {"en": "(in Rāma,) who delights the mind", "hi": "(राम में,) जो मन को आनन्द देते हैं"},
+    "alternatives": [{"reading": {"en": "O charming one (Pārvatī)", "hi": "हे मनोहरी (पार्वती)"}, "note": "manorame can also be the address form of manoramā, 'charming woman', spoken to Pārvatī."}],
+    "confidence": "medium",
+    "sources": ["mw-manorama", "mw-manas", "mw-rama-delight", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "सहस्र", "iast": "sahasra"}, {"sa": "नाम", "iast": "nāma"}],
+    "components": [
+     {
+      "sa": "सहस्र",
+      "iast": "sahasra",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+      "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+      "meaning": {"en": "thousand", "hi": "हज़ार"}
+     },
+     {
+      "sa": "नामन्",
+      "iast": "nāman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "नामन्", "iast": "nāman"},
+      "sense": {"dict": "mw", "headword": "nāman", "gloss": "name, appellation"},
+      "meaning": {"en": "name", "hi": "नाम"}
+     }
+    ],
+    "meaning": {"en": "the thousand names (of Viṣṇu)", "hi": "(विष्णु के) हज़ार नाम"},
+    "notes": {
+     "en": "The thousand names, the whole hymn, named as one set. tat 'that' in the next word points back to it.",
+     "hi": "हज़ार नाम, पूरा स्तोत्र, एक समूह के रूप में। अगले शब्द का 'तत्' ('वह') इसी की ओर संकेत करता है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-sahasranaman", "mw-sahasra", "mw-naman", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "तद्", "iast": "tad"}, {"sa": "तुल्यम्", "iast": "tulyam"}],
+    "sandhi": [
+     {
+      "name": "cartva",
+      "rule": "d + t → t + t",
+      "explanation": {"en": "Inside the word, the d of tad becomes t before the t of tulya: tad + tulya → tattulya.", "hi": "शब्द के भीतर तद् का 'द्' आगे के 'त' (तुल्य) से पहले 'त्' बन जाता है: तद् + तुल्य → तत्तुल्य।"}
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m is written as ṃ before the r of rāmanāma (next word): tattulyam → tattulyaṃ.", "hi": "अन्तिम 'म्' अगले शब्द रामनाम के 'र' से पहले अनुस्वार (ं) बन जाता है: तत्तुल्यम् → तत्तुल्यं।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "तद्",
+      "iast": "tad",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+      "sense": {"dict": "mw", "headword": "tad", "gloss": "it, that"},
+      "meaning": {"en": "that", "hi": "उस"}
+     },
+     {
+      "sa": "तुल्य",
+      "iast": "tulya",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "तुल्य", "iast": "tulya"},
+      "sense": {"dict": "mw", "headword": "tulya", "gloss": "equal to"},
+      "meaning": {"en": "equal", "hi": "बराबर"}
+     }
+    ],
+    "meaning": {"en": "equal to that (the thousand names)", "hi": "उसके (हज़ार नामों के) बराबर"},
+    "notes": {
+     "en": "Several printings write sahasranāmatattulyaṃ as one long word, 'equal to the thousand names'; the sense is the same.",
+     "hi": "कई पाठों में 'सहस्रनामतत्तुल्यं' एक ही लम्बा शब्द लिखा है, 'हज़ार नामों के बराबर'; अर्थ वही है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-tulya", "mw-tad", "mw-tattulya", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w9": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "राम", "iast": "rāma"}, {"sa": "नाम", "iast": "nāma"}],
+    "components": [
+     {
+      "sa": "राम",
+      "iast": "rāma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "राम", "iast": "rāma"},
+      "sense": {"dict": "mw", "headword": "rāma", "gloss": "pleasing, pleasant, charming, lovely, beautiful"},
+      "meaning": {"en": "Rāma", "hi": "राम"}
+     },
+     {
+      "sa": "नामन्",
+      "iast": "nāman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "नामन्", "iast": "nāman"},
+      "sense": {"dict": "mw", "headword": "nāman", "gloss": "name, appellation"},
+      "meaning": {"en": "name", "hi": "नाम"}
+     }
+    ],
+    "meaning": {"en": "the name of Rāma", "hi": "राम का नाम"},
+    "confidence": "medium",
+    "sources": ["mw-ramanama", "mw-naman", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w10": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "वर", "iast": "vara"}, {"sa": "आनने", "iast": "ānane"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside the word, the final a of vara and the ā of ānana merge into one long ā: vara + ānana → varānana.",
+       "hi": "शब्द के भीतर वर का अन्तिम 'अ' और आनन का 'आ' मिलकर एक दीर्घ 'आ' बन जाते हैं: वर + आनन → वरानन।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "वर",
+      "iast": "vara",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "वर", "iast": "vara"},
+      "sense": {"dict": "mw", "headword": "vara", "gloss": "choicest, valuable, precious, best"},
+      "meaning": {"en": "lovely", "hi": "सुन्दर"}
+     },
+     {
+      "sa": "आनन",
+      "iast": "ānana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "आनन", "iast": "ānana"},
+      "sense": {"dict": "mw", "headword": "ānana", "gloss": "the face"},
+      "meaning": {"en": "face", "hi": "मुख"}
+     }
+    ],
+    "meaning": {"en": "O lovely-faced one (Pārvatī)", "hi": "हे सुमुखी (पार्वती)"},
+    "literal": {"en": "O you whose face is the best", "hi": "हे श्रेष्ठ मुख वाली"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-varanana", "mw-vara", "mw-anana", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

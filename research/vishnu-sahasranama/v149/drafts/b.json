@@ -1,0 +1,407 @@
+{
+ "id": "v149",
+ "number": 149,
+ "kind": "verse",
+ "concepts": ["phalashruti", "bhakti"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "इमं", "iast": "imaṃ"},
+    {"id": "w2", "text": "स्तवमधीयानः", "iast": "stavamadhīyānaḥ"},
+    {"id": "w3", "text": "श्रद्धाभक्तिसमन्वितः", "iast": "śraddhābhaktisamanvitaḥ"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w4", "text": "युज्येतात्मसुखक्षान्तिश्रीधृतिस्मृतिकीर्तिभिः", "iast": "yujyetātmasukhakṣāntiśrīdhṛtismṛtikīrtibhiḥ"}
+   ],
+   "end": "॥ १४९ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w3"],
+   "iast": "śraddhā-bhakti-samanvita",
+   "type": "tatpuruṣa",
+   "subtype": "tṛtīyā",
+   "structure": "((śraddhā-bhakti)-samanvita)",
+   "vigraha": "श्रद्धा च भक्तिः च श्रद्धाभक्ती, ताभ्यां समन्वितः",
+   "meaning": {"en": "filled with faith and devotion", "hi": "श्रद्धा और भक्ति से भरा हुआ"},
+   "note": {
+    "en": "First śraddhā 'faith' and bhakti 'devotion' are paired as equals ('faith and devotion'); then samanvita 'filled with' takes the pair: 'filled with faith and devotion'.",
+    "hi": "पहले श्रद्धा और भक्ति बराबर के साथी बनकर जुड़ते हैं ('श्रद्धा और भक्ति'); फिर समन्वित 'से भरा हुआ' इस जोड़े को लेता है: 'श्रद्धा और भक्ति से भरा हुआ'।"
+   }
+  },
+  "c2": {
+   "members": ["w4"],
+   "iast": "ātma-sukha-kṣānti-śrī-dhṛti-smṛti-kīrti",
+   "type": "dvandva",
+   "subtype": "itaretara",
+   "structure": "((ātma-sukha)-kṣānti-śrī-dhṛti-smṛti-kīrti)",
+   "vigraha": "आत्मनः सुखम् आत्मसुखम्; आत्मसुखं च क्षान्तिः च श्रीः च धृतिः च स्मृतिः च कीर्तिः च",
+   "meaning": {"en": "happiness within, patience, good fortune, steadiness, memory and fame", "hi": "आत्मसुख, क्षमा, श्री (सम्पदा), धैर्य, स्मृति और कीर्ति"},
+   "note": {
+    "en": "Six gifts strung on one 'and'. The first is itself a pair of words, ātma-sukha, 'the self's happiness', happiness within; ātman drops its final n inside the compound. The others stand side by side as equals. The ending -bhiḥ, 'with', at the very end covers all six.",
+    "hi": "एक 'और' में पिरोए छह फल। पहला फल स्वयं दो शब्दों का है, आत्म-सुख, 'आत्मा का सुख', भीतर का सुख; समास के भीतर आत्मन् का अन्तिम 'न्' हट जाता है। बाकी पाँच बराबर के साथी हैं। अन्त का -भिः, 'से', छहों पर लागू होता है।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "इमम्",
+   "iast": "imam",
+   "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p2"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "स्तवम्",
+   "iast": "stavam",
+   "morph": {"type": "subanta", "stem": {"sa": "स्तव", "iast": "stava"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p3"
+  },
+  {
+   "id": "p3",
+   "words": ["w2"],
+   "sa": "अधीयानः",
+   "iast": "adhīyānaḥ",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "अधीयान", "iast": "adhīyāna"},
+    "gender": "masculine",
+    "case": "nominative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "इ", "iast": "i", "gana": 2}, "prefixes": ["adhi"], "suffix": "śānac"}
+   },
+   "role": "karma",
+   "head": "p5"
+  },
+  {
+   "id": "p4",
+   "words": ["w3"],
+   "sa": "श्रद्धाभक्तिसमन्वितः",
+   "iast": "śraddhābhaktisamanvitaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "श्रद्धाभक्तिसमन्वित", "iast": "śraddhābhaktisamanvita"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p3"
+  },
+  {
+   "id": "p5",
+   "words": ["w4"],
+   "sa": "युज्येत",
+   "iast": "yujyeta",
+   "morph": {
+    "type": "tinanta",
+    "dhatu": {"sa": "युज्", "iast": "yuj", "gana": 7},
+    "prefixes": [],
+    "lakara": "vidhiliṅ",
+    "prayoga": "karmaṇi",
+    "person": 3,
+    "number": "singular",
+    "pada": "ātmanepada"
+   },
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p6",
+   "words": ["w4"],
+   "sa": "आत्मसुखक्षान्तिश्रीधृतिस्मृतिकीर्तिभिः",
+   "iast": "ātmasukhakṣāntiśrīdhṛtismṛtikīrtibhiḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "आत्मसुखक्षान्तिश्रीधृतिस्मृतिकीर्ति", "iast": "ātmasukhakṣāntiśrīdhṛtismṛtikīrti"}, "gender": "feminine", "case": "instrumental", "number": "plural"},
+   "role": "karaṇa",
+   "head": "p5"
+  }
+ ],
+ "adhyahara": [],
+ "anvaya": ["p4", "p1", "p2", "p3", "p6", "p5"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "The one who recites"},
+     {"refs": ["w1"], "text": "this"},
+     {"refs": ["w2"], "text": "hymn,"},
+     {"refs": ["w3"], "text": "filled with faith and devotion,"}
+    ],
+    [
+     {"refs": ["w4"], "text": "would be joined with happiness within, patience, good fortune, steadiness, memory and fame."}
+    ]
+   ],
+   "bhavartha": "Bhīṣma names what this hymn brings. Whoever recites it, with trust in it and love for the Lord, comes to have six gifts: happiness within, patience, good fortune, steadiness, memory and a good name."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w3"], "text": "श्रद्धा और भक्ति से भरकर"},
+     {"refs": ["w1"], "text": "इस"},
+     {"refs": ["w2"], "text": "स्तोत्र का पाठ करने वाला"}
+    ],
+    [
+     {"refs": ["w4"], "text": "आत्मसुख, क्षमा, श्री, धैर्य, स्मृति और कीर्ति से युक्त हो जाता है।"}
+    ]
+   ],
+   "bhavartha": "भीष्म बताते हैं कि यह स्तोत्र क्या देता है। जो इसका पाठ श्रद्धा और भगवान के प्रति प्रेम के साथ करता है, उसे छह फल मिलते हैं: भीतर का सुख, क्षमा, सम्पदा, धैर्य, स्मृति और अच्छा नाम।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w2"],
+   "kind": "context",
+   "body": {
+    "en": "The promises so far went to the one who hears the names and the one who says them aloud ([verse 139](#v139-a1)). This verse picks a third word. *Adhi-i* is 'to go over': to read through, study, learn by heart, recite. So *adhīyāna* is someone going over the hymn again and again, learning it as much as saying it. And the next word sets the terms: not by rote, but filled with faith and devotion.",
+    "hi": "अब तक के वचन सुनने वाले और नाम ऊँचे स्वर में कहने वाले के लिए थे ([श्लोक १३९](#v139-a1))। यह श्लोक तीसरा शब्द चुनता है। *अधि-इ* का अर्थ है 'बार-बार जाना': पढ़ना, अध्ययन करना, कण्ठस्थ करना, पाठ करना। इसलिए *अधीयान* वह है जो स्तोत्र को बार-बार दोहराता है, कहने के साथ-साथ सीखता भी है। और अगला शब्द शर्त रखता है: रटकर नहीं, श्रद्धा और भक्ति से भरकर।"
+   },
+   "citations": [
+    {"source": "mw-adhi", "locator": "MW adhī, p. 22,3", "quote": "to study, learn by heart, read, recite"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "Phalaśruti verse 12", "quote": "One who studies this hymn with sincere faith and devotion"},
+    {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "verse १३२, Hindi translation", "quote": "नामका पाठ करता दै"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w4"],
+   "kind": "wordplay",
+   "body": {
+    "en": "Six gifts, and several of them are also persons. In the old stories Kīrti, Fame, and Dhṛti, Steadiness, are daughters of Dakṣa and wives of Dharma; so is Śraddhā, the Faith of the first line. Smṛti, Memory, is a goddess too, and Śrī is the name of Lakṣmī, Viṣṇu's wife. The plain sense is qualities a person gains, but heard this way the line lists a family of goddesses.",
+    "hi": "छह फल, और इनमें कई व्यक्ति भी हैं। पुरानी कथाओं में कीर्ति (यश) और धृति (धैर्य) दक्ष की पुत्रियाँ और धर्म की पत्नियाँ हैं; पहली पंक्ति की श्रद्धा भी। स्मृति भी एक देवी है, और श्री विष्णु की पत्नी लक्ष्मी का नाम है। सीधा अर्थ वे गुण हैं जो मनुष्य पाता है, पर इस तरह सुनें तो पंक्ति देवियों के एक परिवार को गिनाती है।"
+   },
+   "citations": [
+    {"source": "mw-kirti", "locator": "MW kīrti, p. 285,2", "quote": "Fame (personified as daughter of Dakṣa and wife of Dharma), MBh."},
+    {"source": "mw-dhrti", "locator": "MW dhṛti, p. 519,3", "quote": "Resolution or Satisfaction personified as a daughter of Dakṣa and wife of Dharma"},
+    {"source": "mw-shraddha", "locator": "MW śraddhā, p. 1095,3", "quote": "in MBh. she is the daughter of Dakṣa and wife of Dharma"},
+    {"source": "mw-smrti", "locator": "MW smṛti, p. 1272,3", "quote": "Memory (personified either as the daughter of Dakṣa and wife of Aṅgiras or as the daughter of Dharma and Medhā)"},
+    {"source": "mw-shrii", "locator": "MW śrī, p. 1098,3", "quote": "N. of Lakṣmī (as goddess of prosperity or beauty and wife of Viṣṇu"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "इमम्", "iast": "imam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "Final m is written as anusvāra before the s of the next word (stavam): imam → imaṃ.", "hi": "अगले शब्द (स्तवम्) के 'स' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: इमम् → इमं।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "इदम्",
+     "iast": "idam",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+     "sense": {"dict": "mw", "headword": "idam", "gloss": "this, this here, referring to something near the speaker"},
+     "meaning": {"en": "this", "hi": "यह"}
+    }
+   ],
+   "meaning": {"en": "this (hymn, i.e. the thousand names)", "hi": "इस (स्तोत्र, अर्थात् सहस्रनाम)"},
+   "notes": {"en": "Goes with stavam: 'this hymn', the thousand names just taught.", "hi": "'स्तवम्' के साथ जाता है: 'यह स्तोत्र', अभी सिखाए गए हज़ार नाम।"},
+   "confidence": "high",
+   "sources": ["mw-idam", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "स्तवम्", "iast": "stavam"}, {"sa": "अधीयानः", "iast": "adhīyānaḥ"}],
+   "sandhi": [
+    {
+     "name": "m before a vowel",
+     "rule": "m + a → ma",
+     "explanation": {"en": "The final m of stavam simply joins the a of adhīyānaḥ: stavam + adhīyānaḥ → stavamadhīyānaḥ.", "hi": "स्तवम् का अन्तिम 'म्' अधीयानः के 'अ' से सीधे जुड़ जाता है: स्तवम् + अधीयानः → स्तवमधीयानः।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "स्तव",
+     "iast": "stava",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "स्तु", "iast": "stu", "gana": 2, "gloss": {"en": "to praise", "hi": "स्तुति करना"}},
+     "formation": "√stu + ap (action noun)",
+     "sense": {"dict": "mw", "headword": "stava", "gloss": "praise, eulogy, song of praise, hymn"},
+     "meaning": {"en": "hymn", "hi": "स्तोत्र"}
+    },
+    {
+     "sa": "अधीयान",
+     "iast": "adhīyāna",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "इ", "iast": "i", "gana": 2, "prefixes": ["adhi"], "gloss": {"en": "to study, to recite", "hi": "पढ़ना, पाठ करना"}},
+     "formation": "adhi + √i + śānac (present participle)",
+     "sense": {"dict": "mw", "headword": "adhī", "gloss": "to study, learn by heart, read, recite"},
+     "meaning": {"en": "reciting", "hi": "पाठ करता हुआ"}
+    }
+   ],
+   "meaning": {"en": "the one who recites (this) hymn", "hi": "(इस) स्तोत्र का पाठ करने वाला"},
+   "literal": {"en": "going over the hymn, studying the hymn", "hi": "स्तोत्र को दोहराता हुआ, पढ़ता हुआ"},
+   "notes": {
+    "en": "Two words joined: stavam 'the hymn', the thing recited, and adhīyānaḥ 'reciting, studying'. The 'reciting' one is the person the whole verse speaks about: he is the one joined with the six gifts.",
+    "hi": "दो शब्द जुड़े हैं: स्तवम् 'स्तोत्र को', जिसका पाठ होता है, और अधीयानः 'पाठ करता हुआ, पढ़ता हुआ'। यही पाठ करने वाला वह व्यक्ति है जिसकी बात पूरा श्लोक करता है: उसी को छह फल मिलते हैं।"
+   },
+   "alternatives": [
+    {"reading": {"en": "the one who studies (this) hymn", "hi": "(इस) स्तोत्र का अध्ययन करने वाला"}, "note": "swami-krishnananda-vishnu-sahasranama renders 'studies'; sastry and gita-press render 'recites' / पाठ करता."}
+   ],
+   "confidence": "high",
+   "sources": ["mw-stava", "mw-stu", "mw-adhi", "mw-i", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w3": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "श्रद्धा", "iast": "śraddhā"}, {"sa": "भक्ति", "iast": "bhakti"}, {"sa": "समन्वितः", "iast": "samanvitaḥ"}],
+   "components": [
+    {
+     "sa": "श्रद्धा",
+     "iast": "śraddhā",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "श्रद्धा", "iast": "śraddhā"},
+     "sense": {"dict": "mw", "headword": "śraddhā", "gloss": "faith, trust, confidence"},
+     "meaning": {"en": "faith", "hi": "श्रद्धा"}
+    },
+    {
+     "sa": "भक्ति",
+     "iast": "bhakti",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "dhatu", "sa": "भज्", "iast": "bhaj", "gana": 1, "gloss": {"en": "to share, to be devoted to", "hi": "भजना"}},
+     "formation": "√bhaj + ktin (action noun)",
+     "sense": {"dict": "mw", "headword": "bhakti", "gloss": "attachment, devotion, fondness for, devotion to"},
+     "meaning": {"en": "devotion", "hi": "भक्ति"}
+    },
+    {
+     "sa": "समन्वित",
+     "iast": "samanvita",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "इ", "iast": "i", "gana": 2, "prefixes": ["sam", "anu"], "gloss": {"en": "to go along with", "hi": "साथ चलना"}},
+     "formation": "sam + anu + √i + kta",
+     "sense": {"dict": "mw", "headword": "samanvita", "gloss": "fully endowed with, possessing, full of"},
+     "meaning": {"en": "filled", "hi": "भरा हुआ"}
+    }
+   ],
+   "meaning": {"en": "filled with faith and devotion (the one who recites)", "hi": "श्रद्धा और भक्ति से भरा (पाठ करने वाला)"},
+   "aside": {
+    "en": "*Śraddhā* is trust: taking the words as true. *Bhakti* is love and devotion. The promise is for the one who brings both.",
+    "hi": "*श्रद्धा* है भरोसा: वचनों को सच मानना। *भक्ति* है प्रेम और समर्पण। यह वचन उसके लिए है जो दोनों साथ लाता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-shraddha", "mw-bhakti", "mw-samanvita", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w4": {
+   "compound": "c2",
+   "padaccheda": [
+    {"sa": "युज्येत", "iast": "yujyeta"},
+    {"sa": "आत्म", "iast": "ātma"},
+    {"sa": "सुख", "iast": "sukha"},
+    {"sa": "क्षान्ति", "iast": "kṣānti"},
+    {"sa": "श्री", "iast": "śrī"},
+    {"sa": "धृति", "iast": "dhṛti"},
+    {"sa": "स्मृति", "iast": "smṛti"},
+    {"sa": "कीर्तिभिः", "iast": "kīrtibhiḥ"}
+   ],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + ā → ā",
+     "explanation": {"en": "The final a of yujyeta and the long ā of ātma merge into one long ā: yujyeta + ātma → yujyetātma.", "hi": "युज्येत का अन्तिम 'अ' और आत्म का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: युज्येत + आत्म → युज्येतात्म।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "युज्येत",
+     "iast": "yujyeta",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "युज्", "iast": "yuj", "gana": 7, "gloss": {"en": "to join", "hi": "जोड़ना"}},
+     "sense": {"dict": "mw", "headword": "yuj", "gloss": "to be endowed with or possessed of"},
+     "meaning": {"en": "would be joined", "hi": "युक्त हो"}
+    },
+    {
+     "sa": "आत्मन्",
+     "iast": "ātman",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+     "sense": {"dict": "mw", "headword": "ātman", "gloss": "the individual soul, self"},
+     "meaning": {"en": "self", "hi": "आत्मा"}
+    },
+    {
+     "sa": "सुख",
+     "iast": "sukha",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "सुख", "iast": "sukha"},
+     "sense": {"dict": "mw", "headword": "sukha", "gloss": "ease, easiness, comfort, prosperity, pleasure, happiness"},
+     "meaning": {"en": "happiness", "hi": "सुख"}
+    },
+    {
+     "sa": "क्षान्ति",
+     "iast": "kṣānti",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "dhatu", "sa": "क्षम्", "iast": "kṣam", "gana": 1, "gloss": {"en": "to bear, to be patient", "hi": "सहना"}},
+     "formation": "√kṣam + ktin (action noun)",
+     "sense": {"dict": "mw", "headword": "kṣānti", "gloss": "patience, forbearance, endurance"},
+     "meaning": {"en": "patience", "hi": "क्षमा"}
+    },
+    {
+     "sa": "श्री",
+     "iast": "śrī",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+     "sense": {"dict": "mw", "headword": "śrī", "gloss": "prosperity, welfare, good fortune, success"},
+     "meaning": {"en": "good fortune", "hi": "सम्पदा"}
+    },
+    {
+     "sa": "धृति",
+     "iast": "dhṛti",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "dhatu", "sa": "धृ", "iast": "dhṛ", "gana": 1, "gloss": {"en": "to hold, to support", "hi": "धारण करना"}},
+     "formation": "√dhṛ + ktin (action noun)",
+     "sense": {"dict": "mw", "headword": "dhṛti", "gloss": "firmness, constancy, resolution"},
+     "meaning": {"en": "steadiness", "hi": "धैर्य"}
+    },
+    {
+     "sa": "स्मृति",
+     "iast": "smṛti",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "dhatu", "sa": "स्मृ", "iast": "smṛ", "gana": 1, "gloss": {"en": "to remember", "hi": "स्मरण करना"}},
+     "formation": "√smṛ + ktin (action noun)",
+     "sense": {"dict": "mw", "headword": "smṛti", "gloss": "remembrance, reminiscence"},
+     "meaning": {"en": "memory", "hi": "स्मृति"}
+    },
+    {
+     "sa": "कीर्ति",
+     "iast": "kīrti",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "कीर्ति", "iast": "kīrti"},
+     "sense": {"dict": "mw", "headword": "kīrti", "gloss": "good report, fame, renown, glory"},
+     "meaning": {"en": "fame", "hi": "कीर्ति"}
+    }
+   ],
+   "meaning": {"en": "(he, the one who recites) would be joined with happiness within, patience, good fortune, steadiness, memory and fame", "hi": "(वह, पाठ करने वाला) आत्मसुख, क्षमा, सम्पदा, धैर्य, स्मृति और कीर्ति से युक्त हो"},
+   "literal": {"en": "would be joined with the self's happiness, patience, fortune, steadiness, memory and fame", "hi": "आत्मा के सुख, क्षमा, श्री, धैर्य, स्मृति और कीर्ति से जुड़ जाए"},
+   "notes": {
+    "en": "yujyeta is 'would be joined (with)': the verb of joining, turned so that the person is the one joined, said as what would follow. The gifts that come with him are the long word after it, ending in -bhiḥ, 'with'.",
+    "hi": "युज्येत यानी 'जुड़ जाए, युक्त हो': जोड़ने की क्रिया, इस तरह कि व्यक्ति ही जुड़ने वाला है, और यह परिणाम के रूप में कहा गया है। जो फल उससे जुड़ते हैं, वे इसके बाद का लम्बा शब्द हैं, जिसके अन्त में -भिः, 'से', है।"
+   },
+   "alternatives": [
+    {"reading": {"en": "dhṛti as intelligence", "hi": "धृति = बुद्धि"}, "note": "sastry-1927 renders the list as felicity of soul, forgiveness, prosperity, intelligence, memory and fame; MW gives firmness/constancy and also satisfaction, content for dhṛti."},
+    {"reading": {"en": "kṣānti as forgiveness", "hi": "क्षान्ति = क्षमा, क्षमाशीलता"}, "note": "gita-press क्षमा, swami-krishnananda and sastry 'forgiveness'; MW patience, forbearance."}
+   ],
+   "confidence": "high",
+   "sources": ["mw-yuj", "mw-atman", "mw-sukha", "mw-kshanti", "mw-shrii", "mw-dhrti", "mw-smrti", "mw-kirti", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-07", "by": "ai", "action": "Drafted from evidence pack."}]}
+}

@@ -1,0 +1,580 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "mw-vighna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vighna' (SLP1 key: viGna)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viGna"
+   },
+   {
+    "id": "mw-ashraya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āśraya' (SLP1 key: ASraya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ASraya"
+   },
+   {
+    "id": "mw-dvirada",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dvirada' (SLP1 key: dvirada)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dvirada"
+   },
+   {
+    "id": "mw-nighnat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nighnat' (SLP1 key: niGnat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=niGnat"
+   },
+   {
+    "id": "mw-parah",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'paraḥ' (SLP1 key: paraH)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=paraH"
+   },
+   {
+    "id": "mw-parishadya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pāriṣadya' (SLP1 key: pArizadya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pArizadya"
+   },
+   {
+    "id": "mw-satatam",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'satatam' (SLP1 key: satatam)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=satatam"
+   },
+   {
+    "id": "mw-shata",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śata' (SLP1 key: Sata)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Sata"
+   },
+   {
+    "id": "mw-vaktra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vaktra' (SLP1 key: vaktra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vaktra"
+   },
+   {
+    "id": "mw-vishvaksena",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viṣvaksena' (SLP1 key: vizvaksena)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vizvaksena"
+   },
+   {
+    "id": "mw-adi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ādi' (SLP1 key: Adi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Adi"
+   },
+   {
+    "id": "mw-dvi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dvi' (SLP1 key: dvi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dvi"
+   },
+   {
+    "id": "mw-han",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'han' (SLP1 key: han)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=han"
+   },
+   {
+    "id": "mw-rada",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'rada' (SLP1 key: rada)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=rada"
+   },
+   {
+    "id": "mw-shri",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śri' (SLP1 key: Sri)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Sri"
+   },
+   {
+    "id": "mw-tad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tad' (SLP1 key: tad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tad"
+   },
+   {
+    "id": "mw-adya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ādya' (SLP1 key: Adya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Adya"
+   },
+   {
+    "id": "mw-ashri",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āśri' (SLP1 key: ASri)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ASri"
+   },
+   {
+    "id": "mw-ni",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ni' (SLP1 key: ni)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ni"
+   },
+   {
+    "id": "mw-para",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'para' (SLP1 key: para)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=para"
+   },
+   {
+    "id": "mw-parahshata",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'paraḥśata' (SLP1 key: paraHSata)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=paraHSata"
+   },
+   {
+    "id": "mw-parishad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pariṣad' (SLP1 key: parizad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=parizad"
+   },
+   {
+    "id": "mw-sena",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'senā' (SLP1 key: senA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=senA"
+   },
+   {
+    "id": "mw-vishvak",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viṣvak' (SLP1 key: vizvak)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vizvak"
+   },
+   {
+    "id": "mw-yad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yad' (SLP1 key: yad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yad"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v2",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "यस्य", "iast": "yasya"},
+     {"id": "w2", "text": "द्विरदवक्त्राद्याः", "iast": "dviradavaktrādyāḥ"},
+     {"id": "w3", "text": "पारिषद्याः", "iast": "pāriṣadyāḥ"},
+     {"id": "w4", "text": "परः", "iast": "paraḥ"},
+     {"id": "w5", "text": "शतम्", "iast": "śatam"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "विघ्नं", "iast": "vighnaṃ"},
+     {"id": "w7", "text": "निघ्नन्ति", "iast": "nighnanti"},
+     {"id": "w8", "text": "सततं", "iast": "satataṃ"},
+     {"id": "w9", "text": "विष्वक्सेनं", "iast": "viṣvaksenaṃ"},
+     {"id": "w10", "text": "तमाश्रये", "iast": "tamāśraye"}
+    ],
+    "end": "॥ २ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "यस्य", "iast": "yasya"}],
+    "components": [
+     {
+      "sa": "यस्य",
+      "iast": "yasya",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+      "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what"},
+      "meaning": {"en": "whose", "hi": "जिसके"}
+     }
+    ],
+    "meaning": {"en": "whose (i.e. Viṣvaksena's)", "hi": "जिनके, अर्थात् विष्वक्सेन के"},
+    "notes": {
+     "en": "The relative 'whose' opens the verse; its partner tam 'that (one)' closes it, and only then is the name Viṣvaksena given.",
+     "hi": "'जिनके' से श्लोक खुलता है और उसका जोड़ीदार 'तम्' ('उन') उसे बन्द करता है; नाम विष्वक्सेन वहीं अन्त में आता है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-yad", "mw-tad", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "द्विरद", "iast": "dvirada"}, {"sa": "वक्त्र", "iast": "vaktra"}, {"sa": "आद्याः", "iast": "ādyāḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "The final a of vaktra and the opening ā of ādyāḥ merge into one long ā: vaktra + ādyāḥ → vaktrādyāḥ.",
+       "hi": "वक्त्र का अन्तिम 'अ' और आद्याः का आरम्भिक 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: वक्त्र + आद्याः → वक्त्राद्याः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "द्विरद",
+      "iast": "dvirada",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "द्विरद", "iast": "dvirada"},
+      "sense": {"dict": "mw", "headword": "dvirada", "gloss": "an elephant"},
+      "meaning": {"en": "elephant", "hi": "हाथी"}
+     },
+     {
+      "sa": "वक्त्र",
+      "iast": "vaktra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "वक्त्र", "iast": "vaktra"},
+      "sense": {"dict": "mw", "headword": "vaktra", "gloss": "the mouth, face"},
+      "meaning": {"en": "face", "hi": "मुख"}
+     },
+     {
+      "sa": "आद्य",
+      "iast": "ādya",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "आद्य", "iast": "ādya"},
+      "sense": {"dict": "mw", "headword": "ādya", "gloss": "being at the beginning, first"},
+      "meaning": {"en": "first", "hi": "प्रथम"}
+     }
+    ],
+    "meaning": {"en": "with the elephant-faced one at their head", "hi": "गजमुख आदि, जिनमें गजमुख सबसे आगे हैं"},
+    "literal": {"en": "having the elephant-faced one as the first", "hi": "जिनमें हाथी के मुख वाले पहले हैं"},
+    "aside": {"en": "Dvirada, 'two-tusked', is a poet's word for the elephant: dvi 'two' + rada 'tusk'.", "hi": "द्विरद, 'दो दाँतों वाला', हाथी के लिए कवियों का शब्द है: द्वि 'दो' + रद 'दाँत'।"},
+    "confidence": "high",
+    "sources": ["mw-dvirada", "mw-dvi", "mw-rada", "mw-vaktra", "mw-adya", "mw-adi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "पारिषद्याः", "iast": "pāriṣadyāḥ"}],
+    "components": [
+     {
+      "sa": "पारिषद्य",
+      "iast": "pāriṣadya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पारिषद्य", "iast": "pāriṣadya"},
+      "formation": "pariṣad + ya (belonging to an assembly)",
+      "sense": {"dict": "mw", "headword": "pāriṣadya", "gloss": "a member of an assembly"},
+      "meaning": {"en": "attendant", "hi": "पार्षद"}
+     }
+    ],
+    "meaning": {"en": "attendants (of Viṣvaksena)", "hi": "पार्षद, सेवक (विष्वक्सेन के)"},
+    "literal": {"en": "members of his assembly", "hi": "सभा के सदस्य"},
+    "confidence": "high",
+    "sources": ["mw-parishadya", "mw-parishad", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "परः", "iast": "paraḥ"}],
+    "components": [
+     {
+      "sa": "परः",
+      "iast": "paraḥ",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "परस्", "iast": "paras"},
+      "sense": {"dict": "mw", "headword": "paraḥśata", "gloss": "more than 100"},
+      "meaning": {"en": "beyond", "hi": "अधिक"}
+     }
+    ],
+    "meaning": {"en": "more than (a hundred)", "hi": "(सौ से) अधिक"},
+    "notes": {
+     "en": "paraḥ śatam reads as 'beyond a hundred'; the same idea is also written as one word, paraḥśata, 'more than a hundred'.",
+     "hi": "परः शतम् का अर्थ है 'सौ से परे'; यही बात एक शब्द परःशत ('सौ से अधिक') के रूप में भी लिखी जाती है।"
+    },
+    "aside": {"en": "Not a head count. 'More than a hundred' simply means very many, a host too large to number.", "hi": "यह गिनती नहीं है। 'सौ से अधिक' का अर्थ है बहुत सारे, इतना बड़ा दल कि गिना न जा सके।"},
+    "confidence": "medium",
+    "sources": ["mw-parahshata", "mw-parah", "mw-para", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "शतम्", "iast": "śatam"}],
+    "components": [
+     {
+      "sa": "शत",
+      "iast": "śata",
+      "pos": "numeral",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "शत", "iast": "śata"},
+      "sense": {"dict": "mw", "headword": "śata", "gloss": "a hundred"},
+      "meaning": {"en": "hundred", "hi": "सौ"}
+     }
+    ],
+    "meaning": {"en": "a hundred", "hi": "सौ"},
+    "confidence": "high",
+    "sources": ["mw-shata", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "विघ्नम्", "iast": "vighnam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m becomes the nasal dot (ṃ) before the n of nighnanti (next word): vighnam + nighnanti → vighnaṃ nighnanti.",
+       "hi": "अन्तिम 'म्' अगले शब्द (निघ्नन्ति) के 'न' से पहले अनुस्वार (ं) बन जाता है: विघ्नम् + निघ्नन्ति → विघ्नं निघ्नन्ति।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विघ्न",
+      "iast": "vighna",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "हन्", "iast": "han", "gana": 2, "prefixes": ["vi"], "gloss": {"en": "to strike", "hi": "मारना"}},
+      "sense": {"dict": "mw", "headword": "vighna", "gloss": "an obstacle, impediment, hindrance"},
+      "meaning": {"en": "obstacle", "hi": "विघ्न"}
+     }
+    ],
+    "meaning": {"en": "obstacles, every hindrance", "hi": "विघ्नों को, हर बाधा को"},
+    "notes": {
+     "en": "vighna and nighnanti come from the same root han 'to strike': the attendants strike down what strikes at us. The sound play vighnaṃ nighnanti is part of the line's force.",
+     "hi": "विघ्न और निघ्नन्ति एक ही धातु हन् ('मारना') से हैं: जो हमें रोकता है, पार्षद उसी को मार गिराते हैं। 'विघ्नं निघ्नन्ति' की ध्वनि-समानता पंक्ति को बल देती है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-vighna", "mw-han", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "निघ्नन्ति", "iast": "nighnanti"}],
+    "components": [
+     {
+      "sa": "निघ्नन्ति",
+      "iast": "nighnanti",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "हन्", "iast": "han", "gana": 2, "prefixes": ["ni"], "gloss": {"en": "to strike, to destroy", "hi": "मारना, नष्ट करना"}},
+      "sense": {"dict": "mw", "headword": "nighnat", "gloss": "slaying, killing"},
+      "meaning": {"en": "strike down", "hi": "नष्ट करते हैं"}
+     }
+    ],
+    "meaning": {"en": "(they) strike down, destroy", "hi": "(वे) नष्ट करते हैं"},
+    "confidence": "high",
+    "sources": ["mw-han", "mw-nighnat", "mw-ni", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "सततम्", "iast": "satatam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m becomes the nasal dot (ṃ) before the v of viṣvaksena (next word): satatam + viṣvaksenam → satataṃ viṣvaksenam.",
+       "hi": "अन्तिम 'म्' अगले शब्द (विष्वक्सेनम्) के 'व' से पहले अनुस्वार (ं) बन जाता है: सततम् + विष्वक्सेनम् → सततं विष्वक्सेनम्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सततम्",
+      "iast": "satatam",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "सतत", "iast": "satata"},
+      "sense": {"dict": "mw", "headword": "satatam", "gloss": "constantly, always, ever"},
+      "meaning": {"en": "always", "hi": "सदा"}
+     }
+    ],
+    "meaning": {"en": "always, at every moment", "hi": "निरन्तर, सदा"},
+    "confidence": "high",
+    "sources": ["mw-satatam", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w9": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "विष्वक्", "iast": "viṣvak"}, {"sa": "सेनम्", "iast": "senam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m becomes the nasal dot (ṃ) before the t of tam (next word): viṣvaksenam + tam → viṣvaksenaṃ tam.",
+       "hi": "अन्तिम 'म्' अगले शब्द (तम्) के 'त' से पहले अनुस्वार (ं) बन जाता है: विष्वक्सेनम् + तम् → विष्वक्सेनं तम्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विष्वक्",
+      "iast": "viṣvak",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "विष्वञ्च्", "iast": "viṣvañc"},
+      "sense": {"dict": "mw", "headword": "viṣvak", "gloss": "in all directions, all around, everywhere"},
+      "meaning": {"en": "everywhere", "hi": "सब ओर"}
+     },
+     {
+      "sa": "सेना",
+      "iast": "senā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "सेना", "iast": "senā"},
+      "sense": {"dict": "mw", "headword": "senā", "gloss": "an army"},
+      "meaning": {"en": "army", "hi": "सेना"}
+     }
+    ],
+    "meaning": {"en": "Viṣvaksena, Viṣṇu's attendant", "hi": "विष्वक्सेन को, विष्णु के पार्षद को"},
+    "literal": {"en": "the one whose armies go everywhere", "hi": "जिनकी सेना सब ओर जाती है, उनको"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-vishvaksena", "mw-vishvak", "mw-sena", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "तम्", "iast": "tam"}, {"sa": "आश्रये", "iast": "āśraye"}],
+    "components": [
+     {
+      "sa": "तम्",
+      "iast": "tam",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+      "sense": {"dict": "mw", "headword": "tad", "gloss": "he, that"},
+      "meaning": {"en": "that", "hi": "उन"}
+     },
+     {
+      "sa": "आश्रये",
+      "iast": "āśraye",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "श्रि", "iast": "śri", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to seek refuge in", "hi": "शरण लेना"}},
+      "sense": {"dict": "mw", "headword": "āśri", "gloss": "to seek refuge in"},
+      "meaning": {"en": "I take refuge", "hi": "शरण लेता हूँ"}
+     }
+    ],
+    "meaning": {"en": "in that (Viṣvaksena) I take refuge", "hi": "उन (विष्वक्सेन) की मैं शरण लेता हूँ"},
+    "notes": {
+     "en": "tam āśraye written together: the final m simply runs on into the vowel ā, with no change. tam 'that one' answers yasya 'whose' at the start of the verse.",
+     "hi": "तम् आश्रये एक साथ लिखे गए हैं: अन्तिम 'म्' बिना बदले आगे के 'आ' से जुड़ जाता है। 'तम्' ('उन') श्लोक के आरम्भ के 'यस्य' ('जिनके') का उत्तर है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-tad", "mw-ashri", "mw-shri", "mw-ashraya", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "यस्य",
+    "iast": "yasya",
+    "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p3"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "द्विरदवक्त्राद्याः",
+    "iast": "dviradavaktrādyāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "द्विरदवक्त्राद्य", "iast": "dviradavaktrādya"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "viśeṣaṇa",
+    "head": "p3"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "पारिषद्याः",
+    "iast": "pāriṣadyāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "पारिषद्य", "iast": "pāriṣadya"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "kartā",
+    "head": "p7"
+   },
+   {"id": "p4", "words": ["w4"], "sa": "परः", "iast": "paraḥ", "morph": {"type": "avyaya"}, "role": "viśeṣaṇa", "head": "p5"},
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "शतम्",
+    "iast": "śatam",
+    "morph": {"type": "subanta", "stem": {"sa": "शत", "iast": "śata"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p3"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "विघ्नम्",
+    "iast": "vighnam",
+    "morph": {"type": "subanta", "stem": {"sa": "विघ्न", "iast": "vighna"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p7"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "निघ्नन्ति",
+    "iast": "nighnanti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "हन्", "iast": "han", "gana": 2}, "prefixes": ["ni"], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {"id": "p8", "words": ["w8"], "sa": "सततम्", "iast": "satatam", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p7"},
+   {
+    "id": "p9",
+    "words": ["w9"],
+    "sa": "विष्वक्सेनम्",
+    "iast": "viṣvaksenam",
+    "morph": {"type": "subanta", "stem": {"sa": "विष्वक्सेन", "iast": "viṣvaksena"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p11"
+   },
+   {
+    "id": "p10",
+    "words": ["w10"],
+    "sa": "तम्",
+    "iast": "tam",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p9"
+   },
+   {
+    "id": "p11",
+    "words": ["w10"],
+    "sa": "आश्रये",
+    "iast": "āśraye",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "श्रि", "iast": "śri", "gana": 1}, "prefixes": ["ā"], "lakara": "laṭ", "prayoga": "kartari", "person": 1, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w2"],
+    "iast": "dvi-rada-vaktra-ādya",
+    "type": "bahuvrīhi",
+    "structure": "(((dvi-rada)-vaktra)-ādya)",
+    "vigraha": "द्वौ रदौ यस्य सः द्विरदः, द्विरदस्य वक्त्रम् इव वक्त्रं यस्य सः द्विरदवक्त्रः, द्विरदवक्त्रः आद्यः येषां ते",
+    "meaning": {"en": "those of whom the elephant-faced one is the first", "hi": "वे, जिनमें गजमुख सबसे पहले हैं"},
+    "note": {
+     "en": "Three layers, each describing someone by what he has: dvi-rada 'two-tusked', the elephant; dvirada-vaktra 'he whose face is an elephant's'; and the whole, 'they who have the elephant-faced one as their first'. It describes the attendants, and the elephant-faced one is counted among them.",
+     "hi": "तीन परतें, हर एक किसी का वर्णन उसकी किसी विशेषता से करती है: द्वि-रद 'दो दाँतों वाला', हाथी; द्विरद-वक्त्र 'जिसका मुख हाथी का है'; और पूरा शब्द, 'वे जिनमें गजमुख पहले हैं'। यह पार्षदों का वर्णन है, और गजमुख भी उन्हीं में गिने जाते हैं।"
+    }
+   },
+   "c2": {
+    "members": ["w9"],
+    "iast": "viṣvak-sena",
+    "type": "bahuvrīhi",
+    "vigraha": "विष्वक् सेना यस्य सः",
+    "meaning": {"en": "he whose armies go everywhere, Viṣvaksena", "hi": "जिनकी सेना सब ओर जाती है, विष्वक्सेन"},
+    "note": {
+     "en": "viṣvak 'in all directions' + senā 'army'; at the end of the name senā shortens to sena. Used as a proper name.",
+     "hi": "विष्वक् 'सब दिशाओं में' + सेना 'सेना'; नाम के अन्त में सेना 'सेन' हो जाता है। यह व्यक्तिवाचक नाम है।"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,648 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-bhu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhū' (SLP1 key: BU)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BU"
+   },
+   {
+    "id": "mw-yaj",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yaj' (SLP1 key: yaj)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yaj"
+   },
+   {
+    "id": "mw-anga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aṅga' (SLP1 key: aNga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aNga"
+   },
+   {
+    "id": "mw-pati",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pati' (SLP1 key: pati)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pati"
+   },
+   {
+    "id": "mw-vah",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vah' (SLP1 key: vah)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vah"
+   },
+   {
+    "id": "mw-tara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tāra' (SLP1 key: tAra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tAra"
+   },
+   {
+    "id": "mw-bhur",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhūr' (SLP1 key: BUr)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BUr"
+   },
+   {
+    "id": "mw-yajna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yajña' (SLP1 key: yajYa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yajYa"
+   },
+   {
+    "id": "mw-vahana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vāhana' (SLP1 key: vAhana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vAhana"
+   },
+   {
+    "id": "mw-tr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tṝ' (SLP1 key: tF)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tF"
+   },
+   {
+    "id": "mw-yajvan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yajvan' (SLP1 key: yajvan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yajvan"
+   },
+   {
+    "id": "mw-savitr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'savitṛ' (SLP1 key: savitf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=savitf"
+   },
+   {
+    "id": "mw-bhuvas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhuvas' (SLP1 key: Buvas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Buvas"
+   },
+   {
+    "id": "mw-prapitamaha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prapitāmaha' (SLP1 key: prapitAmaha)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=prapitAmaha"
+   },
+   {
+    "id": "mw-yajnapati",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yajñapati' (SLP1 key: yajYapati)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yajYapati"
+   },
+   {
+    "id": "mw-yajnavahana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yajñavāhana' (SLP1 key: yajYavAhana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yajYavAhana"
+   },
+   {
+    "id": "mw-pitamaha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pitāmaha' (SLP1 key: pitAmaha)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pitAmaha"
+   },
+   {
+    "id": "mw-svar",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'svar' (SLP1 key: svar)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=svar"
+   },
+   {
+    "id": "mw-taru",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'taru' (SLP1 key: taru)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=taru"
+   },
+   {
+    "id": "mw-yajnanga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yajñāṅga' (SLP1 key: yajYANga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yajYANga"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v133",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "भूर्भुवःस्वस्तरुस्तारः", "iast": "bhūrbhuvaḥsvastarustāraḥ"}, {"id": "w2", "text": "सविता", "iast": "savitā"}, {"id": "w3", "text": "प्रपितामहः", "iast": "prapitāmahaḥ"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "यज्ञो", "iast": "yajño"},
+     {"id": "w5", "text": "यज्ञपतिर्यज्वा", "iast": "yajñapatiryajvā"},
+     {"id": "w6", "text": "यज्ञाङ्गो", "iast": "yajñāṅgo"},
+     {"id": "w7", "text": "यज्ञवाहनः", "iast": "yajñavāhanaḥ"}
+    ],
+    "end": "॥ १३३ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1"],
+    "kind": "context",
+    "body": {
+     "en": "Three short words are said before the Gāyatrī in daily prayer: *bhūḥ*, *bhuvaḥ*, *svaḥ*, the earth, the air above it and heaven, the three worlds. Here they join *taru*, 'tree', in a single name: the Tree of the three worlds. Tradition hears it two ways. The three words hold the essence of the three Vedas, and with them and offerings in the fire one crosses all three worlds. Or the tree is the round of birth and death in those worlds, and He is that tree.",
+     "hi": "दैनिक प्रार्थना में गायत्री से पहले तीन छोटे शब्द बोले जाते हैं: *भूः*, *भुवः*, *स्वः*, यानी पृथ्वी, उसके ऊपर का आकाश और स्वर्ग, तीनों लोक। यहाँ वे *तरु*, 'वृक्ष', के साथ मिलकर एक नाम बनते हैं: तीनों लोकों का वृक्ष। परम्परा इसे दो तरह सुनती है। ये तीन शब्द तीनों वेदों का सार हैं, और इनसे तथा अग्नि में आहुतियों से मनुष्य तीनों लोकों को पार करता है। या यह वृक्ष उन लोकों में जन्म-मृत्यु का चक्र है, और वह वृक्ष वे ही हैं।"
+    },
+    "citations": [
+     {"source": "mw-svar", "locator": "MW 4. svar, p. 1281,2", "quote": "svar is pronounced after om and before the Gāyatrī by every Brāhman on beginning his daily prayers"},
+     {"source": "mw-bhur", "locator": "MW bhūr, p. 763,3", "quote": "one of the 3 Vyāhṛtis (q.v.), ‘the earth’"},
+     {"source": "mw-bhuvas", "locator": "MW bhuvas, p. 760,3", "quote": "the air, atmosphere"},
+     {"source": "mw-taru", "locator": "MW 2. taru, p. 439,2", "quote": "a tree"},
+     {
+      "source": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+      "locator": "name 967",
+      "quote": "which are, as it were, the essence of the three Vedas; by means of these, and through oblations (into fire) one crosses the three worlds"
+     },
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 967", "quote": "Or it means the tree of 'Samsara of the worlds Bha, Bhuva and Sva"},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name ९६७", "quote": "संसारबृक्षस्वरूप"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 104, name 967", "quote": "are the essence of the Veda; He is the tree (Taru) from which they spring"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w4", "w5", "w6", "w7"],
+    "kind": "theology",
+    "body": {
+     "en": "Five names, one sacrifice, and He takes every part in it. He is *yajña*, the rite itself, and *yajña-pati*, its lord: in the Gītā He says He enjoys every sacrifice and rules over them all. He is *yajvan*, the one who performs it. In the traditional explanation *yajñāṅga* is the Boar whose body is the rite: the Vedas His feet, the sacrificial post His jaws, the fire His tongue; and *yajña-vāhana* carries each rite on to its fruit.",
+     "hi": "पाँच नाम, एक यज्ञ, और उसका हर भाग वे ही हैं। वे *यज्ञ* हैं, स्वयं अनुष्ठान, और *यज्ञपति*, उसके स्वामी: गीता में वे कहते हैं कि सब यज्ञों के भोक्ता और स्वामी वही हैं। वे *यज्वा* हैं, यज्ञ करनेवाले। परम्परागत व्याख्या में *यज्ञाङ्ग* वराह हैं, जिनका शरीर ही यज्ञ है: वेद उनके चरण, यूप उनके जबड़े, अग्नि उनकी जीभ; और *यज्ञवाहन* हर यज्ञ को उसके फल तक पहुँचाते हैं।"
+    },
+    "citations": [
+     {"source": "mw-yajna", "locator": "MW yajña, p. 839,2", "quote": "act of worship or devotion, offering, oblation, sacrifice"},
+     {"source": "mw-yajnapati", "locator": "MW yajñapati, p. 839,3", "quote": "N. of Soma and Viṣṇu"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 972", "quote": "I am the enjoyer of all the sacrifices and also the Lord of them."},
+     {"source": "mw-yajvan", "locator": "MW yajvan, p. 840,3", "quote": "worshipping, a worshipper, sacrificer"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 973", "quote": "As he is also the performer of the sacrifice."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 974", "quote": "In his incarnation as Varaha or boar."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 974", "quote": "The Vedas are his feet, the sacrificial post is his jaws"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 104, name 974", "quote": "All the parts of His body as the Cosmic Boar are identified with the parts of a Yajña."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 975", "quote": "Or as he fulfils all the sacrifices that produce results."}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "Bhūrbhuvaḥsvastaru, the Tree of earth, sky and heaven; Tāra, who carries across;"},
+      {"refs": ["w2"], "text": "Savitā, who rouses and gives life;"},
+      {"refs": ["w3"], "text": "Prapitāmaha, the Great-grandfather;"}
+     ],
+     [
+      {"refs": ["w4"], "text": "Yajña, the Sacrifice;"},
+      {"refs": ["w5"], "text": "Yajñapati, Lord of the sacrifice; Yajvā, the Sacrificer;"},
+      {"refs": ["w6"], "text": "Yajñāṅga, whose limbs are the sacrifice;"},
+      {"refs": ["w7"], "text": "and Yajñavāhana, the Carrier of the sacrifice."}
+     ]
+    ],
+    "bhavartha": "He is the tree of the three worlds, earth, sky and heaven, and He carries us across. He is Savitā, who wakes the world and gives it life, and He is the Great-grandfather. He is the sacrifice itself and its lord; He is the one who offers it; the sacrifice is His very body, and He is the one who carries it."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "भूर्भुवःस्वस्तरु (पृथ्वी, आकाश और स्वर्ग के वृक्ष), तार (पार उतारनेवाले),"},
+      {"refs": ["w2"], "text": "सविता (जगानेवाले और जीवन देनेवाले),"},
+      {"refs": ["w3"], "text": "प्रपितामह (परदादा),"}
+     ],
+     [
+      {"refs": ["w4"], "text": "यज्ञ (स्वयं यज्ञ),"},
+      {"refs": ["w5"], "text": "यज्ञपति (यज्ञ के स्वामी), यज्वा (यज्ञ करनेवाले),"},
+      {"refs": ["w6"], "text": "यज्ञाङ्ग (यज्ञ ही जिनके अंग हैं)"},
+      {"refs": ["w7"], "text": "और यज्ञवाहन (यज्ञ को वहन करनेवाले)"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "वे तीनों लोकों, पृथ्वी, आकाश और स्वर्ग, के वृक्ष हैं, और वे हमें पार उतारते हैं। वे सविता हैं, जो संसार को जगाकर जीवन देते हैं, और वे परदादा हैं। वे स्वयं यज्ञ हैं और यज्ञ के स्वामी भी; यज्ञ करनेवाले भी वही हैं; यज्ञ ही उनका शरीर है, और यज्ञ को वहन करनेवाले भी वही हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "भूः", "iast": "bhūḥ"}, {"sa": "भुवः", "iast": "bhuvaḥ"}, {"sa": "स्वः", "iast": "svaḥ"}, {"sa": "तरुः", "iast": "taruḥ"}, {"sa": "तारः", "iast": "tāraḥ"}],
+    "compound": "c1",
+    "sandhi": [
+     {
+      "name": "r before a voiced sound",
+      "rule": "r + voiced consonant → r",
+      "explanation": {
+       "en": "bhūr keeps its r before the bh of bhuvaḥ (it turns to ḥ only at a pause): bhūr + bhuvaḥ → bhūrbhuvaḥ.",
+       "hi": "भूर् का 'र्' आगे के 'भ' (भुवः) से पहले बना रहता है (विराम पर ही वह 'ः' बनता है): भूर् + भुवः → भूर्भुवः।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "s + s → ḥs",
+      "explanation": {
+       "en": "The final s of bhuvas turns to ḥ before the s of svar: bhuvas + svar → bhuvaḥsvar (also written bhuvassvar).",
+       "hi": "भुवस् का अन्तिम 'स्' आगे के 'स' (स्वर्) से पहले 'ः' बन जाता है: भुवस् + स्वर् → भुवःस्वर् (भुवस्स्वर् भी लिखा जाता है)।"
+      }
+     },
+     {
+      "name": "visarga → s",
+      "rule": "r + t → st",
+      "explanation": {"en": "The final r of svar becomes s before the t of taru: svar + taru → svastaru.", "hi": "स्वर् का अन्तिम 'र्' आगे के 'त' (तरु) से पहले 'स्' बन जाता है: स्वर् + तरु → स्वस्तरु।"}
+     },
+     {
+      "name": "visarga → s",
+      "rule": "uḥ + t → ust",
+      "explanation": {"en": "Final -uḥ of taruḥ becomes -us before the t of tāraḥ: taruḥ + tāraḥ → tarustāraḥ.", "hi": "तरुः का अन्तिम '-उः' आगे के 'त' (तारः) से पहले '-उस्' बन जाता है: तरुः + तारः → तरुस्तारः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "भूर्",
+      "iast": "bhūr",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "भूर्", "iast": "bhūr"},
+      "sense": {"dict": "mw", "headword": "bhūr", "gloss": "one of the 3 Vyāhṛtis, 'the earth'"},
+      "meaning": {"en": "earth", "hi": "पृथ्वी"}
+     },
+     {
+      "sa": "भुवस्",
+      "iast": "bhuvas",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "भुवस्", "iast": "bhuvas"},
+      "sense": {"dict": "mw", "headword": "bhuvas", "gloss": "the air, atmosphere"},
+      "meaning": {"en": "sky", "hi": "आकाश"}
+     },
+     {
+      "sa": "स्वर्",
+      "iast": "svar",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "स्वर्", "iast": "svar"},
+      "sense": {"dict": "mw", "headword": "svar", "gloss": "bright space or sky, heaven"},
+      "meaning": {"en": "heaven", "hi": "स्वर्ग"}
+     },
+     {
+      "sa": "तरु",
+      "iast": "taru",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "तरु", "iast": "taru"},
+      "sense": {"dict": "mw", "headword": "taru", "gloss": "a tree"},
+      "meaning": {"en": "tree", "hi": "वृक्ष"}
+     },
+     {
+      "sa": "तार",
+      "iast": "tāra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "तॄ", "iast": "tṝ", "gana": 1, "gloss": {"en": "to cross over", "hi": "पार करना"}},
+      "formation": "√tṝ, causative tāray- + ac (the one who does it)",
+      "sense": {"dict": "mw", "headword": "tāra", "gloss": "carrying across, a saviour, protector"},
+      "meaning": {"en": "saviour", "hi": "तारनेवाले"}
+     }
+    ],
+    "meaning": {
+     "en": "Bhūrbhuvaḥsvastaru, the Tree of earth, sky and heaven, and Tāra, the One who carries across, i.e. Viṣṇu",
+     "hi": "भूर्भुवःस्वस्तरु, पृथ्वी, आकाश और स्वर्ग के वृक्ष, और तार, पार उतारनेवाले, अर्थात् विष्णु"
+    },
+    "epithet": true,
+    "aside": {
+     "en": "*Tāra*, 'the one who carries across', came before with *Tāraṇa* ([verse 66](#v66-a1)): in the traditional explanation He carries us over the ocean of birth and death. *Tāra* is also a name of *om*.",
+     "hi": "*तार*, 'पार उतारनेवाले', पहले *तारण* के साथ आया था ([श्लोक ६६](#v66-a1)): परम्परागत व्याख्या में वे हमें जन्म-मृत्यु के सागर से पार ले जाते हैं। *तार* *ॐ* का भी नाम है।"
+    },
+    "notes": {
+     "en": "Two names in one written word: bhūrbhuvaḥsvastaruḥ (967) and tāraḥ (968). bhūr, bhuvas and svar are the three sacred words said before the Gāyatrī; they stay unchanged inside the name.",
+     "hi": "एक लिखे शब्द में दो नाम: भूर्भुवःस्वस्तरुः (९६७) और तारः (९६८)। भूर्, भुवस् और स्वर् गायत्री से पहले बोले जानेवाले तीन पवित्र शब्द हैं; नाम के भीतर वे बिना बदले रहते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Bhūrbhuvaḥsvastaru, He who takes beings across the three worlds through the three sacred words", "hi": "भूः, भुवः, स्वः इन तीन व्याहृतियों से तीनों लोकों के पार ले जानेवाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 967. The traditional explanation."
+     },
+     {
+      "reading": {"en": "Bhūrbhuvaḥsvastaru, the tree of the round of birth and death in the three worlds", "hi": "तीनों लोकों में व्याप्त संसार-वृक्ष"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 967 (second reading); gita-press-vishnu-sahasranama-hindi name 967 (संसारबृक्षस्वरूप). The traditional explanation."
+     },
+     {
+      "reading": {"en": "Bhūrbhuvaḥsvastaru, the tree from which the three sacred words spring", "hi": "वह वृक्ष जिससे तीनों व्याहृतियाँ निकलती हैं"},
+      "note": "swami-krishnananda-vishnu-sahasranama name 967."
+     },
+     {
+      "reading": {"en": "Tāra, the Saviour from the ocean of birth and death; or Om", "hi": "संसार-सागर से पार उतारनेवाले; या प्रणव"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 968; swami-krishnananda-vishnu-sahasranama name 968; gita-press-vishnu-sahasranama-hindi name 968. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-bhur",
+     "mw-bhu",
+     "mw-bhuvas",
+     "mw-svar",
+     "mw-taru",
+     "mw-tara",
+     "mw-tr",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "wikisource-vishnu-sahasranama-stotram",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254"
+    ]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "सविता", "iast": "savitā"}],
+    "meaning": {"en": "Savitā, the sun who rouses and gives life, i.e. Viṣṇu", "hi": "सविता, जगानेवाले और जीवन देनेवाले सूर्य, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Savitā*, the sun who rouses and gives life, came a few verses back among four names for the sun ([verse 123](#v123-a2)). Here it sits beside the Great-grandfather, and tradition reads it as the father of all.",
+     "hi": "*सविता*, जगानेवाले और जीवन देनेवाले सूर्य, कुछ श्लोक पहले सूर्य के चार नामों में आए थे ([श्लोक १२३](#v123-a2))। यहाँ यह नाम परदादा के पास है, और परम्परा इसे सबके पिता के रूप में पढ़ती है।"
+    },
+    "notes": {
+     "en": "Name 969. The same name as name 884 in verse 123. A single witness of the southern epic text has sapitā here, most likely a slip; every other witness reads savitā.",
+     "hi": "नाम ९६९। यही नाम श्लोक १२३ में नाम ८८४ के रूप में आया है। दक्षिणी महाभारत की एक पाण्डुलिपि यहाँ 'सपिता' पढ़ती है, जो सम्भवतः लिखने की भूल है; बाकी सब प्रतियाँ 'सविता' पढ़ती हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Savitā, the Father of all, He who brings forth all the worlds", "hi": "सबको उत्पन्न करनेवाले पिता"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 969 ('The father (Savita). Of all.'); swami-krishnananda-vishnu-sahasranama name 969; gita-press-vishnu-sahasranama-hindi name 969. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-savitr", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "mbh-kumbhakonam-13-254"],
+    "same_as": "vishnu-sahasranama/v123/w5"
+   },
+   "w3": {
+    "padaccheda": [{"sa": "प्रपितामहः", "iast": "prapitāmahaḥ"}],
+    "components": [
+     {"sa": "प्र", "iast": "pra", "pos": "prefix", "root": {"kind": "pratipadika", "sa": "प्र", "iast": "pra"}, "meaning": {"en": "great-", "hi": "पर-"}},
+     {
+      "sa": "पितामह",
+      "iast": "pitāmaha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पितामह", "iast": "pitāmaha"},
+      "sense": {"dict": "mw", "headword": "pitāmaha", "gloss": "a paternal grandfather; N. of Brahmā"},
+      "meaning": {"en": "grandfather", "hi": "दादा"}
+     }
+    ],
+    "meaning": {"en": "Prapitāmaha, the Great-grandfather, i.e. Viṣṇu", "hi": "प्रपितामह, परदादा, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Pitāmaha*, 'grandfather', is a name of Brahmā; *pra* takes it one step further back. Tradition explains: He is the father even of Brahmā, the Grandfather.",
+     "hi": "*पितामह*, 'दादा', ब्रह्मा का नाम है; *प्र* उसे एक पीढ़ी और पीछे ले जाता है। परम्परा समझाती है: वे पितामह ब्रह्मा के भी पिता हैं।"
+    },
+    "notes": {"en": "Name 970. The same word is used as a name of Kṛṣṇa and of Brahmā in the epic.", "hi": "नाम ९७०। महाभारत में यही शब्द कृष्ण और ब्रह्मा दोनों का नाम है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "Prapitāmaha, the father even of Brahmā the Grandfather", "hi": "पितामह ब्रह्मा के भी पिता"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 970; swami-krishnananda-vishnu-sahasranama name 970; gita-press-vishnu-sahasranama-hindi name 970. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-prapitamaha", "mw-pitamaha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "यज्ञः", "iast": "yajñaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "Final -aḥ of yajñaḥ becomes -o before the y of yajñapatiḥ: yajñaḥ + yajñapatiḥ → yajño yajñapatiḥ.",
+       "hi": "यज्ञः का अन्तिम '-अः' आगे के 'य' (यज्ञपतिः) से पहले '-ओ' बन जाता है: यज्ञः + यज्ञपतिः → यज्ञो यज्ञपतिः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "यज्ञ",
+      "iast": "yajña",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यज्", "iast": "yaj", "gana": 1, "gloss": {"en": "to worship, to offer", "hi": "पूजा करना, आहुति देना"}},
+      "formation": "√yaj + naṅ (action noun)",
+      "sense": {"dict": "mw", "headword": "yajña", "gloss": "act of worship or devotion, offering, oblation, sacrifice"},
+      "meaning": {"en": "sacrifice", "hi": "यज्ञ"}
+     }
+    ],
+    "meaning": {"en": "Yajña, the Sacrifice, i.e. Viṣṇu", "hi": "यज्ञ, स्वयं यज्ञ, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 971. The same name came earlier ([verse 77](#v77-a1)). It names the rite itself, not one who has it.",
+     "hi": "नाम ९७१। यही नाम पहले भी आया है ([श्लोक ७७](#v77-a1))। यह स्वयं अनुष्ठान का नाम है, यज्ञवाले का नहीं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Yajña, He who has the form of the sacrifice", "hi": "यज्ञस्वरूप"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 971; swami-krishnananda-vishnu-sahasranama name 971; gita-press-vishnu-sahasranama-hindi name 971."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-yajna", "mw-yaj", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "यज्ञ", "iast": "yajña"}, {"sa": "पतिः", "iast": "patiḥ"}, {"sa": "यज्वा", "iast": "yajvā"}],
+    "compound": "c2",
+    "sandhi": [
+     {
+      "name": "visarga → r",
+      "rule": "iḥ + voiced consonant → ir",
+      "explanation": {
+       "en": "Final -iḥ of yajñapatiḥ becomes -ir before the y of yajvā: yajñapatiḥ + yajvā → yajñapatiryajvā.",
+       "hi": "यज्ञपतिः का अन्तिम '-इः' आगे के 'य' (यज्वा) से पहले '-इर्' बन जाता है: यज्ञपतिः + यज्वा → यज्ञपतिर्यज्वा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "यज्ञ",
+      "iast": "yajña",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यज्", "iast": "yaj", "gana": 1, "gloss": {"en": "to worship, to offer", "hi": "पूजा करना, आहुति देना"}},
+      "formation": "√yaj + naṅ (action noun)",
+      "sense": {"dict": "mw", "headword": "yajña", "gloss": "sacrifice"},
+      "meaning": {"en": "sacrifice", "hi": "यज्ञ"}
+     },
+     {
+      "sa": "पति",
+      "iast": "pati",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पति", "iast": "pati"},
+      "sense": {"dict": "mw", "headword": "pati", "gloss": "a master, owner, possessor, lord"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     },
+     {
+      "sa": "यज्वन्",
+      "iast": "yajvan",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यज्", "iast": "yaj", "gana": 1, "gloss": {"en": "to worship, to offer", "hi": "पूजा करना, आहुति देना"}},
+      "formation": "√yaj + kvanip (the one who does it)",
+      "sense": {"dict": "mw", "headword": "yajvan", "gloss": "a worshipper, sacrificer"},
+      "meaning": {"en": "sacrificer", "hi": "यज्ञकर्ता"}
+     }
+    ],
+    "meaning": {"en": "Yajñapati, the Lord of the sacrifice, and Yajvā, the Sacrificer, i.e. Viṣṇu", "hi": "यज्ञपति, यज्ञ के स्वामी, और यज्वा, यज्ञ करनेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one written word: yajñapatiḥ (972) and yajvā (973). yajñapati is an old Vedic title, used for Soma and for Viṣṇu; yajvan, the sacrificer, came before in [verse 101](#v101-a3).",
+     "hi": "एक लिखे शब्द में दो नाम: यज्ञपतिः (९७२) और यज्वा (९७३)। यज्ञपति पुरानी वैदिक उपाधि है, जो सोम और विष्णु के लिए आती है; यज्वा, यज्ञ करनेवाले, [श्लोक १०१](#v101-a3) में भी आया था।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Yajñapati, the Lord and protector of all sacrifices", "hi": "समस्त यज्ञों के अधिष्ठाता और रक्षक"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 972; swami-krishnananda-vishnu-sahasranama name 972; gita-press-vishnu-sahasranama-hindi name 972. The traditional explanation."
+     },
+     {
+      "reading": {"en": "Yajvā, He who performs the sacrifice as the one who offers it", "hi": "यजमान के रूप में यज्ञ करनेवाले"},
+      "note": "gita-press-vishnu-sahasranama-hindi name 973; sastry-1927-vishnu-sahasranama-shankara-bhashya name 973; swami-krishnananda-vishnu-sahasranama name 973. The traditional explanation."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-yajnapati", "mw-yajna", "mw-pati", "mw-yajvan", "mw-yaj", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "यज्ञ", "iast": "yajña"}, {"sa": "अङ्गः", "iast": "aṅgaḥ"}],
+    "compound": "c3",
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "Final a of yajña and initial a of aṅga merge into a long ā: yajña + aṅga → yajñāṅga.", "hi": "यज्ञ का अन्तिम 'अ' और अङ्ग का आरम्भिक 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: यज्ञ + अङ्ग → यज्ञाङ्ग।"}
+     },
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "Final -aḥ of yajñāṅgaḥ becomes -o before the y of yajñavāhanaḥ: yajñāṅgaḥ + yajñavāhanaḥ → yajñāṅgo yajñavāhanaḥ.",
+       "hi": "यज्ञाङ्गः का अन्तिम '-अः' आगे के 'य' (यज्ञवाहनः) से पहले '-ओ' बन जाता है: यज्ञाङ्गः + यज्ञवाहनः → यज्ञाङ्गो यज्ञवाहनः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "यज्ञ",
+      "iast": "yajña",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यज्", "iast": "yaj", "gana": 1, "gloss": {"en": "to worship, to offer", "hi": "पूजा करना, आहुति देना"}},
+      "formation": "√yaj + naṅ (action noun)",
+      "sense": {"dict": "mw", "headword": "yajña", "gloss": "sacrifice"},
+      "meaning": {"en": "sacrifice", "hi": "यज्ञ"}
+     },
+     {
+      "sa": "अङ्ग",
+      "iast": "aṅga",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अङ्ग", "iast": "aṅga"},
+      "sense": {"dict": "mw", "headword": "aṅga", "gloss": "a limb of the body"},
+      "meaning": {"en": "limb", "hi": "अंग"}
+     }
+    ],
+    "meaning": {"en": "Yajñāṅga, He whose limbs are the sacrifice, i.e. Viṣṇu", "hi": "यज्ञाङ्ग, यज्ञ ही जिनके अंग हैं, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 974. As a plain word, yajñāṅga is also 'a part of the sacrifice', a thing needed for the rite; as a name of Viṣṇu-Kṛṣṇa it describes the One whose limbs are the rite.",
+     "hi": "नाम ९७४। साधारण शब्द के रूप में यज्ञाङ्ग 'यज्ञ का अंग', यानी यज्ञ की कोई आवश्यक वस्तु भी है; विष्णु-कृष्ण के नाम के रूप में यह उनका वर्णन है जिनके अंग ही यज्ञ हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Yajñāṅga, the Boar, every part of whose body is a part of the sacrifice", "hi": "वराह, जिनके शरीर का हर अंग यज्ञ का अंग है"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 974 (with the Harivaṃśa description); swami-krishnananda-vishnu-sahasranama name 974. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-yajnanga", "mw-yajna", "mw-anga", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "यज्ञ", "iast": "yajña"}, {"sa": "वाहनः", "iast": "vāhanaḥ"}],
+    "compound": "c4",
+    "components": [
+     {
+      "sa": "यज्ञ",
+      "iast": "yajña",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यज्", "iast": "yaj", "gana": 1, "gloss": {"en": "to worship, to offer", "hi": "पूजा करना, आहुति देना"}},
+      "formation": "√yaj + naṅ (action noun)",
+      "sense": {"dict": "mw", "headword": "yajña", "gloss": "sacrifice"},
+      "meaning": {"en": "sacrifice", "hi": "यज्ञ"}
+     },
+     {
+      "sa": "वाहन",
+      "iast": "vāhana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "वह्", "iast": "vah", "gana": 1, "gloss": {"en": "to carry", "hi": "ढोना, ले जाना"}},
+      "formation": "√vah, causative vāhay- + lyu (the one who does it)",
+      "sense": {"dict": "mw", "headword": "vāhana", "gloss": "drawing, bearing, carrying, conveying"},
+      "meaning": {"en": "carrier", "hi": "वाहक"}
+     }
+    ],
+    "meaning": {"en": "Yajñavāhana, the Carrier of the sacrifice, i.e. Viṣṇu", "hi": "यज्ञवाहन, यज्ञ को वहन करनेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Name 975, the last of the verse; the run of sacrifice names goes on into the next verse.", "hi": "नाम ९७५, इस श्लोक का अन्तिम; यज्ञ-नामों की यह कड़ी अगले श्लोक में भी चलती है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "Yajñavāhana, He who carries every sacrifice on to its fruit", "hi": "फल देनेवाले सब यज्ञों को पूरा करनेवाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 975; swami-krishnananda-vishnu-sahasranama name 975; gita-press-vishnu-sahasranama-hindi name 975 (यज्ञोंको चलानेवाले). The traditional explanation."
+     },
+     {"reading": {"en": "Yajñavāhana, He whose vehicle is the sacrifice", "hi": "यज्ञ ही जिनका वाहन है"}, "note": "mw-yajnavahana ('having sacrifice for a vehicle', N. of Viṣṇu)."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-yajnavahana", "mw-vahana", "mw-vah", "mw-yajna", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

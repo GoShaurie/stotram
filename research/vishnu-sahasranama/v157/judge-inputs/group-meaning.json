@@ -1,0 +1,424 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v157",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "एको", "iast": "eko"}, {"id": "w2", "text": "विष्णुर्महद्भूतं", "iast": "viṣṇurmahadbhūtaṃ"}, {"id": "w3", "text": "पृथग्भूतान्यनेकशः", "iast": "pṛthagbhūtānyanekaśaḥ"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "त्रींल्लोकान्व्याप्य", "iast": "trīṃllokānvyāpya"},
+     {"id": "w5", "text": "भूतात्मा", "iast": "bhūtātmā"},
+     {"id": "w6", "text": "भुङ्क्ते", "iast": "bhuṅkte"},
+     {"id": "w7", "text": "विश्वभुगव्ययः", "iast": "viśvabhugavyayaḥ"}
+    ],
+    "end": "॥ १५७ ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {"members": ["w5"], "iast": "bhūta-ātman", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "भूतानाम् आत्मा", "meaning": {"en": "the Self of beings", "hi": "प्राणियों की आत्मा"}},
+   "c2": {"members": ["w7"], "iast": "viśva-bhuj", "type": "upapada", "vigraha": "विश्वं भुङ्क्ते इति विश्वभुक्", "meaning": {"en": "the one who enjoys the universe", "hi": "विश्व को भोगने वाले"}}
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "एकः",
+    "iast": "ekaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "एक", "iast": "eka"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p2"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "विष्णुः",
+    "iast": "viṣṇuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "विष्णु", "iast": "viṣṇu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p12"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "महत्",
+    "iast": "mahat",
+    "morph": {"type": "subanta", "stem": {"sa": "महत्", "iast": "mahat"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p4"
+   },
+   {
+    "id": "p4",
+    "words": ["w2"],
+    "sa": "भूतम्",
+    "iast": "bhūtam",
+    "morph": {"type": "subanta", "stem": {"sa": "भूत", "iast": "bhūta"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p2"
+   },
+   {"id": "p5", "words": ["w3"], "sa": "पृथक्", "iast": "pṛthak", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p10"},
+   {
+    "id": "p6",
+    "words": ["w3"],
+    "sa": "भूतानि",
+    "iast": "bhūtāni",
+    "morph": {"type": "subanta", "stem": {"sa": "भूत", "iast": "bhūta"}, "gender": "neuter", "case": "accusative", "number": "plural"},
+    "role": "karma",
+    "head": "p10"
+   },
+   {"id": "p7", "words": ["w3"], "sa": "अनेकशः", "iast": "anekaśaḥ", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p10"},
+   {
+    "id": "p8",
+    "words": ["w4"],
+    "sa": "त्रीन्",
+    "iast": "trīn",
+    "morph": {"type": "subanta", "stem": {"sa": "त्रि", "iast": "tri"}, "gender": "masculine", "case": "accusative", "number": "plural"},
+    "role": "viśeṣaṇa",
+    "head": "p9"
+   },
+   {
+    "id": "p9",
+    "words": ["w4"],
+    "sa": "लोकान्",
+    "iast": "lokān",
+    "morph": {"type": "subanta", "stem": {"sa": "लोक", "iast": "loka"}, "gender": "masculine", "case": "accusative", "number": "plural"},
+    "role": "karma",
+    "head": "p10"
+   },
+   {
+    "id": "p10",
+    "words": ["w4"],
+    "sa": "व्याप्य",
+    "iast": "vyāpya",
+    "morph": {"type": "avyaya", "krt": {"dhatu": {"sa": "आप्", "iast": "āp", "gana": 5}, "prefixes": ["vi"], "suffix": "lyap"}},
+    "role": "pūrvakāla",
+    "head": "p12"
+   },
+   {
+    "id": "p11",
+    "words": ["w5"],
+    "sa": "भूतात्मा",
+    "iast": "bhūtātmā",
+    "morph": {"type": "subanta", "stem": {"sa": "भूतात्मन्", "iast": "bhūtātman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p2"
+   },
+   {
+    "id": "p12",
+    "words": ["w6"],
+    "sa": "भुङ्क्ते",
+    "iast": "bhuṅkte",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "भुज्", "iast": "bhuj", "gana": 7}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p13",
+    "words": ["w7"],
+    "sa": "विश्वभुक्",
+    "iast": "viśvabhuk",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "विश्वभुज्", "iast": "viśvabhuj"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "भुज्", "iast": "bhuj", "gana": 7}, "prefixes": [], "suffix": "kvip"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "p2"
+   },
+   {
+    "id": "p14",
+    "words": ["w7"],
+    "sa": "अव्ययः",
+    "iast": "avyayaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अव्यय", "iast": "avyaya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p2"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "एकः", "iast": "ekaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "-aḥ becomes -o before the voiced v of viṣṇuḥ (next word): ekaḥ + viṣṇuḥ → eko viṣṇuḥ.", "hi": "'-अः' आगे के घोष 'व' (विष्णुः) के कारण '-ओ' बन जाता है: एकः + विष्णुः → एको विष्णुः।"}
+     }
+    ],
+    "meaning": {"en": "the one (Viṣṇu), the only one", "hi": "एक ही (विष्णु)"},
+    "confidence": "high",
+    "sources": ["mw-eka", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v107/w1"
+   },
+   "w2": {
+    "padaccheda": [{"sa": "विष्णुः", "iast": "viṣṇuḥ"}, {"sa": "महत्", "iast": "mahat"}, {"sa": "भूतम्", "iast": "bhūtam"}],
+    "sandhi": [
+     {
+      "name": "visarga → r",
+      "rule": "uḥ + voiced consonant → ur",
+      "explanation": {
+       "en": "The final -ḥ of viṣṇuḥ, after u, becomes r before the voiced m of mahat: viṣṇuḥ + mahat → viṣṇur mahat.",
+       "hi": "विष्णुः का अन्तिम विसर्ग 'उ' के बाद, आगे के घोष 'म' (महत्) के कारण 'र्' बन जाता है: विष्णुः + महत् → विष्णुर्महत्।"
+      }
+     },
+     {
+      "name": "jaśtva",
+      "rule": "t + bh → d + bh",
+      "explanation": {
+       "en": "The final t of mahat becomes d before the voiced bh of bhūtam: mahat + bhūtam → mahad bhūtam.",
+       "hi": "महत् का अन्तिम 'त्' आगे के घोष 'भ' (भूतम्) के कारण 'द्' बन जाता है: महत् + भूतम् → महद्भूतम्।"
+      }
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of bhūtam is written as ṃ before the p of pṛthak (next word): bhūtam + pṛthak → bhūtaṃ pṛthak.",
+       "hi": "भूतम् का अन्तिम 'म्' आगे के 'प' (पृथक्) से पहले अनुस्वार बन जाता है: भूतम् + पृथक् → भूतं पृथक्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विष्णु",
+      "iast": "viṣṇu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "विष्णु", "iast": "viṣṇu"},
+      "sense": {"dict": "mw", "headword": "viṣṇu", "gloss": "N. of one of the principal Hindū deities"},
+      "meaning": {"en": "Viṣṇu", "hi": "विष्णु"}
+     },
+     {
+      "sa": "महत्",
+      "iast": "mahat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "भूत",
+      "iast": "bhūta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भूत", "iast": "bhūta"},
+      "sense": {"dict": "mw", "headword": "bhūta", "gloss": "that which is or exists"},
+      "meaning": {"en": "being", "hi": "सत्ता"}
+     }
+    ],
+    "meaning": {"en": "Viṣṇu, the great Being", "hi": "विष्णु, वह महान् सत्ता"},
+    "epithet": true,
+    "notes": {
+     "en": "The epic text prints mahad bhūtaṃ as two words, 'a great being'; some printings run them together as mahadbhūtam. The sense is the same either way.",
+     "hi": "महाभारत का पाठ 'महद् भूतं' दो शब्दों में छापता है, 'महान् सत्ता'; कुछ छपाइयाँ इसे 'महद्भूतम्' एक शब्द लिखती हैं। अर्थ दोनों तरह एक ही है।"
+    },
+    "alternatives": [{"reading": {"en": "Viṣṇu, the great reality", "hi": "विष्णु, महान् सत्य"}, "note": "swami-krishnananda-vishnu-sahasranama: 'the great reality behind all distinct beings'."}],
+    "confidence": "high",
+    "sources": ["mw-vishnu", "mw-mahat", "mw-bhuta", "mw-mahadbhuta", "mbh-critical-edition-13-135", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "पृथक्", "iast": "pṛthak"}, {"sa": "भूतानि", "iast": "bhūtāni"}, {"sa": "अनेकशः", "iast": "anekaśaḥ"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "k + bh → g + bh",
+      "explanation": {
+       "en": "The final k of pṛthak becomes g before the voiced bh of bhūtāni: pṛthak + bhūtāni → pṛthag bhūtāni.",
+       "hi": "पृथक् का अन्तिम 'क्' आगे के घोष 'भ' (भूतानि) के कारण 'ग्' बन जाता है: पृथक् + भूतानि → पृथग्भूतानि।"
+      }
+     },
+     {
+      "name": "yaṇ",
+      "rule": "i + a → y + a",
+      "explanation": {
+       "en": "The final i of bhūtāni becomes y before the a of anekaśaḥ: bhūtāni + anekaśaḥ → bhūtāny anekaśaḥ.",
+       "hi": "भूतानि का अन्तिम 'इ' आगे के 'अ' (अनेकशः) के कारण 'य्' बन जाता है: भूतानि + अनेकशः → भूतान्यनेकशः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पृथक्",
+      "iast": "pṛthak",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "पृथक्", "iast": "pṛthak"},
+      "sense": {"dict": "mw", "headword": "pṛthak", "gloss": "separately, singly, one by one"},
+      "meaning": {"en": "apart", "hi": "अलग-अलग"}
+     },
+     {
+      "sa": "भूत",
+      "iast": "bhūta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भूत", "iast": "bhūta"},
+      "sense": {"dict": "mw", "headword": "bhūta", "gloss": "any living being"},
+      "meaning": {"en": "beings", "hi": "प्राणी"}
+     },
+     {
+      "sa": "अनेकशस्",
+      "iast": "anekaśas",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "अनेकशस्", "iast": "anekaśas"},
+      "sense": {"dict": "mw", "headword": "anekaśas", "gloss": "in great numbers, several times, repeatedly"},
+      "meaning": {"en": "in many ways", "hi": "अनेक प्रकार से"}
+     }
+    ],
+    "meaning": {"en": "the beings, each one apart, in many ways", "hi": "अलग-अलग प्राणियों को, अनेक प्रकार से"},
+    "notes": {
+     "en": "The beings are what He pervades, together with the three worlds in the next line. pṛthak 'apart' can also be heard with bhūtāni as 'the separate beings'.",
+     "hi": "अगली पंक्ति के तीनों लोकों के साथ, ये प्राणी भी वह हैं जिनमें वे व्याप्त हैं। 'पृथक्' को 'भूतानि' से जोड़कर 'अलग-अलग प्राणी' भी समझा जा सकता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "dividing Himself into many forms, He takes on the many shapes of the separate beings", "hi": "अनेक रूपों में विभक्त होकर भिन्न-भिन्न प्राणियों के रूप धारण करते हुए"},
+      "note": "gita-press-vishnu-sahasranama-hindi: अनेक रूपोंमें विभक्त होकर भिन्न-भिन्न भूतविशेषोंके अनेकां रूपको धारण कर रहे हैं."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-prthak", "mw-bhuta", "mw-anekashas", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "त्रीन्", "iast": "trīn"}, {"sa": "लोकान्", "iast": "lokān"}, {"sa": "व्याप्य", "iast": "vyāpya"}],
+    "sandhi": [
+     {
+      "name": "parasavarṇa",
+      "rule": "n + l → ṃl + l",
+      "explanation": {
+       "en": "The final n of trīn becomes a nasal l before the l of lokān, written ṃl: trīn + lokān → trīṃl lokān.",
+       "hi": "त्रीन् का अन्तिम 'न्' आगे के 'ल' (लोकान्) के कारण अनुनासिक 'ल्' बन जाता है, जो 'ंल्' लिखा जाता है: त्रीन् + लोकान् → त्रींल्लोकान्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "त्रि",
+      "iast": "tri",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "त्रि", "iast": "tri"},
+      "sense": {"dict": "mw", "headword": "tri", "gloss": "3"},
+      "meaning": {"en": "three", "hi": "तीन"}
+     },
+     {
+      "sa": "लोक",
+      "iast": "loka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "लोक", "iast": "loka"},
+      "sense": {"dict": "mw", "headword": "loka", "gloss": "the wide space or world"},
+      "meaning": {"en": "worlds", "hi": "लोक"}
+     },
+     {
+      "sa": "व्याप्य",
+      "iast": "vyāpya",
+      "pos": "gerund",
+      "root": {"kind": "dhatu", "sa": "आप्", "iast": "āp", "gana": 5, "prefixes": ["vi"], "gloss": {"en": "to reach; with vi, to spread through", "hi": "पहुँचना; 'वि' के साथ, व्याप्त होना"}},
+      "formation": "vi + √āp + lyap",
+      "sense": {"dict": "mw", "headword": "vyāp", "gloss": "to reach or spread through, pervade, permeate, cover, fill"},
+      "meaning": {"en": "having pervaded", "hi": "व्याप्त होकर"}
+     }
+    ],
+    "meaning": {"en": "having pervaded the three worlds", "hi": "तीनों लोकों में व्याप्त होकर"},
+    "notes": {"en": "One printing writes त्रीन् लोकान्, without the joined nasal l; it is the same words.", "hi": "एक छपाई 'त्रीन् लोकान्' लिखती है, जुड़े अनुनासिक 'ल' के बिना; शब्द वही हैं।"},
+    "confidence": "high",
+    "sources": ["mw-tri", "mw-loka", "mw-vyap", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "भूत", "iast": "bhūta"}, {"sa": "आत्मा", "iast": "ātmā"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "The final a of bhūta and the ā of ātmā merge into one long ā: bhūta + ātmā → bhūtātmā.", "hi": "भूत का अन्तिम 'अ' और आत्मा का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: भूत + आत्मा → भूतात्मा।"}
+     }
+    ],
+    "meaning": {"en": "the Self of all beings (i.e. Viṣṇu)", "hi": "सब प्राणियों की आत्मा (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "*Bhūtātmā*, the Self of beings, was already one of the thousand names ([verse 30](#v30-a4)). Here it says how He fills the worlds: as the Self inside every being.",
+     "hi": "*भूतात्मा*, प्राणियों की आत्मा, सहस्र नामों में पहले आ चुका है ([श्लोक ३०](#v30-a4))। यहाँ यह बताता है कि वे लोकों में कैसे व्याप्त हैं: हर प्राणी के भीतर की आत्मा बनकर।"
+    },
+    "confidence": "high",
+    "sources": ["mw-bhutatman", "mw-bhuta", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "vishnu-sahasranama/v30/w8"
+   },
+   "w6": {
+    "padaccheda": [{"sa": "भुङ्क्ते", "iast": "bhuṅkte"}],
+    "components": [
+     {
+      "sa": "भुङ्क्ते",
+      "iast": "bhuṅkte",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "भुज्", "iast": "bhuj", "gana": 7, "gloss": {"en": "to enjoy, to eat, to experience", "hi": "भोगना, खाना, अनुभव करना"}},
+      "sense": {"dict": "mw", "headword": "bhuj", "gloss": "to enjoy, use, possess; to experience, undergo"},
+      "meaning": {"en": "enjoys", "hi": "भोगते हैं"}
+     }
+    ],
+    "meaning": {"en": "(He, i.e. Viṣṇu) enjoys, experiences", "hi": "(वे, अर्थात् विष्णु) भोगते हैं, अनुभव करते हैं"},
+    "alternatives": [{"reading": {"en": "(He) experiences everything", "hi": "(वे) सब कुछ अनुभव करते हैं"}, "note": "sastry-1927: 'experiences (everything)'; swami-krishnananda: 'experiences all creation'."}],
+    "confidence": "high",
+    "sources": ["mw-bhuj", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "विश्वभुक्", "iast": "viśvabhuk"}, {"sa": "अव्ययः", "iast": "avyayaḥ"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "k + a → g + a",
+      "explanation": {
+       "en": "The final k of viśvabhuk becomes g before the vowel a of avyayaḥ: viśvabhuk + avyayaḥ → viśvabhug avyayaḥ.",
+       "hi": "विश्वभुक् का अन्तिम 'क्' आगे के स्वर 'अ' (अव्ययः) के कारण 'ग्' बन जाता है: विश्वभुक् + अव्ययः → विश्वभुगव्ययः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विश्व",
+      "iast": "viśva",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "विश्व", "iast": "viśva"},
+      "sense": {"dict": "mw", "headword": "viśva", "gloss": "the whole world, universe"},
+      "meaning": {"en": "universe", "hi": "विश्व"}
+     },
+     {
+      "sa": "भुज्",
+      "iast": "bhuj",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "भुज्", "iast": "bhuj", "gana": 7, "gloss": {"en": "to enjoy, to eat", "hi": "भोगना, खाना"}},
+      "formation": "√bhuj + kvip (agent noun at the end of a compound)",
+      "sense": {"dict": "mw", "headword": "viśvabhuj", "gloss": "all-enjoying, all-possessing"},
+      "meaning": {"en": "enjoyer", "hi": "भोक्ता"}
+     },
+     {
+      "sa": "अव्यय",
+      "iast": "avyaya",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अव्यय", "iast": "avyaya"},
+      "sense": {"dict": "mw", "headword": "avyaya", "gloss": "not liable to change, imperishable, undecaying"},
+      "meaning": {"en": "undying", "hi": "अविनाशी"}
+     }
+    ],
+    "meaning": {"en": "the undying enjoyer of the universe (i.e. Viṣṇu)", "hi": "विश्व के अविनाशी भोक्ता (अर्थात् विष्णु)"},
+    "alternatives": [{"reading": {"en": "the imperishable one who eats up all things", "hi": "सबको खा जाने वाले अविनाशी"}, "note": "mw-vishvabhuj also gives 'eating all things'."}],
+    "confidence": "high",
+    "sources": ["mw-vishva", "mw-vishvabhuj", "mw-avyaya", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

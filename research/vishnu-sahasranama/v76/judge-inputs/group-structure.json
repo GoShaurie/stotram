@@ -1,0 +1,485 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v76",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "अनिर्विण्णः", "iast": "anirviṇṇaḥ"}, {"id": "w2", "text": "स्थविष्ठोऽभूर्धर्मयूपो", "iast": "sthaviṣṭho'bhūrdharmayūpo"}, {"id": "w3", "text": "महामखः", "iast": "mahāmakhaḥ"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "नक्षत्रनेमिर्नक्षत्री", "iast": "nakṣatranemirnakṣatrī"},
+     {"id": "w5", "text": "क्षमः", "iast": "kṣamaḥ"},
+     {"id": "w6", "text": "क्षामः", "iast": "kṣāmaḥ"},
+     {"id": "w7", "text": "समीहनः", "iast": "samīhanaḥ"}
+    ],
+    "end": "॥ ७६ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "सः",
+    "iast": "saḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2",
+    "meaning": {"en": "He, i.e. Viṣṇu, the One praised", "hi": "वे, अर्थात् विष्णु, जिनकी स्तुति हो रही है"}
+   },
+   {
+    "id": "x2",
+    "sa": "अस्ति",
+    "iast": "asti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "is", "hi": "हैं"}
+   }
+  ],
+  "anvaya": ["x1", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "x2"],
+  "compounds": {
+   "c1": {"members": ["w1"], "iast": "a-nirviṇṇa", "type": "nañ-tatpuruṣa", "vigraha": "न निर्विण्णः", "meaning": {"en": "not wearied, never downhearted", "hi": "जो कभी न थके, न उदास हो"}},
+   "c2": {"members": ["w2"], "iast": "a-bhū", "type": "nañ-tatpuruṣa", "vigraha": "न भूः (न जायते)", "meaning": {"en": "not born, the Unborn", "hi": "जिसका जन्म नहीं, अजन्मा"}},
+   "c3": {"members": ["w2"], "iast": "dharma-yūpa", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "धर्मस्य यूपः", "meaning": {"en": "the sacrificial post of dharma", "hi": "धर्म का यज्ञ-स्तम्भ"}},
+   "c4": {
+    "members": ["w3"],
+    "iast": "mahā-makha",
+    "type": "karmadhāraya",
+    "vigraha": "महान् मखः",
+    "meaning": {"en": "the great sacrifice", "hi": "महान यज्ञ"},
+    "note": {"en": "mahat takes the form mahā at the start of a compound.", "hi": "समास के आरम्भ में महत् 'महा' रूप ले लेता है।"}
+   },
+   "c5": {
+    "members": ["w4"],
+    "iast": "nakṣatra-nemi",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "नक्षत्राणां नेमिः",
+    "meaning": {"en": "the rim of the wheel of stars", "hi": "नक्षत्रों के चक्र की नेमि"}
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "अनिर्विण्णः",
+    "iast": "anirviṇṇaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अनिर्विण्ण", "iast": "anirviṇṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "स्थविष्ठः",
+    "iast": "sthaviṣṭhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "स्थविष्ठ", "iast": "sthaviṣṭha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "अभूः",
+    "iast": "abhūḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अभू", "iast": "abhū"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w2"],
+    "sa": "धर्मयूपः",
+    "iast": "dharmayūpaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "धर्मयूप", "iast": "dharmayūpa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w3"],
+    "sa": "महामखः",
+    "iast": "mahāmakhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महामख", "iast": "mahāmakha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w4"],
+    "sa": "नक्षत्रनेमिः",
+    "iast": "nakṣatranemiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "नक्षत्रनेमि", "iast": "nakṣatranemi"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w4"],
+    "sa": "नक्षत्री",
+    "iast": "nakṣatrī",
+    "morph": {"type": "subanta", "stem": {"sa": "नक्षत्रिन्", "iast": "nakṣatrin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w5"],
+    "sa": "क्षमः",
+    "iast": "kṣamaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "क्षम", "iast": "kṣama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w6"],
+    "sa": "क्षामः",
+    "iast": "kṣāmaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "क्षाम", "iast": "kṣāma"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "क्षै", "iast": "kṣai", "gana": 1}, "prefixes": [], "suffix": "kta"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w7"],
+    "sa": "समीहनः",
+    "iast": "samīhanaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "समीहन", "iast": "samīhana"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "ईह्", "iast": "īh", "gana": 1}, "prefixes": ["sam"], "suffix": "lyu"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "अनिर्विण्णः", "iast": "anirviṇṇaḥ"}],
+    "components": [
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "निर्विण्ण",
+      "iast": "nirviṇṇa",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 6, "prefixes": ["nir"], "gloss": {"en": "to grow weary, lose heart", "hi": "ऊबना, निराश होना"}},
+      "formation": "nir + √vid + kta (one who has grown weary)",
+      "sense": {"dict": "mw", "headword": "nirviṇṇa", "gloss": "despondent, depressed, sorrowful"},
+      "meaning": {"en": "weary", "hi": "थका हुआ"}
+     }
+    ],
+    "meaning": {"en": "the Never-Weary, who never loses heart, i.e. Viṣṇu", "hi": "कभी न थकने वाले, जो कभी मन नहीं हारते, अर्थात् विष्णु"},
+    "literal": {"en": "not downcast", "hi": "जो उदास न हो"},
+    "epithet": true,
+    "aside": {
+     "en": "*Nirviṇṇa* is worn out, fed up, downhearted; the *a-* in front says 'not': He never tires and never loses heart.",
+     "hi": "*निर्विण्ण* है थका, ऊबा, उदास; आगे का *अ-* 'नहीं' कहता है: वे न कभी थकते हैं, न मन हारते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "never weary, because He has no wish left to fulfil", "hi": "कभी न थकने वाले, क्योंकि उनकी कोई इच्छा अधूरी नहीं"},
+      "note": "sastry-1927 name 435 (Śaṅkara): no desires to fulfil; gita-press: उकताहटरूप विकारसे रहित."
+     },
+     {"reading": {"en": "never heedless", "hi": "कभी असावधान न होने वाले"}, "note": "swami-krishnananda name 435."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-anirvinna", "mw-nirvinna", "mw-nirvid", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "स्थविष्ठः", "iast": "sthaviṣṭhaḥ"}, {"sa": "अभूः", "iast": "abhūḥ"}, {"sa": "धर्म", "iast": "dharma"}, {"sa": "यूपः", "iast": "yūpaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga + pūrvarūpa",
+      "rule": "aḥ + a → o + ' (avagraha)",
+      "explanation": {
+       "en": "The final -aḥ of sthaviṣṭhaḥ becomes -o before the a of abhūḥ, and that a then disappears into the o (marked ' ): sthaviṣṭhaḥ + abhūḥ → sthaviṣṭho'bhūḥ.",
+       "hi": "स्थविष्ठः का अन्तिम '-अः' आगे के 'अ' (अभूः) के कारण '-ओ' बनता है, और वह 'अ' उसी 'ओ' में लीन हो जाता है (ऽ चिह्न): स्थविष्ठः + अभूः → स्थविष्ठोऽभूः।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "ūḥ + voiced consonant → ūr",
+      "explanation": {
+       "en": "The final -ḥ of abhūḥ becomes r before the dh of dharmayūpaḥ: abhūḥ + dharmayūpaḥ → abhūr dharmayūpaḥ.",
+       "hi": "अभूः का अन्तिम विसर्ग आगे के 'ध' (धर्मयूपः) के कारण 'र्' बन जाता है: अभूः + धर्मयूपः → अभूर्धर्मयूपः।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of dharmayūpaḥ becomes -o before the m of mahāmakhaḥ (next word): dharmayūpaḥ + mahāmakhaḥ → dharmayūpo mahāmakhaḥ.",
+       "hi": "धर्मयूपः का अन्तिम '-अः' आगे के 'म' (महामखः) के कारण '-ओ' बन जाता है: धर्मयूपः + महामखः → धर्मयूपो महामखः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "स्थविष्ठ",
+      "iast": "sthaviṣṭha",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "स्थूर", "iast": "sthūra"},
+      "formation": "sthūra + iṣṭhan (the 'most' form)",
+      "sense": {"dict": "mw", "headword": "sthaviṣṭha", "gloss": "very broad or thick or solid or strong"},
+      "meaning": {"en": "most vast", "hi": "सबसे विशाल"}
+     },
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "भू",
+      "iast": "bhū",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to come into being", "hi": "उत्पन्न होना"}},
+      "formation": "√bhū + kvip (one who comes into being)",
+      "meaning": {"en": "one who comes to be", "hi": "होने वाला"}
+     },
+     {
+      "sa": "धर्म",
+      "iast": "dharma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "धर्म", "iast": "dharma"},
+      "sense": {"dict": "mw", "headword": "dharma", "gloss": "right, justice"},
+      "meaning": {"en": "dharma", "hi": "धर्म"}
+     },
+     {
+      "sa": "यूप",
+      "iast": "yūpa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "यूप", "iast": "yūpa"},
+      "sense": {"dict": "mw", "headword": "yūpa", "gloss": "any sacrificial post or stake"},
+      "meaning": {"en": "post", "hi": "यज्ञ-स्तम्भ"}
+     }
+    ],
+    "meaning": {"en": "the Most Vast; the Unborn; the sacrificial Post of dharma, i.e. Viṣṇu", "hi": "सबसे विशाल; अजन्मा; धर्म के यज्ञ-स्तम्भ, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Three names in one display word: sthaviṣṭhaḥ, abhūḥ and dharmayūpaḥ, joined only by sound. The same sounds can also be divided sthaviṣṭhaḥ bhūḥ, 'the Earth' (see the card).",
+     "hi": "एक ही लिखे शब्द में तीन नाम: स्थविष्ठः, अभूः और धर्मयूपः, जो केवल उच्चारण में जुड़े हैं। यही ध्वनियाँ स्थविष्ठः भूः, 'पृथ्वी', के रूप में भी अलग की जा सकती हैं (कार्ड देखें)।"
+    },
+    "aside": {
+     "en": "*Sthaviṣṭha*, the Most Vast, came before ([verse 35](#verse-35)). A *yūpa* is the post a sacrifice is tied to: He is the post of *dharma*.",
+     "hi": "*स्थविष्ठ*, सबसे विशाल, पहले भी आया है ([श्लोक ३५](#verse-35))। *यूप* वह खूँटा है जिससे यज्ञ बँधता है: वे *धर्म* के खूँटे हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Earth (dividing sthaviṣṭho bhūr)", "hi": "पृथ्वी (स्थविष्ठो भूर् पढ़ने पर)"},
+      "note": "mbh-critical-edition and mbh-kumbhakonam divide bhūr; sastry-1927 name 437 allows bhūḥ 'the earth' if the a is dropped."
+     },
+     {
+      "reading": {"en": "the Vast One, standing as the cosmic form", "hi": "विराट रूप से स्थित"},
+      "note": "sthaviṣṭha: sastry-1927 name 436 'As Vairaja'; gita-press विराटरूपसे स्थित; swami-krishnananda 'huge proportions'."
+     },
+     {
+      "reading": {"en": "the post to which all forms of dharma, the ways of worshipping Him, are tied", "hi": "वह स्तम्भ जिससे धर्म के सारे रूप, जो उनकी पूजा के साधन हैं, बँधे हैं"},
+      "note": "dharmayūpa: sastry-1927 name 438; swami-krishnananda name 438."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-sthavishtha",
+     "mw-abhu",
+     "mw-bhu",
+     "mw-bhur",
+     "mw-dharma",
+     "mw-yupa",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254"
+    ]
+   },
+   "w3": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "मखः", "iast": "makhaḥ"}],
+    "components": [
+     {
+      "sa": "महत्",
+      "iast": "mahat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā at the start of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान"}
+     },
+     {
+      "sa": "मख",
+      "iast": "makha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "मख", "iast": "makha"},
+      "sense": {"dict": "mw", "headword": "makha", "gloss": "a sacrifice, sacrificial oblation"},
+      "meaning": {"en": "sacrifice", "hi": "यज्ञ"}
+     }
+    ],
+    "meaning": {"en": "the Great Sacrifice, i.e. Viṣṇu", "hi": "महान यज्ञ, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Makha* is a sacrifice, and also a feast, a festival. It follows *dharma-yūpa*, the sacrificial post: first the post, then the great sacrifice itself.",
+     "hi": "*मख* यज्ञ है, और उत्सव, पर्व भी। यह *धर्म-यूप*, यज्ञ-स्तम्भ, के बाद आता है: पहले खूँटा, फिर स्वयं महान यज्ञ।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He through whom offerings become great, since offerings made to Him bring final freedom", "hi": "जिनके लिए किए यज्ञ महान बन जाते हैं, क्योंकि वे मोक्ष देते हैं"},
+      "note": "sastry-1927 name 439 (Śaṅkara); swami-krishnananda name 439; gita-press ४३९."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-mahamakha", "mw-makha", "mw-mahat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "नक्षत्र", "iast": "nakṣatra"}, {"sa": "नेमिः", "iast": "nemiḥ"}, {"sa": "नक्षत्री", "iast": "nakṣatrī"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "iḥ + voiced consonant → ir",
+      "explanation": {
+       "en": "The final -ḥ of nakṣatranemiḥ becomes r before the n of nakṣatrī: nakṣatranemiḥ + nakṣatrī → nakṣatranemir nakṣatrī.",
+       "hi": "नक्षत्रनेमिः का अन्तिम विसर्ग आगे के 'न' (नक्षत्री) के कारण 'र्' बन जाता है: नक्षत्रनेमिः + नक्षत्री → नक्षत्रनेमिर्नक्षत्री।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "नक्षत्र",
+      "iast": "nakṣatra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "नक्षत्र", "iast": "nakṣatra"},
+      "sense": {"dict": "mw", "headword": "nakṣatra", "gloss": "a star or any heavenly body"},
+      "meaning": {"en": "stars", "hi": "नक्षत्र"}
+     },
+     {
+      "sa": "नेमि",
+      "iast": "nemi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "नेमि", "iast": "nemi"},
+      "sense": {"dict": "mw", "headword": "nemi", "gloss": "the felly of a wheel"},
+      "meaning": {"en": "rim", "hi": "नेमि"}
+     },
+     {
+      "sa": "नक्षत्रिन्",
+      "iast": "nakṣatrin",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "नक्षत्र", "iast": "nakṣatra"},
+      "formation": "nakṣatra + in ('having')",
+      "sense": {"dict": "mw", "headword": "nakṣatrin", "gloss": "having or holding the stars"},
+      "meaning": {"en": "star-holder", "hi": "नक्षत्रों वाले"}
+     }
+    ],
+    "meaning": {"en": "the Rim of the wheel of stars; He who holds the stars, i.e. Viṣṇu", "hi": "नक्षत्रों के चक्र की नेमि; नक्षत्रों को धारण करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Two names in one display word: nakṣatranemiḥ and nakṣatrī, joined only by sound.", "hi": "एक ही लिखे शब्द में दो नाम: नक्षत्रनेमिः और नक्षत्री, जो केवल उच्चारण में जुड़े हैं।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the hub at the heart of all the stars", "hi": "समस्त नक्षत्रों के केन्द्र"},
+      "note": "nakṣatranemi: sastry-1927 name 440 'Nave of the stars'; swami-krishnananda 'The heart of all nakshatras'; gita-press ४४०."
+     },
+     {"reading": {"en": "the Moon", "hi": "चन्द्रमा"}, "note": "nakṣatrī: sastry-1927 name 441 (Gītā 10.21); swami-krishnananda; gita-press चन्द्ररूप."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-nakshatranemi", "mw-nakshatra", "mw-nemi", "mw-nakshatrin", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "क्षमः", "iast": "kṣamaḥ"}],
+    "components": [
+     {
+      "sa": "क्षम",
+      "iast": "kṣama",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "क्षम्", "iast": "kṣam", "gana": 1, "gloss": {"en": "to be patient, to bear", "hi": "सहना, धैर्य रखना"}},
+      "formation": "√kṣam + ac (one who bears)",
+      "sense": {"dict": "mw", "headword": "kṣama", "gloss": "patient"},
+      "meaning": {"en": "patient", "hi": "क्षमाशील"}
+     }
+    ],
+    "meaning": {"en": "the Patient One, the Able One, i.e. Viṣṇu", "hi": "क्षमाशील, समर्थ, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "skilled and able in all He does", "hi": "सब कार्यों में समर्थ"}, "note": "sastry-1927 name 442 (second reading); swami-krishnananda name 442; gita-press ४४२."}],
+    "confidence": "medium",
+    "sources": ["mw-kshama", "mw-ksham", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "क्षामः", "iast": "kṣāmaḥ"}],
+    "components": [
+     {
+      "sa": "क्षाम",
+      "iast": "kṣāma",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "क्षै", "iast": "kṣai", "gana": 1, "gloss": {"en": "to burn", "hi": "जलना"}},
+      "formation": "√kṣai + kta, with m in place of t",
+      "sense": {"dict": "mw", "headword": "kṣāma", "gloss": "dried up, emaciated, wasted, thin"},
+      "meaning": {"en": "worn thin", "hi": "क्षीण"}
+     }
+    ],
+    "meaning": {"en": "the One who remains when all else wears away, i.e. Viṣṇu", "hi": "सब कुछ क्षीण होने पर भी शेष रहने वाले, अर्थात् विष्णु"},
+    "literal": {"en": "scorched, dried up, worn thin", "hi": "झुलसा, सूखा, क्षीण"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who remains as the pure Self when every change has worn away", "hi": "सारे विकार क्षीण हो जाने पर जो शुद्ध आत्मा के रूप में रहते हैं"},
+      "note": "swami-krishnananda name 443; gita-press ४४३; sastry-1927 name 443 'As the Self'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-kshaama", "mw-kshai", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"],
+    "aside": {
+     "en": "*Kṣāma* literally means worn thin, dried up. Tradition reads it as the One who is left when every change has dwindled away.",
+     "hi": "*क्षाम* का शाब्दिक अर्थ है क्षीण, सूखा हुआ। परम्परा इसे उनका नाम मानती है जो सारे विकारों के मिट जाने पर भी शेष रहते हैं।"
+    }
+   },
+   "w7": {
+    "padaccheda": [{"sa": "समीहनः", "iast": "samīhanaḥ"}],
+    "components": [
+     {
+      "sa": "समीहन",
+      "iast": "samīhana",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "ईह्", "iast": "īh", "gana": 1, "prefixes": ["sam"], "gloss": {"en": "to strive, to long for", "hi": "चेष्टा करना, चाहना"}},
+      "formation": "sam + √īh + lyu (one who strives)",
+      "sense": {"dict": "mw", "headword": "samīhana", "gloss": "zealous, eager"},
+      "meaning": {"en": "eager", "hi": "उत्साही"}
+     }
+    ],
+    "meaning": {"en": "the Eager One, who strives with zeal, i.e. Viṣṇu", "hi": "उत्साह से चेष्टा करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "From *īh*, 'to strive, to long for', with *sam-*, 'fully': the One who sets about His work with all His heart.",
+     "hi": "*ईह्* 'चेष्टा करना, चाहना' से, आगे *सम्-* 'पूरी तरह': वे जो पूरे मन से अपने काम में लगते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who strives well in creating the world and the rest", "hi": "सृष्टि आदि के लिए भली-भाँति चेष्टा करने वाले"},
+      "note": "sastry-1927 name 444 (Śaṅkara); swami-krishnananda name 444; gita-press ४४४."
+     },
+     {"reading": {"en": "He who wishes all beings well", "hi": "सब प्राणियों का भला चाहने वाले"}, "note": "sastry-1927 name 444, Vya. (later commentator)."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-samihana", "mw-ih", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

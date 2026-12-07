@@ -1,0 +1,498 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-vishnu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viṣṇu' (SLP1 key: vizRu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vizRu"
+   },
+   {
+    "id": "mw-eka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'eka' (SLP1 key: eka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=eka"
+   },
+   {
+    "id": "mw-loka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'loka' (SLP1 key: loka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=loka"
+   },
+   {
+    "id": "mw-avyaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'avyaya' (SLP1 key: avyaya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=avyaya"
+   },
+   {
+    "id": "mw-mahadbhuta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahadbhūta' (SLP1 key: mahadBUta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahadBUta"
+   },
+   {
+    "id": "mw-bhuta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhūta' (SLP1 key: BUta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BUta"
+   },
+   {
+    "id": "mw-mahat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahat' (SLP1 key: mahat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahat"
+   },
+   {
+    "id": "mw-vishva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśva' (SLP1 key: viSva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSva"
+   },
+   {
+    "id": "mw-tri",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tri' (SLP1 key: tri)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tri"
+   },
+   {
+    "id": "mw-bhutatman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhūtātman' (SLP1 key: BUtAtman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BUtAtman"
+   },
+   {
+    "id": "mw-bhuj",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhuj' (SLP1 key: Buj)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Buj"
+   },
+   {
+    "id": "mw-vishvabhuj",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśvabhuj' (SLP1 key: viSvaBuj)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSvaBuj"
+   },
+   {
+    "id": "mw-vyap",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vyāp' (SLP1 key: vyAp)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vyAp"
+   },
+   {
+    "id": "mw-anekashas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anekaśas' (SLP1 key: anekaSas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anekaSas"
+   },
+   {
+    "id": "mw-prthak",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pṛthak' (SLP1 key: pfTak)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pfTak"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v157",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "एको", "iast": "eko"}, {"id": "w2", "text": "विष्णुर्महद्भूतं", "iast": "viṣṇurmahadbhūtaṃ"}, {"id": "w3", "text": "पृथग्भूतान्यनेकशः", "iast": "pṛthagbhūtānyanekaśaḥ"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "त्रींल्लोकान्व्याप्य", "iast": "trīṃllokānvyāpya"},
+     {"id": "w5", "text": "भूतात्मा", "iast": "bhūtātmā"},
+     {"id": "w6", "text": "भुङ्क्ते", "iast": "bhuṅkte"},
+     {"id": "w7", "text": "विश्वभुगव्ययः", "iast": "viśvabhugavyayaḥ"}
+    ],
+    "end": "॥ १५७ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1", "w2", "w3"],
+    "kind": "theology",
+    "body": {
+     "en": "One, then many, in a single line. *Eka* is 'one'; *anekaśaḥ* is 'in many ways, many times over'; between them stand the beings, *pṛthak*, 'each one apart'. Read with the next line, the one Viṣṇu spreads through all those separate lives as He fills the three worlds. Tradition also hears it the other way round: the One Himself divides into many forms and becomes those beings. One Being, countless lives. The two numbers met before as names, *eka* and *naika* ([verse 107](#v107-a1)).",
+     "hi": "एक ही पंक्ति में एक भी, अनेक भी। *एक* यानी 'एक'; *अनेकशः* यानी 'अनेक प्रकार से, बार-बार'; और इन दोनों के बीच खड़े हैं प्राणी, *पृथक्*, 'हर एक अलग'। अगली पंक्ति के साथ पढ़ें तो एक ही विष्णु इन सब अलग-अलग जीवों में वैसे ही व्याप्त हैं जैसे तीनों लोकों में। परम्परा इसे उलटकर भी सुनती है: वह एक स्वयं अनेक रूपों में बँटकर ये प्राणी बन जाता है। एक सत्ता, अनगिनत जीवन। ये दोनों संख्याएँ पहले नामों के रूप में आई थीं, *एक* और *नैक* ([श्लोक १०७](#v107-a1))।"
+    },
+    "citations": [
+     {"source": "mw-eka", "locator": "MW eka, p. 227", "quote": "alone, solitary, single"},
+     {"source": "mw-anekashas", "locator": "MW anekaśas, p. 42", "quote": "in great numbers, several times, repeatedly"},
+     {"source": "mw-prthak", "locator": "MW pṛthak, p. 645", "quote": "widely apart, separately, differently, singly"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.140, English translation", "quote": "Vishnu, the one great Being, pervades"},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "MBh verse १४०, Hindi translation", "quote": "जो अनेक रूपोंमें विभक्त होकर भिन्न-भिन्न"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "phalaśruti verse 20, translation", "quote": "the great reality behind all distinct beings"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w6", "w7"],
+    "kind": "wordplay",
+    "body": {
+     "en": "The verse says it twice, from one root. *Bhuṅkte* is 'He enjoys', and *viśva-bhuk* is 'the enjoyer of everything'; both grow from *bhuj*. That verb is wide: to eat, to enjoy, to use and own, to rule a land, and also to go through, to experience. So the Lord who fills the three worlds also lives through all that happens in them. And He is *avyaya*, 'undying': no amount of enjoying wears Him down. *Viśvabhuk* is also one of the thousand names ([verse 55](#verse-55)).",
+     "hi": "एक ही धातु से यह बात दो बार कही गई है। *भुङ्क्ते* यानी 'वे भोगते हैं', और *विश्व-भुक्* यानी 'सब कुछ भोगने वाले'; दोनों *भुज्* से बने हैं। यह क्रिया बहुत व्यापक है: खाना, भोगना, उपयोग करना, अपना बनाना, किसी देश पर राज करना, और अनुभव करना, झेलना भी। तीनों लोकों में व्याप्त प्रभु उनमें होने वाली हर बात से होकर गुज़रते हैं। और वे *अव्यय* हैं, 'अविनाशी': कितना भी भोग उन्हें घटाता नहीं। *विश्वभुक्* सहस्र नामों में भी एक नाम है ([श्लोक ५५](#verse-55))।"
+    },
+    "citations": [
+     {"source": "mw-bhuj", "locator": "MW bhuj, p. 759", "quote": "to enjoy, use, possess, (esp.) enjoy a meal, eat"},
+     {"source": "mw-bhuj", "locator": "MW bhuj, p. 759", "quote": "to take possession of, rule, govern"},
+     {"source": "mw-bhuj", "locator": "MW bhuj, p. 759", "quote": "to suffer, experience, undergo"},
+     {"source": "mw-vishvabhuj", "locator": "MW viśvabhuj, p. 993", "quote": "all-enjoying, all-possessing"},
+     {"source": "mw-avyaya", "locator": "MW avyaya, p. 111", "quote": "not liable to change, imperishable, undecaying"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "phalaśruti verse 20, translation", "quote": "the inexhaustible enjoyer of the universe experiences all creation"}
+    ],
+    "confidence": "high"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [{"refs": ["w1"], "text": "The one"}, {"refs": ["w2"], "text": "Viṣṇu, the great Being:"}, {"refs": ["w3"], "text": "the beings, each one apart, in their many ways,"}],
+     [
+      {"refs": ["w4"], "text": "and the three worlds He pervades;"},
+      {"refs": ["w5"], "text": "the Self of all beings,"},
+      {"refs": ["w7"], "text": "the undying enjoyer of the universe,"},
+      {"refs": ["w6"], "text": "He enjoys"},
+      {"refs": ["x1"], "text": "it all."}
+     ]
+    ],
+    "bhavartha": "There is only one Viṣṇu, the great Being. He has spread Himself through every separate creature, in countless ways, and through all three worlds. He is the Self inside all beings, the undying one who enjoys the whole universe, and He takes part in and experiences everything there is."
+   },
+   "hi": {
+    "lines": [
+     [{"refs": ["w1"], "text": "एक ही"}, {"refs": ["w2"], "text": "विष्णु, वह महान् सत्ता,"}, {"refs": ["w3"], "text": "अलग-अलग प्राणियों में, अनेक प्रकार से,"}],
+     [
+      {"refs": ["w4"], "text": "और तीनों लोकों में व्याप्त होकर,"},
+      {"refs": ["w5"], "text": "सब प्राणियों की आत्मा के रूप में,"},
+      {"refs": ["w7"], "text": "विश्व के अविनाशी भोक्ता"},
+      {"refs": ["x1"], "text": "सब कुछ"},
+      {"refs": ["w6"], "text": "भोगते हैं।"}
+     ]
+    ],
+    "bhavartha": "विष्णु एक ही हैं, वही महान् सत्ता। वे हर अलग प्राणी में अनेक प्रकार से और तीनों लोकों में व्याप्त हैं। वे सब प्राणियों के भीतर की आत्मा हैं, सारे विश्व को भोगने वाले अविनाशी प्रभु, और जो कुछ भी है, उस सबका वे भोग और अनुभव करते हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "एकः", "iast": "ekaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "-aḥ becomes -o before the voiced v of viṣṇuḥ (next word): ekaḥ + viṣṇuḥ → eko viṣṇuḥ.", "hi": "'-अः' आगे के घोष 'व' (विष्णुः) के कारण '-ओ' बन जाता है: एकः + विष्णुः → एको विष्णुः।"}
+     }
+    ],
+    "meaning": {"en": "the one (Viṣṇu), the only one", "hi": "एक ही (विष्णु)"},
+    "confidence": "high",
+    "sources": ["mw-eka", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v107/w1"
+   },
+   "w2": {
+    "padaccheda": [{"sa": "विष्णुः", "iast": "viṣṇuḥ"}, {"sa": "महत्", "iast": "mahat"}, {"sa": "भूतम्", "iast": "bhūtam"}],
+    "sandhi": [
+     {
+      "name": "visarga → r",
+      "rule": "uḥ + voiced consonant → ur",
+      "explanation": {
+       "en": "The final -ḥ of viṣṇuḥ, after u, becomes r before the voiced m of mahat: viṣṇuḥ + mahat → viṣṇur mahat.",
+       "hi": "विष्णुः का अन्तिम विसर्ग 'उ' के बाद, आगे के घोष 'म' (महत्) के कारण 'र्' बन जाता है: विष्णुः + महत् → विष्णुर्महत्।"
+      }
+     },
+     {
+      "name": "jaśtva",
+      "rule": "t + bh → d + bh",
+      "explanation": {
+       "en": "The final t of mahat becomes d before the voiced bh of bhūtam: mahat + bhūtam → mahad bhūtam.",
+       "hi": "महत् का अन्तिम 'त्' आगे के घोष 'भ' (भूतम्) के कारण 'द्' बन जाता है: महत् + भूतम् → महद्भूतम्।"
+      }
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of bhūtam is written as ṃ before the p of pṛthak (next word): bhūtam + pṛthak → bhūtaṃ pṛthak.",
+       "hi": "भूतम् का अन्तिम 'म्' आगे के 'प' (पृथक्) से पहले अनुस्वार बन जाता है: भूतम् + पृथक् → भूतं पृथक्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विष्णु",
+      "iast": "viṣṇu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "विष्णु", "iast": "viṣṇu"},
+      "sense": {"dict": "mw", "headword": "viṣṇu", "gloss": "N. of one of the principal Hindū deities"},
+      "meaning": {"en": "Viṣṇu", "hi": "विष्णु"}
+     },
+     {
+      "sa": "महत्",
+      "iast": "mahat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "भूत",
+      "iast": "bhūta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भूत", "iast": "bhūta"},
+      "sense": {"dict": "mw", "headword": "bhūta", "gloss": "that which is or exists"},
+      "meaning": {"en": "being", "hi": "सत्ता"}
+     }
+    ],
+    "meaning": {"en": "Viṣṇu, the great Being", "hi": "विष्णु, वह महान् सत्ता"},
+    "epithet": true,
+    "notes": {
+     "en": "The epic text prints mahad bhūtaṃ as two words, 'a great being'; some printings run them together as mahadbhūtam. The sense is the same either way.",
+     "hi": "महाभारत का पाठ 'महद् भूतं' दो शब्दों में छापता है, 'महान् सत्ता'; कुछ छपाइयाँ इसे 'महद्भूतम्' एक शब्द लिखती हैं। अर्थ दोनों तरह एक ही है।"
+    },
+    "alternatives": [{"reading": {"en": "Viṣṇu, the great reality", "hi": "विष्णु, महान् सत्य"}, "note": "swami-krishnananda-vishnu-sahasranama: 'the great reality behind all distinct beings'."}],
+    "confidence": "high",
+    "sources": ["mw-vishnu", "mw-mahat", "mw-bhuta", "mw-mahadbhuta", "mbh-critical-edition-13-135", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "पृथक्", "iast": "pṛthak"}, {"sa": "भूतानि", "iast": "bhūtāni"}, {"sa": "अनेकशः", "iast": "anekaśaḥ"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "k + bh → g + bh",
+      "explanation": {
+       "en": "The final k of pṛthak becomes g before the voiced bh of bhūtāni: pṛthak + bhūtāni → pṛthag bhūtāni.",
+       "hi": "पृथक् का अन्तिम 'क्' आगे के घोष 'भ' (भूतानि) के कारण 'ग्' बन जाता है: पृथक् + भूतानि → पृथग्भूतानि।"
+      }
+     },
+     {
+      "name": "yaṇ",
+      "rule": "i + a → y + a",
+      "explanation": {
+       "en": "The final i of bhūtāni becomes y before the a of anekaśaḥ: bhūtāni + anekaśaḥ → bhūtāny anekaśaḥ.",
+       "hi": "भूतानि का अन्तिम 'इ' आगे के 'अ' (अनेकशः) के कारण 'य्' बन जाता है: भूतानि + अनेकशः → भूतान्यनेकशः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पृथक्",
+      "iast": "pṛthak",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "पृथक्", "iast": "pṛthak"},
+      "sense": {"dict": "mw", "headword": "pṛthak", "gloss": "separately, singly, one by one"},
+      "meaning": {"en": "apart", "hi": "अलग-अलग"}
+     },
+     {
+      "sa": "भूत",
+      "iast": "bhūta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भूत", "iast": "bhūta"},
+      "sense": {"dict": "mw", "headword": "bhūta", "gloss": "any living being"},
+      "meaning": {"en": "beings", "hi": "प्राणी"}
+     },
+     {
+      "sa": "अनेकशस्",
+      "iast": "anekaśas",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "अनेकशस्", "iast": "anekaśas"},
+      "sense": {"dict": "mw", "headword": "anekaśas", "gloss": "in great numbers, several times, repeatedly"},
+      "meaning": {"en": "in many ways", "hi": "अनेक प्रकार से"}
+     }
+    ],
+    "meaning": {"en": "the beings, each one apart, in many ways", "hi": "अलग-अलग प्राणियों को, अनेक प्रकार से"},
+    "notes": {
+     "en": "The beings are what He pervades, together with the three worlds in the next line. pṛthak 'apart' can also be heard with bhūtāni as 'the separate beings'.",
+     "hi": "अगली पंक्ति के तीनों लोकों के साथ, ये प्राणी भी वह हैं जिनमें वे व्याप्त हैं। 'पृथक्' को 'भूतानि' से जोड़कर 'अलग-अलग प्राणी' भी समझा जा सकता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "dividing Himself into many forms, He takes on the many shapes of the separate beings", "hi": "अनेक रूपों में विभक्त होकर भिन्न-भिन्न प्राणियों के रूप धारण करते हुए"},
+      "note": "gita-press-vishnu-sahasranama-hindi: अनेक रूपोंमें विभक्त होकर भिन्न-भिन्न भूतविशेषोंके अनेकां रूपको धारण कर रहे हैं."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-prthak", "mw-bhuta", "mw-anekashas", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "त्रीन्", "iast": "trīn"}, {"sa": "लोकान्", "iast": "lokān"}, {"sa": "व्याप्य", "iast": "vyāpya"}],
+    "sandhi": [
+     {
+      "name": "parasavarṇa",
+      "rule": "n + l → ṃl + l",
+      "explanation": {
+       "en": "The final n of trīn becomes a nasal l before the l of lokān, written ṃl: trīn + lokān → trīṃl lokān.",
+       "hi": "त्रीन् का अन्तिम 'न्' आगे के 'ल' (लोकान्) के कारण अनुनासिक 'ल्' बन जाता है, जो 'ंल्' लिखा जाता है: त्रीन् + लोकान् → त्रींल्लोकान्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "त्रि",
+      "iast": "tri",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "त्रि", "iast": "tri"},
+      "sense": {"dict": "mw", "headword": "tri", "gloss": "3"},
+      "meaning": {"en": "three", "hi": "तीन"}
+     },
+     {
+      "sa": "लोक",
+      "iast": "loka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "लोक", "iast": "loka"},
+      "sense": {"dict": "mw", "headword": "loka", "gloss": "the wide space or world"},
+      "meaning": {"en": "worlds", "hi": "लोक"}
+     },
+     {
+      "sa": "व्याप्य",
+      "iast": "vyāpya",
+      "pos": "gerund",
+      "root": {"kind": "dhatu", "sa": "आप्", "iast": "āp", "gana": 5, "prefixes": ["vi"], "gloss": {"en": "to reach; with vi, to spread through", "hi": "पहुँचना; 'वि' के साथ, व्याप्त होना"}},
+      "formation": "vi + √āp + lyap",
+      "sense": {"dict": "mw", "headword": "vyāp", "gloss": "to reach or spread through, pervade, permeate, cover, fill"},
+      "meaning": {"en": "having pervaded", "hi": "व्याप्त होकर"}
+     }
+    ],
+    "meaning": {"en": "having pervaded the three worlds", "hi": "तीनों लोकों में व्याप्त होकर"},
+    "notes": {"en": "One printing writes त्रीन् लोकान्, without the joined nasal l; it is the same words.", "hi": "एक छपाई 'त्रीन् लोकान्' लिखती है, जुड़े अनुनासिक 'ल' के बिना; शब्द वही हैं।"},
+    "confidence": "high",
+    "sources": ["mw-tri", "mw-loka", "mw-vyap", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "भूत", "iast": "bhūta"}, {"sa": "आत्मा", "iast": "ātmā"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "The final a of bhūta and the ā of ātmā merge into one long ā: bhūta + ātmā → bhūtātmā.", "hi": "भूत का अन्तिम 'अ' और आत्मा का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: भूत + आत्मा → भूतात्मा।"}
+     }
+    ],
+    "meaning": {"en": "the Self of all beings (i.e. Viṣṇu)", "hi": "सब प्राणियों की आत्मा (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "*Bhūtātmā*, the Self of beings, was already one of the thousand names ([verse 30](#v30-a4)). Here it says how He fills the worlds: as the Self inside every being.",
+     "hi": "*भूतात्मा*, प्राणियों की आत्मा, सहस्र नामों में पहले आ चुका है ([श्लोक ३०](#v30-a4))। यहाँ यह बताता है कि वे लोकों में कैसे व्याप्त हैं: हर प्राणी के भीतर की आत्मा बनकर।"
+    },
+    "confidence": "high",
+    "sources": ["mw-bhutatman", "mw-bhuta", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "vishnu-sahasranama/v30/w8"
+   },
+   "w6": {
+    "padaccheda": [{"sa": "भुङ्क्ते", "iast": "bhuṅkte"}],
+    "components": [
+     {
+      "sa": "भुङ्क्ते",
+      "iast": "bhuṅkte",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "भुज्", "iast": "bhuj", "gana": 7, "gloss": {"en": "to enjoy, to eat, to experience", "hi": "भोगना, खाना, अनुभव करना"}},
+      "sense": {"dict": "mw", "headword": "bhuj", "gloss": "to enjoy, use, possess; to experience, undergo"},
+      "meaning": {"en": "enjoys", "hi": "भोगते हैं"}
+     }
+    ],
+    "meaning": {"en": "(He, i.e. Viṣṇu) enjoys, experiences", "hi": "(वे, अर्थात् विष्णु) भोगते हैं, अनुभव करते हैं"},
+    "alternatives": [{"reading": {"en": "(He) experiences everything", "hi": "(वे) सब कुछ अनुभव करते हैं"}, "note": "sastry-1927: 'experiences (everything)'; swami-krishnananda: 'experiences all creation'."}],
+    "confidence": "high",
+    "sources": ["mw-bhuj", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "विश्वभुक्", "iast": "viśvabhuk"}, {"sa": "अव्ययः", "iast": "avyayaḥ"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "k + a → g + a",
+      "explanation": {
+       "en": "The final k of viśvabhuk becomes g before the vowel a of avyayaḥ: viśvabhuk + avyayaḥ → viśvabhug avyayaḥ.",
+       "hi": "विश्वभुक् का अन्तिम 'क्' आगे के स्वर 'अ' (अव्ययः) के कारण 'ग्' बन जाता है: विश्वभुक् + अव्ययः → विश्वभुगव्ययः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विश्व",
+      "iast": "viśva",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "विश्व", "iast": "viśva"},
+      "sense": {"dict": "mw", "headword": "viśva", "gloss": "the whole world, universe"},
+      "meaning": {"en": "universe", "hi": "विश्व"}
+     },
+     {
+      "sa": "भुज्",
+      "iast": "bhuj",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "भुज्", "iast": "bhuj", "gana": 7, "gloss": {"en": "to enjoy, to eat", "hi": "भोगना, खाना"}},
+      "formation": "√bhuj + kvip (agent noun at the end of a compound)",
+      "sense": {"dict": "mw", "headword": "viśvabhuj", "gloss": "all-enjoying, all-possessing"},
+      "meaning": {"en": "enjoyer", "hi": "भोक्ता"}
+     },
+     {
+      "sa": "अव्यय",
+      "iast": "avyaya",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अव्यय", "iast": "avyaya"},
+      "sense": {"dict": "mw", "headword": "avyaya", "gloss": "not liable to change, imperishable, undecaying"},
+      "meaning": {"en": "undying", "hi": "अविनाशी"}
+     }
+    ],
+    "meaning": {"en": "the undying enjoyer of the universe (i.e. Viṣṇu)", "hi": "विश्व के अविनाशी भोक्ता (अर्थात् विष्णु)"},
+    "alternatives": [{"reading": {"en": "the imperishable one who eats up all things", "hi": "सबको खा जाने वाले अविनाशी"}, "note": "mw-vishvabhuj also gives 'eating all things'."}],
+    "confidence": "high",
+    "sources": ["mw-vishva", "mw-vishvabhuj", "mw-avyaya", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

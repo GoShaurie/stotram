@@ -1,0 +1,622 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-dhr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhṛ' (SLP1 key: Df)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Df"
+   },
+   {
+    "id": "mw-shakti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śakti' (SLP1 key: Sakti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Sakti"
+   },
+   {
+    "id": "mw-atman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātman' (SLP1 key: Atman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atman"
+   },
+   {
+    "id": "mw-mahat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahat' (SLP1 key: mahat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahat"
+   },
+   {
+    "id": "mw-vapus",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vapus' (SLP1 key: vapus)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vapus"
+   },
+   {
+    "id": "mw-shrii",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrī' (SLP1 key: SrI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrI"
+   },
+   {
+    "id": "mw-shrimat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrīmat' (SLP1 key: SrImat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrImat"
+   },
+   {
+    "id": "mw-ameya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ameya' (SLP1 key: ameya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ameya"
+   },
+   {
+    "id": "mw-ameyatman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ameyātman' (SLP1 key: ameyAtman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ameyAtman"
+   },
+   {
+    "id": "mw-anirdeshya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anirdeśya' (SLP1 key: anirdeSya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anirdeSya"
+   },
+   {
+    "id": "mw-mahabuddhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahābuddhi' (SLP1 key: mahAbudDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahAbudDi"
+   },
+   {
+    "id": "mw-mahadyuti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahādyuti' (SLP1 key: mahAdyuti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahAdyuti"
+   },
+   {
+    "id": "mw-mahashakti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahāśakti' (SLP1 key: mahASakti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahASakti"
+   },
+   {
+    "id": "mw-adri",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'adri' (SLP1 key: adri)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=adri"
+   },
+   {
+    "id": "mw-buddhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'buddhi' (SLP1 key: budDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=budDi"
+   },
+   {
+    "id": "mw-dyuti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dyuti' (SLP1 key: dyuti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dyuti"
+   },
+   {
+    "id": "mw-mahavirya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahāvīrya' (SLP1 key: mahAvIrya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahAvIrya"
+   },
+   {
+    "id": "mw-virya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vīrya' (SLP1 key: vIrya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vIrya"
+   },
+   {
+    "id": "mw-dhrk",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhṛk' (SLP1 key: Dfk)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Dfk"
+   },
+   {
+    "id": "mw-dhrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhṛt' (SLP1 key: Dft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Dft"
+   },
+   {
+    "id": "mw-govardhana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'govardhana' (SLP1 key: govarDana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=govarDana"
+   },
+   {
+    "id": "mw-mandara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mandara' (SLP1 key: mandara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mandara"
+   },
+   {
+    "id": "mw-nirdish",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nirdiś' (SLP1 key: nirdiS)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nirdiS"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v48",
+  "lines": [
+   {"words": [{"id": "w1", "text": "महाबुद्धिर्महावीर्यो", "iast": "mahābuddhirmahāvīryo"}, {"id": "w2", "text": "महाशक्तिर्महाद्युतिः", "iast": "mahāśaktirmahādyutiḥ"}], "end": "।", "pada_count": 2},
+   {
+    "words": [{"id": "w3", "text": "अनिर्देश्यवपुः", "iast": "anirdeśyavapuḥ"}, {"id": "w4", "text": "श्रीमानमेयात्मा", "iast": "śrīmānameyātmā"}, {"id": "w5", "text": "महाद्रिधृक्", "iast": "mahādridhṛk"}],
+    "end": "॥ ४८ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "महाबुद्धिः", "iast": "mahābuddhiḥ"}, {"sa": "महावीर्यः", "iast": "mahāvīryaḥ"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "iḥ + m → ir m",
+      "explanation": {
+       "en": "After i, the final ḥ of mahābuddhiḥ becomes r before the m of mahāvīryaḥ: mahābuddhiḥ + mahāvīryaḥ → mahābuddhirmahāvīryaḥ.",
+       "hi": "इ के बाद महाबुद्धिः का अन्तिम विसर्ग आगे के 'म' (महावीर्यः) के कारण 'र्' बन जाता है: महाबुद्धिः + महावीर्यः → महाबुद्धिर्महावीर्यः।"
+      }
+     },
+     {
+      "name": "utva",
+      "rule": "aḥ + m → o m",
+      "explanation": {
+       "en": "The final aḥ of mahāvīryaḥ becomes o before the m of mahāśaktiḥ (next display word): mahāvīryaḥ + mahāśaktiḥ → mahāvīryo mahāśaktiḥ.",
+       "hi": "महावीर्यः का अन्तिम 'अः' आगे के 'म' (महाशक्तिः) के कारण 'ओ' बन जाता है: महावीर्यः + महाशक्तिः → महावीर्यो महाशक्तिः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā- at the front of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "बुद्धि",
+      "iast": "buddhi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "बुद्धि", "iast": "buddhi"},
+      "sense": {"dict": "mw", "headword": "buddhi", "gloss": "intelligence, reason, intellect, mind"},
+      "meaning": {"en": "mind", "hi": "बुद्धि"}
+     },
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā- at the front of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "वीर्य",
+      "iast": "vīrya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "वीर्य", "iast": "vīrya"},
+      "sense": {"dict": "mw", "headword": "vīrya", "gloss": "manliness, valour, strength, power, energy"},
+      "meaning": {"en": "valour", "hi": "पराक्रम"}
+     }
+    ],
+    "meaning": {"en": "(the One, i.e. Viṣṇu) great in mind, great in valour", "hi": "महान् बुद्धिवाले, महान् पराक्रमी (अर्थात् विष्णु)"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "of great energy, the power that brings forth the world", "hi": "महान् ऊर्जावाले, जो जगत् को उत्पन्न करती है"},
+      "note": "For Mahāvīrya, sastry-1927 (Śaṅkara) reads vīrya as an energy of the nature of avidyā which generates mahat; the dictionary sense is valour/strength."
+     }
+    ],
+    "confidence": "high",
+    "sources": [
+     "mw-mahabuddhi",
+     "mw-mahavirya",
+     "mw-buddhi",
+     "mw-virya",
+     "mw-mahat",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "महाशक्तिः", "iast": "mahāśaktiḥ"}, {"sa": "महाद्युतिः", "iast": "mahādyutiḥ"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "iḥ + m → ir m",
+      "explanation": {
+       "en": "After i, the final ḥ of mahāśaktiḥ becomes r before the m of mahādyutiḥ: mahāśaktiḥ + mahādyutiḥ → mahāśaktirmahādyutiḥ.",
+       "hi": "इ के बाद महाशक्तिः का अन्तिम विसर्ग आगे के 'म' (महाद्युतिः) के कारण 'र्' बन जाता है: महाशक्तिः + महाद्युतिः → महाशक्तिर्महाद्युतिः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā- at the front of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "शक्ति",
+      "iast": "śakti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "शक्ति", "iast": "śakti"},
+      "sense": {"dict": "mw", "headword": "śakti", "gloss": "power, ability, strength, might"},
+      "meaning": {"en": "power", "hi": "शक्ति"}
+     },
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā- at the front of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "द्युति",
+      "iast": "dyuti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "द्युति", "iast": "dyuti"},
+      "sense": {"dict": "mw", "headword": "dyuti", "gloss": "splendour, brightness, lustre"},
+      "meaning": {"en": "brilliance", "hi": "कान्ति"}
+     }
+    ],
+    "meaning": {"en": "(the One, i.e. Viṣṇu) great in power, great in brilliance", "hi": "महान् शक्तिवाले, महान् कान्तिवाले (अर्थात् विष्णु)"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "great in power: the power to be both the stuff and the maker of the world", "hi": "महान् शक्तिवाले: जगत् के उपादान और निमित्त दोनों होने का सामर्थ्य"},
+      "note": "For Mahāśakti, the later Vya. passage in sastry-1927 reads śakti as the power of the material and instrumental causes."
+     }
+    ],
+    "confidence": "high",
+    "sources": [
+     "mw-mahashakti",
+     "mw-mahadyuti",
+     "mw-shakti",
+     "mw-dyuti",
+     "mw-mahat",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   },
+   "w3": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "अनिर्देश्य", "iast": "anirdeśya"}, {"sa": "वपुः", "iast": "vapuḥ"}],
+    "components": [
+     {
+      "sa": "अनिर्देश्य",
+      "iast": "anirdeśya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "दिश्", "iast": "diś", "gana": 6, "prefixes": ["nir"], "gloss": {"en": "to point to, to show", "hi": "संकेत करना, दिखाना"}},
+      "formation": "a- (not) + nir + √diś + ṇyat (to be pointed out)",
+      "sense": {"dict": "mw", "headword": "a-nirdeśya", "gloss": "undefinable, inexplicable, incomparable"},
+      "meaning": {"en": "unpointable", "hi": "अनिर्देश्य"}
+     },
+     {
+      "sa": "वपुस्",
+      "iast": "vapus",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "वपुस्", "iast": "vapus"},
+      "sense": {"dict": "mw", "headword": "vapus", "gloss": "form, figure, the body"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     }
+    ],
+    "meaning": {"en": "(the One, i.e. Viṣṇu) whose form cannot be pointed out", "hi": "जिनका रूप बताया नहीं जा सकता (अर्थात् विष्णु)"},
+    "literal": {"en": "whose form is not to be pointed out", "hi": "जिनका रूप निर्देश करने योग्य नहीं"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-anirdeshya", "mw-nirdish", "mw-vapus", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "श्रीमान्", "iast": "śrīmān"}, {"sa": "अमेयात्मा", "iast": "ameyātmā"}],
+    "components": [
+     {
+      "sa": "श्रीमत्",
+      "iast": "śrīmat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "formation": "śrī + matup (having)",
+      "sense": {"dict": "mw", "headword": "śrī-mat", "gloss": "splendid, glorious; possessed of fortune"},
+      "meaning": {"en": "glorious", "hi": "श्रीमान्"}
+     },
+     {
+      "sa": "अमेय",
+      "iast": "ameya",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अमेय", "iast": "ameya"},
+      "sense": {"dict": "mw", "headword": "a-meya", "gloss": "immeasurable"},
+      "meaning": {"en": "immeasurable", "hi": "अमेय"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "the soul, self"},
+      "meaning": {"en": "self", "hi": "आत्मा"}
+     }
+    ],
+    "meaning": {"en": "the glorious One, whose self is beyond measure, i.e. Viṣṇu", "hi": "श्रीमान्, जिनकी आत्मा मापी नहीं जा सकती (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "Both names came earlier: *Śrīmān*, the glorious One, in [verse 32](#verse-32), and *Ameyātmā*, whose self no one can measure, in [verse 40](#verse-40).",
+     "hi": "दोनों नाम पहले आ चुके हैं: *श्रीमान्* [श्लोक 32](#verse-32) में और *अमेयात्मा*, जिनकी आत्मा कोई माप नहीं सकता, [श्लोक 40](#verse-40) में।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "whose mind is beyond measure", "hi": "जिनकी बुद्धि अपरिमेय है"},
+      "note": "MW ameyātman gives 'possessing immense powers of mind'; sastry-1927 (Śaṅkara) and Krishnananda read ātman here as intelligence that cannot be measured."
+     },
+     {
+      "reading": {"en": "the Lord of all good, rich in every kind of fortune", "hi": "सब प्रकार के ऐश्वर्य से सम्पन्न"},
+      "note": "For Śrīmān, sastry-1927 gives 'the Lord of all good' (Vya.: the six kinds of prosperity); Gita Press glosses ऐश्वर्यवान्."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shrimat", "mw-shrii", "mw-ameyatman", "mw-ameya", "mw-atman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "अद्रि", "iast": "adri"}, {"sa": "धृक्", "iast": "dhṛk"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "ā + a → ā",
+      "explanation": {
+       "en": "Inside the compound, the ā of mahā and the a of adri merge into one long ā: mahā + adri → mahādri.",
+       "hi": "समास के भीतर महा का 'आ' और अद्रि का 'अ' मिलकर एक दीर्घ 'आ' बन जाते हैं: महा + अद्रि → महाद्रि।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā- at the front of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "अद्रि",
+      "iast": "adri",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अद्रि", "iast": "adri"},
+      "sense": {"dict": "mw", "headword": "adri", "gloss": "a stone, a rock, a mountain"},
+      "meaning": {"en": "mountain", "hi": "पर्वत"}
+     },
+     {
+      "sa": "धृक्",
+      "iast": "dhṛk",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "धृ", "iast": "dhṛ", "gana": 1, "gloss": {"en": "to hold, to bear", "hi": "धारण करना"}},
+      "formation": "by-form of -dhṛt (√dhṛ + kvip, 'holding'), found only in this one form",
+      "sense": {"dict": "mw", "headword": "dhṛk", "gloss": "= dhṛt, holding, bearing, supporting"},
+      "meaning": {"en": "holder", "hi": "धारक"}
+     }
+    ],
+    "meaning": {"en": "(the One, i.e. Viṣṇu) who holds up the great mountain", "hi": "महान् पर्वत को धारण करनेवाले (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {"en": "dhṛk is found only in this one form, the same as (and a variant for) dhṛt 'holding'.", "hi": "धृक् केवल इसी एक रूप में मिलता है, और धृत् 'धारण करनेवाला' के समान है (उसका पाठभेद भी)।"},
+    "alternatives": [
+     {
+      "reading": {"en": "who held up Mandara at the churning of the ocean and Govardhana to shelter the cows", "hi": "समुद्र-मन्थन में मन्दर और गो-रक्षा के लिए गोवर्धन को उठानेवाले"},
+      "note": "sastry-1927 (Śaṅkara), Gita Press and Krishnananda name both mountains."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-adri", "mw-dhrk", "mw-dhrt", "mw-dhr", "mw-mahat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "महाबुद्धिः",
+    "iast": "mahābuddhiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महाबुद्धि", "iast": "mahābuddhi"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "महावीर्यः",
+    "iast": "mahāvīryaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महावीर्य", "iast": "mahāvīrya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "महाशक्तिः",
+    "iast": "mahāśaktiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महाशक्ति", "iast": "mahāśakti"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w2"],
+    "sa": "महाद्युतिः",
+    "iast": "mahādyutiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महाद्युति", "iast": "mahādyuti"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w3"],
+    "sa": "अनिर्देश्यवपुः",
+    "iast": "anirdeśyavapuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अनिर्देश्यवपुस्", "iast": "anirdeśyavapus"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w4"],
+    "sa": "श्रीमान्",
+    "iast": "śrīmān",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीमत्", "iast": "śrīmat"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w4"],
+    "sa": "अमेयात्मा",
+    "iast": "ameyātmā",
+    "morph": {"type": "subanta", "stem": {"sa": "अमेयात्मन्", "iast": "ameyātman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w5"],
+    "sa": "महाद्रिधृक्",
+    "iast": "mahādridhṛk",
+    "morph": {"type": "subanta", "stem": {"sa": "महाद्रिधृक्", "iast": "mahādridhṛk"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "mahā-buddhi",
+    "type": "bahuvrīhi",
+    "vigraha": "महती बुद्धिः यस्य सः",
+    "meaning": {"en": "He whose mind is great", "hi": "जिनकी बुद्धि महान् है"},
+    "note": {
+     "en": "The first of the two names inside w1. mahat 'great' takes the form mahā- at the front of a compound; the whole describes the One who has a great mind.",
+     "hi": "w1 के भीतर के दो नामों में पहला। समास के आरम्भ में महत् 'महान्' का रूप महा- हो जाता है; पूरा समास उसका वर्णन है जिसकी बुद्धि महान् है।"
+    }
+   },
+   "c2": {
+    "members": ["w1"],
+    "iast": "mahā-vīrya",
+    "type": "bahuvrīhi",
+    "vigraha": "महत् वीर्यं यस्य सः",
+    "meaning": {"en": "He whose valour is great", "hi": "जिनका पराक्रम महान् है"},
+    "note": {"en": "The second name inside w1: great (mahā-) valour (vīrya), describing its owner.", "hi": "w1 के भीतर दूसरा नाम: महान् (महा-) पराक्रम (वीर्य), जो उसके धारक का वर्णन करता है।"}
+   },
+   "c3": {
+    "members": ["w2"],
+    "iast": "mahā-śakti",
+    "type": "bahuvrīhi",
+    "vigraha": "महती शक्तिः यस्य सः",
+    "meaning": {"en": "He whose power is great", "hi": "जिनकी शक्ति महान् है"},
+    "note": {"en": "The first name inside w2: great (mahā-) power (śakti), describing its owner.", "hi": "w2 के भीतर पहला नाम: महान् (महा-) शक्ति, जो उसके धारक का वर्णन करता है।"}
+   },
+   "c4": {
+    "members": ["w2"],
+    "iast": "mahā-dyuti",
+    "type": "bahuvrīhi",
+    "vigraha": "महती द्युतिः यस्य सः",
+    "meaning": {"en": "He whose brilliance is great", "hi": "जिनकी कान्ति महान् है"},
+    "note": {"en": "The second name inside w2: great (mahā-) brilliance (dyuti), describing its owner.", "hi": "w2 के भीतर दूसरा नाम: महान् (महा-) कान्ति (द्युति), जो उसके धारक का वर्णन करता है।"}
+   },
+   "c5": {
+    "members": ["w3"],
+    "iast": "anirdeśya-vapus",
+    "type": "bahuvrīhi",
+    "vigraha": "अनिर्देश्यं वपुः यस्य सः",
+    "meaning": {"en": "He whose form cannot be pointed out", "hi": "जिनका रूप बताया नहीं जा सकता"},
+    "note": {
+     "en": "vapus 'form' is neuter, but the compound describes a person, so it ends in -vapuḥ for Him. anirdeśya is itself a-nirdeśya, 'not to be pointed out'.",
+     "hi": "वपुस् 'रूप' नपुंसक है, पर समास एक व्यक्ति का वर्णन करता है, इसलिए उनके लिए -वपुः रूप आता है। अनिर्देश्य स्वयं अ-निर्देश्य है, 'जिसकी ओर संकेत न हो सके'।"
+    }
+   },
+   "c6": {
+    "members": ["w4"],
+    "iast": "ameya-ātman",
+    "type": "bahuvrīhi",
+    "vigraha": "अमेयः आत्मा यस्य सः",
+    "meaning": {"en": "He whose self is beyond measure", "hi": "जिनकी आत्मा मापी नहीं जा सकती"},
+    "note": {
+     "en": "The second name inside w4 (after śrīmān): a + meya 'not measurable' with ātman 'self', describing its owner.",
+     "hi": "w4 के भीतर दूसरा नाम (श्रीमान् के बाद): अ + मेय 'न मापने योग्य' और आत्मन् 'आत्मा', जो उसके धारक का वर्णन करता है।"
+    }
+   },
+   "c7": {
+    "members": ["w5"],
+    "iast": "mahā-adri-dhṛk",
+    "type": "upapada",
+    "structure": "((mahā-adri)-dhṛk)",
+    "vigraha": "महान् चासौ अद्रिः च महाद्रिः, तं धरति इति महाद्रिधृक्",
+    "meaning": {"en": "He who holds up the great mountain", "hi": "महान् पर्वत को धारण करनेवाले"},
+    "note": {
+     "en": "Inside it, mahā-adri 'great mountain' (karmadhāraya); the last member dhṛk 'holder', from dhṛ 'to hold', only stands at the end of a word.",
+     "hi": "भीतर महा-अद्रि 'महान् पर्वत' (कर्मधारय) है; अन्तिम पद धृक् 'धारण करनेवाला', धृ 'धारण करना' से, केवल शब्द के अन्त में आता है।"
+    }
+   }
+  }
+ }
+}

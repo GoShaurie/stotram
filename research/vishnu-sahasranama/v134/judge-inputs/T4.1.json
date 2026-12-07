@@ -1,0 +1,599 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-eva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'eva' (SLP1 key: eva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=eva"
+   },
+   {
+    "id": "mw-yaj",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yaj' (SLP1 key: yaj)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yaj"
+   },
+   {
+    "id": "mw-bhuj",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhuj' (SLP1 key: Buj)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Buj"
+   },
+   {
+    "id": "mw-sadhana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sādhana' (SLP1 key: sADana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sADana"
+   },
+   {
+    "id": "mw-yajna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yajña' (SLP1 key: yajYa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yajYa"
+   },
+   {
+    "id": "mw-guhya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'guhya' (SLP1 key: guhya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=guhya"
+   },
+   {
+    "id": "mw-annada",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'annāda' (SLP1 key: annAda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=annAda"
+   },
+   {
+    "id": "mw-yajnabhrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yajñabhṛt' (SLP1 key: yajYaBft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yajYaBft"
+   },
+   {
+    "id": "mw-yajnaguhya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yajñaguhya' (SLP1 key: yajYaguhya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yajYaguhya"
+   },
+   {
+    "id": "mw-yajnakrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yajñakṛt' (SLP1 key: yajYakft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yajYakft"
+   },
+   {
+    "id": "mw-yajnantakrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yajñāntakṛt' (SLP1 key: yajYAntakft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yajYAntakft"
+   },
+   {
+    "id": "mw-yajnasadhana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yajñasādhana' (SLP1 key: yajYasADana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yajYasADana"
+   },
+   {
+    "id": "mw-anna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anna' (SLP1 key: anna)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anna"
+   },
+   {
+    "id": "mw-yajnin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yajñin' (SLP1 key: yajYin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yajYin"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v134",
+  "lines": [
+   {"words": [{"id": "w1", "text": "यज्ञभृद्यज्ञकृद्यज्ञी", "iast": "yajñabhṛdyajñakṛdyajñī"}, {"id": "w2", "text": "यज्ञभुग्यज्ञसाधनः", "iast": "yajñabhugyajñasādhanaḥ"}], "end": "।", "pada_count": 2},
+   {
+    "words": [{"id": "w3", "text": "यज्ञान्तकृद्यज्ञगुह्यमन्नमन्नाद", "iast": "yajñāntakṛdyajñaguhyamannamannāda"}, {"id": "w4", "text": "एव", "iast": "eva"}, {"id": "w5", "text": "च", "iast": "ca"}],
+    "end": "॥ १३४ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "यज्ञभृत्", "iast": "yajñabhṛt"}, {"sa": "यज्ञकृत्", "iast": "yajñakṛt"}, {"sa": "यज्ञी", "iast": "yajñī"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + y → d + y",
+      "explanation": {
+       "en": "The final t of yajñabhṛt becomes d before the y of yajñakṛt: yajñabhṛt + yajñakṛt → yajñabhṛdyajñakṛt.",
+       "hi": "यज्ञभृत् का अन्तिम 'त्' आगे के 'य' (यज्ञकृत्) से पहले 'द्' बन जाता है: यज्ञभृत् + यज्ञकृत् → यज्ञभृद्यज्ञकृत्।"
+      }
+     },
+     {
+      "name": "jaśtva",
+      "rule": "t + y → d + y",
+      "explanation": {
+       "en": "The final t of yajñakṛt becomes d before the y of yajñī: yajñakṛt + yajñī → yajñakṛdyajñī.",
+       "hi": "यज्ञकृत् का अन्तिम 'त्' आगे के 'य' (यज्ञी) से पहले 'द्' बन जाता है: यज्ञकृत् + यज्ञी → यज्ञकृद्यज्ञी।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "यज्ञ",
+      "iast": "yajña",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यज्", "iast": "yaj", "gana": 1, "gloss": {"en": "to worship, to offer", "hi": "पूजा करना, अर्पित करना"}},
+      "formation": "√yaj + naṅ (the act of worship)",
+      "sense": {"dict": "mw", "headword": "yajña", "gloss": "act of worship or devotion, offering, oblation, sacrifice"},
+      "meaning": {"en": "sacrifice", "hi": "यज्ञ"}
+     },
+     {
+      "sa": "भृत्",
+      "iast": "bhṛt",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भृ", "iast": "bhṛ", "gana": 3, "gloss": {"en": "to bear, to hold up", "hi": "धारण करना, पोषण करना"}},
+      "formation": "√bhṛ + kvip, with t added (one who bears)",
+      "meaning": {"en": "upholder", "hi": "धारण करनेवाला"}
+     },
+     {
+      "sa": "कृत्",
+      "iast": "kṛt",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make, to do", "hi": "करना, बनाना"}},
+      "formation": "√kṛ + kvip, with t added (one who makes)",
+      "meaning": {"en": "maker", "hi": "रचनेवाला"}
+     },
+     {
+      "sa": "यज्ञिन्",
+      "iast": "yajñin",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "यज्ञ", "iast": "yajña"},
+      "formation": "yajña + ini (one who has)",
+      "sense": {"dict": "mw", "headword": "yajñin", "gloss": "abounding in sacrifices (said of Viṣṇu)"},
+      "meaning": {"en": "owner of sacrifice", "hi": "यज्ञ के स्वामी"}
+     }
+    ],
+    "meaning": {
+     "en": "Yajñabhṛt, the Upholder of sacrifice; Yajñakṛt, the Maker of sacrifice; Yajñī, the One to whom sacrifice belongs, i.e. Viṣṇu",
+     "hi": "यज्ञभृत्, यज्ञ को धारण करनेवाले; यज्ञकृत्, यज्ञ को रचनेवाले; यज्ञी, जिनका यज्ञ है, अर्थात् विष्णु"
+    },
+    "literal": {"en": "sacrifice-bearer; sacrifice-maker; one who has sacrifice", "hi": "यज्ञ धारण करनेवाला; यज्ञ करनेवाला; यज्ञवाला"},
+    "epithet": true,
+    "aside": {
+     "en": "*Bhṛt* is one who bears and keeps ([verse 67](#v67-a2)). Three names open the line, three ways He stands to the rite: He holds it up, He makes it, and it is His.",
+     "hi": "*भृत्* वह है जो धारण करे और पाले ([श्लोक ६७](#v67-a2))। पंक्ति तीन नामों से खुलती है, यज्ञ से उनके तीन नाते: वे उसे धारण करते हैं, उसे रचते हैं, और वह उन्हीं का है।"
+    },
+    "notes": {"en": "Three names in one written word: yajñabhṛt (976), yajñakṛt (977), yajñī (978).", "hi": "एक लिखे शब्द में तीन नाम: यज्ञभृत् (९७६), यज्ञकृत् (९७७), यज्ञी (९७८)।"},
+    "alternatives": [
+     {
+      "reading": {"en": "Yajñabhṛt: the Protector of sacrifices", "hi": "यज्ञभृत्: यज्ञों के रक्षक, उनका पोषण करनेवाले"},
+      "note": "sastry-1927 name 976 (Śaṅkara, second sense); swami-krishnananda name 976; gita-press name 976 (धारण-पोषण)."
+     },
+     {
+      "reading": {"en": "Yajñakṛt: He who makes sacrifice at the beginning and the end of the world (or brings it to an end then)", "hi": "यज्ञकृत्: जगत् के आदि और अन्त में यज्ञ करनेवाले (या तब उसका अन्त करनेवाले)"},
+      "note": "sastry-1927 name 977 (Śaṅkara: creator, or destroyer at the beginning and end of the universe); swami-krishnananda name 977."
+     },
+     {
+      "reading": {"en": "Yajñī: the Whole of which all who sacrifice are only parts; the One in whom all sacrifices come together", "hi": "यज्ञी: वह पूर्ण, जिसके सब यज्ञ करनेवाले अंश हैं; जिनमें सब यज्ञ समा जाते हैं"},
+      "note": "sastry-1927 name 978 (Śaṅkara); gita-press name 978 (यज्ञशेषी); swami-krishnananda 'Lord of Yajña'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-yajna", "mw-yaj", "mw-yajnabhrt", "mw-yajnakrt", "mw-yajnin", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "यज्ञभुक्", "iast": "yajñabhuk"}, {"sa": "यज्ञसाधनः", "iast": "yajñasādhanaḥ"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "k + y → g + y",
+      "explanation": {
+       "en": "The final k of yajñabhuk becomes g before the y of yajñasādhanaḥ: yajñabhuk + yajñasādhanaḥ → yajñabhugyajñasādhanaḥ.",
+       "hi": "यज्ञभुक् का अन्तिम 'क्' आगे के 'य' (यज्ञसाधनः) से पहले 'ग्' बन जाता है: यज्ञभुक् + यज्ञसाधनः → यज्ञभुग्यज्ञसाधनः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "यज्ञ",
+      "iast": "yajña",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यज्", "iast": "yaj", "gana": 1, "gloss": {"en": "to worship, to offer", "hi": "पूजा करना, अर्पित करना"}},
+      "formation": "√yaj + naṅ (the act of worship)",
+      "sense": {"dict": "mw", "headword": "yajña", "gloss": "act of worship or devotion, offering, oblation, sacrifice"},
+      "meaning": {"en": "sacrifice", "hi": "यज्ञ"}
+     },
+     {
+      "sa": "भुज्",
+      "iast": "bhuj",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भुज्", "iast": "bhuj", "gana": 7, "gloss": {"en": "to eat, to enjoy", "hi": "खाना, भोगना"}},
+      "formation": "√bhuj + kvip (one who eats)",
+      "sense": {"dict": "mw", "headword": "bhuj", "gloss": "an enjoyer, eater (said of Agni)"},
+      "meaning": {"en": "enjoyer", "hi": "भोगनेवाला"}
+     },
+     {
+      "sa": "साधन",
+      "iast": "sādhana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "साध्", "iast": "sādh", "gana": 5, "gloss": {"en": "to reach a goal, to accomplish", "hi": "सिद्ध करना, पहुँचना"}},
+      "formation": "√sādh + lyuṭ (the means)",
+      "sense": {"dict": "mw", "headword": "sādhana", "gloss": "any means of effecting or accomplishing"},
+      "meaning": {"en": "means", "hi": "साधन"}
+     }
+    ],
+    "meaning": {
+     "en": "Yajñabhuk, the Enjoyer of sacrifice; Yajñasādhana, He to whom sacrifice is the means, the One reached through sacrifice, i.e. Viṣṇu",
+     "hi": "यज्ञभुक्, यज्ञ का भोग करनेवाले; यज्ञसाधन, जिन तक पहुँचने का साधन यज्ञ है, अर्थात् विष्णु"
+    },
+    "literal": {"en": "sacrifice-eater; whose means is sacrifice", "hi": "यज्ञ को खानेवाला; यज्ञ जिसका साधन है"},
+    "epithet": true,
+    "aside": {
+     "en": "*Bhuj* is to eat, to enjoy. The same word gave *huta-bhuk*, the Eater of offerings, a name of fire ([verse 123](#v123-a1)), and *bhoktā*, the Enjoyer ([verse 124](#verse-124)).",
+     "hi": "*भुज्* है खाना, भोगना। इसी से *हुत-भुक्*, आहुतियों को खानेवाले, अग्नि का नाम बना ([श्लोक १२३](#v123-a1)), और *भोक्ता*, भोगनेवाले ([श्लोक १२४](#verse-124))।"
+    },
+    "notes": {
+     "en": "Two names in one written word: yajñabhuk (979) and yajñasādhanaḥ (980). The second ends in -aḥ though sādhana 'means' is neuter, so it names a person: He for whom sacrifice is the means. One printing spells the first as यज्ञभुक्, standing apart; the sound is the same.",
+     "hi": "एक लिखे शब्द में दो नाम: यज्ञभुक् (९७९) और यज्ञसाधनः (९८०)। दूसरा -अः पर समाप्त होता है, जबकि साधन नपुंसकलिंग है, इसलिए यह एक व्यक्ति का नाम है: वे, जिनके लिए यज्ञ साधन है। एक प्रति में पहला नाम अलग लिखा यज्ञभुक् है; ध्वनि वही है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Yajñabhuk: the Enjoyer and Protector of sacrifice", "hi": "यज्ञभुक्: यज्ञ के भोक्ता और रक्षक"},
+      "note": "swami-krishnananda name 979; gita-press name 979 (समस्त यज्ञों के भोक्ता); sastry-1927 name 979 'The enjoyer of sacrifice'."
+     },
+     {"reading": {"en": "Yajñasādhana: He who brings sacrifice about", "hi": "यज्ञसाधन: यज्ञ को सम्पन्न करानेवाले"}, "note": "mw-yajnasadhana: 'occasioning or causing s˚ (said of Viṣṇu), MBh.'"},
+     {
+      "reading": {"en": "Yajñasādhana: He who is both the means and the goal of sacrifice", "hi": "यज्ञसाधन: यज्ञ के साधन भी और लक्ष्य भी"},
+      "note": "swami-krishnananda name 980; sastry-1927 name 980 (Śaṅkara: 'To reach Him'); gita-press name 980 (जप-यज्ञ आदि यज्ञ जिनकी प्राप्ति के साधन हैं)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-yajna",
+     "mw-bhuj",
+     "mw-sadhana",
+     "mw-yajnasadhana",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "wikisource-vishnu-sahasranama-stotram"
+    ]
+   },
+   "w3": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "यज्ञान्तकृत्", "iast": "yajñāntakṛt"}, {"sa": "यज्ञगुह्यम्", "iast": "yajñaguhyam"}, {"sa": "अन्नम्", "iast": "annam"}, {"sa": "अन्नादः", "iast": "annādaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the name, the final a of yajña and the first a of anta join into one long ā: yajña + anta → yajñānta.",
+       "hi": "नाम के भीतर यज्ञ का अन्तिम 'अ' और अन्त का पहला 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: यज्ञ + अन्त → यज्ञान्त।"
+      }
+     },
+     {
+      "name": "jaśtva",
+      "rule": "t + y → d + y",
+      "explanation": {
+       "en": "The final t of yajñāntakṛt becomes d before the y of yajñaguhyam: yajñāntakṛt + yajñaguhyam → yajñāntakṛdyajñaguhyam.",
+       "hi": "यज्ञान्तकृत् का अन्तिम 'त्' आगे के 'य' (यज्ञगुह्यम्) से पहले 'द्' बन जाता है: यज्ञान्तकृत् + यज्ञगुह्यम् → यज्ञान्तकृद्यज्ञगुह्यम्।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + e → a e",
+      "explanation": {
+       "en": "The final aḥ of annādaḥ loses its ḥ before the e of eva (next word): annādaḥ + eva → annāda eva.",
+       "hi": "अन्नादः का अन्तिम 'ः' आगे के 'ए' (एव) से पहले लुप्त हो जाता है: अन्नादः + एव → अन्नाद एव।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "यज्ञ",
+      "iast": "yajña",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यज्", "iast": "yaj", "gana": 1, "gloss": {"en": "to worship, to offer", "hi": "पूजा करना, अर्पित करना"}},
+      "formation": "√yaj + naṅ (the act of worship)",
+      "sense": {"dict": "mw", "headword": "yajña", "gloss": "act of worship or devotion, offering, oblation, sacrifice"},
+      "meaning": {"en": "sacrifice", "hi": "यज्ञ"}
+     },
+     {"sa": "अन्त", "iast": "anta", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "अन्त", "iast": "anta"}, "meaning": {"en": "end", "hi": "अन्त"}},
+     {
+      "sa": "कृत्",
+      "iast": "kṛt",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make, to do", "hi": "करना, बनाना"}},
+      "formation": "√kṛ + kvip, with t added (one who makes)",
+      "meaning": {"en": "maker", "hi": "करनेवाला"}
+     },
+     {
+      "sa": "गुह्य",
+      "iast": "guhya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "गुह्", "iast": "guh", "gana": 1, "gloss": {"en": "to hide", "hi": "छिपाना"}},
+      "formation": "√guh + kyap (what is to be hidden)",
+      "sense": {"dict": "mw", "headword": "guhya", "gloss": "a secret, mystery"},
+      "meaning": {"en": "secret", "hi": "रहस्य"}
+     },
+     {
+      "sa": "अन्न",
+      "iast": "anna",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "अद्", "iast": "ad", "gana": 2, "gloss": {"en": "to eat", "hi": "खाना"}},
+      "formation": "from √ad, 'to eat': what is eaten",
+      "sense": {"dict": "mw", "headword": "anna", "gloss": "food or victuals, especially boiled rice"},
+      "meaning": {"en": "food", "hi": "अन्न"}
+     },
+     {
+      "sa": "आद",
+      "iast": "āda",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "अद्", "iast": "ad", "gana": 2, "gloss": {"en": "to eat", "hi": "खाना"}},
+      "formation": "√ad + aṇ (one who eats)",
+      "sense": {"dict": "mw", "headword": "annāda", "gloss": "eating food"},
+      "meaning": {"en": "eater", "hi": "खानेवाला"}
+     }
+    ],
+    "meaning": {
+     "en": "Yajñāntakṛt, who brings the sacrifice to its end; Yajñaguhya, the Secret of sacrifice; Annam, Food; Annāda, the Eater of food, i.e. Viṣṇu",
+     "hi": "यज्ञान्तकृत्, यज्ञ को उसके अन्त तक पहुँचानेवाले; यज्ञगुह्य, यज्ञ का रहस्य; अन्न, भोजन; अन्नाद, अन्न खानेवाले, अर्थात् विष्णु"
+    },
+    "literal": {"en": "maker of the sacrifice's end; secret of sacrifice; food; food-eater", "hi": "यज्ञ का अन्त करनेवाला; यज्ञ का रहस्य; अन्न; अन्न खानेवाला"},
+    "epithet": true,
+    "notes": {
+     "en": "Four names in one written word: yajñāntakṛt (981), yajñaguhyam (982), annam (983), annādaḥ (984). Yajñaguhyam and annam keep their own neuter form while standing beside the other names of the Lord.",
+     "hi": "एक लिखे शब्द में चार नाम: यज्ञान्तकृत् (९८१), यज्ञगुह्यम् (९८२), अन्नम् (९८३), अन्नादः (९८४)। यज्ञगुह्यम् और अन्नम् प्रभु के अन्य नामों के साथ खड़े होकर भी अपना नपुंसक रूप रखते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Yajñāntakṛt: He who gives the fruit of sacrifice; or who fulfils the wish of those who sacrifice", "hi": "यज्ञान्तकृत्: यज्ञ का फल देनेवाले; या यज्ञ करनेवालों की कामना पूरी करनेवाले"},
+      "note": "sastry-1927 name 981 (Śaṅkara); gita-press name 981 (यज्ञों का अन्त करनेवाले यानी उनका फल देनेवाले); swami-krishnananda 'the end and the fruit of Yajña'."
+     },
+     {
+      "reading": {"en": "Yajñāntakṛt: He who spoils a sacrifice", "hi": "यज्ञान्तकृत्: यज्ञ को भंग करनेवाले"},
+      "note": "mw-yajnantakrt: 'one who causes the end of a s˚ i.e. one who spoils a s˚', N. of Kṛṣṇa, Pañcar."
+     },
+     {
+      "reading": {"en": "Yajñaguhya: the sacrifice of knowledge, or the deed done without desire, with which Brahman is one", "hi": "यज्ञगुह्य: ज्ञान-यज्ञ, या निष्काम कर्म-रूप यज्ञ, जिससे ब्रह्म एक है"},
+      "note": "sastry-1927 name 982 (Śaṅkara); swami-krishnananda name 982; gita-press name 982."
+     },
+     {
+      "reading": {
+       "en": "Annam: He who sustains all beings as food does; Annāda: the Eater of the whole world as food",
+       "hi": "अन्न: अन्न की भाँति सब प्राणियों की तुष्टि-पुष्टि करनेवाले; अन्नाद: पूरे जगत् को अन्न की तरह खानेवाले"
+      },
+      "note": "gita-press name 983; swami-krishnananda names 983–984; sastry-1927 names 983–984."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-yajna",
+     "mw-yajnantakrt",
+     "mw-yajnaguhya",
+     "mw-guhya",
+     "mw-anna",
+     "mw-annada",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "एव", "iast": "eva"}],
+    "meaning": {"en": "indeed, also", "hi": "ही, भी"},
+    "alternatives": [
+     {
+      "reading": {"en": "indeed: the food and its eater make up one whole", "hi": "ही: अन्न और उसे खानेवाला मिलकर एक ही पूर्ण हैं"},
+      "note": "sastry-1927 name 984 (Śaṅkara): eva shows that the universe as food includes eater and eaten; swami-krishnananda name 984: eva shows He is also the food."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-eva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "vishnu-sahasranama/v31/w11"
+   },
+   "w5": {
+    "padaccheda": [{"sa": "च", "iast": "ca"}],
+    "meaning": {"en": "and", "hi": "और"},
+    "alternatives": [{"reading": {"en": "and: tying all these names to one Supreme Self", "hi": "और: इन सब नामों को एक परमात्मा से जोड़नेवाला"}, "note": "sastry-1927 name 984 (Śaṅkara)."}],
+    "confidence": "high",
+    "sources": ["sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v7/w4"
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "यज्ञभृत्",
+    "iast": "yajñabhṛt",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "यज्ञभृत्", "iast": "yajñabhṛt"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "भृ", "iast": "bhṛ", "gana": 3}, "prefixes": [], "suffix": "kvip"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "यज्ञकृत्",
+    "iast": "yajñakṛt",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "यज्ञकृत्", "iast": "yajñakṛt"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "कृ", "iast": "kṛ", "gana": 8}, "prefixes": [], "suffix": "kvip"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w1"],
+    "sa": "यज्ञी",
+    "iast": "yajñī",
+    "morph": {"type": "subanta", "stem": {"sa": "यज्ञिन्", "iast": "yajñin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w2"],
+    "sa": "यज्ञभुक्",
+    "iast": "yajñabhuk",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "यज्ञभुज्", "iast": "yajñabhuj"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "भुज्", "iast": "bhuj", "gana": 7}, "prefixes": [], "suffix": "kvip"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w2"],
+    "sa": "यज्ञसाधनः",
+    "iast": "yajñasādhanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "यज्ञसाधन", "iast": "yajñasādhana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w3"],
+    "sa": "यज्ञान्तकृत्",
+    "iast": "yajñāntakṛt",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "यज्ञान्तकृत्", "iast": "yajñāntakṛt"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "कृ", "iast": "kṛ", "gana": 8}, "prefixes": [], "suffix": "kvip"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w3"],
+    "sa": "यज्ञगुह्यम्",
+    "iast": "yajñaguhyam",
+    "morph": {"type": "subanta", "stem": {"sa": "यज्ञगुह्य", "iast": "yajñaguhya"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w3"],
+    "sa": "अन्नम्",
+    "iast": "annam",
+    "morph": {"type": "subanta", "stem": {"sa": "अन्न", "iast": "anna"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w3"],
+    "sa": "अन्नादः",
+    "iast": "annādaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अन्नाद", "iast": "annāda"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {"id": "p10", "words": ["w4"], "sa": "एव", "iast": "eva", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {"id": "p11", "words": ["w5"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null}
+  ],
+  "compounds": {
+   "c1": {"members": ["w1"], "iast": "yajña-bhṛt", "type": "upapada", "vigraha": "यज्ञं बिभर्ति इति", "meaning": {"en": "one who upholds the sacrifice", "hi": "यज्ञ को धारण करनेवाला"}},
+   "c2": {"members": ["w1"], "iast": "yajña-kṛt", "type": "upapada", "vigraha": "यज्ञं करोति इति", "meaning": {"en": "one who makes the sacrifice", "hi": "यज्ञ को रचनेवाला"}},
+   "c3": {"members": ["w2"], "iast": "yajña-bhuj", "type": "upapada", "vigraha": "यज्ञं भुङ्क्ते इति", "meaning": {"en": "one who enjoys the sacrifice", "hi": "यज्ञ का भोग करनेवाला"}},
+   "c4": {
+    "members": ["w2"],
+    "iast": "yajña-sādhana",
+    "type": "bahuvrīhi",
+    "vigraha": "यज्ञः साधनं यस्य सः",
+    "meaning": {"en": "He whose means is sacrifice: the One reached through sacrifice", "hi": "यज्ञ जिनका साधन है: जिन तक यज्ञ से पहुँचा जाता है"},
+    "note": {
+     "en": "sādhana, 'means', is a neuter noun; the name has the masculine ending -aḥ, so it describes a person: He for whom sacrifice is the means.",
+     "hi": "साधन संज्ञा नपुंसकलिंग है; नाम का अन्त पुंलिंग -अः है, इसलिए यह एक व्यक्ति का वर्णन है: वे, जिनके लिए यज्ञ साधन है।"
+    }
+   },
+   "c5": {
+    "members": ["w3"],
+    "iast": "yajña-anta-kṛt",
+    "type": "upapada",
+    "structure": "((yajña-anta)-kṛt)",
+    "vigraha": "यज्ञस्य अन्तः यज्ञान्तः, तं करोति इति",
+    "meaning": {"en": "one who brings the sacrifice to its end", "hi": "यज्ञ को उसके अन्त तक पहुँचानेवाला"}
+   },
+   "c6": {"members": ["w3"], "iast": "yajña-guhya", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "यज्ञस्य गुह्यम्", "meaning": {"en": "the secret of sacrifice", "hi": "यज्ञ का रहस्य"}},
+   "c7": {"members": ["w3"], "iast": "anna-āda", "type": "upapada", "vigraha": "अन्नम् अत्ति इति", "meaning": {"en": "one who eats food", "hi": "अन्न खानेवाला"}}
+  }
+ }
+}

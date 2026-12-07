@@ -1,0 +1,459 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v35",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "अप्रमेयो", "iast": "aprameyo"}, {"id": "w2", "text": "हृषीकेशः", "iast": "hṛṣīkeśaḥ"}, {"id": "w3", "text": "पद्मनाभोऽमरप्रभुः", "iast": "padmanābho'maraprabhuḥ"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "विश्वकर्मा", "iast": "viśvakarmā"},
+     {"id": "w5", "text": "मनुस्", "iast": "manus"},
+     {"id": "w6", "text": "त्वष्टा", "iast": "tvaṣṭā"},
+     {"id": "w7", "text": "स्थविष्ठः", "iast": "sthaviṣṭhaḥ"},
+     {"id": "w8", "text": "स्थविरो", "iast": "sthaviro"},
+     {"id": "w9", "text": "ध्रुवः", "iast": "dhruvaḥ"}
+    ],
+    "end": "॥ ३५ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "सः",
+    "iast": "saḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2",
+    "meaning": {"en": "He, i.e. Viṣṇu, the One praised", "hi": "वे, अर्थात् विष्णु, जिनकी स्तुति हो रही है"}
+   },
+   {
+    "id": "x2",
+    "sa": "अस्ति",
+    "iast": "asti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "is", "hi": "हैं"}
+   }
+  ],
+  "anvaya": ["x1", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "x2"],
+  "compounds": {
+   "c1": {"members": ["w1"], "iast": "a-prameya", "type": "nañ-tatpuruṣa", "vigraha": "न प्रमेयः", "meaning": {"en": "not measurable, the Immeasurable", "hi": "जिसे मापा न जा सके, अप्रमेय"}},
+   "c2": {"members": ["w2"], "iast": "hṛṣīka-īśa", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "हृषीकाणाम् ईशः", "meaning": {"en": "the lord of the senses", "hi": "इन्द्रियों के स्वामी"}},
+   "c3": {
+    "members": ["w3"],
+    "iast": "padma-nābha",
+    "type": "bahuvrīhi",
+    "subtype": "vyadhikaraṇa",
+    "vigraha": "पद्मं नाभौ यस्य सः",
+    "meaning": {"en": "He in whose navel is a lotus", "hi": "जिनकी नाभि में कमल है"},
+    "note": {"en": "nābhi takes the shorter form nābha at the end of the name. Used alone as a name of Viṣṇu.", "hi": "नाम के अन्त में नाभि 'नाभ' रूप ले लेता है। यह विष्णु का नाम है।"}
+   },
+   "c4": {
+    "members": ["w3"],
+    "iast": "amara-prabhu",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "अमराणां प्रभुः",
+    "meaning": {"en": "the lord of the immortals, the gods", "hi": "अमरों अर्थात् देवताओं के प्रभु"}
+   },
+   "c5": {
+    "members": ["w4"],
+    "iast": "viśva-karman",
+    "type": "bahuvrīhi",
+    "subtype": "samānādhikaraṇa",
+    "vigraha": "विश्वं कर्म यस्य सः",
+    "meaning": {"en": "He whose work is everything, the Maker of all", "hi": "जिनका कर्म सारा विश्व है, सबके रचयिता"}
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "अप्रमेयः",
+    "iast": "aprameyaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अप्रमेय", "iast": "aprameya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "हृषीकेशः",
+    "iast": "hṛṣīkeśaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "हृषीकेश", "iast": "hṛṣīkeśa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "पद्मनाभः",
+    "iast": "padmanābhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "पद्मनाभ", "iast": "padmanābha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "अमरप्रभुः",
+    "iast": "amaraprabhuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अमरप्रभु", "iast": "amaraprabhu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "विश्वकर्मा",
+    "iast": "viśvakarmā",
+    "morph": {"type": "subanta", "stem": {"sa": "विश्वकर्मन्", "iast": "viśvakarman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "मनुः",
+    "iast": "manuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "मनु", "iast": "manu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "त्वष्टा",
+    "iast": "tvaṣṭā",
+    "morph": {"type": "subanta", "stem": {"sa": "त्वष्टृ", "iast": "tvaṣṭṛ"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "स्थविष्ठः",
+    "iast": "sthaviṣṭhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "स्थविष्ठ", "iast": "sthaviṣṭha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w8"],
+    "sa": "स्थविरः",
+    "iast": "sthaviraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "स्थविर", "iast": "sthavira"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p10"
+   },
+   {
+    "id": "p10",
+    "words": ["w9"],
+    "sa": "ध्रुवः",
+    "iast": "dhruvaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "ध्रुव", "iast": "dhruva"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "अप्रमेयः", "iast": "aprameyaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of aprameyaḥ becomes -o before the h of hṛṣīkeśaḥ (next word): aprameyaḥ + hṛṣīkeśaḥ → aprameyo hṛṣīkeśaḥ.",
+       "hi": "अप्रमेयः का अन्तिम '-अः' आगे के 'ह' (हृषीकेशः) के कारण '-ओ' बन जाता है: अप्रमेयः + हृषीकेशः → अप्रमेयो हृषीकेशः।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "प्रमेय",
+      "iast": "prameya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "मा", "iast": "mā", "gana": 2, "prefixes": ["pra"], "gloss": {"en": "to measure", "hi": "मापना"}},
+      "formation": "pra + √mā + yat (what is to be measured)",
+      "sense": {"dict": "mw", "headword": "prameya", "gloss": "to be measured, measurable"},
+      "meaning": {"en": "measurable", "hi": "मापने योग्य"}
+     }
+    ],
+    "meaning": {"en": "the Immeasurable, i.e. Viṣṇu", "hi": "अप्रमेय, जिन्हें मापा न जा सके, अर्थात् विष्णु"},
+    "literal": {"en": "not to be measured", "hi": "जो मापा न जा सके"},
+    "epithet": true,
+    "aside": {
+     "en": "*Prameya* is what can be measured or proved; the *a-* in front says 'not'. No measure, and no proof, takes His full size.",
+     "hi": "*प्रमेय* वह है जिसे मापा या सिद्ध किया जा सके; आगे का *अ-* 'नहीं' कहता है। कोई माप, कोई प्रमाण उनकी पूरी थाह नहीं ले सकता।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the One no means of knowledge can measure", "hi": "जिन्हें ज्ञान का कोई साधन माप न सके"},
+      "note": "swami-krishnananda-vishnu-sahasranama (name 46): 'One not measurable by any means of knowledge', the traditional explanation; MW also gives 'not to be proved'."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-aprameya", "mw-prameya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "हृषीक", "iast": "hṛṣīka"}, {"sa": "ईशः", "iast": "īśaḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + ī → e",
+      "explanation": {
+       "en": "Inside the name, the final a of hṛṣīka and the ī of īśa merge into e: hṛṣīka + īśa → hṛṣīkeśa.",
+       "hi": "नाम के भीतर हृषीक का अन्तिम 'अ' और ईश का 'ई' मिलकर 'ए' बन जाते हैं: हृषीक + ईश → हृषीकेश।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "हृषीक",
+      "iast": "hṛṣīka",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "हृषीक", "iast": "hṛṣīka"},
+      "sense": {"dict": "mw", "headword": "hṛṣīka", "gloss": "an organ of sense"},
+      "meaning": {"en": "sense", "hi": "इन्द्रिय"}
+     },
+     {
+      "sa": "ईश",
+      "iast": "īśa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ईश", "iast": "īśa"},
+      "sense": {"dict": "mw", "headword": "īśa", "gloss": "a ruler, master, lord"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "Hṛṣīkeśa, the Lord of the senses, i.e. Viṣṇu", "hi": "हृषीकेश, इन्द्रियों के स्वामी, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Hṛṣīka* is a sense organ, an eye or an ear; *īśa* is a lord. Hṛṣīkeśa: the Lord who is master of the senses.",
+     "hi": "*हृषीक* इन्द्रिय है, जैसे आँख या कान; *ईश* स्वामी। हृषीकेश: इन्द्रियों के स्वामी।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-hrshikesha", "mw-hrshika", "mw-isha", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "पद्म", "iast": "padma"}, {"sa": "नाभः", "iast": "nābhaḥ"}, {"sa": "अमर", "iast": "amara"}, {"sa": "प्रभुः", "iast": "prabhuḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga + pūrvarūpa",
+      "rule": "aḥ + a → o + ' (avagraha)",
+      "explanation": {
+       "en": "The final -aḥ of padmanābhaḥ becomes -o before the a of amaraprabhuḥ, and that a then disappears into the o (marked ' ): padmanābhaḥ + amaraprabhuḥ → padmanābho'maraprabhuḥ.",
+       "hi": "पद्मनाभः का अन्तिम '-अः' आगे के 'अ' (अमरप्रभुः) के कारण '-ओ' बनता है, और वह 'अ' उसी 'ओ' में लीन हो जाता है (ऽ चिह्न): पद्मनाभः + अमरप्रभुः → पद्मनाभोऽमरप्रभुः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पद्म",
+      "iast": "padma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पद्म", "iast": "padma"},
+      "sense": {"dict": "mw", "headword": "padma", "gloss": "a lotus"},
+      "meaning": {"en": "lotus", "hi": "कमल"}
+     },
+     {
+      "sa": "नाभि",
+      "iast": "nābhi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "नाभि", "iast": "nābhi"},
+      "formation": "nābhi takes the form nābha at the end of the name",
+      "sense": {"dict": "mw", "headword": "nābhi", "gloss": "the navel"},
+      "meaning": {"en": "navel", "hi": "नाभि"}
+     },
+     {
+      "sa": "अमर",
+      "iast": "amara",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अमर", "iast": "amara"},
+      "sense": {"dict": "mw", "headword": "amara", "gloss": "a god, a deity"},
+      "meaning": {"en": "immortals", "hi": "अमर देवता"}
+     },
+     {
+      "sa": "प्रभु",
+      "iast": "prabhu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "प्रभु", "iast": "prabhu"},
+      "sense": {"dict": "mw", "headword": "prabhu", "gloss": "a master, lord, king"},
+      "meaning": {"en": "lord", "hi": "प्रभु"}
+     }
+    ],
+    "meaning": {"en": "Padmanābha, the Lotus-naveled; the Lord of the immortal gods, i.e. Viṣṇu", "hi": "पद्मनाभ, जिनकी नाभि में कमल है; अमर देवताओं के प्रभु, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Two names in one display word: padmanābhaḥ and amaraprabhuḥ, joined only by sound.", "hi": "एक ही लिखे शब्द में दो नाम: पद्मनाभः और अमरप्रभुः, जो केवल उच्चारण में जुड़े हैं।"},
+    "confidence": "medium",
+    "sources": ["mw-padmanabha", "mw-padma", "mw-nabhi", "mw-amaraprabhu", "mw-amara", "mw-prabhu-lord", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "विश्व", "iast": "viśva"}, {"sa": "कर्मा", "iast": "karmā"}],
+    "components": [
+     {
+      "sa": "विश्व",
+      "iast": "viśva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "विश्व", "iast": "viśva"},
+      "sense": {"dict": "mw", "headword": "viśva", "gloss": "all, every, every one"},
+      "meaning": {"en": "all", "hi": "सब"}
+     },
+     {
+      "sa": "कर्मन्",
+      "iast": "karman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "कर्मन्", "iast": "karman"},
+      "sense": {"dict": "mw", "headword": "karman", "gloss": "act, action, performance"},
+      "meaning": {"en": "work", "hi": "कर्म"}
+     }
+    ],
+    "meaning": {"en": "Viśvakarmā, the Maker of all, i.e. Viṣṇu", "hi": "विश्वकर्मा, सबके रचयिता, अर्थात् विष्णु"},
+    "literal": {"en": "He whose work is everything", "hi": "जिनका कर्म सब कुछ है"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "He whose works have become all that exists", "hi": "जिनके कर्मों से ही सब कुछ बना है"}, "note": "swami-krishnananda-vishnu-sahasranama (name 50), the traditional explanation."}],
+    "confidence": "medium",
+    "sources": ["mw-vishvakarman", "mw-vishva", "mw-karman", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "मनुः", "iast": "manuḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + t → s + t",
+      "explanation": {
+       "en": "The final -ḥ of manuḥ becomes s before the t of tvaṣṭā (next word): manuḥ + tvaṣṭā → manus tvaṣṭā.",
+       "hi": "मनुः का अन्तिम विसर्ग आगे के 'त' (त्वष्टा) के कारण 'स्' बन जाता है: मनुः + त्वष्टा → मनुस्त्वष्टा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "मनु",
+      "iast": "manu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "मनु", "iast": "manu"},
+      "sense": {"dict": "mw", "headword": "manu", "gloss": "thinking, wise, intelligent"},
+      "meaning": {"en": "Manu, the thinker", "hi": "मनु, विचारशील"}
+     }
+    ],
+    "meaning": {"en": "Manu, the Wise One, i.e. Viṣṇu", "hi": "मनु, विचारशील, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "manu means 'thinking, wise', and Manu is also the name of the first father of the human race.", "hi": "मनु का अर्थ है 'विचारशील, बुद्धिमान', और मनु मानव जाति के आदि-पिता का नाम भी है।"},
+    "alternatives": [{"reading": {"en": "He who thinks", "hi": "जो मनन करते हैं"}, "note": "swami-krishnananda-vishnu-sahasranama (name 51), the traditional explanation."}],
+    "confidence": "medium",
+    "sources": ["mw-manu", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "त्वष्टा", "iast": "tvaṣṭā"}],
+    "components": [
+     {
+      "sa": "त्वष्टृ",
+      "iast": "tvaṣṭṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "त्वष्टृ", "iast": "tvaṣṭṛ"},
+      "sense": {"dict": "mw", "headword": "tvaṣṭṛ", "gloss": "the heavenly builder"},
+      "meaning": {"en": "shaper", "hi": "शिल्पी"}
+     }
+    ],
+    "meaning": {"en": "Tvaṣṭā, the Shaper, the heavenly builder, i.e. Viṣṇu", "hi": "त्वष्टा, गढ़ने वाले, स्वर्ग के शिल्पी, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who makes all beings shrink back at the dissolution of the world", "hi": "जो प्रलय के समय सब प्राणियों को समेट लेते हैं"},
+      "note": "swami-krishnananda-vishnu-sahasranama (name 52), the traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-tvashtr", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "स्थविष्ठः", "iast": "sthaviṣṭhaḥ"}],
+    "components": [
+     {
+      "sa": "स्थविष्ठ",
+      "iast": "sthaviṣṭha",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "स्थूर", "iast": "sthūra"},
+      "formation": "sthūra + iṣṭhan (the 'most' form)",
+      "sense": {"dict": "mw", "headword": "sthaviṣṭha", "gloss": "very broad or thick or solid or strong"},
+      "meaning": {"en": "most solid", "hi": "सबसे ठोस"}
+     }
+    ],
+    "meaning": {"en": "the Most Solid, the broadest of all, i.e. Viṣṇu", "hi": "सबसे ठोस, सबसे विशाल, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {"en": "*Sthaviṣṭha* is the 'most' form of *sthūra*, thick or solid: the broadest, most solid of all.", "hi": "*स्थविष्ठ* *स्थूर* (मोटा, ठोस) का 'सबसे' वाला रूप है: सबसे चौड़े, सबसे ठोस।"},
+    "confidence": "medium",
+    "sources": ["mw-sthavishtha", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "स्थविरः", "iast": "sthaviraḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of sthaviraḥ becomes -o before the dh of dhruvaḥ (next word): sthaviraḥ + dhruvaḥ → sthaviro dhruvaḥ.",
+       "hi": "स्थविरः का अन्तिम '-अः' आगे के 'ध' (ध्रुवः) के कारण '-ओ' बन जाता है: स्थविरः + ध्रुवः → स्थविरो ध्रुवः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "स्थविर",
+      "iast": "sthavira",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "स्थविर", "iast": "sthavira"},
+      "sense": {"dict": "mw", "headword": "sthavira", "gloss": "old, ancient, venerable"},
+      "meaning": {"en": "ancient", "hi": "पुरातन"}
+     }
+    ],
+    "meaning": {"en": "the Ancient (with the next word, one name), i.e. Viṣṇu", "hi": "पुरातन (अगले शब्द के साथ एक नाम), अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "broad, solid, strong", "hi": "विशाल, ठोस, बलवान"}, "note": "mw-sthavira also gives 'broad, thick, compact, solid, strong, powerful'."}],
+    "confidence": "medium",
+    "sources": ["mw-sthavira", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "ध्रुवः", "iast": "dhruvaḥ"}],
+    "components": [
+     {
+      "sa": "ध्रुव",
+      "iast": "dhruva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "ध्रुव", "iast": "dhruva"},
+      "sense": {"dict": "mw", "headword": "dhruva", "gloss": "fixed, firm, immovable, unchangeable"},
+      "meaning": {"en": "unmoving", "hi": "अचल"}
+     }
+    ],
+    "meaning": {"en": "the Unmoving, i.e. Viṣṇu; with the word before, the one name 'the Ancient, the Unmoving'", "hi": "अचल, अर्थात् विष्णु; पिछले शब्द के साथ एक नाम 'पुरातन, अचल'"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-dhruva", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   }
+  }
+ }
+}

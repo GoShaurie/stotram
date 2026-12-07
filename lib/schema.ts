@@ -52,7 +52,13 @@ export const SAMASA_TYPES = [
   "avyayībhāva",
 ] as const;
 
-const Dhatu = z.object({ sa: z.string(), iast: z.string(), gana: z.number().int().min(1).max(10).optional() });
+// A verb made from a noun (namasya "bow" from namas) has no gaṇa: it names its noun in `nama` instead (0.3.7).
+const Dhatu = z.object({
+  sa: z.string(),
+  iast: z.string(),
+  gana: z.number().int().min(1).max(10).optional(),
+  nama: z.object({ sa: z.string(), iast: z.string() }).optional(),
+});
 
 // Morphology of one pada: the analysis the form-generation check (T2.4) regenerates.
 const Morph = z.discriminatedUnion("type", [

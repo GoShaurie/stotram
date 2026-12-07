@@ -1,0 +1,574 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-atman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātman' (SLP1 key: Atman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atman"
+   },
+   {
+    "id": "mw-artha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'artha' (SLP1 key: arTa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=arTa"
+   },
+   {
+    "id": "mw-shuci",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śuci' (SLP1 key: Suci)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Suci"
+   },
+   {
+    "id": "mw-krt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛt' (SLP1 key: kft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kft"
+   },
+   {
+    "id": "mw-aprameya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aprameya' (SLP1 key: aprameya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aprameya"
+   },
+   {
+    "id": "mw-siddha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'siddha' (SLP1 key: sidDa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sidDa"
+   },
+   {
+    "id": "mw-siddhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'siddhi' (SLP1 key: sidDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sidDi"
+   },
+   {
+    "id": "mw-shishta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śiṣṭa' (SLP1 key: Sizwa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Sizwa"
+   },
+   {
+    "id": "mw-siddhartha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'siddhārtha' (SLP1 key: sidDArTa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sidDArTa"
+   },
+   {
+    "id": "mw-siddhasamkalpa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'siddhasaṃkalpa' (SLP1 key: sidDasaMkalpa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sidDasaMkalpa"
+   },
+   {
+    "id": "mw-siddhida",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'siddhida' (SLP1 key: sidDida)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sidDida"
+   },
+   {
+    "id": "mw-siddhisadhana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'siddhisādhana' (SLP1 key: sidDisADana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sidDisADana"
+   },
+   {
+    "id": "mw-vishishta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśiṣṭa' (SLP1 key: viSizwa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSizwa"
+   },
+   {
+    "id": "mw-aprameyatman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aprameyātman' (SLP1 key: aprameyAtman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aprameyAtman"
+   },
+   {
+    "id": "mw-asamkhyeya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'asaṃkhyeya' (SLP1 key: asaMKyeya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=asaMKyeya"
+   },
+   {
+    "id": "mw-sadhana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sādhana' (SLP1 key: sADana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sADana"
+   },
+   {
+    "id": "mw-samkhya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'saṃkhyā' (SLP1 key: saMKyA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=saMKyA"
+   },
+   {
+    "id": "mw-shas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śās' (SLP1 key: SAs)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SAs"
+   },
+   {
+    "id": "mw-samkalpa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'saṃkalpa' (SLP1 key: saMkalpa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=saMkalpa"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v56",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "असङ्ख्येयोऽप्रमेयात्मा", "iast": "asaṅkhyeyo'prameyātmā"},
+     {"id": "w2", "text": "विशिष्टः", "iast": "viśiṣṭaḥ"},
+     {"id": "w3", "text": "शिष्टकृच्छुचिः", "iast": "śiṣṭakṛcchuciḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "सिद्धार्थः", "iast": "siddhārthaḥ"},
+     {"id": "w5", "text": "सिद्धसङ्कल्पः", "iast": "siddhasaṅkalpaḥ"},
+     {"id": "w6", "text": "सिद्धिदः", "iast": "siddhidaḥ"},
+     {"id": "w7", "text": "सिद्धिसाधनः", "iast": "siddhisādhanaḥ"}
+    ],
+    "end": "॥ ५६ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1"],
+    "kind": "theology",
+    "body": {
+     "en": "A hymn of a thousand names, counted one by one, and here is a name that means 'not to be counted'. *Saṅkhyā* is a count or a number, and the same word can also mean a name. So *a-saṅkhyeya* is first the countless One. The traditional explanation goes further: no number, no name and no form really applies to Him. The names are counted; the One they point to is not.",
+     "hi": "एक हज़ार नामों का स्तोत्र, जिसमें नाम एक-एक कर गिने जाते हैं, और उसमें एक नाम जिसका अर्थ है 'जिसे गिना न जा सके'। *सङ्ख्या* गिनती या संख्या है, और इसी शब्द का एक अर्थ नाम भी है। इसलिए *अ-सङ्ख्येय* पहले तो अगणित हैं। परम्परागत व्याख्या इससे आगे जाती है: उन पर न कोई संख्या लागू होती है, न नाम, न रूप। नाम गिने जाते हैं; जिनकी ओर वे इशारा करते हैं, वे नहीं।"
+    },
+    "citations": [
+     {"source": "mw-asamkhyeya", "locator": "MW a-saṃkhyeya, p. 118,1", "quote": "innumerable"},
+     {"source": "mw-samkhya", "locator": "MW saṃ-khyā, p. 1128,1", "quote": "name, appellation (= ākhyā)"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 247, p. 66", "quote": "To Him no number, name, form, etc., are applicable."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "vishnu_1.html, name 247", "quote": "One who has no Sankhya or differences of name and form."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w3"],
+    "kind": "context",
+    "body": {
+     "en": "*Śiṣṭa* is what has been taught or commanded; *kṛt* is one who makes. Put together: the One who makes the commands, the giver of the law. But *śiṣṭa* also names a person shaped by such teaching, the cultured and wise, so the traditional explanation adds a second sense: the protector of the good. Then 'make' has to mean 'guard', just as 'make fuel' (*kuru kāṣṭhāni*) means 'fetch firewood'.",
+     "hi": "*शिष्ट* वह है जो सिखाया गया या जिसका आदेश दिया गया हो; *कृत्* वह जो रचता है। मिलाकर: आदेश रचने वाले, विधान देने वाले। पर *शिष्ट* उस व्यक्ति को भी कहते हैं जो ऐसी शिक्षा में ढला हो, सुसंस्कृत और ज्ञानी; इसलिए परम्परागत व्याख्या दूसरा अर्थ भी जोड़ती है: सज्जनों के रक्षक। तब 'करना' का अर्थ 'रक्षा करना' होता है, जैसे 'ईंधन करो' (*कुरु काष्ठानि*) का अर्थ है 'लकड़ियाँ ले आओ'।"
+    },
+    "citations": [
+     {"source": "mw-shishta", "locator": "MW 2. śiṣṭa, p. 1076,3", "quote": "taught, directed, ordered, commanded"},
+     {"source": "mw-shishta", "locator": "MW 2. śiṣṭa, p. 1076,3", "quote": "disciplined, cultured, educated, learned, wise"},
+     {"source": "mw-krt", "locator": "MW 1. kṛt, p. 301,3", "quote": "making, doing, performing"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 250, pp. 66–67", "quote": "Or the protector of virtuous ones. The root Krit is used here in the sense of protection"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 250, p. 67", "quote": "the word kuru in Kuru Kashthani (make fuel) means 'fetch'"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "vishnu_1.html, name 250", "quote": "One who commands everything. Or one who protects shishtas or good men."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w4", "w5", "w6", "w7"],
+    "kind": "theology",
+    "body": {
+     "en": "Four names in a row, all built on *siddha*, 'done, reached'. The first two look at Him. *Siddhārtha*: every aim He has is already reached. *Siddha-saṅkalpa*: what He wills comes true, as the Chāndogya Upaniṣad says the Self's wish is truth. The last two turn toward us. *Siddhida*: He gives success, in the traditional explanation to each as they deserve. *Siddhi-sādhana*: He also brings it about.",
+     "hi": "लगातार चार नाम, सब *सिद्ध* ('पूरा हुआ, पाया हुआ') पर बने। पहले दो उन्हीं को देखते हैं। *सिद्धार्थ*: उनका हर प्रयोजन पहले से पूरा है। *सिद्ध-सङ्कल्प*: वे जो चाहते हैं, वह सच होता है; छान्दोग्य उपनिषद् भी कहता है कि आत्मा का संकल्प सत्य है। अन्तिम दो हमारी ओर मुड़ते हैं। *सिद्धिद*: वे सफलता देते हैं, परम्परागत व्याख्या में हर एक को उसकी योग्यता के अनुसार। *सिद्धि-साधन*: उसे साधते भी वही हैं।"
+    },
+    "citations": [
+     {"source": "mw-siddha", "locator": "MW 2. siddha, p. 1215,1", "quote": "accomplished, fulfilled, effected, gained, acquired"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 252, p. 67", "quote": "He obtains whatever he desires."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 253, p. 67", "quote": "The Sruti (Chcha. Up., 8-1-5) says: \"Truth is His resolve.\""},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 254, p. 67", "quote": "On the performers according to their desert."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "verse 40, names 252–255, pp. 27–28", "quote": "सिद्धिदः-कर्म\nकरनेवालोंको उनके अधिकारके अनुसार फल देनेवाले"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "vishnu_1.html, name 253", "quote": "One whose resolutions are always fulfilled."}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "beyond all counting, a Self no measure can hold,"},
+      {"refs": ["w2"], "text": "the Most Excellent,"},
+      {"refs": ["w3"], "text": "the Maker of the law, the Pure;"}
+     ],
+     [
+      {"refs": ["w4"], "text": "the One whose every aim is reached,"},
+      {"refs": ["w5"], "text": "whose will comes true,"},
+      {"refs": ["w6"], "text": "the Giver of success,"},
+      {"refs": ["w7"], "text": "the One who brings success about."}
+     ]
+    ],
+    "bhavartha": "No one can count Him, and no measure can take in what He is. He stands above everything, He lays down the law, and He is pure. Whatever He aims at is already done, and whatever He wills comes true. He gives success, and He is also the one who brings it about."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "अगणित, किसी माप में न आने वाले स्वरूप वाले,"},
+      {"refs": ["w2"], "text": "सबसे श्रेष्ठ,"},
+      {"refs": ["w3"], "text": "विधान रचने वाले, पवित्र,"}
+     ],
+     [
+      {"refs": ["w4"], "text": "जिनके सब प्रयोजन सिद्ध हैं,"},
+      {"refs": ["w5"], "text": "जिनका संकल्प सच होता है,"},
+      {"refs": ["w6"], "text": "सिद्धि देने वाले"},
+      {"refs": ["w7"], "text": "और सिद्धि को साधने वाले"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "उन्हें कोई गिन नहीं सकता, और उनका स्वरूप किसी माप में नहीं समाता। वे सबसे ऊपर हैं, विधान रचते हैं और पवित्र हैं। वे जो चाहते हैं वह पहले से पूरा है, और उनका संकल्प सच होता है। वे सिद्धि देते भी हैं, और उसे साधने वाले भी वही हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "असङ्ख्येयः", "iast": "asaṅkhyeyaḥ"}, {"sa": "अप्रमेयात्मा", "iast": "aprameyātmā"}],
+    "sandhi": [
+     {
+      "name": "visarga-utva + pūrvarūpa",
+      "rule": "aḥ + a → o '",
+      "explanation": {
+       "en": "The -aḥ of asaṅkhyeyaḥ becomes -o before the a of aprameyātmā, and that a then drops (marked '): asaṅkhyeyaḥ + aprameyātmā → asaṅkhyeyo'prameyātmā.",
+       "hi": "असङ्ख्येयः का '-अः' आगे के 'अ' (अप्रमेयात्मा) से पहले '-ओ' बन जाता है, और वह 'अ' लुप्त हो जाता है (ऽ): असङ्ख्येयः + अप्रमेयात्मा → असङ्ख्येयोऽप्रमेयात्मा।"
+      }
+     },
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside the name, the final a of aprameya and the ā of ātman merge into one long ā: aprameya + ātmā → aprameyātmā.",
+       "hi": "नाम के भीतर अप्रमेय का अन्तिम 'अ' और आत्मा का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: अप्रमेय + आत्मा → अप्रमेयात्मा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "असङ्ख्येय",
+      "iast": "asaṅkhyeya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "ख्या", "iast": "khyā", "gana": 2, "prefixes": ["sam"], "gloss": {"en": "to count", "hi": "गिनना"}},
+      "formation": "a- (not) + sam + √khyā + yat (to be …)",
+      "sense": {"dict": "mw", "headword": "asaṃkhyeya", "gloss": "innumerable"},
+      "meaning": {"en": "countless", "hi": "अगणित"}
+     },
+     {
+      "sa": "अप्रमेय",
+      "iast": "aprameya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "मा", "iast": "mā", "gana": 2, "prefixes": ["pra"], "gloss": {"en": "to measure", "hi": "मापना"}},
+      "formation": "a- (not) + pra + √mā + yat (to be …)",
+      "sense": {"dict": "mw", "headword": "aprameya", "gloss": "immeasurable, unlimited, unfathomable"},
+      "meaning": {"en": "immeasurable", "hi": "अमाप"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "essence, nature, character"},
+      "meaning": {"en": "self", "hi": "स्वरूप"}
+     }
+    ],
+    "meaning": {"en": "the Countless One (i.e. Viṣṇu), whose Self cannot be measured", "hi": "अगणित, और जिनका स्वरूप मापा नहीं जा सकता, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Two names in one written word. *Aprameya*, 'beyond measure', was already one of His names ([verse 35](#verse-35)); here it describes His very Self.",
+     "hi": "एक लिखे शब्द में दो नाम। *अप्रमेय*, 'माप से परे', पहले भी उनका एक नाम आ चुका है ([श्लोक ३५](#verse-35)); यहाँ यह उनके स्वरूप का वर्णन है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He to whom no number, name or form applies", "hi": "जिन पर न संख्या लागू होती है, न नाम, न रूप"},
+      "note": "sastry-1927 (Śaṅkara, name 247): 'To Him no number, name, form, etc., are applicable'; Krishnananda and the Gita Press Hindi ('नाम और गुणोंकी संख्यासे शून्य') follow this. The plain sense (MW) is 'innumerable'."
+     },
+     {
+      "reading": {"en": "whose nature no means of knowing can grasp", "hi": "जिनका स्वरूप किसी प्रमाण से जाना नहीं जा सकता"},
+      "note": "swami-krishnananda for aprameyātmā: 'cannot be grasped by any of the means of knowledge' (MW aprameya also: 'not to be proved')."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-asamkhyeya",
+     "mw-samkhya",
+     "mw-aprameya",
+     "mw-aprameyatman",
+     "mw-atman",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "विशिष्टः", "iast": "viśiṣṭaḥ"}],
+    "components": [
+     {
+      "sa": "विशिष्ट",
+      "iast": "viśiṣṭa",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "शिष्", "iast": "śiṣ", "gana": 7, "prefixes": ["vi"], "gloss": {"en": "to distinguish", "hi": "विशेष करना"}},
+      "formation": "vi + √śiṣ + kta",
+      "sense": {"dict": "mw", "headword": "viśiṣṭa", "gloss": "pre-eminent, excellent"},
+      "meaning": {"en": "excellent", "hi": "श्रेष्ठ"}
+     }
+    ],
+    "meaning": {"en": "the Most Excellent, i.e. Viṣṇu, who stands above all", "hi": "सबसे श्रेष्ठ, सबसे ऊपर, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Viśiṣṭa* is what stands apart from the rest: the distinguished, the best. The epic also uses it as a name of Viṣṇu.",
+     "hi": "*विशिष्ट* वह है जो बाकी सबसे अलग खड़ा हो: विशेष, सबसे श्रेष्ठ। महाभारत में यह विष्णु का एक नाम भी है।"
+    },
+    "alternatives": [{"reading": {"en": "the Transcendent, who is beyond all", "hi": "सबसे परे"}, "note": "sastry-1927 (Śaṅkara, name 249): 'Transcendental … As he transcends all'."}],
+    "confidence": "high",
+    "sources": ["mw-vishishta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "शिष्टकृत्", "iast": "śiṣṭakṛt"}, {"sa": "शुचिः", "iast": "śuciḥ"}],
+    "sandhi": [
+     {
+      "name": "ścutva + chatva",
+      "rule": "t + ś → c + ch",
+      "explanation": {
+       "en": "The final t of śiṣṭakṛt becomes c before the ś of śuciḥ, and that ś then becomes ch: śiṣṭakṛt + śuciḥ → śiṣṭakṛcchuciḥ.",
+       "hi": "शिष्टकृत् का अन्तिम 'त्' आगे के 'श' (शुचिः) से पहले 'च्' बन जाता है, और वह 'श' फिर 'छ' हो जाता है: शिष्टकृत् + शुचिः → शिष्टकृच्छुचिः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "शिष्ट",
+      "iast": "śiṣṭa",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "शास्", "iast": "śās", "gana": 2, "gloss": {"en": "to command", "hi": "आज्ञा देना"}},
+      "formation": "√śās + kta",
+      "sense": {"dict": "mw", "headword": "śiṣṭa", "gloss": "taught, directed, ordered, commanded"},
+      "meaning": {"en": "command", "hi": "आदेश"}
+     },
+     {
+      "sa": "कृत्",
+      "iast": "kṛt",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make", "hi": "करना"}},
+      "formation": "√kṛ + kvip (the doer)",
+      "sense": {"dict": "mw", "headword": "kṛt", "gloss": "making, doing, performing"},
+      "meaning": {"en": "maker", "hi": "रचने वाले"}
+     },
+     {
+      "sa": "शुचि",
+      "iast": "śuci",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "शुचि", "iast": "śuci"},
+      "sense": {"dict": "mw", "headword": "śuci", "gloss": "clear, clean, pure"},
+      "meaning": {"en": "pure", "hi": "पवित्र"}
+     }
+    ],
+    "meaning": {"en": "the Maker of the law, and the Pure One, i.e. Viṣṇu", "hi": "विधान रचने वाले, और पवित्र, अर्थात् विष्णु"},
+    "literal": {"en": "maker of what is commanded; pure", "hi": "आदेश रचने वाले; पवित्र"},
+    "epithet": true,
+    "aside": {"en": "*Śuci* is first 'shining, bright', and then 'clean, pure', in body and in heart.", "hi": "*शुचि* का पहला अर्थ है 'चमकता, उज्ज्वल', और फिर 'स्वच्छ, पवित्र', तन और मन दोनों से।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the protector of the good", "hi": "सज्जनों के रक्षक"},
+      "note": "sastry-1927 (Śaṅkara, name 250) gives this as a second sense, taking kṛ as 'to protect'; Krishnananda repeats both senses."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shishta", "mw-shas", "mw-krt", "mw-shuci", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "सिद्धार्थः", "iast": "siddhārthaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the name, the final a of siddha and the a of artha merge into one long ā: siddha + artha → siddhārtha.",
+       "hi": "नाम के भीतर सिद्ध का अन्तिम 'अ' और अर्थ का 'अ' मिलकर दीर्घ 'आ' बनते हैं: सिद्ध + अर्थ → सिद्धार्थ।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सिद्ध",
+      "iast": "siddha",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "सिध्", "iast": "sidh", "gana": 4, "gloss": {"en": "to succeed", "hi": "सिद्ध होना"}},
+      "formation": "√sidh + kta",
+      "sense": {"dict": "mw", "headword": "siddha", "gloss": "accomplished, fulfilled"},
+      "meaning": {"en": "fulfilled", "hi": "सिद्ध"}
+     },
+     {
+      "sa": "अर्थ",
+      "iast": "artha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अर्थ", "iast": "artha"},
+      "sense": {"dict": "mw", "headword": "artha", "gloss": "aim, purpose"},
+      "meaning": {"en": "aim", "hi": "प्रयोजन"}
+     }
+    ],
+    "meaning": {"en": "He whose every aim is fulfilled, i.e. Viṣṇu", "hi": "जिनके सब प्रयोजन सिद्ध हैं, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-siddhartha", "mw-siddha", "mw-artha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "सिद्धसङ्कल्पः", "iast": "siddhasaṅkalpaḥ"}],
+    "components": [
+     {
+      "sa": "सिद्ध",
+      "iast": "siddha",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "सिध्", "iast": "sidh", "gana": 4, "gloss": {"en": "to succeed", "hi": "सिद्ध होना"}},
+      "formation": "√sidh + kta",
+      "sense": {"dict": "mw", "headword": "siddha", "gloss": "accomplished, fulfilled"},
+      "meaning": {"en": "fulfilled", "hi": "सिद्ध"}
+     },
+     {
+      "sa": "सङ्कल्प",
+      "iast": "saṅkalpa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "कॢप्", "iast": "kḷp", "gana": 1, "prefixes": ["sam"], "gloss": {"en": "to form in the mind", "hi": "मन में ठानना"}},
+      "formation": "sam + √kḷp + ghañ",
+      "sense": {"dict": "mw", "headword": "saṃkalpa", "gloss": "will, volition, desire, purpose"},
+      "meaning": {"en": "will", "hi": "संकल्प"}
+     }
+    ],
+    "meaning": {"en": "He whose will comes true, i.e. Viṣṇu", "hi": "जिनका संकल्प सच होता है, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-siddhasamkalpa", "mw-siddha", "mw-samkalpa", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "सिद्धिदः", "iast": "siddhidaḥ"}],
+    "components": [
+     {
+      "sa": "सिद्धि",
+      "iast": "siddhi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "सिध्", "iast": "sidh", "gana": 4, "gloss": {"en": "to succeed", "hi": "सिद्ध होना"}},
+      "formation": "√sidh + ktin",
+      "sense": {"dict": "mw", "headword": "siddhi", "gloss": "accomplishment, performance, fulfilment, complete attainment (of any object), success"},
+      "meaning": {"en": "success", "hi": "सिद्धि"}
+     },
+     {
+      "sa": "द",
+      "iast": "da",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "दा", "iast": "dā", "gana": 3, "gloss": {"en": "to give", "hi": "देना"}},
+      "formation": "√dā + ka (the giver)",
+      "meaning": {"en": "giver", "hi": "देने वाले"}
+     }
+    ],
+    "meaning": {"en": "the Giver of success, i.e. Viṣṇu", "hi": "सिद्धि देने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "who gives to those who act the fruit they deserve", "hi": "कर्म करने वालों को उनके अधिकार के अनुसार फल देने वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 254): 'On the performers according to their desert'; Gita Press and Krishnananda agree."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-siddhida", "mw-siddhi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "सिद्धिसाधनः", "iast": "siddhisādhanaḥ"}],
+    "components": [
+     {
+      "sa": "सिद्धि",
+      "iast": "siddhi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "सिध्", "iast": "sidh", "gana": 4, "gloss": {"en": "to succeed", "hi": "सिद्ध होना"}},
+      "formation": "√sidh + ktin",
+      "sense": {"dict": "mw", "headword": "siddhi", "gloss": "accomplishment, performance, fulfilment, complete attainment (of any object), success"},
+      "meaning": {"en": "success", "hi": "सिद्धि"}
+     },
+     {
+      "sa": "साधन",
+      "iast": "sādhana",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "साध्", "iast": "sādh", "gana": 5, "gloss": {"en": "to accomplish", "hi": "साधना"}},
+      "formation": "√sādh + ana (lyu, the doer)",
+      "sense": {"dict": "mw", "headword": "sādhana", "gloss": "effective, efficient, productive of (comp.)"},
+      "meaning": {"en": "bringer", "hi": "साधक"}
+     }
+    ],
+    "meaning": {"en": "the One who brings success about, i.e. Viṣṇu", "hi": "सिद्धि को साधने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the means to success", "hi": "सिद्धि का साधन"},
+      "note": "sastry-1927 (Śaṅkara, name 255): 'He is the means of Siddhis'; MW siddhisādhana (n.): 'a means of obtaining beatitude or perfection'. Gita Press: 'सिद्धिरूप क्रियाके साधक'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-siddhisadhana", "mw-siddhi", "mw-sadhana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

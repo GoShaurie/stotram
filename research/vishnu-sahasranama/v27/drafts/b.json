@@ -1,0 +1,441 @@
+{
+ "id": "v27",
+ "number": 27,
+ "kind": "verse",
+ "concepts": ["creation-and-dissolution", "divine-names"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "नमः", "iast": "namaḥ"},
+    {"id": "w2", "text": "समस्तभूतानामादिभूताय", "iast": "samastabhūtānāmādibhūtāya"},
+    {"id": "w3", "text": "भूभृते", "iast": "bhūbhṛte"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w4", "text": "अनेकरूपरूपाय", "iast": "anekarūparūpāya"},
+    {"id": "w5", "text": "विष्णवे", "iast": "viṣṇave"},
+    {"id": "w6", "text": "प्रभविष्णवे", "iast": "prabhaviṣṇave"}
+   ],
+   "end": "॥ २७ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w2"],
+   "iast": "samasta-bhūta",
+   "type": "karmadhāraya",
+   "subtype": "viśeṣaṇa-pūrvapada",
+   "vigraha": "समस्तानि भूतानि, समस्तभूतानि, तेषाम्",
+   "meaning": {"en": "of all beings", "hi": "समस्त प्राणियों के"},
+   "note": {
+    "en": "samasta 'all, whole' describes bhūta 'being'; the pair takes one ending at the end, -ānām, 'of'.",
+    "hi": "समस्त 'सब, पूरा' भूत 'प्राणी' का विशेषण है; दोनों मिलकर अन्त में एक ही अंत लेते हैं, -आनाम्, 'के'।"
+   }
+  },
+  "c2": {
+   "members": ["w2"],
+   "iast": "ādi-bhūta",
+   "type": "karmadhāraya",
+   "vigraha": "आदिः भूतः, आदिभूतः, तस्मै",
+   "meaning": {"en": "to the One who is the first", "hi": "जो आदि (पहले) हैं, उनको"},
+   "note": {
+    "en": "bhūta at the end of a word means 'being, who is': ādi-bhūta is 'who is the first'. It looks back to the first half of the written word: the first of all beings.",
+    "hi": "शब्द के अन्त में भूत का अर्थ है 'होने वाला, जो है': आदि-भूत यानी 'जो पहले हैं'। यह लिखे हुए शब्द के पहले भाग से जुड़ता है: समस्त प्राणियों में पहले।"
+   }
+  },
+  "c3": {
+   "members": ["w3"],
+   "iast": "bhū-bhṛt",
+   "type": "upapada",
+   "vigraha": "भुवं बिभर्ति इति भूभृत्, तस्मै",
+   "meaning": {"en": "to the bearer of the earth", "hi": "पृथ्वी को धारण करने वाले को"},
+   "note": {
+    "en": "bhṛt 'bearing' cannot stand alone; it is always the last part of a word, here with bhū 'the earth' as what is borne.",
+    "hi": "भृत् 'धारण करने वाला' अकेला नहीं आता; यह सदा शब्द के अन्त में आता है, यहाँ भू 'पृथ्वी' के साथ, जिसे धारण किया जाता है।"
+   }
+  },
+  "c4": {
+   "members": ["w4"],
+   "iast": "an-eka-rūpa-rūpa",
+   "type": "bahuvrīhi",
+   "structure": "(((an-eka)-rūpa)-rūpa)",
+   "vigraha": "न एकम् अनेकम्; अनेकानि रूपाणि अनेकरूपाणि; अनेकरूपाणि रूपं यस्य सः अनेकरूपरूपः, तस्मै",
+   "meaning": {"en": "to Him whose form is many forms", "hi": "उनको, जिनका रूप अनेक रूप हैं"},
+   "note": {
+    "en": "an-eka 'not one', so 'many'; aneka-rūpa 'many forms'; the last rūpa makes the whole describe a person: He whose form is those many forms, i.e. Viṣṇu.",
+    "hi": "अन्-एक 'एक नहीं', यानी 'अनेक'; अनेक-रूप 'अनेक रूप'; अन्तिम रूप पूरे शब्द को एक व्यक्ति का वर्णन बना देता है: वे, जिनका रूप ये अनेक रूप हैं, अर्थात् विष्णु।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "नमः",
+   "iast": "namaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "नमस्", "iast": "namas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "समस्तभूतानाम्",
+   "iast": "samastabhūtānām",
+   "morph": {"type": "subanta", "stem": {"sa": "समस्तभूत", "iast": "samastabhūta"}, "gender": "neuter", "case": "genitive", "number": "plural"},
+   "role": "sambandha",
+   "head": "p3"
+  },
+  {
+   "id": "p3",
+   "words": ["w2"],
+   "sa": "आदिभूताय",
+   "iast": "ādibhūtāya",
+   "morph": {"type": "subanta", "stem": {"sa": "आदिभूत", "iast": "ādibhūta"}, "gender": "masculine", "case": "dative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p6"
+  },
+  {
+   "id": "p4",
+   "words": ["w3"],
+   "sa": "भूभृते",
+   "iast": "bhūbhṛte",
+   "morph": {"type": "subanta", "stem": {"sa": "भूभृत्", "iast": "bhūbhṛt"}, "gender": "masculine", "case": "dative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p6"
+  },
+  {
+   "id": "p5",
+   "words": ["w4"],
+   "sa": "अनेकरूपरूपाय",
+   "iast": "anekarūparūpāya",
+   "morph": {"type": "subanta", "stem": {"sa": "अनेकरूपरूप", "iast": "anekarūparūpa"}, "gender": "masculine", "case": "dative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p6"
+  },
+  {
+   "id": "p6",
+   "words": ["w5"],
+   "sa": "विष्णवे",
+   "iast": "viṣṇave",
+   "morph": {"type": "subanta", "stem": {"sa": "विष्णु", "iast": "viṣṇu"}, "gender": "masculine", "case": "dative", "number": "singular"},
+   "role": "sampradāna",
+   "head": "p1"
+  },
+  {
+   "id": "p7",
+   "words": ["w6"],
+   "sa": "प्रभविष्णवे",
+   "iast": "prabhaviṣṇave",
+   "morph": {"type": "subanta", "stem": {"sa": "प्रभविष्णु", "iast": "prabhaviṣṇu"}, "gender": "masculine", "case": "dative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p6"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "अस्तु",
+   "iast": "astu",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "may (it) be, let (it) be", "hi": "हो"}
+  }
+ ],
+ "anvaya": ["p2", "p3", "p4", "p5", "p7", "p6", "p1", "x1"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "Salutation"},
+     {"refs": ["x1"], "text": "be"},
+     {"refs": ["w2"], "text": "to the first of all beings,"},
+     {"refs": ["w3"], "text": "the bearer of the earth,"}
+    ],
+    [
+     {"refs": ["w4"], "text": "whose form is many forms:"},
+     {"refs": ["w5"], "text": "to Viṣṇu,"},
+     {"refs": ["w6"], "text": "the mighty Lord."}
+    ]
+   ],
+   "bhavartha": "I bow to Viṣṇu. Before any being came to be, He was there, the first of them all. He holds up the earth. He takes form after form, more than can be counted, and He is mighty over all. All these many forms are one Lord, and to Him my bow goes."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "नमस्कार"},
+     {"refs": ["x1"], "text": "हो"},
+     {"refs": ["w2"], "text": "समस्त प्राणियों में सबसे पहले,"},
+     {"refs": ["w3"], "text": "पृथ्वी को धारण करने वाले,"}
+    ],
+    [
+     {"refs": ["w4"], "text": "जिनका रूप अनेक रूपों वाला है,"},
+     {"refs": ["w6"], "text": "उन सर्वसमर्थ प्रभु"},
+     {"refs": ["w5"], "text": "विष्णु को।"}
+    ]
+   ],
+   "bhavartha": "मैं विष्णु को नमस्कार करता हूँ। कोई भी प्राणी होने से पहले वे थे, सबमें प्रथम। वे पृथ्वी को धारण करते हैं। वे अनगिनत रूप धरते हैं, और सब पर उनका सामर्थ्य है। ये अनेक रूप एक ही प्रभु के हैं, और उन्हीं को मेरा प्रणाम है।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w2"],
+   "kind": "theology",
+   "body": {
+    "en": "One written word, and *bhūta* in it twice. First it means a being, anything that has come to be: *samasta-bhūtānām*, 'of all beings'. At the end it means 'who is': *ādi-bhūta*, 'who is the first'. So the word sets Viṣṇu at the head of the line of everything that exists. Tradition hears 'first' as more than first in a row: the One every being comes from.",
+    "hi": "एक लिखा हुआ शब्द, और उसमें *भूत* दो बार। पहले इसका अर्थ है प्राणी, जो कुछ भी अस्तित्व में आया: *समस्त-भूतानाम्*, 'सब प्राणियों के'। अन्त में इसका अर्थ है 'जो है': *आदि-भूत*, 'जो पहले हैं'। यों यह शब्द विष्णु को सब होने वालों की पंक्ति में सबसे आगे रखता है। परम्परा 'पहले' को केवल क्रम का पहला नहीं मानती: वे, जिनसे हर प्राणी आता है।"
+   },
+   "citations": [
+    {"source": "mw-bhuta", "locator": "MW bhūta, p. 761,3", "quote": "that which is or exists, any living being"},
+    {"source": "mw-bhuta", "locator": "MW bhūta, p. 761,3", "quote": "(ifc.) being or being like anything"},
+    {"source": "mw-adibhuta", "locator": "MW ādibhūta, p. 137,1", "quote": "being the first of (gen.)"},
+    {"source": "mw-samasta", "locator": "MW samasta, p. 1158,1", "quote": "whole, all"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_dhyanam.html, verse 5", "quote": "the primordial source of all beings"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w3"],
+   "kind": "context",
+   "body": {
+    "en": "*Bhū* is the earth, and *bhṛt* is one who bears or holds: *bhū-bhṛt*, the 'earth-bearer'. In everyday Sanskrit the same word means a mountain, and also a king, who holds up the land. Here it is a name of Viṣṇu, and the picture grows: not one hill or one kingdom, but the whole earth resting on Him.",
+    "hi": "*भू* पृथ्वी है, और *भृत्* वह जो धारण करे या थामे: *भू-भृत्*, 'पृथ्वी को धारण करने वाला'। आम संस्कृत में यही शब्द पर्वत के लिए आता है, और राजा के लिए भी, जो देश को सँभाले रखता है। यहाँ यह विष्णु का नाम है, और चित्र बड़ा हो जाता है: एक पहाड़ या एक राज्य नहीं, सारी पृथ्वी उन पर टिकी है।"
+   },
+   "citations": [
+    {"source": "mw-bhubhrt", "locator": "MW bhūbhṛt, p. 761,2", "quote": "‘earth-supporter’, a mountain"},
+    {"source": "mw-bhubhrt", "locator": "MW bhūbhṛt, p. 761,2", "quote": "a king, prince"},
+    {"source": "mw-bhubhrt", "locator": "MW bhūbhṛt, p. 761,2", "quote": "N. of Viṣṇu"},
+    {"source": "mw-bhrt", "locator": "MW bhṛt, p. 764,3", "quote": "bearing, carrying"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_dhyanam.html, verse 5", "quote": "the sustainer of the earth"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a3",
+   "refs": ["w4"],
+   "kind": "theology",
+   "body": {
+    "en": "*Rūpa*, 'form', comes twice. *Aneka* is 'not one', so many: *aneka-rūpa* is 'many forms'. The last *rūpa* turns it into 'He whose form is many forms'. Not a Lord who owns a collection of shapes, but One whose very form is the many. A near twin of this word stands in [verse 22](#v22-a2), and [verse 5](#v5-a2) also says *rūpa* twice.",
+    "hi": "*रूप* दो बार आता है। *अनेक* यानी 'एक नहीं', बहुत: *अनेक-रूप* यानी 'अनेक रूप'। अन्तिम *रूप* इसे बना देता है 'वे, जिनका रूप अनेक रूप हैं'। ऐसे प्रभु नहीं जिनके पास बहुत-से आकार हों, बल्कि वे जिनका अपना रूप ही अनेक है। इसी से मिलता-जुलता शब्द [श्लोक २२](#v22-a2) में है, और [श्लोक ५](#v5-a2) में भी *रूप* दो बार आता है।"
+   },
+   "citations": [
+    {"source": "mw-aneka", "locator": "MW aneka, p. 42,2", "quote": "not one, many, much"},
+    {"source": "mw-anekarupa", "locator": "MW anekarūpa, p. 42,2", "quote": "multiform"},
+    {"source": "mw-rupa", "locator": "MW rūpa, p. 885,3", "quote": "form, shape, figure"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_dhyanam.html, verse 5", "quote": "He of manifold forms"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "नमः", "iast": "namaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "ḥ + s → ḥ s",
+     "explanation": {
+      "en": "The final ḥ of namaḥ stays as it is before the s of samasta (next word); it may also be written namas samasta.",
+      "hi": "नमः का अन्तिम 'ः' आगे के 'स' (समस्त) से पहले वैसा ही रहता है; इसे 'नमस्समस्त' भी लिखा जा सकता है।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "नमस्",
+     "iast": "namas",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "नम्", "iast": "nam", "gana": 1, "gloss": {"en": "to bow", "hi": "झुकना"}},
+     "sense": {"dict": "mw", "headword": "namas", "gloss": "bow, obeisance, reverential salutation, adoration"},
+     "meaning": {"en": "salutation", "hi": "नमस्कार"}
+    }
+   ],
+   "meaning": {"en": "salutation, a bow (from me, the one reciting)", "hi": "नमस्कार, प्रणाम (मेरा, जो पाठ कर रहा है)"},
+   "confidence": "high",
+   "sources": ["mw-namas", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w2": {
+   "compound": "c1",
+   "padaccheda": [
+    {"sa": "समस्त", "iast": "samasta"},
+    {"sa": "भूतानाम्", "iast": "bhūtānām"},
+    {"sa": "आदि", "iast": "ādi"},
+    {"sa": "भूताय", "iast": "bhūtāya"}
+   ],
+   "components": [
+    {
+     "sa": "समस्त",
+     "iast": "samasta",
+     "pos": "adjective",
+     "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 4, "prefixes": ["sam"], "gloss": {"en": "to throw", "hi": "फेंकना"}},
+     "formation": "sam + √as + kta ('thrown together')",
+     "sense": {"dict": "mw", "headword": "samasta", "gloss": "whole, all"},
+     "meaning": {"en": "all", "hi": "समस्त"}
+    },
+    {
+     "sa": "भूत",
+     "iast": "bhūta",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to become, to be", "hi": "होना"}},
+     "formation": "√bhū + kta ('what has come to be')",
+     "sense": {"dict": "mw", "headword": "bhūta", "gloss": "that which is or exists, any living being"},
+     "meaning": {"en": "beings", "hi": "प्राणी"}
+    },
+    {
+     "sa": "आदि",
+     "iast": "ādi",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+     "sense": {"dict": "mw", "headword": "ādi", "gloss": "beginning, commencement"},
+     "meaning": {"en": "first", "hi": "आदि"}
+    },
+    {
+     "sa": "भूत",
+     "iast": "bhūta",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be", "hi": "होना"}},
+     "formation": "√bhū + kta; at the end of a word, 'being, who is'",
+     "sense": {"dict": "mw", "headword": "ādibhūta", "gloss": "being the first of (gen.)"},
+     "meaning": {"en": "who is", "hi": "जो हैं"}
+    }
+   ],
+   "meaning": {"en": "to the One who is the first of all beings, i.e. Viṣṇu", "hi": "समस्त प्राणियों में जो सबसे पहले हैं, उनको, अर्थात् विष्णु को"},
+   "notes": {
+    "en": "Two separate words written as one: samasta-bhūtānām 'of all beings' and ādi-bhūtāya 'to the One who is the first'. The m at the end of bhūtānām simply runs on into ādi. The same bhūta does two jobs: 'being' as a creature, then 'being' as 'who is'.",
+    "hi": "दो अलग शब्द, एक साथ लिखे हुए: समस्त-भूतानाम् 'सब प्राणियों के' और आदि-भूताय 'जो पहले हैं, उनको'। भूतानाम् का अन्तिम 'म्' सीधे आदि से जुड़ जाता है। एक ही भूत दो काम करता है: पहले 'प्राणी', फिर 'जो है'।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "to the first source of all beings", "hi": "समस्त प्राणियों के आदि-कारण को"},
+     "note": "swami-krishnananda-vishnu-sahasranama renders ādibhūta as 'the primordial source of all beings'; MW ādibhūta gives only 'being the first of'."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-samasta", "mw-bhuta", "mw-adi", "mw-adibhuta", "mw-bhu", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w3": {
+   "compound": "c3",
+   "padaccheda": [{"sa": "भू", "iast": "bhū"}, {"sa": "भृते", "iast": "bhṛte"}],
+   "components": [
+    {
+     "sa": "भू",
+     "iast": "bhū",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "भू", "iast": "bhū"},
+     "sense": {"dict": "mw", "headword": "bhū", "gloss": "the earth"},
+     "meaning": {"en": "earth", "hi": "पृथ्वी"}
+    },
+    {
+     "sa": "भृत्",
+     "iast": "bhṛt",
+     "pos": "noun",
+     "root": {"kind": "dhatu", "sa": "भृ", "iast": "bhṛ", "gana": 3, "gloss": {"en": "to bear, to carry", "hi": "धारण करना"}},
+     "formation": "√bhṛ + kvip, with t added ('one who bears')",
+     "sense": {"dict": "mw", "headword": "bhṛt", "gloss": "bearing, carrying, supporting, maintaining"},
+     "meaning": {"en": "bearer", "hi": "धारण करने वाला"}
+    }
+   ],
+   "meaning": {"en": "to the bearer of the earth, i.e. Viṣṇu", "hi": "पृथ्वी को धारण करने वाले को, अर्थात् विष्णु को"},
+   "literal": {"en": "to the earth-bearer", "hi": "भू-धारक को"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-bhubhrt", "mw-bhu", "mw-bhrt", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w4": {
+   "compound": "c4",
+   "padaccheda": [{"sa": "अनेक", "iast": "aneka"}, {"sa": "रूप", "iast": "rūpa"}, {"sa": "रूपाय", "iast": "rūpāya"}],
+   "components": [
+    {
+     "sa": "अनेक",
+     "iast": "aneka",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "अनेक", "iast": "aneka"},
+     "formation": "an ('not') + eka ('one')",
+     "sense": {"dict": "mw", "headword": "aneka", "gloss": "not one, many, much"},
+     "meaning": {"en": "many", "hi": "अनेक"}
+    },
+    {
+     "sa": "रूप",
+     "iast": "rūpa",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+     "sense": {"dict": "mw", "headword": "rūpa", "gloss": "form, shape, figure"},
+     "meaning": {"en": "forms", "hi": "रूप"}
+    },
+    {
+     "sa": "रूप",
+     "iast": "rūpa",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+     "sense": {"dict": "mw", "headword": "rūpa", "gloss": "form, shape, figure"},
+     "meaning": {"en": "form", "hi": "रूप"}
+    }
+   ],
+   "meaning": {"en": "to Him whose form is many forms, i.e. Viṣṇu", "hi": "उनको, जिनका रूप अनेक रूपों वाला है, अर्थात् विष्णु को"},
+   "alternatives": [
+    {
+     "reading": {"en": "to Him of truly many forms", "hi": "सचमुच अनेक रूपों वाले को"},
+     "note": "mw-rupa: rūpa after an adjective is sometimes used 'to emphasize its meaning or almost redundantly', so anekarūpa-rūpa could simply stress anekarūpa 'multiform' (mw-anekarupa)."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-aneka", "mw-anekarupa", "mw-rupa", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "विष्णवे", "iast": "viṣṇave"}],
+   "components": [
+    {
+     "sa": "विष्णु",
+     "iast": "viṣṇu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "विष्णु", "iast": "viṣṇu"},
+     "sense": {"dict": "mw", "headword": "viṣṇu", "gloss": "N. of one of the principal Hindū deities"},
+     "meaning": {"en": "Viṣṇu", "hi": "विष्णु"}
+    }
+   ],
+   "meaning": {"en": "to Viṣṇu", "hi": "विष्णु को"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-vishnu", "mw-vish", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "प्रभविष्णवे", "iast": "prabhaviṣṇave"}],
+   "components": [
+    {
+     "sa": "प्रभविष्णु",
+     "iast": "prabhaviṣṇu",
+     "pos": "adjective",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["pra"], "gloss": {"en": "to be mighty", "hi": "समर्थ होना"}},
+     "formation": "pra + √bhū + iṣṇuc (one given to …)",
+     "sense": {"dict": "mw", "headword": "prabhaviṣṇu", "gloss": "powerful, potent; lord over"},
+     "meaning": {"en": "mighty", "hi": "सर्वसमर्थ"}
+    }
+   ],
+   "meaning": {"en": "to the mighty Lord, i.e. Viṣṇu", "hi": "सर्वसमर्थ प्रभु को, अर्थात् विष्णु को"},
+   "aside": {
+    "en": "The line ends just as [verse 6](#v6-a3) does: *viṣṇave prabhaviṣṇave*, the name ringing again inside the word for 'mighty'.",
+    "hi": "यह पंक्ति [श्लोक ६](#v6-a3) की तरह ही समाप्त होती है: *विष्णवे प्रभविष्णवे*, 'सर्वसमर्थ' वाले शब्द के भीतर नाम फिर से गूँजता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-prabhavishnu", "mw-bhu", "swami-krishnananda-vishnu-sahasranama"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]
+ }
+}

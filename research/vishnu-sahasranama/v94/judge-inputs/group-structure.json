@@ -1,0 +1,564 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v94",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "श्रीदः", "iast": "śrīdaḥ"},
+     {"id": "w2", "text": "श्रीशः", "iast": "śrīśaḥ"},
+     {"id": "w3", "text": "श्रीनिवासः", "iast": "śrīnivāsaḥ"},
+     {"id": "w4", "text": "श्रीनिधिः", "iast": "śrīnidhiḥ"},
+     {"id": "w5", "text": "श्रीविभावनः", "iast": "śrīvibhāvanaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "श्रीधरः", "iast": "śrīdharaḥ"},
+     {"id": "w7", "text": "श्रीकरः", "iast": "śrīkaraḥ"},
+     {"id": "w8", "text": "श्रेयः", "iast": "śreyaḥ"},
+     {"id": "w9", "text": "श्रीमाँल्लोकत्रयाश्रयः", "iast": "śrīmām̐llokatrayāśrayaḥ"}
+    ],
+    "end": "॥ ९४ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "सः",
+    "iast": "saḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2",
+    "meaning": {"en": "He (the Lord, i.e. Viṣṇu)", "hi": "वे (भगवान्, अर्थात् विष्णु)"}
+   },
+   {
+    "id": "x2",
+    "sa": "अस्ति",
+    "iast": "asti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "is", "hi": "हैं"}
+   }
+  ],
+  "anvaya": ["x1", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "x2"],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "śrī-da",
+    "type": "upapada",
+    "vigraha": "श्रियं ददाति इति",
+    "meaning": {"en": "one who gives Śrī", "hi": "श्री देने वाला"},
+    "note": {"en": "śrī 'good fortune, Śrī' + da 'giving' (from dā 'to give').", "hi": "श्री 'सौभाग्य, श्री' + द 'देने वाला' (दा 'देना' से)।"}
+   },
+   "c2": {
+    "members": ["w2"],
+    "iast": "śrī-īśa",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "श्रियः ईशः",
+    "meaning": {"en": "the lord of Śrī", "hi": "श्री के स्वामी"},
+    "note": {"en": "śrī + īśa 'lord'; the two long ī sounds merge: śrīśa.", "hi": "श्री + ईश 'स्वामी'; दोनों दीर्घ ई मिलकर एक हो जाते हैं: श्रीश।"}
+   },
+   "c3": {
+    "members": ["w3"],
+    "iast": "śrī-nivāsa",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "श्रियः निवासः",
+    "meaning": {"en": "the dwelling-place of Śrī", "hi": "श्री का निवास-स्थान"},
+    "note": {"en": "śrī 'Śrī, Lakṣmī' + nivāsa 'dwelling-place'.", "hi": "श्री 'श्री, लक्ष्मी' + निवास 'रहने का स्थान'।"}
+   },
+   "c4": {
+    "members": ["w4"],
+    "iast": "śrī-nidhi",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "श्रियः निधिः",
+    "meaning": {"en": "the treasure-house of Śrī", "hi": "श्री का भण्डार"},
+    "note": {"en": "śrī + nidhi 'treasure, the place where treasure is kept'.", "hi": "श्री + निधि 'खज़ाना, खज़ाना रखने का स्थान'।"}
+   },
+   "c5": {
+    "members": ["w5"],
+    "iast": "śrī-vibhāvana",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "श्रियः विभावनः",
+    "meaning": {"en": "the one who makes Śrī appear", "hi": "श्री को प्रकट करने वाले"},
+    "note": {"en": "śrī + vibhāvana 'causing to appear, bringing to light' (vi + bhū 'to be', in its 'cause to be' form).", "hi": "श्री + विभावन 'प्रकट करने वाला' (वि + भू 'होना', 'करवाना' वाले रूप में)।"}
+   },
+   "c6": {
+    "members": ["w6"],
+    "iast": "śrī-dhara",
+    "type": "upapada",
+    "vigraha": "श्रियं धरति इति",
+    "meaning": {"en": "one who bears Śrī", "hi": "श्री को धारण करने वाले"},
+    "note": {"en": "śrī + dhara 'bearing, holding' (from dhṛ 'to hold').", "hi": "श्री + धर 'धारण करने वाला' (धृ 'धारण करना' से)।"}
+   },
+   "c7": {
+    "members": ["w7"],
+    "iast": "śrī-kara",
+    "type": "upapada",
+    "vigraha": "श्रियं करोति इति",
+    "meaning": {"en": "one who makes Śrī, who brings good fortune", "hi": "श्री उत्पन्न करने वाले, सौभाग्य देने वाले"},
+    "note": {"en": "śrī + kara 'making, causing' (from kṛ 'to make').", "hi": "श्री + कर 'करने वाला, उत्पन्न करने वाला' (कृ 'करना' से)।"}
+   },
+   "c8": {
+    "members": ["w9"],
+    "iast": "loka-traya-āśraya",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "structure": "((loka-traya)-āśraya)",
+    "vigraha": "लोकानां त्रयम् लोकत्रयम्, तस्य आश्रयः",
+    "meaning": {"en": "the shelter of the three worlds", "hi": "तीनों लोकों के आश्रय"},
+    "note": {
+     "en": "The second name inside w9 (after śrīmān). loka 'world' + traya 'set of three' = the three worlds; with āśraya 'shelter, support'. lokatraya + āśraya join as lokatrayāśraya.",
+     "hi": "w9 के भीतर दूसरा नाम (श्रीमान् के बाद)। लोक + त्रय 'तीन का समूह' = तीनों लोक; उसके साथ आश्रय 'शरण, आधार'। लोकत्रय + आश्रय मिलकर लोकत्रयाश्रय बनते हैं।"
+    }
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "श्रीदः",
+    "iast": "śrīdaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीद", "iast": "śrīda"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "श्रीशः",
+    "iast": "śrīśaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीश", "iast": "śrīśa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "श्रीनिवासः",
+    "iast": "śrīnivāsaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीनिवास", "iast": "śrīnivāsa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "श्रीनिधिः",
+    "iast": "śrīnidhiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीनिधि", "iast": "śrīnidhi"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "श्रीविभावनः",
+    "iast": "śrīvibhāvanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीविभावन", "iast": "śrīvibhāvana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "श्रीधरः",
+    "iast": "śrīdharaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीधर", "iast": "śrīdhara"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "श्रीकरः",
+    "iast": "śrīkaraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीकर", "iast": "śrīkara"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "श्रेयः",
+    "iast": "śreyaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रेयस्", "iast": "śreyas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w9"],
+    "sa": "श्रीमान्",
+    "iast": "śrīmān",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीमत्", "iast": "śrīmat"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w9"],
+    "sa": "लोकत्रयाश्रयः",
+    "iast": "lokatrayāśrayaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "लोकत्रयाश्रय", "iast": "lokatrayāśraya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "श्री", "iast": "śrī"}, {"sa": "दः", "iast": "daḥ"}],
+    "components": [
+     {
+      "sa": "श्री",
+      "iast": "śrī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "sense": {"dict": "mw", "headword": "śrī", "gloss": "prosperity, welfare, good fortune"},
+      "meaning": {"en": "good fortune", "hi": "सौभाग्य"}
+     },
+     {
+      "sa": "द",
+      "iast": "da",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "दा", "iast": "dā", "gana": 3, "gloss": {"en": "to give", "hi": "देना"}},
+      "formation": "√dā + ka (one who gives)",
+      "meaning": {"en": "giving", "hi": "देने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Giver of Śrī (good fortune), i.e. Viṣṇu", "hi": "श्री (सौभाग्य) के दाता, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "who gives good fortune to His devotees", "hi": "भक्तों को श्री देने वाले"},
+      "note": "sastry-1927 (Śaṅkara): 'The bestower of wealth ... Upon His devotees'; gita-press and swami-krishnananda the same."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-shrida", "mw-shrii", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "श्री", "iast": "śrī"}, {"sa": "ईशः", "iast": "īśaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "ī + ī → ī",
+      "explanation": {"en": "Inside the name, the long ī of śrī and the long ī of īśa merge into one: śrī + īśa → śrīśa.", "hi": "नाम के भीतर श्री का दीर्घ 'ई' और ईश का दीर्घ 'ई' मिलकर एक हो जाते हैं: श्री + ईश → श्रीश।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "श्री",
+      "iast": "śrī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "sense": {"dict": "mw", "headword": "śrī", "gloss": "N. of Lakṣmī"},
+      "meaning": {"en": "Śrī (Lakṣmī)", "hi": "श्री (लक्ष्मी)"}
+     },
+     {
+      "sa": "ईश",
+      "iast": "īśa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ईश", "iast": "īśa"},
+      "sense": {"dict": "mw", "headword": "īśa", "gloss": "a ruler, master, lord"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "the Lord of Śrī (Lakṣmī), i.e. Viṣṇu", "hi": "श्री (लक्ष्मी) के स्वामी, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the Lord of wealth", "hi": "धन-सम्पदा के स्वामी"},
+      "note": "sastry-1927 (Śaṅkara) renders 'The Lord of wealth'; gita-press (लक्ष्मीके नाथ) and swami-krishnananda ('Lord of the Goddess Shri') read Śrī as Lakṣmī."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-shrisha", "mw-isha", "mw-shrii", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "श्री", "iast": "śrī"}, {"sa": "निवासः", "iast": "nivāsaḥ"}],
+    "meaning": {"en": "the Home of Śrī (Lakṣmī), i.e. Viṣṇu", "hi": "श्री (लक्ष्मी) के निवास, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Heard before in [verse 49](#verse-49). Here the traditional explanation turns it around: Śrī stands for people who have it, the good and the strong, and He lives in them.",
+     "hi": "यह नाम [श्लोक ४९](#verse-49) में आ चुका है। यहाँ पारम्परिक व्याख्या इसे उलट देती है: श्री यानी वे लोग जिनमें श्री है, सद्गुणी और समर्थ, और भगवान उन्हीं में बसते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "who always dwells with those who have Śrī", "hi": "श्री से युक्त जनों में सदा बसने वाले"},
+      "note": "sastry-1927 (Śaṅkara): 'Abiding always with the wealthy'; swami-krishnananda: men with Shri, virtue and power. The later Vya. gloss in sastry-1927 and gita-press read it as the abode of Lakṣmī."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-shrinivasa", "mw-shrii", "mw-nivasa", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v49/w3"
+   },
+   "w4": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "श्री", "iast": "śrī"}, {"sa": "निधिः", "iast": "nidhiḥ"}],
+    "components": [
+     {
+      "sa": "श्री",
+      "iast": "śrī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "sense": {"dict": "mw", "headword": "śrī", "gloss": "prosperity, welfare, good fortune"},
+      "meaning": {"en": "Śrī", "hi": "श्री"}
+     },
+     {
+      "sa": "निधि",
+      "iast": "nidhi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "prefixes": ["ni"], "gloss": {"en": "to put down, to store", "hi": "रखना"}},
+      "formation": "ni + √dhā + ki (place of storing)",
+      "sense": {"dict": "mw", "headword": "nidhi", "gloss": "a store, hoard, treasure"},
+      "meaning": {"en": "treasure-house", "hi": "भण्डार"}
+     }
+    ],
+    "meaning": {"en": "the Treasure-house of Śrī, i.e. Viṣṇu", "hi": "श्री के भण्डार, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "in whom all powers and virtues are stored", "hi": "जिनमें सारी शक्तियाँ और श्रियाँ टिकी हैं"},
+      "note": "sastry-1927 (Śaṅkara): 'In Him, who is all-powerful, all the energies abide'; swami-krishnananda: 'the seat of all Shri'; gita-press: समस्त श्रियोंके आधार."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-shrinidhi", "mw-nidhi", "mw-shrii", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "श्री", "iast": "śrī"}, {"sa": "विभावनः", "iast": "vibhāvanaḥ"}],
+    "components": [
+     {
+      "sa": "श्री",
+      "iast": "śrī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "sense": {"dict": "mw", "headword": "śrī", "gloss": "prosperity, welfare, good fortune"},
+      "meaning": {"en": "Śrī", "hi": "श्री"}
+     },
+     {
+      "sa": "विभावन",
+      "iast": "vibhāvana",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["vi"], "gloss": {"en": "to become, to appear", "hi": "होना, प्रकट होना"}},
+      "formation": "vi + √bhū (causative) + lyu (one who causes)",
+      "sense": {"dict": "mw", "headword": "vibhāvana", "gloss": "causing to appear, developing, manifesting"},
+      "meaning": {"en": "bringing to light", "hi": "प्रकट करने वाला"}
+     }
+    ],
+    "meaning": {"en": "the One who brings Śrī to light, i.e. Viṣṇu", "hi": "श्री को प्रकट करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "who hands out fortune to every being, each according to its deeds", "hi": "सबको उनके कर्मों के अनुसार ऐश्वर्य देने वाले"},
+      "note": "sastry-1927 (Śaṅkara): 'The distributor of wealth ... To all beings variously according to their Karma'; gita-press and swami-krishnananda the same."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vibhavana", "mw-shrii", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "श्री", "iast": "śrī"}, {"sa": "धरः", "iast": "dharaḥ"}],
+    "components": [
+     {
+      "sa": "श्री",
+      "iast": "śrī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "sense": {"dict": "mw", "headword": "śrī", "gloss": "N. of Lakṣmī"},
+      "meaning": {"en": "Śrī (Lakṣmī)", "hi": "श्री (लक्ष्मी)"}
+     },
+     {
+      "sa": "धर",
+      "iast": "dhara",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "धृ", "iast": "dhṛ", "gana": 1, "gloss": {"en": "to hold, to bear", "hi": "धारण करना"}},
+      "formation": "√dhṛ + ac (one who bears)",
+      "sense": {"dict": "mw", "headword": "dhara", "gloss": "bearing, supporting"},
+      "meaning": {"en": "bearing", "hi": "धारण करने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Bearer of Śrī, i.e. Viṣṇu", "hi": "श्री को धारण करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "who bears Lakṣmī, the mother of all, on His chest", "hi": "जगज्जननी लक्ष्मी को वक्ष पर धारण करने वाले"},
+      "note": "sastry-1927 (Śaṅkara): 'He keeps on his chest Lakshmi, the mother of all'; gita-press and swami-krishnananda the same."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shridhara", "mw-dhara", "mw-shrii", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "श्री", "iast": "śrī"}, {"sa": "करः", "iast": "karaḥ"}],
+    "components": [
+     {
+      "sa": "श्री",
+      "iast": "śrī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "sense": {"dict": "mw", "headword": "śrī", "gloss": "prosperity, welfare, good fortune"},
+      "meaning": {"en": "Śrī", "hi": "श्री"}
+     },
+     {
+      "sa": "कर",
+      "iast": "kara",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make", "hi": "करना"}},
+      "formation": "√kṛ + ṭa (maker)",
+      "sense": {"dict": "mw", "headword": "kara", "gloss": "a doer, maker, causer"},
+      "meaning": {"en": "making", "hi": "करने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Maker of Śrī, who brings good fortune, i.e. Viṣṇu", "hi": "श्री के रचयिता, सौभाग्य देने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "who gives Śrī to devotees who remember, praise and worship Him", "hi": "स्मरण, स्तुति और पूजा करने वाले भक्तों को श्री देने वाले"},
+      "note": "sastry-1927 (Śaṅkara): 'On those devotees that remember, praise, and worship Him'; gita-press and swami-krishnananda the same."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-shrikara", "mw-kara-maker", "mw-shrii", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "श्रेयः", "iast": "śreyaḥ"}],
+    "components": [
+     {
+      "sa": "श्रेयस्",
+      "iast": "śreyas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "श्रेयस्", "iast": "śreyas"},
+      "sense": {"dict": "mw", "headword": "śreyas", "gloss": "good, welfare, bliss"},
+      "meaning": {"en": "the good", "hi": "कल्याण"}
+     }
+    ],
+    "meaning": {"en": "the Highest Good, i.e. Viṣṇu", "hi": "परम कल्याण, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Not 'the good one' but 'the Good' itself: the name calls Him by the thing. Tradition reads it as the lasting bliss of freedom, which is His own nature.",
+     "hi": "'भला करने वाला' नहीं, स्वयं 'कल्याण': यह नाम उन्हें वस्तु के रूप में पुकारता है। परम्परा इसे मुक्ति का अविनाशी आनन्द मानती है, जो उनका अपना स्वरूप है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "final freedom, the lasting bliss that is His nature", "hi": "मोक्ष, वह अविनाशी आनन्द जो उनका स्वरूप है"},
+      "note": "sastry-1927 (Śaṅkara): 'Salvation ... Which gives the eternal bliss, being the nature of the Supreme'; swami-krishnananda: 'un-decaying good and happiness ... the nature of the Lord'; gita-press: कल्याणस्वरूप."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shreyas", "mw-shreyah", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "compound": "c8",
+    "padaccheda": [{"sa": "श्रीमान्", "iast": "śrīmān"}, {"sa": "लोकत्रयाश्रयः", "iast": "lokatrayāśrayaḥ"}],
+    "sandhi": [
+     {
+      "name": "parasavarṇa",
+      "rule": "n + l → m̐l + l",
+      "explanation": {
+       "en": "The final n of śrīmān cannot stand before the l of loka, so it turns into an l spoken through the nose (shown by the moon-sign ँ on the vowel before it): śrīmān + loka → śrīmām̐lloka.",
+       "hi": "श्रीमान् का अन्तिम 'न्' आगे के 'ल' (लोक) से पहले नहीं टिकता; वह नाक से बोला जाने वाला 'ल्' बन जाता है (जिसे पहले के स्वर पर चन्द्रबिन्दु ँ दिखाता है): श्रीमान् + लोक → श्रीमाँल्लोक।"
+      }
+     },
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "The final a of lokatraya and the long ā of āśraya merge into one long ā: lokatraya + āśraya → lokatrayāśraya.",
+       "hi": "लोकत्रय का अन्तिम 'अ' और आश्रय का दीर्घ 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: लोकत्रय + आश्रय → लोकत्रयाश्रय।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "श्रीमत्",
+      "iast": "śrīmat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "formation": "śrī + matup ('having')",
+      "sense": {"dict": "mw", "headword": "śrī-mat", "gloss": "splendid, glorious"},
+      "meaning": {"en": "glorious", "hi": "श्रीमान्"}
+     },
+     {
+      "sa": "लोक",
+      "iast": "loka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "लोक", "iast": "loka"},
+      "sense": {"dict": "mw", "headword": "loka", "gloss": "the wide space or world"},
+      "meaning": {"en": "world", "hi": "लोक"}
+     },
+     {
+      "sa": "त्रय",
+      "iast": "traya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "त्रय", "iast": "traya"},
+      "sense": {"dict": "mw", "headword": "traya", "gloss": "a triad"},
+      "meaning": {"en": "three", "hi": "तीन"}
+     },
+     {
+      "sa": "आश्रय",
+      "iast": "āśraya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "श्रि", "iast": "śri", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to lean on, to resort to", "hi": "सहारा लेना"}},
+      "formation": "ā + √śri + ac (place of resort)",
+      "sense": {"dict": "mw", "headword": "āśraya", "gloss": "dwelling, asylum, place of refuge, shelter"},
+      "meaning": {"en": "shelter", "hi": "आश्रय"}
+     }
+    ],
+    "meaning": {"en": "the Glorious One, who has Śrī; the Shelter of the three worlds, i.e. Viṣṇu", "hi": "श्रीमान्, श्री से युक्त; तीनों लोकों के आश्रय, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Two names in one word. *Śrīmān* came before in [verse 32](#verse-32). The three worlds are heaven, earth and the sky between them.",
+     "hi": "एक शब्द में दो नाम। *श्रीमान्* [श्लोक ३२](#verse-32) में आ चुका है। तीन लोक हैं: स्वर्ग, पृथ्वी और उनके बीच का आकाश।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "full of every kind of Śrī: power, virtue, beauty", "hi": "सब प्रकार की श्रियों से युक्त"},
+      "note": "For śrīmān, swami-krishnananda: 'all forms of Shri that is power, virtue, beauty'; gita-press: सब प्रकारकी श्रियोंसे युक्त. MW loka-traya also allows heaven, earth and the lower regions for the three worlds."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-shrimat",
+     "mw-shrii",
+     "mw-lokatraya",
+     "mw-loka",
+     "mw-traya",
+     "mw-ashraya",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   }
+  }
+ }
+}

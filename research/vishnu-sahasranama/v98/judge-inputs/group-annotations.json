@@ -1,0 +1,668 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-han",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'han' (SLP1 key: han)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=han"
+   },
+   {
+    "id": "mw-atman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātman' (SLP1 key: Atman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atman"
+   },
+   {
+    "id": "mw-loka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'loka' (SLP1 key: loka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=loka"
+   },
+   {
+    "id": "mw-ishvara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'īśvara' (SLP1 key: ISvara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ISvara"
+   },
+   {
+    "id": "mw-isha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'īśa' (SLP1 key: ISa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ISa"
+   },
+   {
+    "id": "mw-tri",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tri' (SLP1 key: tri)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tri"
+   },
+   {
+    "id": "mw-keshava",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'keśava' (SLP1 key: keSava)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=keSava"
+   },
+   {
+    "id": "mw-kesha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'keśa' (SLP1 key: keSa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=keSa"
+   },
+   {
+    "id": "mw-vira",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vīra' (SLP1 key: vIra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vIra"
+   },
+   {
+    "id": "mw-kala",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kāla' (SLP1 key: kAla)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kAla"
+   },
+   {
+    "id": "mw-jana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jana' (SLP1 key: jana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jana"
+   },
+   {
+    "id": "mw-janeshvara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'janeśvara' (SLP1 key: janeSvara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=janeSvara"
+   },
+   {
+    "id": "mw-shauri",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śauri' (SLP1 key: SOri)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SOri"
+   },
+   {
+    "id": "mw-shura",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śūra' (SLP1 key: SUra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SUra"
+   },
+   {
+    "id": "mw-hari",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'hari' (SLP1 key: hari)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=hari"
+   },
+   {
+    "id": "mw-hr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'hṛ' (SLP1 key: hf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=hf"
+   },
+   {
+    "id": "mw-nemi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nemi' (SLP1 key: nemi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nemi"
+   },
+   {
+    "id": "mw-kalanemi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kālanemi' (SLP1 key: kAlanemi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kAlanemi"
+   },
+   {
+    "id": "mw-keshi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'keśi' (SLP1 key: keSi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=keSi"
+   },
+   {
+    "id": "mw-triloka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'triloka' (SLP1 key: triloka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=triloka"
+   },
+   {
+    "id": "mw-trilokesha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'trilokeśa' (SLP1 key: trilokeSa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=trilokeSa"
+   },
+   {
+    "id": "mw-keshihan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'keśihan' (SLP1 key: keSihan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=keSihan"
+   },
+   {
+    "id": "mw-keshin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'keśin' (SLP1 key: keSin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=keSin"
+   },
+   {
+    "id": "mw-nihan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nihan' (SLP1 key: nihan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nihan"
+   },
+   {
+    "id": "mw-trilokatman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'trilokātman' (SLP1 key: trilokAtman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=trilokAtman"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v98",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "कालनेमिनिहा", "iast": "kālaneminihā"},
+     {"id": "w2", "text": "वीरः", "iast": "vīraḥ"},
+     {"id": "w3", "text": "शौरिः", "iast": "śauriḥ"},
+     {"id": "w4", "text": "शूरजनेश्वरः", "iast": "śūrajaneśvaraḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "त्रिलोकात्मा", "iast": "trilokātmā"},
+     {"id": "w6", "text": "त्रिलोकेशः", "iast": "trilokeśaḥ"},
+     {"id": "w7", "text": "केशवः", "iast": "keśavaḥ"},
+     {"id": "w8", "text": "केशिहा", "iast": "keśihā"},
+     {"id": "w9", "text": "हरिः", "iast": "hariḥ"}
+    ],
+    "end": "॥ ९८ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1"],
+    "kind": "mythology",
+    "body": {
+     "en": "A demon's name with a picture inside it. *Kāla* is time, and *nemi* is the rim of a wheel, the ring that meets the road: Kālanemi is 'the rim of the wheel of time'. He was an *asura*, a demon, killed by Kṛṣṇa, and he is identified with Kaṃsa. *Ni-han* is to strike down, so the name is 'the One who struck Kālanemi down'. Tradition also hears it a second way: the One who breaks the wheel of time itself.",
+     "hi": "एक असुर का नाम, जिसके भीतर एक चित्र छिपा है। *काल* यानी समय, और *नेमि* पहिये का घेरा, जो सड़क को छूता है: कालनेमि है 'काल के पहिये का घेरा'। वह एक *असुर* था, जिसे कृष्ण ने मारा, और उसे कंस से एक माना जाता है। *नि-हन्* यानी मार गिराना, सो यह नाम है 'कालनेमि को मार गिराने वाले'। परम्परा इसे दूसरी तरह भी सुनती है: जो काल के पहिये को ही तोड़ देते हैं।"
+    },
+    "citations": [
+     {"source": "mw-kalanemi", "locator": "MW kāla-nemi, p. 278,3", "quote": "‘felly of the wheel of time’, N. of an Asura (slain by Kṛṣṇa, identified with Kaṃsa)"},
+     {"source": "mw-kala", "locator": "MW 2. kāla, p. 278,1", "quote": "time (in general)"},
+     {"source": "mw-nemi", "locator": "MW nemi, p. 569,2", "quote": "the felly of a wheel"},
+     {"source": "mw-nihan", "locator": "MW ni-han, p. 564,2", "quote": "to strike or hew down"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 642", "quote": "642. The slayer of the Asura Kalanemi (Kalanemi- niha). Vya. He is the destroyer of the wheel of time."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 69, name 642", "quote": "One who destroyed the Asura named Kālanemi."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "श्लोक ८२, नाम ६४२", "quote": "कालनेमि नामक असुरको"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w5", "w6"],
+    "kind": "theology",
+    "body": {
+     "en": "Two names: one within, one above. *Tri-loka* is the three worlds and *ātman* the soul, the self: *Trilokātmā* is the Soul of the three worlds. In the traditional explanation He lives inside all three as the one who rules them from within; in the Advaita reading the worlds do not really exist apart from Him at all. *Īśa* is a lord, so *Trilokeśa* is the Lord of the three worlds, and tradition adds that by His order each world goes about its own work.",
+     "hi": "दो नाम: एक भीतर, एक ऊपर। *त्रि-लोक* यानी तीनों लोक और *आत्मन्* यानी आत्मा: *त्रिलोकात्मा* तीनों लोकों की आत्मा हैं। पारम्परिक व्याख्या में वे तीनों के भीतर बसकर उन्हें भीतर से चलाते हैं; अद्वैत की दृष्टि में ये लोक उनसे अलग सचमुच हैं ही नहीं। *ईश* यानी स्वामी, सो *त्रिलोकेश* तीनों लोकों के स्वामी हैं, और परम्परा जोड़ती है कि उन्हीं की आज्ञा से हर लोक अपना-अपना काम करता है।"
+    },
+    "citations": [
+     {"source": "mw-triloka", "locator": "MW tri-loka, p. 460,1", "quote": "the 3 worlds"},
+     {"source": "mw-atman", "locator": "MW ātman, p. 135,1", "quote": "the soul, principle of life and sensation"},
+     {"source": "mw-isha", "locator": "MW īśa, p. 171,1", "quote": "a ruler, master, lord"},
+     {
+      "source": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+      "locator": "name 646",
+      "quote": "As He is the indweller (Antaryamin) of the three worlds; or as the three worlds do not, in reality, exist apart from Him."
+     },
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 647", "quote": "The three worlds, ordained by him, attend to their respective functions."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 69, name 646", "quote": "in his capacity as the inner pervader, is the soul of the three worlds"},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "श्लोक ८२, नाम ६४६", "quote": "रूपसे तीनों लोकोक्रे आत्मा"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w7", "w8"],
+    "kind": "wordplay",
+    "body": {
+     "en": "Two hair names side by side. *Keśa* is the hair of the head, and *Keśava*, 'the One with fine hair', came before ([verse 32](#verse-32)). The very next name is the slayer of Keśī, 'the maned one', a word also used for a horse: an *asura* whom Kṛṣṇa killed. Tradition gives Keśava a brighter sense too: His *keśas* are rays of light, shining in the sun and the rest, and in the Mahābhārata He says the wise call Him Keśava for this.",
+     "hi": "साथ-साथ दो बालों वाले नाम। *केश* सिर के बाल हैं, और *केशव*, 'सुन्दर केशों वाले', पहले आ चुके हैं ([श्लोक ३२](#verse-32))। ठीक अगला नाम है केशी को मारने वाले; *केशी* यानी 'अयाल वाला', और यही शब्द घोड़े के लिए भी आता है: एक *असुर*, जिसे कृष्ण ने मारा। परम्परा केशव का एक उजला अर्थ भी देती है: उनके *केश* प्रकाश की किरणें हैं, जो सूर्य आदि में चमकती हैं, और महाभारत में वे स्वयं कहते हैं कि इसी से ज्ञानी उन्हें केशव कहते हैं।"
+    },
+    "citations": [
+     {"source": "mw-kesha", "locator": "MW 1. keśa, p. 310,1", "quote": "the hair of the head"},
+     {"source": "mw-keshava", "locator": "MW keśava, p. 310,3", "quote": "having long or much or handsome hair"},
+     {"source": "mw-keshin", "locator": "MW keśin, p. 310,3", "quote": "having a mane (as Indra's and Agni's horses)"},
+     {"source": "mw-keshin", "locator": "MW keśin, p. 310,3", "quote": "N. of an Asura slain by Kṛṣṇa"},
+     {
+      "source": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+      "locator": "name 648",
+      "quote": "Kesas are the rays which are in the Sun and the rest ; as he is the possessor of them he is named Kesava."
+     },
+     {
+      "source": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+      "locator": "name 648",
+      "quote": "The rays of mine which illuminate (the sun, etc.), are called Kesas. The wise Brahmanas call me therefore by the name Kesava"
+     },
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 649", "quote": "The slayer of Kesin, an Asura (Kesiha)."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 69, name 649", "quote": "One who destroyed the Asura named Keśi."}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "the slayer of Kālanemi,"},
+      {"refs": ["w2"], "text": "the Hero,"},
+      {"refs": ["w3"], "text": "Śauri of Śūra's line,"},
+      {"refs": ["w4"], "text": "the Lord of heroes;"}
+     ],
+     [
+      {"refs": ["w5"], "text": "the Soul of the three worlds,"},
+      {"refs": ["w6"], "text": "the Lord of the three worlds,"},
+      {"refs": ["w7"], "text": "Keśava,"},
+      {"refs": ["w8"], "text": "the slayer of Keśī,"},
+      {"refs": ["w9"], "text": "Hari."}
+     ]
+    ],
+    "bhavartha": "He struck down the demon Kālanemi. He is the Hero, Śauri born in Śūra's line, the Lord of all heroes. He is the Soul of the three worlds and their Lord. He is Keśava of the fine hair, who killed the demon Keśī, and He is Hari."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "कालनेमि को मारनेवाले,"},
+      {"refs": ["w2"], "text": "वीर,"},
+      {"refs": ["w3"], "text": "शूर के वंशज शौरि,"},
+      {"refs": ["w4"], "text": "शूरवीरों के स्वामी,"}
+     ],
+     [
+      {"refs": ["w5"], "text": "तीनों लोकों की आत्मा,"},
+      {"refs": ["w6"], "text": "तीनों लोकों के स्वामी,"},
+      {"refs": ["w7"], "text": "केशव,"},
+      {"refs": ["w8"], "text": "केशी को मारनेवाले,"},
+      {"refs": ["w9"], "text": "हरि"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "उन्होंने कालनेमि नाम के असुर को मार गिराया। वे वीर हैं, शूर के वंश में जन्मे शौरि हैं, सब शूरवीरों के स्वामी हैं। वे तीनों लोकों की आत्मा हैं और उनके स्वामी भी। वे सुन्दर केशों वाले केशव हैं, जिन्होंने केशी नाम के असुर को मारा, और वे ही हरि हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "कालनेमि", "iast": "kālanemi"}, {"sa": "निहा", "iast": "nihā"}],
+    "components": [
+     {
+      "sa": "कालनेमि",
+      "iast": "kālanemi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "कालनेमि", "iast": "kālanemi"},
+      "sense": {"dict": "mw", "headword": "kālanemi", "gloss": "N. of an Asura (slain by Kṛṣṇa, identified with Kaṃsa)"},
+      "meaning": {"en": "Kālanemi", "hi": "कालनेमि"}
+     },
+     {
+      "sa": "निहन्",
+      "iast": "nihan",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "हन्", "iast": "han", "gana": 2, "prefixes": ["ni"], "gloss": {"en": "to strike down, to kill", "hi": "मार गिराना"}},
+      "formation": "ni + √han + kvip (the one who does it)",
+      "sense": {"dict": "mw", "headword": "nihan", "gloss": "a killer, destroyer (ifc.)"},
+      "meaning": {"en": "slayer", "hi": "मारनेवाले"}
+     }
+    ],
+    "meaning": {"en": "the slayer of Kālanemi, i.e. Viṣṇu", "hi": "कालनेमि को मारनेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Vidyut also offers kālanemini + hā; there is no stem kālanemini, so the split is kālanemi + nihā.",
+     "hi": "Vidyut 'कालनेमिनि + हा' भी सुझाता है; 'कालनेमिनि' कोई शब्द नहीं है, इसलिए विभाजन 'कालनेमि + निहा' है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the destroyer of the wheel of time", "hi": "काल-चक्र को नष्ट करने वाले"},
+      "note": "sastry-1927, later vyākhyā (Vya.) under name 642, not Śaṅkara: 'He is the destroyer of the wheel of time.'"
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-kalanemi", "mw-nihan", "mw-han", "mw-kala", "mw-nemi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "वीरः", "iast": "vīraḥ"}],
+    "meaning": {"en": "the Hero, the Valiant One, i.e. Viṣṇu", "hi": "वीर, पराक्रमी, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Vīra*, 'the Hero', was His name once before ([verse 72](#verse-72)); here it stands between two slayings and the Hero's own family name, *Śauri*.",
+     "hi": "*वीर*, 'नायक, वीर', उनका नाम पहले भी आ चुका है ([श्लोक ७२](#verse-72)); यहाँ यह असुरों के वध और वीर के कुल-नाम *शौरि* के बीच खड़ा है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-vira", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v72/w7"
+   },
+   "w3": {
+    "padaccheda": [{"sa": "शौरिः", "iast": "śauriḥ"}],
+    "components": [
+     {
+      "sa": "शौरि",
+      "iast": "śauri",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "शूर", "iast": "śūra", "gloss": {"en": "Śūra, Kṛṣṇa's grandfather", "hi": "शूर, कृष्ण के दादा"}},
+      "formation": "śūra + iñ (a descendant of)",
+      "sense": {"dict": "mw", "headword": "śauri", "gloss": "of Viṣṇu-Kṛṣṇa"},
+      "meaning": {"en": "Śūra's descendant", "hi": "शूर के वंशज"}
+     }
+    ],
+    "meaning": {"en": "Śauri, born in Śūra's line, i.e. Kṛṣṇa", "hi": "शौरि, शूर के वंश में जन्मे, अर्थात् कृष्ण"},
+    "epithet": true,
+    "aside": {
+     "en": "Śauri came before, beside *Śūra*, the Hero ([verse 66](#v66-a2)): Śūra was Kṛṣṇa's grandfather, so Śauri is Kṛṣṇa.",
+     "hi": "शौरि पहले भी आ चुके हैं, *शूर*, 'वीर', के साथ ([श्लोक ६६](#v66-a2)): शूर कृष्ण के दादा थे, सो शौरि कृष्ण हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-shauri", "mw-shura", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "शूर", "iast": "śūra"}, {"sa": "जन", "iast": "jana"}, {"sa": "ईश्वरः", "iast": "īśvaraḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + ī → e",
+      "explanation": {"en": "The final a of jana and the first ī of īśvara merge into e: śūrajana + īśvaraḥ → śūrajaneśvaraḥ.", "hi": "जन का अन्तिम 'अ' और ईश्वर का 'ई' मिलकर 'ए' बनते हैं: शूरजन + ईश्वरः → शूरजनेश्वरः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "शूर",
+      "iast": "śūra",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "शूर", "iast": "śūra"},
+      "sense": {"dict": "mw", "headword": "śūra", "gloss": "strong, powerful, valiant, heroic, brave"},
+      "meaning": {"en": "heroic", "hi": "वीर"}
+     },
+     {
+      "sa": "जन",
+      "iast": "jana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "जन", "iast": "jana"},
+      "sense": {"dict": "mw", "headword": "jana", "gloss": "creature, living being, man, person"},
+      "meaning": {"en": "people", "hi": "लोग"}
+     },
+     {
+      "sa": "ईश्वर",
+      "iast": "īśvara",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "ईश्", "iast": "īś", "gana": 2, "gloss": {"en": "to own, to rule", "hi": "स्वामी होना"}},
+      "formation": "√īś + varac (one who does it)",
+      "sense": {"dict": "mw", "headword": "īśvara", "gloss": "master, lord, prince, king"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "the Lord of heroes, i.e. Viṣṇu", "hi": "शूरवीरों के स्वामी, अर्थात् विष्णु"},
+    "literal": {"en": "the lord of heroic people", "hi": "वीर लोगों के स्वामी"},
+    "epithet": true,
+    "notes": {
+     "en": "The text is also found as śūraḥ śaurir janeśvaraḥ: the same sounds divided as three names, the Hero, Śauri and the Lord of people, the very wording of verse 66. Most printings and the traditional count keep śūrajaneśvaraḥ as one name.",
+     "hi": "यह पाठ 'शूरः शौरिर्जनेश्वरः' रूप में भी मिलता है: वही ध्वनियाँ तीन नामों में बँटी, वीर, शौरि और लोगों के स्वामी, ठीक श्लोक ६६ के शब्द। अधिकांश पाठ और पारम्परिक गिनती 'शूरजनेश्वरः' को एक नाम मानते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Lord even of mighty ones like Indra, by His greater prowess", "hi": "अपने अधिक पराक्रम से इन्द्र आदि शूरवीरों के भी स्वामी"},
+      "note": "sastry-1927 (Śaṅkara) 645: 'He is the friend of Indra and other warriors owing to their superior martial powers'; swami-krishnananda 645: 'controls even great powers like Indra and others'; gita-press 645: इन्द्रादि शूरवीरोंके भी इष्ट."
+     },
+     {
+      "reading": {"en": "śūraḥ śaurir janeśvaraḥ: the Hero, Śauri, the Lord of people", "hi": "शूरः शौरिर्जनेश्वरः: वीर, शौरि, लोगों के स्वामी"},
+      "note": "mbh-critical-edition-13-135 13,135.082a reads 'śūraḥ śaurir janeśvaraḥ'; mbh-kumbhakonam-13-254 footnote: 'शूरः शौरिर्जनेश्वरः इति थ.पाठः'. W, SK, A, K, G read शूरजनेश्वरः."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-shura",
+     "mw-jana",
+     "mw-ishvara",
+     "mw-janeshvara",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254",
+     "wikisource-vishnu-sahasranama-stotram"
+    ]
+   },
+   "w5": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "त्रि", "iast": "tri"}, {"sa": "लोक", "iast": "loka"}, {"sa": "आत्मा", "iast": "ātmā"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "The final a of triloka and the first ā of ātman merge into one long ā: triloka + ātmā → trilokātmā.",
+       "hi": "त्रिलोक का अन्तिम 'अ' और आत्मन् का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: त्रिलोक + आत्मा → त्रिलोकात्मा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "त्रि",
+      "iast": "tri",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "त्रि", "iast": "tri"},
+      "sense": {"dict": "mw", "headword": "tri", "gloss": "three"},
+      "meaning": {"en": "three", "hi": "तीन"}
+     },
+     {
+      "sa": "लोक",
+      "iast": "loka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "लोक", "iast": "loka"},
+      "sense": {"dict": "mw", "headword": "loka", "gloss": "the wide space or world"},
+      "meaning": {"en": "world", "hi": "लोक"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "the soul, principle of life and sensation"},
+      "meaning": {"en": "soul", "hi": "आत्मा"}
+     }
+    ],
+    "meaning": {"en": "the Soul of the three worlds, i.e. Viṣṇu", "hi": "तीनों लोकों की आत्मा, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the indweller of the three worlds, or the One apart from whom they do not really exist", "hi": "तीनों लोकों में भीतर बसने वाले, या जिनसे अलग वे सचमुच हैं ही नहीं"},
+      "note": "sastry-1927 (Śaṅkara) 646; swami-krishnananda 646 ('inner pervader'); gita-press 646: अन्तर्यामी रूपसे तीनों लोकोंके आत्मा."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-trilokatman", "mw-triloka", "mw-tri", "mw-loka", "mw-atman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "त्रि", "iast": "tri"}, {"sa": "लोक", "iast": "loka"}, {"sa": "ईशः", "iast": "īśaḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + ī → e",
+      "explanation": {"en": "The final a of triloka and the first ī of īśa merge into e: triloka + īśaḥ → trilokeśaḥ.", "hi": "त्रिलोक का अन्तिम 'अ' और ईश का 'ई' मिलकर 'ए' बनते हैं: त्रिलोक + ईशः → त्रिलोकेशः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "त्रि",
+      "iast": "tri",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "त्रि", "iast": "tri"},
+      "sense": {"dict": "mw", "headword": "tri", "gloss": "three"},
+      "meaning": {"en": "three", "hi": "तीन"}
+     },
+     {
+      "sa": "लोक",
+      "iast": "loka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "लोक", "iast": "loka"},
+      "sense": {"dict": "mw", "headword": "loka", "gloss": "the wide space or world"},
+      "meaning": {"en": "world", "hi": "लोक"}
+     },
+     {
+      "sa": "ईश",
+      "iast": "īśa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "ईश्", "iast": "īś", "gana": 2, "gloss": {"en": "to own, to rule", "hi": "स्वामी होना"}},
+      "formation": "√īś + ka (one who does it)",
+      "sense": {"dict": "mw", "headword": "īśa", "gloss": "a ruler, master, lord"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "the Lord of the three worlds, i.e. Viṣṇu", "hi": "तीनों लोकों के स्वामी, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the One by whose order the three worlds each do their own work", "hi": "जिनकी आज्ञा से तीनों लोक अपना-अपना काम करते हैं"},
+      "note": "sastry-1927 (Śaṅkara) 647; swami-krishnananda 647: 'under whose guidance and command everything in the three worlds is functioning'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-trilokesha", "mw-triloka", "mw-tri", "mw-loka", "mw-isha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "केशवः", "iast": "keśavaḥ"}],
+    "meaning": {"en": "Keśava, the One with beautiful hair, i.e. Viṣṇu", "hi": "केशव, सुन्दर केशों वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the One whose 'hair' is the rays of light in the sun and the rest", "hi": "जिनके 'केश' सूर्य आदि में फैली किरणें हैं"},
+      "note": "sastry-1927 (Śaṅkara) 648, citing the Mahābhārata, Śānti-parvan; swami-krishnananda 648; gita-press 648: सूर्यकी किरणरूप केशवाले."
+     },
+     {
+      "reading": {"en": "the One who rules the powers called Brahmā, Viṣṇu and Rudra", "hi": "ब्रह्मा, विष्णु और रुद्र नाम की शक्तियों के स्वामी"},
+      "note": "sastry-1927 (Śaṅkara) 648: 'or, the Saktis or energies called Brahma, Vishnu and Rudra are named Kesas; as he rules over them he is Kesava.'"
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-keshava", "mw-kesha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v32/w7"
+   },
+   "w8": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "केशि", "iast": "keśi"}, {"sa": "हा", "iast": "hā"}],
+    "components": [
+     {
+      "sa": "केशिन्",
+      "iast": "keśin",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "केशिन्", "iast": "keśin"},
+      "sense": {"dict": "mw", "headword": "keśin", "gloss": "N. of an Asura slain by Kṛṣṇa"},
+      "meaning": {"en": "Keśī", "hi": "केशी"}
+     },
+     {
+      "sa": "हन्",
+      "iast": "han",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "हन्", "iast": "han", "gana": 2, "gloss": {"en": "to slay, to kill", "hi": "मारना"}},
+      "formation": "√han + kvip (the one who does it)",
+      "sense": {"dict": "mw", "headword": "han", "gloss": "to smite, slay, hit, kill"},
+      "meaning": {"en": "slayer", "hi": "मारनेवाले"}
+     }
+    ],
+    "meaning": {"en": "the slayer of Keśī, i.e. Viṣṇu", "hi": "केशी को मारनेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-keshihan", "mw-keshin", "mw-keshi", "mw-han", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "हरिः", "iast": "hariḥ"}],
+    "components": [
+     {
+      "sa": "हरि",
+      "iast": "hari",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "हरि", "iast": "hari"},
+      "sense": {"dict": "mw", "headword": "hari", "gloss": "N. of Viṣṇu-Kṛṣṇa"},
+      "meaning": {"en": "Hari", "hi": "हरि"}
+     }
+    ],
+    "meaning": {"en": "Hari, i.e. Viṣṇu", "hi": "हरि, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Hari came before, as the One who takes the offering ([verse 68](#v68-a3)). Tradition hears *hṛ*, 'to take away', in it: here He takes away the round of births and its cause.",
+     "hi": "हरि पहले भी आ चुके हैं, आहुति ग्रहण करने वाले ([श्लोक ६८](#v68-a3))। परम्परा इसमें *हृ*, 'हर लेना', सुनती है: यहाँ वे जन्म-मरण के चक्र को उसके कारण सहित हर लेते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the One who takes away saṃsāra together with its cause", "hi": "कारण सहित संसार को हर लेने वाले"},
+      "note": "sastry-1927 (Śaṅkara) 650: 'As He destroys Samsara with its cause'; swami-krishnananda 650 (with ignorance, its cause); gita-press 650: स्मरणमात्रसे समस्त पापोंका और समूल संसारका हरण करनेवाले."
+     },
+     {
+      "reading": {"en": "the golden-brown or green one", "hi": "पीले-भूरे या हरे रंग वाले"},
+      "note": "mw-hari: 'fawn-coloured, reddish brown … yellow … green'; MW notes the Viṣṇu name is thought by some to come from √hṛ 'to take away or remove evil or sin'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-hari", "mw-hr", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

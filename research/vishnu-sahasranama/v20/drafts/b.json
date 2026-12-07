@@ -1,0 +1,579 @@
+{
+ "id": "v20",
+ "number": 20,
+ "kind": "verse",
+ "concepts": ["seer-meter-deity"],
+ "_new_concepts": {
+  "seer-meter-deity": {
+   "name": {"en": "Seer, meter and deity", "hi": "ऋषि, छन्द और देवता"},
+   "description": {
+    "en": "Sacred words are introduced by naming the seer who first saw them, the meter they run in and the deity they praise. The thousand names are introduced the same way.",
+    "hi": "पवित्र वचनों का परिचय उनके ऋषि (जिसने उन्हें पहले देखा), उनके छन्द और उनके देवता का नाम लेकर दिया जाता है। सहस्र नामों का परिचय भी इसी तरह होता है।"
+   }
+  }
+ },
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "ऋषिर्नाम्नां", "iast": "ṛṣirnāmnāṃ"},
+    {"id": "w2", "text": "सहस्रस्य", "iast": "sahasrasya"},
+    {"id": "w3", "text": "वेदव्यासो", "iast": "vedavyāso"},
+    {"id": "w4", "text": "महामुनिः", "iast": "mahāmuniḥ"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "छन्दोऽनुष्टुप्", "iast": "chando'nuṣṭup"},
+    {"id": "w6", "text": "तथा", "iast": "tathā"},
+    {"id": "w7", "text": "देवो", "iast": "devo"},
+    {"id": "w8", "text": "भगवान्", "iast": "bhagavān"},
+    {"id": "w9", "text": "देवकीसुतः", "iast": "devakīsutaḥ"}
+   ],
+   "end": "॥ २० ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w3"],
+   "iast": "veda-vyāsa",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "वेदानां व्यासः",
+   "meaning": {"en": "the arranger of the Vedas", "hi": "वेदों का विभाजन करने वाला"},
+   "note": {
+    "en": "A title that became a name: Vyāsa, 'the arranger', of the Vedas.",
+    "hi": "उपाधि जो नाम बन गई: वेदों के व्यास, अर्थात् उन्हें बाँटकर व्यवस्थित करने वाले।"
+   }
+  },
+  "c2": {
+   "members": ["w4"],
+   "iast": "mahā-muni",
+   "type": "karmadhāraya",
+   "vigraha": "महान् चासौ मुनिः",
+   "meaning": {"en": "a great sage", "hi": "महान् मुनि"},
+   "note": {
+    "en": "mahat 'great' takes the form mahā- at the start of a compound.",
+    "hi": "समास के आरम्भ में 'महत्' (बड़ा) 'महा-' बन जाता है।"
+   }
+  },
+  "c3": {
+   "members": ["w9"],
+   "iast": "devakī-suta",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "देवक्याः सुतः",
+   "meaning": {"en": "the son of Devakī, i.e. Kṛṣṇa", "hi": "देवकी के पुत्र, अर्थात् श्रीकृष्ण"},
+   "note": {
+    "en": "Devakī is Kṛṣṇa's mother, so 'Devakī's son' names Kṛṣṇa.",
+    "hi": "देवकी श्रीकृष्ण की माता हैं, इसलिए 'देवकी का पुत्र' श्रीकृष्ण का नाम है।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "ऋषिः",
+   "iast": "ṛṣiḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "ऋषि", "iast": "ṛṣi"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p2",
+   "words": ["w1"],
+   "sa": "नाम्नाम्",
+   "iast": "nāmnām",
+   "morph": {"type": "subanta", "stem": {"sa": "नामन्", "iast": "nāman"}, "gender": "neuter", "case": "genitive", "number": "plural"},
+   "role": "sambandha",
+   "head": "p3"
+  },
+  {
+   "id": "p3",
+   "words": ["w2"],
+   "sa": "सहस्रस्य",
+   "iast": "sahasrasya",
+   "morph": {"type": "subanta", "stem": {"sa": "सहस्र", "iast": "sahasra"}, "gender": "neuter", "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p1"
+  },
+  {
+   "id": "p4",
+   "words": ["w3"],
+   "sa": "वेदव्यासः",
+   "iast": "vedavyāsaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "वेदव्यास", "iast": "vedavyāsa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p5",
+   "words": ["w4"],
+   "sa": "महामुनिः",
+   "iast": "mahāmuniḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "महामुनि", "iast": "mahāmuni"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p4"
+  },
+  {
+   "id": "p6",
+   "words": ["w5"],
+   "sa": "छन्दः",
+   "iast": "chandaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "छन्दस्", "iast": "chandas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x2"
+  },
+  {
+   "id": "p7",
+   "words": ["w5"],
+   "sa": "अनुष्टुप्",
+   "iast": "anuṣṭup",
+   "morph": {"type": "subanta", "stem": {"sa": "अनुष्टुभ्", "iast": "anuṣṭubh"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p6"
+  },
+  {
+   "id": "p8",
+   "words": ["w6"],
+   "sa": "तथा",
+   "iast": "tathā",
+   "morph": {"type": "avyaya"},
+   "role": "nipāta",
+   "head": null
+  },
+  {
+   "id": "p9",
+   "words": ["w7"],
+   "sa": "देवः",
+   "iast": "devaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "देव", "iast": "deva"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x3"
+  },
+  {
+   "id": "p10",
+   "words": ["w8"],
+   "sa": "भगवान्",
+   "iast": "bhagavān",
+   "morph": {"type": "subanta", "stem": {"sa": "भगवत्", "iast": "bhagavat"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p11"
+  },
+  {
+   "id": "p11",
+   "words": ["w9"],
+   "sa": "देवकीसुतः",
+   "iast": "devakīsutaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "देवकीसुत", "iast": "devakīsuta"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p9"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "अस्ति",
+   "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "is", "hi": "है"}
+  },
+  {
+   "id": "x2",
+   "sa": "अस्ति",
+   "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "is", "hi": "है"}
+  },
+  {
+   "id": "x3",
+   "sa": "अस्ति",
+   "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "is", "hi": "है"}
+  }
+ ],
+ "anvaya": ["p2", "p3", "p1", "p5", "p4", "x1", "p6", "p7", "x2", "p8", "p9", "p10", "p11", "x3"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "The seer"},
+     {"refs": ["w2"], "text": "of these thousand"},
+     {"refs": ["w1"], "text": "names"},
+     {"refs": ["x1"], "text": "is"},
+     {"refs": ["w3"], "text": "Vedavyāsa,"},
+     {"refs": ["w4"], "text": "that great sage;"}
+    ],
+    [
+     {"refs": ["w5"], "text": "the meter"},
+     {"refs": ["x2"], "text": "is"},
+     {"refs": ["w5"], "text": "Anuṣṭubh;"},
+     {"refs": ["w6"], "text": "and likewise"},
+     {"refs": ["w7"], "text": "the deity"},
+     {"refs": ["x3"], "text": "is"},
+     {"refs": ["w8"], "text": "the blessed Lord,"},
+     {"refs": ["w9"], "text": "Devakī's son, Kṛṣṇa."}
+    ]
+   ],
+   "bhavartha": "These thousand names were first seen by the great sage Vedavyāsa. They run in the Anuṣṭubh meter, four quarters of eight syllables. And the one they praise is the blessed Lord Kṛṣṇa, born as Devakī's son. Before a single name is spoken, we know who saw them, how they sound and to whom they go."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "सहस्र"},
+     {"refs": ["w1"], "text": "नामों के ऋषि"},
+     {"refs": ["w4"], "text": "महामुनि"},
+     {"refs": ["w3"], "text": "वेदव्यास"},
+     {"refs": ["x1"], "text": "हैं;"}
+    ],
+    [
+     {"refs": ["w5"], "text": "छन्द अनुष्टुप्"},
+     {"refs": ["x2"], "text": "है,"},
+     {"refs": ["w6"], "text": "तथा"},
+     {"refs": ["w7"], "text": "देवता"},
+     {"refs": ["w8"], "text": "भगवान्"},
+     {"refs": ["w9"], "text": "देवकीनन्दन श्रीकृष्ण"},
+     {"refs": ["x3"], "text": "हैं।"}
+    ]
+   ],
+   "bhavartha": "इन सहस्र नामों को सबसे पहले महामुनि वेदव्यास ने देखा। ये अनुष्टुप् छन्द में हैं, आठ-आठ अक्षरों के चार चरण। और जिनकी ये स्तुति करते हैं, वे हैं भगवान् श्रीकृष्ण, देवकी के पुत्र। एक भी नाम लेने से पहले हम जान लेते हैं कि इन्हें किसने देखा, इनकी लय क्या है और ये किसके लिए हैं।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3", "w4"],
+   "kind": "context",
+   "body": {
+    "en": "A *ṛṣi* is not quite an author. The word means a seer: one to whom sacred words were revealed, who saw them rather than made them up. The Vedic hymns are traced to such seers. Naming Vyāsa as the *ṛṣi* of the thousand names sets them beside those hymns. It fits: the Mahābhārata itself calls this praise of Viṣṇu one made known by Vyāsa (*vyāsena kīrtitam*), the sage remembered as the arranger of the Vedas ([more on Vyāsa](#v3-a1)).",
+    "hi": "*ऋषि* ठीक-ठीक रचयिता नहीं है। इस शब्द का अर्थ है द्रष्टा: वह जिसके सामने पवित्र वचन प्रकट हुए, जिसने उन्हें गढ़ा नहीं, देखा। वैदिक मन्त्र ऐसे ही ऋषियों से जुड़े हैं। व्यास को सहस्र नामों का *ऋषि* कहना इन नामों को उन्हीं मन्त्रों के साथ रख देता है। यह ठीक भी है: महाभारत स्वयं विष्णु की इस स्तुति को व्यास द्वारा कही गई (*व्यासेन कीर्तितम्*) बताता है, और व्यास वेदों को व्यवस्थित करने वाले मुनि के रूप में याद किए जाते हैं ([व्यास पर और](#v3-a1))।"
+   },
+   "citations": [
+    {"source": "mw-rshi", "locator": "MW ṛṣi, p. 226,3", "quote": "they are the authors or rather seers of the Vedic hymns"},
+    {"source": "mahabharata-anushasana-149", "locator": "13.135.141", "quote": "imaṃ stavaṃ bhagavato viṣṇor vyāsena kīrtitam"},
+    {"source": "mw-vyasa", "locator": "MW vyāsa, p. 1035,2", "quote": "regarded as the original compiler and arranger of the Vedas"},
+    {"source": "mw-vedavyasa", "locator": "MW vedavyāsa, p. 1016,1", "quote": "N. of Vyāsa or Bādarāyaṇa"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w5"],
+   "kind": "context",
+   "body": {
+    "en": "The verse names its own meter while it runs in it. *Anuṣṭubh* is four quarters of eight syllables each. Count the first quarter: *ṛ-ṣir-nām-nāṃ sa-has-ras-ya*, eight; then *ve-da-vyā-so ma-hā-mu-niḥ*, eight again. The name itself means 'praising after': in the Nirukta's explanation, this meter follows the three-quarter Gāyatrī and adds its own praise to it.",
+    "hi": "श्लोक जिस छन्द में चल रहा है, उसी का नाम ले रहा है। *अनुष्टुप्* में चार चरण होते हैं, हर चरण में आठ अक्षर। पहला चरण गिनिए: *ऋ-षिर्-नाम्-नां स-हस्-रस्-य*, आठ; फिर *वे-द-व्या-सो म-हा-मु-निः*, फिर आठ। नाम का अर्थ ही है 'पीछे-पीछे स्तुति करने वाला': निरुक्त के अनुसार यह छन्द तीन चरणों वाली गायत्री के पीछे चलकर अपनी स्तुति जोड़ता है।"
+   },
+   "citations": [
+    {"source": "mw-anushtubh", "locator": "MW anuṣṭubh, p. 40,1", "quote": "a kind of metre consisting of four Pādas or quarter-verses of eight syllables each"},
+    {"source": "mw-anushtubh", "locator": "MW anuṣṭubh, p. 40,1", "quote": "follows with its praise the Gāyatrī, which consists of three Pādas"},
+    {"source": "mw-chandas", "locator": "MW chandas, p. 405,1", "quote": "metre (in general"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a3",
+   "refs": ["w7", "w8", "w9"],
+   "kind": "variant",
+   "body": {
+    "en": "Here the Lord of the thousand names is *devakī-suta*, Devakī's son: Kṛṣṇa, a child born to a mother. *Bhagavat*, 'the Blessed One', is itself a name of Viṣṇu as Kṛṣṇa. The verse is also found in a second form, which ends *bhagavān viśvarūpa-dhṛk*: the Lord who wears every form. One form shows Him born on earth, the other as all forms at once; the recited text keeps Devakī's son.",
+    "hi": "यहाँ सहस्र नामों के देवता *देवकी-सुत* हैं, देवकी के पुत्र: श्रीकृष्ण, जो एक माँ से जन्मे। *भगवत्*, 'पूज्य, ऐश्वर्यवान्', स्वयं कृष्ण-रूप विष्णु का नाम है। यह श्लोक एक दूसरे रूप में भी मिलता है, जिसका अन्त है *भगवान् विश्वरूप-धृक्*: वे भगवान् जो सारे रूप धारण करते हैं। एक रूप उन्हें धरती पर जन्मा दिखाता है, दूसरा एक साथ सब रूपों में; पाठ में देवकी-पुत्र ही रहते हैं।"
+   },
+   "citations": [
+    {"source": "wikisource-vishnu-sahasranama-stotram", "locator": "ṛṣi verse, line 2", "quote": "छन्दोऽनुष्टुप् तथा देवो भगवान् देवकीसुतः"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_invo.html, verse 20", "quote": "छन्दोऽनुष्टुप् तथा देवो भगवान् देवकीसुतः ॥२०॥"},
+    {"source": "mbh-kumbhakonam-13-254", "locator": "13.254.14", "quote": "छन्दोनुष्टुप्तथा देवो भगवान्देवकीसुतः"},
+    {"source": "mbh-critical-edition-13-135", "locator": "13,135.014*0632_02", "quote": "chando 'nuṣṭup tathā devo bhagavān devakīsutaḥ"},
+    {"source": "mbh-critical-edition-13-135", "locator": "13,135.014*0631_02", "quote": "chando 'nuṣṭup tathā devo bhagavān viśvarūpadhṛk"},
+    {"source": "mw-devaki", "locator": "MW devakī, p. 495,3", "quote": "wife of Vasu-deva and mother of Kṛṣṇa"},
+    {"source": "mw-bhagavat", "locator": "MW bhagavat, p. 743,3", "quote": "N. of Viṣṇu-Kṛṣṇa"},
+    {"source": "mw-vishvarupa", "locator": "MW viśvarūpa, p. 993,3", "quote": "wearing all forms, manifold, various"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "ऋषिः", "iast": "ṛṣiḥ"}, {"sa": "नाम्नाम्", "iast": "nāmnām"}],
+   "sandhi": [
+    {
+     "name": "visarga → r",
+     "rule": "iḥ + n → ir n",
+     "explanation": {
+      "en": "After i, the final ḥ of ṛṣiḥ becomes r before the n of nāmnām: ṛṣiḥ + nāmnām → ṛṣirnāmnām.",
+      "hi": "'इ' के बाद ऋषिः का अन्तिम 'ः' आगे के 'न' (नाम्नाम्) से पहले 'र्' बन जाता है: ऋषिः + नाम्नाम् → ऋषिर्नाम्नाम्।"
+     }
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + s → ṃ s",
+     "explanation": {
+      "en": "The final m of nāmnām becomes ṃ before the s of sahasrasya (next display word): nāmnām sahasrasya → nāmnāṃ sahasrasya.",
+      "hi": "नाम्नाम् का अन्तिम 'म्' आगे के 'स' (सहस्रस्य) से पहले अनुस्वार बन जाता है: नाम्नाम् सहस्रस्य → नाम्नां सहस्रस्य।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "ऋषि",
+     "iast": "ṛṣi",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "ऋषि", "iast": "ṛṣi"},
+     "sense": {"dict": "mw", "headword": "ṛṣi", "gloss": "a singer of sacred hymns, an inspired poet or sage"},
+     "meaning": {"en": "seer", "hi": "ऋषि"}
+    },
+    {
+     "sa": "नामन्",
+     "iast": "nāman",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "नामन्", "iast": "nāman"},
+     "sense": {"dict": "mw", "headword": "nāman", "gloss": "name, appellation"},
+     "meaning": {"en": "name", "hi": "नाम"}
+    }
+   ],
+   "meaning": {"en": "the seer of the names", "hi": "नामों के ऋषि"},
+   "notes": {
+    "en": "Two words joined by sound: ṛṣiḥ 'seer' and nāmnām 'of the names'. nāmnām belongs with sahasrasya: 'of the thousand of names', i.e. of the thousand names.",
+    "hi": "ध्वनि से जुड़े दो शब्द: ऋषिः 'ऋषि' और नाम्नाम् 'नामों के'। नाम्नाम् का सम्बन्ध सहस्रस्य से है: 'नामों के सहस्र के', अर्थात् सहस्र नामों के।"
+   },
+   "aside": {
+    "en": "A ṛṣi is a seer: the sacred words are thought of as seen by him, not made up.",
+    "hi": "ऋषि द्रष्टा है: पवित्र वचन उसने देखे माने जाते हैं, गढ़े नहीं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-rshi", "mw-naman", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "सहस्रस्य", "iast": "sahasrasya"}],
+   "components": [
+    {
+     "sa": "सहस्र",
+     "iast": "sahasra",
+     "pos": "numeral",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+     "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+     "meaning": {"en": "thousand", "hi": "हज़ार"}
+    }
+   ],
+   "meaning": {"en": "of the thousand (names)", "hi": "सहस्र (नामों) के"},
+   "notes": {
+    "en": "With 'thousand', the things counted can stand in the 'of' form: nāmnāṃ sahasram, 'a thousand of names'.",
+    "hi": "'सहस्र' के साथ गिनी जाने वाली वस्तु 'का/के' वाले रूप में आ सकती है: नाम्नां सहस्रम्, 'नामों का सहस्र'।"
+   },
+   "confidence": "high",
+   "sources": ["mw-sahasra", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w3": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "वेद", "iast": "veda"}, {"sa": "व्यासः", "iast": "vyāsaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga → o",
+     "rule": "aḥ + m → o m",
+     "explanation": {
+      "en": "The final aḥ of vedavyāsaḥ becomes o before the m of mahāmuniḥ (next display word): vedavyāsaḥ mahāmuniḥ → vedavyāso mahāmuniḥ.",
+      "hi": "वेदव्यासः का अन्तिम 'अः' आगे के 'म' (महामुनिः) से पहले 'ओ' बन जाता है: वेदव्यासः महामुनिः → वेदव्यासो महामुनिः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "वेद",
+     "iast": "veda",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "वेद", "iast": "veda"},
+     "sense": {"dict": "mw", "headword": "veda", "gloss": "knowledge, true or sacred knowledge or lore"},
+     "meaning": {"en": "Veda", "hi": "वेद"}
+    },
+    {
+     "sa": "व्यास",
+     "iast": "vyāsa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "व्यास", "iast": "vyāsa"},
+     "sense": {"dict": "mw", "headword": "vyāsa", "gloss": "arranger, compiler"},
+     "meaning": {"en": "arranger", "hi": "विभाजक"}
+    }
+   ],
+   "meaning": {"en": "Vedavyāsa, the arranger of the Vedas", "hi": "वेदव्यास, वेदों को व्यवस्थित करने वाले"},
+   "literal": {"en": "the arranger of the Vedas", "hi": "वेदों का विभाजक"},
+   "aside": {
+    "en": "Vyāsa means 'arranger': the sage who set the Vedas in order is remembered by that work. [More on Vyāsa](#v3-a1).",
+    "hi": "व्यास का अर्थ है 'व्यवस्थित करने वाला': वेदों को क्रम देने वाले मुनि इसी काम से याद किए जाते हैं। [व्यास पर और](#v3-a1)।"
+   },
+   "confidence": "high",
+   "sources": ["mw-vedavyasa", "mw-vyasa", "mw-veda", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w4": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "मुनिः", "iast": "muniḥ"}],
+   "components": [
+    {
+     "sa": "महत्",
+     "iast": "mahat",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+     "formation": "mahat → mahā- at the start of a compound",
+     "meaning": {"en": "great", "hi": "महान्"}
+    },
+    {
+     "sa": "मुनि",
+     "iast": "muni",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "मुनि", "iast": "muni"},
+     "meaning": {"en": "sage", "hi": "मुनि"}
+    }
+   ],
+   "meaning": {"en": "the great sage, i.e. Vedavyāsa", "hi": "महामुनि, अर्थात् वेदव्यास"},
+   "confidence": "high",
+   "sources": ["mw-mahamuni", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "छन्दः", "iast": "chandaḥ"}, {"sa": "अनुष्टुप्", "iast": "anuṣṭup"}],
+   "sandhi": [
+    {
+     "name": "visarga → o, then a dropped",
+     "rule": "aḥ + a → o '",
+     "explanation": {
+      "en": "The final aḥ of chandaḥ becomes o before the a of anuṣṭup, and that a then drops out, marked by the sign ऽ: chandaḥ + anuṣṭup → chando'nuṣṭup.",
+      "hi": "छन्दः का अन्तिम 'अः' आगे के 'अ' (अनुष्टुप्) से पहले 'ओ' बन जाता है, और वह 'अ' लुप्त हो जाता है, जिसे ऽ चिह्न दिखाता है: छन्दः + अनुष्टुप् → छन्दोऽनुष्टुप्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "छन्दस्",
+     "iast": "chandas",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "छन्दस्", "iast": "chandas"},
+     "sense": {"dict": "mw", "headword": "chandas", "gloss": "metre"},
+     "meaning": {"en": "meter", "hi": "छन्द"}
+    },
+    {
+     "sa": "अनुष्टुभ्",
+     "iast": "anuṣṭubh",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "अनुष्टुभ्", "iast": "anuṣṭubh"},
+     "sense": {"dict": "mw", "headword": "anuṣṭubh", "gloss": "a kind of metre consisting of four Pādas or quarter-verses of eight syllables each"},
+     "meaning": {"en": "Anuṣṭubh", "hi": "अनुष्टुप्"}
+    }
+   ],
+   "meaning": {"en": "the meter is Anuṣṭubh", "hi": "छन्द अनुष्टुप् है"},
+   "notes": {
+    "en": "Two words joined by sound: chandaḥ 'meter' and anuṣṭup, the name of the meter. The stem is anuṣṭubh; standing alone it ends in p.",
+    "hi": "ध्वनि से जुड़े दो शब्द: छन्दः 'छन्द' और अनुष्टुप्, छन्द का नाम। मूल शब्द अनुष्टुभ् है; अकेले आने पर इसका अन्त 'प्' होता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-chandas", "mw-anushtubh", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "तथा", "iast": "tathā"}],
+   "components": [
+    {
+     "sa": "तथा",
+     "iast": "tathā",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "तथा", "iast": "tathā"},
+     "sense": {"dict": "mw", "headword": "tathā", "gloss": "so also, in like manner"},
+     "meaning": {"en": "likewise", "hi": "तथा"}
+    }
+   ],
+   "meaning": {"en": "and likewise", "hi": "तथा, और"},
+   "confidence": "high",
+   "sources": ["mw-tatha", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "देवः", "iast": "devaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga → o",
+     "rule": "aḥ + bh → o bh",
+     "explanation": {
+      "en": "The final aḥ of devaḥ becomes o before the bh of bhagavān (next display word): devaḥ bhagavān → devo bhagavān.",
+      "hi": "देवः का अन्तिम 'अः' आगे के 'भ' (भगवान्) से पहले 'ओ' बन जाता है: देवः भगवान् → देवो भगवान्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "देव",
+     "iast": "deva",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "देव", "iast": "deva"},
+     "sense": {"dict": "mw", "headword": "deva", "gloss": "a deity, god"},
+     "meaning": {"en": "deity", "hi": "देवता"}
+    }
+   ],
+   "meaning": {"en": "the deity (of the thousand names)", "hi": "(सहस्र नामों के) देवता"},
+   "confidence": "high",
+   "sources": ["mw-deva", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "भगवान्", "iast": "bhagavān"}],
+   "components": [
+    {
+     "sa": "भगवत्",
+     "iast": "bhagavat",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "भग", "iast": "bhaga"},
+     "formation": "bhaga + -vat ('having')",
+     "sense": {"dict": "mw", "headword": "bhagavat", "gloss": "glorious, illustrious, divine, adorable, venerable"},
+     "meaning": {"en": "blessed", "hi": "भगवान्"}
+    }
+   ],
+   "meaning": {"en": "the blessed Lord, i.e. Kṛṣṇa", "hi": "भगवान्, अर्थात् श्रीकृष्ण"},
+   "literal": {"en": "the blessed, glorious one", "hi": "ऐश्वर्यवान्, पूज्य"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-bhagavat", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w9": {
+   "compound": "c3",
+   "padaccheda": [{"sa": "देवकी", "iast": "devakī"}, {"sa": "सुतः", "iast": "sutaḥ"}],
+   "components": [
+    {
+     "sa": "देवकी",
+     "iast": "devakī",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "देवकी", "iast": "devakī"},
+     "sense": {"dict": "mw", "headword": "devakī", "gloss": "wife of Vasu-deva and mother of Kṛṣṇa"},
+     "meaning": {"en": "Devakī", "hi": "देवकी"}
+    },
+    {
+     "sa": "सुत",
+     "iast": "suta",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "सुत", "iast": "suta"},
+     "sense": {"dict": "mw", "headword": "suta", "gloss": "a son, child, offspring"},
+     "meaning": {"en": "son", "hi": "पुत्र"}
+    }
+   ],
+   "meaning": {"en": "Devakī's son, i.e. Kṛṣṇa", "hi": "देवकी के पुत्र, अर्थात् श्रीकृष्ण"},
+   "literal": {"en": "the son of Devakī", "hi": "देवकी का पुत्र"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-devaki", "mw-suta", "swami-krishnananda-vishnu-sahasranama"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]}
+}

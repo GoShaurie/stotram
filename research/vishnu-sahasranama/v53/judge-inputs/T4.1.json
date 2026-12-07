@@ -1,0 +1,633 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-atman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātman' (SLP1 key: Atman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atman"
+   },
+   {
+    "id": "mw-sahasra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sahasra' (SLP1 key: sahasra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sahasra"
+   },
+   {
+    "id": "mw-vishva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśva' (SLP1 key: viSva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSva"
+   },
+   {
+    "id": "mw-shrii",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrī' (SLP1 key: SrI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrI"
+   },
+   {
+    "id": "mw-netr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'netṛ' (SLP1 key: netf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=netf"
+   },
+   {
+    "id": "mw-shrimat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrīmat' (SLP1 key: SrImat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrImat"
+   },
+   {
+    "id": "mw-nii",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nī' (SLP1 key: nI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nI"
+   },
+   {
+    "id": "mw-agrani",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'agraṇī' (SLP1 key: agraRI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=agraRI"
+   },
+   {
+    "id": "mw-gramani",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'grāmaṇī' (SLP1 key: grAmaRI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=grAmaRI"
+   },
+   {
+    "id": "mw-sahasraksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sahasrākṣa' (SLP1 key: sahasrAkza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sahasrAkza"
+   },
+   {
+    "id": "mw-samirana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'samīraṇa' (SLP1 key: samIraRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=samIraRa"
+   },
+   {
+    "id": "mw-murdhan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mūrdhan' (SLP1 key: mUrDan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mUrDan"
+   },
+   {
+    "id": "mw-nyaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nyāya' (SLP1 key: nyAya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nyAya"
+   },
+   {
+    "id": "mw-pad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pad' (SLP1 key: pad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pad"
+   },
+   {
+    "id": "mw-sahasramurdhan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sahasramūrdhan' (SLP1 key: sahasramUrDan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sahasramUrDan"
+   },
+   {
+    "id": "mw-sahasrapad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sahasrapad' (SLP1 key: sahasrapad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sahasrapad"
+   },
+   {
+    "id": "mw-vishvatman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśvātman' (SLP1 key: viSvAtman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSvAtman"
+   },
+   {
+    "id": "mw-agra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'agra' (SLP1 key: agra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=agra"
+   },
+   {
+    "id": "mw-akshi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'akṣi' (SLP1 key: akzi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=akzi"
+   },
+   {
+    "id": "mw-grama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'grāma' (SLP1 key: grAma)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=grAma"
+   },
+   {
+    "id": "mw-ir",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'īr' (SLP1 key: Ir)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Ir"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v53",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "अग्रणीर्ग्रामणीः", "iast": "agraṇīrgrāmaṇīḥ"},
+     {"id": "w2", "text": "श्रीमान्", "iast": "śrīmān"},
+     {"id": "w3", "text": "न्यायो", "iast": "nyāyo"},
+     {"id": "w4", "text": "नेता", "iast": "netā"},
+     {"id": "w5", "text": "समीरणः", "iast": "samīraṇaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "सहस्रमूर्धा", "iast": "sahasramūrdhā"},
+     {"id": "w7", "text": "विश्वात्मा", "iast": "viśvātmā"},
+     {"id": "w8", "text": "सहस्राक्षः", "iast": "sahasrākṣaḥ"},
+     {"id": "w9", "text": "सहस्रपात्", "iast": "sahasrapāt"}
+    ],
+    "end": "॥ ५३ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "अग्रणीः", "iast": "agraṇīḥ"}, {"sa": "ग्रामणीः", "iast": "grāmaṇīḥ"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "īḥ + g → īr g",
+      "explanation": {
+       "en": "The final ḥ of agraṇīḥ, after ī and before the g of grāmaṇīḥ, becomes r: agraṇīḥ + grāmaṇīḥ → agraṇīr grāmaṇīḥ.",
+       "hi": "अग्रणीः का अन्तिम 'ः', 'ई' के बाद और आगे के 'ग' (ग्रामणीः) से पहले, 'र्' बन जाता है: अग्रणीः + ग्रामणीः → अग्रणीर्ग्रामणीः।"
+      }
+     },
+     {
+      "name": "ṇatva",
+      "rule": "r … n → r … ṇ",
+      "explanation": {
+       "en": "Inside each name the n of nī becomes ṇ because an r comes earlier in the word: agra + nī → agraṇī, grāma + nī → grāmaṇī.",
+       "hi": "दोनों नामों के भीतर 'नी' का 'न' 'ण' बन जाता है, क्योंकि शब्द में पहले 'र' आया है: अग्र + नी → अग्रणी, ग्राम + नी → ग्रामणी।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "अग्र",
+      "iast": "agra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अग्र", "iast": "agra"},
+      "sense": {"dict": "mw", "headword": "agra", "gloss": "front"},
+      "meaning": {"en": "front", "hi": "आगे"}
+     },
+     {
+      "sa": "नी",
+      "iast": "nī",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "नी", "iast": "nī", "gana": 1, "gloss": {"en": "to lead", "hi": "ले चलना"}},
+      "formation": "√nī + kvip (one who leads)",
+      "sense": {"dict": "mw", "headword": "nī", "gloss": "to lead, guide, conduct, direct, govern"},
+      "meaning": {"en": "leader", "hi": "ले चलने वाला"}
+     },
+     {
+      "sa": "ग्राम",
+      "iast": "grāma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ग्राम", "iast": "grāma"},
+      "sense": {"dict": "mw", "headword": "grāma", "gloss": "the collective inhabitants of a place, community"},
+      "meaning": {"en": "community", "hi": "समुदाय"}
+     },
+     {
+      "sa": "नी",
+      "iast": "nī",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "नी", "iast": "nī", "gana": 1, "gloss": {"en": "to lead", "hi": "ले चलना"}},
+      "formation": "√nī + kvip (one who leads)",
+      "sense": {"dict": "mw", "headword": "nī", "gloss": "to lead, guide, conduct, direct, govern"},
+      "meaning": {"en": "leader", "hi": "मुखिया"}
+     }
+    ],
+    "meaning": {"en": "the Leader who goes in front; the Chief of the people (two names of the Lord, i.e. Viṣṇu)", "hi": "सबसे आगे रहकर ले चलने वाले; जन-समुदाय के मुखिया (भगवान् विष्णु के दो नाम)"},
+    "literal": {"en": "front-leader; community-leader", "hi": "आगे ले चलने वाला; समुदाय का नायक"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who leads those seeking freedom to the highest place; the director of the whole group of beings", "hi": "मुमुक्षुओं को उत्तम पद पर ले जाने वाले; प्राणियों के समुदाय के नेता"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (names 218–219), gita-press-vishnu-sahasranama-hindi and swami-krishnananda-vishnu-sahasranama read agraṇī as leading liberation-seekers to the highest goal and grāmaṇī as chief of all beings."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-agrani", "mw-gramani", "mw-agra", "mw-grama", "mw-nii", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "श्रीमान्", "iast": "śrīmān"}],
+    "meaning": {"en": "the Glorious One, full of splendour, i.e. Viṣṇu", "hi": "श्रीमान्, शोभा और तेज से भरे, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "The third time this name is heard: see [verse 32](#verse-32) and [verse 48](#verse-48). Here tradition reads it as the One whose shining outdoes everything.",
+     "hi": "यह नाम तीसरी बार आया है: देखें [श्लोक ३२](#verse-32) और [श्लोक ४८](#verse-48)। यहाँ परम्परा इसे उनका नाम मानती है जिनकी कान्ति सबसे बढ़कर है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the One whose radiance excels all", "hi": "सबसे बढ़ी-चढ़ी कान्ति वाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 220: 'The light which excels all'), gita-press-vishnu-sahasranama-hindi and swami-krishnananda-vishnu-sahasranama take śrī here as radiance."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-shrimat", "mw-shrii", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v32/w6"
+   },
+   "w3": {
+    "padaccheda": [{"sa": "न्यायः", "iast": "nyāyaḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + n → o n",
+      "explanation": {
+       "en": "The final aḥ of nyāyaḥ becomes o before the n of netā (next word): nyāyaḥ + netā → nyāyo netā.",
+       "hi": "न्यायः का अन्तिम 'अः' आगे के 'न' (नेता) से पहले 'ओ' बन जाता है: न्यायः + नेता → न्यायो नेता।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "न्याय",
+      "iast": "nyāya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "इ", "iast": "i", "gana": 2, "prefixes": ["ni"], "gloss": {"en": "to go", "hi": "जाना"}},
+      "formation": "ni + √i + ghañ ('that into which a thing goes back')",
+      "sense": {"dict": "mw", "headword": "nyāya", "gloss": "standard, method, rule, right or fit manner or way"},
+      "meaning": {"en": "rule", "hi": "नियम"}
+     }
+    ],
+    "meaning": {"en": "the Rule, the right way, i.e. Viṣṇu", "hi": "न्याय, उचित मार्ग और नियम, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Nyāya* is the right way of doing a thing, a rule, and also sound reasoning; it is the name of one of India's schools of thought. Tradition reads it here as the reasoning all ways of knowing rest on.",
+     "hi": "*न्याय* किसी काम का उचित ढंग, नियम, और सही तर्क भी है; यह भारत के एक दर्शन का नाम भी है। परम्परा इसे यहाँ वह तर्क मानती है जिस पर जानने के सारे साधन टिके हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "reasoning, the ground of all means of knowing", "hi": "प्रमाणों के आश्रयभूत तर्क की मूर्ति"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 221: 'Logic … proceeds upon proofs'), gita-press-vishnu-sahasranama-hindi and swami-krishnananda-vishnu-sahasranama ('The consistency which runs through all ways of knowing')."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-nyaya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "नेता", "iast": "netā"}],
+    "meaning": {"en": "the Guide, i.e. the Lord who leads", "hi": "नेता, अर्थात् राह दिखाने वाले भगवान्"},
+    "epithet": true,
+    "aside": {
+     "en": "Heard before in [verse 32](#verse-32), there as the guide of those who know yoga. Standing alone here, tradition reads it as the One who runs the great machine of the world.",
+     "hi": "यह नाम [श्लोक ३२](#verse-32) में भी आया था, वहाँ योग जानने वालों के नेता के रूप में। यहाँ अकेले खड़े इस नाम को परम्परा जगत्-रूपी यन्त्र को चलाने वाले का नाम मानती है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the One who drives the machine of the world", "hi": "जगत्-रूप यन्त्र को चलाने वाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 222: 'The regulator … Of the machine of the Cosmos') and gita-press-vishnu-sahasranama-hindi."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-netr", "mw-nii", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v32/w3"
+   },
+   "w5": {
+    "padaccheda": [{"sa": "समीरणः", "iast": "samīraṇaḥ"}],
+    "components": [
+     {
+      "sa": "समीरण",
+      "iast": "samīraṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "ईर्", "iast": "īr", "gana": 2, "prefixes": ["sam"], "gloss": {"en": "to move, to stir", "hi": "चलना, हिलाना"}},
+      "formation": "sam + √īr + ana (one who sets moving)",
+      "sense": {"dict": "mw", "headword": "sam-īraṇa", "gloss": "breeze, wind, air, breath"},
+      "meaning": {"en": "wind", "hi": "वायु"}
+     }
+    ],
+    "meaning": {"en": "the Wind and the Breath, the one who sets things moving, i.e. Viṣṇu", "hi": "वायु और प्राण, सबको गति देने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who, as the breath, makes living beings act", "hi": "श्वास-रूप से प्राणियों से चेष्टा कराने वाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 223), gita-press-vishnu-sahasranama-hindi and swami-krishnananda-vishnu-sahasranama read the wind as the breath that moves beings."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-samirana", "mw-ir", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "सहस्र", "iast": "sahasra"}, {"sa": "मूर्धा", "iast": "mūrdhā"}],
+    "components": [
+     {
+      "sa": "सहस्र",
+      "iast": "sahasra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+      "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+      "meaning": {"en": "thousand", "hi": "हज़ार"}
+     },
+     {
+      "sa": "मूर्धन्",
+      "iast": "mūrdhan",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "मूर्धन्", "iast": "mūrdhan"},
+      "sense": {"dict": "mw", "headword": "mūrdhan", "gloss": "head in general"},
+      "meaning": {"en": "head", "hi": "सिर"}
+     }
+    ],
+    "meaning": {"en": "the Thousand-headed One, i.e. Viṣṇu", "hi": "हज़ार सिरों वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-sahasramurdhan", "mw-sahasra", "mw-murdhan", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "विश्व", "iast": "viśva"}, {"sa": "आत्मा", "iast": "ātmā"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside the word, the a of viśva and the ā of ātman merge into one long ā: viśva + ātmā → viśvātmā.",
+       "hi": "शब्द के भीतर विश्व का 'अ' और आत्मा का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: विश्व + आत्मा → विश्वात्मा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विश्व",
+      "iast": "viśva",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "विश्व", "iast": "viśva"},
+      "sense": {"dict": "mw", "headword": "viśva", "gloss": "the whole world, universe"},
+      "meaning": {"en": "universe", "hi": "विश्व"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "the soul, principle of life and sensation"},
+      "meaning": {"en": "self", "hi": "आत्मा"}
+     }
+    ],
+    "meaning": {"en": "the Self of the universe, i.e. Viṣṇu", "hi": "विश्व की आत्मा, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "The very first of the thousand names was *viśvam*, 'the universe' ([verse 30](#v30-a1)). Here He is the universe's Self, its *ātman*.",
+     "hi": "हज़ार नामों में सबसे पहला नाम *विश्वम्* था, 'विश्व' ([श्लोक ३०](#v30-a1))। यहाँ वे विश्व की आत्मा हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-vishvatman", "mw-vishva", "mw-atman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "सहस्र", "iast": "sahasra"}, {"sa": "अक्षः", "iast": "akṣaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the word, the a of sahasra and the a of akṣa merge into one long ā: sahasra + akṣa → sahasrākṣa.",
+       "hi": "शब्द के भीतर सहस्र का 'अ' और अक्ष का 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: सहस्र + अक्ष → सहस्राक्ष।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सहस्र",
+      "iast": "sahasra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+      "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+      "meaning": {"en": "thousand", "hi": "हज़ार"}
+     },
+     {
+      "sa": "अक्षि",
+      "iast": "akṣi",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अक्षि", "iast": "akṣi"},
+      "formation": "akṣi → akṣa at the end of the compound",
+      "sense": {"dict": "mw", "headword": "akṣi", "gloss": "the eye"},
+      "meaning": {"en": "eye", "hi": "आँख"}
+     }
+    ],
+    "meaning": {"en": "the Thousand-eyed One, i.e. Viṣṇu", "hi": "हज़ार आँखों वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-sahasraksha", "mw-sahasra", "mw-akshi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "सहस्र", "iast": "sahasra"}, {"sa": "पात्", "iast": "pāt"}],
+    "components": [
+     {
+      "sa": "सहस्र",
+      "iast": "sahasra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+      "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+      "meaning": {"en": "thousand", "hi": "हज़ार"}
+     },
+     {
+      "sa": "पद्",
+      "iast": "pad",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पद्", "iast": "pad"},
+      "formation": "pāda → pād at the end of the compound; pād → pāt at the end of the word",
+      "sense": {"dict": "mw", "headword": "pad", "gloss": "a foot"},
+      "meaning": {"en": "foot", "hi": "पैर"}
+     }
+    ],
+    "meaning": {"en": "the Thousand-footed One, i.e. Viṣṇu", "hi": "हज़ार पैरों वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-sahasrapad", "mw-sahasra", "mw-pad", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "अग्रणीः",
+    "iast": "agraṇīḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अग्रणी", "iast": "agraṇī"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "ग्रामणीः",
+    "iast": "grāmaṇīḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "ग्रामणी", "iast": "grāmaṇī"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "श्रीमान्",
+    "iast": "śrīmān",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीमत्", "iast": "śrīmat"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "न्यायः",
+    "iast": "nyāyaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "न्याय", "iast": "nyāya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "नेता",
+    "iast": "netā",
+    "morph": {"type": "subanta", "stem": {"sa": "नेतृ", "iast": "netṛ"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "समीरणः",
+    "iast": "samīraṇaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "समीरण", "iast": "samīraṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "सहस्रमूर्धा",
+    "iast": "sahasramūrdhā",
+    "morph": {"type": "subanta", "stem": {"sa": "सहस्रमूर्धन्", "iast": "sahasramūrdhan"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "विश्वात्मा",
+    "iast": "viśvātmā",
+    "morph": {"type": "subanta", "stem": {"sa": "विश्वात्मन्", "iast": "viśvātman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w8"],
+    "sa": "सहस्राक्षः",
+    "iast": "sahasrākṣaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सहस्राक्ष", "iast": "sahasrākṣa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w9"],
+    "sa": "सहस्रपात्",
+    "iast": "sahasrapāt",
+    "morph": {"type": "subanta", "stem": {"sa": "सहस्रपाद्", "iast": "sahasrapād"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "compounds": {
+   "c1": {"members": ["w1"], "iast": "agra-ṇī", "type": "upapada", "vigraha": "अग्रं नयति इति अग्रणीः", "meaning": {"en": "one who leads in front", "hi": "आगे रहकर ले चलने वाला"}},
+   "c2": {
+    "members": ["w1"],
+    "iast": "grāma-ṇī",
+    "type": "upapada",
+    "vigraha": "ग्रामं नयति इति ग्रामणीः",
+    "meaning": {"en": "one who leads a village or community, its chief", "hi": "गाँव या समुदाय को चलाने वाला, उसका मुखिया"}
+   },
+   "c3": {"members": ["w6"], "iast": "sahasra-mūrdhan", "type": "bahuvrīhi", "vigraha": "सहस्रं मूर्धानः यस्य सः", "meaning": {"en": "He who has a thousand heads", "hi": "जिनके हज़ार सिर हैं"}},
+   "c4": {"members": ["w7"], "iast": "viśva-ātman", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "विश्वस्य आत्मा", "meaning": {"en": "the Self of the universe", "hi": "विश्व की आत्मा"}},
+   "c5": {
+    "members": ["w8"],
+    "iast": "sahasra-akṣa",
+    "type": "bahuvrīhi",
+    "vigraha": "सहस्रम् अक्षीणि यस्य सः",
+    "meaning": {"en": "He who has a thousand eyes", "hi": "जिनकी हज़ार आँखें हैं"},
+    "note": {"en": "At the end of such a compound akṣi 'eye' takes the shorter form akṣa.", "hi": "ऐसे समास के अन्त में अक्षि 'आँख' छोटा रूप अक्ष ले लेता है।"}
+   },
+   "c6": {
+    "members": ["w9"],
+    "iast": "sahasra-pād",
+    "type": "bahuvrīhi",
+    "vigraha": "सहस्रं पादाः यस्य सः",
+    "meaning": {"en": "He who has a thousand feet", "hi": "जिनके हज़ार पैर हैं"},
+    "note": {
+     "en": "At the end of such a compound after a number, pāda 'foot' takes the short form pād; its last sound is spoken as t at the end of the word: sahasrapāt.",
+     "hi": "संख्या के बाद ऐसे समास के अन्त में पाद 'पैर' छोटा रूप पाद् लेता है; शब्द के अन्त में उसका अन्तिम वर्ण त् बोला जाता है: सहस्रपात्।"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,505 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v75",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "विस्तारः", "iast": "vistāraḥ"},
+     {"id": "w2", "text": "स्थावरस्थाणुः", "iast": "sthāvarasthāṇuḥ"},
+     {"id": "w3", "text": "प्रमाणं", "iast": "pramāṇaṃ"},
+     {"id": "w4", "text": "बीजमव्ययम्", "iast": "bījamavyayam"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "अर्थोऽनर्थो", "iast": "artho'nartho"},
+     {"id": "w6", "text": "महाकोशो", "iast": "mahākośo"},
+     {"id": "w7", "text": "महाभोगो", "iast": "mahābhogo"},
+     {"id": "w8", "text": "महाधनः", "iast": "mahādhanaḥ"}
+    ],
+    "end": "॥ ७५ ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w2"],
+    "iast": "sthāvara-sthāṇu",
+    "type": "karmadhāraya",
+    "vigraha": "स्थावरः च असौ स्थाणुः च",
+    "meaning": {"en": "the One who is both firm and an unmoving post", "hi": "जो स्थिर भी हैं और अचल खूँटे-से भी"},
+    "note": {
+     "en": "sthāvara 'firm, standing still' + sthāṇu 'post, the unmoving one': two descriptions of the same One, counted as a single name. The epic editions print the two words apart (sthāvaraḥ sthāṇuḥ).",
+     "hi": "स्थावर 'स्थिर, टिका हुआ' + स्थाणु 'खूँटा, अचल': एक ही प्रभु के दो विशेषण, जो एक नाम गिने जाते हैं। महाभारत के संस्करण इन्हें अलग छापते हैं (स्थावरः स्थाणुः)।"
+    }
+   },
+   "c2": {
+    "members": ["w5"],
+    "iast": "an-artha",
+    "type": "bahuvrīhi",
+    "subtype": "nañ",
+    "vigraha": "न विद्यते अर्थः यस्य सः",
+    "meaning": {"en": "He who has no aim (left to seek)", "hi": "जिनका (पाने को) कोई प्रयोजन नहीं"},
+    "note": {
+     "en": "an- 'not, without' + artha 'aim': read here as the one who has no aim of his own, not in the usual sense of anartha, 'misfortune'.",
+     "hi": "अन्- 'नहीं, बिना' + अर्थ 'प्रयोजन': यहाँ 'जिनका अपना कोई प्रयोजन नहीं', अनर्थ के सामान्य अर्थ 'विपत्ति' में नहीं।"
+    }
+   },
+   "c3": {
+    "members": ["w6"],
+    "iast": "mahā-kośa",
+    "type": "bahuvrīhi",
+    "vigraha": "महान्तः कोशाः यस्य सः",
+    "meaning": {"en": "He who has great treasure-stores (or great sheaths)", "hi": "जिनके महान् कोश (खजाने या आवरण) हैं"},
+    "note": {"en": "mahat 'great' (as mahā in a compound) + kośa 'treasure-store, sheath'.", "hi": "महत् 'महान्' (समास में महा) + कोश 'खजाना, आवरण'।"}
+   },
+   "c4": {
+    "members": ["w7"],
+    "iast": "mahā-bhoga",
+    "type": "bahuvrīhi",
+    "vigraha": "महान् भोगः यस्य सः",
+    "meaning": {"en": "He whose enjoyment is great", "hi": "जिनका भोग महान् है"},
+    "note": {"en": "mahat 'great' + bhoga 'enjoyment'.", "hi": "महत् 'महान्' + भोग 'आनन्द, उपभोग'।"}
+   },
+   "c5": {
+    "members": ["w8"],
+    "iast": "mahā-dhana",
+    "type": "bahuvrīhi",
+    "vigraha": "महत् धनं यस्य सः",
+    "meaning": {"en": "He whose wealth is great", "hi": "जिनका धन महान् है"},
+    "note": {"en": "mahat 'great' + dhana 'wealth'.", "hi": "महत् 'महान्' + धन 'सम्पत्ति'।"}
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "विस्तारः",
+    "iast": "vistāraḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "विस्तार", "iast": "vistāra"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "स्तॄ", "iast": "stṝ", "gana": 9}, "prefixes": ["vi"], "suffix": "ghañ"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "स्थावरस्थाणुः",
+    "iast": "sthāvarasthāṇuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "स्थावरस्थाणु", "iast": "sthāvarasthāṇu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "प्रमाणम्",
+    "iast": "pramāṇam",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "प्रमाण", "iast": "pramāṇa"},
+     "gender": "neuter",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "मा", "iast": "mā", "gana": 2}, "prefixes": ["pra"], "suffix": "lyuṭ"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "बीजम्",
+    "iast": "bījam",
+    "morph": {"type": "subanta", "stem": {"sa": "बीज", "iast": "bīja"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "अव्ययम्",
+    "iast": "avyayam",
+    "morph": {"type": "subanta", "stem": {"sa": "अव्यय", "iast": "avyaya"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p4"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "अर्थः",
+    "iast": "arthaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अर्थ", "iast": "artha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w5"],
+    "sa": "अनर्थः",
+    "iast": "anarthaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अनर्थ", "iast": "anartha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "महाकोशः",
+    "iast": "mahākośaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महाकोश", "iast": "mahākośa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "महाभोगः",
+    "iast": "mahābhogaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महाभोग", "iast": "mahābhoga"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w8"],
+    "sa": "महाधनः",
+    "iast": "mahādhanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महाधन", "iast": "mahādhana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "विस्तारः", "iast": "vistāraḥ"}],
+    "components": [
+     {
+      "sa": "विस्तार",
+      "iast": "vistāra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "स्तॄ", "iast": "stṝ", "gana": 9, "prefixes": ["vi"], "gloss": {"en": "to spread", "hi": "फैलाना"}},
+      "formation": "vi + √stṝ + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "vistāra", "gloss": "spreading, expansion, extent, width"},
+      "meaning": {"en": "spreading", "hi": "फैलाव"}
+     }
+    ],
+    "meaning": {"en": "the Expanse, the One spread out wide, i.e. Viṣṇu", "hi": "विस्तार, सब ओर फैले हुए, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Vi-stāra* is a spreading out, a wide extent; it can also be a branch putting out new shoots. Tradition reads the name as the One in whom all the worlds unfold.",
+     "hi": "*वि-स्तार* फैलाव है, चौड़ा विस्तार; यह नई कोंपलों वाली डाल भी हो सकता है। परम्परा इस नाम को उनका नाम मानती है जिनमें सारे लोक फैलते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the One in whom the whole universe unfolds", "hi": "जिनमें सारे लोकों का विस्तार है"},
+      "note": "Traditional gloss (sastry-1927 name 426: 'As He manifests in himself all the Universe'; gita-press 426; swami-krishnananda 426)."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-vistara", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "स्थावर", "iast": "sthāvara"}, {"sa": "स्थाणुः", "iast": "sthāṇuḥ"}],
+    "components": [
+     {
+      "sa": "स्थावर",
+      "iast": "sthāvara",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "स्था", "iast": "sthā", "gana": 1, "gloss": {"en": "to stand", "hi": "ठहरना"}},
+      "formation": "√sthā + varac",
+      "sense": {"dict": "mw", "headword": "sthāvara", "gloss": "standing still, not moving, fixed, stationary"},
+      "meaning": {"en": "firm", "hi": "स्थिर"}
+     },
+     {
+      "sa": "स्थाणु",
+      "iast": "sthāṇu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "स्थाणु", "iast": "sthāṇu"},
+      "sense": {"dict": "mw", "headword": "sthāṇu", "gloss": "a stump, stem, trunk, stake, post"},
+      "meaning": {"en": "post", "hi": "खूँटा"}
+     }
+    ],
+    "meaning": {"en": "the Firm and Unmoving One, i.e. Viṣṇu", "hi": "स्थिर और अचल, अर्थात् विष्णु"},
+    "literal": {"en": "the firm post", "hi": "स्थिर खूँटा"},
+    "epithet": true,
+    "notes": {
+     "en": "Counted as one name (no. 427 in the traditional count); the epic editions print sthāvaraḥ sthāṇuḥ as two words.",
+     "hi": "परम्परागत गिनती में एक नाम (४२७); महाभारत के संस्करण 'स्थावरः स्थाणुः' दो शब्द छापते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Steady One, in whom the steady things, the earth and the rest, stand", "hi": "स्वयं स्थिर रहकर पृथ्वी आदि स्थिर वस्तुओं को अपने में टिकाए रखने वाले"},
+      "note": "Traditional gloss (sastry-1927 name 427; gita-press ४२७; swami-krishnananda 427)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sthavara", "mw-sthanu", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "प्रमाणम्", "iast": "pramāṇam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of pramāṇam becomes ṃ before the b of bījam (next word): pramāṇam + bījam → pramāṇaṃ bījam.",
+       "hi": "प्रमाणम् का अन्तिम 'म्' आगे के 'ब' (बीजम्) के कारण अनुस्वार बन जाता है: प्रमाणम् + बीजम् → प्रमाणं बीजम्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "प्रमाण",
+      "iast": "pramāṇa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "मा", "iast": "mā", "gana": 2, "prefixes": ["pra"], "gloss": {"en": "to measure", "hi": "मापना"}},
+      "formation": "pra + √mā + lyuṭ (means of measuring)",
+      "sense": {"dict": "mw", "headword": "pramāṇa", "gloss": "measure, scale, standard"},
+      "meaning": {"en": "measure", "hi": "मापदण्ड"}
+     }
+    ],
+    "meaning": {"en": "the Measure, the standard of what is true, i.e. Viṣṇu", "hi": "प्रमाण, सत्य का मापदण्ड, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Pramāṇa* is a measure, a standard to check things by, and so a proof: what settles what is true. Tradition reads it as consciousness itself.",
+     "hi": "*प्रमाण* माप है, वह मापदण्ड जिससे चीज़ें परखी जाती हैं, और इसीलिए सबूत भी: जो तय करे कि सच क्या है। परम्परा इसे स्वयं चेतना मानती है।"
+    },
+    "alternatives": [{"reading": {"en": "the Proof, being pure consciousness", "hi": "ज्ञानस्वरूप होने से स्वयं प्रमाण"}, "note": "Traditional gloss (sastry-1927 name 428; swami-krishnananda 428; gita-press ४२८)."}],
+    "confidence": "high",
+    "sources": ["mw-pramana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "बीजम्", "iast": "bījam"}, {"sa": "अव्ययम्", "iast": "avyayam"}],
+    "sandhi": [
+     {
+      "name": "joining (no change)",
+      "rule": "m + a → ma",
+      "explanation": {"en": "The final m of bījam simply joins the a of avyayam: bījam + avyayam → bījamavyayam.", "hi": "बीजम् का अन्तिम 'म्' अव्ययम् के 'अ' से जुड़ जाता है: बीजम् + अव्ययम् → बीजमव्ययम्।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "बीज",
+      "iast": "bīja",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "बीज", "iast": "bīja"},
+      "sense": {"dict": "mw", "headword": "bīja", "gloss": "seed"},
+      "meaning": {"en": "seed", "hi": "बीज"}
+     },
+     {
+      "sa": "अव्यय",
+      "iast": "avyaya",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अव्यय", "iast": "avyaya"},
+      "formation": "a- (not) + vyaya (wearing away)",
+      "sense": {"dict": "mw", "headword": "avyaya", "gloss": "not liable to change, imperishable, undecaying"},
+      "meaning": {"en": "undecaying", "hi": "अविनाशी"}
+     }
+    ],
+    "meaning": {"en": "the Seed that never wears away, i.e. Viṣṇu", "hi": "कभी न घटने वाला बीज, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Bīja* is a seed, and so any source or first cause. This one is *a-vyaya*, never spent, the word met in [verse 31](#verse-31): the cause of the world that itself never changes.",
+     "hi": "*बीज* बीज है, और इसीलिए कोई भी मूल या पहला कारण। यह *अ-व्यय* है, कभी न चुकने वाला, वही शब्द जो [श्लोक ३१](#verse-31) में आया: जगत् का वह कारण जो स्वयं कभी नहीं बदलता।"
+    },
+    "notes": {"en": "Two words, one name (no. 429 in the traditional count): avyayam describes bījam.", "hi": "दो शब्द, एक नाम (परम्परागत गिनती में ४२९): अव्ययम् बीजम् का विशेषण है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the changeless cause of the world", "hi": "संसार का अविनाशी कारण"},
+      "note": "Traditional gloss (sastry-1927 name 429: 'As He is the immutable cause'; gita-press ४२९; swami-krishnananda 429)."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-bija", "mw-avyaya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "अर्थः", "iast": "arthaḥ"}, {"sa": "अनर्थः", "iast": "anarthaḥ"}],
+    "sandhi": [
+     {
+      "name": "utva + pūrvarūpa",
+      "rule": "aḥ + a → o '",
+      "explanation": {
+       "en": "arthaḥ before the a of anarthaḥ becomes artho, and that a merges into the o, marked by the sign ऽ: arthaḥ + anarthaḥ → artho'narthaḥ.",
+       "hi": "अर्थः आगे के 'अ' (अनर्थः) से पहले 'अर्थो' बनता है, और वह 'अ' 'ओ' में मिल जाता है, जिसे ऽ से दिखाते हैं: अर्थः + अनर्थः → अर्थोऽनर्थः।"
+      }
+     },
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "anarthaḥ becomes anartho before the m of mahākośaḥ (next word).", "hi": "अनर्थः आगे के 'म' (महाकोशः) के कारण 'अनर्थो' बन जाता है।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "अर्थ",
+      "iast": "artha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अर्थ", "iast": "artha"},
+      "sense": {"dict": "mw", "headword": "artha", "gloss": "aim, purpose"},
+      "meaning": {"en": "goal", "hi": "लक्ष्य"}
+     },
+     {"sa": "अन्", "iast": "an", "pos": "prefix", "root": {"kind": "pratipadika", "sa": "अन्", "iast": "an"}, "meaning": {"en": "without", "hi": "बिना"}},
+     {
+      "sa": "अर्थ",
+      "iast": "artha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अर्थ", "iast": "artha"},
+      "sense": {"dict": "mw", "headword": "artha", "gloss": "aim, purpose"},
+      "meaning": {"en": "aim", "hi": "प्रयोजन"}
+     }
+    ],
+    "meaning": {"en": "the Goal, and the One with no goal of His own, i.e. Viṣṇu", "hi": "अर्थ (लक्ष्य), और अनर्थ, जिनका अपना कोई प्रयोजन नहीं, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names (nos. 430 and 431). anartha usually means 'misfortune'; as a name it is read 'having no aim'.",
+     "hi": "दो नाम (४३० और ४३१)। अनर्थ का सामान्य अर्थ 'विपत्ति' है; नाम के रूप में इसे 'जिसका कोई प्रयोजन नहीं' पढ़ा जाता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "sought by all, being bliss; and needing nothing, all His wishes fulfilled", "hi": "सुखस्वरूप होने से सबके चाहे हुए; और पूर्णकाम होने से प्रयोजनरहित"},
+      "note": "Traditional gloss (sastry-1927 names 430–431; swami-krishnananda 430–431; gita-press ४३०–४३१)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-artha", "mw-anartha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "कोशः", "iast": "kośaḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "mahākośaḥ becomes mahākośo before the m of mahābhogaḥ (next word).", "hi": "महाकोशः आगे के 'म' (महाभोगः) के कारण 'महाकोशो' बन जाता है।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "महत्",
+      "iast": "mahat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā at the start of a compound",
+      "sense": {"dict": "mw", "headword": "mahā", "gloss": "in comp. for mahat"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "कोश",
+      "iast": "kośa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "कोश", "iast": "kośa"},
+      "sense": {"dict": "mw", "headword": "kośa", "gloss": "a treasury, treasure, accumulated wealth; a sheath, a covering"},
+      "meaning": {"en": "treasure-house", "hi": "खजाना"}
+     }
+    ],
+    "meaning": {"en": "He of the great treasure-house, i.e. Viṣṇu", "hi": "महान् खजाने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who has the great sheaths (of food, of breath and the rest) as His covering", "hi": "अन्नमय, प्राणमय आदि महान् कोशों से ढके हुए"},
+      "note": "Traditional gloss (sastry-1927 name 432; swami-krishnananda 432)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-kosha", "mw-mahakosha", "mw-maha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "भोगः", "iast": "bhogaḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "mahābhogaḥ becomes mahābhogo before the m of mahādhanaḥ (next word).", "hi": "महाभोगः आगे के 'म' (महाधनः) के कारण 'महाभोगो' बन जाता है।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "महत्",
+      "iast": "mahat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā at the start of a compound",
+      "sense": {"dict": "mw", "headword": "mahā", "gloss": "in comp. for mahat"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "भोग",
+      "iast": "bhoga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भुज्", "iast": "bhuj", "gana": 7, "gloss": {"en": "to enjoy", "hi": "भोगना"}},
+      "formation": "√bhuj + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "bhoga", "gloss": "enjoyment"},
+      "meaning": {"en": "enjoyment", "hi": "भोग"}
+     }
+    ],
+    "meaning": {"en": "He of great enjoyment, i.e. Viṣṇu", "hi": "महान् भोग (आनन्द) वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "He whose great enjoyment is bliss", "hi": "सुखरूप महान् भोग वाले"}, "note": "Traditional gloss (sastry-1927 name 433 'The great Bliss'; swami-krishnananda 433; gita-press ४३३)."}],
+    "confidence": "medium",
+    "sources": ["mw-bhoga", "mw-mahabhoga", "mw-maha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "धनः", "iast": "dhanaḥ"}],
+    "components": [
+     {
+      "sa": "महत्",
+      "iast": "mahat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā at the start of a compound",
+      "sense": {"dict": "mw", "headword": "mahā", "gloss": "in comp. for mahat"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "धन",
+      "iast": "dhana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "धन", "iast": "dhana"},
+      "sense": {"dict": "mw", "headword": "dhana", "gloss": "wealth, riches, (movable) property, money, treasure"},
+      "meaning": {"en": "wealth", "hi": "धन"}
+     }
+    ],
+    "meaning": {"en": "He of great wealth, i.e. Viṣṇu", "hi": "महान् धन वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He whose wealth, for His enjoyment, is the whole universe", "hi": "सारा जगत् जिनका धन है"},
+      "note": "Traditional gloss (swami-krishnananda 434; gita-press ४३४ reads 'true and boundless wealth itself')."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-mahadhana", "mw-dhana", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   }
+  }
+ }
+}

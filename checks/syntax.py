@@ -50,12 +50,18 @@ def meter(ctx, doc, verse):
             out.append(fail("T3.1", f"{label}: {len(got)} syllables, {spec['name']} has {len(want)} ({got})", f"lines[{label}]"))
             continue
         bad = [j + 1 for j, (g, w) in enumerate(zip(got[:-1], want[:-1])) if w != "x" and g != w]
+        if bad and spec["kind"] == "anushtubh" and i % 2 == 0 and got[4:7] in ANUSHTUBH_VIPULA:
+            continue  # an odd pāda in a classical vipulā form (na/bha/ma/ra), as regular as pathyā
         if bad and irregular.get(label.split(" pāda")[0]):
             # every witness has this reading (lines[].meter_irregular): a human confirms, nothing to fix in the data
             out.append(flag("T3.1", f"{label}: syllable(s) {bad} break {spec['name']} (got {got}); recorded as irregular: {irregular[label.split(' pāda')[0]]}", f"lines[{label}]"))
         elif bad:
             out.append(fail("T3.1", f"{label}: syllable(s) {bad} break {spec['name']} (got {got}, want {want}); check the text for a typo", f"lines[{label}]"))
     return out
+
+
+# Syllables 5–7 of an odd anuṣṭubh pāda in the accepted vipulā forms: na (LLL), bha (GLL), ma (GGG), ra (GLG).
+ANUSHTUBH_VIPULA = {"LLL", "GLL", "GGG", "GLG"}
 
 
 def _expected(spec: dict, pada_index: int) -> str | None:
@@ -76,6 +82,15 @@ def agreement(ctx, doc, verse):
         return [skip("T3.3", "no padas")]
     by_id = units(verse)
     out = []
+    # Several subjects sharing one verb (na krodho na mātsaryaṃ … bhavanti) are joined, so the verb is dual or
+    # plural even when each subject is singular (2.3.46 ff.; the usual coordinate agreement).
+    subjects: dict[str, int] = {}
+    for u in by_id.values():
+        head = by_id.get(u.get("head") or "")
+        hm = (head or {}).get("morph") or {}
+        if hm.get("type") == "tinanta" and (u.get("morph") or {}).get("case") == "nominative" and \
+                u["role"] == ("kartā" if hm.get("prayoga") == "kartari" else "karma"):
+            subjects[head["id"]] = subjects.get(head["id"], 0) + 1
     for u in by_id.values():
         m, head = u.get("morph"), by_id.get(u.get("head") or "")
         if not m or not head or not head.get("morph"):
@@ -92,7 +107,10 @@ def agreement(ctx, doc, verse):
             subject_role = "kartā" if hm["prayoga"] == "kartari" else "karma"
             if u["role"] == subject_role and m["case"] == "nominative":
                 person = PERSON_OF_STEM.get(m["stem"]["iast"], 3)
-                if person != hm["person"] or m["number"] != hm["number"]:
+                joined = subjects.get(head["id"], 0)
+                number_ok = m["number"] == hm["number"] or (
+                    joined > 1 and hm["number"] == ("dual" if joined == 2 else "plural"))
+                if person != hm["person"] or not number_ok:
                     out.append(fail("T3.3", f"subject {u['iast']} (person {person}, {m['number']}) vs verb {head['iast']} (person {hm['person']}, {hm['number']})", u["id"]))
     return out
 

@@ -1,0 +1,536 @@
+{
+ "id": "v2",
+ "number": 2,
+ "kind": "verse",
+ "concepts": ["removing-obstacles", "vishvaksena"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "यस्य", "iast": "yasya"},
+    {"id": "w2", "text": "द्विरदवक्त्राद्याः", "iast": "dviradavaktrādyāḥ"},
+    {"id": "w3", "text": "पारिषद्याः", "iast": "pāriṣadyāḥ"},
+    {"id": "w4", "text": "परः", "iast": "paraḥ"},
+    {"id": "w5", "text": "शतम्", "iast": "śatam"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w6", "text": "विघ्नं", "iast": "vighnaṃ"},
+    {"id": "w7", "text": "निघ्नन्ति", "iast": "nighnanti"},
+    {"id": "w8", "text": "सततं", "iast": "satataṃ"},
+    {"id": "w9", "text": "विष्वक्सेनं", "iast": "viṣvaksenaṃ"},
+    {"id": "w10", "text": "तमाश्रये", "iast": "tamāśraye"}
+   ],
+   "end": "॥ २ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w2"],
+   "iast": "dvi-rada-vaktra-ādya",
+   "type": "bahuvrīhi",
+   "subtype": "tadguṇasaṃvijñāna",
+   "structure": "(((dvi-rada)-vaktra)-ādya)",
+   "vigraha": "द्वौ रदौ यस्य सः द्विरदः; द्विरदस्य वक्त्रम् इव वक्त्रं यस्य सः द्विरदवक्त्रः; द्विरदवक्त्रः आद्यः येषां ते द्विरदवक्त्राद्याः",
+   "meaning": {
+    "en": "(attendants) headed by the elephant-faced one, the elephant-faced one being one of them",
+    "hi": "(पार्षद) जिनमें गजमुख सबसे पहले हैं, और गजमुख भी उन्हीं में से एक हैं"
+   },
+   "note": {
+    "en": "dvi-rada, 'two-tusked', is an elephant; dvirada-vaktra is 'one whose face is an elephant's'; with -ādya, 'first' (used like ādi), the whole word describes the attendants as a group that begins with him and includes him.",
+    "hi": "द्वि-रद, 'दो दाँतों वाला', हाथी है; द्विरद-वक्त्र 'जिसका मुख हाथी का है'; -आद्य, 'प्रथम' (आदि के अर्थ में), लगकर पूरा शब्द पार्षदों के उस दल का वर्णन करता है जो उन्हीं से शुरू होता है और जिसमें वे भी शामिल हैं।"
+   }
+  },
+  "c2": {
+   "members": ["w9"],
+   "iast": "viṣvak-sena",
+   "type": "bahuvrīhi",
+   "vigraha": "विषूची सेना यस्य सः विष्वक्सेनः",
+   "meaning": {
+    "en": "Viṣvaksena, he whose armies go everywhere",
+    "hi": "विष्वक्सेन, जिनकी सेना सब दिशाओं में जाती है"
+   },
+   "note": {
+    "en": "viṣvak, 'going in all directions', describes senā, 'army'; the whole word names the one who has such an army. senā shortens to sena at the end of the name.",
+    "hi": "विष्वक् 'सब दिशाओं में जाने वाली' सेना का विशेषण है; पूरा शब्द उसका नाम है जिसकी ऐसी सेना है। नाम के अन्त में सेना 'सेन' बन जाती है।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "यस्य",
+   "iast": "yasya",
+   "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p3"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "द्विरदवक्त्राद्याः",
+   "iast": "dviradavaktrādyāḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "द्विरदवक्त्राद्य", "iast": "dviradavaktrādya"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+   "role": "viśeṣaṇa",
+   "head": "p3"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "पारिषद्याः",
+   "iast": "pāriṣadyāḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "पारिषद्य", "iast": "pāriṣadya"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+   "role": "kartā",
+   "head": "p7"
+  },
+  {
+   "id": "p4",
+   "words": ["w4"],
+   "sa": "परः",
+   "iast": "paraḥ",
+   "morph": {"type": "avyaya"},
+   "role": "viśeṣaṇa",
+   "head": "p5"
+  },
+  {
+   "id": "p5",
+   "words": ["w5"],
+   "sa": "शतम्",
+   "iast": "śatam",
+   "morph": {"type": "subanta", "stem": {"sa": "शत", "iast": "śata"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p3"
+  },
+  {
+   "id": "p6",
+   "words": ["w6"],
+   "sa": "विघ्नम्",
+   "iast": "vighnam",
+   "morph": {"type": "subanta", "stem": {"sa": "विघ्न", "iast": "vighna"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p7"
+  },
+  {
+   "id": "p7",
+   "words": ["w7"],
+   "sa": "निघ्नन्ति",
+   "iast": "nighnanti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "हन्", "iast": "han", "gana": 2}, "prefixes": ["ni"], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p8",
+   "words": ["w8"],
+   "sa": "सततम्",
+   "iast": "satatam",
+   "morph": {"type": "avyaya"},
+   "role": "kriyā-viśeṣaṇa",
+   "head": "p7"
+  },
+  {
+   "id": "p9",
+   "words": ["w9"],
+   "sa": "विष्वक्सेनम्",
+   "iast": "viṣvaksenam",
+   "morph": {"type": "subanta", "stem": {"sa": "विष्वक्सेन", "iast": "viṣvaksena"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p10"
+  },
+  {
+   "id": "p10",
+   "words": ["w10"],
+   "sa": "तम्",
+   "iast": "tam",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p11"
+  },
+  {
+   "id": "p11",
+   "words": ["w10"],
+   "sa": "आश्रये",
+   "iast": "āśraye",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "श्रि", "iast": "śri", "gana": 1}, "prefixes": ["ā"], "lakara": "laṭ", "prayoga": "kartari", "person": 1, "number": "singular", "pada": "ātmanepada"},
+   "role": "kriyā",
+   "head": null
+  }
+ ],
+ "adhyahara": [],
+ "anvaya": ["p1", "p4", "p5", "p2", "p3", "p8", "p6", "p7", "p10", "p9", "p11"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "Whose"},
+     {"refs": ["w3"], "text": "attendants,"},
+     {"refs": ["w2"], "text": "headed by the elephant-faced one,"},
+     {"refs": ["w4"], "text": "more than"},
+     {"refs": ["w5"], "text": "a hundred in number,"}
+    ],
+    [
+     {"refs": ["w8"], "text": "ever"},
+     {"refs": ["w7"], "text": "strike down"},
+     {"refs": ["w6"], "text": "obstacles:"},
+     {"refs": ["w10"], "text": "I take refuge in that"},
+     {"refs": ["w9"], "text": "Viṣvaksena."}
+    ]
+   ],
+   "bhavartha": "Viṣvaksena has more than a hundred helpers, with the elephant-faced one at their head, and they never stop striking down whatever stands in the way. In him I take refuge: with such a guard, no obstacle can hold me back."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "जिनके"},
+     {"refs": ["w2"], "text": "गजमुख आदि"},
+     {"refs": ["w5"], "text": "सौ"},
+     {"refs": ["w4"], "text": "से भी अधिक"},
+     {"refs": ["w3"], "text": "पार्षद"}
+    ],
+    [
+     {"refs": ["w8"], "text": "सदा"},
+     {"refs": ["w6"], "text": "विघ्नों का"},
+     {"refs": ["w7"], "text": "नाश करते हैं,"},
+     {"refs": ["w10"], "text": "उन"},
+     {"refs": ["w9"], "text": "विष्वक्सेन की"},
+     {"refs": ["w10"], "text": "मैं शरण लेता हूँ।"}
+    ]
+   ],
+   "bhavartha": "विष्वक्सेन के सौ से भी अधिक पार्षद हैं, जिनमें सबसे आगे गजमुख हैं, और वे हर बाधा को लगातार नष्ट करते रहते हैं। मैं उन्हीं विष्वक्सेन की शरण लेता हूँ: ऐसे रक्षक के रहते कोई विघ्न मुझे रोक नहीं सकता।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w2", "w3", "w4", "w5"],
+   "kind": "context",
+   "body": {
+    "en": "Picture a crowd of helpers, more than a hundred of them, and at their head one with the face of an elephant. An elephant face that clears obstacles brings Gaṇeśa to mind: *vighna*, 'obstacle', is even one of his names. Here the elephant-faced one serves in Viṣvaksena's band. The opening verse could almost be read as a hymn to Gaṇeśa ([verse 1](#v1-a2)); now the elephant face appears openly, inside Viṣṇu's own household.",
+    "hi": "सोचिए: सौ से भी अधिक सहायकों की भीड़, और सबसे आगे हाथी के मुख वाले एक देव। विघ्न हटाता गजमुख तुरन्त गणेश की याद दिलाता है: *विघ्न* तो उनका एक नाम भी है। यहाँ गजमुख विष्वक्सेन के दल में सेवा करते हैं। पहला श्लोक लगभग गणेश की स्तुति जैसा पढ़ा जा सकता था ([श्लोक १](#v1-a2)); अब गजमुख खुलकर सामने आते हैं, विष्णु के अपने परिवार के भीतर।"
+   },
+   "citations": [
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_invo.html, verse 2", "quote": "led by the elephant-faced one and numbering in the hundreds"},
+    {"source": "mw-dvirada", "locator": "MW dvirada, p. 505", "quote": "m. an elephant"},
+    {"source": "mw-parahshata", "locator": "MW paraḥśata, p. 588", "quote": "more than 100"},
+    {"source": "mw-vighna", "locator": "MW vighna, p. 957", "quote": "N. of Gaṇeśa"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w6", "w7"],
+   "kind": "wordplay",
+   "body": {
+    "en": "Listen to the sound: *vighnaṃ nighnanti*. Both words grow from one root, *han*, 'to strike'. A *vighna* is at heart a breaker, the thing that breaks a plan apart; *ni-ghnanti* means 'they strike it down'. So the breaker gets broken: the very force that strikes at the work is itself struck down by Viṣvaksena's helpers, and not once but always (*satatam*).",
+    "hi": "ध्वनि सुनिए: *विघ्नं निघ्नन्ति*। दोनों शब्द एक ही धातु *हन्*, 'मारना', से निकले हैं। *विघ्न* मूल रूप से तोड़ने वाला है, वह जो किसी काम को बीच में तोड़ दे; *नि-घ्नन्ति* का अर्थ है 'वे उसे मार गिराते हैं'। यानी तोड़ने वाला खुद टूटता है: जो शक्ति काम पर चोट करती है, उसी पर विष्वक्सेन के सहायक चोट करते हैं, एक बार नहीं, सदा (*सततम्*)।"
+   },
+   "citations": [
+    {"source": "mw-vighna", "locator": "MW vighna, p. 957", "quote": "a breaker, destroyer"},
+    {"source": "mw-han", "locator": "MW han, p. 1287", "quote": "3. pl. ghnanti"},
+    {"source": "mw-nighnat", "locator": "MW nighnat, p. 546", "quote": "slaying, killing"},
+    {"source": "mw-satatam", "locator": "MW satatam, p. 1138", "quote": "constantly, always, ever"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a3",
+   "refs": ["w9"],
+   "kind": "theology",
+   "body": {
+    "en": "*Viṣvaksena* means 'whose armies go everywhere': *viṣvak*, 'in every direction', and *senā*, 'army'. It is a fitting name for one who leads a band of helpers out on every road at once. The same name is also given to Viṣṇu himself, so the attendant carries his Lord's own name. Before the thousand names begin, the devotee first takes refuge in this attendant of Viṣṇu.",
+    "hi": "*विष्वक्सेन* का अर्थ है 'जिनकी सेना हर दिशा में जाती है': *विष्वक्* यानी 'सब ओर', और *सेना*। सहायकों के ऐसे दल के नायक के लिए यह सटीक नाम है, जो एक साथ हर राह पर मौजूद हो। यही नाम स्वयं विष्णु का भी है, यानी सेवक अपने स्वामी का ही नाम धारण करता है। हज़ार नाम शुरू होने से पहले भक्त विष्णु के इसी सेवक की शरण लेता है।"
+   },
+   "citations": [
+    {"source": "mw-vishvaksena", "locator": "MW viṣvaksena, p. 998", "quote": "whose hosts or powers go everywhere"},
+    {"source": "mw-vishvaksena", "locator": "MW viṣvaksena, p. 998", "quote": "of an attendant of Viṣṇu"},
+    {"source": "mw-vishvanc", "locator": "MW viṣvañc, p. 998", "quote": "going in or turned to both (or all) directions"},
+    {"source": "mw-sena", "locator": "MW senā, p. 1246", "quote": "an army, armament, battle-array"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_invo.html, verse 2", "quote": "I take refuge in Viṣvaksena"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "यस्य", "iast": "yasya"}],
+   "components": [
+    {
+     "sa": "यद्",
+     "iast": "yad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+     "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what"},
+     "meaning": {"en": "who", "hi": "जो"}
+    }
+   ],
+   "meaning": {"en": "whose (i.e. Viṣvaksena's)", "hi": "जिनके (अर्थात् विष्वक्सेन के)"},
+   "notes": {
+    "en": "yasya, 'whose', opens a clause that the later tam, 'him', closes: 'whose attendants…, in him I take refuge'.",
+    "hi": "यस्य, 'जिनके', से जो वाक्य शुरू होता है, उसे आगे का तम्, 'उन', पूरा करता है: 'जिनके पार्षद…, उनकी मैं शरण लेता हूँ'।"
+   },
+   "confidence": "high",
+   "sources": ["mw-yad", "mw-tad", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w2": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "द्विरद", "iast": "dvirada"}, {"sa": "वक्त्र", "iast": "vaktra"}, {"sa": "आद्याः", "iast": "ādyāḥ"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + ā → ā",
+     "explanation": {
+      "en": "The final a of vaktra and the first ā of ādya merge into one long ā: vaktra + ādyāḥ → vaktrādyāḥ.",
+      "hi": "वक्त्र का अन्तिम 'अ' और आद्य का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: वक्त्र + आद्याः → वक्त्राद्याः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "द्विरद",
+     "iast": "dvirada",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "द्विरद", "iast": "dvirada"},
+     "formation": "dvi 'two' + rada 'tusk': the two-tusked one",
+     "sense": {"dict": "mw", "headword": "dvirada", "gloss": "an elephant"},
+     "meaning": {"en": "elephant", "hi": "हाथी"}
+    },
+    {
+     "sa": "वक्त्र",
+     "iast": "vaktra",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "वक्त्र", "iast": "vaktra"},
+     "sense": {"dict": "mw", "headword": "vaktra", "gloss": "the mouth, face"},
+     "meaning": {"en": "face", "hi": "मुख"}
+    },
+    {
+     "sa": "आद्य",
+     "iast": "ādya",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "आद्य", "iast": "ādya"},
+     "sense": {"dict": "mw", "headword": "ādya", "gloss": "being at the beginning, first; ifc. = ādi"},
+     "meaning": {"en": "first", "hi": "प्रथम"}
+    }
+   ],
+   "meaning": {"en": "headed by the elephant-faced one", "hi": "गजमुख आदि"},
+   "literal": {"en": "having the one with an elephant's face as the first", "hi": "हाथी के मुख वाले जिनमें पहले हैं"},
+   "confidence": "high",
+   "sources": ["mw-dvirada", "mw-rada", "mw-dvi", "mw-vaktra", "mw-adya", "mw-adi","swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "पारिषद्याः", "iast": "pāriṣadyāḥ"}],
+   "components": [
+    {
+     "sa": "पारिषद्य",
+     "iast": "pāriṣadya",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "परिषद्", "iast": "pariṣad", "gloss": {"en": "assembly, circle", "hi": "सभा, मण्डली"}},
+     "formation": "pariṣad 'assembly' + ya: one who belongs to the assembly",
+     "sense": {"dict": "mw", "headword": "pāriṣadya", "gloss": "a member of an assembly"},
+     "meaning": {"en": "attendant", "hi": "पार्षद"}
+    }
+   ],
+   "meaning": {"en": "attendants (of Viṣvaksena)", "hi": "पार्षद (विष्वक्सेन के)"},
+   "aside": {
+    "en": "A pāriṣadya belongs to a pariṣad, a circle seated round its lord: these are the companions who stay close to Viṣvaksena.",
+    "hi": "पारिषद्य वह है जो परिषद् का सदस्य हो, यानी स्वामी के चारों ओर बैठी मण्डली का: ये विष्वक्सेन के पास रहने वाले साथी हैं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-parishadya", "mw-parishad", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "परः", "iast": "paraḥ"}],
+   "components": [
+    {
+     "sa": "परस्",
+     "iast": "paras",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "परस्", "iast": "paras"},
+     "sense": {"dict": "mw", "headword": "paras", "gloss": "beyond, higher or more than"},
+     "meaning": {"en": "beyond", "hi": "अधिक"}
+    }
+   ],
+   "meaning": {"en": "more than", "hi": "से भी अधिक"},
+   "notes": {
+    "en": "paraḥ śatam, 'beyond a hundred', is an old way of saying 'more than a hundred'; the same pair is also found joined as one word, paraḥśata. A reading of paraḥ as the noun para, 'other, highest', gives no sense beside śatam.",
+    "hi": "परः शतम्, 'सौ के पार', 'सौ से अधिक' कहने का पुराना ढंग है; यही जोड़ी एक शब्द परःशत के रूप में भी मिलती है। परः को संज्ञा 'पर' (दूसरा, श्रेष्ठ) मानने पर शतम् के साथ अर्थ नहीं बनता।"
+   },
+   "confidence": "medium",
+   "sources": ["mw-paras", "mw-parahshata", "mw-parah", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "शतम्", "iast": "śatam"}],
+   "components": [
+    {
+     "sa": "शत",
+     "iast": "śata",
+     "pos": "numeral",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "शत", "iast": "śata"},
+     "sense": {"dict": "mw", "headword": "śata", "gloss": "a hundred"},
+     "meaning": {"en": "hundred", "hi": "सौ"}
+    }
+   ],
+   "meaning": {"en": "a hundred", "hi": "सौ"},
+   "confidence": "high",
+   "sources": ["mw-shata", "mw-parahshata", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "विघ्नम्", "iast": "vighnam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "The final m of vighnam is written as ṃ before the n of nighnanti (next word): vighnam + nighnanti → vighnaṃ nighnanti.",
+      "hi": "विघ्नम् का अन्तिम 'म्' आगे के 'न' (निघ्नन्ति) से पहले अनुस्वार बन जाता है: विघ्नम् + निघ्नन्ति → विघ्नं निघ्नन्ति।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "विघ्न",
+     "iast": "vighna",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "हन्", "iast": "han", "gana": 2, "prefixes": ["vi"], "gloss": {"en": "to strike", "hi": "मारना, चोट करना"}},
+     "formation": "vi + √han, with han reduced to ghna: 'that which breaks apart'",
+     "sense": {"dict": "mw", "headword": "vighna", "gloss": "an obstacle, impediment, hindrance"},
+     "meaning": {"en": "obstacle", "hi": "विघ्न"}
+    }
+   ],
+   "meaning": {"en": "obstacles", "hi": "विघ्नों को"},
+   "confidence": "high",
+   "sources": ["mw-vighna", "mw-han", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "निघ्नन्ति", "iast": "nighnanti"}],
+   "components": [
+    {
+     "sa": "निघ्नन्ति",
+     "iast": "nighnanti",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "हन्", "iast": "han", "gana": 2, "prefixes": ["ni"], "gloss": {"en": "to strike down, to destroy", "hi": "मार गिराना, नष्ट करना"}},
+     "formation": "ni 'down' + √han; ghnanti is the form for 'they (many) strike'",
+     "sense": {"dict": "mw", "headword": "han", "gloss": "to smite, slay, hit, kill, mar, destroy"},
+     "meaning": {"en": "strike down", "hi": "नष्ट करते हैं"}
+    }
+   ],
+   "meaning": {"en": "(they, i.e. the attendants) strike down", "hi": "(वे, अर्थात् पार्षद) नष्ट करते हैं"},
+   "confidence": "high",
+   "sources": ["mw-han", "mw-nighnat", "mw-ni", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "सततम्", "iast": "satatam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "The final m of satatam is written as ṃ before the v of viṣvaksena (next word): satatam + viṣvaksenam → satataṃ viṣvaksenam.",
+      "hi": "सततम् का अन्तिम 'म्' आगे के 'व' (विष्वक्सेन) से पहले अनुस्वार बन जाता है: सततम् + विष्वक्सेनम् → सततं विष्वक्सेनम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "सततम्",
+     "iast": "satatam",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "सतत", "iast": "satata"},
+     "sense": {"dict": "mw", "headword": "satatam", "gloss": "constantly, always, ever"},
+     "meaning": {"en": "always", "hi": "सदा"}
+    }
+   ],
+   "meaning": {"en": "ever, without a break", "hi": "सदा, लगातार"},
+   "confidence": "high",
+   "sources": ["mw-satatam", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w9": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "विष्वक्", "iast": "viṣvak"}, {"sa": "सेनम्", "iast": "senam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "The final m of viṣvaksenam is written as ṃ before the t of tam (next word): viṣvaksenam + tam → viṣvaksenaṃ tam.",
+      "hi": "विष्वक्सेनम् का अन्तिम 'म्' आगे के 'त' (तम्) से पहले अनुस्वार बन जाता है: विष्वक्सेनम् + तम् → विष्वक्सेनं तम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "विष्वक्",
+     "iast": "viṣvak",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "विष्वञ्च्", "iast": "viṣvañc"},
+     "sense": {"dict": "mw", "headword": "viṣvañc", "gloss": "going in or turned to all directions"},
+     "meaning": {"en": "everywhere", "hi": "सर्वत्र"}
+    },
+    {
+     "sa": "सेन",
+     "iast": "sena",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "सेना", "iast": "senā"},
+     "sense": {"dict": "mw", "headword": "senā", "gloss": "an army, armed force"},
+     "meaning": {"en": "army", "hi": "सेना"}
+    }
+   ],
+   "meaning": {"en": "Viṣvaksena, the attendant of Viṣṇu", "hi": "विष्वक्सेन, विष्णु के पार्षद"},
+   "literal": {"en": "he whose armies go everywhere", "hi": "जिनकी सेना सब ओर जाती है"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-vishvaksena", "mw-vishvanc", "mw-sena", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w10": {
+   "padaccheda": [{"sa": "तम्", "iast": "tam"}, {"sa": "आश्रये", "iast": "āśraye"}],
+   "components": [
+    {
+     "sa": "तद्",
+     "iast": "tad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+     "sense": {"dict": "mw", "headword": "tad", "gloss": "he, that"},
+     "meaning": {"en": "him", "hi": "उन"}
+    },
+    {
+     "sa": "आश्रये",
+     "iast": "āśraye",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "श्रि", "iast": "śri", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to lean on, to resort to", "hi": "सहारा लेना, शरण जाना"}},
+     "formation": "ā + √śri; the -e ending means 'I (do it myself)'",
+     "sense": {"dict": "mw", "headword": "āśri", "gloss": "to seek refuge in"},
+     "meaning": {"en": "I take refuge", "hi": "शरण लेता हूँ"}
+    }
+   ],
+   "meaning": {"en": "I take refuge in him, i.e. Viṣvaksena", "hi": "उनकी, अर्थात् विष्वक्सेन की, मैं शरण लेता हूँ"},
+   "notes": {
+    "en": "Two words written as one: tam, 'him', and āśraye, 'I take refuge'. The m of tam simply runs on into the vowel ā.",
+    "hi": "दो शब्द एक साथ लिखे गए हैं: तम्, 'उन', और आश्रये, 'मैं शरण लेता हूँ'। तम् का 'म्' सीधे आगे के 'आ' से जुड़ जाता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-tad", "mw-ashri", "mw-shri", "swami-krishnananda-vishnu-sahasranama"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]
+ },
+ "_new_concepts": {
+  "vishvaksena": {
+   "name": {"en": "Viṣvaksena, Viṣṇu's attendant", "hi": "विष्वक्सेन, विष्णु के पार्षद"},
+   "description": {
+    "en": "Viṣvaksena, the attendant of Viṣṇu whose name means 'whose armies go everywhere'. He and his helpers clear obstacles, so devotees take refuge in him before beginning worship of Viṣṇu.",
+    "hi": "विष्वक्सेन, विष्णु के पार्षद, जिनके नाम का अर्थ है 'जिनकी सेना सब ओर जाती है'। वे और उनके सहायक विघ्न दूर करते हैं, इसलिए भक्त विष्णु की उपासना शुरू करने से पहले उनकी शरण लेते हैं।"
+   }
+  }
+ }
+}

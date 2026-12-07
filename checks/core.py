@@ -191,6 +191,21 @@ class Context:
         for key, upadeshas in raw.items():
             clean, gana = key.rsplit("|", 1)
             index[(clean, int(gana))] = [P.Dhatu.mula(u, ganas[int(gana) - 1]) for u in upadeshas]
+            # Gaṇa-10 roots taught with a final -a (raca, kaṭha, gaṇa) come out of the derivation as "raci", "kaṭhi";
+            # the root as written and cited is rac, kaṭh, gaṇ. Index that form too.
+            if gana == "10" and clean.endswith("i") and any(u.rstrip("~").endswith("a") for u in upadeshas):
+                index.setdefault((clean[:-1], 10), index[(clean, 10)])
+            # kamu~ (1.511) always takes ṇiṅ (3.1.30) in the generator, so it is indexed as "kAmi"; the root as
+            # cited is kam (kāma, kānta).
+            if any(u.rstrip("\\^").rstrip("~") == "kamu" for u in upadeshas):
+                index.setdefault(("kam", int(gana)), index[(clean, int(gana))])
+            # The āya roots (3.1.28: gupū, dhūpa, paṇa, pana, vicchā) are derived with -āya ("gopAya"); the root as
+            # cited is gup (goptṛ, gupta). Index the upadeśa minus its anubandha vowel too.
+            if clean.endswith("Aya"):
+                for u in upadeshas:
+                    base = u.rstrip("\\^").rstrip("~").rstrip("aiuUeo")
+                    if base:
+                        index.setdefault((base, int(gana)), index[(clean, int(gana))])
         return index
 
 

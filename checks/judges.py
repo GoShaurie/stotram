@@ -113,8 +113,17 @@ def judge_input(doc: dict, verse: dict, check_id: str) -> dict:
         "check": check_id,
         "rubric": f"checks/judges/{check_id}.md",
         "stotram": {"id": doc["id"], "title": doc["title"], **{k: _doc_field(doc, verse, k) for k in dfields}},
-        "verse": {"id": verse["id"], "lines": verse["lines"], **{k: verse.get(k) for k in vfields}},
+        "verse": _verse_fields(doc, verse, vfields),
     }
+
+
+def _verse_fields(doc: dict, verse: dict, vfields) -> dict:
+    """The verse fields a judge reads; words already verified elsewhere carry `same_as` instead of components/sandhi."""
+    from .lexicon import strip_verified
+    out = {"id": verse["id"], "lines": verse["lines"], **{k: verse.get(k) for k in vfields}}
+    if "words" in out:
+        out["words"] = strip_verified(doc, verse, out["words"])
+    return out
 
 
 # Grouped judging (default in /stotram-refine to save tokens): one judge agent applies several rubrics
@@ -134,6 +143,6 @@ def group_input(doc: dict, verse: dict, group: str, checks: list[str]) -> dict:
         "group": group,
         "checks": {c: f"checks/judges/{c}.md" for c in checks},
         "stotram": {"id": doc["id"], "title": doc["title"], **{k: _doc_field(doc, verse, k) for k in dfields}},
-        "verse": {"id": verse["id"], "lines": verse["lines"], **{k: verse.get(k) for k in vfields}},
+        "verse": _verse_fields(doc, verse, vfields),
     }
 

@@ -1,0 +1,455 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-sarva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarva' (SLP1 key: sarva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarva"
+   },
+   {
+    "id": "mw-ashraya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āśraya' (SLP1 key: ASraya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ASraya"
+   },
+   {
+    "id": "mw-atman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātman' (SLP1 key: Atman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atman"
+   },
+   {
+    "id": "mw-brahman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'brahman' (SLP1 key: brahman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=brahman"
+   },
+   {
+    "id": "mw-parayana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'parāyaṇa' (SLP1 key: parAyaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=parAyaRa"
+   },
+   {
+    "id": "mw-ya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yā' (SLP1 key: yA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yA"
+   },
+   {
+    "id": "mw-papa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pāpa' (SLP1 key: pApa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pApa"
+   },
+   {
+    "id": "mw-vasudeva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vāsudeva' (SLP1 key: vAsudeva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vAsudeva"
+   },
+   {
+    "id": "mw-vishuddha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśuddha' (SLP1 key: viSudDa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSudDa"
+   },
+   {
+    "id": "mw-sanatana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sanātana' (SLP1 key: sanAtana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sanAtana"
+   },
+   {
+    "id": "mw-martya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'martya' (SLP1 key: martya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=martya"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v147",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "वासुदेवाश्रयो", "iast": "vāsudevāśrayo"}, {"id": "w2", "text": "मर्त्यो", "iast": "martyo"}, {"id": "w3", "text": "वासुदेवपरायणः", "iast": "vāsudevaparāyaṇaḥ"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "सर्वपापविशुद्धात्मा", "iast": "sarvapāpaviśuddhātmā"},
+     {"id": "w5", "text": "याति", "iast": "yāti"},
+     {"id": "w6", "text": "ब्रह्म", "iast": "brahma"},
+     {"id": "w7", "text": "सनातनम्", "iast": "sanātanam"}
+    ],
+    "end": "॥ १४७ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "वासुदेव", "iast": "vāsudeva"}, {"sa": "आश्रयः", "iast": "āśrayaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "The final a of vāsudeva and the first ā of āśraya merge into one long ā: vāsudeva + āśraya → vāsudevāśraya.",
+       "hi": "वासुदेव का अन्तिम 'अ' और आश्रय का 'आ' मिलकर एक 'आ' बन जाते हैं: वासुदेव + आश्रय → वासुदेवाश्रय।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final aḥ becomes o before the m of martyaḥ (next word): vāsudevāśrayaḥ + martyaḥ → vāsudevāśrayo martyaḥ.",
+       "hi": "अन्तिम 'अः' आगे के 'म' (मर्त्यः) के कारण 'ओ' बन जाता है: वासुदेवाश्रयः + मर्त्यः → वासुदेवाश्रयो मर्त्यः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "वासुदेव",
+      "iast": "vāsudeva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वासुदेव", "iast": "vāsudeva"},
+      "sense": {"dict": "mw", "headword": "vāsudeva", "gloss": "patr. of Kṛṣṇa"},
+      "meaning": {"en": "Vāsudeva", "hi": "वासुदेव"}
+     },
+     {
+      "sa": "आश्रय",
+      "iast": "āśraya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "श्रि", "iast": "śri", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to lean on, to resort to", "hi": "सहारा लेना"}},
+      "formation": "ā + √śri + ac (noun of place or means)",
+      "sense": {"dict": "mw", "headword": "āśraya", "gloss": "dwelling, asylum, place of refuge, shelter"},
+      "meaning": {"en": "refuge", "hi": "शरण"}
+     }
+    ],
+    "meaning": {"en": "who takes refuge in Vāsudeva, i.e. Kṛṣṇa (said of the mortal)", "hi": "वासुदेव (अर्थात् कृष्ण) का आश्रय लेने वाला (मनुष्य)"},
+    "literal": {"en": "whose refuge is Vāsudeva", "hi": "जिसका आश्रय वासुदेव हैं"},
+    "aside": {
+     "en": "Vāsudeva, the son of Vasudeva, is Kṛṣṇa; the name came among the thousand names in [verse 65](#v65-a2).",
+     "hi": "वासुदेव, यानी वसुदेव के पुत्र, कृष्ण हैं; यह नाम सहस्र नामों में [श्लोक ६५](#v65-a2) में आया था।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "depending on Vāsudeva", "hi": "वासुदेव पर निर्भर"},
+      "note": "mw-ashraya also records āśraya at the end of a word as 'depending on, resting on'; the translations in the pack read 'takes refuge in'."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-vasudeva", "mw-ashraya", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "मर्त्यः", "iast": "martyaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final aḥ becomes o before the v of vāsudeva (next word): martyaḥ + vāsudeva → martyo vāsudeva.",
+       "hi": "अन्तिम 'अः' आगे के 'व' (वासुदेव) के कारण 'ओ' बन जाता है: मर्त्यः + वासुदेव → मर्त्यो वासुदेव।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "मर्त्य",
+      "iast": "martya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "मर्त्य", "iast": "martya"},
+      "sense": {"dict": "mw", "headword": "martya", "gloss": "a mortal, man, person"},
+      "meaning": {"en": "mortal", "hi": "मनुष्य"}
+     }
+    ],
+    "meaning": {"en": "a mortal, a person", "hi": "मनुष्य"},
+    "literal": {"en": "one who must die", "hi": "जिसे मरना है"},
+    "notes": {"en": "The subject of yāti 'goes'. The three long words around it all describe this mortal.", "hi": "याति 'जाता है' का कर्ता। आसपास के तीनों लम्बे शब्द इसी मनुष्य का वर्णन करते हैं।"},
+    "confidence": "high",
+    "sources": ["mw-martya", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "वासुदेव", "iast": "vāsudeva"}, {"sa": "परायणः", "iast": "parāyaṇaḥ"}],
+    "components": [
+     {
+      "sa": "वासुदेव",
+      "iast": "vāsudeva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वासुदेव", "iast": "vāsudeva"},
+      "sense": {"dict": "mw", "headword": "vāsudeva", "gloss": "patr. of Kṛṣṇa"},
+      "meaning": {"en": "Vāsudeva", "hi": "वासुदेव"}
+     },
+     {
+      "sa": "परायण",
+      "iast": "parāyaṇa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "परायण", "iast": "parāyaṇa"},
+      "sense": {"dict": "mw", "headword": "parāyaṇa", "gloss": "final end or aim, last resort or refuge"},
+      "meaning": {"en": "highest goal", "hi": "परम लक्ष्य"}
+     }
+    ],
+    "meaning": {"en": "who holds Vāsudeva, i.e. Kṛṣṇa, as his highest goal (said of the mortal)", "hi": "वासुदेव (अर्थात् कृष्ण) को ही परम लक्ष्य मानने वाला (मनुष्य)"},
+    "literal": {"en": "whose final goal is Vāsudeva", "hi": "जिसका परम लक्ष्य वासुदेव हैं"},
+    "aside": {
+     "en": "*Parāyaṇa* is the end of the road, the goal past which there is nowhere further to go; see [verse 8](#v8-a1).",
+     "hi": "*परायण* रास्ते का अन्त है, वह लक्ष्य जिसके आगे जाने को कुछ नहीं; देखें [श्लोक ८](#v8-a1)।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "wholly devoted to Vāsudeva", "hi": "वासुदेव के प्रति पूर्ण समर्पित"},
+      "note": "mw-parayana gives the sense 'wholly devoted to' at the end of a word; sastry-1927 translates 'devoted to Him'."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-vasudeva", "mw-parayana", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "पाप", "iast": "pāpa"}, {"sa": "विशुद्ध", "iast": "viśuddha"}, {"sa": "आत्मा", "iast": "ātmā"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "The final a of viśuddha and the first ā of ātman merge into one long ā: viśuddha + ātmā → viśuddhātmā.",
+       "hi": "विशुद्ध का अन्तिम 'अ' और आत्मा का 'आ' मिलकर एक 'आ' बन जाते हैं: विशुद्ध + आत्मा → विशुद्धात्मा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     },
+     {
+      "sa": "पाप",
+      "iast": "pāpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "पाप", "iast": "pāpa"},
+      "sense": {"dict": "mw", "headword": "pāpa", "gloss": "sin, vice, crime, guilt"},
+      "meaning": {"en": "sin", "hi": "पाप"}
+     },
+     {
+      "sa": "विशुद्ध",
+      "iast": "viśuddha",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "शुध्", "iast": "śudh", "gana": 4, "prefixes": ["vi"], "gloss": {"en": "to become pure", "hi": "शुद्ध होना"}},
+      "formation": "vi + √śudh + kta (past participle)",
+      "sense": {"dict": "mw", "headword": "viśuddha", "gloss": "completely cleansed or purified"},
+      "meaning": {"en": "cleansed", "hi": "शुद्ध"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "the individual soul, self"},
+      "meaning": {"en": "self", "hi": "आत्मा"}
+     }
+    ],
+    "meaning": {"en": "whose self is cleansed of all sins (said of the mortal)", "hi": "जिसकी आत्मा सब पापों से शुद्ध हो गई है (वह मनुष्य)"},
+    "notes": {
+     "en": "Describes the mortal. The cleansing is told as a fact about him, in the same breath as his going to Brahman.",
+     "hi": "मनुष्य का वर्णन। शुद्ध होना उसी के बारे में कहा गया है, ब्रह्म तक जाने के साथ एक ही वाक्य में।"
+    },
+    "confidence": "high",
+    "sources": ["mw-sarva", "mw-papa", "mw-vishuddha", "mw-atman", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "याति", "iast": "yāti"}],
+    "meaning": {"en": "goes to, reaches", "hi": "पाता है, पहुँचता है"},
+    "literal": {"en": "goes", "hi": "जाता है"},
+    "notes": {
+     "en": "Present tense, said of one person; its subject is martyaḥ 'the mortal', and brahma is where he goes.",
+     "hi": "वर्तमान काल, एक व्यक्ति के लिए; इसका कर्ता 'मर्त्यः' (मनुष्य) है, और 'ब्रह्म' वह है जहाँ वह पहुँचता है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-ya", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "shiva-tandava-stotram/v16/w12"
+   },
+   "w6": {
+    "padaccheda": [{"sa": "ब्रह्म", "iast": "brahma"}],
+    "meaning": {"en": "Brahman, the Absolute", "hi": "परम सत्य ब्रह्म"},
+    "notes": {"en": "The neuter word: the one Reality, not the Creator god Brahmā. It is where the mortal goes.", "hi": "यहाँ यह परम सत्य का नाम है, सृष्टिकर्ता ब्रह्मा का नहीं। यही वह है जहाँ मनुष्य पहुँचता है।"},
+    "confidence": "high",
+    "sources": ["mw-brahman", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v100/w4"
+   },
+   "w7": {
+    "padaccheda": [{"sa": "सनातनम्", "iast": "sanātanam"}],
+    "components": [
+     {
+      "sa": "सनातन",
+      "iast": "sanātana",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सनातन", "iast": "sanātana"},
+      "sense": {"dict": "mw", "headword": "sanātana", "gloss": "eternal, perpetual, permanent, everlasting"},
+      "meaning": {"en": "eternal", "hi": "सनातन"}
+     }
+    ],
+    "meaning": {"en": "eternal (describing Brahman)", "hi": "सनातन, सदा रहने वाला (ब्रह्म)"},
+    "confidence": "high",
+    "sources": ["mw-sanatana", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "वासुदेवाश्रयः",
+    "iast": "vāsudevāśrayaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वासुदेवाश्रय", "iast": "vāsudevāśraya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p2"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "मर्त्यः",
+    "iast": "martyaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "मर्त्य", "iast": "martya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p5"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "वासुदेवपरायणः",
+    "iast": "vāsudevaparāyaṇaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वासुदेवपरायण", "iast": "vāsudevaparāyaṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p2"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "सर्वपापविशुद्धात्मा",
+    "iast": "sarvapāpaviśuddhātmā",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्वपापविशुद्धात्मन्", "iast": "sarvapāpaviśuddhātman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p2"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "याति",
+    "iast": "yāti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "या", "iast": "yā", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "ब्रह्म",
+    "iast": "brahma",
+    "morph": {"type": "subanta", "stem": {"sa": "ब्रह्मन्", "iast": "brahman"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p5"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "सनातनम्",
+    "iast": "sanātanam",
+    "morph": {"type": "subanta", "stem": {"sa": "सनातन", "iast": "sanātana"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p6"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "vāsudeva-āśraya",
+    "type": "bahuvrīhi",
+    "subtype": "samānādhikaraṇa",
+    "vigraha": "वासुदेवः आश्रयः यस्य सः",
+    "meaning": {"en": "he whose refuge is Vāsudeva", "hi": "वह, जिसका आश्रय वासुदेव हैं"},
+    "note": {
+     "en": "vāsudeva 'Vāsudeva' + āśraya 'refuge, support'. The whole word describes the person who has Vāsudeva as his refuge: here, the mortal (martyaḥ).",
+     "hi": "वासुदेव + आश्रय 'शरण, सहारा'। पूरा शब्द उस व्यक्ति का वर्णन करता है जिसका सहारा वासुदेव हैं: यहाँ, मनुष्य (मर्त्यः)।"
+    }
+   },
+   "c2": {
+    "members": ["w3"],
+    "iast": "vāsudeva-parāyaṇa",
+    "type": "bahuvrīhi",
+    "subtype": "samānādhikaraṇa",
+    "vigraha": "वासुदेवः परायणं यस्य सः",
+    "meaning": {"en": "he whose highest goal is Vāsudeva", "hi": "वह, जिसका परम लक्ष्य वासुदेव हैं"},
+    "note": {
+     "en": "vāsudeva + parāyaṇa 'final goal, last refuge'. Like the first word of the line, it describes the mortal: Vāsudeva is the goal he is wholly given to.",
+     "hi": "वासुदेव + परायण 'अन्तिम लक्ष्य, अन्तिम शरण'। पंक्ति के पहले शब्द की तरह यह भी मनुष्य का वर्णन करता है: वासुदेव ही वह लक्ष्य हैं जिसमें वह पूरी तरह लगा है।"
+    }
+   },
+   "c3": {
+    "members": ["w4"],
+    "iast": "sarva-pāpa-viśuddha-ātman",
+    "type": "bahuvrīhi",
+    "structure": "(((sarva-pāpa)-viśuddha)-ātman)",
+    "vigraha": "सर्वाणि पापानि, सर्वेभ्यः पापेभ्यः विशुद्धः आत्मा यस्य सः",
+    "meaning": {"en": "he whose self is cleansed of all sins", "hi": "वह, जिसका अन्तःकरण सब पापों से शुद्ध हो गया है"},
+    "note": {
+     "en": "sarva 'all' + pāpa 'sin' gives 'all sins'; viśuddha 'cleansed' tells what the self is cleansed from; ātman 'self' closes it. The whole word describes the mortal whose self is so cleansed.",
+     "hi": "सर्व 'सब' + पाप से 'सब पाप'; विशुद्ध 'शुद्ध किया हुआ' बताता है कि आत्मा किनसे शुद्ध हुई; अन्त में आत्मन् 'अन्तःकरण'। पूरा शब्द उस मनुष्य का वर्णन करता है जिसकी आत्मा ऐसे शुद्ध हो गई है।"
+    }
+   }
+  }
+ }
+}

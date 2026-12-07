@@ -1,0 +1,400 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v144",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "न", "iast": "na"},
+     {"id": "w2", "text": "भयं", "iast": "bhayaṃ"},
+     {"id": "w3", "text": "क्वचिदाप्नोति", "iast": "kvacidāpnoti"},
+     {"id": "w4", "text": "वीर्यं", "iast": "vīryaṃ"},
+     {"id": "w5", "text": "तेजश्च", "iast": "tejaśca"},
+     {"id": "w6", "text": "विन्दति", "iast": "vindati"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {"words": [{"id": "w7", "text": "भवत्यरोगो", "iast": "bhavatyarogo"}, {"id": "w8", "text": "द्युतिमान्बलरूपगुणान्वितः", "iast": "dyutimānbalarūpaguṇānvitaḥ"}], "end": "॥ १४४ ॥", "pada_count": 2}
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "सः",
+    "iast": "saḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p4",
+    "meaning": {
+     "en": "he, i.e. the one who recites these names (carried over from the verses before; the doer of all three verbs here)",
+     "hi": "वह, अर्थात् इन नामों का पाठ करने वाला (पिछले श्लोकों से चला आ रहा; यहाँ तीनों क्रियाओं का कर्ता)"
+    }
+   }
+  ],
+  "anvaya": ["x1", "p3", "p2", "p1", "p4", "p5", "p6", "p7", "p8", "p10", "p11", "p12", "p9"],
+  "compounds": {
+   "c1": {
+    "members": ["w8"],
+    "iast": "bala-rūpa-guṇa-anvita",
+    "type": "tatpuruṣa",
+    "subtype": "tṛtīyā",
+    "structure": "((bala-rūpa-guṇa)-anvita)",
+    "vigraha": "बलं च रूपं च गुणाः च बलरूपगुणाः, तैः अन्वितः",
+    "meaning": {"en": "gifted with strength, beauty and good qualities", "hi": "बल, रूप और गुणों से सम्पन्न"},
+    "note": {
+     "en": "The first three members are simply listed side by side (strength and beauty and good qualities); the group is then joined to anvita, 'gifted with', in the sense 'gifted with these'. Only the last member carries an ending, and it agrees with the person spoken of (he, masculine, one).",
+     "hi": "पहले तीन पद बराबरी से एक साथ गिनाए गए हैं (बल, रूप और गुण); फिर यह समूह अन्वित 'से युक्त' से जुड़ता है: 'इन सबसे युक्त'। विभक्ति केवल अन्तिम पद पर है, और वह उसी व्यक्ति (वह, पुरुष, एक) से मेल खाती है जिसकी बात हो रही है।"
+    }
+   }
+  },
+  "padas": [
+   {"id": "p1", "words": ["w1"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "भयम्",
+    "iast": "bhayam",
+    "morph": {"type": "subanta", "stem": {"sa": "भय", "iast": "bhaya"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p4"
+   },
+   {"id": "p3", "words": ["w3"], "sa": "क्वचित्", "iast": "kvacit", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p4"},
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "आप्नोति",
+    "iast": "āpnoti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "आप्", "iast": "āp", "gana": 5}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "वीर्यम्",
+    "iast": "vīryam",
+    "morph": {"type": "subanta", "stem": {"sa": "वीर्य", "iast": "vīrya"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p8"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "तेजः",
+    "iast": "tejaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तेजस्", "iast": "tejas"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p8"
+   },
+   {"id": "p7", "words": ["w5"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "विन्दति",
+    "iast": "vindati",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "विद्", "iast": "vid", "gana": 6}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "भवति",
+    "iast": "bhavati",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p10",
+    "words": ["w7"],
+    "sa": "अरोगः",
+    "iast": "arogaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अरोग", "iast": "aroga"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p11",
+    "words": ["w8"],
+    "sa": "द्युतिमान्",
+    "iast": "dyutimān",
+    "morph": {"type": "subanta", "stem": {"sa": "द्युतिमत्", "iast": "dyutimat"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p12",
+    "words": ["w8"],
+    "sa": "बलरूपगुणान्वितः",
+    "iast": "balarūpaguṇānvitaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "बलरूपगुणान्वित", "iast": "balarūpaguṇānvita"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "इ", "iast": "i", "gana": 2}, "prefixes": ["anu"], "suffix": "kta"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "न", "iast": "na"}],
+    "meaning": {"en": "not; with kvacit, never, nowhere", "hi": "नहीं; क्वचित् के साथ, कहीं भी नहीं"},
+    "notes": {
+     "en": "Negates āpnoti 'meets with'. Together with kvacit 'anywhere' it gives 'nowhere, at no time'.",
+     "hi": "आप्नोति 'पाता है' का निषेध। क्वचित् 'कहीं भी' के साथ इसका अर्थ बनता है 'कहीं भी नहीं, कभी नहीं'।"
+    },
+    "confidence": "high",
+    "sources": ["mw-na-not", "mbh-critical-edition-13-135", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "rudrashtakam/v7/w1"
+   },
+   "w2": {
+    "padaccheda": [{"sa": "भयम्", "iast": "bhayam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + k → ṃ k",
+      "explanation": {
+       "en": "Final m becomes the nasal dot (ṃ) before the k of kvacit (next word): bhayam + kvacit → bhayaṃ kvacit.",
+       "hi": "अन्तिम 'म्' आगे के 'क' (क्वचित्) के कारण अनुस्वार बन जाता है: भयम् + क्वचित् → भयं क्वचित्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "भय",
+      "iast": "bhaya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भय", "iast": "bhaya"},
+      "sense": {"dict": "mw", "headword": "bhaya", "gloss": "fear, alarm, dread apprehension"},
+      "meaning": {"en": "fear", "hi": "भय"}
+     }
+    ],
+    "meaning": {"en": "fear", "hi": "भय, डर"},
+    "confidence": "high",
+    "sources": ["mw-bhaya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "क्वचित्", "iast": "kvacit"}, {"sa": "आप्नोति", "iast": "āpnoti"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + ā → d ā",
+      "explanation": {
+       "en": "The final t of kvacit becomes d before the vowel of āpnoti: kvacit + āpnoti → kvacidāpnoti.",
+       "hi": "क्वचित् का अन्तिम 'त्' आगे के स्वर (आप्नोति) के कारण 'द्' बन जाता है: क्वचित् + आप्नोति → क्वचिदाप्नोति।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "क्व", "iast": "kva", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "kva", "gloss": "where? in what place?"}, "meaning": {"en": "where", "hi": "कहाँ"}},
+     {"sa": "चित्", "iast": "cit", "pos": "indeclinable", "meaning": {"en": "-ever", "hi": "भी"}},
+     {
+      "sa": "आप्नोति",
+      "iast": "āpnoti",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "आप्", "iast": "āp", "gana": 5, "gloss": {"en": "to reach, to meet with", "hi": "पहुँचना, पाना"}},
+      "sense": {"dict": "mw", "headword": "āp", "gloss": "to reach, overtake, meet with, fall upon"},
+      "meaning": {"en": "meets with", "hi": "पाता है"}
+     }
+    ],
+    "meaning": {"en": "meets with (it) anywhere; with na, meets with (it) nowhere", "hi": "कहीं भी पाता है; न के साथ, कहीं भी नहीं पाता"},
+    "notes": {
+     "en": "kvacit (kva 'where' + cit) is 'anywhere, at any time'; after a 'not' it means 'nowhere, never'. The doer of āpnoti is the reciter of the names, carried over from the verses before.",
+     "hi": "क्वचित् (क्व 'कहाँ' + चित्) का अर्थ है 'कहीं भी, कभी भी'; 'नहीं' के साथ 'कहीं नहीं, कभी नहीं'। आप्नोति का कर्ता नामों का पाठ करने वाला है, जो पिछले श्लोकों से चला आ रहा है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-kva", "mw-aap", "mbh-critical-edition-13-135", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "वीर्यम्", "iast": "vīryam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + t → ṃ t",
+      "explanation": {
+       "en": "Final m becomes the nasal dot (ṃ) before the t of tejaḥ (next word): vīryam + tejaḥ → vīryaṃ tejaḥ.",
+       "hi": "अन्तिम 'म्' आगे के 'त' (तेजः) के कारण अनुस्वार बन जाता है: वीर्यम् + तेजः → वीर्यं तेजः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "वीर्य",
+      "iast": "vīrya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "वीर्य", "iast": "vīrya"},
+      "sense": {"dict": "mw", "headword": "vīrya", "gloss": "manliness, valour, strength, power, energy"},
+      "meaning": {"en": "bravery", "hi": "पराक्रम"}
+     }
+    ],
+    "meaning": {"en": "bravery, valour", "hi": "पराक्रम, वीरता"},
+    "alternatives": [{"reading": {"en": "strength, power", "hi": "शक्ति, बल"}, "note": "mw-virya also gives strength, power, energy; bravery is chosen because bala 'strength' follows in line 2."}],
+    "confidence": "high",
+    "sources": ["mw-virya", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "तेजः", "iast": "tejaḥ"}, {"sa": "च", "iast": "ca"}],
+    "sandhi": [
+     {
+      "name": "visarga-sandhi",
+      "rule": "ḥ + c → ś c",
+      "explanation": {"en": "The final ḥ of tejaḥ becomes ś before the c of ca: tejaḥ + ca → tejaśca.", "hi": "तेजः का अन्तिम विसर्ग आगे के 'च' के कारण 'श्' बन जाता है: तेजः + च → तेजश्च।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "तेजस्",
+      "iast": "tejas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "तेजस्", "iast": "tejas"},
+      "sense": {"dict": "mw", "headword": "tejas", "gloss": "fiery energy, ardour, vital power, spirit"},
+      "meaning": {"en": "energy", "hi": "तेज"}
+     },
+     {"sa": "च", "iast": "ca", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "ca", "gloss": "and, both, also"}, "meaning": {"en": "and", "hi": "और"}}
+    ],
+    "meaning": {"en": "and energy, a bright fire of life", "hi": "और तेज"},
+    "aside": {
+     "en": "*Tejas* is glow and fire, and in a person the warm, bright energy of life. The hymn earlier used the same word for the Lord's own light ([verse 15](#v15-a1)).",
+     "hi": "*तेजस्* चमक और आग है, और व्यक्ति में जीवन की गर्म, उजली ऊर्जा। स्तोत्र ने यही शब्द पहले प्रभु के अपने प्रकाश के लिए कहा था ([श्लोक 15](#v15-a1))।"
+    },
+    "confidence": "high",
+    "sources": ["mw-tejas", "mw-ca", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "विन्दति", "iast": "vindati"}],
+    "components": [
+     {
+      "sa": "विन्दति",
+      "iast": "vindati",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 6, "gloss": {"en": "to find, to obtain", "hi": "पाना, प्राप्त करना"}},
+      "sense": {"dict": "mw", "headword": "vid", "gloss": "to find, discover, meet or fall in with, obtain, get, acquire"},
+      "meaning": {"en": "gains", "hi": "पाता है"}
+     }
+    ],
+    "meaning": {"en": "(he) gains, finds", "hi": "(वह) पाता है"},
+    "notes": {
+     "en": "From vid 'to find' (the vindati verb), not the vid 'to know' that gives vetti. The doer is the reciter, as for āpnoti.",
+     "hi": "विद् 'पाना' (विन्दति वाली धातु) से, 'जानना' वाले विद् (वेत्ति) से नहीं। कर्ता आप्नोति की तरह पाठ करने वाला ही है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-vid", "mbh-critical-edition-13-135", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "भवति", "iast": "bhavati"}, {"sa": "अरोगः", "iast": "arogaḥ"}],
+    "sandhi": [
+     {
+      "name": "yaṇ",
+      "rule": "i + a → y a",
+      "explanation": {"en": "The final i of bhavati becomes y before the a of arogaḥ: bhavati + arogaḥ → bhavatyarogaḥ.", "hi": "भवति का अन्तिम 'इ' आगे के 'अ' (अरोगः) के कारण 'य्' बन जाता है: भवति + अरोगः → भवत्यरोगः।"}
+     },
+     {
+      "name": "visarga-sandhi",
+      "rule": "aḥ + d → o d",
+      "explanation": {
+       "en": "The ending -aḥ of arogaḥ becomes -o before the d of dyutimān (next word): arogaḥ + dyutimān → arogo dyutimān.",
+       "hi": "अरोगः का '-अः' आगे के 'द' (द्युतिमान्) के कारण '-ओ' बन जाता है: अरोगः + द्युतिमान् → अरोगो द्युतिमान्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "भवति",
+      "iast": "bhavati",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to become, to be", "hi": "होना"}},
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "to become, be"},
+      "meaning": {"en": "becomes", "hi": "हो जाता है"}
+     },
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "meaning": {"en": "without", "hi": "रहित"}},
+     {"sa": "रोग", "iast": "roga", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "रोग", "iast": "roga"}, "meaning": {"en": "illness", "hi": "रोग"}}
+    ],
+    "meaning": {"en": "(he) becomes free from illness", "hi": "(वह) नीरोग हो जाता है"},
+    "notes": {
+     "en": "a-roga, 'without illness', describes the reciter and completes bhavati: 'he becomes free from illness'. This is the verse's own promise.",
+     "hi": "अ-रोग, 'रोग से रहित', पाठ करने वाले का वर्णन है और भवति को पूरा करता है: 'वह नीरोग हो जाता है'। यह श्लोक का अपना वचन है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-bhu", "mw-aroga", "mbh-critical-edition-13-135", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "द्युतिमान्", "iast": "dyutimān"}, {"sa": "बल", "iast": "bala"}, {"sa": "रूप", "iast": "rūpa"}, {"sa": "गुण", "iast": "guṇa"}, {"sa": "अन्वितः", "iast": "anvitaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "The final a of guṇa and the first a of anvita merge into one long ā: guṇa + anvitaḥ → guṇānvitaḥ.",
+       "hi": "गुण का अन्तिम 'अ' और अन्वित का पहला 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: गुण + अन्वितः → गुणान्वितः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "द्युतिमत्",
+      "iast": "dyutimat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "द्युति", "iast": "dyuti"},
+      "formation": "dyuti 'brightness' + matup ('having')",
+      "sense": {"dict": "mw", "headword": "dyutimat", "gloss": "resplendent, bright"},
+      "meaning": {"en": "shining", "hi": "कान्तिमान"}
+     },
+     {
+      "sa": "बल",
+      "iast": "bala",
+      "pos": "compound-member",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "बल", "iast": "bala"},
+      "sense": {"dict": "mw", "headword": "bala", "gloss": "power, strength, might, vigour"},
+      "meaning": {"en": "strength", "hi": "बल"}
+     },
+     {
+      "sa": "रूप",
+      "iast": "rūpa",
+      "pos": "compound-member",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+      "sense": {"dict": "mw", "headword": "rūpa", "gloss": "handsome form, loveliness, grace, beauty"},
+      "meaning": {"en": "beauty", "hi": "रूप"}
+     },
+     {
+      "sa": "गुण",
+      "iast": "guṇa",
+      "pos": "compound-member",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "गुण", "iast": "guṇa"},
+      "sense": {"dict": "mw", "headword": "guṇa", "gloss": "good quality, virtue, merit, excellence"},
+      "meaning": {"en": "good qualities", "hi": "गुण"}
+     },
+     {
+      "sa": "अन्वित",
+      "iast": "anvita",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "इ", "iast": "i", "gana": 2, "prefixes": ["anu"], "gloss": {"en": "to go along with", "hi": "साथ चलना"}},
+      "formation": "anu + √i + kta",
+      "sense": {"dict": "mw", "headword": "anvita", "gloss": "endowed with, possessed of"},
+      "meaning": {"en": "gifted with", "hi": "सम्पन्न"}
+     }
+    ],
+    "meaning": {"en": "shining, and gifted with strength, beauty and good qualities", "hi": "कान्तिमान, और बल, रूप तथा गुणों से सम्पन्न"},
+    "notes": {
+     "en": "Two describing words for the reciter: dyutimān 'shining' and the compound bala-rūpa-guṇa-anvita 'gifted with strength, beauty and good qualities'. Both complete bhavati, like arogaḥ.",
+     "hi": "पाठ करने वाले के दो विशेषण: द्युतिमान् 'कान्तिमान' और समास बल-रूप-गुण-अन्वित 'बल, रूप और गुणों से सम्पन्न'। दोनों अरोगः की तरह भवति को पूरा करते हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-dyutimat", "mw-bala", "mw-rupa", "mw-guna", "mw-anvita", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

@@ -1,0 +1,624 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-caturbhuja",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'caturbhuja' (SLP1 key: caturBuja)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=caturBuja"
+   },
+   {
+    "id": "mw-bhuja",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhuja' (SLP1 key: Buja)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Buja"
+   },
+   {
+    "id": "mw-catur",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'catur' (SLP1 key: catur)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=catur"
+   },
+   {
+    "id": "mw-atman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātman' (SLP1 key: Atman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atman"
+   },
+   {
+    "id": "mw-dharma",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dharma' (SLP1 key: Darma)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Darma"
+   },
+   {
+    "id": "mw-loka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'loka' (SLP1 key: loka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=loka"
+   },
+   {
+    "id": "mw-adhyaksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'adhyakṣa' (SLP1 key: aDyakza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aDyakza"
+   },
+   {
+    "id": "mw-sura",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sura' (SLP1 key: sura)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sura"
+   },
+   {
+    "id": "mw-krta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛta' (SLP1 key: kfta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kfta"
+   },
+   {
+    "id": "mw-caturdamshtra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'caturdaṃṣṭra' (SLP1 key: caturdaMzwra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=caturdaMzwra"
+   },
+   {
+    "id": "mw-caturvyuha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'caturvyūha' (SLP1 key: caturvyUha)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=caturvyUha"
+   },
+   {
+    "id": "mw-dharmadhyaksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dharmādhyakṣa' (SLP1 key: DarmADyakza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=DarmADyakza"
+   },
+   {
+    "id": "mw-krtakrta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛtākṛta' (SLP1 key: kftAkfta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kftAkfta"
+   },
+   {
+    "id": "mw-akrta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'akṛta' (SLP1 key: akfta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=akfta"
+   },
+   {
+    "id": "mw-caturatman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'caturātman' (SLP1 key: caturAtman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=caturAtman"
+   },
+   {
+    "id": "mw-suradhyaksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'surādhyakṣa' (SLP1 key: surADyakza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=surADyakza"
+   },
+   {
+    "id": "mw-vyuha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vyūha' (SLP1 key: vyUha)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vyUha"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v44",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "लोकाध्यक्षः", "iast": "lokādhyakṣaḥ"},
+     {"id": "w2", "text": "सुराध्यक्षो", "iast": "surādhyakṣo"},
+     {"id": "w3", "text": "धर्माध्यक्षः", "iast": "dharmādhyakṣaḥ"},
+     {"id": "w4", "text": "कृताकृतः", "iast": "kṛtākṛtaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w5", "text": "चतुरात्मा", "iast": "caturātmā"}, {"id": "w6", "text": "चतुर्व्यूहश्चतुर्दंष्ट्रश्चतुर्भुजः", "iast": "caturvyūhaścaturdaṃṣṭraścaturbhujaḥ"}],
+    "end": "॥ ४४ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "लोक", "iast": "loka"}, {"sa": "अध्यक्षः", "iast": "adhyakṣaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the name, the final a of loka and the a of adhyakṣa merge into one long ā: loka + adhyakṣa → lokādhyakṣa.",
+       "hi": "नाम के भीतर लोक का अन्तिम 'अ' और अध्यक्ष का 'अ' मिलकर एक दीर्घ 'आ' बन जाते हैं: लोक + अध्यक्ष → लोकाध्यक्ष।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "लोक",
+      "iast": "loka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "लोक", "iast": "loka"},
+      "sense": {"dict": "mw", "headword": "loka", "gloss": "the wide space or world"},
+      "meaning": {"en": "world", "hi": "लोक"}
+     },
+     {
+      "sa": "अध्यक्ष",
+      "iast": "adhyakṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अध्यक्ष", "iast": "adhyakṣa"},
+      "sense": {"dict": "mw", "headword": "adhyakṣa", "gloss": "an inspector, superintendent"},
+      "meaning": {"en": "overseer", "hi": "अध्यक्ष"}
+     }
+    ],
+    "meaning": {"en": "the Overseer of the worlds, i.e. Viṣṇu", "hi": "लोकों के अध्यक्ष, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "This name was sung before, as the One to praise ([verse 12](#v12-a2)). *Loka* is a world: this one, the heavens, and all the regions between.",
+     "hi": "यह नाम पहले भी आया, उनके रूप में जिनकी स्तुति करनी है ([श्लोक १२](#v12-a2))। *लोक* यानी संसार: यह धरती, स्वर्ग और बीच के सब लोक।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the witness of all the worlds", "hi": "सब लोकों के साक्षी"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 133): 'He is mainly the witness of all worlds', the traditional explanation; swami-krishnananda-vishnu-sahasranama agrees. MW adhyakṣa also gives 'an eye-witness'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-loka", "mw-adhyaksha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "सुर", "iast": "sura"}, {"sa": "अध्यक्षः", "iast": "adhyakṣaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the name, the final a of sura and the a of adhyakṣa merge into one long ā: sura + adhyakṣa → surādhyakṣa.",
+       "hi": "नाम के भीतर सुर का अन्तिम 'अ' और अध्यक्ष का 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: सुर + अध्यक्ष → सुराध्यक्ष।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of surādhyakṣaḥ becomes -o before the dh of dharmādhyakṣaḥ (next word): surādhyakṣaḥ + dharmādhyakṣaḥ → surādhyakṣo dharmādhyakṣaḥ.",
+       "hi": "सुराध्यक्षः का अन्तिम '-अः' आगे के 'ध' (धर्माध्यक्षः) के कारण '-ओ' बन जाता है: सुराध्यक्षः + धर्माध्यक्षः → सुराध्यक्षो धर्माध्यक्षः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सुर",
+      "iast": "sura",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "सुर", "iast": "sura"},
+      "sense": {"dict": "mw", "headword": "sura", "gloss": "a god, divinity, deity"},
+      "meaning": {"en": "god", "hi": "देवता"}
+     },
+     {
+      "sa": "अध्यक्ष",
+      "iast": "adhyakṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अध्यक्ष", "iast": "adhyakṣa"},
+      "sense": {"dict": "mw", "headword": "adhyakṣa", "gloss": "an inspector, superintendent"},
+      "meaning": {"en": "overseer", "hi": "अध्यक्ष"}
+     }
+    ],
+    "meaning": {"en": "the Overseer of the gods, i.e. Viṣṇu", "hi": "देवताओं के अध्यक्ष, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Sura* is a god. The same title, 'ruler of the gods', is also given to Brahmā, to Kṛṣṇa and to Śiva.",
+     "hi": "*सुर* यानी देवता। 'देवताओं के स्वामी' यह उपाधि ब्रह्मा, कृष्ण और शिव को भी दी जाती है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Lord of the gods who protect the world", "hi": "संसार की रक्षा करने वाले देवताओं के स्वामी"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 134): 'The Devas are the protectors of the world', the traditional explanation; swami-krishnananda-vishnu-sahasranama: 'the overlord of the protecting divinities of all regions'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sura", "mw-adhyaksha", "mw-suradhyaksha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "धर्म", "iast": "dharma"}, {"sa": "अध्यक्षः", "iast": "adhyakṣaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the name, the final a of dharma and the a of adhyakṣa merge into one long ā: dharma + adhyakṣa → dharmādhyakṣa.",
+       "hi": "नाम के भीतर धर्म का अन्तिम 'अ' और अध्यक्ष का 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: धर्म + अध्यक्ष → धर्माध्यक्ष।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "धर्म",
+      "iast": "dharma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "धर्म", "iast": "dharma"},
+      "sense": {"dict": "mw", "headword": "dharma", "gloss": "right, justice"},
+      "meaning": {"en": "dharma", "hi": "धर्म"}
+     },
+     {
+      "sa": "अध्यक्ष",
+      "iast": "adhyakṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अध्यक्ष", "iast": "adhyakṣa"},
+      "sense": {"dict": "mw", "headword": "adhyakṣa", "gloss": "an inspector, superintendent"},
+      "meaning": {"en": "overseer", "hi": "अध्यक्ष"}
+     }
+    ],
+    "meaning": {"en": "the Overseer of dharma, i.e. Viṣṇu", "hi": "धर्म के अध्यक्ष, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Dharma* is right and justice, duty and good deeds. As an ordinary word, *dharmādhyakṣa* is a judge, the officer who oversees justice.",
+     "hi": "*धर्म* यानी न्याय और सही आचरण, कर्तव्य और पुण्य कर्म। साधारण भाषा में *धर्माध्यक्ष* न्यायाधीश है, जो न्याय की देखरेख करता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who directly sees good and bad deeds, to give each its fitting fruit", "hi": "जो पुण्य-पाप को सीधे देखकर उचित फल देते हैं"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 135): 'directly perceives virtue and vice with the view of bestowing appropriate fruits', the traditional explanation; gita-press-vishnu-sahasranama-hindi and swami-krishnananda-vishnu-sahasranama follow it."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-dharma", "mw-dharmadhyaksha", "mw-adhyaksha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "कृत", "iast": "kṛta"}, {"sa": "अकृतः", "iast": "akṛtaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the name, the final a of kṛta and the a of akṛta merge into one long ā: kṛta + akṛta → kṛtākṛta.",
+       "hi": "नाम के भीतर कृत का अन्तिम 'अ' और अकृत का 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: कृत + अकृत → कृताकृत।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "कृत",
+      "iast": "kṛta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to do, to make", "hi": "करना, बनाना"}},
+      "formation": "√kṛ + kta (past participle)",
+      "sense": {"dict": "mw", "headword": "kṛta", "gloss": "done, made, accomplished, performed"},
+      "meaning": {"en": "made", "hi": "बना हुआ"}
+     },
+     {
+      "sa": "अकृत",
+      "iast": "akṛta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to do, to make", "hi": "करना, बनाना"}},
+      "formation": "a (not) + √kṛ + kta",
+      "sense": {"dict": "mw", "headword": "akṛta", "gloss": "not made, uncreated"},
+      "meaning": {"en": "unmade", "hi": "न बना हुआ"}
+     }
+    ],
+    "meaning": {"en": "the Made and the Unmade, i.e. Viṣṇu", "hi": "कृत भी और अकृत भी, अर्थात् विष्णु"},
+    "literal": {"en": "made and not made", "hi": "बना हुआ और न बना हुआ"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "both effect and cause", "hi": "कार्य भी और कारण भी"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 136): 'Cause and effect'; gita-press-vishnu-sahasranama-hindi: कार्यरूपसे कृत और कारणरूपसे अकृत; swami-krishnananda-vishnu-sahasranama: 'both effect (the worlds) and non-effect (their cause)'. The traditional explanation."
+     },
+     {
+      "reading": {"en": "He who weighs whether one deserves a reward or not", "hi": "जो देखते हैं कि कौन फल का अधिकारी है और कौन नहीं"},
+      "note": "The later vyākhyā printed in sastry-1927-vishnu-sahasranama-shankara-bhashya (marked Vya., not Śaṅkara)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-krtakrta", "mw-krta", "mw-akrta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "चतुर्", "iast": "catur"}, {"sa": "आत्मा", "iast": "ātmā"}],
+    "components": [
+     {
+      "sa": "चतुर्",
+      "iast": "catur",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "चतुर्", "iast": "catur"},
+      "sense": {"dict": "mw", "headword": "catur", "gloss": "4"},
+      "meaning": {"en": "four", "hi": "चार"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "essence, nature, character"},
+      "meaning": {"en": "self", "hi": "स्वरूप"}
+     }
+    ],
+    "meaning": {"en": "the Fourfold Self, He who has four forms, i.e. Viṣṇu", "hi": "चार स्वरूपों वाले, अर्थात् विष्णु"},
+    "literal": {"en": "whose self is four", "hi": "जिनका आत्मा (स्वरूप) चार है"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who takes four forms in making, keeping and ending the world", "hi": "जो सृष्टि, पालन और संहार के लिए चार-चार रूप लेते हैं"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 137): 'He has four manifestations during evolution', quoting the Viṣṇu Purāṇa on four powers each for creation, protection and destruction; swami-krishnananda-vishnu-sahasranama and gita-press-vishnu-sahasranama-hindi agree. The traditional explanation. MW caturātman: 'having 4 faces or shapes'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-caturatman", "mw-catur", "mw-atman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c6",
+    "padaccheda": [
+     {"sa": "चतुर्", "iast": "catur"},
+     {"sa": "व्यूहः", "iast": "vyūhaḥ"},
+     {"sa": "चतुर्", "iast": "catur"},
+     {"sa": "दंष्ट्रः", "iast": "daṃṣṭraḥ"},
+     {"sa": "चतुर्", "iast": "catur"},
+     {"sa": "भुजः", "iast": "bhujaḥ"}
+    ],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + c → ś",
+      "explanation": {
+       "en": "A final -ḥ becomes ś before c, twice here: caturvyūhaḥ + caturdaṃṣṭraḥ → caturvyūhaś catur…, and caturdaṃṣṭraḥ + caturbhujaḥ → caturdaṃṣṭraś caturbhujaḥ.",
+       "hi": "अन्तिम '-ः' आगे के 'च' के कारण 'श्' बन जाता है, यहाँ दो बार: चतुर्व्यूहः + चतुर्दंष्ट्रः → चतुर्व्यूहश्चतुर्…, और चतुर्दंष्ट्रः + चतुर्भुजः → चतुर्दंष्ट्रश्चतुर्भुजः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "चतुर्",
+      "iast": "catur",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "चतुर्", "iast": "catur"},
+      "sense": {"dict": "mw", "headword": "catur", "gloss": "4"},
+      "meaning": {"en": "four", "hi": "चार"}
+     },
+     {
+      "sa": "व्यूह",
+      "iast": "vyūha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "व्यूह", "iast": "vyūha"},
+      "sense": {"dict": "mw", "headword": "vyūha", "gloss": "form, manifestation"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     },
+     {
+      "sa": "चतुर्",
+      "iast": "catur",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "चतुर्", "iast": "catur"},
+      "sense": {"dict": "mw", "headword": "catur", "gloss": "4"},
+      "meaning": {"en": "four", "hi": "चार"}
+     },
+     {"sa": "दंष्ट्रा", "iast": "daṃṣṭrā", "pos": "noun", "gender": "feminine", "root": {"kind": "pratipadika", "sa": "दंष्ट्रा", "iast": "daṃṣṭrā"}, "meaning": {"en": "fang", "hi": "दाढ़"}},
+     {
+      "sa": "चतुर्",
+      "iast": "catur",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "चतुर्", "iast": "catur"},
+      "sense": {"dict": "mw", "headword": "catur", "gloss": "4"},
+      "meaning": {"en": "four", "hi": "चार"}
+     },
+     {
+      "sa": "भुज",
+      "iast": "bhuja",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "भुज", "iast": "bhuja"},
+      "sense": {"dict": "mw", "headword": "bhuja", "gloss": "the arm"},
+      "meaning": {"en": "arm", "hi": "भुजा"}
+     }
+    ],
+    "meaning": {"en": "the One of four forms, the Four-fanged, the Four-armed, i.e. Viṣṇu", "hi": "चार व्यूहों वाले, चार दाढ़ों वाले, चार भुजाओं वाले, अर्थात् विष्णु"},
+    "literal": {"en": "having four forms, having four fangs, having four arms", "hi": "चार रूपों वाले, चार दाढ़ों वाले, चार भुजाओं वाले"},
+    "epithet": true,
+    "notes": {"en": "One display word holding three names: caturvyūhaḥ, caturdaṃṣṭraḥ, caturbhujaḥ.", "hi": "एक ही शब्द में तीन नाम: चतुर्व्यूहः, चतुर्दंष्ट्रः, चतुर्भुजः।"},
+    "alternatives": [
+     {
+      "reading": {"en": "He who has four horns (for caturdaṃṣṭra)", "hi": "चार सींगों वाले (चतुर्दंष्ट्र का दूसरा अर्थ)"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 139) also allows 'of four horns', citing Ṛgveda 4.58.3; its first sense is the four fangs of the Man-lion, as in gita-press-vishnu-sahasranama-hindi and swami-krishnananda-vishnu-sahasranama."
+     },
+     {
+      "reading": {"en": "He who has four arrays: coming forth, staying, ending and guarding (for caturvyūha)", "hi": "उत्पत्ति, स्थिति, नाश और रक्षा रूप चार व्यूहों वाले"},
+      "note": "gita-press-vishnu-sahasranama-hindi (name 138); sastry-1927-vishnu-sahasranama-shankara-bhashya instead names the four forms Vāsudeva, Saṅkarṣaṇa, Pradyumna and Aniruddha."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-caturvyuha",
+     "mw-caturdamshtra",
+     "mw-caturbhuja",
+     "mw-vyuha",
+     "mw-bhuja",
+     "mw-catur",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "लोकाध्यक्षः",
+    "iast": "lokādhyakṣaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "लोकाध्यक्ष", "iast": "lokādhyakṣa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "सुराध्यक्षः",
+    "iast": "surādhyakṣaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सुराध्यक्ष", "iast": "surādhyakṣa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "धर्माध्यक्षः",
+    "iast": "dharmādhyakṣaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "धर्माध्यक्ष", "iast": "dharmādhyakṣa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "कृताकृतः",
+    "iast": "kṛtākṛtaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "कृताकृत", "iast": "kṛtākṛta"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "चतुरात्मा",
+    "iast": "caturātmā",
+    "morph": {"type": "subanta", "stem": {"sa": "चतुरात्मन्", "iast": "caturātman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "चतुर्व्यूहः",
+    "iast": "caturvyūhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "चतुर्व्यूह", "iast": "caturvyūha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "चतुर्दंष्ट्रः",
+    "iast": "caturdaṃṣṭraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "चतुर्दंष्ट्र", "iast": "caturdaṃṣṭra"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "चतुर्भुजः",
+    "iast": "caturbhujaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "चतुर्भुज", "iast": "caturbhuja"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "compounds": {
+   "c1": {"members": ["w1"], "iast": "loka-adhyakṣa", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "लोकानाम् अध्यक्षः", "meaning": {"en": "the overseer of the worlds", "hi": "लोकों के अध्यक्ष"}},
+   "c2": {"members": ["w2"], "iast": "sura-adhyakṣa", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "सुराणाम् अध्यक्षः", "meaning": {"en": "the overseer of the gods", "hi": "देवताओं के अध्यक्ष"}},
+   "c3": {"members": ["w3"], "iast": "dharma-adhyakṣa", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "धर्मस्य अध्यक्षः", "meaning": {"en": "the overseer of dharma", "hi": "धर्म के अध्यक्ष"}},
+   "c4": {
+    "members": ["w4"],
+    "iast": "kṛta-a-kṛta",
+    "type": "karmadhāraya",
+    "structure": "(kṛta-(a-kṛta))",
+    "vigraha": "कृतश्च असौ अकृतश्च",
+    "meaning": {"en": "He who is both made and unmade", "hi": "जो कृत भी हैं और अकृत भी"},
+    "note": {
+     "en": "Two opposite words joined to describe one bearer: made, and also not made. a-kṛta is itself 'not made' (a- = not).",
+     "hi": "दो उलटे शब्द एक ही के लिए जुड़े हैं: बने हुए भी, और न बने भी। अ-कृत स्वयं 'न बना हुआ' है (अ- = नहीं)।"
+    }
+   },
+   "c5": {
+    "members": ["w5"],
+    "iast": "catur-ātman",
+    "type": "bahuvrīhi",
+    "subtype": "samānādhikaraṇa",
+    "vigraha": "चत्वार आत्मानो यस्य सः",
+    "meaning": {"en": "He whose self is fourfold", "hi": "जिनका स्वरूप चार प्रकार का है"}
+   },
+   "c6": {
+    "members": ["w6"],
+    "iast": "catur-vyūha",
+    "type": "bahuvrīhi",
+    "subtype": "samānādhikaraṇa",
+    "vigraha": "चत्वारो व्यूहा यस्य सः",
+    "meaning": {"en": "He who has four forms", "hi": "जिनके चार व्यूह (रूप) हैं"}
+   },
+   "c7": {
+    "members": ["w6"],
+    "iast": "catur-daṃṣṭra",
+    "type": "bahuvrīhi",
+    "subtype": "samānādhikaraṇa",
+    "vigraha": "चतस्रो दंष्ट्रा यस्य सः",
+    "meaning": {"en": "He who has four fangs", "hi": "जिनकी चार दाढ़ें हैं"},
+    "note": {
+     "en": "daṃṣṭrā 'fang' ends in -ā; at the end of a name describing a male bearer it takes the short form daṃṣṭra.",
+     "hi": "दंष्ट्रा 'दाढ़' आकारान्त है; पुरुष का वर्णन करने वाले नाम के अन्त में यह छोटा रूप 'दंष्ट्र' लेता है।"
+    }
+   },
+   "c8": {
+    "members": ["w6"],
+    "iast": "catur-bhuja",
+    "type": "bahuvrīhi",
+    "subtype": "samānādhikaraṇa",
+    "vigraha": "चत्वारो भुजा यस्य सः",
+    "meaning": {"en": "He who has four arms", "hi": "जिनकी चार भुजाएँ हैं"}
+   }
+  }
+ }
+}

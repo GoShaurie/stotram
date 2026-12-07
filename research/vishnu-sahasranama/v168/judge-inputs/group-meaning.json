@@ -1,0 +1,372 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v168",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "परित्राणाय", "iast": "paritrāṇāya"},
+     {"id": "w2", "text": "साधूनां", "iast": "sādhūnāṃ"},
+     {"id": "w3", "text": "विनाशाय", "iast": "vināśāya"},
+     {"id": "w4", "text": "च", "iast": "ca"},
+     {"id": "w5", "text": "दुष्कृताम्", "iast": "duṣkṛtām"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "धर्मसंस्थापनार्थाय", "iast": "dharmasaṃsthāpanārthāya"},
+     {"id": "w7", "text": "सम्भवामि", "iast": "sambhavāmi"},
+     {"id": "w8", "text": "युगे", "iast": "yuge"},
+     {"id": "w9", "text": "युगे", "iast": "yuge"}
+    ],
+    "end": "॥ १६८ ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w6"],
+    "iast": "dharma-saṃsthāpana-arthāya",
+    "type": "tatpuruṣa",
+    "subtype": "caturthī",
+    "structure": "((dharma-saṃsthāpana)-artha)",
+    "vigraha": "धर्मस्य संस्थापनं धर्मसंस्थापनम्, तदर्थं धर्मसंस्थापनार्थम्, तस्मै",
+    "meaning": {"en": "for the sake of setting dharma firmly in place", "hi": "धर्म को दृढ़ता से स्थापित करने के लिए"},
+    "note": {
+     "en": "dharma-saṃsthāpana is 'the firm setting-up of dharma'; artha 'purpose, sake' at the end, with the ending -āya, turns the whole into 'for the sake of' it.",
+     "hi": "धर्म-संस्थापन का अर्थ है 'धर्म की दृढ़ स्थापना'; अन्त में अर्थ 'प्रयोजन' और '-आय' अन्त मिलकर पूरे पद को 'उसके लिए' बना देते हैं।"
+    }
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "परित्राणाय",
+    "iast": "paritrāṇāya",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "परित्राण", "iast": "paritrāṇa"},
+     "gender": "neuter",
+     "case": "dative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "त्रै", "iast": "trai", "gana": 1}, "prefixes": ["pari"], "suffix": "lyuṭ"}
+    },
+    "role": "sampradāna",
+    "head": "p7"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "साधूनाम्",
+    "iast": "sādhūnām",
+    "morph": {"type": "subanta", "stem": {"sa": "साधु", "iast": "sādhu"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+    "role": "sambandha",
+    "head": "p1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "विनाशाय",
+    "iast": "vināśāya",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "विनाश", "iast": "vināśa"},
+     "gender": "masculine",
+     "case": "dative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "नश्", "iast": "naś", "gana": 4}, "prefixes": ["vi"], "suffix": "ghañ"}
+    },
+    "role": "sampradāna",
+    "head": "p7"
+   },
+   {"id": "p4", "words": ["w4"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "दुष्कृताम्",
+    "iast": "duṣkṛtām",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "दुष्कृत्", "iast": "duṣkṛt"},
+     "gender": "masculine",
+     "case": "genitive",
+     "number": "plural",
+     "krt": {"dhatu": {"sa": "कृ", "iast": "kṛ", "gana": 8}, "prefixes": ["dus"], "suffix": "kvip"}
+    },
+    "role": "sambandha",
+    "head": "p3"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "धर्मसंस्थापनार्थाय",
+    "iast": "dharmasaṃsthāpanārthāya",
+    "morph": {"type": "subanta", "stem": {"sa": "धर्मसंस्थापनार्थ", "iast": "dharmasaṃsthāpanārtha"}, "gender": "masculine", "case": "dative", "number": "singular"},
+    "role": "sampradāna",
+    "head": "p7"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "सम्भवामि",
+    "iast": "sambhavāmi",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": ["sam"], "lakara": "laṭ", "prayoga": "kartari", "person": 1, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "युगे",
+    "iast": "yuge",
+    "morph": {"type": "subanta", "stem": {"sa": "युग", "iast": "yuga"}, "gender": "neuter", "case": "locative", "number": "singular"},
+    "role": "adhikaraṇa",
+    "head": "p7"
+   },
+   {
+    "id": "p9",
+    "words": ["w9"],
+    "sa": "युगे",
+    "iast": "yuge",
+    "morph": {"type": "subanta", "stem": {"sa": "युग", "iast": "yuga"}, "gender": "neuter", "case": "locative", "number": "singular"},
+    "role": "adhikaraṇa",
+    "head": "p7"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "परित्राणाय", "iast": "paritrāṇāya"}],
+    "components": [
+     {
+      "sa": "परित्राण",
+      "iast": "paritrāṇa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "त्रै", "iast": "trai", "gana": 1, "prefixes": ["pari"], "gloss": {"en": "to protect", "hi": "रक्षा करना"}},
+      "formation": "pari + √trai + lyuṭ (action noun)",
+      "sense": {"dict": "mw", "headword": "paritrāṇa", "gloss": "rescue, preservation, deliverance, protection"},
+      "meaning": {"en": "protection", "hi": "रक्षा"}
+     }
+    ],
+    "meaning": {"en": "for the protection, to protect", "hi": "रक्षा के लिए"},
+    "confidence": "high",
+    "sources": ["mw-paritrana", "mw-trai", "bhagavad-gita-4-8", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "साधूनाम्", "iast": "sādhūnām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m is written as ṃ before the v of the next word (vināśāya): sādhūnām → sādhūnāṃ.", "hi": "अगले शब्द (विनाशाय) के 'व' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: साधूनाम् → साधूनां।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "साधु",
+      "iast": "sādhu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "साधु", "iast": "sādhu"},
+      "sense": {"dict": "mw", "headword": "sādhu", "gloss": "a good or virtuous or honest man"},
+      "meaning": {"en": "good person", "hi": "सज्जन"}
+     }
+    ],
+    "meaning": {"en": "of the good", "hi": "सज्जनों की"},
+    "alternatives": [
+     {"reading": {"en": "of those who keep to the right path", "hi": "सन्मार्ग पर चलने वालों की"}, "note": "bhagavad-gita-4-8: Śaṅkara's Gītā-bhāṣya glosses साधूनां as सन्मार्गस्थानाम्."},
+     {"reading": {"en": "of the saints, the devotees", "hi": "साधुओं की, भक्तों की"}, "note": "bhagavad-gita-4-8: Ramsukhdas renders साधुओं-(भक्तों-)."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-sadhu", "bhagavad-gita-4-8", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "विनाशाय", "iast": "vināśāya"}],
+    "components": [
+     {
+      "sa": "विनाश",
+      "iast": "vināśa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "नश्", "iast": "naś", "gana": 4, "prefixes": ["vi"], "gloss": {"en": "to perish", "hi": "नष्ट होना"}},
+      "formation": "vi + √naś + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "vināśa", "gloss": "utter loss, annihilation, destruction"},
+      "meaning": {"en": "destruction", "hi": "विनाश"}
+     }
+    ],
+    "meaning": {"en": "for the destruction, to destroy", "hi": "विनाश के लिए"},
+    "confidence": "high",
+    "sources": ["mw-vinasha", "mw-nash", "bhagavad-gita-4-8", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "च", "iast": "ca"}],
+    "meaning": {"en": "and (joins 'to protect' and 'to destroy')", "hi": "और ('रक्षा' और 'विनाश' को जोड़ता है)"},
+    "confidence": "high",
+    "sources": ["bhagavad-gita-4-8", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "vishnu-sahasranama/v7/w4"
+   },
+   "w5": {
+    "padaccheda": [{"sa": "दुष्कृताम्", "iast": "duṣkṛtām"}],
+    "sandhi": [
+     {
+      "name": "ṣatva",
+      "rule": "s + k → ṣ + k",
+      "explanation": {"en": "The s of dus 'badly' becomes ṣ before the k of kṛt 'doer': dus + kṛt → duṣkṛt.", "hi": "दुस् 'बुरा' का 'स्' आगे के 'क' (कृत्) से पहले 'ष्' बन जाता है: दुस् + कृत् → दुष्कृत्।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "दुष्कृत्",
+      "iast": "duṣkṛt",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "prefixes": ["dus"], "gloss": {"en": "to do", "hi": "करना"}},
+      "formation": "dus + √kṛ + kvip (one who does)",
+      "sense": {"dict": "mw", "headword": "duṣkṛt", "gloss": "acting wickedly, criminal, evil-doer"},
+      "meaning": {"en": "wrongdoer", "hi": "दुष्कर्मी"}
+     }
+    ],
+    "meaning": {"en": "of those who do wrong", "hi": "बुरा करने वालों के"},
+    "confidence": "high",
+    "sources": ["mw-dushkrt", "mw-kr", "bhagavad-gita-4-8", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "धर्म", "iast": "dharma"}, {"sa": "संस्थापन", "iast": "saṃsthāpana"}, {"sa": "अर्थाय", "iast": "arthāya"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The m of the prefix sam is written as ṃ before the s of sthāpana: sam + sthāpana → saṃsthāpana.",
+       "hi": "उपसर्ग सम् का 'म्' स्थापन के 'स' से पहले अनुस्वार बन जाता है: सम् + स्थापन → संस्थापन।"
+      }
+     },
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "The final a of saṃsthāpana and the first a of artha merge into one long ā: saṃsthāpana + artha → saṃsthāpanārtha.",
+       "hi": "संस्थापन का अन्तिम 'अ' और अर्थ का पहला 'अ' मिलकर दीर्घ 'आ' बनते हैं: संस्थापन + अर्थ → संस्थापनार्थ।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "धर्म",
+      "iast": "dharma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "धर्म", "iast": "dharma"},
+      "sense": {"dict": "mw", "headword": "dharma", "gloss": "right, justice; virtue, religion"},
+      "meaning": {"en": "dharma", "hi": "धर्म"}
+     },
+     {
+      "sa": "संस्थापन",
+      "iast": "saṃsthāpana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "स्था", "iast": "sthā", "gana": 1, "prefixes": ["sam"], "gloss": {"en": "to make stand, to set up", "hi": "स्थापित करना"}},
+      "formation": "sam + √sthā, causative sthāpaya- + lyuṭ (action noun)",
+      "sense": {"dict": "mw", "headword": "saṃsthāpana", "gloss": "fixing, setting up; establishment"},
+      "meaning": {"en": "establishing", "hi": "स्थापना"}
+     },
+     {
+      "sa": "अर्थ",
+      "iast": "artha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अर्थ", "iast": "artha"},
+      "sense": {"dict": "mw", "headword": "artha", "gloss": "aim, purpose; for the sake of"},
+      "meaning": {"en": "sake", "hi": "के लिए"}
+     }
+    ],
+    "meaning": {"en": "for the sake of setting dharma firmly in place", "hi": "धर्म को दृढ़ता से स्थापित करने के लिए"},
+    "aside": {
+     "en": "*Dharma* is what is right, the order that holds things together; its many senses are opened up at [verse 9](#v9-a1). *Sam-* adds 'firmly, fully' to the setting up.",
+     "hi": "*धर्म* वह है जो सही है, वह व्यवस्था जो सबको थामे रखती है; इसके कई अर्थ [श्लोक ९](#v9-a1) में खुलते हैं। *सम्-* स्थापना में 'दृढ़ता से, पूरी तरह' जोड़ता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "for the firm re-establishment of righteousness", "hi": "धर्म की फिर से दृढ़ स्थापना के लिए"},
+      "note": "swami-krishnananda-vishnu-sahasranama renders 'firm re-establishment'; Śaṅkara (bhagavad-gita-4-8) glosses धर्मस्य सम्यक् स्थापनं."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-dharma", "mw-samsthapana", "mw-sthaa", "mw-artha", "bhagavad-gita-4-8", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "सम्भवामि", "iast": "sambhavāmi"}],
+    "components": [
+     {
+      "sa": "सम्भवामि",
+      "iast": "sambhavāmi",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["sam"], "gloss": {"en": "to be born, to come into being", "hi": "जन्म लेना, उत्पन्न होना"}},
+      "formation": "laṭ, kartari, 1st person singular, parasmaipada",
+      "sense": {"dict": "mw", "headword": "sambhū", "gloss": "to be born or produced from, arise, spring up"},
+      "meaning": {"en": "I am born", "hi": "मैं जन्म लेता हूँ"}
+     }
+    ],
+    "meaning": {"en": "I (the Lord) am born", "hi": "मैं (भगवान) जन्म लेता हूँ"},
+    "alternatives": [
+     {
+      "reading": {"en": "I manifest Myself", "hi": "मैं प्रकट होता हूँ"},
+      "note": "bhagavad-gita-4-8: Gambhirananda (Śaṅkara's text) 'I manifest Myself'; Ramsukhdas 'प्रकट हुआ करता हूँ'. Sivananda and Krishnananda: 'am born' / 'manifest myself'."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-sambhu", "mw-bhu", "bhagavad-gita-4-8", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "युगे", "iast": "yuge"}],
+    "components": [
+     {
+      "sa": "युग",
+      "iast": "yuga",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "युग", "iast": "yuga"},
+      "sense": {"dict": "mw", "headword": "yuga", "gloss": "an age of the world"},
+      "meaning": {"en": "age", "hi": "युग"}
+     }
+    ],
+    "meaning": {"en": "in (every) age", "hi": "(हर) युग में"},
+    "aside": {"en": "A *yuga* is an age of the world; the four ages come round in turn ([verse 62](#v62-a1)).", "hi": "*युग* संसार का एक काल है; चारों युग बारी-बारी से आते हैं ([श्लोक ६२](#v62-a1))।"},
+    "confidence": "high",
+    "sources": ["mw-yuga", "bhagavad-gita-4-8", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "युगे", "iast": "yuge"}],
+    "components": [
+     {
+      "sa": "युग",
+      "iast": "yuga",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "युग", "iast": "yuga"},
+      "sense": {"dict": "mw", "headword": "yuga", "gloss": "an age of the world"},
+      "meaning": {"en": "age", "hi": "युग"}
+     }
+    ],
+    "meaning": {"en": "in age after age, i.e. in every age", "hi": "युग-युग में, अर्थात् हर युग में"},
+    "notes": {
+     "en": "The word is said twice on purpose: repeating it means 'each, every'. The tradition explains yuge yuge as pratiyugam, 'in every age'.",
+     "hi": "शब्द जान-बूझकर दो बार कहा गया है: दोहराने का अर्थ है 'हर एक'। परम्परा युगे युगे को प्रतियुगम्, 'हर युग में', समझाती है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-yuga", "bhagavad-gita-4-8", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

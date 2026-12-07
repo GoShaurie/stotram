@@ -1,0 +1,702 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {"id": "mahabharata-anushasana-149", "name": "Mahābhārata, Anuśāsana Parva 149 (critical edition 13.135)", "kind": "text", "ancient": true},
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "mw-catur",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'catur' (SLP1 key: catur)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=catur"
+   },
+   {
+    "id": "mw-ashraya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āśraya' (SLP1 key: ASraya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ASraya"
+   },
+   {
+    "id": "mw-shri",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śri' (SLP1 key: Sri)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Sri"
+   },
+   {
+    "id": "mw-aksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'akṣa' (SLP1 key: akza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=akza"
+   },
+   {
+    "id": "mw-upari",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'upari' (SLP1 key: upari)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=upari"
+   },
+   {
+    "id": "mw-candra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'candra' (SLP1 key: candra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=candra"
+   },
+   {
+    "id": "mw-ayata",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āyata' (SLP1 key: Ayata)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Ayata"
+   },
+   {
+    "id": "mw-shrivatsa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrīvatsa' (SLP1 key: SrIvatsa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrIvatsa"
+   },
+   {
+    "id": "mw-shyama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śyāma' (SLP1 key: SyAma)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SyAma"
+   },
+   {
+    "id": "mw-vakshas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vakṣas' (SLP1 key: vakzas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vakzas"
+   },
+   {
+    "id": "mw-alamkrta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'alaṃkṛta' (SLP1 key: alaMkfta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=alaMkfta"
+   },
+   {
+    "id": "mw-asina",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āsīna' (SLP1 key: AsIna)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=AsIna"
+   },
+   {
+    "id": "mw-candranana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'candrānana' (SLP1 key: candrAnana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=candrAnana"
+   },
+   {
+    "id": "mw-caturbahu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'caturbāhu' (SLP1 key: caturbAhu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=caturbAhu"
+   },
+   {
+    "id": "mw-chaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'chāyā' (SLP1 key: CAyA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=CAyA"
+   },
+   {
+    "id": "mw-krshna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛṣṇa' (SLP1 key: kfzRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kfzRa"
+   },
+   {
+    "id": "mw-parijata",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pārijāta' (SLP1 key: pArijAta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pArijAta"
+   },
+   {
+    "id": "mw-rukmini",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'rukmiṇī' (SLP1 key: rukmiRI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=rukmiRI"
+   },
+   {
+    "id": "mw-satyabhama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'satyabhāmā' (SLP1 key: satyaBAmA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=satyaBAmA"
+   },
+   {
+    "id": "mw-ambuda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ambuda' (SLP1 key: ambuda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ambuda"
+   },
+   {
+    "id": "mw-anana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ānana' (SLP1 key: Anana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Anana"
+   },
+   {
+    "id": "mw-ankita",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aṅkita' (SLP1 key: aNkita)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aNkita"
+   },
+   {
+    "id": "mw-bahu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bāhu' (SLP1 key: bAhu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=bAhu"
+   },
+   {
+    "id": "mw-hema",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'hema' (SLP1 key: hema)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=hema"
+   },
+   {
+    "id": "mw-sahita",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sahita' (SLP1 key: sahita)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sahita"
+   },
+   {
+    "id": "mw-simhasana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'siṃhāsana' (SLP1 key: siMhAsana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=siMhAsana"
+   },
+   {
+    "id": "mw-aas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ās' (SLP1 key: As)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=As"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v29",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "छायायां", "iast": "chāyāyāṃ"}, {"id": "w2", "text": "पारिजातस्य", "iast": "pārijātasya"}, {"id": "w3", "text": "हेमसिंहासनोपरि", "iast": "hemasiṃhāsanopari"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {"words": [{"id": "w4", "text": "आसीनमम्बुदश्याममायताक्षमलङ्कृतम्", "iast": "āsīnamambudaśyāmamāyatākṣamalaṅkṛtam"}], "end": "।", "pada_count": 2},
+   {
+    "words": [{"id": "w5", "text": "चन्द्राननं", "iast": "candrānanaṃ"}, {"id": "w6", "text": "चतुर्बाहुं", "iast": "caturbāhuṃ"}, {"id": "w7", "text": "श्रीवत्साङ्कितवक्षसम्", "iast": "śrīvatsāṅkitavakṣasam"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w8", "text": "रुक्मिणीसत्यभामाभ्यां", "iast": "rukmiṇīsatyabhāmābhyāṃ"}, {"id": "w9", "text": "सहितं", "iast": "sahitaṃ"}, {"id": "w10", "text": "कृष्णमाश्रये", "iast": "kṛṣṇamāśraye"}],
+    "end": "॥ २९ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1", "w2"],
+    "kind": "context",
+    "body": {
+     "en": "Which tree throws this shade? The *pārijāta* is the coral tree: it drops its leaves and then covers itself in large crimson flowers. It is also one of the five trees of paradise. It rose from the ocean when the ocean was churned ([verse 26](#v26-a3)), Indra took it for his heaven, and later Kṛṣṇa took it from Indra. So the throne stands in the shade of a tree from heaven, taken by the very One who sits beneath it.",
+     "hi": "यह छाया किस वृक्ष की है? *पारिजात* मूँगा-वृक्ष है: पत्ते झड़ने के बाद यह बड़े-बड़े गहरे लाल फूलों से ढक जाता है। यह स्वर्ग के पाँच वृक्षों में से भी एक है। समुद्र-मन्थन में यह समुद्र से निकला ([श्लोक २६](#v26-a3)), इन्द्र इसे अपने स्वर्ग में ले गए, और बाद में कृष्ण इसे इन्द्र से ले आए। इसलिए सिंहासन एक स्वर्गीय वृक्ष की छाया में है, जिसे वही ले आए जो उसके नीचे बैठे हैं।"
+    },
+    "citations": [
+     {"source": "mw-parijata", "locator": "MW pārijāta, p. 620", "quote": "covered with large crimson flowers"},
+     {"source": "mw-parijata", "locator": "MW pārijāta, p. 620", "quote": "N. of one of the 5 trees of paradise"},
+     {"source": "mw-parijata", "locator": "MW pārijāta, p. 620", "quote": "produced at the churning of the ocean"},
+     {"source": "mw-chaya", "locator": "MW chāyā, p. 406", "quote": "shade, shadow, a shady place"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w4"],
+    "kind": "context",
+    "body": {
+     "en": "*Ambu-da* means 'water-giver': the rain cloud. *Śyāma* is dark, blue-black, and a dark skin was counted a mark of beauty. So He is dark the way a cloud heavy with rain is dark, a darkness that brings water. The name at the end of the verse says it again: *kṛṣṇa* itself means black or dark blue. [Verse 26](#v26-a1) paints Viṣṇu with the same cloud.",
+     "hi": "*अम्बु-द* का अर्थ है 'जल देने वाला': वर्षा का बादल। *श्याम* है साँवला, नीला-काला, और साँवला रंग सुन्दरता का चिह्न माना जाता था। तो वे वैसे साँवले हैं जैसे वर्षा से भरा बादल, ऐसा साँवलापन जो जल लाता है। श्लोक के अन्त का नाम यही फिर कहता है: *कृष्ण* शब्द का अर्थ ही है काला या गहरा नीला। [श्लोक २६](#v26-a1) भी विष्णु को इसी बादल के रंग में दिखाता है।"
+    },
+    "citations": [
+     {"source": "mw-ambuda", "locator": "MW ambuda, p. 83", "quote": "‘giving water’, a cloud"},
+     {"source": "mw-shyama", "locator": "MW śyāma, p. 1094", "quote": "considered a mark of beauty"},
+     {"source": "mw-krshna", "locator": "MW kṛṣṇa, p. 306", "quote": "black, dark, dark-blue"}
+    ],
+    "confidence": "high"
+   },
+   {
+    "id": "a3",
+    "refs": ["w8", "w9"],
+    "kind": "context",
+    "body": {
+     "en": "Two queens sit with Him. Rukmiṇī was the daughter of Bhīṣmaka, promised by her father to Śiśupāla, but she loved Kṛṣṇa in secret. With Balarāma's help He defeated her brother Rukmin in battle and carried her off. Later tradition sees her as Lakṣmī herself. Satyabhāmā, 'she whose light is true', was the daughter of Satrājit and one of Kṛṣṇa's eight wives.",
+     "hi": "उनके साथ दो रानियाँ बैठी हैं। रुक्मिणी भीष्मक की बेटी थीं; पिता ने उनका विवाह शिशुपाल से तय किया था, पर वे मन ही मन कृष्ण से प्रेम करती थीं। बलराम की सहायता से कृष्ण ने उनके भाई रुक्मी को युद्ध में हराया और उन्हें ले गए। बाद की परम्परा उन्हें स्वयं लक्ष्मी मानती है। सत्यभामा, 'जिनकी आभा सच्ची है', सत्राजित की बेटी और कृष्ण की आठ पत्नियों में से एक थीं।"
+    },
+    "citations": [
+     {"source": "mw-rukmini", "locator": "MW rukmiṇī, p. 882", "quote": "a secret lover of Kṛṣṇa"},
+     {"source": "mw-rukmini", "locator": "MW rukmiṇī, p. 882", "quote": "in later mythology is identified with Lakṣmī"},
+     {"source": "mw-satyabhama", "locator": "MW satyabhāmā, p. 1136", "quote": "one of the eight wives of Kṛṣṇa"}
+    ],
+    "confidence": "high"
+   },
+   {
+    "id": "a4",
+    "refs": ["w10"],
+    "kind": "context",
+    "body": {
+     "en": "The verse opens in shade and closes in shelter. Its first word, *chāyā*, is shade, and it can also mean shelter or protection. Its last, *āśraye*, comes from *śri*, 'to lean', the same old word as English 'lean': I lean on Him, I go to Him for refuge. Between the two stands the whole picture, so the cool shade of the tree and the refuge of the devotee frame Kṛṣṇa on both sides.",
+     "hi": "श्लोक छाया से शुरू होता है और शरण पर पूरा होता है। पहला शब्द *छाया* है, जिसका अर्थ छाँव भी है और आश्रय या रक्षा भी। अन्तिम शब्द *आश्रये* 'श्रि' (टिकना, सहारा लेना) से बना है, जो अंग्रेज़ी 'lean' का ही पुराना सम्बन्धी है: मैं उन पर टिकता हूँ, उनकी शरण जाता हूँ। दोनों के बीच पूरा चित्र है, इसलिए वृक्ष की शीतल छाया और भक्त की शरण दोनों ओर से कृष्ण को घेरे हुए हैं।"
+    },
+    "citations": [
+     {"source": "mw-chaya", "locator": "MW chāyā, p. 406", "quote": "shelter, protection"},
+     {"source": "mw-shri", "locator": "MW śri, p. 1098", "quote": "resort or have recourse to (for help or refuge)"},
+     {"source": "mw-shri", "locator": "MW śri, p. 1098", "quote": "Eng. lean"},
+     {"source": "mw-ashraya", "locator": "MW āśraya, p. 158", "quote": "place of refuge, shelter"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [{"refs": ["w1"], "text": "In the shade"}, {"refs": ["w2"], "text": "of the pārijāta tree,"}, {"refs": ["w3"], "text": "on a golden throne,"}],
+     [{"refs": ["w4"], "text": "seated, dark as a rain cloud, with long eyes, adorned,"}],
+     [{"refs": ["w5"], "text": "moon-faced,"}, {"refs": ["w6"], "text": "four-armed,"}, {"refs": ["w7"], "text": "His chest marked with the Śrīvatsa,"}],
+     [{"refs": ["w8"], "text": "with Rukmiṇī and Satyabhāmā"}, {"refs": ["w9"], "text": "beside Him:"}, {"refs": ["w10"], "text": "in that Kṛṣṇa I take refuge."}]
+    ],
+    "bhavartha": "Under the pārijāta tree, in its shade, stands a golden throne, and on it sits Kṛṣṇa: dark as a cloud full of rain, His eyes long, His face bright as the moon, four arms, the Śrīvatsa on His chest, adorned, with Rukmiṇī and Satyabhāmā beside Him. In this Kṛṣṇa I take refuge."
+   },
+   "hi": {
+    "lines": [
+     [{"refs": ["w2"], "text": "पारिजात वृक्ष की"}, {"refs": ["w1"], "text": "छाया में,"}, {"refs": ["w3"], "text": "सोने के सिंहासन पर"}],
+     [{"refs": ["w4"], "text": "विराजमान, बादल-से साँवले, बड़ी-बड़ी आँखों वाले, सजे हुए,"}],
+     [{"refs": ["w5"], "text": "चन्द्रमा-से मुख वाले,"}, {"refs": ["w6"], "text": "चार भुजाओं वाले,"}, {"refs": ["w7"], "text": "श्रीवत्स से अंकित वक्ष वाले,"}],
+     [{"refs": ["w8"], "text": "रुक्मिणी और सत्यभामा के"}, {"refs": ["w9"], "text": "साथ,"}, {"refs": ["w10"], "text": "उन कृष्ण की मैं शरण लेता हूँ।"}]
+    ],
+    "bhavartha": "पारिजात वृक्ष के नीचे, उसकी छाया में, सोने का सिंहासन है, और उस पर कृष्ण विराजमान हैं: वर्षा से भरे बादल-से साँवले, बड़ी-बड़ी आँखें, चन्द्रमा-सा उजला मुख, चार भुजाएँ, वक्ष पर श्रीवत्स, सजे हुए, और साथ में रुक्मिणी और सत्यभामा। इन्हीं कृष्ण की मैं शरण लेता हूँ।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "छायायाम्", "iast": "chāyāyām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m → ṃ before a consonant",
+      "explanation": {
+       "en": "The final m of chāyāyām becomes ṃ before the p of pārijātasya: chāyāyām + pārijātasya → chāyāyāṃ pārijātasya.",
+       "hi": "छायायाम् का अन्तिम 'म्' आगे के 'प' (पारिजातस्य) से पहले अनुस्वार बन जाता है: छायायाम् + पारिजातस्य → छायायां पारिजातस्य।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "छाया",
+      "iast": "chāyā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "छाया", "iast": "chāyā"},
+      "sense": {"dict": "mw", "headword": "chāyā", "gloss": "shade, shadow, a shady place"},
+      "meaning": {"en": "shade", "hi": "छाया"}
+     }
+    ],
+    "meaning": {"en": "in the shade", "hi": "छाया में"},
+    "confidence": "high",
+    "sources": ["mw-chaya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "पारिजातस्य", "iast": "pārijātasya"}],
+    "components": [
+     {
+      "sa": "पारिजात",
+      "iast": "pārijāta",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पारिजात", "iast": "pārijāta"},
+      "sense": {"dict": "mw", "headword": "pārijāta", "gloss": "the coral tree; one of the five trees of paradise"},
+      "meaning": {"en": "pārijāta tree", "hi": "पारिजात वृक्ष"}
+     }
+    ],
+    "meaning": {"en": "of the pārijāta tree, the coral tree of heaven", "hi": "पारिजात वृक्ष की, स्वर्ग के मूँगा-वृक्ष की"},
+    "confidence": "high",
+    "sources": ["mw-parijata", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "हेम", "iast": "hema"}, {"sa": "सिंहासन", "iast": "siṃhāsana"}, {"sa": "उपरि", "iast": "upari"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + u → o",
+      "explanation": {"en": "The final a of siṃhāsana and the u of upari merge into o: siṃhāsana + upari → siṃhāsanopari.", "hi": "सिंहासन का अन्तिम 'अ' और उपरि का 'उ' मिलकर 'ओ' बनते हैं: सिंहासन + उपरि → सिंहासनोपरि।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "हेम",
+      "iast": "hema",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "हेमन्", "iast": "heman"},
+      "sense": {"dict": "mw", "headword": "hema", "gloss": "gold"},
+      "meaning": {"en": "gold", "hi": "सोना"}
+     },
+     {
+      "sa": "सिंहासन",
+      "iast": "siṃhāsana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सिंहासन", "iast": "siṃhāsana"},
+      "sense": {"dict": "mw", "headword": "siṃhāsana", "gloss": "‘lion's-seat’, ‘king's seat’, ‘a throne’"},
+      "meaning": {"en": "throne", "hi": "सिंहासन"}
+     },
+     {
+      "sa": "उपरि",
+      "iast": "upari",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "उपरि", "iast": "upari"},
+      "sense": {"dict": "mw", "headword": "upari", "gloss": "over, above, upon, on"},
+      "meaning": {"en": "on", "hi": "ऊपर"}
+     }
+    ],
+    "meaning": {"en": "on a golden throne", "hi": "सोने के सिंहासन पर"},
+    "literal": {"en": "on top of a throne of gold", "hi": "सोने के सिंहासन के ऊपर"},
+    "notes": {
+     "en": "siṃhāsana is literally the 'lion seat', the seat of a king. hema stands for heman 'gold' at the start of a compound.",
+     "hi": "सिंहासन का शाब्दिक अर्थ है 'सिंह का आसन', राजा का आसन। समास के आरम्भ में 'हेमन्' (सोना) 'हेम' रूप लेता है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-hema", "mw-simhasana", "mw-upari", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "padaccheda": [
+     {"sa": "आसीनम्", "iast": "āsīnam"},
+     {"sa": "अम्बुद", "iast": "ambuda"},
+     {"sa": "श्यामम्", "iast": "śyāmam"},
+     {"sa": "आयत", "iast": "āyata"},
+     {"sa": "अक्षम्", "iast": "akṣam"},
+     {"sa": "अलङ्कृतम्", "iast": "alaṅkṛtam"}
+    ],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "The final a of āyata and the a of akṣa merge into one long ā: āyata + akṣam → āyatākṣam.", "hi": "आयत का अन्तिम 'अ' और अक्ष का 'अ' मिलकर दीर्घ 'आ' बनते हैं: आयत + अक्षम् → आयताक्षम्।"}
+     },
+     {
+      "name": "parasavarṇa",
+      "rule": "m + k → ṅ + k",
+      "explanation": {"en": "The m of alam becomes ṅ before the k of kṛta: alam + kṛtam → alaṅkṛtam.", "hi": "अलम् का 'म्' आगे के 'क' (कृत) से पहले 'ङ्' बन जाता है: अलम् + कृतम् → अलङ्कृतम्।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "आसीन",
+      "iast": "āsīna",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "आस्", "iast": "ās", "gana": 2, "gloss": {"en": "to sit", "hi": "बैठना"}},
+      "formation": "√ās + śānac (āna becomes īna after ās)",
+      "sense": {"dict": "mw", "headword": "āsīna", "gloss": "sitting, seated"},
+      "meaning": {"en": "seated", "hi": "बैठे हुए"}
+     },
+     {
+      "sa": "अम्बुद",
+      "iast": "ambuda",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अम्बुद", "iast": "ambuda"},
+      "sense": {"dict": "mw", "headword": "ambuda", "gloss": "‘giving water’, a cloud"},
+      "meaning": {"en": "rain cloud", "hi": "बादल"}
+     },
+     {
+      "sa": "श्याम",
+      "iast": "śyāma",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "श्याम", "iast": "śyāma"},
+      "sense": {"dict": "mw", "headword": "śyāma", "gloss": "black, dark-coloured, dark blue"},
+      "meaning": {"en": "dark", "hi": "साँवला"}
+     },
+     {
+      "sa": "आयत",
+      "iast": "āyata",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "यम्", "iast": "yam", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to stretch", "hi": "फैलाना"}},
+      "formation": "ā + √yam + kta",
+      "sense": {"dict": "mw", "headword": "āyata", "gloss": "extended, long"},
+      "meaning": {"en": "long", "hi": "बड़ी"}
+     },
+     {
+      "sa": "अक्ष",
+      "iast": "akṣa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अक्षि", "iast": "akṣi"},
+      "formation": "akṣi 'eye' takes the form akṣa at the end of a compound",
+      "sense": {"dict": "mw", "headword": "akṣa", "gloss": "the eye"},
+      "meaning": {"en": "eye", "hi": "आँख"}
+     },
+     {
+      "sa": "अलङ्कृत",
+      "iast": "alaṅkṛta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "prefixes": ["alam"], "gloss": {"en": "to make", "hi": "करना"}},
+      "formation": "alam + √kṛ + kta",
+      "sense": {"dict": "mw", "headword": "alaṃkṛta", "gloss": "adorned, decorated"},
+      "meaning": {"en": "adorned", "hi": "सजे हुए"}
+     }
+    ],
+    "meaning": {"en": "(Kṛṣṇa,) seated, dark as a rain cloud, long-eyed and adorned", "hi": "(कृष्ण को,) जो विराजमान हैं, बादल-से साँवले, बड़ी-बड़ी आँखों वाले और सजे हुए"},
+    "aside": {
+     "en": "*Āyata-akṣa*: eyes drawn long. The Lord's long eyes also open the lotus-eyed name of [verse 14](#v14-a3).",
+     "hi": "*आयत-अक्ष*: लम्बी, फैली आँखें। प्रभु की ये आँखें [श्लोक १४](#v14-a3) के कमल-नयन नाम में भी हैं।"
+    },
+    "notes": {
+     "en": "Four separate words written as one: āsīnam, ambuda-śyāmam, āyata-akṣam, alaṅkṛtam. All four end in -am and describe kṛṣṇam at the end of the verse.",
+     "hi": "चार अलग शब्द एक साथ लिखे गए हैं: आसीनम्, अम्बुद-श्यामम्, आयत-अक्षम्, अलङ्कृतम्। चारों '-अम्' पर समाप्त होते हैं और श्लोक के अन्त के 'कृष्णम्' का वर्णन करते हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-asina", "mw-aas", "mw-ambuda", "mw-shyama", "mw-ayata", "mw-aksha", "mw-alamkrta", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "चन्द्र", "iast": "candra"}, {"sa": "आननम्", "iast": "ānanam"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "The final a of candra and the ā of ānana merge into one long ā: candra + ānana → candrānana.", "hi": "चन्द्र का अन्तिम 'अ' और आनन का 'आ' मिलकर दीर्घ 'आ' बनते हैं: चन्द्र + आनन → चन्द्रानन।"}
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m → ṃ before a consonant",
+      "explanation": {
+       "en": "The final m becomes ṃ before the c of caturbāhum: candrānanam + caturbāhum → candrānanaṃ caturbāhum.",
+       "hi": "अन्तिम 'म्' आगे के 'च' (चतुर्बाहुम्) से पहले अनुस्वार बन जाता है: चन्द्राननम् + चतुर्बाहुम् → चन्द्राननं चतुर्बाहुम्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "चन्द्र",
+      "iast": "candra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "चन्द्र", "iast": "candra"},
+      "sense": {"dict": "mw", "headword": "candra", "gloss": "the moon"},
+      "meaning": {"en": "moon", "hi": "चन्द्रमा"}
+     },
+     {
+      "sa": "आनन",
+      "iast": "ānana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "आनन", "iast": "ānana"},
+      "sense": {"dict": "mw", "headword": "ānana", "gloss": "the face"},
+      "meaning": {"en": "face", "hi": "मुख"}
+     }
+    ],
+    "meaning": {"en": "(Kṛṣṇa,) whose face is like the moon", "hi": "(कृष्ण को,) जिनका मुख चन्द्रमा जैसा है"},
+    "aside": {
+     "en": "*Candra* is the moon, and before that a word for 'shining': a face bright and lovely to look at, like the moon.",
+     "hi": "*चन्द्र* चन्द्रमा है, और मूल में इसका अर्थ है 'चमकता हुआ': चन्द्रमा जैसा उजला, देखने में सुन्दर मुख।"
+    },
+    "confidence": "high",
+    "sources": ["mw-candra", "mw-anana", "mw-candranana", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "चतुर्", "iast": "catur"}, {"sa": "बाहुम्", "iast": "bāhum"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m → ṃ before a consonant",
+      "explanation": {
+       "en": "The final m becomes ṃ before the ś of śrīvatsa: caturbāhum + śrīvatsa → caturbāhuṃ śrīvatsa.",
+       "hi": "अन्तिम 'म्' आगे के 'श' (श्रीवत्स) से पहले अनुस्वार बन जाता है: चतुर्बाहुम् + श्रीवत्स → चतुर्बाहुं श्रीवत्स।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "चतुर्",
+      "iast": "catur",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "चतुर्", "iast": "catur"},
+      "sense": {"dict": "mw", "headword": "catur", "gloss": "4"},
+      "meaning": {"en": "four", "hi": "चार"}
+     },
+     {
+      "sa": "बाहु",
+      "iast": "bāhu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "बाहु", "iast": "bāhu"},
+      "sense": {"dict": "mw", "headword": "bāhu", "gloss": "the arm"},
+      "meaning": {"en": "arm", "hi": "भुजा"}
+     }
+    ],
+    "meaning": {"en": "(Kṛṣṇa,) who has four arms", "hi": "(कृष्ण को,) जिनकी चार भुजाएँ हैं"},
+    "confidence": "high",
+    "sources": ["mw-catur", "mw-bahu", "mw-caturbahu", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "श्रीवत्स", "iast": "śrīvatsa"}, {"sa": "अङ्कित", "iast": "aṅkita"}, {"sa": "वक्षसम्", "iast": "vakṣasam"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "The final a of śrīvatsa and the a of aṅkita merge into one long ā: śrīvatsa + aṅkita → śrīvatsāṅkita.",
+       "hi": "श्रीवत्स का अन्तिम 'अ' और अङ्कित का 'अ' मिलकर दीर्घ 'आ' बनते हैं: श्रीवत्स + अङ्कित → श्रीवत्साङ्कित।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "श्रीवत्स",
+      "iast": "śrīvatsa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "श्रीवत्स", "iast": "śrīvatsa"},
+      "sense": {"dict": "mw", "headword": "śrīvatsa", "gloss": "a partic. mark or curl of hair on the breast of Viṣṇu or Kṛṣṇa"},
+      "meaning": {"en": "Śrīvatsa mark", "hi": "श्रीवत्स-चिह्न"}
+     },
+     {
+      "sa": "अङ्कित",
+      "iast": "aṅkita",
+      "pos": "participle",
+      "root": {"kind": "pratipadika", "sa": "अङ्कित", "iast": "aṅkita"},
+      "sense": {"dict": "mw", "headword": "aṅkita", "gloss": "marked, branded"},
+      "meaning": {"en": "marked", "hi": "अंकित"}
+     },
+     {
+      "sa": "वक्षस्",
+      "iast": "vakṣas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "वक्षस्", "iast": "vakṣas"},
+      "sense": {"dict": "mw", "headword": "vakṣas", "gloss": "the breast, bosom, chest"},
+      "meaning": {"en": "chest", "hi": "वक्ष"}
+     }
+    ],
+    "meaning": {"en": "(Kṛṣṇa,) whose chest is marked with the Śrīvatsa", "hi": "(कृष्ण को,) जिनका वक्ष श्रीवत्स-चिह्न से अंकित है"},
+    "aside": {
+     "en": "The *Śrīvatsa*, 'darling of Śrī', is the mark on the Lord's chest; its story is told at [verse 26](#verse-26).",
+     "hi": "*श्रीवत्स*, 'श्री का प्रिय', प्रभु के वक्ष का चिह्न है; इसकी कथा [श्लोक २६](#verse-26) में है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-shrivatsa", "mw-ankita", "mw-vakshas", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "compound": "c8",
+    "padaccheda": [{"sa": "रुक्मिणी", "iast": "rukmiṇī"}, {"sa": "सत्यभामाभ्याम्", "iast": "satyabhāmābhyām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m → ṃ before a consonant",
+      "explanation": {
+       "en": "The final m becomes ṃ before the s of sahitam: satyabhāmābhyām + sahitam → satyabhāmābhyāṃ sahitam.",
+       "hi": "अन्तिम 'म्' आगे के 'स' (सहितम्) से पहले अनुस्वार बन जाता है: सत्यभामाभ्याम् + सहितम् → सत्यभामाभ्यां सहितम्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "रुक्मिणी",
+      "iast": "rukmiṇī",
+      "pos": "proper noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "रुक्मिणी", "iast": "rukmiṇī"},
+      "sense": {"dict": "mw", "headword": "rukmiṇī", "gloss": "N. of a daughter of Bhīṣmaka and sister of Rukmin"},
+      "meaning": {"en": "Rukmiṇī", "hi": "रुक्मिणी"}
+     },
+     {
+      "sa": "सत्यभामा",
+      "iast": "satyabhāmā",
+      "pos": "proper noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "सत्यभामा", "iast": "satyabhāmā"},
+      "sense": {"dict": "mw", "headword": "satyabhāmā", "gloss": "N. of a daughter of Satrā-jit and one of the eight wives of Kṛṣṇa"},
+      "meaning": {"en": "Satyabhāmā", "hi": "सत्यभामा"}
+     }
+    ],
+    "meaning": {"en": "with Rukmiṇī and Satyabhāmā, two of Kṛṣṇa's queens", "hi": "रुक्मिणी और सत्यभामा, कृष्ण की दो रानियों के"},
+    "confidence": "high",
+    "sources": ["mw-rukmini", "mw-satyabhama", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "सहितम्", "iast": "sahitam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m → ṃ before a consonant",
+      "explanation": {"en": "The final m becomes ṃ before the k of kṛṣṇam: sahitam + kṛṣṇam → sahitaṃ kṛṣṇam.", "hi": "अन्तिम 'म्' आगे के 'क' (कृष्णम्) से पहले अनुस्वार बन जाता है: सहितम् + कृष्णम् → सहितं कृष्णम्।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "सहित",
+      "iast": "sahita",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "prefixes": ["sam"], "gloss": {"en": "to put", "hi": "रखना"}},
+      "formation": "sam + √dhā + kta (hita), with the m of sam dropped",
+      "sense": {"dict": "mw", "headword": "sahita", "gloss": "accompanied or attended by"},
+      "meaning": {"en": "together", "hi": "साथ"}
+     }
+    ],
+    "meaning": {"en": "(Kṛṣṇa,) accompanied by them", "hi": "(कृष्ण को,) जो उनके साथ हैं"},
+    "confidence": "high",
+    "sources": ["mw-sahita", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "कृष्णम्", "iast": "kṛṣṇam"}, {"sa": "आश्रये", "iast": "āśraye"}],
+    "components": [
+     {
+      "sa": "कृष्ण",
+      "iast": "kṛṣṇa",
+      "pos": "proper noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "कृष्ण", "iast": "kṛṣṇa"},
+      "sense": {"dict": "mw", "headword": "kṛṣṇa", "gloss": "N. of a celebrated Avatār of the god Viṣṇu"},
+      "meaning": {"en": "Kṛṣṇa", "hi": "कृष्ण"}
+     },
+     {
+      "sa": "आश्रये",
+      "iast": "āśraye",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "श्रि", "iast": "śri", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to lean on, to resort to", "hi": "सहारा लेना, शरण जाना"}},
+      "formation": "ā + √śri, present tense, 'I' form",
+      "sense": {"dict": "mw", "headword": "śri", "gloss": "to go to, approach, resort or have recourse to (for help or refuge)"},
+      "meaning": {"en": "I take refuge", "hi": "शरण लेता हूँ"}
+     }
+    ],
+    "meaning": {"en": "I take refuge in Kṛṣṇa", "hi": "मैं कृष्ण की शरण लेता हूँ"},
+    "notes": {"en": "The speaker is the one reciting: the -e ending of āśraye means 'I'.", "hi": "बोलने वाला पाठ करने वाला स्वयं है: 'आश्रये' का '-ए' अन्त 'मैं' बताता है।"},
+    "confidence": "high",
+    "sources": ["mw-krshna", "mw-shri", "mw-ashraya", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

@@ -1,0 +1,594 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "mw-dhara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhara' (SLP1 key: Dara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Dara"
+   },
+   {
+    "id": "mw-bhuti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhūti' (SLP1 key: BUti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BUti"
+   },
+   {
+    "id": "mw-asmad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'asmad' (SLP1 key: asmad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=asmad"
+   },
+   {
+    "id": "mw-ishvara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'īśvara' (SLP1 key: ISvara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ISvara"
+   },
+   {
+    "id": "mw-shrii",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrī' (SLP1 key: SrI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrI"
+   },
+   {
+    "id": "mw-krshna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛṣṇa' (SLP1 key: kfzRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kfzRa"
+   },
+   {
+    "id": "mw-yoga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yoga' (SLP1 key: yoga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yoga"
+   },
+   {
+    "id": "mw-dhruva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhruva' (SLP1 key: Druva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Druva"
+   },
+   {
+    "id": "mw-vijaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vijaya' (SLP1 key: vijaya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vijaya"
+   },
+   {
+    "id": "mw-dhanurdhara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhanurdhara' (SLP1 key: DanurDara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=DanurDara"
+   },
+   {
+    "id": "mw-dhanus",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhanus' (SLP1 key: Danus)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Danus"
+   },
+   {
+    "id": "mw-mati",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mati' (SLP1 key: mati)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mati"
+   },
+   {
+    "id": "bhagavad-gita-18-78",
+    "name": "Śrīmad Bhagavad Gītā 18.78, Gita Supersite, IIT Kanpur (now served as Heritage IITKanpur, heritage.iitk.ac.in): Sanskrit text with translations by Swami Sivananda (with word meanings), Swami Gambhirananda and Swami Ramsukhdas (Hindi), and Śaṅkara's Gītā-bhāṣya",
+    "kind": "text",
+    "url": "https://heritage.iitk.ac.in/SBG/18.78"
+   },
+   {
+    "id": "mw-niti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nīti' (SLP1 key: nIti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nIti"
+   },
+   {
+    "id": "mw-partha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pārtha' (SLP1 key: pArTa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pArTa"
+   },
+   {
+    "id": "mw-tatra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tatra' (SLP1 key: tatra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tatra"
+   },
+   {
+    "id": "mw-yatra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yatra' (SLP1 key: yatra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yatra"
+   },
+   {
+    "id": "mw-yogeshvara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yogeśvara' (SLP1 key: yogeSvara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yogeSvara"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v166",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "यत्र", "iast": "yatra"},
+     {"id": "w2", "text": "योगेश्वरः", "iast": "yogeśvaraḥ"},
+     {"id": "w3", "text": "कृष्णो", "iast": "kṛṣṇo"},
+     {"id": "w4", "text": "यत्र", "iast": "yatra"},
+     {"id": "w5", "text": "पार्थो", "iast": "pārtho"},
+     {"id": "w6", "text": "धनुर्धरः", "iast": "dhanurdharaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w7", "text": "तत्र", "iast": "tatra"},
+     {"id": "w8", "text": "श्रीर्विजयो", "iast": "śrīrvijayo"},
+     {"id": "w9", "text": "भूतिर्ध्रुवा", "iast": "bhūtirdhruvā"},
+     {"id": "w10", "text": "नीतिर्मतिर्मम", "iast": "nītirmatirmama"}
+    ],
+    "end": "॥ १६६ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1", "w2", "w3", "w4", "w5", "w6"],
+    "kind": "context",
+    "body": {
+     "en": "These are the last words of the Bhagavad Gītā (18.78), and the hymn takes them into its closing verses. The speaker is Sañjaya. *Yatra*, 'where', here means 'on whichever side' of the war: the side where Kṛṣṇa stands, the Lord of Yoga, and with Him Arjuna, son of Pṛthā, holding his bow, the Gāṇḍīva. Tradition calls Kṛṣṇa Lord of Yoga because the seed of every kind of yoga comes from Him. The verse is also called the Gītā in one verse.",
+     "hi": "ये भगवद्गीता (18.78) के अन्तिम शब्द हैं, और यह स्तोत्र इन्हें अपने समापन श्लोकों में ले लेता है। बोलने वाले संजय हैं। *यत्र*, 'जहाँ', का यहाँ अर्थ है युद्ध का 'जिस पक्ष में': वह पक्ष जहाँ योग के स्वामी कृष्ण खड़े हैं, और उनके साथ पृथा-पुत्र अर्जुन, हाथ में अपना धनुष गाण्डीव लिए। परम्परा कृष्ण को योगेश्वर इसलिए कहती है कि हर प्रकार के योग का बीज उन्हीं से निकलता है। इस श्लोक को 'एक श्लोक की गीता' भी कहा जाता है।"
+    },
+    "citations": [
+     {"source": "bhagavad-gita-18-78", "locator": "Bhagavad Gītā 18.78, Śaṅkara's Gītā-bhāṣya", "quote": "यत्र यस्मिन् पक्षे योगेश्वरः सर्वयोगानाम् ईश्वरः"},
+     {"source": "bhagavad-gita-18-78", "locator": "Bhagavad Gītā 18.78, Śaṅkara's Gītā-bhāṣya", "quote": "तत्प्रभवत्वात् सर्वयोगबीजस्य"},
+     {"source": "bhagavad-gita-18-78", "locator": "Bhagavad Gītā 18.78, Śaṅkara's Gītā-bhāṣya", "quote": "धनुर्धरः गाण्डीवधन्वा"},
+     {"source": "bhagavad-gita-18-78", "locator": "Bhagavad Gītā 18.78, Śaṅkara's Gītā-bhāṣya, closing colophon", "quote": "श्रीमद्भगवद्गीताशास्त्रं संपूर्णम्"},
+     {"source": "bhagavad-gita-18-78", "locator": "Bhagavad Gītā 18.78, Swami Sivananda, commentary", "quote": "This verse is called the Ekasloki Gita"},
+     {"source": "wikisource-vishnu-sahasranama-stotram", "locator": "phalaśruti śloka 29", "quote": "सञ्जय उवाच"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "vishnu_phala.html, phalaśruti verse 29", "quote": "Sanjaya said"},
+     {"source": "mw-partha", "locator": "MW pārtha, p. 621", "quote": "metron. of Yudhiṣṭhira or Bhīma-sena or Arjuna (esp. of the last"}
+    ],
+    "confidence": "high"
+   },
+   {
+    "id": "a2",
+    "refs": ["w8", "w9", "w10"],
+    "kind": "theology",
+    "body": {
+     "en": "Four gifts stand on that side. *Śrī* is good fortune and glory, and also Lakṣmī herself ([verse 149](#v149-a2)); *vijaya* is victory. *Bhūti* sounds close to *śrī*, and tradition tells them apart: *bhūti* is fortune that keeps growing and spreading. *Nīti* is the way one leads and acts, and *dhruvā* makes it firm, never failing. Then the verse ends quietly, on *matir mama*, 'my conviction': not a promise, but what the speaker firmly holds.",
+     "hi": "उस पक्ष में चार देनें हैं। *श्री* सौभाग्य और शोभा है, और स्वयं लक्ष्मी भी ([श्लोक 149](#v149-a2)); *विजय* जीत है। *भूति* *श्री* जैसी ही लगती है, पर परम्परा दोनों को अलग करती है: *भूति* वह सौभाग्य है जो बढ़ता और फैलता जाता है। *नीति* चलने और चलाने का ढंग है, और *ध्रुवा* उसे अटल बनाता है, जो कभी न चूके। फिर श्लोक शान्त स्वर में *मतिर्मम*, 'मेरा मत', पर रुकता है: यह वचन नहीं, बोलने वाले का दृढ़ विश्वास है।"
+    },
+    "citations": [
+     {"source": "bhagavad-gita-18-78", "locator": "Bhagavad Gītā 18.78, Śaṅkara's Gītā-bhāṣya", "quote": "श्रियो विशेषः विस्तारः भूतिः"},
+     {"source": "bhagavad-gita-18-78", "locator": "Bhagavad Gītā 18.78, Śaṅkara's Gītā-bhāṣya", "quote": "ध्रुवा अव्यभिचारिणी नीतिः नयः"},
+     {"source": "bhagavad-gita-18-78", "locator": "Bhagavad Gītā 18.78, Swami Ramsukhdas (Hindi)", "quote": "ऐसा मेरा मत है"},
+     {"source": "mw-shrii", "locator": "MW śrī, p. 1098", "quote": "N. of Lakṣmī"},
+     {"source": "mw-vijaya", "locator": "MW vijaya, p. 960", "quote": "victory, conquest, triumph"},
+     {"source": "mw-niti", "locator": "MW nīti, p. 565", "quote": "leading or bringing, guidance, management"},
+     {"source": "mw-mati", "locator": "MW mati, p. 783", "quote": "opinion, notion, idea, belief, conviction"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["w1"], "text": "Wherever"},
+      {"refs": ["w3"], "text": "Kṛṣṇa,"},
+      {"refs": ["w2"], "text": "the Lord of Yoga,"},
+      {"refs": ["x1"], "text": "is;"},
+      {"refs": ["w4"], "text": "wherever"},
+      {"refs": ["w5"], "text": "Arjuna, son of Pṛthā,"},
+      {"refs": ["w6"], "text": "the bowman,"},
+      {"refs": ["x2"], "text": "is:"}
+     ],
+     [
+      {"refs": ["w7"], "text": "there"},
+      {"refs": ["x3"], "text": "are"},
+      {"refs": ["w8"], "text": "good fortune, victory,"},
+      {"refs": ["w9"], "text": "prosperity and steady"},
+      {"refs": ["w10"], "text": "wise conduct;"},
+      {"refs": ["x4"], "text": "that is"},
+      {"refs": ["w10"], "text": "my conviction."}
+     ]
+    ],
+    "bhavartha": "Sañjaya says: on whichever side Kṛṣṇa, the Lord of Yoga, stands, and Arjuna with his bow, on that side are good fortune, victory, prosperity and wise conduct that never wavers. This is what I firmly hold."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["w1"], "text": "जहाँ"},
+      {"refs": ["w2"], "text": "योगेश्वर"},
+      {"refs": ["w3"], "text": "कृष्ण"},
+      {"refs": ["x1"], "text": "हैं,"},
+      {"refs": ["w4"], "text": "जहाँ"},
+      {"refs": ["w6"], "text": "धनुर्धारी"},
+      {"refs": ["w5"], "text": "पृथा-पुत्र अर्जुन"},
+      {"refs": ["x2"], "text": "हैं,"}
+     ],
+     [
+      {"refs": ["w7"], "text": "वहाँ"},
+      {"refs": ["w8"], "text": "श्री, विजय,"},
+      {"refs": ["w9"], "text": "विभूति और अटल"},
+      {"refs": ["w10"], "text": "नीति"},
+      {"refs": ["x3"], "text": "हैं;"},
+      {"refs": ["x4"], "text": "यह"},
+      {"refs": ["w10"], "text": "मेरा मत"},
+      {"refs": ["x4"], "text": "है।"}
+     ]
+    ],
+    "bhavartha": "संजय कहते हैं: जिस पक्ष में योग के स्वामी कृष्ण हैं और धनुष उठाए अर्जुन हैं, उसी पक्ष में सौभाग्य, विजय, बढ़ती समृद्धि और कभी न डगमगाने वाली नीति रहती है। यह मेरा दृढ़ मत है।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "यत्र", "iast": "yatra"}],
+    "components": [
+     {
+      "sa": "यत्र",
+      "iast": "yatra",
+      "pos": "indeclinable",
+      "sense": {"dict": "mw", "headword": "yatra", "gloss": "in or to which place, where, wherein, wherever"},
+      "meaning": {"en": "wherever", "hi": "जहाँ"}
+     }
+    ],
+    "meaning": {"en": "wherever, i.e. on whichever side", "hi": "जहाँ, अर्थात् जिस पक्ष में"},
+    "alternatives": [
+     {
+      "reading": {"en": "on whichever side (of the war)", "hi": "(युद्ध के) जिस पक्ष में"},
+      "note": "bhagavad-gita-18-78 (Śaṅkara's bhāṣya) glosses यत्र as यस्मिन् पक्षे; Sivananda: 'On that side on which'."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-yatra", "bhagavad-gita-18-78", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "योग", "iast": "yoga"}, {"sa": "ईश्वरः", "iast": "īśvaraḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + ī → e",
+      "explanation": {"en": "Inside the word, the a of yoga and the ī of īśvara merge into e: yoga + īśvara → yogeśvara.", "hi": "शब्द के भीतर योग का 'अ' और ईश्वर का 'ई' मिलकर 'ए' बनते हैं: योग + ईश्वर → योगेश्वर।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "योग",
+      "iast": "yoga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "युज्", "iast": "yuj", "gana": 7, "gloss": {"en": "to yoke, to join", "hi": "जोड़ना"}},
+      "formation": "√yuj + ghañ",
+      "sense": {"dict": "mw", "headword": "yoga", "gloss": "the act of yoking, joining"},
+      "meaning": {"en": "yoga", "hi": "योग"}
+     },
+     {
+      "sa": "ईश्वर",
+      "iast": "īśvara",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "ईश्", "iast": "īś", "gana": 2, "gloss": {"en": "to own, to rule", "hi": "स्वामी होना"}},
+      "formation": "√īś + varac",
+      "sense": {"dict": "mw", "headword": "īśvara", "gloss": "master, lord"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "the Lord of Yoga, i.e. Kṛṣṇa", "hi": "योग के स्वामी, अर्थात् कृष्ण"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "Lord of all yogas, from whom the seed of every yoga comes", "hi": "सब योगों के स्वामी, जिनसे हर योग का बीज निकलता है"},
+      "note": "bhagavad-gita-18-78 (Śaṅkara's bhāṣya): सर्वयोगानाम् ईश्वरः, तत्प्रभवत्वात् सर्वयोगबीजस्य; Sivananda: 'the seed of all Yogas comes forth from Him'."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-yogeshvara", "mw-yoga", "mw-ishvara", "bhagavad-gita-18-78", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "कृष्णः", "iast": "kṛṣṇaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "-aḥ becomes -o before the y of yatra (next word): kṛṣṇaḥ → kṛṣṇo.", "hi": "आगे के 'य' (यत्र) से पहले '-अः' '-ओ' बन जाता है: कृष्णः → कृष्णो।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "कृष्ण",
+      "iast": "kṛṣṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "कृष्ण", "iast": "kṛṣṇa"},
+      "sense": {"dict": "mw", "headword": "kṛṣṇa", "gloss": "N. of a celebrated Avatār of the god Viṣṇu"},
+      "meaning": {"en": "Kṛṣṇa", "hi": "कृष्ण"}
+     }
+    ],
+    "meaning": {"en": "Kṛṣṇa", "hi": "कृष्ण"},
+    "literal": {"en": "the Dark One", "hi": "साँवले"},
+    "epithet": true,
+    "aside": {
+     "en": "*Kṛṣṇa* first means dark, black or deep blue; the name came earlier among the thousand ([verse 36](#v36-a1)). Here it is Kṛṣṇa Himself, beside Arjuna.",
+     "hi": "*कृष्ण* का पहला अर्थ है साँवला, काला या गहरा नीला; यह नाम सहस्र नामों में पहले आ चुका है ([श्लोक 36](#v36-a1))। यहाँ यह स्वयं कृष्ण हैं, अर्जुन के साथ।"
+    },
+    "confidence": "high",
+    "sources": ["mw-krshna", "bhagavad-gita-18-78", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "यत्र", "iast": "yatra"}],
+    "components": [
+     {
+      "sa": "यत्र",
+      "iast": "yatra",
+      "pos": "indeclinable",
+      "sense": {"dict": "mw", "headword": "yatra", "gloss": "in or to which place, where, wherein, wherever"},
+      "meaning": {"en": "wherever", "hi": "जहाँ"}
+     }
+    ],
+    "meaning": {"en": "wherever, i.e. on whichever side", "hi": "जहाँ, अर्थात् जिस पक्ष में"},
+    "confidence": "high",
+    "sources": ["mw-yatra", "bhagavad-gita-18-78", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "पार्थः", "iast": "pārthaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "-aḥ becomes -o before the dh of dhanurdharaḥ (next word): pārthaḥ → pārtho.", "hi": "आगे के 'ध' (धनुर्धरः) से पहले '-अः' '-ओ' बन जाता है: पार्थः → पार्थो।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "पार्थ",
+      "iast": "pārtha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पार्थ", "iast": "pārtha"},
+      "formation": "pṛthā + a: 'son of Pṛthā'",
+      "sense": {"dict": "mw", "headword": "pārtha", "gloss": "metron. of Yudhiṣṭhira or Bhīma-sena or Arjuna (esp. of the last)"},
+      "meaning": {"en": "son of Pṛthā", "hi": "पृथा-पुत्र"}
+     }
+    ],
+    "meaning": {"en": "the son of Pṛthā, i.e. Arjuna", "hi": "पृथा के पुत्र, अर्थात् अर्जुन"},
+    "confidence": "high",
+    "sources": ["mw-partha", "bhagavad-gita-18-78", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "धनुस्", "iast": "dhanus"}, {"sa": "धरः", "iast": "dharaḥ"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "s + voiced consonant → r",
+      "explanation": {
+       "en": "Inside the word, the final s of dhanus becomes r before the dh of dhara: dhanus + dhara → dhanurdhara.",
+       "hi": "शब्द के भीतर धनुस् का अन्तिम 'स्' आगे के 'ध' (धर) से पहले 'र्' बन जाता है: धनुस् + धर → धनुर्धर।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "धनुस्",
+      "iast": "dhanus",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "धनुस्", "iast": "dhanus"},
+      "sense": {"dict": "mw", "headword": "dhanus", "gloss": "a bow"},
+      "meaning": {"en": "bow", "hi": "धनुष"}
+     },
+     {
+      "sa": "धर",
+      "iast": "dhara",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "धृ", "iast": "dhṛ", "gana": 1, "gloss": {"en": "to hold", "hi": "धारण करना"}},
+      "formation": "√dhṛ + ac",
+      "sense": {"dict": "mw", "headword": "dhara", "gloss": "holding, bearing, carrying"},
+      "meaning": {"en": "holding", "hi": "धारण करने वाला"}
+     }
+    ],
+    "meaning": {"en": "the bowman, holder of the bow (Arjuna)", "hi": "धनुर्धारी, धनुष धारण करने वाले (अर्जुन)"},
+    "alternatives": [
+     {
+      "reading": {"en": "wielder of the Gāṇḍīva bow", "hi": "गाण्डीव धनुष धारण करने वाले"},
+      "note": "bhagavad-gita-18-78: Śaṅkara glosses धनुर्धरः गाण्डीवधन्वा; Sivananda 'The wielder of the bow called the Gandiva'; Ramsukhdas गाण्डीवधनुषधारी."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-dhanurdhara", "mw-dhanus", "mw-dhara", "bhagavad-gita-18-78", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "तत्र", "iast": "tatra"}],
+    "components": [{"sa": "तत्र", "iast": "tatra", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "tatra", "gloss": "in that place, there"}, "meaning": {"en": "there", "hi": "वहाँ"}}],
+    "meaning": {"en": "there, i.e. on that side", "hi": "वहाँ, अर्थात् उस पक्ष में"},
+    "confidence": "high",
+    "sources": ["mw-tatra", "bhagavad-gita-18-78", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "श्रीः", "iast": "śrīḥ"}, {"sa": "विजयः", "iast": "vijayaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "īḥ + voiced sound → īr",
+      "explanation": {"en": "The -ḥ of śrīḥ becomes r before the v of vijayaḥ: śrīḥ + vijayaḥ → śrīrvijayaḥ.", "hi": "श्रीः का विसर्ग आगे के 'व' (विजयः) के कारण 'र्' बन जाता है: श्रीः + विजयः → श्रीर्विजयः।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "-aḥ becomes -o before the bh of bhūtiḥ (next word): vijayaḥ → vijayo.", "hi": "आगे के 'भ' (भूतिः) से पहले '-अः' '-ओ' बन जाता है: विजयः → विजयो।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "श्री",
+      "iast": "śrī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "sense": {"dict": "mw", "headword": "śrī", "gloss": "prosperity, welfare, good fortune, success"},
+      "meaning": {"en": "good fortune", "hi": "श्री, सौभाग्य"}
+     },
+     {
+      "sa": "विजय",
+      "iast": "vijaya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "जि", "iast": "ji", "gana": 1, "prefixes": ["vi"], "gloss": {"en": "to conquer, to win", "hi": "जीतना"}},
+      "formation": "vi + √ji + ac",
+      "sense": {"dict": "mw", "headword": "vijaya", "gloss": "victory, conquest, triumph"},
+      "meaning": {"en": "victory", "hi": "विजय"}
+     }
+    ],
+    "meaning": {"en": "good fortune, victory", "hi": "श्री (सौभाग्य), विजय"},
+    "notes": {
+     "en": "Two words written together: śrīḥ 'good fortune' and vijayaḥ 'victory', the first two of the four things found on that side.",
+     "hi": "दो शब्द साथ लिखे हैं: श्रीः 'सौभाग्य' और विजयः 'जीत', उस पक्ष में मिलने वाली चार चीज़ों में से पहली दो।"
+    },
+    "confidence": "high",
+    "sources": ["mw-shrii", "mw-vijaya", "bhagavad-gita-18-78", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "भूतिः", "iast": "bhūtiḥ"}, {"sa": "ध्रुवा", "iast": "dhruvā"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "iḥ + voiced consonant → ir",
+      "explanation": {"en": "The -ḥ of bhūtiḥ becomes r before the dh of dhruvā: bhūtiḥ + dhruvā → bhūtirdhruvā.", "hi": "भूतिः का विसर्ग आगे के 'ध' (ध्रुवा) के कारण 'र्' बन जाता है: भूतिः + ध्रुवा → भूतिर्ध्रुवा।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "भूति",
+      "iast": "bhūti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to thrive", "hi": "होना, फलना-फूलना"}},
+      "formation": "√bhū + ktin",
+      "sense": {"dict": "mw", "headword": "bhūti", "gloss": "well-being, thriving, prosperity"},
+      "meaning": {"en": "prosperity", "hi": "विभूति"}
+     },
+     {
+      "sa": "ध्रुव",
+      "iast": "dhruva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "ध्रुव", "iast": "dhruva"},
+      "sense": {"dict": "mw", "headword": "dhruva", "gloss": "fixed, firm, immovable"},
+      "meaning": {"en": "steady", "hi": "अटल"}
+     }
+    ],
+    "meaning": {"en": "prosperity; steady (describing the wise conduct that follows)", "hi": "विभूति (समृद्धि); अटल (आगे की नीति का विशेषण)"},
+    "notes": {
+     "en": "Two words written together: bhūtiḥ 'prosperity', the third gift, and dhruvā 'steady', whose -ā ending matches nītiḥ in the next word.",
+     "hi": "दो शब्द साथ लिखे हैं: भूतिः 'समृद्धि', तीसरी देन, और ध्रुवा 'अटल', जिसका '-आ' अन्त अगले शब्द की नीतिः से मेल खाता है।"
+    },
+    "aside": {
+     "en": "*Dhruva*, 'fixed, firm', is also one of the thousand names, the Steadfast, and the name of the pole star ([verse 71](#v71-a1)).",
+     "hi": "*ध्रुव*, 'स्थिर, अटल', सहस्र नामों में से एक भी है, 'अटल', और ध्रुव तारे का नाम भी ([श्लोक 71](#v71-a1))।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "certainly (there will be)", "hi": "निश्चय ही (होंगे)"},
+      "note": "swami-krishnananda renders 'there will certainly be' as well as 'unswerving righteousness'; mw-dhruva also gives 'settled, certain, sure'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-bhuti", "mw-dhruva", "bhagavad-gita-18-78", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "नीतिः", "iast": "nītiḥ"}, {"sa": "मतिः", "iast": "matiḥ"}, {"sa": "मम", "iast": "mama"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "iḥ + voiced consonant → ir",
+      "explanation": {"en": "The -ḥ of nītiḥ becomes r before the m of matiḥ: nītiḥ + matiḥ → nītirmatiḥ.", "hi": "नीतिः का विसर्ग आगे के 'म' (मतिः) के कारण 'र्' बन जाता है: नीतिः + मतिः → नीतिर्मतिः।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "iḥ + voiced consonant → ir",
+      "explanation": {"en": "The -ḥ of matiḥ becomes r before the m of mama: matiḥ + mama → matirmama.", "hi": "मतिः का विसर्ग आगे के 'म' (मम) के कारण 'र्' बन जाता है: मतिः + मम → मतिर्मम।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "नीति",
+      "iast": "nīti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "नी", "iast": "nī", "gana": 1, "gloss": {"en": "to lead, to guide", "hi": "ले जाना, मार्ग दिखाना"}},
+      "formation": "√nī + ktin",
+      "sense": {"dict": "mw", "headword": "nīti", "gloss": "right or wise or moral conduct, prudence, policy"},
+      "meaning": {"en": "wise conduct", "hi": "नीति"}
+     },
+     {
+      "sa": "मति",
+      "iast": "mati",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "मन्", "iast": "man", "gana": 4, "gloss": {"en": "to think", "hi": "सोचना, मानना"}},
+      "formation": "√man + ktin",
+      "sense": {"dict": "mw", "headword": "mati", "gloss": "opinion, belief, conviction"},
+      "meaning": {"en": "conviction", "hi": "मत"}
+     },
+     {
+      "sa": "मम",
+      "iast": "mama",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "अस्मद्", "iast": "asmad"},
+      "sense": {"dict": "mw", "headword": "asmad", "gloss": "base of the first person"},
+      "meaning": {"en": "my", "hi": "मेरा"}
+     }
+    ],
+    "meaning": {"en": "wise conduct; (that is) my conviction", "hi": "नीति; (यह) मेरा मत (है)"},
+    "notes": {
+     "en": "Three words written together: nītiḥ 'wise conduct', the fourth gift, then matiḥ 'conviction' and mama 'my', which close the verse: this is the speaker's own firm view.",
+     "hi": "तीन शब्द साथ लिखे हैं: नीतिः 'नीति', चौथी देन; फिर मतिः 'मत' और मम 'मेरा', जो श्लोक को पूरा करते हैं: यह बोलने वाले का अपना दृढ़ मत है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "unswerving righteousness", "hi": "अडिग धर्म"},
+      "note": "swami-krishnananda renders ध्रुवा नीतिः as 'unswerving righteousness'; Sivananda 'firm policy', Gambhirananda 'unfailing prudence' (bhagavad-gita-18-78)."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-niti", "mw-mati", "mw-asmad", "bhagavad-gita-18-78", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

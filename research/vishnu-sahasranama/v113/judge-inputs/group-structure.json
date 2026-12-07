@@ -1,0 +1,495 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v113",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "शुभाङ्गो", "iast": "śubhāṅgo"}, {"id": "w2", "text": "लोकसारङ्गः", "iast": "lokasāraṅgaḥ"}, {"id": "w3", "text": "सुतन्तुस्तन्तुवर्धनः", "iast": "sutantustantuvardhanaḥ"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "इन्द्रकर्मा", "iast": "indrakarmā"},
+     {"id": "w5", "text": "महाकर्मा", "iast": "mahākarmā"},
+     {"id": "w6", "text": "कृतकर्मा", "iast": "kṛtakarmā"},
+     {"id": "w7", "text": "कृतागमः", "iast": "kṛtāgamaḥ"}
+    ],
+    "end": "॥ ११३ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "सः",
+    "iast": "saḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2",
+    "meaning": {"en": "He (the Lord, i.e. Viṣṇu)", "hi": "वे (भगवान्, अर्थात् विष्णु)"}
+   },
+   {
+    "id": "x2",
+    "sa": "अस्ति",
+    "iast": "asti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "is", "hi": "हैं"}
+   }
+  ],
+  "anvaya": ["x1", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "x2"],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "śubha-aṅga",
+    "type": "bahuvrīhi",
+    "vigraha": "शुभानि अङ्गानि यस्य सः",
+    "meaning": {"en": "He whose limbs are beautiful", "hi": "जिनके अंग सुन्दर हैं"},
+    "note": {"en": "śubha 'beautiful' + aṅga 'limb'; the whole describes the One who has such limbs.", "hi": "शुभ 'सुन्दर' + अङ्ग 'अंग'; पूरा शब्द उनका वर्णन है जिनके ऐसे अंग हैं।"}
+   },
+   "c2": {
+    "members": ["w2"],
+    "iast": "loka-sāraṅga",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "लोकस्य सारङ्गः",
+    "meaning": {"en": "the bee of the world", "hi": "जगत् का भौंरा"},
+    "note": {"en": "loka 'world' + sāraṅga 'bee': the bee that belongs to the world, taking in what is best in it.", "hi": "लोक 'जगत्' + सारङ्ग 'भौंरा': जगत् का भौंरा, जो उसका उत्तम अंश ग्रहण करता है।"}
+   },
+   "c3": {
+    "members": ["w3"],
+    "iast": "su-tantu",
+    "type": "bahuvrīhi",
+    "vigraha": "शोभनः तन्तुः यस्य सः",
+    "meaning": {"en": "He whose thread is fine", "hi": "जिनका तन्तु सुन्दर है"},
+    "note": {"en": "The first of the two names inside w3: su 'fine, good' + tantu 'thread'.", "hi": "w3 के भीतर के दो नामों में पहला: सु 'सुन्दर, उत्तम' + तन्तु 'धागा'।"}
+   },
+   "c4": {
+    "members": ["w3"],
+    "iast": "tantu-vardhana",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "तन्तोः वर्धनः",
+    "meaning": {"en": "the one who makes the thread grow", "hi": "तन्तु को बढ़ाने वाले"},
+    "note": {"en": "The second of the two names inside w3: tantu 'thread' + vardhana 'one who makes grow'.", "hi": "w3 के भीतर के दो नामों में दूसरा: तन्तु 'धागा' + वर्धन 'बढ़ाने वाला'।"}
+   },
+   "c5": {
+    "members": ["w4"],
+    "iast": "indra-karman",
+    "type": "bahuvrīhi",
+    "vigraha": "इन्द्रस्य इव कर्म यस्य सः",
+    "meaning": {"en": "He whose deeds are like Indra's", "hi": "जिनके कर्म इन्द्र-जैसे हैं"},
+    "note": {
+     "en": "karman 'deed' is neuter, but the name ends in -ā (indrakarmā), the form that describes a person.",
+     "hi": "कर्मन् 'कर्म' नपुंसक है, पर नाम -आ पर समाप्त होता है (इन्द्रकर्मा), जो किसी व्यक्ति का वर्णन करने वाला रूप है।"
+    }
+   },
+   "c6": {
+    "members": ["w5"],
+    "iast": "mahā-karman",
+    "type": "bahuvrīhi",
+    "vigraha": "महान्ति कर्माणि यस्य सः",
+    "meaning": {"en": "He whose deeds are great", "hi": "जिनके कर्म महान् हैं"},
+    "note": {"en": "mahat 'great' takes the form mahā- at the front of a compound.", "hi": "समास के आरम्भ में महत् 'महान्' का रूप महा- हो जाता है।"}
+   },
+   "c7": {
+    "members": ["w6"],
+    "iast": "kṛta-karman",
+    "type": "bahuvrīhi",
+    "vigraha": "कृतं कर्म येन सः",
+    "meaning": {"en": "He by whom the work has been done", "hi": "जिन्होंने अपना कर्म कर लिया है"},
+    "note": {"en": "kṛta 'done' + karman 'work': the One whose work is done.", "hi": "कृत 'किया हुआ' + कर्मन् 'कर्म': वे जिनका कर्म पूरा हो चुका है।"}
+   },
+   "c8": {
+    "members": ["w7"],
+    "iast": "kṛta-āgama",
+    "type": "bahuvrīhi",
+    "vigraha": "कृताः आगमाः येन सः",
+    "meaning": {"en": "He by whom the sacred teachings were made", "hi": "जिन्होंने शास्त्रों की रचना की"},
+    "note": {"en": "kṛta 'made' + āgama 'sacred teaching'; the a and ā merge into one long ā.", "hi": "कृत 'रचित' + आगम 'शास्त्र'; 'अ' और 'आ' मिलकर एक दीर्घ 'आ' बनते हैं।"}
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "शुभाङ्गः",
+    "iast": "śubhāṅgaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "शुभाङ्ग", "iast": "śubhāṅga"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "लोकसारङ्गः",
+    "iast": "lokasāraṅgaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "लोकसारङ्ग", "iast": "lokasāraṅga"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "सुतन्तुः",
+    "iast": "sutantuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सुतन्तु", "iast": "sutantu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "तन्तुवर्धनः",
+    "iast": "tantuvardhanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तन्तुवर्धन", "iast": "tantuvardhana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "इन्द्रकर्मा",
+    "iast": "indrakarmā",
+    "morph": {"type": "subanta", "stem": {"sa": "इन्द्रकर्मन्", "iast": "indrakarman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "महाकर्मा",
+    "iast": "mahākarmā",
+    "morph": {"type": "subanta", "stem": {"sa": "महाकर्मन्", "iast": "mahākarman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "कृतकर्मा",
+    "iast": "kṛtakarmā",
+    "morph": {"type": "subanta", "stem": {"sa": "कृतकर्मन्", "iast": "kṛtakarman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "कृतागमः",
+    "iast": "kṛtāgamaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "कृतागम", "iast": "kṛtāgama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "शुभाङ्गः", "iast": "śubhāṅgaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the word, the final a of śubha and the a of aṅga merge into one long ā: śubha + aṅga → śubhāṅga.",
+       "hi": "शब्द के भीतर शुभ का 'अ' और अङ्ग का 'अ' मिलकर दीर्घ 'आ' बनते हैं: शुभ + अङ्ग → शुभाङ्ग।"
+      }
+     },
+     {
+      "name": "utva",
+      "rule": "aḥ + l → o l",
+      "explanation": {
+       "en": "The final aḥ of śubhāṅgaḥ becomes o before the l of lokasāraṅgaḥ (next word): śubhāṅgaḥ + lokasāraṅgaḥ → śubhāṅgo lokasāraṅgaḥ.",
+       "hi": "शुभाङ्गः का अन्तिम 'अः' आगे के 'ल' (लोकसारङ्गः) के कारण 'ओ' बन जाता है: शुभाङ्गः + लोकसारङ्गः → शुभाङ्गो लोकसारङ्गः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "शुभ",
+      "iast": "śubha",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "शुभ", "iast": "śubha"},
+      "sense": {"dict": "mw", "headword": "śubha", "gloss": "splendid, bright, beautiful, handsome"},
+      "meaning": {"en": "beautiful", "hi": "सुन्दर"}
+     },
+     {
+      "sa": "अङ्ग",
+      "iast": "aṅga",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अङ्ग", "iast": "aṅga"},
+      "sense": {"dict": "mw", "headword": "aṅga", "gloss": "a limb of the body"},
+      "meaning": {"en": "limb", "hi": "अंग"}
+     }
+    ],
+    "meaning": {"en": "Śubhāṅga, He whose limbs are beautiful, i.e. Viṣṇu", "hi": "शुभाङ्ग, सुन्दर अंगों वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "The name came before ([verse 92](#verse-92)). Here tradition adds that this beautiful form is the one to hold in meditation.",
+     "hi": "यह नाम पहले भी आया है ([श्लोक ९२](#verse-92))। यहाँ परम्परा जोड़ती है कि ध्यान में इसी सुन्दर रूप को धारण करना चाहिए।"
+    },
+    "notes": {"en": "Name 782 in the traditional count; the same name stands at 586 (verse 92).", "hi": "परम्परागत गिनती में नाम ७८२; यही नाम ५८६ (श्लोक ९२) पर भी है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the One whose name, when called upon, brings good", "hi": "कल्याणकारी सम्बोधन (नाम) वाले"},
+      "note": "gita-press (name ७८२, OCR): कल्याणकारक सम्बोधन (नाम)वाले, reading śubha as 'auspicious'."
+     },
+     {
+      "reading": {"en": "the One to be meditated upon as having beautiful limbs", "hi": "सुन्दर अंगों वाले रूप में जिनका ध्यान किया जाए"},
+      "note": "sastry-1927 (Śaṅkara, name 782): 'He is to be meditated upon as having beautiful limbs'; swami-krishnananda: 'whose form is very auspicious to meditate upon'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shubha", "mw-anga", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "लोकसारङ्गः", "iast": "lokasāraṅgaḥ"}],
+    "components": [
+     {
+      "sa": "लोक",
+      "iast": "loka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "लोक", "iast": "loka"},
+      "sense": {"dict": "mw", "headword": "loka", "gloss": "the earth or world of human beings"},
+      "meaning": {"en": "world", "hi": "जगत्"}
+     },
+     {
+      "sa": "सारङ्ग",
+      "iast": "sāraṅga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "सारङ्ग", "iast": "sāraṅga"},
+      "sense": {"dict": "mw", "headword": "sāraṅga", "gloss": "a bee"},
+      "meaning": {"en": "bee", "hi": "भौंरा"}
+     }
+    ],
+    "meaning": {"en": "Lokasāraṅga, the Bee of the world, i.e. Viṣṇu", "hi": "लोकसारङ्ग, जगत् के भौंरे, अर्थात् विष्णु"},
+    "literal": {"en": "the bee of the world", "hi": "जगत् का भौंरा"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 783. sāraṅga has many senses (a spotted deer, several birds, a bee); every gloss in this pack takes the bee. The dictionary lists lokasāraṅga only as a name of Viṣṇu.",
+     "hi": "नाम ७८३। सारङ्ग के कई अर्थ हैं (चित्तीदार हिरन, कई पक्षी, भौंरा); इस संग्रह की हर व्याख्या भौंरा अर्थ लेती है। शब्दकोश लोकसारङ्ग को केवल विष्णु का नाम बताता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the One who, like a bee, draws out the essence of the world", "hi": "भौंरे की तरह जगत् का सार ग्रहण करने वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 783): 'The drainer of the essence of the Universe … Like a bee'; swami-krishnananda the same; gita-press: लोकोंके सारको ग्रहण करनेवाले."
+     },
+     {
+      "reading": {"en": "the One reached through Om, the essence of the world", "hi": "जगत् के सार ॐ के द्वारा प्राप्त होने वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 783), second reading: the essence of the universe is the Praṇava, and He is reached by it."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-lokasaranga", "mw-loka", "mw-saranga", "mw-sara", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "सुतन्तुः", "iast": "sutantuḥ"}, {"sa": "तन्तुवर्धनः", "iast": "tantuvardhanaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + t → s + t",
+      "explanation": {
+       "en": "The final ḥ of sutantuḥ becomes s before the t of tantuvardhanaḥ: sutantuḥ + tantuvardhanaḥ → sutantustantuvardhanaḥ.",
+       "hi": "सुतन्तुः का अन्तिम विसर्ग आगे के 'त' (तन्तुवर्धनः) के कारण 'स्' बन जाता है: सुतन्तुः + तन्तुवर्धनः → सुतन्तुस्तन्तुवर्धनः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सु",
+      "iast": "su",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "सु", "iast": "su"},
+      "sense": {"dict": "mw", "headword": "su", "gloss": "good, excellent, right, virtuous, beautiful"},
+      "meaning": {"en": "fine", "hi": "सुन्दर"}
+     },
+     {
+      "sa": "तन्तु",
+      "iast": "tantu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "तन्तु", "iast": "tantu"},
+      "sense": {"dict": "mw", "headword": "tantu", "gloss": "a thread, cord, string"},
+      "meaning": {"en": "thread", "hi": "धागा"}
+     },
+     {
+      "sa": "तन्तु",
+      "iast": "tantu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "तन्तु", "iast": "tantu"},
+      "sense": {"dict": "mw", "headword": "tantu", "gloss": "a thread, cord, string"},
+      "meaning": {"en": "thread", "hi": "धागा"}
+     },
+     {
+      "sa": "वर्धन",
+      "iast": "vardhana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "वृध्", "iast": "vṛdh", "gana": 1, "gloss": {"en": "to grow", "hi": "बढ़ना"}},
+      "formation": "√vṛdh (causative) + lyu (one who makes grow)",
+      "sense": {"dict": "mw", "headword": "vardhana", "gloss": "a granter of increase, bestower of prosperity"},
+      "meaning": {"en": "increaser", "hi": "बढ़ाने वाला"}
+     }
+    ],
+    "meaning": {"en": "Sutantu, the One of the fine thread, and Tantuvardhana, who makes the thread grow, i.e. Viṣṇu", "hi": "सुतन्तु, सुन्दर तन्तु वाले, और तन्तुवर्धन, उस तन्तु को बढ़ाने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names, 784 and 785, joined by sandhi in one display word. tantu is a thread and also a family line; the dictionary gives 'having fair offspring' and 'race-increaser' for the two names.",
+     "hi": "दो नाम, ७८४ और ७८५, सन्धि से एक शब्द में जुड़े। तन्तु धागा भी है और कुल की परम्परा भी; शब्दकोश इन दोनों नामों के लिए 'सुन्दर सन्तान वाले' और 'वंश बढ़ाने वाले' अर्थ देता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the One whose fine web is this wide universe, and who makes it grow or draws it in", "hi": "जिनका सुन्दर जाल यह विस्तृत जगत् है, और जो उसे बढ़ाते या समेटते हैं"},
+      "note": "sastry-1927 (Śaṅkara, names 784–785): 'Beautifully expanded … As the Universe'; 'The progressor of the expanded (Universe) … Or destroyer'; swami-krishnananda: 'augment or contract the web of this world'; gita-press: जगत्रूप तन्तु … बढ़ानेवाले."
+     },
+     {
+      "reading": {"en": "the One with fine offspring, who makes the family line grow", "hi": "सुन्दर सन्तान वाले, वंश को बढ़ाने वाले"},
+      "note": "mw-sutantu: 'having fair offspring'; mw-tantuvardhana: 'race-increaser'. sastry-1927 records the later Vya. gloss in this sense (progeny of Vasudeva, the line of Pradyumna)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-sutantu",
+     "mw-tantuvardhana",
+     "mw-su",
+     "mw-tantu",
+     "mw-vardhana",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   },
+   "w4": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "इन्द्रकर्मा", "iast": "indrakarmā"}],
+    "components": [
+     {
+      "sa": "इन्द्र",
+      "iast": "indra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "इन्द्र", "iast": "indra"},
+      "sense": {"dict": "mw", "headword": "indra", "gloss": "the god of the atmosphere and sky"},
+      "meaning": {"en": "Indra", "hi": "इन्द्र"}
+     },
+     {
+      "sa": "कर्मन्",
+      "iast": "karman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "कर्मन्", "iast": "karman"},
+      "sense": {"dict": "mw", "headword": "karman", "gloss": "act, action, performance"},
+      "meaning": {"en": "deed", "hi": "कर्म"}
+     }
+    ],
+    "meaning": {"en": "Indrakarmā, the One whose deeds are like Indra's, i.e. Viṣṇu", "hi": "इन्द्रकर्मा, इन्द्र-जैसे कर्मों वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Name 786. The dictionary glosses the name 'performing Indra's deeds'.", "hi": "नाम ७८६। शब्दकोश इस नाम का अर्थ 'इन्द्र के कर्म करने वाले' देता है।"},
+    "alternatives": [{"reading": {"en": "the One who does Indra's deeds", "hi": "इन्द्र के कर्म करने वाले"}, "note": "mw-indrakarman: 'performing Indra's deeds', N. of Viṣṇu."}],
+    "confidence": "medium",
+    "sources": ["mw-indrakarman", "mw-indra", "mw-karman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "महाकर्मा", "iast": "mahākarmā"}],
+    "meaning": {"en": "Mahākarmā, the One of great deeds, i.e. Viṣṇu", "hi": "महाकर्मा, महान् कर्मों वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "This name came before ([verse 101](#verse-101)). Here it stands between two more names built on 'deed'.",
+     "hi": "यह नाम पहले भी आया है ([श्लोक १०१](#verse-101))। यहाँ यह 'कर्म' पर बने दो और नामों के बीच खड़ा है।"
+    },
+    "notes": {"en": "Name 787; the same name stands at 672 (verse 101).", "hi": "नाम ७८७; यही नाम ६७२ (श्लोक १०१) पर भी है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the One whose great works are the elements, sky and the rest", "hi": "जिनके महान् कार्य आकाश आदि महाभूत हैं"},
+      "note": "sastry-1927 (Śaṅkara, name 787): 'Whose great effects are the ether and other elements'; swami-krishnananda the same."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-mahat", "mw-karman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v101/w2"
+   },
+   "w6": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "कृतकर्मा", "iast": "kṛtakarmā"}],
+    "components": [
+     {
+      "sa": "कृत",
+      "iast": "kṛta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make, to do", "hi": "करना, बनाना"}},
+      "formation": "√kṛ + kta (done)",
+      "sense": {"dict": "mw", "headword": "kṛta", "gloss": "done, made, accomplished, performed"},
+      "meaning": {"en": "done", "hi": "किया हुआ"}
+     },
+     {
+      "sa": "कर्मन्",
+      "iast": "karman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "कर्मन्", "iast": "karman"},
+      "sense": {"dict": "mw", "headword": "karman", "gloss": "act, action, performance"},
+      "meaning": {"en": "work", "hi": "कर्म"}
+     }
+    ],
+    "meaning": {"en": "Kṛtakarmā, the One whose work is done, i.e. Viṣṇu", "hi": "कृतकर्मा, जिनका कर्म पूरा हो चुका है, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Name 788. The dictionary gives kṛta-karman as 'one who has done his work or duty'.", "hi": "नाम ७८८। शब्दकोश कृत-कर्मन् का अर्थ 'जिसने अपना काम या कर्तव्य कर लिया हो' देता है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the One who has nothing left to achieve", "hi": "जिनके लिए करने को कुछ शेष नहीं"},
+      "note": "sastry-1927 (Śaṅkara, name 788): 'As he has nothing to achieve'; swami-krishnananda: 'has nothing more to accomplish'; gita-press: कृतकृत्य, जिनका कोई कर्तव्य शेष न रहा हो."
+     },
+     {"reading": {"en": "the One who has done good deeds", "hi": "जिन्होंने पुण्य कर्म किए हैं"}, "note": "sastry-1927 (Śaṅkara, name 788), second reading: 'as he has performed virtuous deeds'."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-krtakarman", "mw-krta", "mw-karman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c8",
+    "padaccheda": [{"sa": "कृत", "iast": "kṛta"}, {"sa": "आगमः", "iast": "āgamaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside the word, the final a of kṛta and the ā of āgama merge into one long ā: kṛta + āgama → kṛtāgama.",
+       "hi": "शब्द के भीतर कृत का अन्तिम 'अ' और आगम का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: कृत + आगम → कृतागम।"
+      }
+     }
+    ],
+    "meaning": {"en": "Kṛtāgama, (the One, i.e. Viṣṇu) by whom the sacred teachings were made", "hi": "कृतागम, जिन्होंने शास्त्रों की रचना की (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "This name came before ([verse 99](#v99-a2)). Here tradition names the teachings plainly: the Vedas, the breath of the Great Being.",
+     "hi": "यह नाम पहले भी आया है ([श्लोक ९९](#v99-a2))। यहाँ परम्परा उन शिक्षाओं का नाम सीधे लेती है: वेद, जो उस महान् सत्ता के श्वास हैं।"
+    },
+    "notes": {"en": "Name 789; the same name stands at 655 (verse 99).", "hi": "नाम ७८९; यही नाम ६५५ (श्लोक ९९) पर भी है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the author of the Vedas", "hi": "वेदों के रचयिता"},
+      "note": "sastry-1927 (Śaṅkara, name 789): 'The author of the Vedas', quoting the Upaniṣad that the Ṛgveda and the rest are the breath of this Great Being; swami-krishnananda: 'has given out the Āgama in the form of the Veda'."
+     },
+     {
+      "reading": {"en": "the One who comes down as an avatāra to finish the work that is His", "hi": "स्वोचित कार्य पूरे करने के लिए अवतार धारण करके आने वाले"},
+      "note": "gita-press (name ७८९, OCR): स्वोचित अनेक कार्योको पूर्ण करनेके लिये अबतार धारण करके आनेवाले, reading āgama as 'coming'."
+     },
+     {"reading": {"en": "one who has made progress, advanced", "hi": "जिसने प्रगति की हो"}, "note": "The only sense mw-krtagama gives for the word in general use; not how any source here reads the name."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-krtagama", "mw-krta", "mw-agama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v99/w5"
+   }
+  }
+ }
+}

@@ -1,0 +1,454 @@
+{
+ "group": "translation",
+ "checks": {"T3.5": "checks/judges/T3.5.md", "T4.6": "checks/judges/T4.6.md", "T4.7": "checks/judges/T4.7.md", "T4.8": "checks/judges/T4.8.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v10",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "जगत्प्रभुं", "iast": "jagatprabhuṃ"}, {"id": "w2", "text": "देवदेवमनन्तं", "iast": "devadevamanantaṃ"}, {"id": "w3", "text": "पुरुषोत्तमम्", "iast": "puruṣottamam"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "स्तुवन्", "iast": "stuvan"},
+     {"id": "w5", "text": "नामसहस्रेण", "iast": "nāmasahasreṇa"},
+     {"id": "w6", "text": "पुरुषः", "iast": "puruṣaḥ"},
+     {"id": "w7", "text": "सततोत्थितः", "iast": "satatotthitaḥ"}
+    ],
+    "end": "॥ १० ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "सर्वदुःखातिगः",
+    "iast": "sarvaduḥkhātigaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्वदुःखातिग", "iast": "sarvaduḥkhātiga"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p7",
+    "meaning": {"en": "gone beyond all sorrow (carried over from the verse after next)", "hi": "सब दुःखों से पार (आगे के श्लोक से लिया गया)"}
+   },
+   {
+    "id": "x2",
+    "sa": "भवेत्",
+    "iast": "bhavet",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "becomes, will be", "hi": "हो जाता है"}
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w3"],
+    "kind": "theology",
+    "body": {
+     "en": "*Puruṣa* is a person, *uttama* the highest: Puruṣottama is the Highest Person. In the Gītā, Kṛṣṇa explains the name himself: 'Since I stand past all that perishes, and above even the imperishable, the world and the Veda know me as Puruṣottama.' Whatever passes away, and even what never passes, He is higher than both.",
+     "hi": "*पुरुष* यानी व्यक्ति, *उत्तम* यानी सबसे ऊँचा: पुरुषोत्तम हैं सबसे ऊँचे पुरुष। गीता में श्रीकृष्ण स्वयं इस नाम का अर्थ बताते हैं: 'मैं नाशवान् से परे हूँ और अविनाशी से भी ऊँचा, इसलिए लोक और वेद में पुरुषोत्तम नाम से प्रसिद्ध हूँ।' जो मिट जाता है और जो कभी नहीं मिटता, वे दोनों से ऊपर हैं।"
+    },
+    "citations": [
+     {"source": "mbh-critical-edition-bhagavad-gita", "locator": "BhG 15.18", "quote": "ato 'smi loke vede ca prathitaḥ puruṣottamaḥ"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.4, bhāṣya on verse 4", "quote": "Supreme Purusha: superior to the perishable and the imperishable"},
+     {"source": "mw-purushottama", "locator": "MW puruṣottama, p. 637,3", "quote": "the highest being, Supreme Spirit, N. of Viṣṇu or Kṛṣṇa"},
+     {"source": "mw-uttama", "locator": "MW uttama, p. 177,3", "quote": "uppermost, highest, chief"}
+    ],
+    "confidence": "high"
+   },
+   {
+    "id": "a2",
+    "refs": ["w4", "w5"],
+    "kind": "context",
+    "body": {
+     "en": "Bhīṣma answers in the words of the question. Yudhiṣṭhira asked whom one should praise ([*stuvantaḥ*](#v8-a2)); the reply begins *stuvan*, 'praising', and names the way: with a thousand names. Yet the sentence holds back its promise. What this praiser gains comes a few lines later, and tradition reads it into this verse too: such a person goes beyond all sorrow.",
+     "hi": "भीष्म प्रश्न के ही शब्दों में उत्तर देते हैं। युधिष्ठिर ने पूछा था कि किसकी स्तुति करें ([*स्तुवन्तः*](#v8-a2)); उत्तर *स्तुवन्*, 'स्तुति करता हुआ', से शुरू होता है और मार्ग भी बताता है: हज़ार नामों से। पर वाक्य अपना फल अभी नहीं कहता। स्तुति करने वाले को क्या मिलता है, यह कुछ पंक्तियों बाद आता है, और परम्परा उसे इस श्लोक में भी जोड़कर पढ़ती है: ऐसा व्यक्ति सब दुःखों से पार हो जाता है।"
+    },
+    "citations": [
+     {
+      "source": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+      "locator": "MBh 13.149.4, bhāṣya on verse 4",
+      "quote": "The phrase gets beyond all grief has to be supplied in the fourth and fifth verses also"
+     },
+     {"source": "mbh-critical-edition-13-135", "locator": "13,135.004c", "quote": "stuvan nāmasahasreṇa puruṣaḥ satatotthitaḥ"},
+     {"source": "mw-stuvat", "locator": "MW stuvat, p. 1259,2", "quote": "praising &c."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w6", "w7"],
+    "kind": "wordplay",
+    "body": {
+     "en": "Two persons stand in this verse. The first line ends on *puruṣottama*, the Highest Person; the second gives His praiser the same word, a plain *puruṣaḥ*, a person, anyone at all. And this person is *satatotthita*: *utthita* is 'risen, up on one's feet', *satata* 'without a break'. Not someone who praises once and sits back down, but one who is always up and ready.",
+     "hi": "इस श्लोक में दो पुरुष हैं। पहली पंक्ति *पुरुषोत्तम* पर, सबसे ऊँचे पुरुष पर, समाप्त होती है; दूसरी पंक्ति उनकी स्तुति करने वाले को वही शब्द देती है: साधारण *पुरुषः*, कोई भी मनुष्य। और यह पुरुष *सततोत्थित* है: *उत्थित* यानी 'उठा हुआ, पैरों पर खड़ा', *सतत* यानी 'बिना रुके'। एक बार स्तुति करके बैठ जाने वाला नहीं, बल्कि सदा उठा हुआ और तैयार।"
+    },
+    "citations": [
+     {"source": "mw-purusha", "locator": "MW puruṣa, p. 637,1", "quote": "a man, male, human being"},
+     {"source": "mw-utthita", "locator": "MW utthita, p. 180,1", "quote": "risen or rising (from a seat &c.)"},
+     {"source": "mw-satata", "locator": "MW satata, p. 1138,1", "quote": "constant, perpetual, continual, uninterrupted"},
+     {"source": "mw-satatotthita", "locator": "MW satatotthita, p. 1138,1", "quote": "always intent upon"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "जगत्प्रभुम्",
+    "iast": "jagatprabhum",
+    "morph": {"type": "subanta", "stem": {"sa": "जगत्प्रभु", "iast": "jagatprabhu"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p5"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "देवदेवम्",
+    "iast": "devadevam",
+    "morph": {"type": "subanta", "stem": {"sa": "देवदेव", "iast": "devadeva"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p1"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "अनन्तम्",
+    "iast": "anantam",
+    "morph": {"type": "subanta", "stem": {"sa": "अनन्त", "iast": "ananta"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p1"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "पुरुषोत्तमम्",
+    "iast": "puruṣottamam",
+    "morph": {"type": "subanta", "stem": {"sa": "पुरुषोत्तम", "iast": "puruṣottama"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p1"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "स्तुवन्",
+    "iast": "stuvan",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "स्तुवत्", "iast": "stuvat"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "स्तु", "iast": "stu", "gana": 2}, "prefixes": [], "suffix": "śatṛ"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "p7"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "नामसहस्रेण",
+    "iast": "nāmasahasreṇa",
+    "morph": {"type": "subanta", "stem": {"sa": "नामसहस्र", "iast": "nāmasahasra"}, "gender": "neuter", "case": "instrumental", "number": "singular"},
+    "role": "karaṇa",
+    "head": "p5"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "पुरुषः",
+    "iast": "puruṣaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "पुरुष", "iast": "puruṣa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "सततोत्थितः",
+    "iast": "satatotthitaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "सततोत्थित", "iast": "satatotthita"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "स्था", "iast": "sthā", "gana": 1}, "prefixes": ["ud"], "suffix": "kta"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "p7"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [{"refs": ["w1"], "text": "The Lord of the world,"}, {"refs": ["w2"], "text": "the God of gods, the Endless One,"}, {"refs": ["w3"], "text": "the Supreme Person:"}],
+     [
+      {"refs": ["w4"], "text": "praising (Him)"},
+      {"refs": ["w5"], "text": "with a thousand names,"},
+      {"refs": ["w6"], "text": "the person"},
+      {"refs": ["w7"], "text": "who is always up and ready"},
+      {"refs": ["x2", "x1"], "text": "rises above all sorrow."}
+     ]
+    ],
+    "bhavartha": "Bhīṣma answers Yudhiṣṭhira. There is one Lord of the whole world: God even of the gods, without end, the highest Person of all. Whoever stays always ready and keeps praising Him with a thousand names rises above every sorrow. The One praised is the Highest Person, and the one who praises is simply a person, anyone at all."
+   },
+   "hi": {
+    "lines": [
+     [{"refs": ["w1"], "text": "जगत् के स्वामी,"}, {"refs": ["w2"], "text": "देवों के देव, अनन्त,"}, {"refs": ["w3"], "text": "पुरुषोत्तम की"}],
+     [
+      {"refs": ["w5"], "text": "हज़ार नामों से"},
+      {"refs": ["w4"], "text": "स्तुति करता हुआ"},
+      {"refs": ["w7"], "text": "सदा तत्पर"},
+      {"refs": ["w6"], "text": "मनुष्य"},
+      {"refs": ["x1"], "text": "सब दुःखों से पार"},
+      {"refs": ["x2"], "text": "हो जाता है।"}
+     ]
+    ],
+    "bhavartha": "भीष्म युधिष्ठिर को उत्तर देते हैं। सारे जगत् के एक ही स्वामी हैं: देवताओं के भी देव, जिनका कोई अन्त नहीं, सबसे ऊँचे पुरुष। जो सदा तत्पर रहकर हज़ार नामों से उनकी स्तुति करता रहता है, वह हर दुःख से ऊपर उठ जाता है। जिनकी स्तुति होती है वे परम पुरुष हैं, और स्तुति करने वाला बस एक पुरुष, कोई भी मनुष्य।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "जगत्", "iast": "jagat"}, {"sa": "प्रभुम्", "iast": "prabhum"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of prabhum becomes ṃ before the d of devadevam (next word): jagatprabhum + devadevam → jagatprabhuṃ devadevam.",
+       "hi": "प्रभुम् का अन्तिम 'म्' आगे के 'द' (देवदेवम्) के कारण अनुस्वार बन जाता है: जगत्प्रभुम् + देवदेवम् → जगत्प्रभुं देवदेवम्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "जगत्",
+      "iast": "jagat",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "जगत्", "iast": "jagat"},
+      "sense": {"dict": "mw", "headword": "jagat", "gloss": "the world, esp. this world, earth"},
+      "meaning": {"en": "world", "hi": "जगत्"}
+     },
+     {
+      "sa": "प्रभु",
+      "iast": "prabhu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "प्रभु", "iast": "prabhu"},
+      "sense": {"dict": "mw", "headword": "prabhu", "gloss": "a master, lord, king"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "the Lord of the world, i.e. Viṣṇu", "hi": "जगत् के स्वामी को, अर्थात् विष्णु को"},
+    "epithet": true,
+    "aside": {"en": "*Jagat*, the world, is at root 'what moves': everything that moves and everything that stands still.", "hi": "*जगत्* का मूल अर्थ है 'जो चलता है': जो कुछ चलता है और जो कुछ स्थिर है, सब।"},
+    "confidence": "high",
+    "sources": ["mw-jagatprabhu", "mw-jagat", "mw-prabhu-lord", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "देव", "iast": "deva"}, {"sa": "देवम्", "iast": "devam"}, {"sa": "अनन्तम्", "iast": "anantam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "devadevam simply runs on into the vowel of anantam; then the final m of anantam becomes ṃ before the p of puruṣottamam (next word): anantam + puruṣottamam → anantaṃ puruṣottamam.",
+       "hi": "देवदेवम् आगे के स्वर (अनन्तम्) से सीधे जुड़ जाता है; फिर अनन्तम् का अन्तिम 'म्' आगे के 'प' (पुरुषोत्तमम्) के कारण अनुस्वार बन जाता है: अनन्तम् + पुरुषोत्तमम् → अनन्तं पुरुषोत्तमम्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "देव",
+      "iast": "deva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "देव", "iast": "deva"},
+      "sense": {"dict": "mw", "headword": "deva", "gloss": "a deity, god"},
+      "meaning": {"en": "gods", "hi": "देवता"}
+     },
+     {
+      "sa": "देव",
+      "iast": "deva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "देव", "iast": "deva"},
+      "sense": {"dict": "mw", "headword": "devadeva", "gloss": "the god of gods"},
+      "meaning": {"en": "God", "hi": "देव"}
+     },
+     {
+      "sa": "अनन्त",
+      "iast": "ananta",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अनन्त", "iast": "ananta"},
+      "formation": "an- (not) + anta (end)",
+      "sense": {"dict": "mw", "headword": "ananta", "gloss": "endless, boundless, eternal, infinite"},
+      "meaning": {"en": "endless", "hi": "अनन्त"}
+     }
+    ],
+    "meaning": {"en": "the God of gods, the Endless One (i.e. Viṣṇu)", "hi": "देवों के देव, अनन्त को, अर्थात् विष्णु को"},
+    "epithet": true,
+    "aside": {
+     "en": "Two names in one written word. 'God of gods': Lord even of Brahmā and the other gods. 'Endless': with no limit in space, in time, or in anything else.",
+     "hi": "एक लिखे शब्द में दो नाम। 'देवों के देव': ब्रह्मा आदि देवताओं के भी स्वामी। 'अनन्त': जिनकी न स्थान में सीमा है, न समय में, न किसी और रूप में।"
+    },
+    "notes": {
+     "en": "The display word holds two separate words: devadevam (deva-deva, 'god of the gods') and anantam. Both describe the Lord named in jagatprabhum.",
+     "hi": "इस लिखे शब्द में दो अलग पद हैं: देवदेवम् (देव-देव, 'देवों के देव') और अनन्तम्। दोनों जगत्प्रभुम् में कहे गए स्वामी के विशेषण हैं।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-devadeva", "mw-deva", "mw-ananta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "पुरुष", "iast": "puruṣa"}, {"sa": "उत्तमम्", "iast": "uttamam"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + u → o",
+      "explanation": {
+       "en": "Inside the compound, the final a of puruṣa and the u of uttama merge into o: puruṣa + uttama → puruṣottama.",
+       "hi": "समास के भीतर पुरुष का अन्तिम 'अ' और उत्तम का 'उ' मिलकर 'ओ' बन जाते हैं: पुरुष + उत्तम → पुरुषोत्तम।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पुरुष",
+      "iast": "puruṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"},
+      "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "a person"},
+      "meaning": {"en": "person", "hi": "पुरुष"}
+     },
+     {
+      "sa": "उत्तम",
+      "iast": "uttama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "उत्तम", "iast": "uttama"},
+      "sense": {"dict": "mw", "headword": "uttama", "gloss": "uppermost, highest, chief"},
+      "meaning": {"en": "highest", "hi": "सबसे ऊँचा"}
+     }
+    ],
+    "meaning": {"en": "the Supreme Person, Puruṣottama, i.e. Viṣṇu", "hi": "पुरुषोत्तम को, अर्थात् विष्णु को"},
+    "literal": {"en": "the highest of persons", "hi": "पुरुषों में सबसे ऊँचे को"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-purushottama", "mw-uttama", "mbh-critical-edition-bhagavad-gita", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "स्तुवन्", "iast": "stuvan"}],
+    "components": [
+     {
+      "sa": "स्तुवत्",
+      "iast": "stuvat",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "स्तु", "iast": "stu", "gana": 2, "gloss": {"en": "to praise", "hi": "स्तुति करना"}},
+      "formation": "śatṛ (present active participle)",
+      "sense": {"dict": "mw", "headword": "stuvat", "gloss": "praising"},
+      "meaning": {"en": "praising", "hi": "स्तुति करता हुआ"}
+     }
+    ],
+    "meaning": {"en": "praising (Him, the Lord of line one)", "hi": "(उन प्रभु की) स्तुति करता हुआ"},
+    "confidence": "high",
+    "sources": ["mw-stuvat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "नाम", "iast": "nāma"}, {"sa": "सहस्रेण", "iast": "sahasreṇa"}],
+    "components": [
+     {
+      "sa": "नामन्",
+      "iast": "nāman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "नामन्", "iast": "nāman"},
+      "formation": "the final n drops at the start of a compound: nāman → nāma",
+      "sense": {"dict": "mw", "headword": "nāman", "gloss": "name, appellation"},
+      "meaning": {"en": "names", "hi": "नाम"}
+     },
+     {
+      "sa": "सहस्र",
+      "iast": "sahasra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+      "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+      "meaning": {"en": "thousand", "hi": "हज़ार"}
+     }
+    ],
+    "meaning": {"en": "with a thousand names", "hi": "हज़ार नामों से"},
+    "confidence": "high",
+    "sources": ["mw-naman", "mw-sahasra", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "पुरुषः", "iast": "puruṣaḥ"}],
+    "components": [
+     {
+      "sa": "पुरुष",
+      "iast": "puruṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"},
+      "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "a man, male, human being"},
+      "meaning": {"en": "person", "hi": "मनुष्य"}
+     }
+    ],
+    "meaning": {"en": "a person, anyone (who praises in this way)", "hi": "मनुष्य, कोई भी (जो ऐसे स्तुति करे)"},
+    "confidence": "high",
+    "sources": ["mw-purusha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "सतत", "iast": "satata"}, {"sa": "उत्थितः", "iast": "utthitaḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + u → o",
+      "explanation": {
+       "en": "Inside the compound, the final a of satata and the u of utthita merge into o: satata + utthita → satatotthita.",
+       "hi": "समास के भीतर सतत का अन्तिम 'अ' और उत्थित का 'उ' मिलकर 'ओ' बन जाते हैं: सतत + उत्थित → सततोत्थित।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सतत",
+      "iast": "satata",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सतत", "iast": "satata"},
+      "sense": {"dict": "mw", "headword": "satata", "gloss": "constant, perpetual, continual, uninterrupted"},
+      "meaning": {"en": "always", "hi": "सदा"}
+     },
+     {
+      "sa": "उत्थित",
+      "iast": "utthita",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "स्था", "iast": "sthā", "gana": 1, "prefixes": ["ud"], "gloss": {"en": "to stand", "hi": "खड़ा होना"}},
+      "formation": "ud + √sthā + kta (past participle); ud + sthita → utthita",
+      "sense": {"dict": "mw", "headword": "utthita", "gloss": "risen or rising; striving, exerting one's self, active"},
+      "meaning": {"en": "risen", "hi": "उठा हुआ"}
+     }
+    ],
+    "meaning": {"en": "always up and ready, ever intent (on this praise)", "hi": "सदा उठा हुआ, (इस स्तुति में) सदा तत्पर"},
+    "literal": {"en": "always risen", "hi": "सदा उठा हुआ"},
+    "alternatives": [
+     {
+      "reading": {"en": "ever rising (to greatness)", "hi": "सदा उन्नति करता हुआ"},
+      "note": "swami-krishnananda-vishnu-sahasranama reads the word as the result of the praise ('a person ever rises to greatness'); sastry-1927 (Śaṅkara) reads it as 'ever-engaged in praising' and supplies 'gets beyond all grief'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-satatotthita", "mw-satata", "mw-utthita", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

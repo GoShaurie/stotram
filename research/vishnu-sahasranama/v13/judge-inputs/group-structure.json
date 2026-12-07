@@ -1,0 +1,445 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v13",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "ब्रह्मण्यं", "iast": "brahmaṇyaṃ"},
+     {"id": "w2", "text": "सर्वधर्मज्ञं", "iast": "sarvadharmajñaṃ"},
+     {"id": "w3", "text": "लोकानां", "iast": "lokānāṃ"},
+     {"id": "w4", "text": "कीर्तिवर्धनम्", "iast": "kīrtivardhanam"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w5", "text": "लोकनाथं", "iast": "lokanāthaṃ"}, {"id": "w6", "text": "महद्भूतं", "iast": "mahadbhūtaṃ"}, {"id": "w7", "text": "सर्वभूतभवोद्भवम्", "iast": "sarvabhūtabhavodbhavam"}],
+    "end": "॥ १३ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "विष्णुम्",
+    "iast": "viṣṇum",
+    "morph": {"type": "subanta", "stem": {"sa": "विष्णु", "iast": "viṣṇu"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "x2",
+    "meaning": {"en": "Him, i.e. Viṣṇu (named in verse 12, the One to be praised)", "hi": "उन विष्णु को (जिनका नाम श्लोक १२ में है, जिनकी स्तुति करनी है)"}
+   },
+   {
+    "id": "x2",
+    "sa": "स्तुवीत",
+    "iast": "stuvīta",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "स्तु", "iast": "stu", "gana": 2}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "one should praise (carrying on the praising of verse 12)", "hi": "स्तुति करनी चाहिए (श्लोक १२ की स्तुति आगे चलती है)"}
+   }
+  ],
+  "anvaya": ["x1", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "x2"],
+  "compounds": {
+   "c1": {
+    "members": ["w2"],
+    "iast": "sarva-dharma-jña",
+    "type": "upapada",
+    "structure": "((sarva-dharma)-jña)",
+    "vigraha": "सर्वे धर्माः सर्वधर्माः, सर्वधर्मान् जानाति इति सर्वधर्मज्ञः, तम्",
+    "meaning": {"en": "(Him, i.e. Viṣṇu,) who knows every dharma", "hi": "सब धर्मों के ज्ञाता (विष्णु) को"}
+   },
+   "c2": {
+    "members": ["w4"],
+    "iast": "kīrti-vardhana",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "कीर्तेः वर्धनः, तम्",
+    "meaning": {"en": "(Him, i.e. Viṣṇu,) who makes fame grow", "hi": "कीर्ति बढ़ाने वाले (विष्णु) को"},
+    "note": {"en": "lokānām 'of the worlds', a separate word, tells whose fame He makes grow.", "hi": "अलग शब्द लोकानाम् 'लोकों की' बताता है कि वे किसकी कीर्ति बढ़ाते हैं।"}
+   },
+   "c3": {
+    "members": ["w5"],
+    "iast": "loka-nātha",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "लोकानां नाथः, तम्",
+    "meaning": {"en": "(Him, i.e. Viṣṇu,) the Lord of the worlds", "hi": "लोकों के स्वामी (विष्णु) को"}
+   },
+   "c4": {"members": ["w6"], "iast": "mahat-bhūta", "type": "karmadhāraya", "vigraha": "महत् च तत् भूतं च, महद्भूतम्", "meaning": {"en": "the great Being", "hi": "महान् सत्ता"}},
+   "c5": {
+    "members": ["w7"],
+    "iast": "sarva-bhūta-bhava-udbhava",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "structure": "(((sarva-bhūta)-bhava)-udbhava)",
+    "vigraha": "सर्वाणि भूतानि सर्वभूतानि, सर्वभूतानां भवः सर्वभूतभवः, सर्वभूतभवस्य उद्भवः, तम्",
+    "meaning": {"en": "(Him, i.e. Viṣṇu,) the source from which the life of all beings springs", "hi": "सब प्राणियों के जीवन के उद्गम (विष्णु) को"}
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "ब्रह्मण्यम्",
+    "iast": "brahmaṇyam",
+    "morph": {"type": "subanta", "stem": {"sa": "ब्रह्मण्य", "iast": "brahmaṇya"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "सर्वधर्मज्ञम्",
+    "iast": "sarvadharmajñam",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्वधर्मज्ञ", "iast": "sarvadharmajña"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "लोकानाम्",
+    "iast": "lokānām",
+    "morph": {"type": "subanta", "stem": {"sa": "लोक", "iast": "loka"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+    "role": "sambandha",
+    "head": "p4"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "कीर्तिवर्धनम्",
+    "iast": "kīrtivardhanam",
+    "morph": {"type": "subanta", "stem": {"sa": "कीर्तिवर्धन", "iast": "kīrtivardhana"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "लोकनाथम्",
+    "iast": "lokanātham",
+    "morph": {"type": "subanta", "stem": {"sa": "लोकनाथ", "iast": "lokanātha"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "महद्भूतम्",
+    "iast": "mahadbhūtam",
+    "morph": {"type": "subanta", "stem": {"sa": "महद्भूत", "iast": "mahadbhūta"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "सर्वभूतभवोद्भवम्",
+    "iast": "sarvabhūtabhavodbhavam",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्वभूतभवोद्भव", "iast": "sarvabhūtabhavodbhava"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "ब्रह्मण्यम्", "iast": "brahmaṇyam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m is written as ṃ before the consonant of the next word (sarva…): brahmaṇyam → brahmaṇyaṃ.",
+       "hi": "अगले शब्द (सर्व…) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: ब्रह्मण्यम् → ब्रह्मण्यं।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "ब्रह्मण्य",
+      "iast": "brahmaṇya",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "ब्रह्मन्", "iast": "brahman", "gloss": {"en": "the sacred word, the Veda, the holy", "hi": "पवित्र वाणी, वेद, पवित्र"}},
+      "formation": "brahman + yat (taddhita: 'devoted to, good for')",
+      "sense": {"dict": "mw", "headword": "brahmaṇya", "gloss": "devoted to sacred knowledge or friendly to Brāhmans, religious, pious"},
+      "meaning": {"en": "friend of the holy", "hi": "पवित्र का हितैषी"}
+     }
+    ],
+    "meaning": {"en": "(Him, i.e. Viṣṇu,) the friend of all that is holy: the Veda, the brāhmaṇas, self-discipline", "hi": "सब पवित्र (वेद, ब्राह्मण, तप) के हितैषी (विष्णु) को"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the support of Brahman", "hi": "ब्रह्म के आधार"},
+      "note": "swami-krishnananda-vishnu-sahasranama renders 'He is the support of Brahman'; MW and the bhāṣya give 'friendly to / devoted to' the holy."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-brahmanya", "mw-brahman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "धर्म", "iast": "dharma"}, {"sa": "ज्ञम्", "iast": "jñam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m is written as ṃ before the consonant of the next word (lokānām): sarvadharmajñam → sarvadharmajñaṃ.",
+       "hi": "अगले शब्द (लोकानाम्) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: सर्वधर्मज्ञम् → सर्वधर्मज्ञं।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "every", "hi": "सब"}
+     },
+     {
+      "sa": "धर्म",
+      "iast": "dharma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "धर्म", "iast": "dharma"},
+      "sense": {"dict": "mw", "headword": "dharma", "gloss": "usage, practice, customary observance or prescribed conduct, duty"},
+      "meaning": {"en": "dharma", "hi": "धर्म"}
+     },
+     {
+      "sa": "ज्ञ",
+      "iast": "jña",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "ज्ञा", "iast": "jñā", "gana": 9, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "√jñā + ka (agent at the end of a compound)",
+      "sense": {"dict": "mw", "headword": "jña", "gloss": "knowing, familiar with"},
+      "meaning": {"en": "knowing", "hi": "ज्ञाता"}
+     }
+    ],
+    "meaning": {"en": "(Him, i.e. Viṣṇu,) who knows every dharma", "hi": "सब धर्मों के ज्ञाता (विष्णु) को"},
+    "epithet": true,
+    "aside": {
+     "en": "*Dharma* is right conduct, duty and the order that holds the world together; He knows every one of them, all the ways of living rightly.",
+     "hi": "*धर्म* यानी सही आचरण, कर्तव्य और वह व्यवस्था जो संसार को थामे है; वे इन सबको जानते हैं, सही जीने के सारे मार्ग।"
+    },
+    "confidence": "high",
+    "sources": ["mw-dharmajna", "mw-dharma", "mw-jna", "mw-sarva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "लोकानाम्", "iast": "lokānām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m is written as ṃ before the consonant of the next word (kīrti…): lokānām → lokānāṃ.", "hi": "अगले शब्द (कीर्ति…) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: लोकानाम् → लोकानां।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "लोक",
+      "iast": "loka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "लोक", "iast": "loka"},
+      "sense": {"dict": "mw", "headword": "loka", "gloss": "the wide space or world"},
+      "meaning": {"en": "world", "hi": "लोक"}
+     }
+    ],
+    "meaning": {"en": "of the worlds", "hi": "लोकों की"},
+    "notes": {"en": "Stands outside the next word but belongs with its first part: the fame (kīrti) of the worlds.", "hi": "यह अगले शब्द से अलग है, पर उसके पहले भाग से जुड़ता है: लोकों की कीर्ति।"},
+    "confidence": "high",
+    "sources": ["mw-loka", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "कीर्ति", "iast": "kīrti"}, {"sa": "वर्धनम्", "iast": "vardhanam"}],
+    "components": [
+     {
+      "sa": "कीर्ति",
+      "iast": "kīrti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "कीर्ति", "iast": "kīrti"},
+      "sense": {"dict": "mw", "headword": "kīrti", "gloss": "good report, fame, renown, glory"},
+      "meaning": {"en": "fame", "hi": "कीर्ति"}
+     },
+     {
+      "sa": "वर्धन",
+      "iast": "vardhana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "वृध्", "iast": "vṛdh", "gana": 1, "gloss": {"en": "to grow, to increase", "hi": "बढ़ना"}},
+      "formation": "√vṛdh (causative 'make grow') + lyu (agent)",
+      "sense": {"dict": "mw", "headword": "vardhana", "gloss": "a granter of increase, bestower of prosperity"},
+      "meaning": {"en": "increaser", "hi": "बढ़ाने वाला"}
+     }
+    ],
+    "meaning": {"en": "(Him, i.e. Viṣṇu,) who makes the fame (of the worlds) grow", "hi": "(लोकों की) कीर्ति बढ़ाने वाले (विष्णु) को"},
+    "epithet": true,
+    "aside": {
+     "en": "The fame He makes grow is not His own but that of the worlds: whatever good name the worlds have, He is the one who makes it grow.",
+     "hi": "वे जो कीर्ति बढ़ाते हैं, वह उनकी अपनी नहीं, लोकों की है: लोकों का जो भी यश है, उसे बढ़ाने वाले वही हैं।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-kirti", "mw-vardhana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "लोक", "iast": "loka"}, {"sa": "नाथम्", "iast": "nātham"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m is written as ṃ before the consonant of the next word (mahad…): lokanātham → lokanāthaṃ.",
+       "hi": "अगले शब्द (महद्…) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: लोकनाथम् → लोकनाथं।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "लोक",
+      "iast": "loka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "लोक", "iast": "loka"},
+      "sense": {"dict": "mw", "headword": "loka", "gloss": "the wide space or world"},
+      "meaning": {"en": "world", "hi": "लोक"}
+     },
+     {
+      "sa": "नाथ",
+      "iast": "nātha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "नाथ", "iast": "nātha"},
+      "sense": {"dict": "mw", "headword": "nātha", "gloss": "a protector, patron, possessor, owner, lord"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "(Him, i.e. Viṣṇu,) the Lord of the worlds", "hi": "लोकों के स्वामी (विष्णु) को"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-lokanatha", "mw-loka", "mw-natha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "महत्", "iast": "mahat"}, {"sa": "भूतम्", "iast": "bhūtam"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + bh → d + bh",
+      "explanation": {
+       "en": "Inside the word, the t of mahat becomes d before the voiced bh of bhūta: mahat + bhūta → mahadbhūta.",
+       "hi": "शब्द के भीतर महत् का 'त्' आगे के 'भ' (भूत) के कारण 'द्' बन जाता है: महत् + भूत → महद्भूत।"
+      }
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m is written as ṃ before the consonant of the next word (sarva…): mahadbhūtam → mahadbhūtaṃ.",
+       "hi": "अगले शब्द (सर्व…) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: महद्भूतम् → महद्भूतं।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "महत्",
+      "iast": "mahat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "भूत",
+      "iast": "bhūta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}},
+      "formation": "√bhū + kta",
+      "sense": {"dict": "mw", "headword": "bhūta", "gloss": "that which is or exists"},
+      "meaning": {"en": "being", "hi": "सत्ता"}
+     }
+    ],
+    "meaning": {"en": "(Him, i.e. Viṣṇu,) the great Being", "hi": "महान् सत्ता (विष्णु) को"},
+    "epithet": true,
+    "aside": {
+     "en": "*Mahat* is great, *bhūta* what truly is: greater than the universe, and real in Himself. The Mahābhārata text also writes it as two words, *mahad bhūtam*.",
+     "hi": "*महत्* यानी महान्, *भूत* यानी जो सचमुच है: ब्रह्माण्ड से बड़े, और स्वयं सत्य। महाभारत का पाठ इसे दो शब्दों में भी लिखता है: *महद् भूतम्*।"
+    },
+    "notes": {
+     "en": "Taken as a description of the One praised: 'the great Being'. The word is in the neuter form, as bhūta 'that which is' usually is; it still describes Viṣṇu, standing beside His name.",
+     "hi": "स्तुत्य का वर्णन: 'महान् सत्ता'। भूत 'जो है' की तरह यह शब्द नपुंसक रूप में है, फिर भी विष्णु का ही वर्णन करता है, उनके नाम के साथ खड़ा होकर।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-mahadbhuta", "mw-mahat", "mw-bhuta", "mbh-critical-edition-13-135", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "भूत", "iast": "bhūta"}, {"sa": "भव", "iast": "bhava"}, {"sa": "उद्भवम्", "iast": "udbhavam"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + u → o",
+      "explanation": {"en": "Inside the word, bhava 'becoming' and udbhava 'source' merge: bhava + udbhava → bhavodbhava.", "hi": "शब्द के भीतर भव 'होना' और उद्भव 'उद्गम' मिल जाते हैं: भव + उद्भव → भवोद्भव।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     },
+     {
+      "sa": "भूत",
+      "iast": "bhūta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}},
+      "formation": "√bhū + kta",
+      "sense": {"dict": "mw", "headword": "bhūta", "gloss": "any living being"},
+      "meaning": {"en": "being", "hi": "प्राणी"}
+     },
+     {
+      "sa": "भव",
+      "iast": "bhava",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}},
+      "formation": "√bhū + ap (action noun)",
+      "sense": {"dict": "mw", "headword": "bhava", "gloss": "worldly existence, the world"},
+      "meaning": {"en": "life", "hi": "जीवन"}
+     },
+     {
+      "sa": "उद्भव",
+      "iast": "udbhava",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["ud"], "gloss": {"en": "to arise, to spring up", "hi": "उपजना"}},
+      "formation": "ud + √bhū + ap",
+      "sense": {"dict": "mw", "headword": "udbhava", "gloss": "birth-place"},
+      "meaning": {"en": "source", "hi": "उद्गम"}
+     }
+    ],
+    "meaning": {"en": "(Him, i.e. Viṣṇu,) from whom the life of every being springs", "hi": "जिनसे सब प्राणियों का जीवन उपजता है, उन (विष्णु) को"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the source of origin of all beings", "hi": "सब प्राणियों के जन्म का स्रोत"},
+      "note": "swami-krishnananda-vishnu-sahasranama takes bhava simply as 'origin'; the bhāṣya takes it as saṃsāra, the round of worldly life."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sarvabhuta", "mw-bhuta", "mw-bhava", "mw-udbhava", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

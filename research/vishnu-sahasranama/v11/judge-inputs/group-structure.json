@@ -1,0 +1,447 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v11",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "तमेव", "iast": "tameva"},
+     {"id": "w2", "text": "चार्चयन्नित्यं", "iast": "cārcayannityaṃ"},
+     {"id": "w3", "text": "भक्त्या", "iast": "bhaktyā"},
+     {"id": "w4", "text": "पुरुषमव्ययम्", "iast": "puruṣamavyayam"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "ध्यायन्", "iast": "dhyāyan"},
+     {"id": "w6", "text": "स्तुवन्", "iast": "stuvan"},
+     {"id": "w7", "text": "नमस्यंश्च", "iast": "namasyaṃśca"},
+     {"id": "w8", "text": "यजमानस्तमेव", "iast": "yajamānastameva"},
+     {"id": "w9", "text": "च", "iast": "ca"}
+    ],
+    "end": "॥ ११ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "पुरुषः",
+    "iast": "puruṣaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "पुरुष", "iast": "puruṣa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x3",
+    "meaning": {"en": "the person (who praises, from the previous verse)", "hi": "वह मनुष्य (जो स्तुति करता है, पिछले श्लोक से)"}
+   },
+   {
+    "id": "x2",
+    "sa": "सर्वदुःखातिगः",
+    "iast": "sarvaduḥkhātigaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्वदुःखातिग", "iast": "sarvaduḥkhātiga"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1",
+    "meaning": {"en": "gone beyond all sorrow (carried over from the next verse)", "hi": "सब दुःखों से पार (अगले श्लोक से लिया गया)"}
+   },
+   {
+    "id": "x3",
+    "sa": "भवेत्",
+    "iast": "bhavet",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "becomes, will be", "hi": "हो जाता है"}
+   }
+  ],
+  "anvaya": ["x1", "p1", "p2", "p7", "p8", "p3", "p6", "p5", "p4", "p9", "p10", "p11", "p12", "p14", "p15", "p16", "p13", "x2", "x3"],
+  "compounds": {},
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "तम्",
+    "iast": "tam",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p4"
+   },
+   {"id": "p2", "words": ["w1"], "sa": "एव", "iast": "eva", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {"id": "p3", "words": ["w2"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p4",
+    "words": ["w2"],
+    "sa": "अर्चयन्",
+    "iast": "arcayan",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "अर्चयत्", "iast": "arcayat"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "अर्च्", "iast": "arc", "gana": 10}, "prefixes": [], "suffix": "śatṛ"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "x1"
+   },
+   {"id": "p5", "words": ["w2"], "sa": "नित्यम्", "iast": "nityam", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p4"},
+   {
+    "id": "p6",
+    "words": ["w3"],
+    "sa": "भक्त्या",
+    "iast": "bhaktyā",
+    "morph": {"type": "subanta", "stem": {"sa": "भक्ति", "iast": "bhakti"}, "gender": "feminine", "case": "instrumental", "number": "singular"},
+    "role": "karaṇa",
+    "head": "p4"
+   },
+   {
+    "id": "p7",
+    "words": ["w4"],
+    "sa": "पुरुषम्",
+    "iast": "puruṣam",
+    "morph": {"type": "subanta", "stem": {"sa": "पुरुष", "iast": "puruṣa"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p1"
+   },
+   {
+    "id": "p8",
+    "words": ["w4"],
+    "sa": "अव्ययम्",
+    "iast": "avyayam",
+    "morph": {"type": "subanta", "stem": {"sa": "अव्यय", "iast": "avyaya"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p7"
+   },
+   {
+    "id": "p9",
+    "words": ["w5"],
+    "sa": "ध्यायन्",
+    "iast": "dhyāyan",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "ध्यायत्", "iast": "dhyāyat"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "ध्यै", "iast": "dhyai", "gana": 1}, "prefixes": [], "suffix": "śatṛ"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w6"],
+    "sa": "स्तुवन्",
+    "iast": "stuvan",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "स्तुवत्", "iast": "stuvat"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "स्तु", "iast": "stu", "gana": 2}, "prefixes": [], "suffix": "śatṛ"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p11",
+    "words": ["w7"],
+    "sa": "नमस्यन्",
+    "iast": "namasyan",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "नमस्यत्", "iast": "namasyat"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "नमस्य", "iast": "namasya", "nama": {"sa": "नमस्", "iast": "namas"}}, "prefixes": [], "suffix": "śatṛ"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "x1"
+   },
+   {"id": "p12", "words": ["w7"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p13",
+    "words": ["w8"],
+    "sa": "यजमानः",
+    "iast": "yajamānaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "यजमान", "iast": "yajamāna"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "यज्", "iast": "yaj", "gana": 1}, "prefixes": [], "suffix": "śānac"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p14",
+    "words": ["w8"],
+    "sa": "तम्",
+    "iast": "tam",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p13"
+   },
+   {"id": "p15", "words": ["w8"], "sa": "एव", "iast": "eva", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {"id": "p16", "words": ["w9"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null}
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "तम्", "iast": "tam"}, {"sa": "एव", "iast": "eva"}],
+    "components": [
+     {
+      "sa": "तद्",
+      "iast": "tad",
+      "pos": "pronoun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+      "sense": {"dict": "mw", "headword": "tad", "gloss": "he, that"},
+      "meaning": {"en": "Him", "hi": "उन्हें"}
+     },
+     {
+      "sa": "एव",
+      "iast": "eva",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "एव", "iast": "eva"},
+      "sense": {"dict": "mw", "headword": "eva", "gloss": "just, exactly, very, same, only, even, alone"},
+      "meaning": {"en": "alone", "hi": "ही"}
+     }
+    ],
+    "meaning": {"en": "Him alone, i.e. Viṣṇu", "hi": "उन्हीं को, अर्थात् विष्णु को"},
+    "aside": {
+     "en": "*Tam eva*, 'Him alone', opens the verse and comes back near its close: all this worship goes to one Lord and to no other.",
+     "hi": "*तमेव*, 'उन्हीं को', से श्लोक शुरू होता है और अन्त के पास यही फिर आता है: यह सारी पूजा एक ही प्रभु की है, किसी और की नहीं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-tad", "mw-eva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "च", "iast": "ca"}, {"sa": "अर्चयन्", "iast": "arcayan"}, {"sa": "नित्यम्", "iast": "nityam"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "The a of ca and the a of arcayan merge into a long ā: ca + arcayan → cārcayan.", "hi": "च का 'अ' और अर्चयन् का 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: च + अर्चयन् → चार्चयन्।"}
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "arcayan simply joins the n of nityam; then the final m of nityam becomes ṃ before the bh of bhaktyā (next word): nityam + bhaktyā → nityaṃ bhaktyā.",
+       "hi": "अर्चयन् आगे के नित्यम् से सीधे जुड़ जाता है; फिर नित्यम् का अन्तिम 'म्' आगे के 'भ' (भक्त्या) के कारण अनुस्वार बन जाता है: नित्यम् + भक्त्या → नित्यं भक्त्या।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "च",
+      "iast": "ca",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "च", "iast": "ca"},
+      "sense": {"dict": "mw", "headword": "ca", "gloss": "and, both, also, moreover, as well as"},
+      "meaning": {"en": "and", "hi": "और"}
+     },
+     {
+      "sa": "अर्चयत्",
+      "iast": "arcayat",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "अर्च्", "iast": "arc", "gana": 10, "gloss": {"en": "to honour, to worship", "hi": "पूजा करना"}},
+      "formation": "śatṛ (present active participle)",
+      "sense": {"dict": "mw", "headword": "arc", "gloss": "to honour or treat with respect"},
+      "meaning": {"en": "worshipping", "hi": "पूजा करता हुआ"}
+     },
+     {
+      "sa": "नित्यम्",
+      "iast": "nityam",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "नित्य", "iast": "nitya"},
+      "sense": {"dict": "mw", "headword": "nityam", "gloss": "always, constantly, regularly"},
+      "meaning": {"en": "always", "hi": "नित्य"}
+     }
+    ],
+    "meaning": {"en": "and always worshipping (Him, i.e. Viṣṇu)", "hi": "और (उनकी, अर्थात् विष्णु की) नित्य पूजा करता हुआ"},
+    "notes": {
+     "en": "Three words in one written unit: ca 'and' links this verse to the praiser of the verse before; arcayan 'worshipping' describes that praiser; nityam 'always' tells how often.",
+     "hi": "एक लिखे शब्द में तीन पद: च 'और' इस श्लोक को पिछले श्लोक के स्तुति करने वाले से जोड़ता है; अर्चयन् 'पूजा करता हुआ' उसी का वर्णन है; नित्यम् 'नित्य' बताता है कि कितनी बार।"
+    },
+    "confidence": "high",
+    "sources": ["mw-arc", "mw-nityam", "mw-ca", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "भक्त्या", "iast": "bhaktyā"}],
+    "meaning": {"en": "with devotion", "hi": "भक्ति से, भक्तिपूर्वक"},
+    "confidence": "high",
+    "sources": ["mw-bhakti", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "rudrashtakam/v9/w8"
+   },
+   "w4": {
+    "padaccheda": [{"sa": "पुरुषम्", "iast": "puruṣam"}, {"sa": "अव्ययम्", "iast": "avyayam"}],
+    "components": [
+     {
+      "sa": "पुरुष",
+      "iast": "puruṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"},
+      "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "the Supreme Being or Soul of the universe"},
+      "meaning": {"en": "Person", "hi": "पुरुष"}
+     },
+     {
+      "sa": "अव्यय",
+      "iast": "avyaya",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अव्यय", "iast": "avyaya"},
+      "formation": "a- (not) + vyaya (spending, wearing away)",
+      "sense": {"dict": "mw", "headword": "avyaya", "gloss": "not liable to change, imperishable, undecaying"},
+      "meaning": {"en": "changeless", "hi": "अविनाशी"}
+     }
+    ],
+    "meaning": {"en": "the Person who never changes, i.e. Viṣṇu", "hi": "अविनाशी पुरुष को, अर्थात् विष्णु को"},
+    "literal": {"en": "the imperishable Person", "hi": "अविनाशी पुरुष को"},
+    "epithet": true,
+    "aside": {
+     "en": "*Avyaya* is 'not spending': He is never used up, never wears away, never changes, however much is drawn from Him.",
+     "hi": "*अव्यय* यानी 'जो खर्च न हो': उनसे कितना भी लिया जाए, वे न घटते हैं, न घिसते हैं, न बदलते हैं।"
+    },
+    "notes": {
+     "en": "Two words: puruṣam 'the Person' and avyayam 'imperishable', which describes Him. Both stand beside tam 'Him' at the start of the line.",
+     "hi": "दो पद: पुरुषम् 'पुरुष को' और अव्ययम् 'अविनाशी', जो उनका वर्णन है। दोनों पंक्ति के आरम्भ के तम् 'उन्हें' के साथ हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-purusha", "mw-avyaya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "ध्यायन्", "iast": "dhyāyan"}],
+    "components": [
+     {
+      "sa": "ध्यायत्",
+      "iast": "dhyāyat",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "ध्यै", "iast": "dhyai", "gana": 1, "gloss": {"en": "to meditate on", "hi": "ध्यान करना"}},
+      "formation": "śatṛ (present active participle)",
+      "sense": {"dict": "mw", "headword": "dhyāyat", "gloss": "thinking, meditating, imagining"},
+      "meaning": {"en": "meditating", "hi": "ध्यान करता हुआ"}
+     }
+    ],
+    "meaning": {"en": "meditating (on Him, i.e. Viṣṇu)", "hi": "(उनका, अर्थात् विष्णु का) ध्यान करता हुआ"},
+    "confidence": "high",
+    "sources": ["mw-dhyayat", "mw-dhyai", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "स्तुवन्", "iast": "stuvan"}],
+    "meaning": {"en": "praising (Him, i.e. Viṣṇu)", "hi": "(उनकी, अर्थात् विष्णु की) स्तुति करता हुआ"},
+    "confidence": "high",
+    "sources": ["mw-stuvat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "vishnu-sahasranama/v10/w4"
+   },
+   "w7": {
+    "padaccheda": [{"sa": "नमस्यन्", "iast": "namasyan"}, {"sa": "च", "iast": "ca"}],
+    "sandhi": [
+     {
+      "name": "naś-chavi",
+      "rule": "n + c → ṃś + c",
+      "explanation": {
+       "en": "The final n of namasyan, before the c of ca, turns into a nasal sound plus ś: namasyan + ca → namasyaṃś ca.",
+       "hi": "नमस्यन् का अन्तिम 'न्' आगे के 'च' के कारण अनुस्वार और 'श्' बन जाता है: नमस्यन् + च → नमस्यंश्च।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "नमस्यत्",
+      "iast": "namasyat",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "नमस्य", "iast": "namasya", "gloss": {"en": "to pay homage, to bow", "hi": "नमस्कार करना"}},
+      "formation": "namas (bow) + -ya ('to do homage') + śatṛ (present active participle)",
+      "sense": {"dict": "mw", "headword": "namasya", "gloss": "to pay homage, worship, be humble or deferential"},
+      "meaning": {"en": "bowing", "hi": "प्रणाम करता हुआ"}
+     },
+     {
+      "sa": "च",
+      "iast": "ca",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "च", "iast": "ca"},
+      "sense": {"dict": "mw", "headword": "ca", "gloss": "and, both, also, moreover, as well as"},
+      "meaning": {"en": "and", "hi": "और"}
+     }
+    ],
+    "meaning": {"en": "and bowing down (to Him, i.e. Viṣṇu)", "hi": "और (उन्हें, अर्थात् विष्णु को) प्रणाम करता हुआ"},
+    "confidence": "high",
+    "sources": ["mw-namasya", "mw-namas", "mw-ca", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "यजमानः", "iast": "yajamānaḥ"}, {"sa": "तम्", "iast": "tam"}, {"sa": "एव", "iast": "eva"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + t → s + t",
+      "explanation": {
+       "en": "The final ḥ of yajamānaḥ becomes s before the t of tam: yajamānaḥ + tam → yajamānas tam; tam then simply joins the vowel of eva: tameva.",
+       "hi": "यजमानः का अन्तिम विसर्ग आगे के 'त' (तम्) के कारण 'स्' बन जाता है: यजमानः + तम् → यजमानस्तम्; फिर तम् आगे के स्वर (एव) से सीधे जुड़ जाता है: तमेव।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "यजमान",
+      "iast": "yajamāna",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "यज्", "iast": "yaj", "gana": 1, "gloss": {"en": "to worship with offerings", "hi": "यज्ञ करना, पूजना"}},
+      "formation": "śānac (present middle participle)",
+      "sense": {"dict": "mw", "headword": "yajamāna", "gloss": "sacrificing, worshipping"},
+      "meaning": {"en": "offering", "hi": "अर्पण करता हुआ"}
+     },
+     {
+      "sa": "तद्",
+      "iast": "tad",
+      "pos": "pronoun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+      "sense": {"dict": "mw", "headword": "tad", "gloss": "he, that"},
+      "meaning": {"en": "Him", "hi": "उन्हें"}
+     },
+     {
+      "sa": "एव",
+      "iast": "eva",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "एव", "iast": "eva"},
+      "sense": {"dict": "mw", "headword": "eva", "gloss": "just, exactly, very, same, only, even, alone"},
+      "meaning": {"en": "alone", "hi": "ही"}
+     }
+    ],
+    "meaning": {"en": "making offerings to Him alone, i.e. Viṣṇu", "hi": "उन्हीं को, अर्थात् विष्णु को, अर्पण करता हुआ"},
+    "literal": {"en": "sacrificing to Him alone", "hi": "उन्हीं का यजन करता हुआ"},
+    "alternatives": [
+     {
+      "reading": {"en": "the worshipper (who enjoys the fruit of the worship)", "hi": "उपासक (जो पूजा का फल पाता है)"},
+      "note": "sastry-1927 (Śaṅkara) takes yajamānaḥ as a noun, 'the worshipper', the subject who gets beyond all grief; swami-krishnananda reads it as 'sacrificing to Him alone'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-yajamana", "mw-yaj", "mw-tad", "mw-eva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "च", "iast": "ca"}],
+    "components": [
+     {
+      "sa": "च",
+      "iast": "ca",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "च", "iast": "ca"},
+      "sense": {"dict": "mw", "headword": "ca", "gloss": "and, both, also, moreover, as well as"},
+      "meaning": {"en": "and", "hi": "और"}
+     }
+    ],
+    "meaning": {"en": "and", "hi": "और, तथा"},
+    "confidence": "high",
+    "sources": ["mw-ca", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+   }
+  }
+ }
+}

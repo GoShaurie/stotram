@@ -1,0 +1,681 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-vardhana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vardhana' (SLP1 key: varDana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=varDana"
+   },
+   {
+    "id": "mw-mahat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahat' (SLP1 key: mahat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahat"
+   },
+   {
+    "id": "mw-bhrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhṛt' (SLP1 key: Bft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Bft"
+   },
+   {
+    "id": "mw-dhrta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhṛta' (SLP1 key: Dfta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Dfta"
+   },
+   {
+    "id": "mw-brhat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bṛhat' (SLP1 key: bfhat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=bfhat"
+   },
+   {
+    "id": "mw-su",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'su' (SLP1 key: su)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=su"
+   },
+   {
+    "id": "mw-sva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sva' (SLP1 key: sva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sva"
+   },
+   {
+    "id": "mw-adhrta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'adhṛta' (SLP1 key: aDfta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aDfta"
+   },
+   {
+    "id": "mw-guna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'guṇa' (SLP1 key: guRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=guRa"
+   },
+   {
+    "id": "mw-krsha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛśa' (SLP1 key: kfSa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kfSa"
+   },
+   {
+    "id": "mw-vamshavardhana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vaṃśavardhana' (SLP1 key: vaMSavarDana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vaMSavarDana"
+   },
+   {
+    "id": "mw-anu-atom",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aṇu' (SLP1 key: aRu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aRu"
+   },
+   {
+    "id": "mw-asya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āsya' (SLP1 key: Asya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Asya"
+   },
+   {
+    "id": "mw-nirguna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nirguṇa' (SLP1 key: nirguRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nirguRa"
+   },
+   {
+    "id": "mw-pragvamsha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prāgvaṃśa' (SLP1 key: prAgvaMSa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=prAgvaMSa"
+   },
+   {
+    "id": "mw-pranc",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prāñc' (SLP1 key: prAYc)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=prAYc"
+   },
+   {
+    "id": "mw-sthula",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sthūla' (SLP1 key: sTUla)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sTUla"
+   },
+   {
+    "id": "mw-vamsha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vaṃśa' (SLP1 key: vaMSa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vaMSa"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v119",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "अणुर्बृहत्कृशः", "iast": "aṇurbṛhatkṛśaḥ"},
+     {"id": "w2", "text": "स्थूलो", "iast": "sthūlo"},
+     {"id": "w3", "text": "गुणभृन्निर्गुणो", "iast": "guṇabhṛnnirguṇo"},
+     {"id": "w4", "text": "महान्", "iast": "mahān"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "अधृतः", "iast": "adhṛtaḥ"},
+     {"id": "w6", "text": "स्वधृतः", "iast": "svadhṛtaḥ"},
+     {"id": "w7", "text": "स्वास्यः", "iast": "svāsyaḥ"},
+     {"id": "w8", "text": "प्राग्वंशो", "iast": "prāgvaṃśo"},
+     {"id": "w9", "text": "वंशवर्धनः", "iast": "vaṃśavardhanaḥ"}
+    ],
+    "end": "॥ ११९ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1", "w2", "w3", "w4"],
+    "kind": "theology",
+    "body": {
+     "en": "Tiny and vast, thin and stout, holding the qualities and free of them: each name meets its opposite. *Aṇu* is an atom, *bṛhat* the vast. An Upaniṣad calls Him greater than the greatest, and tradition adds the smallest of the small. He is 'thin' because no matter makes up His body, and 'stout' only as a figure, since He fills all. In the Advaita reading He works through the three qualities, yet in truth has none.",
+     "hi": "नन्हे भी और विराट भी, दुबले भी और मोटे भी, गुणों को धारण करनेवाले भी और गुणों से परे भी: हर नाम अपने उलटे से मिलता है। *अणु* कण है, *बृहत्* विशाल। एक उपनिषद् उन्हें बड़ों से भी बड़ा कहता है, और परम्परा जोड़ती है: छोटों से भी छोटे। वे 'दुबले' हैं क्योंकि उनका शरीर किसी पदार्थ से नहीं बना, और 'मोटे' केवल उपमा में, क्योंकि वे सबमें भरे हैं। अद्वैत की दृष्टि में वे तीन गुणों से काम करते हैं, फिर भी सच में गुणरहित हैं।"
+    },
+    "citations": [
+     {"source": "mw-anu-atom", "locator": "MW aṇu, p. 11,3", "quote": "fine, minute, atomic"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 836, Brihat", "quote": "He is greater than the greatest."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 841, Mahan", "quote": "He is the minutest of the minute, eternally pure and all-pervading."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 837, Krisah", "quote": "As he is devoid of ingredients of matter"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 90, name 838", "quote": "Being the inner pervader of all, He is described as Sthūla (huge) in a figurative sense."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 839, Gunabhrit", "quote": "by means of Satva, Rajas and Tamas qualities"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 840, Nirgunah", "quote": "As being, in truth, devoid of attributes."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w5", "w6"],
+    "kind": "theology",
+    "body": {
+     "en": "The earth holds everything up. What holds up the earth? He does. Then what holds Him up? Nothing: He is *a-dhṛta*, the Unheld. Tradition reads the next name as the answer to the doubt this raises: *sva-dhṛta*, held by Himself. Beside it stands an Upaniṣad's question and reply: where does that boundless One rest? In His own greatness.",
+     "hi": "धरती सबको थामे है। धरती को कौन थामे है? वे। तो उन्हें कौन थामे है? कोई नहीं: वे *अ-धृत* हैं, जिन्हें कोई धारण नहीं करता। परम्परा अगले नाम को इसी शंका का उत्तर मानती है: *स्व-धृत*, अपने-आप से धारित। साथ में एक उपनिषद् का प्रश्न और उत्तर है: वह असीम किसमें टिका है? अपनी ही महिमा में।"
+    },
+    "citations": [
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 842, Adhritah", "quote": "He is not sustained by any, who sustains the Earth, etc., that sustain all."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 843, Svadhritah", "quote": "Here, by way of answering a possible doubt, this name is introduced."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 843, Svadhritah", "quote": "Where doth that immensity abide, my Lord? It abideth in its own glory."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name 843", "quote": "अपने-आपसे धारित यानी अपनी ही महिमामें"},
+     {"source": "mw-adhrta", "locator": "MW adhṛta, p. 23,1", "quote": "N. of Viṣṇu."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w8", "w9"],
+    "kind": "wordplay",
+    "body": {
+     "en": "*Vaṃśa* is first a bamboo cane. Its joints, one after another, gave the word its second sense: a family line. *Prāg-vaṃśa* is 'whose line comes first'. Tradition takes His line to be the universe itself, born from Him, with nothing earlier than it. *Vaṃśa-vardhana* makes that line grow. But *vardhana* can also mean cutting, and tradition hears that too: the One who grows the world is also the One who ends it.",
+     "hi": "*वंश* पहले बाँस है। उसकी एक के बाद एक गाँठों से शब्द को दूसरा अर्थ मिला: कुल-परम्परा। *प्राग्-वंश* यानी 'जिनका वंश सबसे पहले है'। परम्परा उनके वंश को स्वयं जगत् मानती है, जो उनसे जन्मा और जिससे पहले कुछ नहीं। *वंश-वर्धन* उस वंश को बढ़ाते हैं। पर *वर्धन* का अर्थ काटना भी है, और परम्परा यह भी सुनती है: जो जगत् को बढ़ाते हैं, वही उसका अन्त भी करते हैं।"
+    },
+    "citations": [
+     {"source": "mw-vamsha", "locator": "MW vaṃśa, p. 910,1", "quote": "from its resemblance to the succession of joints in a bamboo"},
+     {"source": "mw-vamsha", "locator": "MW vaṃśa, p. 910,1", "quote": "the bamboo cane or any cane"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 845, Pragvamsah", "quote": "that which has come out of Him, i.e., the Universe is the first (in order) not subsequent."},
+     {"source": "mw-vardhana", "locator": "MW vardhana, p. 926,1", "quote": "the act of cutting or cutting off"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 846, Vamsavardhanah", "quote": "Or dissolver of it."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 90, name 846", "quote": "One who augments or dissolves the world-system, which is His offspring."}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "the Tiny One, the Vast One, the Thin One;"},
+      {"refs": ["w2"], "text": "the Stout One;"},
+      {"refs": ["w3"], "text": "the One who bears the qualities, the One without qualities;"},
+      {"refs": ["w4"], "text": "the Great One;"}
+     ],
+     [
+      {"refs": ["w5"], "text": "the Unheld, whom nothing holds up;"},
+      {"refs": ["w6"], "text": "the One held up by Himself;"},
+      {"refs": ["w7"], "text": "the One with the beautiful face;"},
+      {"refs": ["w8"], "text": "the One whose line comes first;"},
+      {"refs": ["w9"], "text": "the One who makes the line grow."}
+     ]
+    ],
+    "bhavartha": "He is tiny as an atom and vast beyond measure, thin and also stout. He carries the qualities, and yet no quality belongs to Him; He is great. Nothing holds Him up: He rests on Himself alone. His face is beautiful. His line comes before every other, and He makes that line grow. Every pair of opposites meets in this one Lord."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "अणु (अत्यन्त सूक्ष्म), बृहत् (सबसे विशाल), कृश (दुबले),"},
+      {"refs": ["w2"], "text": "स्थूल (मोटे),"},
+      {"refs": ["w3"], "text": "गुणों को धारण करनेवाले, गुणों से रहित,"},
+      {"refs": ["w4"], "text": "महान्,"}
+     ],
+     [
+      {"refs": ["w5"], "text": "जिन्हें कोई धारण नहीं करता,"},
+      {"refs": ["w6"], "text": "अपने-आप से ही धारित,"},
+      {"refs": ["w7"], "text": "सुन्दर मुखवाले,"},
+      {"refs": ["w8"], "text": "सबसे पहले वंशवाले,"},
+      {"refs": ["w9"], "text": "वंश को बढ़ानेवाले"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "वे अणु-से सूक्ष्म भी हैं और अपार विशाल भी, दुबले भी और मोटे भी। वे गुणों को धारण करते हैं, फिर भी कोई गुण उनका नहीं; वे महान् हैं। उन्हें कोई नहीं थामता: वे अपने-आप पर ही टिके हैं। उनका मुख सुन्दर है। उनका वंश हर वंश से पहले है, और वही उस वंश को बढ़ाते हैं। सारे उलटे जोड़े इन एक प्रभु में मिल जाते हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "अणुः", "iast": "aṇuḥ"}, {"sa": "बृहत्", "iast": "bṛhat"}, {"sa": "कृशः", "iast": "kṛśaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "uḥ + voiced consonant → ur",
+      "explanation": {
+       "en": "The final -uḥ of aṇuḥ becomes -ur before the soft b of bṛhat: aṇuḥ + bṛhat → aṇurbṛhat.",
+       "hi": "अणुः का अन्तिम '-उः' आगे के कोमल 'ब' (बृहत्) के कारण '-उर्' बन जाता है: अणुः + बृहत् → अणुर्बृहत्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "अणु",
+      "iast": "aṇu",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अणु", "iast": "aṇu"},
+      "sense": {"dict": "mw", "headword": "aṇu", "gloss": "fine, minute, atomic"},
+      "meaning": {"en": "tiny", "hi": "सूक्ष्म"}
+     },
+     {
+      "sa": "बृहत्",
+      "iast": "bṛhat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "बृहत्", "iast": "bṛhat"},
+      "sense": {"dict": "mw", "headword": "bṛhat", "gloss": "great, large, wide, vast"},
+      "meaning": {"en": "vast", "hi": "विशाल"}
+     },
+     {
+      "sa": "कृश",
+      "iast": "kṛśa",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "कृश", "iast": "kṛśa"},
+      "sense": {"dict": "mw", "headword": "kṛśa", "gloss": "lean, emaciated, thin, spare"},
+      "meaning": {"en": "thin", "hi": "दुबला"}
+     }
+    ],
+    "meaning": {"en": "Aṇu, the Tiny One; Bṛhat, the Vast One; Kṛśa, the Thin One, i.e. Viṣṇu", "hi": "अणु, अत्यन्त सूक्ष्म; बृहत्, सबसे विशाल; कृश, दुबले-पतले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Names 835, 836 and 837, three names in one display word. Bṛhat keeps its neuter form, as names in this hymn sometimes do, and still stands for Him.",
+     "hi": "नाम ८३५, ८३६ और ८३७: एक ही लिखे शब्द में तीन नाम। बृहत् अपने नपुंसक रूप में है, जैसे इस स्तोत्र के कुछ नाम हैं, फिर भी उन्हीं का नाम है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Subtle One, so fine He is known only by the mind", "hi": "अत्यन्त सूक्ष्म, जिन्हें केवल मन से जाना जा सकता है"},
+      "note": "sastry-1927 name 835: 'As he is the minutest of all', citing 'This subtle Atman is to be known by mind.' The traditional explanation of aṇu."
+     },
+     {
+      "reading": {"en": "Kṛśa: the One who has no material body", "hi": "कृश: जिनका कोई भौतिक शरीर नहीं"},
+      "note": "sastry-1927 name 837: 'devoid of ingredients of matter'; swami-krishnananda: 'beyond all Prakṛtic substance'. The traditional explanation; MW's plain sense is lean, thin."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-anu-atom", "mw-brhat", "mw-krsha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "स्थूलः", "iast": "sthūlaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of sthūlaḥ becomes -o before the soft g of guṇabhṛt (next word): sthūlaḥ + guṇabhṛt → sthūlo guṇabhṛt.",
+       "hi": "स्थूलः का अन्तिम '-अः' आगे के कोमल 'ग' (गुणभृत्) के कारण '-ओ' बन जाता है: स्थूलः + गुणभृत् → स्थूलो गुणभृत्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "स्थूल",
+      "iast": "sthūla",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "स्थूल", "iast": "sthūla"},
+      "sense": {"dict": "mw", "headword": "sthūla", "gloss": "large, thick, stout, massive, bulky"},
+      "meaning": {"en": "stout", "hi": "मोटा"}
+     }
+    ],
+    "meaning": {"en": "Sthūla, the Stout One, i.e. Viṣṇu", "hi": "स्थूल, मोटे और भारी, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Name 838, set right after Kṛśa, 'the Thin One', as its opposite.", "hi": "नाम ८३८, 'कृश' (दुबले) के ठीक बाद उसके उलटे के रूप में।"},
+    "alternatives": [
+     {
+      "reading": {"en": "called stout only as a figure, because He fills everything from within", "hi": "केवल उपमा में स्थूल, क्योंकि वे भीतर से सबमें व्याप्त हैं"},
+      "note": "sastry-1927 name 838: 'used in a figurative sense'; swami-krishnananda: 'Being the inner pervader of all'. The traditional explanation."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-sthula", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "गुणभृत्", "iast": "guṇabhṛt"}, {"sa": "निर्गुणः", "iast": "nirguṇaḥ"}],
+    "sandhi": [
+     {
+      "name": "anunāsika",
+      "rule": "t + n → n + n",
+      "explanation": {
+       "en": "The final t of guṇabhṛt becomes n before the n of nirguṇaḥ: guṇabhṛt + nirguṇaḥ → guṇabhṛnnirguṇaḥ.",
+       "hi": "गुणभृत् का अन्तिम 'त्' आगे के 'न' (निर्गुणः) के कारण 'न्' बन जाता है: गुणभृत् + निर्गुणः → गुणभृन्निर्गुणः।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "s + voiced sound → r",
+      "explanation": {"en": "The s of nis becomes r before the soft g of guṇa: nis + guṇa → nirguṇa.", "hi": "निस् का 'स्' आगे के कोमल 'ग' (गुण) के कारण 'र्' बन जाता है: निस् + गुण → निर्गुण।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of nirguṇaḥ becomes -o before the m of mahān (next word): nirguṇaḥ + mahān → nirguṇo mahān.",
+       "hi": "निर्गुणः का अन्तिम '-अः' आगे के 'म' (महान्) के कारण '-ओ' बन जाता है: निर्गुणः + महान् → निर्गुणो महान्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "गुण",
+      "iast": "guṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "गुण", "iast": "guṇa"},
+      "sense": {"dict": "mw", "headword": "guṇa", "gloss": "a quality, peculiarity, attribute or property"},
+      "meaning": {"en": "quality", "hi": "गुण"}
+     },
+     {
+      "sa": "भृत्",
+      "iast": "bhṛt",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "भृ", "iast": "bhṛ", "gana": 3, "gloss": {"en": "to bear, to hold", "hi": "धारण करना"}},
+      "formation": "√bhṛ + kvip (one who bears)",
+      "sense": {"dict": "mw", "headword": "bhṛt", "gloss": "bearing, carrying, possessing, supporting"},
+      "meaning": {"en": "bearing", "hi": "धारण करनेवाला"}
+     },
+     {"sa": "निस्", "iast": "nis", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "निस्", "iast": "nis"}, "meaning": {"en": "without", "hi": "रहित"}},
+     {
+      "sa": "गुण",
+      "iast": "guṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "गुण", "iast": "guṇa"},
+      "sense": {"dict": "mw", "headword": "nirguṇa", "gloss": "devoid of all qualities or properties"},
+      "meaning": {"en": "quality", "hi": "गुण"}
+     }
+    ],
+    "meaning": {"en": "Guṇabhṛt, the One who bears the qualities; Nirguṇa, the One without qualities, i.e. Viṣṇu", "hi": "गुणभृत्, गुणों को धारण करनेवाले; निर्गुण, गुणों से रहित, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Names 839 and 840, two names in one display word, joined only by sound: one says He bears the qualities, the next that He has none.",
+     "hi": "नाम ८३९ और ८४०: एक ही लिखे शब्द में दो नाम, जो केवल उच्चारण में जुड़े हैं: एक कहता है वे गुणों को धारण करते हैं, दूसरा कि उनमें कोई गुण नहीं।"
+    },
+    "alternatives": [
+     {
+      "reading": {
+       "en": "the bearer of sattva, rajas and tamas, through which He creates, keeps and ends the world; yet in truth free of them",
+       "hi": "सत्त्व, रज और तम को धारण करनेवाले, जिनसे वे सृष्टि, पालन और संहार करते हैं; फिर भी सच में उनसे रहित"
+      },
+      "note": "sastry-1927 names 839–840; swami-krishnananda ('The support of the Guṇas – Sattva, Rajas and Tamas'); gita-press 840 'सत्त्व, रज और तम--इन तीनों गुणोंसे रहित'. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-guna", "mw-bhrt", "mw-nirguna", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "महान्", "iast": "mahān"}],
+    "components": [
+     {
+      "sa": "महत्",
+      "iast": "mahat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great (in space, time, quantity or degree)"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     }
+    ],
+    "meaning": {"en": "Mahān, the Great One, i.e. Viṣṇu", "hi": "महान्, परम महान्, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Name 841.", "hi": "नाम ८४१।"},
+    "alternatives": [
+     {
+      "reading": {"en": "great beyond all others in qualities, power, lordship and knowledge", "hi": "गुण, प्रभाव, ऐश्वर्य और ज्ञान की अधिकता के कारण परम महान्"},
+      "note": "gita-press 841. sastry-1927 841 instead stresses that no attribute can be spoken of Him. The traditional explanations."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-mahat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "अधृतः", "iast": "adhṛtaḥ"}],
+    "components": [
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "धृत",
+      "iast": "dhṛta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "धृ", "iast": "dhṛ", "gana": 1, "gloss": {"en": "to hold, to support", "hi": "धारण करना"}},
+      "formation": "√dhṛ + kta (done to: held)",
+      "sense": {"dict": "mw", "headword": "dhṛta", "gloss": "held, borne, maintained, supported"},
+      "meaning": {"en": "held", "hi": "धारित"}
+     }
+    ],
+    "meaning": {"en": "Adhṛta, the Unheld One, whom nothing holds up, i.e. Viṣṇu", "hi": "अधृत, जिन्हें कोई धारण नहीं करता, अर्थात् विष्णु"},
+    "literal": {"en": "not held", "hi": "जो धारण नहीं किया गया"},
+    "epithet": true,
+    "notes": {"en": "Name 842. The dictionary also gives 'unrestrained' and records the word as a name of Viṣṇu.", "hi": "नाम ८४२। शब्दकोश 'बेरोक' अर्थ भी देता है और इसे विष्णु का नाम भी बताता है।"},
+    "alternatives": [
+     {"reading": {"en": "unrestrained, the One no one can hold back", "hi": "बेरोक, जिन्हें कोई रोक नहीं सकता"}, "note": "mw-adhrta: 'not held, unrestrained, uncontrolled'."},
+     {
+      "reading": {"en": "the One who holds up the earth and all that holds things up, yet rests on nothing", "hi": "जो धरती आदि सब आधारों को थामते हैं, पर स्वयं किसी पर नहीं टिके"},
+      "note": "sastry-1927 name 842; swami-krishnananda 842; gita-press 842 'निराधार'. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-adhrta", "mw-dhrta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "स्व", "iast": "sva"}, {"sa": "धृतः", "iast": "dhṛtaḥ"}],
+    "components": [
+     {
+      "sa": "स्व",
+      "iast": "sva",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "स्व", "iast": "sva"},
+      "sense": {"dict": "mw", "headword": "sva", "gloss": "own, one's own"},
+      "meaning": {"en": "oneself", "hi": "स्वयं"}
+     },
+     {
+      "sa": "धृत",
+      "iast": "dhṛta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "धृ", "iast": "dhṛ", "gana": 1, "gloss": {"en": "to hold, to support", "hi": "धारण करना"}},
+      "formation": "√dhṛ + kta (done to: held)",
+      "sense": {"dict": "mw", "headword": "dhṛta", "gloss": "held, borne, maintained, supported"},
+      "meaning": {"en": "held", "hi": "धारित"}
+     }
+    ],
+    "meaning": {"en": "Svadhṛta, the One held up by Himself, i.e. Viṣṇu", "hi": "स्वधृत, अपने-आप से ही धारित, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Name 843, right after Adhṛta 'the Unheld': if nothing holds Him, He holds Himself.", "hi": "नाम ८४३, 'अधृत' के ठीक बाद: यदि उन्हें कोई नहीं थामता, तो वे स्वयं को थामते हैं।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the One who rests in His own greatness", "hi": "जो अपनी ही महिमा में स्थित हैं"},
+      "note": "gita-press 843 'अपनी ही महिमामें स्थित'; sastry-1927 843 cites 'It abideth in its own glory.' The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sva", "mw-dhrta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "सु", "iast": "su"}, {"sa": "आस्यः", "iast": "āsyaḥ"}],
+    "sandhi": [
+     {
+      "name": "yaṇ",
+      "rule": "u + ā → vā",
+      "explanation": {"en": "The u of su turns into v before the ā of āsya: su + āsya → svāsya.", "hi": "सु का 'उ' आगे के 'आ' (आस्य) से पहले 'व्' बन जाता है: सु + आस्य → स्वास्य।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "सु",
+      "iast": "su",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "सु", "iast": "su"},
+      "sense": {"dict": "mw", "headword": "su", "gloss": "good, excellent, right, virtuous, beautiful"},
+      "meaning": {"en": "beautiful", "hi": "सुन्दर"}
+     },
+     {
+      "sa": "आस्य",
+      "iast": "āsya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "आस्य", "iast": "āsya"},
+      "sense": {"dict": "mw", "headword": "āsya", "gloss": "mouth, jaws; face"},
+      "meaning": {"en": "face", "hi": "मुख"}
+     }
+    ],
+    "meaning": {"en": "Svāsya, the One with the beautiful face, i.e. Viṣṇu", "hi": "स्वास्य, सुन्दर मुखवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Name 844. āsya is the mouth as well as the face.", "hi": "नाम ८४४। आस्य मुँह भी है और चेहरा भी।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the One whose face glows a soft red, like the inside of a lotus", "hi": "जिनका मुख कमल के भीतरी भाग-सा हल्का लाल और सुन्दर है"},
+      "note": "sastry-1927 844 and swami-krishnananda 844. The traditional explanation."
+     },
+     {
+      "reading": {"en": "the One from whose mouth the Vedas came forth", "hi": "जिनके मुख से वेद निकले"},
+      "note": "sastry-1927 844, second explanation, citing Br. Up. 4.4.10. A traditional reading of āsya as the mouth."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-su", "mw-asya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "प्राक्", "iast": "prāk"}, {"sa": "वंशः", "iast": "vaṃśaḥ"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "k + voiced consonant → g",
+      "explanation": {"en": "The k of prāk becomes g before the soft v of vaṃśa: prāk + vaṃśa → prāgvaṃśa.", "hi": "प्राक् का 'क्' आगे के कोमल 'व' (वंश) के कारण 'ग्' बन जाता है: प्राक् + वंश → प्राग्वंश।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of prāgvaṃśaḥ becomes -o before the soft v of vaṃśavardhanaḥ (next word): prāgvaṃśaḥ + vaṃśavardhanaḥ → prāgvaṃśo vaṃśavardhanaḥ.",
+       "hi": "प्राग्वंशः का अन्तिम '-अः' आगे के कोमल 'व' (वंशवर्धनः) के कारण '-ओ' बन जाता है: प्राग्वंशः + वंशवर्धनः → प्राग्वंशो वंशवर्धनः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "प्राच्",
+      "iast": "prāc",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "प्राञ्च्", "iast": "prāñc"},
+      "sense": {"dict": "mw", "headword": "prāñc", "gloss": "previous, prior, former"},
+      "meaning": {"en": "first", "hi": "पहला"}
+     },
+     {
+      "sa": "वंश",
+      "iast": "vaṃśa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वंश", "iast": "vaṃśa"},
+      "sense": {"dict": "mw", "headword": "vaṃśa", "gloss": "lineage, race, family, stock"},
+      "meaning": {"en": "line", "hi": "वंश"}
+     }
+    ],
+    "meaning": {"en": "Prāgvaṃśa, the One whose line comes first, i.e. Viṣṇu", "hi": "प्राग्वंश, जिनका वंश सबसे पहले है, अर्थात् विष्णु"},
+    "literal": {"en": "the earlier line", "hi": "पहला वंश"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 845. The dictionary gives prāgvaṃśa as 'a former generation' and as a name of Viṣṇu; in ritual texts the same word is the hall set east of the altar.",
+     "hi": "नाम ८४५। शब्दकोश प्राग्वंश का अर्थ 'पहले की पीढ़ी' देता है और इसे विष्णु का नाम भी बताता है; यज्ञ-ग्रन्थों में यही शब्द वेदी के पूर्व में बने कक्ष के लिए आता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the One whose offspring, the universe, comes first, with nothing before it", "hi": "जिनका वंश, अर्थात् जगत्, सबसे पहला है, जिससे पहले कुछ नहीं"},
+      "note": "sastry-1927 845; swami-krishnananda 845. The traditional explanation."
+     },
+     {
+      "reading": {"en": "the first ancestor, the forefather of all forefathers, from whom every family line began", "hi": "आदिपुरुष, सब पूर्वजों के भी पूर्वज, जिनसे सारी वंश-परम्परा आरम्भ हुई"},
+      "note": "gita-press 845. A traditional reading."
+     },
+     {
+      "reading": {"en": "the sacrificial hall on the east side of the altar", "hi": "वेदी के पूर्व में बना यज्ञ-कक्ष"},
+      "note": "mw-pragvamsha, second entry: 'the space before the Vedi', a ritual sense, not used for this name."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-pragvamsha", "mw-pranc", "mw-vamsha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "वंश", "iast": "vaṃśa"}, {"sa": "वर्धनः", "iast": "vardhanaḥ"}],
+    "components": [
+     {
+      "sa": "वंश",
+      "iast": "vaṃśa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वंश", "iast": "vaṃśa"},
+      "sense": {"dict": "mw", "headword": "vaṃśa", "gloss": "lineage, race, family, stock"},
+      "meaning": {"en": "line", "hi": "वंश"}
+     },
+     {
+      "sa": "वर्धन",
+      "iast": "vardhana",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "वृध्", "iast": "vṛdh", "gana": 1, "gloss": {"en": "to grow, to increase", "hi": "बढ़ना"}},
+      "formation": "causative vardhi- + -ana (the one who makes grow)",
+      "sense": {"dict": "mw", "headword": "vardhana", "gloss": "causing to increase, strengthening, granting prosperity"},
+      "meaning": {"en": "grower", "hi": "बढ़ानेवाला"}
+     }
+    ],
+    "meaning": {"en": "Vaṃśavardhana, the One who makes the line grow, i.e. Viṣṇu", "hi": "वंशवर्धन, वंश को बढ़ानेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 846. In everyday use vaṃśavardhana is one who makes a family prosper, and also a son.",
+     "hi": "नाम ८४६। सामान्य प्रयोग में वंशवर्धन वह है जो कुल को समृद्ध करे; यह पुत्र के लिए भी आता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the One who expands the universe, His offspring, or else dissolves it", "hi": "अपने वंश-रूप जगत् को बढ़ानेवाले, या उसका नाश करनेवाले"},
+      "note": "sastry-1927 846 ('The expander of the Universe … Or dissolver of it'); swami-krishnananda 846. The traditional explanation; the 'dissolver' sense hears vardhana as cutting (mw-vardhana 1)."
+     },
+     {"reading": {"en": "the One who made the Yādava family grow", "hi": "यादव-वंश को बढ़ानेवाले"}, "note": "gita-press 846, beside 'जगत्-प्रपञ्चरूप वंशको'. A traditional reading."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vamshavardhana", "mw-vamsha", "mw-vardhana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

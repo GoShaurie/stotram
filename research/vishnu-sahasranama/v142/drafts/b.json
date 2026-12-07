@@ -1,0 +1,439 @@
+{
+ "id": "v142",
+ "number": 142,
+ "kind": "verse",
+ "concepts": ["phalashruti", "bhakti", "japa"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "भक्तिमान्", "iast": "bhaktimān"},
+    {"id": "w2", "text": "यः", "iast": "yaḥ"},
+    {"id": "w3", "text": "सदोत्थाय", "iast": "sadotthāya"},
+    {"id": "w4", "text": "शुचिस्तद्गतमानसः", "iast": "śucistadgatamānasaḥ"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "सहस्रं", "iast": "sahasraṃ"},
+    {"id": "w6", "text": "वासुदेवस्य", "iast": "vāsudevasya"},
+    {"id": "w7", "text": "नाम्नामेतत्प्रकीर्तयेत्", "iast": "nāmnāmetatprakīrtayet"}
+   ],
+   "end": "॥ १४२ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w4"],
+   "iast": "tad-gata-mānasa",
+   "type": "bahuvrīhi",
+   "structure": "((tad-gata)-mānasa)",
+   "vigraha": "तं गतं तद्गतम्; तद्गतं मानसं यस्य सः तद्गतमानसः",
+   "meaning": {
+    "en": "one whose mind has gone to Him, i.e. to Vāsudeva",
+    "hi": "जिसका मन उन्हीं में, अर्थात् वासुदेव में, लगा है"
+   },
+   "note": {
+    "en": "tad-gata 'gone to Him' describes mānasa 'mind'; the whole describes the person who has such a mind, the reciter (yaḥ).",
+    "hi": "तद्-गत 'उनमें गया हुआ' मानस 'मन' का विशेषण है; पूरा शब्द उस व्यक्ति (यः) का वर्णन करता है जिसका मन ऐसा है।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "भक्तिमान्",
+   "iast": "bhaktimān",
+   "morph": {"type": "subanta", "stem": {"sa": "भक्तिमत्", "iast": "bhaktimat"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p2"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "यः",
+   "iast": "yaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p11"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "सदा",
+   "iast": "sadā",
+   "morph": {"type": "avyaya"},
+   "role": "kriyā-viśeṣaṇa",
+   "head": "p4"
+  },
+  {
+   "id": "p4",
+   "words": ["w3"],
+   "sa": "उत्थाय",
+   "iast": "utthāya",
+   "morph": {"type": "avyaya", "krt": {"dhatu": {"sa": "स्था", "iast": "sthā", "gana": 1}, "prefixes": ["ud"], "suffix": "lyap"}},
+   "role": "pūrvakāla",
+   "head": "p11"
+  },
+  {
+   "id": "p5",
+   "words": ["w4"],
+   "sa": "शुचिः",
+   "iast": "śuciḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "शुचि", "iast": "śuci"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p2"
+  },
+  {
+   "id": "p6",
+   "words": ["w4"],
+   "sa": "तद्गतमानसः",
+   "iast": "tadgatamānasaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्गतमानस", "iast": "tadgatamānasa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p2"
+  },
+  {
+   "id": "p7",
+   "words": ["w5"],
+   "sa": "सहस्रम्",
+   "iast": "sahasram",
+   "morph": {"type": "subanta", "stem": {"sa": "सहस्र", "iast": "sahasra"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p11"
+  },
+  {
+   "id": "p8",
+   "words": ["w6"],
+   "sa": "वासुदेवस्य",
+   "iast": "vāsudevasya",
+   "morph": {"type": "subanta", "stem": {"sa": "वासुदेव", "iast": "vāsudeva"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p9"
+  },
+  {
+   "id": "p9",
+   "words": ["w7"],
+   "sa": "नाम्नाम्",
+   "iast": "nāmnām",
+   "morph": {"type": "subanta", "stem": {"sa": "नामन्", "iast": "nāman"}, "gender": "neuter", "case": "genitive", "number": "plural"},
+   "role": "sambandha",
+   "head": "p7"
+  },
+  {
+   "id": "p10",
+   "words": ["w7"],
+   "sa": "एतत्",
+   "iast": "etat",
+   "morph": {"type": "subanta", "stem": {"sa": "एतद्", "iast": "etad"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p7"
+  },
+  {
+   "id": "p11",
+   "words": ["w7"],
+   "sa": "प्रकीर्तयेत्",
+   "iast": "prakīrtayet",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "कीर्त्", "iast": "kīrt", "gana": 10}, "prefixes": ["pra"], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  }
+ ],
+ "adhyahara": [],
+ "anvaya": ["p2", "p1", "p3", "p4", "p5", "p6", "p8", "p9", "p10", "p7", "p11"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "Whoever,"},
+     {"refs": ["w1"], "text": "full of devotion,"},
+     {"refs": ["w3"], "text": "always rising up,"},
+     {"refs": ["w4"], "text": "pure, with a mind gone to Him,"}
+    ],
+    [
+     {"refs": ["w7"], "text": "proclaims this"},
+     {"refs": ["w5"], "text": "thousand"},
+     {"refs": ["w6"], "text": "of Vāsudeva's"},
+     {"refs": ["w7"], "text": "names —"}
+    ]
+   ],
+   "bhavartha": "Whoever loves the Lord, always rises up, is clean and pure, and keeps the mind set on Him, and in that way sings out these thousand names of Vāsudeva: what that person gains, the next verse tells."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "जो"},
+     {"refs": ["w1"], "text": "भक्त"},
+     {"refs": ["w3"], "text": "सदा उठकर,"},
+     {"refs": ["w4"], "text": "पवित्र, उन्हीं में मन लगाए,"}
+    ],
+    [
+     {"refs": ["w6"], "text": "वासुदेव के"},
+     {"refs": ["w7"], "text": "इन"},
+     {"refs": ["w5"], "text": "हज़ार"},
+     {"refs": ["w7"], "text": "नामों का कीर्तन करता है —"}
+    ]
+   ],
+   "bhavartha": "जो भगवान से प्रेम रखता है, सदा उठता है, शुद्ध और पवित्र रहता है, और मन को उन्हीं में लगाए रखकर वासुदेव के इन हज़ार नामों का कीर्तन करता है: उसे क्या मिलता है, यह अगला श्लोक बताता है।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3", "w4"],
+   "kind": "context",
+   "body": {
+    "en": "Before any promise, a picture of the one who recites. Four strokes make it. *Bhaktimān*: full of devotion. *Sadā utthāya*: always rising up, which tradition reads as getting up early each morning. *Śuci*: clean and pure, read as having bathed. *Tad-gata-mānasa*: one whose mind has gone to Him and stays there. Heart, body and mind are all made ready before the first name is said.",
+    "hi": "किसी फल की बात से पहले, पाठ करने वाले का एक चित्र। चार रेखाएँ उसे बनाती हैं। *भक्तिमान्*: भक्ति से भरा। *सदा उत्थाय*: सदा उठकर; परम्परा इसे हर दिन प्रातःकाल उठना मानती है। *शुचि*: शुद्ध, पवित्र; परम्परा में, स्नान करके। *तद्-गत-मानस*: जिसका मन उन्हीं में गया और वहीं टिका है। पहला नाम लेने से पहले हृदय, शरीर और मन, तीनों तैयार हो जाते हैं।"
+   },
+   "citations": [
+    {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "MBh verses १२५–१२७, joint Hindi translation", "quote": "सदा प्रातःकालमे उठकर"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "Phalaśruti verse 5, English translation", "quote": "rising early in the morning and purifying himself"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 125, English p. 163", "quote": "heart wholly turned towards Him"},
+    {"source": "mw-tadgata", "locator": "MW tadgata, p. 434,2", "quote": "directed towards him or her or them or that"},
+    {"source": "mw-shuci", "locator": "MW śuci, p. 1081,1", "quote": "clear, clean, pure"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w5", "w6", "w7"],
+   "kind": "context",
+   "body": {
+    "en": "*Prakīrtayet*: 'would proclaim', to say out loud and make known. It is the very word that closed the list: the names were *prakīrtita*, told in full ([verse 138](#v138-a1)). Now it is the reciter's turn to tell them out loud. This verse only says who that person is, and the sentence does not stop here: it runs on into the next verse ([verse 143](#verse-143)), which says what such a person gains.",
+    "hi": "*प्रकीर्तयेत्*: 'कीर्तन करे', ऊँचे स्वर में कहना और सबको बताना। यह वही शब्द है जिससे नामों की सूची पूरी हुई थी: नाम *प्रकीर्तित* हुए, पूरे-पूरे कहे गए ([श्लोक १३८](#v138-a1))। अब उन्हें ऊँचे स्वर में कहने की बारी पाठ करने वाले की है। यह श्लोक केवल बताता है कि वह व्यक्ति कैसा हो, और वाक्य यहाँ रुकता नहीं: वह अगले श्लोक ([श्लोक १४३](#verse-143)) तक चलता है, जो बताता है कि ऐसे व्यक्ति को क्या मिलता है।"
+   },
+   "citations": [
+    {"source": "mw-prakirt", "locator": "MW pra-kīrt, p. 653,2", "quote": "to announce, proclaim, declare"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 125–126, English p. 163", "quote": "recites these thou- sand names of Vasudeva every day, after having purified himself, 126. succeeds in acquiring great fame"},
+    {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "MBh verses १२५–१२७, joint Hindi translation", "quote": "वासुदेव-सहखनामका भली प्रकार पाठ करता दै, - वह"}
+   ],
+   "confidence": "high"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "भक्तिमान्", "iast": "bhaktimān"}],
+   "components": [
+    {
+     "sa": "भक्तिमत्",
+     "iast": "bhaktimat",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "भक्ति", "iast": "bhakti"},
+     "formation": "bhakti + matup ('having')",
+     "sense": {"dict": "mw", "headword": "bhakti-mat", "gloss": "accompanied by devotion or loyalty"},
+     "meaning": {"en": "devoted", "hi": "भक्तिमान्"}
+    }
+   ],
+   "meaning": {"en": "full of devotion (to the Lord)", "hi": "भक्ति से भरा, भक्त"},
+   "confidence": "high",
+   "sources": ["mw-bhaktimat", "mw-bhakti", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "यः", "iast": "yaḥ"}],
+   "components": [
+    {
+     "sa": "यद्",
+     "iast": "yad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+     "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what, whichever, whatever"},
+     "meaning": {"en": "who", "hi": "जो"}
+    }
+   ],
+   "meaning": {"en": "whoever, i.e. the person who recites", "hi": "जो (व्यक्ति), अर्थात् पाठ करने वाला"},
+   "confidence": "high",
+   "sources": ["swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "सदा", "iast": "sadā"}, {"sa": "उत्थाय", "iast": "utthāya"}],
+   "sandhi": [
+    {
+     "name": "guṇa",
+     "rule": "ā + u → o",
+     "explanation": {
+      "en": "The long ā at the end of sadā and the u at the start of utthāya merge into o: sadā + utthāya → sadotthāya.",
+      "hi": "सदा का अन्तिम 'आ' और उत्थाय का पहला 'उ' मिलकर 'ओ' बन जाते हैं: सदा + उत्थाय → सदोत्थाय।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "सदा",
+     "iast": "sadā",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "सदा", "iast": "sadā"},
+     "sense": {"dict": "mw", "headword": "sadā", "gloss": "always, ever, every time"},
+     "meaning": {"en": "always", "hi": "सदा"}
+    },
+    {
+     "sa": "उत्थाय",
+     "iast": "utthāya",
+     "pos": "absolutive",
+     "root": {"kind": "dhatu", "sa": "स्था", "iast": "sthā", "gana": 1, "prefixes": ["ud"], "gloss": {"en": "to stand", "hi": "खड़ा होना"}},
+     "formation": "ud + √sthā + lyap (having done)",
+     "sense": {"dict": "mw", "headword": "ut-thā", "gloss": "to stand up, spring up, rise"},
+     "meaning": {"en": "having risen", "hi": "उठकर"}
+    }
+   ],
+   "meaning": {"en": "always rising up", "hi": "सदा उठकर"},
+   "notes": {
+    "en": "ud 'up' + sthā 'to stand' gives ut-thā 'to stand up, rise'; the s of sthā drops out after ud. The -ya ending means 'having done this first': having risen, then reciting.",
+    "hi": "उद् 'ऊपर' + स्था 'खड़ा होना' से उत्था 'उठना' बनता है; उद् के बाद स्था का 'स्' लुप्त हो जाता है। -य अन्त का अर्थ है 'पहले यह करके': उठकर, फिर पाठ।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "rising early every morning", "hi": "हर दिन प्रातःकाल उठकर"},
+     "note": "gita-press-vishnu-sahasranama-hindi has सदा प्रातःकालमे उठकर; swami-krishnananda-vishnu-sahasranama has 'rising early in the morning'. The words themselves say only 'always having risen'."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-sada", "mw-uttha", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w4": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "शुचिः", "iast": "śuciḥ"}, {"sa": "तद्", "iast": "tad"}, {"sa": "गत", "iast": "gata"}, {"sa": "मानसः", "iast": "mānasaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "ḥ + t → s + t",
+     "explanation": {
+      "en": "The final ḥ of śuciḥ becomes s before the t of tad: śuciḥ + tad → śucistad.",
+      "hi": "शुचिः का अन्तिम 'ः' आगे के 'त' (तद्) के कारण 'स्' बन जाता है: शुचिः + तद् → शुचिस्तद्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "शुचि",
+     "iast": "śuci",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "शुचि", "iast": "śuci"},
+     "sense": {"dict": "mw", "headword": "śuci", "gloss": "clear, clean, pure"},
+     "meaning": {"en": "pure", "hi": "पवित्र"}
+    },
+    {
+     "sa": "तद्",
+     "iast": "tad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+     "meaning": {"en": "Him", "hi": "उन्हीं"}
+    },
+    {
+     "sa": "गत",
+     "iast": "gata",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "गम्", "iast": "gam", "gana": 1, "gloss": {"en": "to go", "hi": "जाना"}},
+     "formation": "kta (done, gone)",
+     "sense": {"dict": "mw", "headword": "gata", "gloss": "come to, approached, arrived at"},
+     "meaning": {"en": "gone", "hi": "गया हुआ"}
+    },
+    {
+     "sa": "मानस",
+     "iast": "mānasa",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "मानस", "iast": "mānasa"},
+     "sense": {"dict": "mw", "headword": "mānasa", "gloss": "the mental powers, mind, spirit, heart, soul"},
+     "meaning": {"en": "mind", "hi": "मन"}
+    }
+   ],
+   "meaning": {"en": "pure, with a mind gone to Him, i.e. to Vāsudeva", "hi": "पवित्र, और जिसका मन उन्हीं में, अर्थात् वासुदेव में, लगा है"},
+   "alternatives": [
+    {
+     "reading": {"en": "having bathed and so made pure", "hi": "स्नान करके पवित्र हुआ"},
+     "note": "swami-krishnananda-vishnu-sahasranama: 'purifying himself'; gita-press-vishnu-sahasranama-hindi reads śuci as purity after a bath (OCR 'ज्ञान करके पवि हो' for स्नान करके पवित्र हो)."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-shuci", "mw-tadgata", "mw-gata", "mw-manasa", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "सहस्रम्", "iast": "sahasram"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m is written as ṃ before the consonant of the next word (vāsudevasya): sahasram → sahasraṃ.",
+      "hi": "अगले शब्द (वासुदेवस्य) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार बन जाता है: सहस्रम् → सहस्रं।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "सहस्र",
+     "iast": "sahasra",
+     "pos": "numeral",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+     "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+     "meaning": {"en": "thousand", "hi": "हज़ार"}
+    }
+   ],
+   "meaning": {"en": "the thousand (names)", "hi": "हज़ार (नाम)"},
+   "confidence": "high",
+   "sources": ["mw-sahasra", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "वासुदेवस्य", "iast": "vāsudevasya"}],
+   "components": [
+    {
+     "sa": "वासुदेव",
+     "iast": "vāsudeva",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "वासुदेव", "iast": "vāsudeva"},
+     "formation": "vasudeva + aṇ ('son of')",
+     "sense": {"dict": "mw", "headword": "vāsudeva", "gloss": "patr. of Kṛṣṇa"},
+     "meaning": {"en": "Vāsudeva", "hi": "वासुदेव"}
+    }
+   ],
+   "meaning": {"en": "of Vāsudeva, i.e. the Lord Viṣṇu-Kṛṣṇa", "hi": "वासुदेव के, अर्थात् भगवान विष्णु-कृष्ण के"},
+   "epithet": true,
+   "aside": {
+    "en": "*Vāsudeva*, 'son of Vasudeva', is Kṛṣṇa's family name, and here it names the Lord whose thousand names these are ([verse 65](#v65-a2)).",
+    "hi": "*वासुदेव*, 'वसुदेव के पुत्र', कृष्ण का कुल-नाम है; यहाँ यह उन्हीं भगवान का नाम है जिनके ये हज़ार नाम हैं ([श्लोक ६५](#v65-a2))।"
+   },
+   "confidence": "high",
+   "sources": ["mw-vasudeva", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "mbh-critical-edition-13-135"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "नाम्नाम्", "iast": "nāmnām"}, {"sa": "एतत्", "iast": "etat"}, {"sa": "प्रकीर्तयेत्", "iast": "prakīrtayet"}],
+   "components": [
+    {
+     "sa": "नामन्",
+     "iast": "nāman",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "नामन्", "iast": "nāman"},
+     "sense": {"dict": "mw", "headword": "nāman", "gloss": "name, appellation"},
+     "meaning": {"en": "names", "hi": "नामों का"}
+    },
+    {
+     "sa": "एतद्",
+     "iast": "etad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "एतद्", "iast": "etad"},
+     "meaning": {"en": "this", "hi": "यह"}
+    },
+    {
+     "sa": "प्रकीर्तयेत्",
+     "iast": "prakīrtayet",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "कीर्त्", "iast": "kīrt", "gana": 10, "prefixes": ["pra"], "gloss": {"en": "to proclaim", "hi": "कीर्तन करना"}},
+     "formation": "pra + √kīrt, 'would…' form, he",
+     "sense": {"dict": "mw", "headword": "pra-kīrt", "gloss": "to announce, proclaim, declare"},
+     "meaning": {"en": "would proclaim", "hi": "कीर्तन करे"}
+    }
+   ],
+   "meaning": {"en": "would proclaim this (thousand) of names", "hi": "नामों के इस (सहस्र) का कीर्तन करे"},
+   "confidence": "high",
+   "sources": ["mw-naman", "mw-prakirt", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]}
+}

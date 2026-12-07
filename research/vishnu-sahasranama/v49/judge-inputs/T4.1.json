@@ -1,0 +1,737 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-mahat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahat' (SLP1 key: mahat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahat"
+   },
+   {
+    "id": "mw-sura",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sura' (SLP1 key: sura)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sura"
+   },
+   {
+    "id": "mw-go",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'go' (SLP1 key: go)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=go"
+   },
+   {
+    "id": "mw-ananda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ānanda' (SLP1 key: Ananda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Ananda"
+   },
+   {
+    "id": "mw-shrii",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrī' (SLP1 key: SrI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrI"
+   },
+   {
+    "id": "mw-gati",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'gati' (SLP1 key: gati)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=gati"
+   },
+   {
+    "id": "mw-vid",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vid' (SLP1 key: vid)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vid"
+   },
+   {
+    "id": "mw-bhartr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhartṛ' (SLP1 key: Bartf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Bartf"
+   },
+   {
+    "id": "mw-pati",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pati' (SLP1 key: pati)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pati"
+   },
+   {
+    "id": "mw-aniruddha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aniruddha' (SLP1 key: anirudDa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anirudDa"
+   },
+   {
+    "id": "mw-shrinivasa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrīnivāsa' (SLP1 key: SrInivAsa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrInivAsa"
+   },
+   {
+    "id": "mw-govid",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'govid' (SLP1 key: govid)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=govid"
+   },
+   {
+    "id": "mw-govinda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'govinda' (SLP1 key: govinda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=govinda"
+   },
+   {
+    "id": "mw-ishvasa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'iṣvāsa' (SLP1 key: izvAsa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=izvAsa"
+   },
+   {
+    "id": "mw-maheshvasa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'maheṣvāsa' (SLP1 key: mahezvAsa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahezvAsa"
+   },
+   {
+    "id": "mw-mahi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahī' (SLP1 key: mahI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahI"
+   },
+   {
+    "id": "mw-mahibhartr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahībhartṛ' (SLP1 key: mahIBartf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahIBartf"
+   },
+   {
+    "id": "mw-sat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sat' (SLP1 key: sat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sat"
+   },
+   {
+    "id": "mw-ishu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'iṣu' (SLP1 key: izu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=izu"
+   },
+   {
+    "id": "mw-niruddha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'niruddha' (SLP1 key: nirudDa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nirudDa"
+   },
+   {
+    "id": "mw-nivasa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nivāsa' (SLP1 key: nivAsa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nivAsa"
+   },
+   {
+    "id": "mw-rudh",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'rudh' (SLP1 key: ruD)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ruD"
+   },
+   {
+    "id": "mw-vinda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vinda' (SLP1 key: vinda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vinda"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v49",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "महेष्वासो", "iast": "maheṣvāso"},
+     {"id": "w2", "text": "महीभर्ता", "iast": "mahībhartā"},
+     {"id": "w3", "text": "श्रीनिवासः", "iast": "śrīnivāsaḥ"},
+     {"id": "w4", "text": "सतां", "iast": "satāṃ"},
+     {"id": "w5", "text": "गतिः", "iast": "gatiḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "अनिरुद्धः", "iast": "aniruddhaḥ"},
+     {"id": "w7", "text": "सुरानन्दो", "iast": "surānando"},
+     {"id": "w8", "text": "गोविन्दो", "iast": "govindo"},
+     {"id": "w9", "text": "गोविदां", "iast": "govidāṃ"},
+     {"id": "w10", "text": "पतिः", "iast": "patiḥ"}
+    ],
+    "end": "॥ ४९ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "इष्वासः", "iast": "iṣvāsaḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "ā + i → e",
+      "explanation": {"en": "Inside the word, mahā + iṣvāsa → maheṣvāsa: ā and i merge into e.", "hi": "शब्द के भीतर महा + इष्वास → महेष्वास: 'आ' और 'इ' मिलकर 'ए' बनते हैं।"}
+     },
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "Final -aḥ becomes -o before the m of mahībhartā (next word): maheṣvāsaḥ + mahī… → maheṣvāso mahī….",
+       "hi": "अन्तिम '-अः' आगे के 'म' (महीभर्ता) से पहले '-ओ' बन जाता है: महेष्वासः + मही… → महेष्वासो मही…।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "महा",
+      "iast": "mahā",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat → mahā at the start of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "mighty", "hi": "महान्"}
+     },
+     {
+      "sa": "इष्वास",
+      "iast": "iṣvāsa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "इष्वास", "iast": "iṣvāsa"},
+      "formation": "iṣu 'arrow' + āsa 'throwing'",
+      "sense": {"dict": "mw", "headword": "iṣvāsa", "gloss": "a bow"},
+      "meaning": {"en": "bow", "hi": "धनुष"}
+     }
+    ],
+    "meaning": {"en": "the One of the mighty bow, i.e. Viṣṇu", "hi": "महान् धनुष वाले, अर्थात् विष्णु"},
+    "literal": {"en": "He whose bow is great", "hi": "जिनका धनुष महान् है"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the great archer", "hi": "महान् धनुर्धर"},
+      "note": "mw-maheshvasa gives 'a great archer' (iṣvāsa = archer); sastry-1927 (Śaṅkara), gita-press and swami-krishnananda read 'of mighty bow'."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-maheshvasa", "mw-ishvasa", "mw-mahat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "मही", "iast": "mahī"}, {"sa": "भर्ता", "iast": "bhartā"}],
+    "components": [
+     {
+      "sa": "मही",
+      "iast": "mahī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "मही", "iast": "mahī"},
+      "sense": {"dict": "mw", "headword": "mahī", "gloss": "the earth"},
+      "meaning": {"en": "earth", "hi": "पृथ्वी"}
+     },
+     {
+      "sa": "भर्तृ",
+      "iast": "bhartṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भृ", "iast": "bhṛ", "gana": 1, "gloss": {"en": "to bear, to carry", "hi": "धारण करना"}},
+      "formation": "√bhṛ + tṛc (agent noun)",
+      "sense": {"dict": "mw", "headword": "bhartṛ", "gloss": "a bearer, one who bears or carries or maintains"},
+      "meaning": {"en": "bearer", "hi": "धारण करने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Bearer of the earth, i.e. Viṣṇu", "hi": "पृथ्वी को धारण करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "The traditional explanation: He held up the earth when it sank into the great waters. 'Earth-bearer' is an old title, met before ([verse 27](#v27-a2)).",
+     "hi": "पारम्परिक व्याख्या: जब पृथ्वी महाजल में डूब गई, तब उन्होंने उसे थामा। 'पृथ्वी को धारण करने वाला' पुराना विशेषण है, जो पहले भी आया था ([श्लोक २७](#v27-a2))।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "who held up the earth when it was sunk in the waters of the great dissolution", "hi": "जिन्होंने प्रलय-जल में डूबी पृथ्वी को थामा"},
+      "note": "sastry-1927 (Śaṅkara): 'When it was merged in the great waters'; swami-krishnananda: 'submerged in Pralaya waters'."
+     },
+     {"reading": {"en": "king, lord of the land", "hi": "राजा"}, "note": "mw-mahibhartr gives 'a king' as the ordinary sense of the word."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-mahibhartr", "mw-mahi", "mw-bhartr", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "श्री", "iast": "śrī"}, {"sa": "निवासः", "iast": "nivāsaḥ"}],
+    "components": [
+     {
+      "sa": "श्री",
+      "iast": "śrī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "sense": {"dict": "mw", "headword": "śrī", "gloss": "N. of Lakṣmī"},
+      "meaning": {"en": "Śrī (Lakṣmī)", "hi": "श्री (लक्ष्मी)"}
+     },
+     {
+      "sa": "निवास",
+      "iast": "nivāsa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "वस्", "iast": "vas", "gana": 1, "prefixes": ["ni"], "gloss": {"en": "to dwell", "hi": "रहना"}},
+      "formation": "ni + √vas + ghañ (place noun)",
+      "sense": {"dict": "mw", "headword": "nivāsa", "gloss": "dwelling-place, abode"},
+      "meaning": {"en": "home", "hi": "निवास"}
+     }
+    ],
+    "meaning": {"en": "the Home of Śrī (Lakṣmī), i.e. Viṣṇu", "hi": "श्री (लक्ष्मी) के निवास, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Śrī is Lakṣmī, and tradition says she lives on His chest for ever, where the mark named after her shines ([verse 26](#v26-a2)).",
+     "hi": "श्री लक्ष्मी हैं, और परम्परा कहती है कि वे सदा उनके वक्ष पर बसती हैं, जहाँ उनके नाम का चिह्न चमकता है ([श्लोक २६](#v26-a2))।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "on whose chest Śrī dwells", "hi": "जिनके वक्ष पर श्री बसती हैं"},
+      "note": "sastry-1927 (Śaṅkara): 'For Lakshmi ever resides on his chest'; gita-press and swami-krishnananda the same."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-shrinivasa", "mw-shrii", "mw-nivasa", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "सताम्", "iast": "satām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m becomes ṃ before the g of gatiḥ (next word): satām + gatiḥ → satāṃ gatiḥ.", "hi": "अन्तिम 'म्' आगे के 'ग' (गतिः) से पहले अनुस्वार बन जाता है: सताम् + गतिः → सतां गतिः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "सत्",
+      "iast": "sat",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "formation": "√as + śatṛ (present participle), used as a noun",
+      "sense": {"dict": "mw", "headword": "sat", "gloss": "good or honest or wise or respectable people"},
+      "meaning": {"en": "the good", "hi": "सज्जन"}
+     }
+    ],
+    "meaning": {"en": "of the good, of good people", "hi": "सज्जनों के"},
+    "confidence": "high",
+    "sources": ["mw-sat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "गतिः", "iast": "gatiḥ"}],
+    "components": [
+     {
+      "sa": "गति",
+      "iast": "gati",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "गम्", "iast": "gam", "gana": 1, "gloss": {"en": "to go", "hi": "जाना"}},
+      "formation": "√gam + ktin (action noun)",
+      "sense": {"dict": "mw", "headword": "gati", "gloss": "refuge, resource"},
+      "meaning": {"en": "refuge", "hi": "आश्रय"}
+     }
+    ],
+    "meaning": {"en": "the refuge, the goal (of the good), i.e. Viṣṇu", "hi": "(सज्जनों के) आश्रय, लक्ष्य, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Satāṃ gatiḥ* is counted as one name. *Gati* is a path, the place it leads to, and a refuge ([verse 31](#v31-a1)).",
+     "hi": "*सतां गतिः* एक ही नाम गिना जाता है। *गति* राह भी है, राह की मंज़िल भी, और आश्रय भी ([श्लोक ३१](#v31-a1))।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the means by which the good gain all they seek", "hi": "जिनके द्वारा सज्जन सब पुरुषार्थ पाते हैं"},
+      "note": "sastry-1927 (Śaṅkara): the good are those who follow the Vedas, and He is their means of attaining all human aspirations."
+     },
+     {"reading": {"en": "who gives the good their highest destiny", "hi": "सज्जनों को परम गति देने वाले"}, "note": "swami-krishnananda: 'One who bestows the highest destiny to all holy men'."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-gati", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "अ", "iast": "a"}, {"sa": "निरुद्धः", "iast": "niruddhaḥ"}],
+    "components": [
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "not", "hi": "न"}},
+     {
+      "sa": "निरुद्ध",
+      "iast": "niruddha",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "रुध्", "iast": "rudh", "gana": 7, "prefixes": ["ni"], "gloss": {"en": "to block, to hold back", "hi": "रोकना"}},
+      "formation": "ni + √rudh + kta (past participle)",
+      "sense": {"dict": "mw", "headword": "niruddha", "gloss": "held back, stopped"},
+      "meaning": {"en": "held back", "hi": "रोका हुआ"}
+     }
+    ],
+    "meaning": {"en": "the Unstoppable, the One nobody holds back, i.e. Viṣṇu", "hi": "किसी से न रुकने वाले, अर्थात् विष्णु"},
+    "literal": {"en": "not held back", "hi": "जो रोका न गया हो"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "never stopped by anyone from taking form", "hi": "अवतार लेने में किसी से न रुकने वाले"},
+      "note": "sastry-1927 (Śaṅkara): unobstructed 'In His manifestations by any one else'; swami-krishnananda the same."
+     },
+     {"reading": {"en": "held by none except through true devotion", "hi": "सच्ची भक्ति के बिना किसी से न रुकने वाले"}, "note": "gita-press: 'सच्ची भक्तिके बिना किसीके भी द्वारा न रुकनेवाले'."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-aniruddha", "mw-niruddha", "mw-rudh", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "सुर", "iast": "sura"}, {"sa": "आनन्दः", "iast": "ānandaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "Inside the word, sura + ānanda → surānanda: the two a-sounds merge into one long ā.", "hi": "शब्द के भीतर सुर + आनन्द → सुरानन्द: दोनों 'अ' ध्वनियाँ मिलकर एक दीर्घ 'आ' बनती हैं।"}
+     },
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "Final -aḥ becomes -o before the g of govindaḥ (next word): surānandaḥ + govindaḥ → surānando govindaḥ.",
+       "hi": "अन्तिम '-अः' आगे के 'ग' (गोविन्दः) से पहले '-ओ' बन जाता है: सुरानन्दः + गोविन्दः → सुरानन्दो गोविन्दः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सुर",
+      "iast": "sura",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "सुर", "iast": "sura"},
+      "sense": {"dict": "mw", "headword": "sura", "gloss": "a god, divinity, deity"},
+      "meaning": {"en": "god", "hi": "देवता"}
+     },
+     {
+      "sa": "आनन्द",
+      "iast": "ānanda",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "नन्द्", "iast": "nand", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to rejoice", "hi": "आनन्दित होना"}},
+      "formation": "ā + √nand + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "ānanda", "gloss": "happiness, joy, enjoyment"},
+      "meaning": {"en": "joy", "hi": "आनन्द"}
+     }
+    ],
+    "meaning": {"en": "the Joy of the gods, the One who gladdens them, i.e. Viṣṇu", "hi": "देवताओं के आनन्द, उन्हें आनन्दित करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-sura", "mw-ananda", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "गो", "iast": "go"}, {"sa": "विन्दः", "iast": "vindaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "Final -aḥ becomes -o before the g of govidām (next word): govindaḥ + govidām → govindo govidāṃ.",
+       "hi": "अन्तिम '-अः' आगे के 'ग' (गोविदाम्) से पहले '-ओ' बन जाता है: गोविन्दः + गोविदाम् → गोविन्दो गोविदां।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "गो",
+      "iast": "go",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "गो", "iast": "go"},
+      "sense": {"dict": "mw", "headword": "go", "gloss": "a cow; the earth; speech"},
+      "meaning": {"en": "go (earth, cows, speech)", "hi": "गो (पृथ्वी, गाय, वाणी)"}
+     },
+     {
+      "sa": "विन्द",
+      "iast": "vinda",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 6, "gloss": {"en": "to find", "hi": "पाना"}},
+      "formation": "√vid (vindati) + śa (agent)",
+      "sense": {"dict": "mw", "headword": "vinda", "gloss": "finding, getting, gaining"},
+      "meaning": {"en": "finder", "hi": "पाने वाला"}
+     }
+    ],
+    "meaning": {"en": "Govinda, the finder of go (the earth, the cows, the sacred word), i.e. Viṣṇu", "hi": "गोविन्द, गो (पृथ्वी, गायों, पावन वाणी) को पाने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "who found the earth when it was hidden away", "hi": "छिपाई गई पृथ्वी को पाने वाले"},
+      "note": "sastry-1927 (Śaṅkara, quoting the Mokṣadharma): 'I first knew (vinda) the Earth (go)…'."
+     },
+     {"reading": {"en": "lord of the cows", "hi": "गायों के स्वामी"}, "note": "sastry-1927 (Śaṅkara, quoting the Harivaṃśa); mw-govinda also records 'a chief herdsman'."},
+     {
+      "reading": {"en": "who lets Himself be reached through the words of the Veda", "hi": "वेदवाणी के द्वारा अपने को प्राप्त कराने वाले"},
+      "note": "gita-press; swami-krishnananda: 'Gau means words; He who pervades all words, giving them power'."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-govinda", "mw-go", "mw-vinda", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w9": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "गो", "iast": "go"}, {"sa": "विदाम्", "iast": "vidām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m becomes ṃ before the p of patiḥ (next word): govidām + patiḥ → govidāṃ patiḥ.", "hi": "अन्तिम 'म्' आगे के 'प' (पतिः) से पहले अनुस्वार बन जाता है: गोविदाम् + पतिः → गोविदां पतिः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "गो",
+      "iast": "go",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "गो", "iast": "go"},
+      "sense": {"dict": "mw", "headword": "go", "gloss": "speech"},
+      "meaning": {"en": "speech", "hi": "वाणी"}
+     },
+     {
+      "sa": "विद्",
+      "iast": "vid",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 2, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "√vid + kvip (agent, at the end of a compound)",
+      "sense": {"dict": "mw", "headword": "vid", "gloss": "to know, understand"},
+      "meaning": {"en": "knower", "hi": "जानने वाला"}
+     }
+    ],
+    "meaning": {"en": "of those who know go, the sacred word", "hi": "गो, अर्थात् पावन वाणी, को जानने वालों के"},
+    "alternatives": [
+     {
+      "reading": {"en": "of those who know the Veda", "hi": "वेदवाणी को जानने वालों के"},
+      "note": "gita-press: 'वेदवाणीको जाननेवालोंके स्वामी'; sastry-1927 (Śaṅkara): 'He is the Lord of those that know speech'."
+     },
+     {"reading": {"en": "of those who win cows", "hi": "गायें पाने वालों के"}, "note": "mw-govid: the old Vedic sense 'acquiring or procuring cows or cattle'."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-govid", "mw-go", "mw-vid", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "पतिः", "iast": "patiḥ"}],
+    "components": [
+     {
+      "sa": "पति",
+      "iast": "pati",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पति", "iast": "pati"},
+      "sense": {"dict": "mw", "headword": "pati", "gloss": "a master, owner, possessor, lord"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "the Lord (of those who know the sacred word), i.e. Viṣṇu", "hi": "(पावन वाणी के जानकारों के) स्वामी, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {"en": "*Govidāṃ patiḥ* is one name, the last of this verse's eight.", "hi": "*गोविदां पतिः* एक ही नाम है, इस श्लोक के आठ नामों में अन्तिम।"},
+    "confidence": "high",
+    "sources": ["mw-pati", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "महेष्वासः",
+    "iast": "maheṣvāsaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महेष्वास", "iast": "maheṣvāsa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "महीभर्ता",
+    "iast": "mahībhartā",
+    "morph": {"type": "subanta", "stem": {"sa": "महीभर्तृ", "iast": "mahībhartṛ"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "श्रीनिवासः",
+    "iast": "śrīnivāsaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीनिवास", "iast": "śrīnivāsa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "सताम्",
+    "iast": "satām",
+    "morph": {"type": "subanta", "stem": {"sa": "सत्", "iast": "sat"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+    "role": "sambandha",
+    "head": "p5"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "गतिः",
+    "iast": "gatiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "गति", "iast": "gati"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "अनिरुद्धः",
+    "iast": "aniruddhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अनिरुद्ध", "iast": "aniruddha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "सुरानन्दः",
+    "iast": "surānandaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सुरानन्द", "iast": "surānanda"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "गोविन्दः",
+    "iast": "govindaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "गोविन्द", "iast": "govinda"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w9"],
+    "sa": "गोविदाम्",
+    "iast": "govidām",
+    "morph": {"type": "subanta", "stem": {"sa": "गोविद्", "iast": "govid"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+    "role": "sambandha",
+    "head": "p10"
+   },
+   {
+    "id": "p10",
+    "words": ["w10"],
+    "sa": "पतिः",
+    "iast": "patiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "पति", "iast": "pati"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "mahā-iṣvāsa",
+    "type": "bahuvrīhi",
+    "vigraha": "महान् इष्वासः (धनुः) यस्य सः",
+    "meaning": {"en": "He whose bow is mighty", "hi": "जिनका धनुष महान् है, वे"},
+    "note": {
+     "en": "mahat 'great' takes the form mahā- at the head of the compound, and mahā + iṣvāsa join as maheṣvāsa. iṣvāsa is itself iṣu 'arrow' + āsa 'throwing': the arrow-thrower, the bow. The same word is also read as 'a great archer' (mahān iṣvāsaḥ, with iṣvāsa = archer).",
+     "hi": "समास के आरम्भ में 'महत्' का रूप 'महा' हो जाता है, और महा + इष्वास मिलकर महेष्वास बनते हैं। इष्वास स्वयं इषु 'बाण' + आस 'फेंकना' है: बाण फेंकने वाला, अर्थात् धनुष। यही शब्द 'महान् धनुर्धर' (महान् इष्वासः, इष्वास = धनुर्धर) के अर्थ में भी पढ़ा जाता है।"
+    }
+   },
+   "c2": {
+    "members": ["w2"],
+    "iast": "mahī-bhartṛ",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "मह्याः भर्ता",
+    "meaning": {"en": "the bearer of the earth", "hi": "पृथ्वी का भरण करने वाला"},
+    "note": {"en": "mahī 'the earth' + bhartṛ 'one who bears, upholds'.", "hi": "मही 'पृथ्वी' + भर्तृ 'धारण करने वाला, पालक'।"}
+   },
+   "c3": {
+    "members": ["w3"],
+    "iast": "śrī-nivāsa",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "श्रियः निवासः",
+    "meaning": {"en": "the dwelling-place of Śrī", "hi": "श्री का निवास-स्थान"},
+    "note": {"en": "śrī 'Śrī, Lakṣmī' + nivāsa 'dwelling-place'.", "hi": "श्री 'श्री, लक्ष्मी' + निवास 'रहने का स्थान'।"}
+   },
+   "c4": {
+    "members": ["w6"],
+    "iast": "a-niruddha",
+    "type": "nañ-tatpuruṣa",
+    "vigraha": "न निरुद्धः",
+    "meaning": {"en": "not held back, unobstructed", "hi": "जो रोका न गया हो, अबाध"},
+    "note": {"en": "a- 'not' + niruddha 'held back, stopped' (ni + rudh 'to block').", "hi": "अ- 'नहीं' + निरुद्ध 'रोका हुआ' (नि + रुध् 'रोकना')।"}
+   },
+   "c5": {
+    "members": ["w7"],
+    "iast": "sura-ānanda",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "सुराणाम् आनन्दः",
+    "meaning": {"en": "the joy of the gods, the One who gladdens them", "hi": "देवताओं का आनन्द, उन्हें आनन्दित करने वाले"},
+    "note": {"en": "sura 'god' + ānanda 'joy'; sura + ānanda join as surānanda.", "hi": "सुर 'देवता' + आनन्द 'हर्ष'; सुर + आनन्द मिलकर सुरानन्द बनते हैं।"}
+   },
+   "c6": {
+    "members": ["w8"],
+    "iast": "go-vinda",
+    "type": "upapada",
+    "vigraha": "गां विन्दति इति",
+    "meaning": {"en": "the one who finds go (the earth, the cows, speech)", "hi": "गो (पृथ्वी, गायें, वाणी) को पाने वाले"},
+    "note": {
+     "en": "go + vinda 'finding' (from vid 'to find'); the word is old enough for the grammarians to list it.",
+     "hi": "गो + विन्द 'पाने वाला' (विद् 'पाना' से); यह शब्द व्याकरण-परम्परा में अलग से गिनाया गया है।"
+    }
+   },
+   "c7": {
+    "members": ["w9"],
+    "iast": "go-vid",
+    "type": "upapada",
+    "vigraha": "गां वेत्ति इति",
+    "meaning": {"en": "one who knows go (speech)", "hi": "गो (वाणी) को जानने वाला"},
+    "note": {"en": "go + vid 'knowing'. The older sense of govid is 'winning cows', with vid 'to find'.", "hi": "गो + विद् 'जानने वाला'। गोविद् का पुराना अर्थ 'गायें पाने वाला' है, विद् 'पाना' से।"}
+   }
+  }
+ }
+}

@@ -1,0 +1,585 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-adi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ādi' (SLP1 key: Adi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Adi"
+   },
+   {
+    "id": "mw-janma",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'janma' (SLP1 key: janma)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=janma"
+   },
+   {
+    "id": "mw-janman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'janman' (SLP1 key: janman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=janman"
+   },
+   {
+    "id": "mw-bhu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhū' (SLP1 key: BU)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BU"
+   },
+   {
+    "id": "mw-lakshmi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'lakṣmī' (SLP1 key: lakzmI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=lakzmI"
+   },
+   {
+    "id": "mw-parakrama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'parākrama' (SLP1 key: parAkrama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=parAkrama"
+   },
+   {
+    "id": "mw-jana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jana' (SLP1 key: jana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jana"
+   },
+   {
+    "id": "mw-bhima",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhīma' (SLP1 key: BIma)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BIma"
+   },
+   {
+    "id": "mw-angada",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aṅgada' (SLP1 key: aNgada)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aNgada"
+   },
+   {
+    "id": "mw-ruci",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ruci' (SLP1 key: ruci)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ruci"
+   },
+   {
+    "id": "mw-bhimaparakrama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhīmaparākrama' (SLP1 key: BImaparAkrama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BImaparAkrama"
+   },
+   {
+    "id": "mw-anadi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anādi' (SLP1 key: anAdi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anAdi"
+   },
+   {
+    "id": "mw-bhuva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhuva' (SLP1 key: Buva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Buva"
+   },
+   {
+    "id": "mw-janana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'janana' (SLP1 key: janana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=janana"
+   },
+   {
+    "id": "mw-rucira",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'rucira' (SLP1 key: rucira)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=rucira"
+   },
+   {
+    "id": "mw-suvira",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'suvīra' (SLP1 key: suvIra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=suvIra"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v130",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "अनादिर्भूर्भुवो", "iast": "anādirbhūrbhuvo"},
+     {"id": "w2", "text": "लक्ष्मीः", "iast": "lakṣmīḥ"},
+     {"id": "w3", "text": "सुवीरो", "iast": "suvīro"},
+     {"id": "w4", "text": "रुचिराङ्गदः", "iast": "rucirāṅgadaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w5", "text": "जननो", "iast": "janano"}, {"id": "w6", "text": "जनजन्मादिर्भीमो", "iast": "janajanmādirbhīmo"}, {"id": "w7", "text": "भीमपराक्रमः", "iast": "bhīmaparākramaḥ"}],
+    "end": "॥ १३० ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1"],
+    "kind": "wordplay",
+    "body": {
+     "en": "*Bhūr bhuvaḥ* sounds like two of the three sacred calls, the *vyāhṛtis*, that name the worlds: *bhūḥ* the earth, *bhuvaḥ* the sky above it. But the plain sense here is different: *bhūḥ* is a support, and *bhuvaḥ* means 'of the earth'. The earth holds everything up, and He holds up the earth. Tradition keeps the echo too: heard as the sacred calls, the two words make Him this world and the open sky over it.",
+     "hi": "*भूर्भुवः* तीन पवित्र उच्चारणों, *व्याहृतियों*, में से दो जैसा सुनाई देता है, जो लोकों के नाम हैं: *भूः* पृथ्वी, *भुवः* उसके ऊपर का आकाश। पर यहाँ सीधा अर्थ कुछ और है: *भूः* है आधार, और *भुवः* का अर्थ है 'पृथ्वी का'। पृथ्वी सबको थामे है, और पृथ्वी को वे थामे हैं। परम्परा यह गूँज भी रखती है: व्याहृतियों की तरह सुनें, तो वे यह लोक भी हैं और इसके ऊपर का खुला आकाश भी।"
+    },
+    "citations": [
+     {"source": "mw-bhu", "locator": "MW bhū, p. 761,1", "quote": "one of the three Vyāhṛtis"},
+     {"source": "mw-bhuva", "locator": "MW bhuva, p. 760,2", "quote": "= bhuvas, the atmosphere"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 942, p. 151", "quote": "He is the support of the Earth too, which is well-known as the support of everything."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 943, p. 151", "quote": "Bhuvah: the firmament"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 101, name 942", "quote": "'Bhu' means support"},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name ९४२, p. 84", "quote": "पृथ्वीके भी आधार"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w2"],
+    "kind": "theology",
+    "body": {
+     "en": "A goddess's name, given to Him. *Lakṣmī* is Viṣṇu's wife, goddess of fortune and beauty, but the word first means a sign, then good fortune, beauty, splendour. Here it names Him. Tradition reads it with the names before: He holds up the earth, and He is its splendour too, the beauty of earth and sky. Another traditional reading hears in it the knowledge of the Self, as a hymn to Śrī in the Viṣṇu Purāṇa says: 'You, O Goddess, are that knowledge.'",
+     "hi": "देवी का नाम, उन्हें दिया गया। *लक्ष्मी* विष्णु की पत्नी हैं, सौभाग्य और सौन्दर्य की देवी; पर शब्द का पहला अर्थ है चिह्न, फिर सौभाग्य, सौन्दर्य, शोभा। यहाँ यह स्वयं उनका नाम है। परम्परा इसे पिछले नामों के साथ पढ़ती है: वे पृथ्वी के आधार हैं और उसकी शोभा भी, पृथ्वी और आकाश का सौन्दर्य। एक और परम्परागत अर्थ इसमें आत्मा का ज्ञान सुनता है, जैसे विष्णु पुराण में श्री की स्तुति कहती है: 'देवी, वह ज्ञान तुम ही हो।'"
+    },
+    "citations": [
+     {"source": "mw-lakshmi", "locator": "MW lakṣmī, p. 892,3", "quote": "beauty, loveliness, grace, charm, splendour, lustre"},
+     {"source": "mw-lakshmi", "locator": "MW lakṣmī, p. 892,3", "quote": "N. of the goddess of fortune and beauty"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 943, p. 151", "quote": "He is not merely support of the earth, but He is also the splendour of the earth."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 943, p. 151", "quote": "Or he who is the beauty (Lakshmt) of the earth and the sky."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 943, p. 151 (Viṣṇu Purāṇa 1.9.120)", "quote": "Thou art, O Devi, the science of Atman."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name ९४३, p. 84", "quote": "समस्त शोभायमान वस्तुओंकी शोभा"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w5", "w6"],
+    "kind": "wordplay",
+    "body": {
+     "en": "The verse opens with *an-ādi*, 'without a beginning', and here *ādi* comes back: *jana-janma-ādi*, the beginning of the birth of beings. Nothing starts Him, yet every birth starts from Him. One root runs through this line, *jan*, 'to be born': *janana* is the One who brings to birth, *jana* is a creature, anyone who is born, and *janman* is birth itself.",
+     "hi": "श्लोक *अन्-आदि*, 'जिनका कोई आदि नहीं', से शुरू होता है, और यहाँ *आदि* फिर लौटता है: *जन-जन्म-आदि*, प्राणियों के जन्म का आदि। उन्हें कोई शुरू नहीं करता, पर हर जन्म उन्हीं से शुरू होता है। इस पंक्ति में एक ही धातु बार-बार आती है, *जन्*, 'जन्म लेना': *जनन* वे हैं जो जन्म देते हैं, *जन* कोई भी प्राणी जो जन्मा है, और *जन्मन्* स्वयं जन्म।"
+    },
+    "citations": [
+     {"source": "mw-anadi", "locator": "MW anādi, p. 28,1", "quote": "having no beginning, existing from eternity."},
+     {"source": "mw-adi", "locator": "MW ādi, p. 136,3", "quote": "m. beginning, commencement"},
+     {"source": "mw-janana", "locator": "MW janana, p. 410,3", "quote": "m. a progenitor, creator"},
+     {"source": "mw-jana", "locator": "MW jana, p. 410,1", "quote": "creature, living being, man, person"},
+     {"source": "mw-janman", "locator": "MW janman, p. 411,3", "quote": "birth, production"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 947, p. 152", "quote": "The primeval cause of beings (Janajanmadih)."}
+    ],
+    "confidence": "high"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "Anādi, who has no beginning; Bhūr-bhuvaḥ, the support of the earth;"},
+      {"refs": ["w2"], "text": "Lakṣmī, Splendour;"},
+      {"refs": ["w3"], "text": "Suvīra, the great Hero;"},
+      {"refs": ["w4"], "text": "Rucirāṅgada, who wears bright armlets;"}
+     ],
+     [
+      {"refs": ["w5"], "text": "Janana, who brings beings to birth;"},
+      {"refs": ["w6"], "text": "Janajanmādi, the first source of every birth; Bhīma, the Fearsome One;"},
+      {"refs": ["w7"], "text": "and Bhīmaparākrama, whose might is fearsome."}
+     ]
+    ],
+    "bhavartha": "He has no beginning, and He holds up the earth. He is Splendour itself, a great Hero, wearing bright armlets. He brings all beings to birth, and every birth begins with Him. He is fearsome, and fearsome is His might."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "अनादि (जिनका कोई आदि नहीं), भूर्भुवः (पृथ्वी के आधार),"},
+      {"refs": ["w2"], "text": "लक्ष्मी (शोभा),"},
+      {"refs": ["w3"], "text": "सुवीर (श्रेष्ठ वीर),"},
+      {"refs": ["w4"], "text": "रुचिराङ्गद (सुन्दर बाजूबंद पहननेवाले),"}
+     ],
+     [
+      {"refs": ["w5"], "text": "जनन (प्राणियों को जन्म देनेवाले),"},
+      {"refs": ["w6"], "text": "जनजन्मादि (हर जन्म का पहला स्रोत), भीम (भयंकर)"},
+      {"refs": ["w7"], "text": "और भीमपराक्रम (भयंकर पराक्रमवाले)"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "उनका कोई आदि नहीं, और वे पृथ्वी को थामे हुए हैं। वे स्वयं शोभा हैं, श्रेष्ठ वीर हैं, और सुन्दर बाजूबंद पहनते हैं। वे सब प्राणियों को जन्म देते हैं, और हर जन्म उन्हीं से शुरू होता है। वे भयंकर हैं, और उनका पराक्रम भी भयंकर है।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "अनादिः", "iast": "anādiḥ"}, {"sa": "भूः", "iast": "bhūḥ"}, {"sa": "भुवः", "iast": "bhuvaḥ"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "iḥ + voiced consonant → ir",
+      "explanation": {"en": "The final ḥ of anādiḥ becomes r before the bh of bhūḥ: anādiḥ + bhūḥ → anādir bhūḥ.", "hi": "अनादिः का अन्तिम विसर्ग आगे के 'भ' (भूः) से पहले 'र्' बन जाता है: अनादिः + भूः → अनादिर्भूः।"}
+     },
+     {
+      "name": "rutva",
+      "rule": "ūḥ + voiced consonant → ūr",
+      "explanation": {"en": "The final ḥ of bhūḥ becomes r before the bh of bhuvaḥ: bhūḥ + bhuvaḥ → bhūr bhuvaḥ.", "hi": "भूः का अन्तिम विसर्ग आगे के 'भ' (भुवः) से पहले 'र्' बन जाता है: भूः + भुवः → भूर्भुवः।"}
+     },
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "bhuvaḥ ends in -aḥ, which becomes -o before the l of lakṣmīḥ (next display word): bhuvaḥ + lakṣmīḥ → bhuvo lakṣmīḥ.",
+       "hi": "भुवः का अन्तिम '-अः' आगे के 'ल' (लक्ष्मीः) से पहले '-ओ' बन जाता है: भुवः + लक्ष्मीः → भुवो लक्ष्मीः।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "अन्", "iast": "an", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "without", "hi": "रहित"}},
+     {
+      "sa": "आदि",
+      "iast": "ādi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+      "sense": {"dict": "mw", "headword": "ādi", "gloss": "beginning, commencement"},
+      "meaning": {"en": "beginning", "hi": "आदि"}
+     },
+     {
+      "sa": "भू",
+      "iast": "bhū",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to come into being", "hi": "होना"}},
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "the place of being, space, world"},
+      "meaning": {"en": "support", "hi": "आधार"}
+     },
+     {
+      "sa": "भू",
+      "iast": "bhū",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to come into being", "hi": "होना"}},
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "the earth"},
+      "meaning": {"en": "earth", "hi": "पृथ्वी"}
+     }
+    ],
+    "meaning": {"en": "Anādi, the One without beginning; Bhūr-bhuvaḥ, the support of the earth (i.e. Viṣṇu)", "hi": "अनादि, जिनका कोई आदि नहीं; भूर्भुवः, पृथ्वी के आधार (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one written word: anādiḥ (941) and bhūr bhuvaḥ (942), counted as one name though it is two words, bhūḥ 'the support' and bhuvaḥ 'of the earth'. Both words come from bhū, the earth, the place where things are.",
+     "hi": "एक लिखे शब्द में दो नाम: अनादिः (९४१) और भूर्भुवः (९४२), जो दो शब्द होकर भी एक नाम गिना जाता है: भूः 'आधार' और भुवः 'पृथ्वी का'। दोनों शब्द भू से हैं: पृथ्वी, वह स्थान जहाँ सब कुछ है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Bhūr-bhuvaḥ, this world and the sky above it, as in the sacred calls", "hi": "भूर्भुवः, यह लोक और इसके ऊपर का आकाश, व्याहृतियों की तरह"},
+      "note": "sastry-1927 (Śaṅkara, alternative): Bhūḥ this world, Bhuvaḥ the firmament; mw-bhu records bhū as one of the three Vyāhṛtis."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-anadi", "mw-adi", "mw-bhu", "mw-bhuva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "लक्ष्मीः", "iast": "lakṣmīḥ"}],
+    "components": [
+     {
+      "sa": "लक्ष्मी",
+      "iast": "lakṣmī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "लक्ष्मी", "iast": "lakṣmī"},
+      "sense": {"dict": "mw", "headword": "lakṣmī", "gloss": "beauty, loveliness, grace, charm, splendour"},
+      "meaning": {"en": "splendour", "hi": "शोभा"}
+     }
+    ],
+    "meaning": {"en": "Lakṣmī, Splendour itself (i.e. Viṣṇu)", "hi": "लक्ष्मी, स्वयं शोभा (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 943. lakṣmī is a feminine word, best known as the name of Viṣṇu's wife; here it is a name of Viṣṇu Himself and stands beside 'He' as the other names do, keeping its own form (names of other genders do the same in this hymn).",
+     "hi": "नाम ९४३। लक्ष्मी स्त्रीलिंग शब्द है, जो विष्णु की पत्नी के नाम के रूप में प्रसिद्ध है; यहाँ यह स्वयं विष्णु का नाम है और बाकी नामों की तरह 'वे' के साथ खड़ा है, अपना रूप बनाए हुए (इस स्तोत्र में दूसरे लिंगों के नाम भी ऐसे ही आते हैं)।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the splendour of the earth and the sky", "hi": "पृथ्वी और आकाश की शोभा"},
+      "note": "sastry-1927 (Śaṅkara): He is also the splendour of the earth; or the beauty of the earth and the sky. gita-press: समस्त शोभायमान वस्तुओंकी शोभा."
+     },
+     {"reading": {"en": "the knowledge of the Self", "hi": "आत्मविद्या"}, "note": "sastry-1927 (Śaṅkara, alternative), citing the Śrī-stuti of the Viṣṇu Purāṇa (1.9.120)."},
+     {"reading": {"en": "the giver of all that is good to the earth", "hi": "पृथ्वी को सब शुभ देनेवाले"}, "note": "swami-krishnananda: bestower of all that is auspicious to the earth."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-lakshmi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "सुवीरः", "iast": "suvīraḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "suvīraḥ ends in -aḥ, which becomes -o before the r of rucirāṅgada (next display word): suvīraḥ + rucirāṅgadaḥ → suvīro rucirāṅgadaḥ.",
+       "hi": "सुवीरः का अन्तिम '-अः' आगे के 'र' (रुचिराङ्गद) से पहले '-ओ' बन जाता है: सुवीरः + रुचिराङ्गदः → सुवीरो रुचिराङ्गदः।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "सु", "iast": "su", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "सु", "iast": "su"}, "meaning": {"en": "very", "hi": "बहुत"}},
+     {
+      "sa": "वीर",
+      "iast": "vīra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वीर", "iast": "vīra"},
+      "sense": {"dict": "mw", "headword": "suvīra", "gloss": "a hero, warrior"},
+      "meaning": {"en": "hero", "hi": "वीर"}
+     }
+    ],
+    "meaning": {"en": "Suvīra, the great Hero (i.e. Viṣṇu)", "hi": "सुवीर, श्रेष्ठ वीर (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "*Su* is 'good, very', *vīra* a hero. Tradition also hears *vi + īr*, 'to move': the One whose ways of moving and showing Himself are many and fine.",
+     "hi": "*सु* यानी 'अच्छा, बहुत', *वीर* यानी नायक। परम्परा इसमें *वि + ईर्*, 'चलना', भी सुनती है: वे जिनकी गतियाँ और प्रकट होने के ढंग अनेक और सुन्दर हैं।"
+    },
+    "notes": {
+     "en": "Name 944. The dictionary gives suvīra as 'very heroic' and 'a hero'; the traditional explanation takes it as 'of various fine movements'.",
+     "hi": "नाम ९४४। शब्दकोश में सुवीर का अर्थ 'बहुत वीर', 'नायक' है; परम्परागत व्याख्या इसे 'अनेक सुन्दर गतियोंवाले' मानती है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He of many fine, auspicious movements", "hi": "अनेक सुन्दर, कल्याणमयी गतियोंवाले"},
+      "note": "sastry-1927 (Śaṅkara): 'Of various auspicious movements'; swami-krishnananda: many brilliant ways of manifestation; gita-press: विविध स्फुरणा करनेवाले."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-suvira", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "रुचिर", "iast": "rucira"}, {"sa": "अङ्गदः", "iast": "aṅgadaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the name, the a of rucira and the a of aṅgada merge into ā: rucira + aṅgada → rucirāṅgada.",
+       "hi": "नाम के भीतर रुचिर का 'अ' और अङ्गद का 'अ' मिलकर 'आ' बन जाते हैं: रुचिर + अङ्गद → रुचिराङ्गद।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "रुचिर",
+      "iast": "rucira",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "रुचिर", "iast": "rucira"},
+      "sense": {"dict": "mw", "headword": "rucira", "gloss": "bright, brilliant, radiant, splendid, beautiful"},
+      "meaning": {"en": "bright", "hi": "सुन्दर"}
+     },
+     {
+      "sa": "अङ्गद",
+      "iast": "aṅgada",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अङ्गद", "iast": "aṅgada"},
+      "sense": {"dict": "mw", "headword": "aṅgada", "gloss": "a bracelet worn on the upper arm"},
+      "meaning": {"en": "armlet", "hi": "बाजूबंद"}
+     }
+    ],
+    "meaning": {"en": "Rucirāṅgada, who wears bright armlets (i.e. Viṣṇu)", "hi": "रुचिराङ्गद, सुन्दर बाजूबंद पहननेवाले (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 945. An aṅgada is worn on the upper arm, one on each arm, so the traditional explanation speaks of two bright armlets.",
+     "hi": "नाम ९४५। अङ्गद बाँह के ऊपरी भाग पर पहना जाता है, दोनों बाँहों पर एक-एक, इसलिए परम्परागत व्याख्या दो सुन्दर बाजूबंदों की बात करती है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-rucira", "mw-angada", "mw-ruci", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "जननः", "iast": "jananaḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "jananaḥ ends in -aḥ, which becomes -o before the j of janajanmādi (next display word): jananaḥ + janajanmādiḥ → janano janajanmādiḥ.",
+       "hi": "जननः का अन्तिम '-अः' आगे के 'ज' (जनजन्मादि) से पहले '-ओ' बन जाता है: जननः + जनजन्मादिः → जननो जनजन्मादिः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "जनन",
+      "iast": "janana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born; to bring to birth", "hi": "जन्म लेना; जन्म देना"}},
+      "formation": "√jan + ana ('one who brings to birth')",
+      "sense": {"dict": "mw", "headword": "janana", "gloss": "a progenitor, creator"},
+      "meaning": {"en": "creator", "hi": "जन्म देनेवाला"}
+     }
+    ],
+    "meaning": {"en": "Janana, who brings beings to birth (i.e. Viṣṇu)", "hi": "जनन, प्राणियों को जन्म देनेवाले (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {"en": "Name 946. All the readings agree: He brings living beings to birth.", "hi": "नाम ९४६। सभी व्याख्याएँ एक हैं: वे प्राणियों को जन्म देते हैं।"},
+    "confidence": "high",
+    "sources": ["mw-janana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "जन", "iast": "jana"}, {"sa": "जन्म", "iast": "janma"}, {"sa": "आदिः", "iast": "ādiḥ"}, {"sa": "भीमः", "iast": "bhīmaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "Inside the name, the a of janma and the ā of ādi merge into ā: janma + ādi → janmādi.", "hi": "नाम के भीतर जन्म का 'अ' और आदि का 'आ' मिलकर 'आ' बन जाते हैं: जन्म + आदि → जन्मादि।"}
+     },
+     {
+      "name": "rutva",
+      "rule": "iḥ + voiced consonant → ir",
+      "explanation": {
+       "en": "The final ḥ of janajanmādiḥ becomes r before the bh of bhīmaḥ: janajanmādiḥ + bhīmaḥ → janajanmādir bhīmaḥ.",
+       "hi": "जनजन्मादिः का अन्तिम विसर्ग आगे के 'भ' (भीमः) से पहले 'र्' बन जाता है: जनजन्मादिः + भीमः → जनजन्मादिर्भीमः।"
+      }
+     },
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "bhīmaḥ ends in -aḥ, which becomes -o before the bh of bhīmaparākrama (next display word): bhīmaḥ + bhīmaparākramaḥ → bhīmo bhīmaparākramaḥ.",
+       "hi": "भीमः का अन्तिम '-अः' आगे के 'भ' (भीमपराक्रम) से पहले '-ओ' बन जाता है: भीमः + भीमपराक्रमः → भीमो भीमपराक्रमः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "जन",
+      "iast": "jana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "जन", "iast": "jana"},
+      "sense": {"dict": "mw", "headword": "jana", "gloss": "creature, living being, man, person"},
+      "meaning": {"en": "beings", "hi": "प्राणी"}
+     },
+     {
+      "sa": "जन्मन्",
+      "iast": "janman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "जन्मन्", "iast": "janman"},
+      "sense": {"dict": "mw", "headword": "janman", "gloss": "birth, production, origin"},
+      "meaning": {"en": "birth", "hi": "जन्म"}
+     },
+     {
+      "sa": "आदि",
+      "iast": "ādi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+      "sense": {"dict": "mw", "headword": "ādi", "gloss": "beginning, commencement"},
+      "meaning": {"en": "beginning", "hi": "आदि"}
+     },
+     {
+      "sa": "भीम",
+      "iast": "bhīma",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "भी", "iast": "bhī", "gana": 3, "gloss": {"en": "to fear", "hi": "डरना"}},
+      "sense": {"dict": "mw", "headword": "bhīma", "gloss": "fearful, terrific, terrible, awful, formidable"},
+      "meaning": {"en": "fearsome", "hi": "भयंकर"}
+     }
+    ],
+    "meaning": {"en": "Janajanmādi, the first source of the birth of beings; Bhīma, the Fearsome One (i.e. Viṣṇu)", "hi": "जनजन्मादि, प्राणियों के जन्म का पहला स्रोत; भीम, भयंकर (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "*Bhīma*, the Fearsome One, came before ([verse 68](#verse-68)); here it leads straight into *Bhīma-parākrama*, 'whose might is fearsome'.",
+     "hi": "*भीम*, भयंकर, नाम पहले भी आया है ([श्लोक 68](#verse-68)); यहाँ यह सीधे *भीम-पराक्रम*, 'जिनका पराक्रम भयंकर है', की ओर ले जाता है।"
+    },
+    "notes": {
+     "en": "Two names in one written word: janajanmādiḥ (947) and bhīmaḥ (948). In janajanmādi the word janman drops its final n inside the name (janma).",
+     "hi": "एक लिखे शब्द में दो नाम: जनजन्मादिः (९४७) और भीमः (९४८)। जनजन्मादि में जन्मन् शब्द नाम के भीतर अपना अन्तिम 'न्' छोड़ देता है (जन्म)।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-jana", "mw-janman", "mw-janma", "mw-adi", "mw-bhima", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "भीम", "iast": "bhīma"}, {"sa": "पराक्रमः", "iast": "parākramaḥ"}],
+    "components": [
+     {
+      "sa": "भीम",
+      "iast": "bhīma",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "भी", "iast": "bhī", "gana": 3, "gloss": {"en": "to fear", "hi": "डरना"}},
+      "sense": {"dict": "mw", "headword": "bhīma", "gloss": "fearful, terrific, terrible, awful, formidable"},
+      "meaning": {"en": "fearsome", "hi": "भयंकर"}
+     },
+     {
+      "sa": "पराक्रम",
+      "iast": "parākrama",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "क्रम्", "iast": "kram", "gana": 1, "prefixes": ["parā"], "gloss": {"en": "to step forward, to advance", "hi": "आगे बढ़ना"}},
+      "formation": "parā + √kram + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "parākrama", "gloss": "bold advance, attack, heroism, courage, power, strength"},
+      "meaning": {"en": "might", "hi": "पराक्रम"}
+     }
+    ],
+    "meaning": {"en": "Bhīmaparākrama, whose might is fearsome (i.e. Viṣṇu)", "hi": "भीमपराक्रम, जिनका पराक्रम भयंकर है (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "Fearsome to whom? Tradition says to the demons, in His descents, and recalls the Kaṭha Upaniṣad's picture of a great fear, like a thunderbolt raised to strike.",
+     "hi": "किसके लिए भयंकर? परम्परा कहती है, अवतारों में वे असुरों के लिए भय का कारण बने; और वह कठ उपनिषद् का चित्र याद करती है: उठे हुए वज्र जैसा महान भय।"
+    },
+    "notes": {"en": "Name 949. The dictionary records bhīma-parākrama as 'possessing formidable power or prowess'.", "hi": "नाम ९४९। शब्दकोश में भीम-पराक्रम का अर्थ 'भयंकर बल या पराक्रमवाला' है।"},
+    "confidence": "medium",
+    "sources": ["mw-bhimaparakrama", "mw-bhima", "mw-parakrama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

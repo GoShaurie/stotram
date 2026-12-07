@@ -1,0 +1,591 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-sarva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarva' (SLP1 key: sarva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarva"
+   },
+   {
+    "id": "mw-bhava",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhava' (SLP1 key: Bava)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Bava"
+   },
+   {
+    "id": "mw-isha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'īśa' (SLP1 key: ISa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ISa"
+   },
+   {
+    "id": "mw-sura",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sura' (SLP1 key: sura)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sura"
+   },
+   {
+    "id": "mw-vishva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśva' (SLP1 key: viSva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSva"
+   },
+   {
+    "id": "mw-suresha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sureśa' (SLP1 key: sureSa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sureSa"
+   },
+   {
+    "id": "mw-praja",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prajā' (SLP1 key: prajA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=prajA"
+   },
+   {
+    "id": "mw-pratyaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pratyaya' (SLP1 key: pratyaya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pratyaya"
+   },
+   {
+    "id": "mw-sarvadarshana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarvadarśana' (SLP1 key: sarvadarSana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarvadarSana"
+   },
+   {
+    "id": "mw-sharana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śaraṇa' (SLP1 key: SaraRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SaraRa"
+   },
+   {
+    "id": "mw-sharma",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śarma' (SLP1 key: Sarma)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Sarma"
+   },
+   {
+    "id": "mw-vyala",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vyāla' (SLP1 key: vyAla)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vyAla"
+   },
+   {
+    "id": "mw-ahan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ahan' (SLP1 key: ahan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ahan"
+   },
+   {
+    "id": "mw-darshana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'darśana' (SLP1 key: darSana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=darSana"
+   },
+   {
+    "id": "mw-retas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'retas' (SLP1 key: retas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=retas"
+   },
+   {
+    "id": "mw-samvatsara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'saṃvatsara' (SLP1 key: saMvatsara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=saMvatsara"
+   },
+   {
+    "id": "mw-sharman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śarman' (SLP1 key: Sarman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Sarman"
+   },
+   {
+    "id": "mw-vishvaretas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśvaretas' (SLP1 key: viSvaretas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSvaretas"
+   },
+   {
+    "id": "mw-ahar",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ahar' (SLP1 key: ahar)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ahar"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v39",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "सुरेशः", "iast": "sureśaḥ"},
+     {"id": "w2", "text": "शरणं", "iast": "śaraṇaṃ"},
+     {"id": "w3", "text": "शर्म", "iast": "śarma"},
+     {"id": "w4", "text": "विश्वरेताः", "iast": "viśvaretāḥ"},
+     {"id": "w5", "text": "प्रजाभवः", "iast": "prajābhavaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "अहः", "iast": "ahaḥ"},
+     {"id": "w7", "text": "संवत्सरो", "iast": "saṃvatsaro"},
+     {"id": "w8", "text": "व्यालः", "iast": "vyālaḥ"},
+     {"id": "w9", "text": "प्रत्ययः", "iast": "pratyayaḥ"},
+     {"id": "w10", "text": "सर्वदर्शनः", "iast": "sarvadarśanaḥ"}
+    ],
+    "end": "॥ ३९ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "सुरेशः", "iast": "sureśaḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + ī → e",
+      "explanation": {
+       "en": "Inside the word, the final a of sura and the first ī of īśa merge into e: sura + īśa → sureśa.",
+       "hi": "शब्द के भीतर सुर का अन्तिम 'अ' और ईश का पहला 'ई' मिलकर 'ए' बन जाते हैं: सुर + ईश → सुरेश।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सुर",
+      "iast": "sura",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "सुर", "iast": "sura"},
+      "sense": {"dict": "mw", "headword": "sura", "gloss": "a god, divinity, deity"},
+      "meaning": {"en": "god", "hi": "देवता"}
+     },
+     {
+      "sa": "ईश",
+      "iast": "īśa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ईश", "iast": "īśa"},
+      "sense": {"dict": "mw", "headword": "īśa", "gloss": "a ruler, master, lord"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "the Lord of the gods, i.e. Viṣṇu", "hi": "देवताओं के स्वामी, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Sureśa*, 'lord of the gods', is a title Indra also carries; here it is a name of the One this hymn praises.",
+     "hi": "*सुरेश*, 'देवताओं के स्वामी', इन्द्र की भी उपाधि है; यहाँ यह उन्हीं का नाम है जिनकी यह स्तुति है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-suresha", "mw-sura", "mw-isha", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "शरणम्", "iast": "śaraṇam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m is written as anusvāra (ṃ) before the consonant of the next word (śarma): śaraṇam → śaraṇaṃ.",
+       "hi": "अगले शब्द (शर्म) के व्यंजन से पहले अन्तिम 'म्' अनुस्वार (ं) बन जाता है: शरणम् → शरणं।"
+      }
+     }
+    ],
+    "meaning": {"en": "the Refuge, i.e. Viṣṇu", "hi": "शरण, आश्रय, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who takes away the sorrow of those in trouble", "hi": "दुखियों का दुख हरने वाले"},
+      "note": "swami-krishnananda-vishnu-sahasranama (name 86), following the traditional commentary; MW gives shelter, refuge, protection."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-sharana", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "manojavam-hanuman-shloka/v1/w9"
+   },
+   "w3": {
+    "padaccheda": [{"sa": "शर्म", "iast": "śarma"}],
+    "components": [
+     {
+      "sa": "शर्मन्",
+      "iast": "śarman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "शर्मन्", "iast": "śarman"},
+      "sense": {"dict": "mw", "headword": "śarman", "gloss": "Joy, bliss, comfort, delight, happiness"},
+      "meaning": {"en": "joy", "hi": "आनन्द"}
+     }
+    ],
+    "meaning": {"en": "Joy, bliss, i.e. Viṣṇu", "hi": "आनन्द, सुख, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "śarma is the naming form of śarman. The word's first sense is shelter and protection, which sits close to śaraṇa just before it; its later sense is joy and happiness.",
+     "hi": "शर्म, शर्मन् का नाम वाला रूप है। इसका पहला अर्थ आश्रय और रक्षा है, जो ठीक पहले आए शरण के पास बैठता है; बाद का अर्थ आनन्द और सुख है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "shelter, protection", "hi": "आश्रय, रक्षा"},
+      "note": "MW's first sense of śarman (mw-sharman); the joy sense follows swami-krishnananda-vishnu-sahasranama (name 87, 'supreme bliss')."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-sharman", "mw-sharma", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "विश्व", "iast": "viśva"}, {"sa": "रेताः", "iast": "retāḥ"}],
+    "components": [
+     {
+      "sa": "विश्व",
+      "iast": "viśva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "विश्व", "iast": "viśva"},
+      "sense": {"dict": "mw", "headword": "viśva", "gloss": "whole, entire, universal"},
+      "meaning": {"en": "universe", "hi": "विश्व"}
+     },
+     {
+      "sa": "रेतस्",
+      "iast": "retas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "रेतस्", "iast": "retas"},
+      "sense": {"dict": "mw", "headword": "retas", "gloss": "flow of semen, seminal fluid, sperm, seed"},
+      "meaning": {"en": "seed", "hi": "बीज"}
+     }
+    ],
+    "meaning": {"en": "the Seed of the universe, i.e. Viṣṇu", "hi": "विश्व के बीज, अर्थात् विष्णु"},
+    "literal": {"en": "He who has the seed of the universe", "hi": "जिनमें विश्व का बीज है"},
+    "epithet": true,
+    "aside": {
+     "en": "*Retas* is first a flow or stream, then seed, and also offspring: the name pictures the whole universe growing from Him as a plant grows from its seed.",
+     "hi": "*रेतस्* पहले बहाव या धारा है, फिर बीज, और सन्तान भी: यह नाम सारे विश्व को उनसे ऐसे उगता दिखाता है जैसे बीज से पौधा।"
+    },
+    "confidence": "high",
+    "sources": ["mw-vishvaretas", "mw-retas", "mw-vishva", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "प्रजा", "iast": "prajā"}, {"sa": "भवः", "iast": "bhavaḥ"}],
+    "components": [
+     {
+      "sa": "प्रजा",
+      "iast": "prajā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "प्रजा", "iast": "prajā"},
+      "sense": {"dict": "mw", "headword": "prajā", "gloss": "a creature, animal, man, mankind"},
+      "meaning": {"en": "beings", "hi": "प्राणी"}
+     },
+     {
+      "sa": "भव",
+      "iast": "bhava",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to come into being", "hi": "होना, उत्पन्न होना"}},
+      "formation": "√bhū + ap (noun of action)",
+      "sense": {"dict": "mw", "headword": "bhava", "gloss": "coming into existence, birth, production, origin"},
+      "meaning": {"en": "origin", "hi": "उत्पत्ति"}
+     }
+    ],
+    "meaning": {"en": "the One from whom all beings come, i.e. Viṣṇu", "hi": "जिनसे सब प्राणी उत्पन्न होते हैं, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-praja", "mw-bhava", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "अहः", "iast": "ahaḥ"}],
+    "components": [
+     {
+      "sa": "अहन्",
+      "iast": "ahan",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अहन्", "iast": "ahan"},
+      "sense": {"dict": "mw", "headword": "ahar", "gloss": "a day"},
+      "meaning": {"en": "day", "hi": "दिन"}
+     }
+    ],
+    "meaning": {"en": "the Day, i.e. Viṣṇu", "hi": "दिन, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "The word for day has two stems, ahar and ahan; ahaḥ is its naming form.", "hi": "दिन के इस शब्द के दो मूल रूप हैं, अहर् और अहन्; अहः इसका नाम वाला रूप है।"},
+    "alternatives": [{"reading": {"en": "the Shining One", "hi": "प्रकाशमान"}, "note": "swami-krishnananda-vishnu-sahasranama (name 90) renders it 'The luminous one', after the traditional commentary."}],
+    "confidence": "medium",
+    "sources": ["mw-ahar", "mw-ahan", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "संवत्सरः", "iast": "saṃvatsaraḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "Final -aḥ becomes -o before the voiced v of the next word (vyālaḥ): saṃvatsaraḥ → saṃvatsaro.", "hi": "अगले शब्द (व्यालः) के 'व' से पहले अन्तिम '-अः' '-ओ' बन जाता है: संवत्सरः → संवत्सरो।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "संवत्सर",
+      "iast": "saṃvatsara",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "संवत्सर", "iast": "saṃvatsara"},
+      "sense": {"dict": "mw", "headword": "saṃvatsara", "gloss": "a full year, a year"},
+      "meaning": {"en": "year", "hi": "वर्ष"}
+     }
+    ],
+    "meaning": {"en": "the Year, i.e. Viṣṇu", "hi": "वर्ष, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-samvatsara", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "व्यालः", "iast": "vyālaḥ"}],
+    "components": [
+     {
+      "sa": "व्याल",
+      "iast": "vyāla",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "व्याल", "iast": "vyāla"},
+      "sense": {"dict": "mw", "headword": "vyāla", "gloss": "a snake"},
+      "meaning": {"en": "snake", "hi": "साँप"}
+     }
+    ],
+    "meaning": {"en": "the Serpent, i.e. Viṣṇu", "hi": "सर्प, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the One who cannot be grasped, like a snake", "hi": "साँप की तरह पकड़ में न आने वाले"},
+      "note": "swami-krishnananda-vishnu-sahasranama (name 92), after the traditional commentary; MW also gives 'a vicious elephant' and 'a beast of prey'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vyala", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "प्रत्ययः", "iast": "pratyayaḥ"}],
+    "components": [
+     {
+      "sa": "प्रत्यय",
+      "iast": "pratyaya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "इ", "iast": "i", "gana": 2, "prefixes": ["prati"], "gloss": {"en": "to go", "hi": "जाना"}},
+      "formation": "prati + √i + ac (noun)",
+      "sense": {"dict": "mw", "headword": "pratyaya", "gloss": "consciousness, understanding, intelligence, intellect"},
+      "meaning": {"en": "awareness", "hi": "चेतना"}
+     }
+    ],
+    "meaning": {"en": "Awareness, understanding, i.e. Viṣṇu", "hi": "चेतना, बोध, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Pratyaya* covers firm trust and certainty, an idea, and the understanding that knows; here it names the Lord as awareness itself.",
+     "hi": "*प्रत्यय* में दृढ़ विश्वास और निश्चय, विचार, और जानने वाली समझ, सब आते हैं; यहाँ यह प्रभु को स्वयं चेतना कहता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "firm trust, certainty", "hi": "दृढ़ विश्वास, निश्चय"},
+      "note": "MW's first sense of pratyaya (mw-pratyaya); the awareness sense follows swami-krishnananda-vishnu-sahasranama (name 93, 'Prajñā (consciousness)')."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-pratyaya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w10": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "दर्शनः", "iast": "darśanaḥ"}],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     },
+     {
+      "sa": "दर्शन",
+      "iast": "darśana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "दृश्", "iast": "dṛś", "gana": 1, "gloss": {"en": "to see", "hi": "देखना"}},
+      "formation": "√dṛś + lyuṭ (noun)",
+      "sense": {"dict": "mw", "headword": "darśana", "gloss": "the eye"},
+      "meaning": {"en": "eye", "hi": "आँख"}
+     }
+    ],
+    "meaning": {"en": "the All-seeing, i.e. Viṣṇu", "hi": "सर्वद्रष्टा, सब कुछ देखने वाले, अर्थात् विष्णु"},
+    "literal": {"en": "He whose eyes are everywhere", "hi": "जिनकी आँखें सर्वत्र हैं"},
+    "epithet": true,
+    "aside": {
+     "en": "*Darśana* is seeing, and also the eye itself: *sarva-darśana* is the One who sees everything, the One with eyes everywhere.",
+     "hi": "*दर्शन* देखना है, और आँख भी: *सर्व-दर्शन* वे हैं जो सब कुछ देखते हैं, जिनकी आँखें हर जगह हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-sarvadarshana", "mw-darshana", "mw-sarva", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "सुरेशः",
+    "iast": "sureśaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सुरेश", "iast": "sureśa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "शरणम्",
+    "iast": "śaraṇam",
+    "morph": {"type": "subanta", "stem": {"sa": "शरण", "iast": "śaraṇa"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "शर्म",
+    "iast": "śarma",
+    "morph": {"type": "subanta", "stem": {"sa": "शर्मन्", "iast": "śarman"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "विश्वरेताः",
+    "iast": "viśvaretāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "विश्वरेतस्", "iast": "viśvaretas"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "प्रजाभवः",
+    "iast": "prajābhavaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "प्रजाभव", "iast": "prajābhava"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "अहः",
+    "iast": "ahaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अहन्", "iast": "ahan"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "संवत्सरः",
+    "iast": "saṃvatsaraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "संवत्सर", "iast": "saṃvatsara"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "व्यालः",
+    "iast": "vyālaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "व्याल", "iast": "vyāla"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w9"],
+    "sa": "प्रत्ययः",
+    "iast": "pratyayaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "प्रत्यय", "iast": "pratyaya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w10"],
+    "sa": "सर्वदर्शनः",
+    "iast": "sarvadarśanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्वदर्शन", "iast": "sarvadarśana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "compounds": {
+   "c1": {"members": ["w1"], "iast": "sura-īśa", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "सुराणाम् ईशः", "meaning": {"en": "the lord of the gods", "hi": "देवताओं के स्वामी"}},
+   "c2": {"members": ["w4"], "iast": "viśva-retas", "type": "bahuvrīhi", "vigraha": "विश्वस्य रेतः यस्य सः", "meaning": {"en": "He who holds the seed of the universe", "hi": "जिनमें विश्व का बीज है, वे"}},
+   "c3": {
+    "members": ["w5"],
+    "iast": "prajā-bhava",
+    "type": "bahuvrīhi",
+    "vigraha": "प्रजानां भवः यस्मात् सः",
+    "meaning": {"en": "He from whom living beings come into being", "hi": "जिनसे प्राणी उत्पन्न होते हैं, वे"}
+   },
+   "c4": {
+    "members": ["w10"],
+    "iast": "sarva-darśana",
+    "type": "bahuvrīhi",
+    "vigraha": "सर्वाणि दर्शनानि यस्य सः",
+    "meaning": {"en": "He whose eyes are everywhere, the all-seeing", "hi": "जिनकी आँखें सर्वत्र हैं, सब कुछ देखने वाले"}
+   }
+  }
+ }
+}

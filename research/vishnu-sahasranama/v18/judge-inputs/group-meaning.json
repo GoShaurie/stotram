@@ -1,0 +1,376 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v18",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "तस्य", "iast": "tasya"},
+     {"id": "w2", "text": "लोकप्रधानस्य", "iast": "lokapradhānasya"},
+     {"id": "w3", "text": "जगन्नाथस्य", "iast": "jagannāthasya"},
+     {"id": "w4", "text": "भूपते", "iast": "bhūpate"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "विष्णोर्नामसहस्रं", "iast": "viṣṇornāmasahasraṃ"},
+     {"id": "w6", "text": "मे", "iast": "me"},
+     {"id": "w7", "text": "शृणु", "iast": "śṛṇu"},
+     {"id": "w8", "text": "पापभयापहम्", "iast": "pāpabhayāpaham"}
+    ],
+    "end": "॥ १८ ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w2"],
+    "iast": "loka-pradhānasya",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "लोकानां प्रधानः, तस्य",
+    "meaning": {"en": "of the chief of the worlds", "hi": "लोकों में प्रधान के"}
+   },
+   "c2": {"members": ["w3"], "iast": "jagan-nāthasya", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "जगतः नाथः, तस्य", "meaning": {"en": "of the lord of the universe", "hi": "जगत् के स्वामी के"}},
+   "c3": {
+    "members": ["w4"],
+    "iast": "bhū-pate",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "भुवः पतिः, तत्सम्बुद्धौ",
+    "meaning": {"en": "O lord of the earth, O king", "hi": "हे पृथ्वीपति, हे राजन्"}
+   },
+   "c4": {
+    "members": ["w5"],
+    "iast": "nāma-sahasram",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "नाम्नां सहस्रम्",
+    "meaning": {"en": "a thousand names", "hi": "हज़ार नाम"},
+    "note": {
+     "en": "Only nāmasahasram is the compound; viṣṇoḥ, 'of Viṣṇu', stands outside it and is joined to it by sandhi alone.",
+     "hi": "समास केवल नामसहस्रम् है; विष्णोः ('विष्णु के') उससे बाहर है और केवल सन्धि से जुड़ा है।"
+    }
+   },
+   "c5": {
+    "members": ["w8"],
+    "iast": "pāpa-bhaya-apaham",
+    "type": "upapada",
+    "structure": "((pāpa-bhaya)-apaha)",
+    "vigraha": "पापं च भयं च पापभये, ते अपहन्तीति पापभयापहम्",
+    "meaning": {"en": "which takes away sin and fear", "hi": "जो पाप और भय को दूर करता है"},
+    "note": {
+     "en": "pāpa-bhaya, 'sin and fear', is a pair (dvandva); apaha, 'removing', is formed from apa + √han and takes it as its object.",
+     "hi": "पाप-भय, 'पाप और भय', एक जोड़ा (द्वन्द्व) है; अपह, 'दूर करने वाला', अप + √हन् से बना है और इस जोड़े को अपना कर्म बनाता है।"
+    }
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "तस्य",
+    "iast": "tasya",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p5"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "लोकप्रधानस्य",
+    "iast": "lokapradhānasya",
+    "morph": {"type": "subanta", "stem": {"sa": "लोकप्रधान", "iast": "lokapradhāna"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p5"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "जगन्नाथस्य",
+    "iast": "jagannāthasya",
+    "morph": {"type": "subanta", "stem": {"sa": "जगन्नाथ", "iast": "jagannātha"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p5"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "भूपते",
+    "iast": "bhūpate",
+    "morph": {"type": "subanta", "stem": {"sa": "भूपति", "iast": "bhūpati"}, "gender": "masculine", "case": "vocative", "number": "singular"},
+    "role": "sambodhana",
+    "head": null
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "विष्णोः",
+    "iast": "viṣṇoḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "विष्णु", "iast": "viṣṇu"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p6"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "नामसहस्रम्",
+    "iast": "nāmasahasram",
+    "morph": {"type": "subanta", "stem": {"sa": "नामसहस्र", "iast": "nāmasahasra"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p8"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "मे",
+    "iast": "me",
+    "morph": {"type": "subanta", "stem": {"sa": "अस्मद्", "iast": "asmad"}, "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p8"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "शृणु",
+    "iast": "śṛṇu",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "श्रु", "iast": "śru", "gana": 1}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 2, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p9",
+    "words": ["w8"],
+    "sa": "पापभयापहम्",
+    "iast": "pāpabhayāpaham",
+    "morph": {"type": "subanta", "stem": {"sa": "पापभयापह", "iast": "pāpabhayāpaha"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p6"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "तस्य", "iast": "tasya"}],
+    "components": [
+     {
+      "sa": "तद्",
+      "iast": "tad",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+      "sense": {"dict": "mw", "headword": "tad", "gloss": "he, that"},
+      "meaning": {"en": "that", "hi": "वह"}
+     }
+    ],
+    "meaning": {"en": "of that One, i.e. Viṣṇu (the One described in the verses before)", "hi": "उनके, अर्थात् विष्णु के (जिनका वर्णन पिछले श्लोकों में हुआ)"},
+    "literal": {"en": "of him, of that", "hi": "उसका"},
+    "notes": {
+     "en": "Answers the 'He who…' (yaḥ) clauses of the preceding verses and goes with viṣṇoḥ in the next line.",
+     "hi": "पिछले श्लोकों के 'जो…' (यः) वाक्यों का उत्तर है, और अगली पंक्ति के विष्णोः से जुड़ता है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-tad", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "लोक", "iast": "loka"}, {"sa": "प्रधान", "iast": "pradhāna"}],
+    "components": [
+     {
+      "sa": "लोक",
+      "iast": "loka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "लोक", "iast": "loka"},
+      "sense": {"dict": "mw", "headword": "loka", "gloss": "the wide space or world"},
+      "meaning": {"en": "worlds", "hi": "लोक"}
+     },
+     {
+      "sa": "प्रधान",
+      "iast": "pradhāna",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "prefixes": ["pra"], "gloss": {"en": "to put, to place", "hi": "रखना"}},
+      "formation": "pra + √dhā + lyuṭ (-ana)",
+      "sense": {"dict": "mw", "headword": "pradhāna", "gloss": "chief, main, principal, most important"},
+      "meaning": {"en": "chief", "hi": "प्रधान"}
+     }
+    ],
+    "meaning": {"en": "the chief of the worlds, i.e. Viṣṇu", "hi": "सब लोकों में प्रधान, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-loka", "mw-pradhana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "जगत्", "iast": "jagat"}, {"sa": "नाथ", "iast": "nātha"}],
+    "sandhi": [
+     {
+      "name": "anunāsika",
+      "rule": "t + n → n + n",
+      "explanation": {"en": "The final t of jagat becomes n before the n of nātha: jagat + nātha → jagannātha.", "hi": "जगत् का अन्तिम 'त्' आगे के 'न' (नाथ) के कारण 'न्' बन जाता है: जगत् + नाथ → जगन्नाथ।"}
+     }
+    ],
+    "components": [
+     {"sa": "जगत्", "iast": "jagat", "pos": "noun", "gender": "neuter", "root": {"kind": "pratipadika", "sa": "जगत्", "iast": "jagat"}, "meaning": {"en": "universe", "hi": "जगत्"}},
+     {"sa": "नाथ", "iast": "nātha", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "नाथ", "iast": "nātha"}, "meaning": {"en": "lord", "hi": "स्वामी"}}
+    ],
+    "meaning": {"en": "the lord of the universe, i.e. Viṣṇu", "hi": "जगत् के स्वामी, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-jagannatha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "भू", "iast": "bhū"}, {"sa": "पति", "iast": "pati"}],
+    "components": [
+     {"sa": "भू", "iast": "bhū", "pos": "noun", "gender": "feminine", "root": {"kind": "pratipadika", "sa": "भू", "iast": "bhū"}, "meaning": {"en": "earth", "hi": "पृथ्वी"}},
+     {"sa": "पति", "iast": "pati", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "पति", "iast": "pati"}, "meaning": {"en": "lord", "hi": "स्वामी"}}
+    ],
+    "meaning": {"en": "O King (Yudhiṣṭhira)", "hi": "हे राजन् (युधिष्ठिर)"},
+    "literal": {"en": "O lord of the earth", "hi": "हे पृथ्वी के स्वामी"},
+    "confidence": "medium",
+    "sources": ["mw-bhupati", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "विष्णोः", "iast": "viṣṇoḥ"}, {"sa": "नाम", "iast": "nāma"}, {"sa": "सहस्रम्", "iast": "sahasram"}],
+    "sandhi": [
+     {
+      "name": "visarga to r",
+      "rule": "oḥ + n → or n",
+      "explanation": {
+       "en": "After o, the final ḥ of viṣṇoḥ becomes r before the voiced n of nāma: viṣṇoḥ + nāma → viṣṇor nāma.",
+       "hi": "'ओ' के बाद विष्णोः का अन्तिम 'ः' आगे के 'न' (नाम) के कारण 'र्' बन जाता है: विष्णोः + नाम → विष्णोर्नाम।"
+      }
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of sahasram becomes ṃ before the m of me (next display word): sahasram me → sahasraṃ me.",
+       "hi": "सहस्रम् का अन्तिम 'म्' आगे के व्यंजन (मे) के कारण अनुस्वार बन जाता है: सहस्रम् मे → सहस्रं मे।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विष्णु",
+      "iast": "viṣṇu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "विष्णु", "iast": "viṣṇu"},
+      "sense": {"dict": "mw", "headword": "viṣṇu", "gloss": "All-pervader"},
+      "meaning": {"en": "Viṣṇu", "hi": "विष्णु"}
+     },
+     {
+      "sa": "नामन्",
+      "iast": "nāman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "नामन्", "iast": "nāman"},
+      "sense": {"dict": "mw", "headword": "nāman", "gloss": "name, appellation"},
+      "meaning": {"en": "names", "hi": "नाम"}
+     },
+     {
+      "sa": "सहस्र",
+      "iast": "sahasra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+      "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+      "meaning": {"en": "thousand", "hi": "हज़ार"}
+     }
+    ],
+    "meaning": {"en": "the thousand names of Viṣṇu", "hi": "विष्णु के हज़ार नाम"},
+    "notes": {
+     "en": "Two words joined by sandhi: viṣṇoḥ 'of Viṣṇu' and nāma-sahasram 'a thousand names'. Inside the compound nāman drops its final n.",
+     "hi": "सन्धि से जुड़े दो शब्द: विष्णोः 'विष्णु के' और नाम-सहस्रम् 'हज़ार नाम'। समास के भीतर नामन् का अन्तिम 'न्' हट जाता है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-vishnu", "mw-naman", "mw-nama", "mw-sahasra", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "मे", "iast": "me"}],
+    "meaning": {"en": "from me (Bhīṣma)", "hi": "मुझसे (भीष्म से)"},
+    "literal": {"en": "of me", "hi": "मेरा"},
+    "notes": {"en": "With śṛṇu, 'hear', the 'of me' form names the one heard from: 'hear from me'.", "hi": "शृणु ('सुनो') के साथ 'मेरा' वाला रूप बताता है कि किससे सुनना है: 'मुझसे सुनो'।"},
+    "confidence": "medium",
+    "sources": ["mw-mad", "mw-shru", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "vishnu-sahasranama/v14/w2"
+   },
+   "w7": {
+    "padaccheda": [{"sa": "शृणु", "iast": "śṛṇu"}],
+    "components": [
+     {
+      "sa": "शृणु",
+      "iast": "śṛṇu",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "श्रु", "iast": "śru", "gana": 1, "gloss": {"en": "to hear", "hi": "सुनना"}},
+      "formation": "loṭ, 2nd person singular (a request: 'hear!'); listed in the Dhātupāṭha's first class, conjugated with -nu- (śṛṇoti)",
+      "sense": {"dict": "mw", "headword": "śru", "gloss": "to hear, listen or attend to anything"},
+      "meaning": {"en": "hear", "hi": "सुनो"}
+     }
+    ],
+    "meaning": {"en": "hear, listen (you, Yudhiṣṭhira)", "hi": "सुनो (तुम, युधिष्ठिर)"},
+    "confidence": "high",
+    "sources": ["mw-shru", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "पाप", "iast": "pāpa"}, {"sa": "भय", "iast": "bhaya"}, {"sa": "अपहम्", "iast": "apaham"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "The final a of bhaya and the first a of apaha merge into one long ā: bhaya + apaham → bhayāpaham.", "hi": "भय का अन्तिम 'अ' और अपह का पहला 'अ' मिलकर दीर्घ 'आ' बनते हैं: भय + अपहम् → भयापहम्।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "पाप",
+      "iast": "pāpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "पाप", "iast": "pāpa"},
+      "sense": {"dict": "mw", "headword": "pāpa", "gloss": "sin, vice, crime, guilt"},
+      "meaning": {"en": "sin", "hi": "पाप"}
+     },
+     {
+      "sa": "भय",
+      "iast": "bhaya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भय", "iast": "bhaya"},
+      "sense": {"dict": "mw", "headword": "bhaya", "gloss": "fear, alarm, dread apprehension"},
+      "meaning": {"en": "fear", "hi": "भय"}
+     },
+     {
+      "sa": "अपह",
+      "iast": "apaha",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "हन्", "iast": "han", "gana": 2, "prefixes": ["apa"], "gloss": {"en": "to strike, to remove", "hi": "मारना, हटाना"}},
+      "formation": "apa + √han + ḍa (agent)",
+      "sense": {"dict": "mw", "headword": "apaha", "gloss": "keeping back, repelling, removing, destroying"},
+      "meaning": {"en": "removing", "hi": "दूर करने वाला"}
+     }
+    ],
+    "meaning": {"en": "which take away sin and fear (said of the thousand names)", "hi": "जो पाप और भय को दूर करते हैं (हज़ार नामों के लिए)"},
+    "alternatives": [
+     {
+      "reading": {"en": "which take away the fear of sin", "hi": "जो पाप के भय को दूर करते हैं"},
+      "note": "pāpa-bhaya can also be read as 'fear of sin' (ṣaṣṭhī tatpuruṣa); both translations in the pack take it as 'sin and fear'."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-papa", "mw-bhaya", "mw-apaha", "mw-bhayapaha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

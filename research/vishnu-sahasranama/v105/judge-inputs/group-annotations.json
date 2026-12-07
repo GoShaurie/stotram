@@ -1,0 +1,640 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-sarva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarva' (SLP1 key: sarva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarva"
+   },
+   {
+    "id": "mw-dhr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhṛ' (SLP1 key: Df)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Df"
+   },
+   {
+    "id": "mw-han",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'han' (SLP1 key: han)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=han"
+   },
+   {
+    "id": "mw-ji",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ji' (SLP1 key: ji)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ji"
+   },
+   {
+    "id": "mw-deva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'deva' (SLP1 key: deva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=deva"
+   },
+   {
+    "id": "mw-bhuta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhūta' (SLP1 key: BUta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BUta"
+   },
+   {
+    "id": "mw-asu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'asu' (SLP1 key: asu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=asu"
+   },
+   {
+    "id": "mw-da",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'da' (SLP1 key: da)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=da"
+   },
+   {
+    "id": "mw-durdhara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'durdhara' (SLP1 key: durDara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=durDara"
+   },
+   {
+    "id": "mw-anala",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anala' (SLP1 key: anala)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anala"
+   },
+   {
+    "id": "mw-vaasu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vāsu' (SLP1 key: vAsu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vAsu"
+   },
+   {
+    "id": "mw-vasudeva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vāsudeva' (SLP1 key: vAsudeva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vAsudeva"
+   },
+   {
+    "id": "mw-atha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'athā' (SLP1 key: aTA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aTA"
+   },
+   {
+    "id": "mw-darpa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'darpa' (SLP1 key: darpa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=darpa"
+   },
+   {
+    "id": "mw-drp",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dṛp' (SLP1 key: dfp)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dfp"
+   },
+   {
+    "id": "mw-dur",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dur' (SLP1 key: dur)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dur"
+   },
+   {
+    "id": "mw-parajita",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'parājita' (SLP1 key: parAjita)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=parAjita"
+   },
+   {
+    "id": "mw-aparajita",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aparājita' (SLP1 key: aparAjita)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aparAjita"
+   },
+   {
+    "id": "mw-avasa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āvāsa' (SLP1 key: AvAsa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=AvAsa"
+   },
+   {
+    "id": "mw-bhutavasa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhūtāvāsa' (SLP1 key: BUtAvAsa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BUtAvAsa"
+   },
+   {
+    "id": "mw-darpada",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'darpada' (SLP1 key: darpada)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=darpada"
+   },
+   {
+    "id": "mw-drpta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dṛpta' (SLP1 key: dfpta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dfpta"
+   },
+   {
+    "id": "mw-nilaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nilaya' (SLP1 key: nilaya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nilaya"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v105",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "भूतावासो", "iast": "bhūtāvāso"}, {"id": "w2", "text": "वासुदेवः", "iast": "vāsudevaḥ"}, {"id": "w3", "text": "सर्वासुनिलयोऽनलः", "iast": "sarvāsunilayo'nalaḥ"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "दर्पहा", "iast": "darpahā"},
+     {"id": "w5", "text": "दर्पदो", "iast": "darpado"},
+     {"id": "w6", "text": "दृप्तो", "iast": "dṛpto"},
+     {"id": "w7", "text": "दुर्धरोऽथापराजितः", "iast": "durdharo'thāparājitaḥ"}
+    ],
+    "end": "॥ १०५ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1", "w2", "w3"],
+    "kind": "theology",
+    "body": {
+     "en": "A line about where we live. *Bhūtāvāsa*: the home of beings; the Harivaṃśa says He has this name because beings live in Him. *Vāsudeva*, met before ([verse 65](#v65-a2)), can also be heard as 'the God who dwells'. Then *sarvāsu-nilaya*: the resting-place of every *asu*, every breath of life. In the Advaita reading He is Himself the living self in each body, so all breath goes back into Him.",
+     "hi": "यह पंक्ति बताती है कि हम कहाँ बसते हैं। *भूतावास*: प्राणियों का घर; हरिवंश कहता है कि यह नाम इसलिए है क्योंकि प्राणी उन्हीं में रहते हैं। *वासुदेव*, जो पहले आ चुका है ([श्लोक ६५](#v65-a2)), 'बसनेवाले देव' भी सुना जाता है। फिर *सर्वासु-निलय*: हर *असु*, जीवन की हर साँस का आश्रय। अद्वैत की दृष्टि में वे स्वयं हर शरीर में जीव हैं, इसलिए सारी साँसें लौटकर उन्हीं में समाती हैं।"
+    },
+    "citations": [
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 708 (Bhutavasah), p. 122", "quote": "As the Beings live in you, thou art named Bhatavasa."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 710 (Sarvasunilayah), p. 122", "quote": "Being Jiva himself; or he is the abode of all the Jivas."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 76, name 710", "quote": "He in whose form as the Jīva all the vital energy (Prāṇa) of all living beings dissolves."},
+     {"source": "mw-asu", "locator": "MW asu, p. 121", "quote": "the vital breaths or airs of the body"},
+     {"source": "mw-bhutavasa", "locator": "MW bhūtāvāsa, p. 762", "quote": "N. of Viṣṇu and Śiva"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w4", "w5", "w6"],
+    "kind": "theology",
+    "body": {
+     "en": "Three names, one word: *darpa*, pride. He takes it away, He gives it, and He is called *dṛpta*, proud. The traditional explanation sorts it out: He breaks the pride of those who leave the right path, and gives a rightful pride to those who keep to it. His own pride is joy: He is always delighting in the bliss of His own Self. The sounds also allow *darpado 'dṛptaḥ*, 'not proud', but the texts all read *dṛptaḥ*.",
+     "hi": "तीन नाम, एक शब्द: *दर्प*, गर्व। वे इसे छीनते हैं, वे इसे देते हैं, और वे स्वयं *दृप्त*, गर्व-भरे कहलाते हैं। परम्परागत व्याख्या इसे सुलझाती है: जो धर्म का मार्ग छोड़ते हैं उनका घमण्ड वे तोड़ते हैं, और जो उस पर चलते हैं उन्हें उचित गौरव देते हैं। उनका अपना गर्व आनन्द है: वे सदा अपने ही स्वरूप के आनन्द में मग्न हैं। ध्वनि *दर्पदोऽदृप्तः*, 'गर्वरहित', भी पढ़ने देती है, पर सभी पाठ *दृप्तः* ही रखते हैं।"
+    },
+    "citations": [
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "names 712–714, p. 123", "quote": "The proud (Driptah). (Adriptah.) From ever delighting in the bliss of Self."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 712 (Darpaha), p. 123", "quote": "Of those that stray from the path of righteousness."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 76, name 713", "quote": "One who endows those who walk the path of righteousness with a sense of dignified self-respect."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "नाम ७१४", "quote": "नित्यानन्दमग्न"},
+     {"source": "wikisource-vishnu-sahasranama-stotram", "locator": "name-śloka ७६", "quote": "दर्पहा दर्पदो दृप्तो दुर्धरोऽथापराजितः"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 76", "quote": "darpahā darpado dṛpto durddharo 'thāparājitaḥ"},
+     {"source": "mbh-critical-edition-13-135", "locator": "13,135.089c", "quote": "darpahā darpado dṛpto durdharo 'thāparājitaḥ"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "Sanskrit appendix, verse ८९", "quote": "दर्पहा दर्पदो दृप्तो"},
+     {"source": "mbh-kumbhakonam-13-254", "locator": "13.254.91", "quote": "दर्पहा दर्पहो दृप्तो"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w7"],
+    "kind": "theology",
+    "body": {
+     "en": "*Aparājita*: the Unconquered. The traditional explanation names both fronts: inside, desire and the other passions never overcome Him; outside, the demons never do. Then comes a gentle twist. Unbeaten by any enemy, He is still won over by one power: the love of His devotees. He gives Himself into their hands.",
+     "hi": "*अपराजित*: जिन्हें कोई जीत नहीं पाता। परम्परागत व्याख्या दोनों मोर्चे गिनाती है: भीतर कामना आदि विकार उन्हें कभी नहीं जीतते; बाहर असुर भी नहीं। फिर एक कोमल मोड़ आता है। किसी शत्रु से न हारनेवाले वे एक ही शक्ति के वश में हैं: अपने भक्तों का प्रेम। वे स्वयं को उनके हाथों में सौंप देते हैं।"
+    },
+    "citations": [
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 716 (Aparajitah), p. 123", "quote": "By the desires and the rest internally, and by the Asuras and others externally."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 76, name 716", "quote": "One who is never conquered by internal enemies like attachment nor by external enemies like the Asuras."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "नाम ७१६", "quote": "भक्तपरवश"},
+     {"source": "mw-aparajita", "locator": "MW aparājita, p. 51", "quote": "unconquered, unsurpassed"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "the Home of beings,"},
+      {"refs": ["w2"], "text": "Vāsudeva,"},
+      {"refs": ["w3"], "text": "the Resting-place of all life-breaths, the Fire;"}
+     ],
+     [
+      {"refs": ["w4"], "text": "the Destroyer of pride,"},
+      {"refs": ["w5"], "text": "the Giver of pride,"},
+      {"refs": ["w6"], "text": "the Proud One, full of joy,"},
+      {"refs": ["w7"], "text": "the One hard to hold, and the Unconquered."}
+     ]
+    ],
+    "bhavartha": "All beings make their home in Him. He is Vāsudeva; every breath of life comes to rest in Him; He is fire. He breaks pride, and He gives pride, and He Himself glows with a proud joy. He is hard to hold, and no one ever defeats Him."
+   },
+   "hi": {
+    "lines": [
+     [{"refs": ["x1"], "text": "वे"}, {"refs": ["w1"], "text": "प्राणियों के निवास,"}, {"refs": ["w2"], "text": "वासुदेव,"}, {"refs": ["w3"], "text": "सब प्राणों के आश्रय, अग्नि,"}],
+     [
+      {"refs": ["w4"], "text": "घमण्ड मिटानेवाले,"},
+      {"refs": ["w5"], "text": "गर्व देनेवाले,"},
+      {"refs": ["w6"], "text": "स्वयं गर्व और उल्लास से भरे,"},
+      {"refs": ["w7"], "text": "कठिनता से धारण होनेवाले और अपराजित"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "सब प्राणी उन्हीं में बसते हैं। वे वासुदेव हैं; जीवन की हर साँस उन्हीं में आकर ठहरती है; वे अग्नि हैं। वे घमण्ड तोड़ते हैं, और गर्व देते भी हैं, और स्वयं गर्व-भरे आनन्द से दमकते हैं। उन्हें धारण करना कठिन है, और उन्हें कोई कभी हरा नहीं पाता।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "भूतावासः", "iast": "bhūtāvāsaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside the word, the a of bhūta and the ā of āvāsa merge into one long ā: bhūta + āvāsa → bhūtāvāsa.",
+       "hi": "शब्द के भीतर भूत का 'अ' और आवास का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: भूत + आवास → भूतावास।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "-aḥ becomes -o before the v of vāsudevaḥ: bhūtāvāsaḥ + vāsudevaḥ → bhūtāvāso vāsudevaḥ.", "hi": "आगे 'व' (वासुदेवः) होने से '-अः' '-ओ' बन जाता है: भूतावासः + वासुदेवः → भूतावासो वासुदेवः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "भूत",
+      "iast": "bhūta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भूत", "iast": "bhūta"},
+      "sense": {"dict": "mw", "headword": "bhūta", "gloss": "any living being"},
+      "meaning": {"en": "being", "hi": "प्राणी"}
+     },
+     {
+      "sa": "आवास",
+      "iast": "āvāsa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "वस्", "iast": "vas", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to dwell", "hi": "बसना"}},
+      "formation": "ā + √vas + ghañ (a place to live)",
+      "sense": {"dict": "mw", "headword": "āvāsa", "gloss": "abode, residence, dwelling, house"},
+      "meaning": {"en": "home", "hi": "निवास"}
+     }
+    ],
+    "meaning": {"en": "the Home of beings, in whom all beings live, i.e. Viṣṇu", "hi": "प्राणियों के निवास, जिनमें सब प्राणी बसते हैं, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-bhutavasa", "mw-bhuta", "mw-avasa", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "वासुदेवः", "iast": "vāsudevaḥ"}],
+    "components": [
+     {
+      "sa": "वासु",
+      "iast": "vāsu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "वस्", "iast": "vas", "gana": 1, "gloss": {"en": "to dwell", "hi": "बसना"}},
+      "sense": {"dict": "mw", "headword": "vāsu", "gloss": "N. of Viṣṇu (is dwelling in all beings)"},
+      "meaning": {"en": "indweller", "hi": "बसनेवाले"}
+     },
+     {
+      "sa": "देव",
+      "iast": "deva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "देव", "iast": "deva"},
+      "sense": {"dict": "mw", "headword": "deva", "gloss": "a deity, god"},
+      "meaning": {"en": "God", "hi": "देव"}
+     }
+    ],
+    "meaning": {"en": "Vāsudeva, the son of Vasudeva, i.e. Kṛṣṇa; here a name of the Lord", "hi": "वासुदेव, अर्थात् वसुदेव के पुत्र कृष्ण; यहाँ भगवान का नाम"},
+    "epithet": true,
+    "aside": {
+     "en": "Vāsudeva comes a third time (see [verse 65](#v65-a2) and [verse 103](#verse-103)). Here the traditional explanation hears 'the One who covers': He wraps the whole world in His Māyā.",
+     "hi": "वासुदेव नाम तीसरी बार आया है (देखें [श्लोक ६५](#v65-a2) और [श्लोक १०३](#verse-103))। यहाँ परम्परागत व्याख्या इसे 'ढकनेवाले' सुनती है: वे अपनी माया से सारे जगत को ढक लेते हैं।"
+    },
+    "alternatives": [{"reading": {"en": "the God who covers the whole world with His Māyā", "hi": "अपनी माया से जगत को ढकनेवाले परमदेव"}, "note": "sastry-1927 (Śaṅkara), name 709; Krishnananda and Gita Press agree."}],
+    "confidence": "medium",
+    "sources": ["mw-vasudeva", "mw-vaasu", "mw-deva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "सर्वासुनिलयः", "iast": "sarvāsunilayaḥ"}, {"sa": "अनलः", "iast": "analaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "Inside the word, the a of sarva and the a of asu merge into one long ā: sarva + asu → sarvāsu.", "hi": "शब्द के भीतर सर्व का 'अ' और असु का 'अ' मिलकर दीर्घ 'आ' बनते हैं: सर्व + असु → सर्वासु।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + a → o + ' (a dropped)",
+      "explanation": {
+       "en": "The -aḥ of sarvāsunilayaḥ becomes -o before the a of analaḥ, and that a drops out, marked by the sign ऽ: sarvāsunilayaḥ + analaḥ → sarvāsunilayo'nalaḥ.",
+       "hi": "सर्वासुनिलयः का '-अः' आगे के 'अ' (अनलः) से पहले '-ओ' बन जाता है, और वह 'अ' लुप्त हो जाता है, जिसे ऽ से दिखाते हैं: सर्वासुनिलयः + अनलः → सर्वासुनिलयोऽनलः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     },
+     {
+      "sa": "असु",
+      "iast": "asu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "असु", "iast": "asu"},
+      "sense": {"dict": "mw", "headword": "asu", "gloss": "the vital breaths or airs of the body"},
+      "meaning": {"en": "life-breath", "hi": "प्राण"}
+     },
+     {
+      "sa": "निलय",
+      "iast": "nilaya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "ली", "iast": "lī", "gana": 4, "prefixes": ["ni"], "gloss": {"en": "to rest, to settle down", "hi": "ठहरना, लीन होना"}},
+      "formation": "ni + √lī + ac (a place to rest)",
+      "sense": {"dict": "mw", "headword": "nilaya", "gloss": "rest, resting-place"},
+      "meaning": {"en": "resting-place", "hi": "आश्रय"}
+     },
+     {
+      "sa": "अनल",
+      "iast": "anala",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अनल", "iast": "anala"},
+      "sense": {"dict": "mw", "headword": "anala", "gloss": "fire"},
+      "meaning": {"en": "fire", "hi": "अग्नि"}
+     }
+    ],
+    "meaning": {"en": "the Resting-place of all life-breaths, and the Fire, i.e. Viṣṇu", "hi": "सब प्राणों के आश्रय, और अग्नि, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Two names in one display word: sarvāsunilayaḥ and analaḥ.", "hi": "एक शब्द में दो नाम: सर्वासुनिलयः और अनलः।"},
+    "aside": {
+     "en": "*Anala*, fire, came before ([verse 61](#v61-a1)). Here the traditional explanation reads it as 'the Unlimited': His powers never run out.",
+     "hi": "*अनल*, अग्नि, पहले भी आया है ([श्लोक ६१](#v61-a1))। यहाँ परम्परागत व्याख्या इसे 'असीम' पढ़ती है: उनकी शक्तियाँ कभी चुकती नहीं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Unlimited, whose powers and wealth have no end", "hi": "अपार शक्ति और सम्पत्ति से युक्त"},
+      "note": "sastry-1927 (Śaṅkara), name 711; Krishnananda and Gita Press agree. MW gives 'fire'."
+     },
+     {
+      "reading": {"en": "(sarvāsunilaya) the Lord who is Himself the living self, or the home of all living selves", "hi": "जो स्वयं जीव हैं, या सब जीवों के आश्रय हैं"},
+      "note": "sastry-1927 (Śaṅkara), name 710; Gita Press: समस्त प्राणियों के आधार."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sarva", "mw-asu", "mw-nilaya", "mw-anala", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "दर्पहा", "iast": "darpahā"}],
+    "components": [
+     {
+      "sa": "दर्प",
+      "iast": "darpa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "दृप्", "iast": "dṛp", "gana": 4, "gloss": {"en": "to be proud", "hi": "गर्व करना"}},
+      "formation": "√dṛp + ghañ",
+      "sense": {"dict": "mw", "headword": "darpa", "gloss": "pride, arrogance, haughtiness"},
+      "meaning": {"en": "pride", "hi": "घमण्ड"}
+     },
+     {
+      "sa": "हन्",
+      "iast": "han",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "हन्", "iast": "han", "gana": 2, "gloss": {"en": "to strike, to destroy", "hi": "मारना, नष्ट करना"}},
+      "formation": "√han + kvip (the one who does it)",
+      "sense": {"dict": "mw", "headword": "han", "gloss": "to smite, slay, hit, kill, mar, destroy"},
+      "meaning": {"en": "destroyer", "hi": "नाशक"}
+     }
+    ],
+    "meaning": {"en": "the Destroyer of pride, i.e. Viṣṇu", "hi": "घमण्ड को नष्ट करनेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "who crushes the pride of those who leave the right path", "hi": "धर्मविरुद्ध मार्ग पर चलनेवालों का घमण्ड नष्ट करनेवाले"},
+      "note": "sastry-1927 (Śaṅkara), name 712; Krishnananda and Gita Press agree."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-darpa", "mw-han", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "दर्पदः", "iast": "darpadaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "-aḥ becomes -o before the d of dṛptaḥ: darpadaḥ + dṛptaḥ → darpado dṛptaḥ.", "hi": "आगे 'द' (दृप्तः) होने से '-अः' '-ओ' बन जाता है: दर्पदः + दृप्तः → दर्पदो दृप्तः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "दर्प",
+      "iast": "darpa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "दृप्", "iast": "dṛp", "gana": 4, "gloss": {"en": "to be proud", "hi": "गर्व करना"}},
+      "formation": "√dṛp + ghañ",
+      "sense": {"dict": "mw", "headword": "darpa", "gloss": "pride, arrogance, haughtiness"},
+      "meaning": {"en": "pride", "hi": "गर्व"}
+     },
+     {
+      "sa": "द",
+      "iast": "da",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "दा", "iast": "dā", "gana": 3, "gloss": {"en": "to give", "hi": "देना"}},
+      "formation": "√dā + ka (one who gives)",
+      "sense": {"dict": "mw", "headword": "da", "gloss": "giving, granting, offering"},
+      "meaning": {"en": "giver", "hi": "देनेवाले"}
+     }
+    ],
+    "meaning": {"en": "the Giver of pride, i.e. Viṣṇu", "hi": "गर्व देनेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "who gives a rightful pride, a sense of worth, to those on the right path", "hi": "धर्म-मार्ग पर चलनेवालों को उचित गौरव देनेवाले"},
+      "note": "sastry-1927 (Śaṅkara), name 713; Krishnananda ('dignified self-respect') and Gita Press (विशुद्ध गौरव) agree."
+     },
+     {
+      "reading": {"en": "who cuts away pride", "hi": "गर्व को काटनेवाले"},
+      "note": "sastry-1927 (Śaṅkara), name 713, second gloss 'or represses their pride'; the later Vya. reads adarpadaḥ 'who keeps His devotees from pride'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-darpa", "mw-da", "mw-darpada", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "दृप्तः", "iast": "dṛptaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "-aḥ becomes -o before the d of durdharaḥ: dṛptaḥ + durdharaḥ → dṛpto durdharaḥ.", "hi": "आगे 'द' (दुर्धरः) होने से '-अः' '-ओ' बन जाता है: दृप्तः + दुर्धरः → दृप्तो दुर्धरः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "दृप्त",
+      "iast": "dṛpta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "दृप्", "iast": "dṛp", "gana": 4, "gloss": {"en": "to be proud, to be wildly delighted", "hi": "गर्व करना, उल्लास से भरना"}},
+      "formation": "√dṛp + kta",
+      "sense": {"dict": "mw", "headword": "dṛpta", "gloss": "mad, wild, proud, arrogant"},
+      "meaning": {"en": "proud", "hi": "गर्वित"}
+     }
+    ],
+    "meaning": {"en": "the Proud One, full of exultant joy, i.e. Viṣṇu", "hi": "गर्व और उल्लास से भरे, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {"reading": {"en": "ever delighting in the bliss of His own Self", "hi": "नित्य आनन्द में मग्न"}, "note": "sastry-1927 (Śaṅkara), name 714; Krishnananda and Gita Press (नित्यानन्दमग्न) agree."},
+     {
+      "reading": {"en": "(read as a-dṛptaḥ) the One who is never proud", "hi": "(अदृप्तः पढ़ने पर) जो कभी गर्व नहीं करते"},
+      "note": "sastry-1927 records '(Adriptah.)' beside Driptah, a division darpado'dṛptaḥ; all collated texts print दृप्तो."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-drpta", "mw-drp", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "दुर्धरः", "iast": "durdharaḥ"}, {"sa": "अथ", "iast": "atha"}, {"sa": "अपराजितः", "iast": "aparājitaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + a → o + ' (a dropped)",
+      "explanation": {
+       "en": "The -aḥ of durdharaḥ becomes -o before the a of atha, and that a drops out, marked by ऽ: durdharaḥ + atha → durdharo'tha.",
+       "hi": "दुर्धरः का '-अः' आगे के 'अ' (अथ) से पहले '-ओ' बन जाता है, और वह 'अ' लुप्त हो जाता है, जिसे ऽ से दिखाते हैं: दुर्धरः + अथ → दुर्धरोऽथ।"
+      }
+     },
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "The final a of atha and the first a of aparājitaḥ merge into one long ā: atha + aparājitaḥ → athāparājitaḥ.",
+       "hi": "अथ का अन्तिम 'अ' और अपराजितः का पहला 'अ' मिलकर दीर्घ 'आ' बनते हैं: अथ + अपराजितः → अथापराजितः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "दुर्धर",
+      "iast": "durdhara",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "धृ", "iast": "dhṛ", "gana": 1, "prefixes": ["dus"], "gloss": {"en": "to hold, to bear", "hi": "धारण करना"}},
+      "formation": "dus + √dhṛ + khal ('hard to …')",
+      "sense": {"dict": "mw", "headword": "durdhara", "gloss": "difficult to be carried or borne or suffered, unrestrainable, irresistible"},
+      "meaning": {"en": "hard to hold", "hi": "जिसे धारण करना कठिन हो"}
+     },
+     {"sa": "अथ", "iast": "atha", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "अथ", "iast": "atha"}, "meaning": {"en": "and", "hi": "और"}},
+     {"sa": "अ", "iast": "a", "pos": "prefix", "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "पराजित",
+      "iast": "parājita",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "जि", "iast": "ji", "gana": 1, "prefixes": ["parā"], "gloss": {"en": "to conquer", "hi": "जीतना"}},
+      "formation": "parā + √ji + kta",
+      "sense": {"dict": "mw", "headword": "parājita", "gloss": "conquered, defeated, overthrown"},
+      "meaning": {"en": "defeated", "hi": "हारा हुआ"}
+     }
+    ],
+    "meaning": {"en": "the One hard to hold, and the Unconquered, i.e. Viṣṇu", "hi": "जिन्हें धारण करना कठिन है, और जो कभी पराजित नहीं होते, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Two names joined by atha 'and': durdharaḥ and aparājitaḥ.", "hi": "अथ 'और' से जुड़े दो नाम: दुर्धरः और अपराजितः।"},
+    "aside": {
+     "en": "*Durdhara* came before ([verse 58](#v58-a1)). Here the traditional explanation takes it inward: in meditation He is very hard to hold in the heart, being beyond every form.",
+     "hi": "*दुर्धर* पहले भी आया है ([श्लोक ५८](#v58-a1))। यहाँ परम्परागत व्याख्या इसे भीतर की ओर ले जाती है: हर रूप से परे होने के कारण ध्यान में उन्हें हृदय में धारण करना बहुत कठिन है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "(durdhara) very hard to hold in the heart during meditation", "hi": "बड़ी कठिनता से हृदय में धारण होनेवाले"},
+      "note": "sastry-1927 (Śaṅkara), name 715; Krishnananda and Gita Press agree."
+     },
+     {
+      "reading": {"en": "(aparājita) unconquered by others, yet won over by His devotees", "hi": "दूसरों से अजित, अर्थात् भक्तों के वश में"},
+      "note": "gita-press, name 716 (भक्तपरवश); sastry-1927 (Śaṅkara): unconquered by desires within and by Asuras without."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-durdhara",
+     "mw-dhr",
+     "mw-dur",
+     "mw-atha",
+     "mw-aparajita",
+     "mw-parajita",
+     "mw-ji",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   }
+  }
+ }
+}

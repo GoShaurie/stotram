@@ -1,0 +1,643 @@
+{
+ "id": "v21",
+ "number": 21,
+ "kind": "verse",
+ "concepts": ["divine-names"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "अमृतांशूद्भवो", "iast": "amṛtāṃśūdbhavo"},
+    {"id": "w2", "text": "बीजं", "iast": "bījaṃ"},
+    {"id": "w3", "text": "शक्तिर्देवकिनन्दनः", "iast": "śaktirdevakinandanaḥ"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w4", "text": "त्रिसामा", "iast": "trisāmā"},
+    {"id": "w5", "text": "हृदयं", "iast": "hṛdayaṃ"},
+    {"id": "w6", "text": "तस्य", "iast": "tasya"},
+    {"id": "w7", "text": "शान्त्यर्थे", "iast": "śāntyarthe"},
+    {"id": "w8", "text": "विनियुज्यते", "iast": "viniyujyate"}
+   ],
+   "end": "॥ २१ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w1"],
+   "iast": "amṛta-aṃśu-udbhava",
+   "type": "bahuvrīhi",
+   "structure": "((amṛta-aṃśu)-udbhava)",
+   "vigraha": "अमृतमयाः अंशवः यस्य सः अमृतांशुः (चन्द्रः); अमृतांशुः उद्भवः यस्य सः अमृतांशूद्भवः",
+   "meaning": {
+    "en": "He whose origin is the nectar-rayed one, the moon",
+    "hi": "वे (प्रभु) जिनका उद्गम अमृत-किरणों वाला चन्द्रमा है"
+   },
+   "note": {
+    "en": "Two layers: amṛta-aṃśu 'whose rays are nectar' is itself a name of the moon; the whole then describes the one whose origin (udbhava) is that moon.",
+    "hi": "दो परतें: अमृत-अंशु 'जिसकी किरणें अमृत हैं' स्वयं चन्द्रमा का नाम है; फिर पूरा पद उनका वर्णन करता है जिनका उद्गम (उद्भव) वह चन्द्रमा है।"
+   }
+  },
+  "c2": {
+   "members": ["w3"],
+   "iast": "devaki-nandana",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "देवक्याः नन्दनः",
+   "meaning": {"en": "the son of Devakī", "hi": "देवकी के पुत्र"},
+   "note": {
+    "en": "Only the second half of the display word: śaktiḥ stands outside the compound. Devakī's long ī is shortened inside it, as the metre wants.",
+    "hi": "प्रदर्शित शब्द का केवल दूसरा भाग: शक्तिः समास से बाहर है। समास के भीतर देवकी का दीर्घ ई ह्रस्व हो गया है, जैसा छन्द चाहता है।"
+   }
+  },
+  "c3": {
+   "members": ["w4"],
+   "iast": "tri-sāman",
+   "type": "bahuvrīhi",
+   "vigraha": "त्रीणि सामानि यस्य सः",
+   "meaning": {"en": "He of the three Sāma chants", "hi": "तीन सामगानों वाले"},
+   "note": {
+    "en": "A name: the one who has (is praised in) three Sāmans. It stands as a name of the Lord and is set beside hṛdayam.",
+    "hi": "एक नाम: जिनके तीन साम हैं (जो तीन सामों से गाए जाते हैं)। यह प्रभु का नाम है और हृदयम् के साथ रखा गया है।"
+   }
+  },
+  "c4": {
+   "members": ["w7"],
+   "iast": "śānti-artha",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "शान्तेः अर्थः, तस्मिन्",
+   "meaning": {"en": "for the purpose of peace", "hi": "शान्ति के प्रयोजन से"},
+   "note": {
+    "en": "artha 'purpose' at the end of a compound, in the -e form, means 'for the sake of'.",
+    "hi": "समास के अन्त में 'अर्थ' (प्रयोजन) का -ए रूप 'के लिए' का भाव देता है।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "अमृतांशूद्भवः",
+   "iast": "amṛtāṃśūdbhavaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "अमृतांशूद्भव", "iast": "amṛtāṃśūdbhava"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p2"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "बीजम्",
+   "iast": "bījam",
+   "morph": {"type": "subanta", "stem": {"sa": "बीज", "iast": "bīja"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "शक्तिः",
+   "iast": "śaktiḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "शक्ति", "iast": "śakti"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x2"
+  },
+  {
+   "id": "p4",
+   "words": ["w3"],
+   "sa": "देवकिनन्दनः",
+   "iast": "devakinandanaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "देवकिनन्दन", "iast": "devakinandana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p3"
+  },
+  {
+   "id": "p5",
+   "words": ["w4"],
+   "sa": "त्रिसामा",
+   "iast": "trisāmā",
+   "morph": {"type": "subanta", "stem": {"sa": "त्रिसामन्", "iast": "trisāman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p6"
+  },
+  {
+   "id": "p6",
+   "words": ["w5"],
+   "sa": "हृदयम्",
+   "iast": "hṛdayam",
+   "morph": {"type": "subanta", "stem": {"sa": "हृदय", "iast": "hṛdaya"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x3"
+  },
+  {
+   "id": "p7",
+   "words": ["w6"],
+   "sa": "तस्य",
+   "iast": "tasya",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "neuter", "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p6"
+  },
+  {
+   "id": "p8",
+   "words": ["w7"],
+   "sa": "शान्त्यर्थे",
+   "iast": "śāntyarthe",
+   "morph": {"type": "subanta", "stem": {"sa": "शान्त्यर्थ", "iast": "śāntyartha"}, "gender": "masculine", "case": "locative", "number": "singular"},
+   "role": "adhikaraṇa",
+   "head": "p9"
+  },
+  {
+   "id": "p9",
+   "words": ["w8"],
+   "sa": "विनियुज्यते",
+   "iast": "viniyujyate",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "युज्", "iast": "yuj", "gana": 7}, "prefixes": ["vi", "ni"], "lakara": "laṭ", "prayoga": "karmaṇi", "person": 3, "number": "singular", "pada": "ātmanepada"},
+   "role": "kriyā",
+   "head": null
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "अस्ति",
+   "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "is", "hi": "है"}
+  },
+  {
+   "id": "x2",
+   "sa": "अस्ति",
+   "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "is", "hi": "है"}
+  },
+  {
+   "id": "x3",
+   "sa": "अस्ति",
+   "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "is", "hi": "है"}
+  },
+  {
+   "id": "x4",
+   "sa": "स्तोत्रम्",
+   "iast": "stotram",
+   "morph": {"type": "subanta", "stem": {"sa": "स्तोत्र", "iast": "stotra"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "karma",
+   "head": "p9",
+   "meaning": {"en": "this hymn (the thousand names)", "hi": "यह स्तोत्र (सहस्रनाम)"}
+  }
+ ],
+ "anvaya": ["p7", "p2", "p1", "x1", "p3", "p4", "x2", "p6", "p5", "x3", "x4", "p8", "p9"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "The seed"},
+     {"refs": ["x1"], "text": "is"},
+     {"refs": ["w1"], "text": "He who was born of the nectar-rayed moon;"},
+     {"refs": ["w3"], "text": "the power"},
+     {"refs": ["x2"], "text": "is"},
+     {"refs": ["w3"], "text": "the son of Devakī;"}
+    ],
+    [
+     {"refs": ["w4"], "text": "Trisāmā, He of the three Sāma chants,"},
+     {"refs": ["x3"], "text": "is"},
+     {"refs": ["w6"], "text": "its"},
+     {"refs": ["w5"], "text": "heart."},
+     {"refs": ["x4"], "text": "This hymn"},
+     {"refs": ["w8"], "text": "is put to use"},
+     {"refs": ["w7"], "text": "for the sake of peace."}
+    ]
+   ],
+   "bhavartha": "Like a mantra, this hymn has a seed, a power and a heart, and all three are the Lord Himself. Its seed is He who was born of the moon, whose rays are nectar. Its power is Devakī's son. Its heart is Trisāmā, He who is sung in three Sāma chants. And it is taken up for one purpose: peace."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "बीज"},
+     {"refs": ["w1"], "text": "अमृत-किरणों वाले चन्द्रमा से प्रकट हुए (प्रभु)"},
+     {"refs": ["x1"], "text": "हैं,"},
+     {"refs": ["w3"], "text": "शक्ति"},
+     {"refs": ["w3"], "text": "देवकी-नन्दन"},
+     {"refs": ["x2"], "text": "हैं;"}
+    ],
+    [
+     {"refs": ["w6"], "text": "इसका"},
+     {"refs": ["w5"], "text": "हृदय"},
+     {"refs": ["w4"], "text": "त्रिसामा, तीन सामगानों वाले (प्रभु)"},
+     {"refs": ["x3"], "text": "हैं।"},
+     {"refs": ["x4"], "text": "यह स्तोत्र"},
+     {"refs": ["w7"], "text": "शान्ति के लिए"},
+     {"refs": ["w8"], "text": "प्रयोग में लाया जाता है।"}
+    ]
+   ],
+   "bhavartha": "मन्त्र की तरह इस स्तोत्र का भी एक बीज है, एक शक्ति है और एक हृदय है, और तीनों स्वयं प्रभु ही हैं। इसका बीज वे हैं जो अमृत-किरणों वाले चन्द्रमा से प्रकट हुए। इसकी शक्ति देवकी के पुत्र हैं। इसका हृदय त्रिसामा हैं, जिनका तीन सामगानों में गान होता है। और इसका पाठ एक ही प्रयोजन से होता है: शान्ति।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2"],
+   "kind": "context",
+   "body": {
+    "en": "In a mantra, the *bīja*, the 'seed', is the syllable at its core, the part the rest grows from, as a tree grows from a seed. Here the whole hymn of names is treated like a mantra, and its seed is a name: *amṛtāṃśūdbhava*. *Amṛta* is nectar and *aṃśu* a ray, so *amṛtāṃśu*, 'the nectar-rayed', is the moon; *udbhava* is origin, birth. The seed of the hymn is He who was born of the moon.",
+    "hi": "मन्त्र में *बीज* वह अक्षर है जो उसके मूल में रहता है, जिससे बाकी सब उगता है, जैसे बीज से पेड़। यहाँ पूरे नाम-स्तोत्र को मन्त्र की तरह देखा गया है, और उसका बीज एक नाम है: *अमृतांशूद्भव*। *अमृत* यानी अमृत-रस, *अंशु* यानी किरण; तो *अमृतांशु*, 'अमृत-किरणों वाला', चन्द्रमा है। *उद्भव* यानी उद्गम, जन्म। इस स्तोत्र का बीज वे हैं जो चन्द्रमा से प्रकट हुए।"
+   },
+   "citations": [
+    {"source": "mw-bija", "locator": "MW bīja, p. 732,2", "quote": "the mystical letter or syllable which forms the essential part of the Mantra of any deity"},
+    {"source": "mw-amrta", "locator": "MW amṛta, p. 82,2", "quote": "the nectar (conferring immortality, produced at the churning of the ocean), ambrosia"},
+    {"source": "mw-amshu", "locator": "MW aṃśu, p. 1,2", "quote": "a ray, sunbeam"},
+    {"source": "mw-amrtamshu", "locator": "MW amṛtāṃśu, p. 82,3", "quote": "m. the moon"},
+    {"source": "mw-udbhava", "locator": "MW udbhava, p. 190,2", "quote": "existence, generation, origin, production, birth"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_invo.html, verse 21, translation", "quote": "The bīja (seed-syllable) is He born of the nectar-rayed one (Moon)"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w3"],
+   "kind": "context",
+   "body": {
+    "en": "The hymn's power, its *śakti*, is the son of Devakī: Kṛṣṇa, born to Devakī, the wife of Vasudeva. The word for son here is *nandana*, and it holds more than 'son'. Used as a describing word, *nandana* means 'gladdening', one who brings joy. So the name also says: the joy of Devakī.",
+    "hi": "इस स्तोत्र की शक्ति, इसकी *शक्ति*, देवकी के पुत्र हैं: कृष्ण, जो वसुदेव की पत्नी देवकी से जन्मे। यहाँ पुत्र के लिए शब्द है *नन्दन*, और उसमें 'पुत्र' से अधिक है। विशेषण के रूप में *नन्दन* का अर्थ है 'आनन्द देने वाला'। तो यह नाम यह भी कहता है: देवकी का आनन्द।"
+   },
+   "citations": [
+    {"source": "mw-shakti", "locator": "MW śakti, p. 1044,2", "quote": "power, ability, strength, might, effort, energy"},
+    {"source": "mw-devaki", "locator": "MW devakī, p. 495,3", "quote": "who was wife of Vasu-deva and mother of Kṛṣṇa"},
+    {"source": "mw-nandana", "locator": "MW nandana, p. 526,3", "quote": "rejoicing, gladdening"},
+    {"source": "mw-nandana", "locator": "MW nandana, p. 526,3", "quote": "m. a son"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_invo.html, verse 21, translation", "quote": "the śakti (power) is the son of Devakī"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a3",
+   "refs": ["w4", "w5"],
+   "kind": "context",
+   "body": {
+    "en": "The heart of the hymn is *Trisāmā*, 'He of the three *Sāmans*'. A *sāman* is a sacred Vedic verse set to a tune and sung. So the hymn's heart is the One praised in holy song. *Sāman* has a second sense too: calming, the gentle words that win over a foe. A fitting heart for a hymn that, in the very next words, is put to use for peace.",
+    "hi": "इस स्तोत्र का हृदय हैं *त्रिसामा*, 'तीन *सामों* वाले'। *साम* वह पवित्र वैदिक मन्त्र है जो सुर में गाया जाता है। तो स्तोत्र का हृदय वे हैं जिनकी स्तुति पवित्र गान में होती है। *साम* का एक दूसरा अर्थ भी है: शान्त करना, वे मीठे वचन जो शत्रु को भी मना लें। ऐसे स्तोत्र का यह उचित हृदय है, जो अगले ही शब्दों में शान्ति के लिए प्रयोग में लाया जाता है।"
+   },
+   "citations": [
+    {"source": "mw-saman", "locator": "MW 3. sāman, p. 1205,1", "quote": "a metrical hymn or song of praise"},
+    {"source": "mw-saman", "locator": "MW 2. sāman, p. 1205,1", "quote": "calming, tranquillizing, (esp.) kind or gentle words for winning an adversary"},
+    {"source": "mw-hrdaya", "locator": "MW hṛdaya, p. 1302,3", "quote": "the heart or centre or core or essence"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_invo.html, verse 21, translation", "quote": "Trisāmā is assigned to the heart"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a4",
+   "refs": ["w7", "w8"],
+   "kind": "context",
+   "body": {
+    "en": "*Viniyujyate*: 'it is put to use'. The verb is *yuj*, to yoke or harness, the same word as English 'yoke'. A hymn, like a horse, is harnessed to a task. And the task named is *śānti*, peace: calm of mind, the easing of pain. It is the peace spoken three times at the close of a prayer, *śānti śānti śānti*, asking that every kind of pain be turned away.",
+    "hi": "*विनियुज्यते*: 'प्रयोग में लाया जाता है'। धातु है *युज्*, जोतना, जुए में बाँधना; अंग्रेज़ी का 'yoke' भी इसी से जुड़ा है। स्तोत्र को घोड़े की तरह किसी काम में जोता जाता है। और वह काम है *शान्ति*: मन का ठहराव, दुःख का शमन। यह वही शान्ति है जो प्रार्थना के अन्त में तीन बार कही जाती है, *शान्तिः शान्तिः शान्तिः*, कि तीनों तरह के दुःख दूर हों।"
+   },
+   "citations": [
+    {"source": "mw-yuj", "locator": "MW 1. yuj, p. 853,2", "quote": "to yoke or join or fasten or harness"},
+    {"source": "mw-yuj", "locator": "MW 1. yuj, p. 853,2", "quote": "set to work, use, employ, apply"},
+    {"source": "mw-yuj", "locator": "MW 1. yuj, p. 853,2", "quote": "Eng. yoke"},
+    {"source": "mw-shanti", "locator": "MW śānti, p. 1064,3", "quote": "śānti! śānti! śānti! may the three kinds of pain be averted!"},
+    {"source": "mw-shanti", "locator": "MW śānti, p. 1064,3", "quote": "peace or calmness of mind"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_invo.html, verse 21, translation", "quote": "the purpose is the attainment of peace"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "अमृत", "iast": "amṛta"}, {"sa": "अंशु", "iast": "aṃśu"}, {"sa": "उद्भवः", "iast": "udbhavaḥ"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + a → ā",
+     "explanation": {
+      "en": "Inside the word, the final a of amṛta and the first a of aṃśu merge into one long ā: amṛta + aṃśu → amṛtāṃśu.",
+      "hi": "शब्द के भीतर अमृत का अन्तिम 'अ' और अंशु का पहला 'अ' मिलकर एक दीर्घ 'आ' बन जाते हैं: अमृत + अंशु → अमृतांशु।"
+     }
+    },
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "u + u → ū",
+     "explanation": {
+      "en": "The final u of aṃśu and the first u of udbhava merge into one long ū: aṃśu + udbhava → aṃśūdbhava.",
+      "hi": "अंशु का अन्तिम 'उ' और उद्भव का पहला 'उ' मिलकर दीर्घ 'ऊ' बन जाते हैं: अंशु + उद्भव → अंशूद्भव।"
+     }
+    },
+    {
+     "name": "ut-va",
+     "rule": "aḥ + voiced consonant → o",
+     "explanation": {
+      "en": "The ending -aḥ becomes -o before the b of bījam (next word): udbhavaḥ + bījam → udbhavo bījam.",
+      "hi": "अन्त का '-अः' आगे के 'ब' (बीजम्) के कारण '-ओ' बन जाता है: उद्भवः + बीजम् → उद्भवो बीजम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "अमृत",
+     "iast": "amṛta",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अमृत", "iast": "amṛta"},
+     "sense": {"dict": "mw", "headword": "amṛta", "gloss": "the nectar, ambrosia"},
+     "meaning": {"en": "nectar", "hi": "अमृत"}
+    },
+    {
+     "sa": "अंशु",
+     "iast": "aṃśu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "अंशु", "iast": "aṃśu"},
+     "sense": {"dict": "mw", "headword": "aṃśu", "gloss": "a ray, sunbeam"},
+     "meaning": {"en": "ray", "hi": "किरण"}
+    },
+    {
+     "sa": "उद्भव",
+     "iast": "udbhava",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["ud"], "gloss": {"en": "to arise, to come forth", "hi": "उत्पन्न होना, प्रकट होना"}},
+     "formation": "ud + √bhū + ap (action noun)",
+     "sense": {"dict": "mw", "headword": "udbhava", "gloss": "origin, production, birth"},
+     "meaning": {"en": "origin", "hi": "उद्गम"}
+    }
+   ],
+   "meaning": {
+    "en": "He who was born of the nectar-rayed one, the moon, i.e. the Lord",
+    "hi": "अमृत-किरणों वाले चन्द्रमा से प्रकट हुए, अर्थात् प्रभु"
+   },
+   "literal": {"en": "whose origin is the nectar-rayed (moon)", "hi": "जिनका उद्गम अमृत-किरणों वाला (चन्द्रमा) है"},
+   "epithet": true,
+   "notes": {
+    "en": "amṛtāṃśu, 'nectar-rayed', is a name of the moon. The whole word names the one whose origin is the moon, and stands here as the hymn's seed (bīja).",
+    "hi": "अमृतांशु, 'अमृत-किरणों वाला', चन्द्रमा का नाम है। पूरा शब्द उनका नाम है जिनका उद्गम चन्द्रमा है, और यहाँ वह स्तोत्र का बीज कहा गया है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-amrtamshu", "mw-amrta", "mw-amshu", "mw-udbhava", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "बीजम्", "iast": "bījam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m becomes the nasal dot (ṃ) before the ś of śaktiḥ (next word): bījam + śaktiḥ → bījaṃ śaktiḥ.",
+      "hi": "अन्तिम 'म्' आगे के 'श' (शक्तिः) के कारण अनुस्वार बन जाता है: बीजम् + शक्तिः → बीजं शक्तिः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "बीज",
+     "iast": "bīja",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "बीज", "iast": "bīja"},
+     "sense": {"dict": "mw", "headword": "bīja", "gloss": "the mystical letter or syllable which forms the essential part of the Mantra"},
+     "meaning": {"en": "seed", "hi": "बीज"}
+    }
+   ],
+   "meaning": {"en": "the seed (the core of a mantra), i.e. of this hymn", "hi": "बीज (मन्त्र का मूल), अर्थात् इस स्तोत्र का"},
+   "confidence": "high",
+   "sources": ["mw-bija", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+  },
+  "w3": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "शक्तिः", "iast": "śaktiḥ"}, {"sa": "देवकि", "iast": "devaki"}, {"sa": "नन्दनः", "iast": "nandanaḥ"}],
+   "sandhi": [
+    {
+     "name": "rutva",
+     "rule": "iḥ + voiced consonant → ir",
+     "explanation": {
+      "en": "The final ḥ of śaktiḥ becomes r before the d of devaki: śaktiḥ + devakinandanaḥ → śaktir devakinandanaḥ, written as one word.",
+      "hi": "शक्तिः का अन्तिम विसर्ग आगे के 'द' (देवकि) के कारण 'र्' बन जाता है: शक्तिः + देवकिनन्दनः → शक्तिर्देवकिनन्दनः, जो एक साथ लिखा जाता है।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "शक्ति",
+     "iast": "śakti",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "dhatu", "sa": "शक्", "iast": "śak", "gana": 5, "gloss": {"en": "to be able", "hi": "समर्थ होना"}},
+     "formation": "√śak + ktin (action noun)",
+     "sense": {"dict": "mw", "headword": "śakti", "gloss": "power, ability, strength, might, energy"},
+     "meaning": {"en": "power", "hi": "शक्ति"}
+    },
+    {
+     "sa": "देवकि",
+     "iast": "devaki",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "देवकी", "iast": "devakī"},
+     "sense": {"dict": "mw", "headword": "devakī", "gloss": "wife of Vasu-deva and mother of Kṛṣṇa"},
+     "meaning": {"en": "Devakī", "hi": "देवकी"}
+    },
+    {
+     "sa": "नन्दन",
+     "iast": "nandana",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "नन्द्", "iast": "nand", "gana": 1, "gloss": {"en": "to rejoice, to gladden", "hi": "आनन्दित होना"}},
+     "formation": "√nand + lyu (agent noun, 'one who gladdens')",
+     "sense": {"dict": "mw", "headword": "nandana", "gloss": "a son"},
+     "meaning": {"en": "son", "hi": "पुत्र"}
+    }
+   ],
+   "meaning": {"en": "the power (is) the son of Devakī, i.e. Kṛṣṇa", "hi": "शक्ति देवकी-नन्दन हैं, अर्थात् कृष्ण"},
+   "epithet": true,
+   "notes": {
+    "en": "Two words written together: śaktiḥ 'power', and the name devakinandanaḥ 'son of Devakī'. Devakī's long ī is short here (devaki-); the short syllable is what the metre needs at this place, and most witnesses read it.",
+    "hi": "दो शब्द एक साथ लिखे गए हैं: शक्तिः 'शक्ति', और नाम देवकिनन्दनः 'देवकी के पुत्र'। देवकी का दीर्घ 'ई' यहाँ ह्रस्व है (देवकि-); इस स्थान पर छन्द को ह्रस्व अक्षर चाहिए, और अधिकांश पाठ यही है।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "devakīnandanaḥ, with long ī: same sense, son of Devakī", "hi": "देवकीनन्दनः, दीर्घ ई के साथ: अर्थ वही, देवकी के पुत्र"},
+     "note": "mbh-critical-edition-13-135 reads devakīnandanaḥ; W, SK, K and N read devakinandanaḥ (text-report)."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-shakti", "mw-devaki", "mw-nandana", "mw-devakinandana", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135", "mbh-kumbhakonam-13-254", "wikisource-vishnu-sahasranama-stotram"]
+  },
+  "w4": {
+   "compound": "c3",
+   "padaccheda": [{"sa": "त्रि", "iast": "tri"}, {"sa": "सामा", "iast": "sāmā"}],
+   "components": [
+    {
+     "sa": "त्रि",
+     "iast": "tri",
+     "pos": "numeral",
+     "root": {"kind": "pratipadika", "sa": "त्रि", "iast": "tri"},
+     "sense": {"dict": "mw", "headword": "tri", "gloss": "three"},
+     "meaning": {"en": "three", "hi": "तीन"}
+    },
+    {
+     "sa": "सामन्",
+     "iast": "sāman",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "सामन्", "iast": "sāman"},
+     "sense": {"dict": "mw", "headword": "sāman", "gloss": "a metrical hymn or song of praise"},
+     "meaning": {"en": "chant", "hi": "सामगान"}
+    }
+   ],
+   "meaning": {"en": "Trisāmā, He of the three Sāma chants, i.e. the Lord", "hi": "त्रिसामा, तीन सामगानों वाले, अर्थात् प्रभु"},
+   "literal": {"en": "having three Sāmans", "hi": "तीन सामों वाले"},
+   "epithet": true,
+   "notes": {
+    "en": "Here a man's name (trisāman, 'having three Sāmans'). The dictionary lists the form trisāmā only as the name of a river, which does not fit here.",
+    "hi": "यहाँ यह पुरुष-नाम है (त्रिसामन्, 'तीन सामों वाले')। शब्दकोश में त्रिसामा केवल एक नदी का नाम है, जो यहाँ नहीं बैठता।"
+   },
+   "confidence": "medium",
+   "sources": ["mw-saman", "mw-tri", "mw-trisama", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "हृदयम्", "iast": "hṛdayam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m becomes the nasal dot (ṃ) before the t of tasya (next word): hṛdayam + tasya → hṛdayaṃ tasya.",
+      "hi": "अन्तिम 'म्' आगे के 'त' (तस्य) के कारण अनुस्वार बन जाता है: हृदयम् + तस्य → हृदयं तस्य।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "हृदय",
+     "iast": "hṛdaya",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "हृदय", "iast": "hṛdaya"},
+     "sense": {"dict": "mw", "headword": "hṛdaya", "gloss": "the heart or centre or core or essence"},
+     "meaning": {"en": "heart", "hi": "हृदय"}
+    }
+   ],
+   "meaning": {"en": "the heart (the core), i.e. of this hymn", "hi": "हृदय (सार), अर्थात् इस स्तोत्र का"},
+   "confidence": "high",
+   "sources": ["mw-hrdaya", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "तस्य", "iast": "tasya"}],
+   "components": [
+    {
+     "sa": "तस्य",
+     "iast": "tasya",
+     "pos": "pronoun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+     "sense": {"dict": "mw", "headword": "tad", "gloss": "it, that, this"},
+     "meaning": {"en": "its", "hi": "उसका"}
+    }
+   ],
+   "meaning": {"en": "its, i.e. of this hymn of a thousand names", "hi": "इसका, अर्थात् इस सहस्रनाम स्तोत्र का"},
+   "notes": {
+    "en": "Points back to the hymn named in the verse before, and belongs to all three: its seed, its power, its heart.",
+    "hi": "पिछले श्लोक में कहे गए स्तोत्र की ओर संकेत करता है, और तीनों से जुड़ता है: इसका बीज, इसकी शक्ति, इसका हृदय।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "of Him, i.e. the Lord", "hi": "उनका, अर्थात् प्रभु का"},
+     "note": "tasya can also be masculine; the seed/power/heart pattern points to the hymn."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-tad", "mbh-critical-edition-13-135"]
+  },
+  "w7": {
+   "compound": "c4",
+   "padaccheda": [{"sa": "शान्ति", "iast": "śānti"}, {"sa": "अर्थे", "iast": "arthe"}],
+   "sandhi": [
+    {
+     "name": "yaṇ",
+     "rule": "i + a → ya",
+     "explanation": {
+      "en": "Inside the word, the final i of śānti becomes y before the a of artha: śānti + arthe → śāntyarthe.",
+      "hi": "शब्द के भीतर शान्ति का अन्तिम 'इ' आगे के 'अ' (अर्थे) के कारण 'य्' बन जाता है: शान्ति + अर्थे → शान्त्यर्थे।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "शान्ति",
+     "iast": "śānti",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "dhatu", "sa": "शम्", "iast": "śam", "gana": 4, "gloss": {"en": "to become calm", "hi": "शान्त होना"}},
+     "formation": "√śam + ktin (action noun)",
+     "sense": {"dict": "mw", "headword": "śānti", "gloss": "tranquillity, peace, calmness of mind"},
+     "meaning": {"en": "peace", "hi": "शान्ति"}
+    },
+    {
+     "sa": "अर्थ",
+     "iast": "artha",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "अर्थ", "iast": "artha"},
+     "sense": {"dict": "mw", "headword": "artha", "gloss": "aim, purpose"},
+     "meaning": {"en": "purpose", "hi": "प्रयोजन"}
+    }
+   ],
+   "meaning": {"en": "for the sake of peace", "hi": "शान्ति के लिए"},
+   "confidence": "high",
+   "sources": ["mw-shanti", "mw-artha", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "विनियुज्यते", "iast": "viniyujyate"}],
+   "components": [
+    {
+     "sa": "विनियुज्यते",
+     "iast": "viniyujyate",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "युज्", "iast": "yuj", "gana": 7, "prefixes": ["vi", "ni"], "gloss": {"en": "to yoke, to put to use", "hi": "जोतना, प्रयोग में लाना"}},
+     "formation": "vi + ni + √yuj, present, passive, 3rd person singular",
+     "sense": {"dict": "mw", "headword": "yuj", "gloss": "set to work, use, employ, apply"},
+     "meaning": {"en": "is put to use", "hi": "प्रयोग में लाया जाता है"}
+    }
+   ],
+   "meaning": {"en": "(this hymn) is put to use", "hi": "(यह स्तोत्र) प्रयोग में लाया जाता है"},
+   "notes": {
+    "en": "Some printings read viniyojyate, the same sense through the causative ('is made to be used'). The plain passive viniyujyate is the reading of most witnesses.",
+    "hi": "कुछ पाठों में विनियोज्यते है, अर्थ वही ('प्रयोग में लगाया जाता है')। सीधा रूप विनियुज्यते अधिकांश पाठों में है।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "viniyojyate: is employed (same sense)", "hi": "विनियोज्यते: प्रयोग में लगाया जाता है (अर्थ वही)"},
+     "note": "wikisource-vishnu-sahasranama-stotram and stotranidhi-vishnu-sahasranama read viniyojyate; SK, C and K read viniyujyate (text-report)."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-yuj", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135", "mbh-kumbhakonam-13-254", "wikisource-vishnu-sahasranama-stotram"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]
+ },
+ "_new_concepts": {
+  "hymn-as-mantra": {
+   "name": {"en": "The hymn as a mantra", "hi": "मन्त्र-रूप स्तोत्र"},
+   "description": {
+    "en": "Before it is sung, the hymn is set up like a mantra: a seer, a metre, a deity, a seed, a power, a heart and a purpose.",
+    "hi": "गाए जाने से पहले स्तोत्र को मन्त्र की तरह स्थापित किया जाता है: ऋषि, छन्द, देवता, बीज, शक्ति, हृदय और प्रयोजन।"
+   }
+  }
+ }
+}

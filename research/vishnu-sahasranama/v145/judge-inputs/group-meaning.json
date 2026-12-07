@@ -1,0 +1,444 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v145",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "रोगार्तो", "iast": "rogārto"},
+     {"id": "w2", "text": "मुच्यते", "iast": "mucyate"},
+     {"id": "w3", "text": "रोगाद्बद्धो", "iast": "rogādbaddho"},
+     {"id": "w4", "text": "मुच्येत", "iast": "mucyeta"},
+     {"id": "w5", "text": "बन्धनात्", "iast": "bandhanāt"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "भयान्मुच्येत", "iast": "bhayānmucyeta"},
+     {"id": "w7", "text": "भीतस्तु", "iast": "bhītastu"},
+     {"id": "w8", "text": "मुच्येतापन्न", "iast": "mucyetāpanna"},
+     {"id": "w9", "text": "आपदः", "iast": "āpadaḥ"}
+    ],
+    "end": "॥ १४५ ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "roga-ārta",
+    "type": "tatpuruṣa",
+    "subtype": "tṛtīyā",
+    "vigraha": "रोगेण आर्तः",
+    "meaning": {"en": "struck by illness, sick", "hi": "रोग से पीड़ित"},
+    "note": {
+     "en": "roga 'illness' + ārta 'struck, pained': one who is pained by illness. Used here as a noun, 'the sick one'.",
+     "hi": "रोग 'बीमारी' + आर्त 'पीड़ित': जो रोग से पीड़ित है। यहाँ संज्ञा की तरह, 'रोगी'।"
+    }
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "रोगार्तः",
+    "iast": "rogārtaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "रोगार्त", "iast": "rogārta"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "karma",
+    "head": "p2"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "मुच्यते",
+    "iast": "mucyate",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "मुच्", "iast": "muc", "gana": 6}, "prefixes": [], "lakara": "laṭ", "prayoga": "karmaṇi", "person": 3, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "रोगात्",
+    "iast": "rogāt",
+    "morph": {"type": "subanta", "stem": {"sa": "रोग", "iast": "roga"}, "gender": "masculine", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "p2"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "बद्धः",
+    "iast": "baddhaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "बद्ध", "iast": "baddha"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "बन्ध्", "iast": "bandh", "gana": 9}, "prefixes": [], "suffix": "kta"}
+    },
+    "role": "karma",
+    "head": "p5"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "मुच्येत",
+    "iast": "mucyeta",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "मुच्", "iast": "muc", "gana": 6}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "karmaṇi", "person": 3, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "बन्धनात्",
+    "iast": "bandhanāt",
+    "morph": {"type": "subanta", "stem": {"sa": "बन्धन", "iast": "bandhana"}, "gender": "neuter", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "p5"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "भयात्",
+    "iast": "bhayāt",
+    "morph": {"type": "subanta", "stem": {"sa": "भय", "iast": "bhaya"}, "gender": "neuter", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "p8"
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "मुच्येत",
+    "iast": "mucyeta",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "मुच्", "iast": "muc", "gana": 6}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "karmaṇi", "person": 3, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "भीतः",
+    "iast": "bhītaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "भीत", "iast": "bhīta"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "भी", "iast": "bhī", "gana": 3}, "prefixes": [], "suffix": "kta"}
+    },
+    "role": "karma",
+    "head": "p8"
+   },
+   {"id": "p10", "words": ["w7"], "sa": "तु", "iast": "tu", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p11",
+    "words": ["w8"],
+    "sa": "मुच्येत",
+    "iast": "mucyeta",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "मुच्", "iast": "muc", "gana": 6}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "karmaṇi", "person": 3, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p12",
+    "words": ["w8"],
+    "sa": "आपन्नः",
+    "iast": "āpannaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "आपन्न", "iast": "āpanna"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "पद्", "iast": "pad", "gana": 4}, "prefixes": ["ā"], "suffix": "kta"}
+    },
+    "role": "karma",
+    "head": "p11"
+   },
+   {
+    "id": "p13",
+    "words": ["w9"],
+    "sa": "आपदः",
+    "iast": "āpadaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "आपद्", "iast": "āpad"}, "gender": "feminine", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "p11"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "रोग", "iast": "roga"}, {"sa": "आर्तः", "iast": "ārtaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "The final a of roga and the first ā of ārta merge into one long ā: roga + ārta → rogārta.", "hi": "रोग का अन्तिम 'अ' और आर्त का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: रोग + आर्त → रोगार्त।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "rogārtaḥ becomes rogārto before the m of mucyate (next word).", "hi": "आगे के मुच्यते के 'म' के कारण रोगार्तः का अन्त 'ओ' बन जाता है: रोगार्तो।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "रोग",
+      "iast": "roga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "रोग", "iast": "roga"},
+      "sense": {"dict": "mw", "headword": "roga", "gloss": "disease, infirmity, sickness"},
+      "meaning": {"en": "illness", "hi": "रोग"}
+     },
+     {
+      "sa": "आर्त",
+      "iast": "ārta",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "आर्त", "iast": "ārta"},
+      "sense": {"dict": "mw", "headword": "ārta", "gloss": "afflicted, pained, disturbed"},
+      "meaning": {"en": "struck", "hi": "पीड़ित"}
+     }
+    ],
+    "meaning": {"en": "the one struck by illness, the sick person", "hi": "रोग से पीड़ित व्यक्ति, रोगी"},
+    "aside": {
+     "en": "The verse before promised a body free of illness, *a-roga* ([verse 144](#v144-a2)). Here the one already ill is set free from it.",
+     "hi": "पिछले श्लोक ने रोग-रहित, *अ-रोग*, होने का वचन दिया था ([श्लोक १४४](#v144-a2))। यहाँ जो पहले से रोगी है, वह रोग से छूटता है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-roga", "mw-arta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "मुच्यते", "iast": "mucyate"}],
+    "components": [
+     {
+      "sa": "मुच्यते",
+      "iast": "mucyate",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "मुच्", "iast": "muc", "gana": 6, "gloss": {"en": "to set free, to release", "hi": "छोड़ना, मुक्त करना"}},
+      "formation": "passive, present: 'is set free'",
+      "sense": {"dict": "mw", "headword": "muc", "gloss": "to be loosed, to be set free or released"},
+      "meaning": {"en": "is freed", "hi": "छूटता है"}
+     }
+    ],
+    "meaning": {"en": "is set free", "hi": "छूट जाता है"},
+    "confidence": "high",
+    "sources": ["mw-muc", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "रोगात्", "iast": "rogāt"}, {"sa": "बद्धः", "iast": "baddhaḥ"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + b → d + b",
+      "explanation": {"en": "The t of rogāt becomes d before the b of baddhaḥ: rogāt + baddhaḥ → rogād baddhaḥ.", "hi": "रोगात् का 'त्' आगे के 'ब' के कारण 'द्' बन जाता है: रोगात् + बद्धः → रोगाद्बद्धः।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "baddhaḥ becomes baddho before the m of mucyeta (next word).", "hi": "आगे के मुच्येत के 'म' के कारण बद्धः का अन्त 'ओ' बन जाता है: बद्धो।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "रोगात्",
+      "iast": "rogāt",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "रोग", "iast": "roga"},
+      "sense": {"dict": "mw", "headword": "roga", "gloss": "disease, infirmity, sickness"},
+      "meaning": {"en": "from illness", "hi": "रोग से"}
+     },
+     {
+      "sa": "बद्ध",
+      "iast": "baddha",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "बन्ध्", "iast": "bandh", "gana": 9, "gloss": {"en": "to bind, to tie", "hi": "बाँधना"}},
+      "formation": "kta (past passive participle): 'bound'",
+      "sense": {"dict": "mw", "headword": "baddha", "gloss": "bound, tied, fixed, fastened, chained, fettered"},
+      "meaning": {"en": "bound", "hi": "बँधा हुआ"}
+     }
+    ],
+    "meaning": {"en": "from illness; the one who is bound", "hi": "रोग से; बँधा हुआ व्यक्ति"},
+    "confidence": "medium",
+    "sources": ["mw-roga", "mw-baddha", "mw-bandh", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "मुच्येत", "iast": "mucyeta"}],
+    "components": [
+     {
+      "sa": "मुच्येत",
+      "iast": "mucyeta",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "मुच्", "iast": "muc", "gana": 6, "gloss": {"en": "to set free, to release", "hi": "छोड़ना, मुक्त करना"}},
+      "formation": "passive, vidhiliṅ: 'would be set free'",
+      "sense": {"dict": "mw", "headword": "muc", "gloss": "to be loosed, to be set free or released"},
+      "meaning": {"en": "will be freed", "hi": "छूट जाएगा"}
+     }
+    ],
+    "meaning": {"en": "will be set free", "hi": "छूट जाएगा"},
+    "notes": {
+     "en": "mucyeta is the 'would, should' form of mucyate. In a promise like this it reads as a plain 'will be freed'; the verse uses mucyate once and mucyeta three times with no change in sense.",
+     "hi": "मुच्येत, मुच्यते का 'छूटे, छूटना चाहिए' वाला रूप है। ऐसे वचन में इसका अर्थ सीधा 'छूट जाएगा' है; श्लोक एक बार मुच्यते और तीन बार मुच्येत कहता है, अर्थ में कोई अन्तर नहीं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-muc", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "बन्धनात्", "iast": "bandhanāt"}],
+    "components": [
+     {
+      "sa": "बन्धन",
+      "iast": "bandhana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "बन्ध्", "iast": "bandh", "gana": 9, "gloss": {"en": "to bind, to tie", "hi": "बाँधना"}},
+      "formation": "lyuṭ (action noun): 'binding, a bond'",
+      "sense": {"dict": "mw", "headword": "bandhana", "gloss": "a bond, tie, rope, cord, tether"},
+      "meaning": {"en": "bonds", "hi": "बन्धन"}
+     }
+    ],
+    "meaning": {"en": "from bonds, from captivity", "hi": "बन्धन से"},
+    "confidence": "medium",
+    "sources": ["mw-bandhana", "mw-bandh", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "भयात्", "iast": "bhayāt"}, {"sa": "मुच्येत", "iast": "mucyeta"}],
+    "sandhi": [
+     {
+      "name": "anunāsika",
+      "rule": "t + m → n + m",
+      "explanation": {"en": "The t of bhayāt becomes n before the m of mucyeta: bhayāt + mucyeta → bhayān mucyeta.", "hi": "भयात् का 'त्' आगे के 'म' के कारण 'न्' बन जाता है: भयात् + मुच्येत → भयान्मुच्येत।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "भयात्",
+      "iast": "bhayāt",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भय", "iast": "bhaya"},
+      "sense": {"dict": "mw", "headword": "bhaya", "gloss": "fear, alarm, dread"},
+      "meaning": {"en": "from fear", "hi": "भय से"}
+     },
+     {
+      "sa": "मुच्येत",
+      "iast": "mucyeta",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "मुच्", "iast": "muc", "gana": 6, "gloss": {"en": "to set free, to release", "hi": "छोड़ना, मुक्त करना"}},
+      "formation": "passive, vidhiliṅ: 'would be set free'",
+      "sense": {"dict": "mw", "headword": "muc", "gloss": "to be loosed, to be set free or released"},
+      "meaning": {"en": "will be freed", "hi": "छूट जाएगा"}
+     }
+    ],
+    "meaning": {"en": "will be set free from fear", "hi": "भय से छूट जाएगा"},
+    "confidence": "high",
+    "sources": ["mw-bhaya", "mw-muc", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "भीतः", "iast": "bhītaḥ"}, {"sa": "तु", "iast": "tu"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + t → s + t",
+      "explanation": {"en": "The final ḥ of bhītaḥ becomes s before the t of tu: bhītaḥ + tu → bhītas tu.", "hi": "भीतः का विसर्ग आगे के 'त' के कारण 'स्' बन जाता है: भीतः + तु → भीतस्तु।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "भीत",
+      "iast": "bhīta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "भी", "iast": "bhī", "gana": 3, "gloss": {"en": "to fear", "hi": "डरना"}},
+      "formation": "kta (past participle): 'afraid'",
+      "sense": {"dict": "mw", "headword": "bhīta", "gloss": "frightened, alarmed, terrified, timid"},
+      "meaning": {"en": "frightened", "hi": "डरा हुआ"}
+     },
+     {"sa": "तु", "iast": "tu", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "तु", "iast": "tu"}, "meaning": {"en": "and", "hi": "और"}}
+    ],
+    "meaning": {"en": "and the frightened one", "hi": "और डरा हुआ व्यक्ति"},
+    "notes": {
+     "en": "tu often means 'but'; here it simply carries the list on, 'and'. The text is also found as bhītaś ca, 'and the frightened one', with the same sense.",
+     "hi": "तु प्रायः 'पर' होता है; यहाँ यह सूची को आगे बढ़ाता है, 'और'। यह पाठ भीतश्च, 'और डरा हुआ', रूप में भी मिलता है; अर्थ वही है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-bhita", "mw-bhi", "mbh-critical-edition-13-135", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "मुच्येत", "iast": "mucyeta"}, {"sa": "आपन्नः", "iast": "āpannaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "The final a of mucyeta and the first ā of āpannaḥ merge into one long ā: mucyeta + āpannaḥ → mucyetāpannaḥ.",
+       "hi": "मुच्येत का अन्तिम 'अ' और आपन्नः का 'आ' मिलकर दीर्घ 'आ' बनते हैं: मुच्येत + आपन्नः → मुच्येतापन्नः।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + vowel (not a) → a",
+      "explanation": {
+       "en": "The final ḥ of āpannaḥ drops before the ā of āpadaḥ (next word), and the two vowels stay apart: āpanna āpadaḥ.",
+       "hi": "आगे के आपदः के 'आ' के कारण आपन्नः का विसर्ग लुप्त हो जाता है, और दोनों स्वर अलग रहते हैं: आपन्न आपदः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "मुच्येत",
+      "iast": "mucyeta",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "मुच्", "iast": "muc", "gana": 6, "gloss": {"en": "to set free, to release", "hi": "छोड़ना, मुक्त करना"}},
+      "formation": "passive, vidhiliṅ: 'would be set free'",
+      "sense": {"dict": "mw", "headword": "muc", "gloss": "to be loosed, to be set free or released"},
+      "meaning": {"en": "will be freed", "hi": "छूट जाएगा"}
+     },
+     {
+      "sa": "आपन्न",
+      "iast": "āpanna",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "पद्", "iast": "pad", "gana": 4, "prefixes": ["ā"], "gloss": {"en": "to fall into (trouble)", "hi": "(संकट में) पड़ना"}},
+      "formation": "ā + √pad + kta (past participle): 'fallen into'",
+      "sense": {"dict": "mw", "headword": "āpanna", "gloss": "afflicted, unfortunate"},
+      "meaning": {"en": "fallen (into trouble)", "hi": "(विपत्ति में) पड़ा हुआ"}
+     }
+    ],
+    "meaning": {"en": "the one fallen into trouble will be set free", "hi": "विपत्ति में पड़ा हुआ छूट जाएगा"},
+    "confidence": "medium",
+    "sources": ["mw-muc", "mw-apanna", "mw-apad", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "आपदः", "iast": "āpadaḥ"}],
+    "components": [
+     {
+      "sa": "आपद्",
+      "iast": "āpad",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "पद्", "iast": "pad", "gana": 4, "prefixes": ["ā"], "gloss": {"en": "to fall into (trouble)", "hi": "(संकट में) पड़ना"}},
+      "formation": "ā + √pad + kvip (root noun): 'a falling into trouble'",
+      "sense": {"dict": "mw", "headword": "āpad", "gloss": "misfortune, calamity, distress"},
+      "meaning": {"en": "trouble", "hi": "विपत्ति"}
+     }
+    ],
+    "meaning": {"en": "from (that) trouble", "hi": "(उस) विपत्ति से"},
+    "confidence": "medium",
+    "sources": ["mw-apad", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

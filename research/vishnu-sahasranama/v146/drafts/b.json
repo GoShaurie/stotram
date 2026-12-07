@@ -1,0 +1,447 @@
+{
+ "id": "v146",
+ "number": 146,
+ "kind": "verse",
+ "concepts": ["phalashruti", "bhakti"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "दुर्गाण्यतितरत्याशु", "iast": "durgāṇyatitaratyāśu"},
+    {"id": "w2", "text": "पुरुषः", "iast": "puruṣaḥ"},
+    {"id": "w3", "text": "पुरुषोत्तमम्", "iast": "puruṣottamam"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w4", "text": "स्तुवन्नामसहस्रेण", "iast": "stuvannāmasahasreṇa"},
+    {"id": "w5", "text": "नित्यं", "iast": "nityaṃ"},
+    {"id": "w6", "text": "भक्तिसमन्वितः", "iast": "bhaktisamanvitaḥ"}
+   ],
+   "end": "॥ १४६ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w3"],
+   "iast": "puruṣa-uttama",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "पुरुषाणाम् उत्तमः",
+   "meaning": {"en": "the highest of persons, the Supreme Person", "hi": "पुरुषों में उत्तम, परम पुरुष"}
+  },
+  "c2": {
+   "members": ["w4"],
+   "iast": "nāma-sahasra",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "नाम्नां सहस्रम्",
+   "meaning": {"en": "a thousand names", "hi": "हज़ार नाम"}
+  },
+  "c3": {
+   "members": ["w6"],
+   "iast": "bhakti-samanvita",
+   "type": "tatpuruṣa",
+   "subtype": "tṛtīyā",
+   "vigraha": "भक्त्या समन्वितः",
+   "meaning": {"en": "filled with devotion", "hi": "भक्ति से भरा हुआ"}
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "दुर्गाणि",
+   "iast": "durgāṇi",
+   "morph": {"type": "subanta", "stem": {"sa": "दुर्ग", "iast": "durga"}, "gender": "neuter", "case": "accusative", "number": "plural"},
+   "role": "karma",
+   "head": "p2"
+  },
+  {
+   "id": "p2",
+   "words": ["w1"],
+   "sa": "अतितरति",
+   "iast": "atitarati",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "तॄ", "iast": "tṝ", "gana": 1}, "prefixes": ["ati"], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p3",
+   "words": ["w1"],
+   "sa": "आशु",
+   "iast": "āśu",
+   "morph": {"type": "avyaya"},
+   "role": "kriyā-viśeṣaṇa",
+   "head": "p2"
+  },
+  {
+   "id": "p4",
+   "words": ["w2"],
+   "sa": "पुरुषः",
+   "iast": "puruṣaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "पुरुष", "iast": "puruṣa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p2"
+  },
+  {
+   "id": "p5",
+   "words": ["w3"],
+   "sa": "पुरुषोत्तमम्",
+   "iast": "puruṣottamam",
+   "morph": {"type": "subanta", "stem": {"sa": "पुरुषोत्तम", "iast": "puruṣottama"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p6"
+  },
+  {
+   "id": "p6",
+   "words": ["w4"],
+   "sa": "स्तुवन्",
+   "iast": "stuvan",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "स्तुवत्", "iast": "stuvat"},
+    "gender": "masculine",
+    "case": "nominative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "स्तु", "iast": "stu", "gana": 2}, "prefixes": [], "suffix": "śatṛ"}
+   },
+   "role": "viśeṣaṇa",
+   "head": "p4"
+  },
+  {
+   "id": "p7",
+   "words": ["w4"],
+   "sa": "नामसहस्रेण",
+   "iast": "nāmasahasreṇa",
+   "morph": {"type": "subanta", "stem": {"sa": "नामसहस्र", "iast": "nāmasahasra"}, "gender": "neuter", "case": "instrumental", "number": "singular"},
+   "role": "karaṇa",
+   "head": "p6"
+  },
+  {
+   "id": "p8",
+   "words": ["w5"],
+   "sa": "नित्यम्",
+   "iast": "nityam",
+   "morph": {"type": "avyaya"},
+   "role": "kriyā-viśeṣaṇa",
+   "head": "p6"
+  },
+  {
+   "id": "p9",
+   "words": ["w6"],
+   "sa": "भक्तिसमन्वितः",
+   "iast": "bhaktisamanvitaḥ",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "भक्तिसमन्वित", "iast": "bhaktisamanvita"},
+    "gender": "masculine",
+    "case": "nominative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "इ", "iast": "i", "gana": 2}, "prefixes": ["sam", "anu"], "suffix": "kta"}
+   },
+   "role": "viśeṣaṇa",
+   "head": "p4"
+  }
+ ],
+ "adhyahara": [],
+ "anvaya": ["p4", "p9", "p8", "p7", "p5", "p6", "p3", "p1", "p2"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "A person"},
+     {"refs": ["w1"], "text": "quickly crosses over dangers and hard places"},
+     {"refs": ["w4"], "text": "who praises"},
+     {"refs": ["w3"], "text": "the Highest Person, Viṣṇu,"}
+    ],
+    [
+     {"refs": ["w4"], "text": "with the thousand names"},
+     {"refs": ["w5"], "text": "every day,"},
+     {"refs": ["w6"], "text": "filled with devotion."}
+    ]
+   ],
+   "bhavartha": "Bhīṣma promises: whoever praises the Highest Person every day with these thousand names, filled with devotion, quickly crosses over dangers and difficulties."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "वह मनुष्य"},
+     {"refs": ["w1"], "text": "शीघ्र ही संकटों और कठिनाइयों के पार हो जाता है,"},
+     {"refs": ["w4"], "text": "जो"},
+     {"refs": ["w3"], "text": "पुरुषोत्तम (विष्णु) की"}
+    ],
+    [
+     {"refs": ["w6"], "text": "भक्ति से भरकर"},
+     {"refs": ["w5"], "text": "प्रतिदिन"},
+     {"refs": ["w4"], "text": "हज़ार नामों से स्तुति करता है।"}
+    ]
+   ],
+   "bhavartha": "भीष्म का वचन है: जो मनुष्य भक्ति से भरकर प्रतिदिन इन हज़ार नामों से पुरुषोत्तम की स्तुति करता है, वह शीघ्र ही संकटों और कठिनाइयों के पार हो जाता है।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1"],
+   "kind": "context",
+   "body": {
+    "en": "*Dur-ga* is 'hard to go': a place you cannot easily reach or get through. The word names a narrow pass, rough ground, a fort shut against you, and from there any trouble or danger. *Ati-tarati* is 'crosses over, gets past, escapes'. So the picture is a traveller on a hard road who meets these blocked places one after another and comes out on the far side of each. The verse adds one more word: *āśu*, 'quickly'.",
+    "hi": "*दुर्-ग* यानी 'जहाँ जाना कठिन हो': ऐसी जगह जहाँ पहुँचना या जिसे पार करना आसान नहीं। यह शब्द सँकरे दर्रे, ऊबड़-खाबड़ धरती, बंद किले, और फिर किसी भी संकट या विपत्ति के लिए आता है। *अति-तरति* यानी 'पार कर जाता है, निकल जाता है'। तो चित्र एक यात्री का है, जो कठिन राह पर एक के बाद एक ऐसी रुकावटों से मिलता है और हर एक के पार निकल जाता है। श्लोक एक शब्द और जोड़ता है: *आशु*, 'शीघ्र'।"
+   },
+   "citations": [
+    {"source": "mw-durga", "locator": "MW durga, p. 487,2", "quote": "difficult of access or approach, impassable"},
+    {"source": "mw-durga", "locator": "MW durga, p. 487,2", "quote": "a difficult or narrow passage, a place difficult of access, citadel, stronghold"},
+    {"source": "mw-durga", "locator": "MW durga, p. 487,2", "quote": "rough ground, roughness, difficulty, danger, distress"},
+    {"source": "mw-atitr", "locator": "MW ati-√tṝ, p. 14,1", "quote": "to pass through or by or over, cross, overcome, escape"},
+    {"source": "mw-ashu", "locator": "MW āśu, p. 157,3", "quote": "quickly, quick, immediately, directly"},
+    {"source": "mbh-critical-edition-13-135", "locator": "13,135.129a", "quote": "durgāṇy atitaraty āśu puruṣaḥ puruṣottamam"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w2", "w3", "w4"],
+   "kind": "cross-reference",
+   "body": {
+    "en": "These words have been heard before. Bhīṣma's first answer to Yudhiṣṭhira ([verse 10](#v10-a2)) also had a *puruṣaḥ*, a plain person, *stuvan nāma-sahasreṇa*, praising with a thousand names, and Puruṣottama, the Highest Person ([verse 10](#v10-a3)). There the promise was held back. Now the names have all been said, the same words return, and the promise arrives: this person crosses over hard places, and quickly.",
+    "hi": "ये शब्द पहले भी सुने जा चुके हैं। युधिष्ठिर को भीष्म के पहले उत्तर ([श्लोक 10](#v10-a2)) में भी एक *पुरुषः*, साधारण मनुष्य, था, *स्तुवन् नाम-सहस्रेण*, हज़ार नामों से स्तुति करता हुआ, और पुरुषोत्तम, सबसे ऊँचे पुरुष ([श्लोक 10](#v10-a3))। वहाँ फल अभी कहा नहीं गया था। अब सारे नाम कहे जा चुके हैं, वही शब्द लौटते हैं, और वचन पूरा होता है: यह मनुष्य कठिनाइयों के पार हो जाता है, और शीघ्र।"
+   },
+   "citations": [
+    {"source": "mbh-critical-edition-13-135", "locator": "13,135.129a", "quote": "durgāṇy atitaraty āśu puruṣaḥ puruṣottamam"},
+    {"source": "mbh-critical-edition-13-135", "locator": "13,135.129c", "quote": "stuvan nāmasahasreṇa nityaṃ bhaktisamanvitaḥ"},
+    {"source": "mw-purusha", "locator": "MW puruṣa, p. 637,1", "quote": "a man, male, human being"},
+    {"source": "mw-purushottama", "locator": "MW puruṣottama, p. 637,3", "quote": "the highest being, Supreme Spirit, N. of Viṣṇu or Kṛṣṇa"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "दुर्गाणि", "iast": "durgāṇi"}, {"sa": "अतितरति", "iast": "atitarati"}, {"sa": "आशु", "iast": "āśu"}],
+   "sandhi": [
+    {
+     "name": "yaṇ",
+     "rule": "i + a → y a",
+     "explanation": {
+      "en": "The final i of durgāṇi becomes y before the a of atitarati: durgāṇi + atitarati → durgāṇyatitarati.",
+      "hi": "दुर्गाणि का अन्तिम 'इ' आगे के 'अ' (अतितरति) के कारण 'य्' बन जाता है: दुर्गाणि + अतितरति → दुर्गाण्यतितरति।"
+     }
+    },
+    {
+     "name": "yaṇ",
+     "rule": "i + ā → y ā",
+     "explanation": {
+      "en": "The final i of atitarati becomes y before the ā of āśu: atitarati + āśu → atitaratyāśu.",
+      "hi": "अतितरति का अन्तिम 'इ' आगे के 'आ' (आशु) के कारण 'य्' बन जाता है: अतितरति + आशु → अतितरत्याशु।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "दुर्ग",
+     "iast": "durga",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "दुर्ग", "iast": "durga"},
+     "formation": "dur 'hard' + √gam 'to go': hard to go through",
+     "sense": {"dict": "mw", "headword": "durga", "gloss": "rough ground, roughness, difficulty, danger, distress"},
+     "meaning": {"en": "dangers", "hi": "संकट"}
+    },
+    {
+     "sa": "अतितरति",
+     "iast": "atitarati",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "तॄ", "iast": "tṝ", "gana": 1, "prefixes": ["ati"], "gloss": {"en": "to cross over", "hi": "पार करना"}},
+     "sense": {"dict": "mw", "headword": "atitṝ", "gloss": "to pass through or by or over, cross, overcome, escape"},
+     "meaning": {"en": "crosses", "hi": "पार करता है"}
+    },
+    {
+     "sa": "आशु",
+     "iast": "āśu",
+     "pos": "indeclinable",
+     "sense": {"dict": "mw", "headword": "āśu", "gloss": "quickly, quick, immediately, directly"},
+     "meaning": {"en": "quickly", "hi": "शीघ्र"}
+    }
+   ],
+   "meaning": {"en": "quickly crosses over dangers and hard places", "hi": "शीघ्र ही संकटों और कठिनाइयों के पार हो जाता है"},
+   "literal": {"en": "hard places he crosses over quickly", "hi": "दुर्गम स्थानों को वह शीघ्र पार कर जाता है"},
+   "notes": {
+    "en": "Three words run together in sound: durgāṇi 'hard places, dangers' (what is crossed), atitarati 'crosses over' (the main verb of the whole sentence, its doer is puruṣaḥ) and āśu 'quickly'.",
+    "hi": "तीन शब्द ध्वनि में जुड़े हैं: दुर्गाणि 'कठिन स्थान, संकट' (जिन्हें पार किया जाता है), अतितरति 'पार कर जाता है' (पूरे वाक्य की मुख्य क्रिया, जिसका कर्ता पुरुषः है) और आशु 'शीघ्र'।"
+   },
+   "alternatives": [
+    {"reading": {"en": "quickly overcomes difficulties", "hi": "शीघ्र ही कठिनाइयों पर विजय पाता है"}, "note": "sastry-1927 renders 'quickly surmounting all difficulties'; mw-durga gives both 'difficulty' and 'a place difficult of access'."}
+   ],
+   "confidence": "high",
+   "sources": ["mw-durga", "mw-atitr", "mw-ashu", "mbh-critical-edition-13-135", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "पुरुषः", "iast": "puruṣaḥ"}],
+   "components": [
+    {
+     "sa": "पुरुष",
+     "iast": "puruṣa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"},
+     "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "a man, male, human being"},
+     "meaning": {"en": "person", "hi": "मनुष्य"}
+    }
+   ],
+   "meaning": {"en": "a person, anyone (who praises in this way)", "hi": "मनुष्य, कोई भी (जो ऐसे स्तुति करे)"},
+   "notes": {
+    "en": "The doer of atitarati 'crosses over'; stuvan 'praising' and bhakti-samanvitaḥ 'filled with devotion' both describe this person.",
+    "hi": "अतितरति 'पार कर जाता है' का कर्ता; स्तुवन् 'स्तुति करता हुआ' और भक्ति-समन्वितः 'भक्ति से भरा' दोनों इसी मनुष्य का वर्णन करते हैं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-purusha", "mbh-critical-edition-13-135", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w3": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "पुरुष", "iast": "puruṣa"}, {"sa": "उत्तमम्", "iast": "uttamam"}],
+   "sandhi": [
+    {
+     "name": "guṇa",
+     "rule": "a + u → o",
+     "explanation": {
+      "en": "Inside the compound, the final a of puruṣa and the u of uttama merge into o: puruṣa + uttama → puruṣottama.",
+      "hi": "समास के भीतर पुरुष का अन्तिम 'अ' और उत्तम का 'उ' मिलकर 'ओ' बन जाते हैं: पुरुष + उत्तम → पुरुषोत्तम।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "पुरुष",
+     "iast": "puruṣa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"},
+     "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "a person"},
+     "meaning": {"en": "person", "hi": "पुरुष"}
+    },
+    {
+     "sa": "उत्तम",
+     "iast": "uttama",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "उत्तम", "iast": "uttama"},
+     "sense": {"dict": "mw", "headword": "uttama", "gloss": "uppermost, highest, chief"},
+     "meaning": {"en": "highest", "hi": "सबसे ऊँचा"}
+    }
+   ],
+   "meaning": {"en": "the Highest Person, Puruṣottama, i.e. Viṣṇu", "hi": "पुरुषोत्तम को, अर्थात् विष्णु को"},
+   "literal": {"en": "the highest of persons", "hi": "पुरुषों में सबसे ऊँचे को"},
+   "epithet": true,
+   "aside": {
+    "en": "Puruṣottama, the Highest Person, is explained at [verse 10](#v10-a1). Here He stands beside a plain *puruṣaḥ*, a person: His praiser.",
+    "hi": "पुरुषोत्तम, सबसे ऊँचे पुरुष, का अर्थ [श्लोक 10](#v10-a1) में है। यहाँ वे एक साधारण *पुरुषः*, मनुष्य, के पास खड़े हैं: अपने स्तुति करने वाले के।"
+   },
+   "notes": {
+    "en": "The one praised: what stuvan 'praising' acts on.",
+    "hi": "जिनकी स्तुति होती है: स्तुवन् 'स्तुति करता हुआ' का कर्म।"
+   },
+   "confidence": "high",
+   "sources": ["mw-purushottama", "mw-purusha", "mbh-critical-edition-13-135", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w4": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "स्तुवन्", "iast": "stuvan"}, {"sa": "नाम", "iast": "nāma"}, {"sa": "सहस्रेण", "iast": "sahasreṇa"}],
+   "components": [
+    {
+     "sa": "स्तुवत्",
+     "iast": "stuvat",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "स्तु", "iast": "stu", "gana": 2, "gloss": {"en": "to praise", "hi": "स्तुति करना"}},
+     "formation": "śatṛ (present active participle)",
+     "sense": {"dict": "mw", "headword": "stu", "gloss": "to praise, laud, eulogize, extol"},
+     "meaning": {"en": "praising", "hi": "स्तुति करता हुआ"}
+    },
+    {
+     "sa": "नामन्",
+     "iast": "nāman",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "नामन्", "iast": "nāman"},
+     "formation": "the final n drops at the start of a compound: nāman → nāma",
+     "sense": {"dict": "mw", "headword": "nāman", "gloss": "name, appellation"},
+     "meaning": {"en": "names", "hi": "नाम"}
+    },
+    {
+     "sa": "सहस्र",
+     "iast": "sahasra",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+     "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+     "meaning": {"en": "thousand", "hi": "हज़ार"}
+    }
+   ],
+   "meaning": {"en": "praising (Him, the Highest Person) with the thousand names", "hi": "(उन पुरुषोत्तम की) हज़ार नामों से स्तुति करता हुआ"},
+   "notes": {
+    "en": "Two words written together: stuvan 'praising' describes the person (puruṣaḥ), and its object is puruṣottamam; nāma-sahasreṇa 'with the thousand names' says what he praises with.",
+    "hi": "दो शब्द एक साथ लिखे हैं: स्तुवन् 'स्तुति करता हुआ' मनुष्य (पुरुषः) का वर्णन है, और इसका कर्म पुरुषोत्तमम् है; नाम-सहस्रेण 'हज़ार नामों से' बताता है कि स्तुति किससे होती है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-stu", "mw-naman", "mw-sahasra", "mbh-critical-edition-13-135", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "नित्यम्", "iast": "nityam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + bh → ṃ bh",
+     "explanation": {
+      "en": "Final m becomes the nasal dot (ṃ) before the bh of bhakti (next word): nityam + bhakti → nityaṃ bhakti.",
+      "hi": "अन्तिम 'म्' आगे के 'भ' (भक्ति) के कारण अनुस्वार बन जाता है: नित्यम् + भक्ति → नित्यं भक्ति।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "नित्यम्",
+     "iast": "nityam",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "नित्य", "iast": "nitya"},
+     "sense": {"dict": "mw", "headword": "nitya", "gloss": "continual, perpetual, eternal"},
+     "meaning": {"en": "daily", "hi": "प्रतिदिन"}
+    }
+   ],
+   "meaning": {"en": "every day, always", "hi": "प्रतिदिन, सदा"},
+   "alternatives": [
+    {"reading": {"en": "ever, at all times", "hi": "सदा, हर समय"}, "note": "swami-krishnananda reads nityaṃ with bhakti ('ever accompanied by devotion'); gita-press has प्रतिदिन, 'every day', with the praising."}
+   ],
+   "confidence": "high",
+   "sources": ["mw-nitya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w6": {
+   "compound": "c3",
+   "padaccheda": [{"sa": "भक्ति", "iast": "bhakti"}, {"sa": "समन्वितः", "iast": "samanvitaḥ"}],
+   "components": [
+    {
+     "sa": "भक्ति",
+     "iast": "bhakti",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "भक्ति", "iast": "bhakti"},
+     "sense": {"dict": "mw", "headword": "bhakti", "gloss": "attachment, devotion, fondness for, devotion to"},
+     "meaning": {"en": "devotion", "hi": "भक्ति"}
+    },
+    {
+     "sa": "समन्वित",
+     "iast": "samanvita",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "इ", "iast": "i", "gana": 2, "prefixes": ["sam", "anu"], "gloss": {"en": "to go along with", "hi": "साथ चलना"}},
+     "formation": "sam + anu + √i + kta",
+     "sense": {"dict": "mw", "headword": "samanvita", "gloss": "connected or associated with, completely possessed of, fully endowed with"},
+     "meaning": {"en": "filled", "hi": "भरा हुआ"}
+    }
+   ],
+   "meaning": {"en": "filled with devotion", "hi": "भक्ति से भरा हुआ"},
+   "confidence": "high",
+   "sources": ["mw-bhakti", "mw-samanvita", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-07", "by": "ai", "action": "Drafted from evidence pack."}]}
+}

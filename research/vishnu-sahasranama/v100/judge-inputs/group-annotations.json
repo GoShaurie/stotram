@@ -1,0 +1,594 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-brahman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'brahman' (SLP1 key: brahman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=brahman"
+   },
+   {
+    "id": "mw-brahmanya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'brahmaṇya' (SLP1 key: brahmaRya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=brahmaRya"
+   },
+   {
+    "id": "mw-jna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jña' (SLP1 key: jYa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jYa"
+   },
+   {
+    "id": "mw-priya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'priya' (SLP1 key: priya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=priya"
+   },
+   {
+    "id": "mw-brahma",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'brahma' (SLP1 key: brahma)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=brahma"
+   },
+   {
+    "id": "mw-brahmakrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'brahmakṛt' (SLP1 key: brahmakft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=brahmakft"
+   },
+   {
+    "id": "mw-brahmanapriya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'brāhmaṇapriya' (SLP1 key: brAhmaRapriya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=brAhmaRapriya"
+   },
+   {
+    "id": "mw-brahmavid",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'brahmavid' (SLP1 key: brahmavid)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=brahmavid"
+   },
+   {
+    "id": "mw-brahmavivardhana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'brahmavivardhana' (SLP1 key: brahmavivarDana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=brahmavivarDana"
+   },
+   {
+    "id": "mw-brahmi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'brahmī' (SLP1 key: brahmI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=brahmI"
+   },
+   {
+    "id": "mw-brahmajna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'brahmajña' (SLP1 key: brahmajYa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=brahmajYa"
+   },
+   {
+    "id": "mw-brahmana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'brāhmaṇa' (SLP1 key: brAhmaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=brAhmaRa"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v100",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "ब्रह्मण्यो", "iast": "brahmaṇyo"},
+     {"id": "w2", "text": "ब्रह्मकृद्", "iast": "brahmakṛd"},
+     {"id": "w3", "text": "ब्रह्मा", "iast": "brahmā"},
+     {"id": "w4", "text": "ब्रह्म", "iast": "brahma"},
+     {"id": "w5", "text": "ब्रह्मविवर्धनः", "iast": "brahmavivardhanaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "ब्रह्मविद्", "iast": "brahmavid"},
+     {"id": "w7", "text": "ब्राह्मणो", "iast": "brāhmaṇo"},
+     {"id": "w8", "text": "ब्रह्मी", "iast": "brahmī"},
+     {"id": "w9", "text": "ब्रह्मज्ञो", "iast": "brahmajño"},
+     {"id": "w10", "text": "ब्राह्मणप्रियः", "iast": "brāhmaṇapriyaḥ"}
+    ],
+    "end": "॥ १०० ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1", "w2"],
+    "kind": "theology",
+    "body": {
+     "en": "Ten names, and every one is built on one word: *brahman*. It is an old word with many layers: prayer, the sacred word of the Veda, holy knowledge, the priests who keep it, and the Absolute itself. In the traditional explanation the sense shifts from name to name. In *Brahmaṇya* it is the Vedas, the brāhmaṇas and wisdom; in *Brahma-kṛt* and *Brahma-vivardhana* it is *tapas*, self-discipline ([verse 15](#v15-a2)); in *Brahmī* it is Veda, mind and breath, all resting in Him.",
+     "hi": "दस नाम, और हर एक एक ही शब्द पर खड़ा है: *ब्रह्म*। यह पुराना शब्द है, जिसकी कई परतें हैं: प्रार्थना, वेद की पवित्र वाणी, पवित्र ज्ञान, उसे सँभालनेवाले ब्राह्मण, और स्वयं परम सत्य। परम्परागत व्याख्या में हर नाम के साथ अर्थ बदलता है। *ब्रह्मण्य* में यह वेद, ब्राह्मण और ज्ञान है; *ब्रह्म-कृत्* और *ब्रह्म-विवर्धन* में यह *तप* है ([श्लोक १५](#v15-a2)); *ब्रह्मी* में वेद, मन और प्राण, जो सब उन्हीं में टिके हैं।"
+    },
+    "citations": [
+     {"source": "mw-brahman", "locator": "MW brahman, p. 737,3", "quote": "pious effusion or utterance"},
+     {"source": "mw-brahman", "locator": "MW brahman, p. 737,3", "quote": "the Veda, a sacred text"},
+     {"source": "mw-brahman", "locator": "MW brahman, p. 738,1", "quote": "the Brāhmanical caste as a body"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 71, name 661", "quote": "The Vedas, Brāhmaṇas and knowledge are indicated by the word Brahma."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 662 (Brahmakrit)", "quote": "Brahman: the austerities, etc."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 665 (Brahmavivardhanah)", "quote": "Brahman: austerities and the rest."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 71, name 668", "quote": "entities such as Tapas, Veda, mind and Prāṇa"},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name ६६८", "quote": "तपादि समस्त पदार्थोके"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w3", "w4"],
+    "kind": "theology",
+    "body": {
+     "en": "One long vowel apart, and a world of difference. *Brahmā*, with the long ā, is a person: the Creator god, who makes the worlds. *Brahma*, with the short a, is no person at all: the Absolute, the one Reality all things come from and go back to. The verse sets the two side by side and calls the Lord both. In the traditional explanation He creates everything in the form of Brahmā, and He is Brahman, vast and filling all, known as truth, knowledge and the endless.",
+     "hi": "बस एक लम्बे स्वर का अन्तर, और अर्थ में ज़मीन-आसमान का। *ब्रह्मा*, लम्बे 'आ' के साथ, एक व्यक्ति हैं: सृष्टि रचनेवाले देवता। *ब्रह्म*, छोटे 'अ' के साथ, कोई व्यक्ति नहीं: वह परम सत्य, जिससे सब कुछ निकलता है और जिसमें लौट जाता है। श्लोक दोनों को साथ रखकर भगवान् को दोनों कहता है। परम्परागत व्याख्या में वे ब्रह्मा के रूप में सब रचते हैं, और वे ही ब्रह्म हैं, विशाल और सबमें व्याप्त, जिन्हें सत्य, ज्ञान और अनन्त कहा जाता है।"
+    },
+    "citations": [
+     {"source": "mw-brahma", "locator": "MW brahma, p. 738,1", "quote": "the nom. m. (Brahmā) for the personal god"},
+     {"source": "mw-brahma", "locator": "MW brahma, p. 738,1", "quote": "the one self-existent Spirit, the Absolute"},
+     {"source": "mw-brahman", "locator": "MW brahman, p. 738,1", "quote": "source from which all created things emanate or with which they are identified and to which they return"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 663 (Brahma)", "quote": "He creates all as Brahma."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 664 (Brahma)", "quote": "as He is great and all-pervading"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 71, name 664", "quote": "Brahma is Truth, Knowledge and Infinity."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name ६६३", "quote": "जगत्को उत्पन्न करनेवाले"}
+    ],
+    "confidence": "high"
+   },
+   {
+    "id": "a3",
+    "refs": ["w7"],
+    "kind": "theology",
+    "body": {
+     "en": "God called a *brāhmaṇa*, a priest? The word first means one who has holy knowledge, and strictly it belongs only to someone who knows the Veda and recites it. Tradition reads the name in two ways. He is the teacher: through the brāhmaṇas, or in a brāhmaṇa's form, He teaches the whole world what the Veda asks. Or He is the One who sees every thing as *brahman*.",
+     "hi": "भगवान् को *ब्राह्मण*, यानी पुरोहित, कहना? इस शब्द का पहला अर्थ है पवित्र ज्ञान रखनेवाला, और ठीक-ठीक यह उसी पर लागू होता है जो वेद जानता और उसका पाठ करता है। परम्परा इस नाम को दो तरह पढ़ती है। वे शिक्षक हैं: ब्राह्मणों के द्वारा, या ब्राह्मण के रूप में, वे पूरे जगत् को वेद की आज्ञाएँ सिखाते हैं। या वे ऐसे हैं जो हर वस्तु को *ब्रह्म* के रूप में देखते हैं।"
+    },
+    "citations": [
+     {"source": "mw-brahmana", "locator": "MW brāhmaṇa, p. 741,2", "quote": "one who has divine knowledge"},
+     {"source": "mw-brahmana", "locator": "MW brāhmaṇa, p. 741,2", "quote": "strictly only applicable to one who knows and repeats the Veda"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 667 (Brahmanah)", "quote": "As He instructs the whole world in the Vedas, through the Brahmanas."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 71, name 667", "quote": "in the form of a Brāhmaṇa, instructs the whole world in the injunctions of the Veda"},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name ६६७", "quote": "ब्रह्मलपसे देखनेवाळे"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "the Friend of all that is holy,"},
+      {"refs": ["w2"], "text": "the Maker of the sacred word,"},
+      {"refs": ["w3"], "text": "Brahmā the Creator,"},
+      {"refs": ["w4"], "text": "Brahman the Absolute,"},
+      {"refs": ["w5"], "text": "the One who makes sacred knowledge grow;"}
+     ],
+     [
+      {"refs": ["w6"], "text": "the Knower of Brahman,"},
+      {"refs": ["w7"], "text": "the Brāhmaṇa who knows the Veda,"},
+      {"refs": ["w8"], "text": "the One who holds the sacred,"},
+      {"refs": ["w9"], "text": "the One wise in holy knowledge,"},
+      {"refs": ["w10"], "text": "the One dear to the brāhmaṇas."}
+     ]
+    ],
+    "bhavartha": "Everything holy has a friend in Him, and the sacred word is His making. He is Brahmā, who creates the worlds, and He is Brahman, the Absolute itself; He makes sacred knowledge grow. He knows Brahman, He is the true brāhmaṇa who knows the Veda, the sacred is held in Him, He is wise in it, and the brāhmaṇas hold Him dear. Every sense of the word *brahman* meets in Him."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "सब पवित्र के हितैषी,"},
+      {"refs": ["w2"], "text": "पवित्र वाणी के रचयिता,"},
+      {"refs": ["w3"], "text": "सृष्टिकर्ता ब्रह्मा,"},
+      {"refs": ["w4"], "text": "परम सत्य ब्रह्म,"},
+      {"refs": ["w5"], "text": "पवित्र ज्ञान को बढ़ानेवाले;"}
+     ],
+     [
+      {"refs": ["w6"], "text": "ब्रह्म को जाननेवाले,"},
+      {"refs": ["w7"], "text": "वेद जाननेवाले ब्राह्मण,"},
+      {"refs": ["w8"], "text": "पवित्र को धारण करनेवाले,"},
+      {"refs": ["w9"], "text": "पवित्र ज्ञान के ज्ञाता,"},
+      {"refs": ["w10"], "text": "ब्राह्मणों के प्रिय"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "जो कुछ पवित्र है, उसके वे हितैषी हैं, और पवित्र वाणी उन्हीं की रचना है। वे ही सृष्टि रचनेवाले ब्रह्मा हैं, और वे ही परम सत्य ब्रह्म हैं; पवित्र ज्ञान को वही बढ़ाते हैं। वे ब्रह्म को जानते हैं, वेद जाननेवाले सच्चे ब्राह्मण वही हैं, पवित्र उन्हीं में टिका है, उसी के वे ज्ञाता हैं, और ब्राह्मणों को वे प्रिय हैं। *ब्रह्म* शब्द के सारे अर्थ उन्हीं में आकर मिलते हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "ब्रह्मण्यः", "iast": "brahmaṇyaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of brahmaṇyaḥ becomes -o before the b of brahmakṛt (next word): brahmaṇyaḥ + brahmakṛt → brahmaṇyo brahmakṛt.",
+       "hi": "ब्रह्मण्यः का अन्तिम 'अः' आगे के 'ब' (ब्रह्मकृत्) के कारण 'ओ' बन जाता है: ब्रह्मण्यः + ब्रह्मकृत् → ब्रह्मण्यो ब्रह्मकृत्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "ब्रह्मण्य",
+      "iast": "brahmaṇya",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "ब्रह्मन्", "iast": "brahman", "gloss": {"en": "the sacred word, the Veda, the holy", "hi": "पवित्र वाणी, वेद, पवित्र"}},
+      "formation": "brahman + yat (taddhita: 'devoted to, good for')",
+      "sense": {"dict": "mw", "headword": "brahmaṇya", "gloss": "devoted to sacred knowledge or friendly to Brāhmans, religious, pious"},
+      "meaning": {"en": "friend of the holy", "hi": "पवित्र का हितैषी"}
+     }
+    ],
+    "meaning": {"en": "the Friend of all that is holy, i.e. Viṣṇu", "hi": "सब पवित्र के हितैषी, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "The same word was said of Him near the start of the hymn ([verse 13](#v13-a1)). Now it opens a whole verse of *brahman*-names.",
+     "hi": "यही शब्द स्तोत्र के आरम्भ में भी उनके लिए आया था ([श्लोक १३](#v13-a1))। अब यह *ब्रह्म*-नामों से भरे पूरे श्लोक को खोलता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the One who is good to the Vedas, the brāhmaṇas, austerity and wisdom", "hi": "तप, वेद, ब्राह्मण और ज्ञान की रक्षा करनेवाले"},
+      "note": "sastry-1927 (Śaṅkara, name 661): beneficial to all that brahman means; gita-press name ६६१; swami-krishnananda: promotes the Vedas, brāhmaṇas and knowledge."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-brahmanya", "mw-brahman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "ब्रह्म", "iast": "brahma"}, {"sa": "कृत्", "iast": "kṛt"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + voiced consonant → d",
+      "explanation": {
+       "en": "The final t of brahmakṛt becomes d before the b of brahmā (next word): brahmakṛt + brahmā → brahmakṛd brahmā.",
+       "hi": "ब्रह्मकृत् का अन्तिम 'त्' आगे के 'ब' (ब्रह्मा) के कारण 'द्' बन जाता है: ब्रह्मकृत् + ब्रह्मा → ब्रह्मकृद् ब्रह्मा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "ब्रह्मन्",
+      "iast": "brahman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "ब्रह्मन्", "iast": "brahman"},
+      "formation": "brahman takes the form brahma- at the start of a compound",
+      "sense": {"dict": "mw", "headword": "brahman", "gloss": "the sacred word, the Veda"},
+      "meaning": {"en": "sacred word", "hi": "पवित्र वाणी"}
+     },
+     {
+      "sa": "कृत्",
+      "iast": "kṛt",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make, to do", "hi": "करना, बनाना"}},
+      "formation": "√kṛ + kvip (one who does)",
+      "meaning": {"en": "maker", "hi": "रचयिता"}
+     }
+    ],
+    "meaning": {"en": "the Maker of the sacred word, i.e. Viṣṇu", "hi": "पवित्र वाणी के रचयिता, अर्थात् विष्णु"},
+    "literal": {"en": "brahman-maker", "hi": "ब्रह्म करनेवाले"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the One who performs austerity (tapas)", "hi": "तप करनेवाले"},
+      "note": "sastry-1927 (Śaṅkara, name 662): brahman here = austerities; swami-krishnananda: performs Tapas; gita-press ६६२: creator of tapas and the rest."
+     },
+     {"reading": {"en": "the One who makes and offers prayers", "hi": "प्रार्थना रचनेवाले"}, "note": "mw-brahmakrt: making or offering prayers, applied to Viṣṇu among others."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-brahmakrt", "mw-brahman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "ब्रह्मा", "iast": "brahmā"}],
+    "components": [
+     {
+      "sa": "ब्रह्मन्",
+      "iast": "brahman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ब्रह्मन्", "iast": "brahman"},
+      "sense": {"dict": "mw", "headword": "brahma", "gloss": "the nom. m. (Brahmā) for the personal god"},
+      "meaning": {"en": "Brahmā", "hi": "ब्रह्मा"}
+     }
+    ],
+    "meaning": {"en": "Brahmā, the Creator god, i.e. Viṣṇu in that form", "hi": "सृष्टिकर्ता ब्रह्मा, अर्थात् उस रूप में विष्णु"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-brahma", "mw-brahman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "ब्रह्म", "iast": "brahma"}],
+    "components": [
+     {
+      "sa": "ब्रह्मन्",
+      "iast": "brahman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "ब्रह्मन्", "iast": "brahman"},
+      "sense": {"dict": "mw", "headword": "brahma", "gloss": "the one self-existent Spirit, the Absolute"},
+      "meaning": {"en": "Brahman", "hi": "ब्रह्म"}
+     }
+    ],
+    "meaning": {"en": "Brahman, the Absolute, i.e. Viṣṇu", "hi": "परम सत्य ब्रह्म, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Same stem as brahmā just before; the neuter form names the Absolute, the masculine the Creator god.",
+     "hi": "ठीक पहले आए ब्रह्मा जैसा ही मूल शब्द; इस रूप में यह परम सत्य का नाम है, ब्रह्मा वाले रूप में सृष्टिकर्ता देवता का।"
+    },
+    "confidence": "high",
+    "sources": ["mw-brahma", "mw-brahman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "ब्रह्म", "iast": "brahma"}, {"sa": "विवर्धनः", "iast": "vivardhanaḥ"}],
+    "components": [
+     {
+      "sa": "ब्रह्मन्",
+      "iast": "brahman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "ब्रह्मन्", "iast": "brahman"},
+      "formation": "brahman takes the form brahma- at the start of a compound",
+      "sense": {"dict": "mw", "headword": "brahman", "gloss": "religious or spiritual knowledge"},
+      "meaning": {"en": "sacred knowledge", "hi": "पवित्र ज्ञान"}
+     },
+     {
+      "sa": "विवर्धन",
+      "iast": "vivardhana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "वृध्", "iast": "vṛdh", "gana": 1, "prefixes": ["vi"], "gloss": {"en": "to grow", "hi": "बढ़ना"}},
+      "formation": "vi + √vṛdh, causative + lyu (one who makes grow)",
+      "meaning": {"en": "increaser", "hi": "बढ़ानेवाला"}
+     }
+    ],
+    "meaning": {"en": "the One who makes sacred knowledge grow, i.e. Viṣṇu", "hi": "पवित्र ज्ञान को बढ़ानेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the One who makes austerity and spiritual practice grow", "hi": "तप आदि को बढ़ानेवाले"},
+      "note": "sastry-1927 (Śaṅkara, name 665): brahman = austerities and the rest; swami-krishnananda; gita-press ६६५."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-brahmavivardhana", "mw-brahman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "ब्रह्म", "iast": "brahma"}, {"sa": "वित्", "iast": "vit"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + voiced consonant → d",
+      "explanation": {
+       "en": "The final t of brahmavit becomes d before the b of brāhmaṇaḥ (next word): brahmavit + brāhmaṇaḥ → brahmavid brāhmaṇaḥ.",
+       "hi": "ब्रह्मवित् का अन्तिम 'त्' आगे के 'ब' (ब्राह्मणः) के कारण 'द्' बन जाता है: ब्रह्मवित् + ब्राह्मणः → ब्रह्मविद् ब्राह्मणः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "ब्रह्मन्",
+      "iast": "brahman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "ब्रह्मन्", "iast": "brahman"},
+      "formation": "brahman takes the form brahma- at the start of a compound",
+      "sense": {"dict": "mw", "headword": "brahman", "gloss": "the one self-existent Spirit, the Absolute"},
+      "meaning": {"en": "Brahman", "hi": "ब्रह्म"}
+     },
+     {
+      "sa": "विद्",
+      "iast": "vid",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 2, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "√vid + kvip (one who knows)",
+      "meaning": {"en": "knower", "hi": "जाननेवाला"}
+     }
+    ],
+    "meaning": {"en": "the Knower of Brahman, i.e. Viṣṇu", "hi": "ब्रह्म को जाननेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "the One who knows the Vedas and their meaning", "hi": "वेद और वेद के अर्थ को पूरी तरह जाननेवाले"}, "note": "sastry-1927 (Śaṅkara, name 666); swami-krishnananda; gita-press ६६६."}],
+    "confidence": "medium",
+    "sources": ["mw-brahmavid", "mw-brahman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "ब्राह्मणः", "iast": "brāhmaṇaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of brāhmaṇaḥ becomes -o before the b of brahmī (next word): brāhmaṇaḥ + brahmī → brāhmaṇo brahmī.",
+       "hi": "ब्राह्मणः का अन्तिम 'अः' आगे के 'ब' (ब्रह्मी) के कारण 'ओ' बन जाता है: ब्राह्मणः + ब्रह्मी → ब्राह्मणो ब्रह्मी।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "ब्राह्मण",
+      "iast": "brāhmaṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ब्रह्मन्", "iast": "brahman"},
+      "formation": "brahman + aṇ (one who belongs to brahman)",
+      "sense": {"dict": "mw", "headword": "brāhmaṇa", "gloss": "one who has divine knowledge, a Brāhman"},
+      "meaning": {"en": "brāhmaṇa", "hi": "ब्राह्मण"}
+     }
+    ],
+    "meaning": {"en": "the Brāhmaṇa, the priest who knows the Veda, i.e. Viṣṇu", "hi": "वेद जाननेवाले ब्राह्मण, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the One who teaches the whole world the Veda, through the brāhmaṇas or in their form", "hi": "ब्राह्मणों के द्वारा जगत् को वेद सिखानेवाले"},
+      "note": "sastry-1927 (Śaṅkara, name 667); swami-krishnananda."
+     },
+     {"reading": {"en": "the One who sees all things as Brahman", "hi": "सब वस्तुओं को ब्रह्मरूप से देखनेवाले"}, "note": "gita-press-vishnu-sahasranama-hindi, name ६६७."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-brahmana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "ब्रह्मी", "iast": "brahmī"}],
+    "components": [
+     {
+      "sa": "ब्रह्मिन्",
+      "iast": "brahmin",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ब्रह्मन्", "iast": "brahman"},
+      "formation": "brahman + ini (one who has)",
+      "meaning": {"en": "holder of brahman", "hi": "ब्रह्म वाला"}
+     }
+    ],
+    "meaning": {"en": "the One who holds the sacred (brahman), i.e. Viṣṇu", "hi": "पवित्र (ब्रह्म) को धारण करनेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "The *-ī* ending means 'one who has'. Tradition fills in what He has: austerity, the Veda, mind and breath, everything the word *brahman* names, all resting in Him.",
+     "hi": "*-ई* अन्त का अर्थ है 'जिसके पास है'। परम्परा बताती है क्या: तप, वेद, मन और प्राण, जो कुछ *ब्रह्म* शब्द से कहा जाता है, सब उन्हीं में टिका है।"
+    },
+    "alternatives": [
+     {"reading": {"en": "the manifestation of Brahman", "hi": "ब्रह्म की अभिव्यक्ति"}, "note": "sastry-1927 (Śaṅkara, name 668)."},
+     {"reading": {"en": "the One in whom austerity, the Veda, mind and breath are established", "hi": "तप आदि सब ब्रह्म-शब्दवाची पदार्थों के आधार"}, "note": "swami-krishnananda name 668; gita-press ६६८."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-brahmi", "mw-brahman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "ब्रह्म", "iast": "brahma"}, {"sa": "ज्ञः", "iast": "jñaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of brahmajñaḥ becomes -o before the b of brāhmaṇapriyaḥ (next word): brahmajñaḥ + brāhmaṇapriyaḥ → brahmajño brāhmaṇapriyaḥ.",
+       "hi": "ब्रह्मज्ञः का अन्तिम 'अः' आगे के 'ब' (ब्राह्मणप्रियः) के कारण 'ओ' बन जाता है: ब्रह्मज्ञः + ब्राह्मणप्रियः → ब्रह्मज्ञो ब्राह्मणप्रियः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "ब्रह्मन्",
+      "iast": "brahman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "ब्रह्मन्", "iast": "brahman"},
+      "formation": "brahman takes the form brahma- at the start of a compound",
+      "sense": {"dict": "mw", "headword": "brahman", "gloss": "religious or spiritual knowledge"},
+      "meaning": {"en": "holy knowledge", "hi": "पवित्र ज्ञान"}
+     },
+     {
+      "sa": "ज्ञ",
+      "iast": "jña",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "ज्ञा", "iast": "jñā", "gana": 9, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "√jñā + ka (one who knows)",
+      "sense": {"dict": "mw", "headword": "jña", "gloss": "knowing, familiar with"},
+      "meaning": {"en": "knower", "hi": "ज्ञाता"}
+     }
+    ],
+    "meaning": {"en": "the One wise in holy knowledge, i.e. Viṣṇu", "hi": "पवित्र ज्ञान के ज्ञाता, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "A second 'knower' after *Brahmavid*. Tradition makes the difference: here He knows the Veda as something within Himself.",
+     "hi": "*ब्रह्मविद्* के बाद दूसरा 'जाननेवाला'। परम्परा अन्तर बताती है: यहाँ वे वेद को अपने भीतर की वस्तु के रूप में जानते हैं।"
+    },
+    "alternatives": [
+     {"reading": {"en": "the One who knows the Vedas, which are in Himself", "hi": "अपने स्वरूप-भूत वेद को पूरी तरह जाननेवाले"}, "note": "sastry-1927 (Śaṅkara, name 669); gita-press ६६९."},
+     {"reading": {"en": "the One who knows the nature of Brahman", "hi": "ब्रह्म के स्वरूप को जाननेवाले"}, "note": "swami-krishnananda, name 669."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-brahmajna", "mw-jna", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w10": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "ब्राह्मण", "iast": "brāhmaṇa"}, {"sa": "प्रियः", "iast": "priyaḥ"}],
+    "components": [
+     {
+      "sa": "ब्राह्मण",
+      "iast": "brāhmaṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ब्राह्मण", "iast": "brāhmaṇa"},
+      "sense": {"dict": "mw", "headword": "brāhmaṇa", "gloss": "one who has divine knowledge, a Brāhman"},
+      "meaning": {"en": "brāhmaṇas", "hi": "ब्राह्मण"}
+     },
+     {
+      "sa": "प्रिय",
+      "iast": "priya",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "प्रिय", "iast": "priya"},
+      "sense": {"dict": "mw", "headword": "priya", "gloss": "beloved, dear to"},
+      "meaning": {"en": "dear", "hi": "प्रिय"}
+     }
+    ],
+    "meaning": {"en": "the One dear to the brāhmaṇas, i.e. Viṣṇu", "hi": "ब्राह्मणों के प्रिय, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the One who holds the brāhmaṇas dear, their friend", "hi": "ब्राह्मणों को अतिशय प्रिय माननेवाले"},
+      "note": "sastry-1927 (Śaṅkara, name 670): 'or he is the friend of Brahmanas'; mw-brahmanapriya: a friend of Brāhmans, said of Viṣṇu; gita-press ६७० gives both senses."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-brahmanapriya", "mw-priya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

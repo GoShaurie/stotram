@@ -1,0 +1,462 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v150",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "न", "iast": "na"},
+     {"id": "w2", "text": "क्रोधो", "iast": "krodho"},
+     {"id": "w3", "text": "न", "iast": "na"},
+     {"id": "w4", "text": "च", "iast": "ca"},
+     {"id": "w5", "text": "मात्सर्यं", "iast": "mātsaryaṃ"},
+     {"id": "w6", "text": "न", "iast": "na"},
+     {"id": "w7", "text": "लोभो", "iast": "lobho"},
+     {"id": "w8", "text": "नाशुभा", "iast": "nāśubhā"},
+     {"id": "w9", "text": "मतिः", "iast": "matiḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w10", "text": "भवन्ति", "iast": "bhavanti"},
+     {"id": "w11", "text": "कृतपुण्यानां", "iast": "kṛtapuṇyānāṃ"},
+     {"id": "w12", "text": "भक्तानां", "iast": "bhaktānāṃ"},
+     {"id": "w13", "text": "पुरुषोत्तमे", "iast": "puruṣottame"}
+    ],
+    "end": "॥ १५० ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w11"],
+    "iast": "kṛta-puṇya",
+    "type": "bahuvrīhi",
+    "vigraha": "कृतं पुण्यं यैः ते, तेषाम्",
+    "meaning": {"en": "of those by whom good deeds have been done", "hi": "जिन्होंने पुण्य कर्म किए हैं, उनके"},
+    "note": {
+     "en": "kṛta 'done' + puṇya 'good deed'; the whole describes the devotees (bhaktānām), the people who have done good.",
+     "hi": "कृत 'किया हुआ' + पुण्य 'पुण्य कर्म'; पूरा शब्द भक्तों (भक्तानाम्) का वर्णन करता है, जिन्होंने पुण्य किया है।"
+    }
+   },
+   "c2": {
+    "members": ["w13"],
+    "iast": "puruṣa-uttama",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "पुरुषाणाम् उत्तमः",
+    "meaning": {"en": "the highest of persons, the Supreme Person", "hi": "पुरुषों में उत्तम, परम पुरुष"}
+   }
+  },
+  "padas": [
+   {"id": "p1", "words": ["w1"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "क्रोधः",
+    "iast": "krodhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "क्रोध", "iast": "krodha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p11"
+   },
+   {"id": "p3", "words": ["w3"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {"id": "p4", "words": ["w4"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "मात्सर्यम्",
+    "iast": "mātsaryam",
+    "morph": {"type": "subanta", "stem": {"sa": "मात्सर्य", "iast": "mātsarya"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p11"
+   },
+   {"id": "p6", "words": ["w6"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "लोभः",
+    "iast": "lobhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "लोभ", "iast": "lobha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p11"
+   },
+   {"id": "p8", "words": ["w8"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p9",
+    "words": ["w8"],
+    "sa": "अशुभा",
+    "iast": "aśubhā",
+    "morph": {"type": "subanta", "stem": {"sa": "अशुभ", "iast": "aśubha"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p10"
+   },
+   {
+    "id": "p10",
+    "words": ["w9"],
+    "sa": "मतिः",
+    "iast": "matiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "मति", "iast": "mati"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p11"
+   },
+   {
+    "id": "p11",
+    "words": ["w10"],
+    "sa": "भवन्ति",
+    "iast": "bhavanti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p12",
+    "words": ["w11"],
+    "sa": "कृतपुण्यानाम्",
+    "iast": "kṛtapuṇyānām",
+    "morph": {"type": "subanta", "stem": {"sa": "कृतपुण्य", "iast": "kṛtapuṇya"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+    "role": "viśeṣaṇa",
+    "head": "p13"
+   },
+   {
+    "id": "p13",
+    "words": ["w12"],
+    "sa": "भक्तानाम्",
+    "iast": "bhaktānām",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "भक्त", "iast": "bhakta"},
+     "gender": "masculine",
+     "case": "genitive",
+     "number": "plural",
+     "krt": {"dhatu": {"sa": "भज्", "iast": "bhaj", "gana": 1}, "prefixes": [], "suffix": "kta"}
+    },
+    "role": "sambandha",
+    "head": "p11"
+   },
+   {
+    "id": "p14",
+    "words": ["w13"],
+    "sa": "पुरुषोत्तमे",
+    "iast": "puruṣottame",
+    "morph": {"type": "subanta", "stem": {"sa": "पुरुषोत्तम", "iast": "puruṣottama"}, "gender": "masculine", "case": "locative", "number": "singular"},
+    "role": "adhikaraṇa",
+    "head": "p13"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "न", "iast": "na"}],
+    "meaning": {"en": "neither, not", "hi": "न, नहीं"},
+    "notes": {
+     "en": "The first of four na's in the line; each one denies one fault, and together they read 'neither … nor … nor … nor'. All of them go with bhavanti 'arise'.",
+     "hi": "पंक्ति के चार 'न' में पहला; हर एक एक दोष का निषेध करता है, और मिलकर अर्थ बनता है 'न … न … न … न'। सभी 'भवन्ति' (उपजते हैं) से जुड़ते हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-na-not", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "vishnu-sahasranama/v144/w1"
+   },
+   "w2": {
+    "padaccheda": [{"sa": "क्रोधः", "iast": "krodhaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "krodhaḥ before the n of na becomes krodho: krodhaḥ + na → krodho na.", "hi": "'न' के 'न्' से पहले क्रोधः का विसर्ग 'ओ' बन जाता है: क्रोधः + न → क्रोधो न।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "क्रोध",
+      "iast": "krodha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "क्रुध्", "iast": "krudh", "gana": 4, "gloss": {"en": "to become angry", "hi": "क्रोध करना"}},
+      "formation": "√krudh + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "krodha", "gloss": "anger, wrath, passion"},
+      "meaning": {"en": "anger", "hi": "क्रोध"}
+     }
+    ],
+    "meaning": {"en": "anger", "hi": "क्रोध, गुस्सा"},
+    "aside": {
+     "en": "Anger has come up among the names before: He strikes anger down, and He has won over anger ([verse 63](#v63-a3), [verse 78](#v78-a2)). Here His devotees are free of it too.",
+     "hi": "क्रोध नामों में पहले भी आया है: वे क्रोध को मिटाते हैं और उन्होंने क्रोध को जीता है ([श्लोक ६३](#v63-a3), [श्लोक ७८](#v78-a2))। यहाँ उनके भक्त भी उससे मुक्त हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-krodha", "mw-krudh", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "न", "iast": "na"}],
+    "meaning": {"en": "nor, not", "hi": "न, नहीं"},
+    "confidence": "high",
+    "sources": ["mw-na-not", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "vishnu-sahasranama/v144/w1"
+   },
+   "w4": {
+    "padaccheda": [{"sa": "च", "iast": "ca"}],
+    "components": [
+     {
+      "sa": "च",
+      "iast": "ca",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "च", "iast": "ca"},
+      "sense": {"dict": "mw", "headword": "ca", "gloss": "and, both, also"},
+      "meaning": {"en": "and", "hi": "और"}
+     }
+    ],
+    "meaning": {"en": "and (with na: 'and not', nor)", "hi": "और (न के साथ: 'और न')"},
+    "confidence": "high",
+    "sources": ["mw-ca", "mw-na-not", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "मात्सर्यम्", "iast": "mātsaryam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m becomes the nasal dot before the n of na: mātsaryam + na → mātsaryaṃ na.", "hi": "अन्तिम 'म्' आगे के 'न' से पहले अनुस्वार बन जाता है: मात्सर्यम् + न → मात्सर्यं न।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "मात्सर्य",
+      "iast": "mātsarya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "मात्सर्य", "iast": "mātsarya"},
+      "sense": {"dict": "mw", "headword": "mātsarya", "gloss": "envy, jealousy"},
+      "meaning": {"en": "envy", "hi": "ईर्ष्या"}
+     }
+    ],
+    "meaning": {"en": "envy, jealousy", "hi": "ईर्ष्या, डाह"},
+    "alternatives": [{"reading": {"en": "malice", "hi": "द्वेष"}, "note": "swami-krishnananda-vishnu-sahasranama renders 'malice'; MW and sastry-1927 give envy/jealousy."}],
+    "confidence": "high",
+    "sources": ["mw-matsarya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "न", "iast": "na"}],
+    "meaning": {"en": "nor, not", "hi": "न, नहीं"},
+    "confidence": "high",
+    "sources": ["mw-na-not", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "vishnu-sahasranama/v144/w1"
+   },
+   "w7": {
+    "padaccheda": [{"sa": "लोभः", "iast": "lobhaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "lobhaḥ before the n of nāśubhā becomes lobho: lobhaḥ + na → lobho na.", "hi": "आगे के 'न' (नाशुभा) से पहले लोभः का विसर्ग 'ओ' बन जाता है: लोभः + न → लोभो न।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "लोभ",
+      "iast": "lobha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "लुभ्", "iast": "lubh", "gana": 4, "gloss": {"en": "to desire greatly", "hi": "लालच करना"}},
+      "formation": "√lubh + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "lobha", "gloss": "covetousness, cupidity, avarice"},
+      "meaning": {"en": "greed", "hi": "लोभ"}
+     }
+    ],
+    "meaning": {"en": "greed", "hi": "लोभ, लालच"},
+    "confidence": "high",
+    "sources": ["mw-lobha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "न", "iast": "na"}, {"sa": "अशुभा", "iast": "aśubhā"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "The a of na and the a of aśubhā merge into one long ā: na + aśubhā → nāśubhā.", "hi": "'न' का 'अ' और 'अशुभा' का 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: न + अशुभा → नाशुभा।"}
+     }
+    ],
+    "components": [
+     {"sa": "न", "iast": "na", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"}, "meaning": {"en": "nor", "hi": "न"}},
+     {
+      "sa": "अशुभा",
+      "iast": "aśubhā",
+      "pos": "adjective",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "अशुभ", "iast": "aśubha"},
+      "formation": "a- 'not' + śubha 'good'",
+      "sense": {"dict": "mw", "headword": "aśubha", "gloss": "bad, vicious (as thought or speech)"},
+      "meaning": {"en": "unwholesome", "hi": "अशुभ"}
+     }
+    ],
+    "meaning": {"en": "nor unwholesome, nor bent on wrong (of the mind)", "hi": "न अशुभ, न बुरी (बुद्धि)"},
+    "notes": {
+     "en": "Two words written as one: na 'not' and aśubhā 'unwholesome', which describes mati 'mind'. aśubha is śubha 'good, auspicious' with a- 'not' in front.",
+     "hi": "एक साथ लिखे दो शब्द: 'न' और 'अशुभा' (अशुभ), जो 'मति' (बुद्धि) का विशेषण है। अशुभ = अ- 'नहीं' + शुभ 'अच्छा, मंगलमय'।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-na-not", "mw-ashubha", "mw-shubha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "मतिः", "iast": "matiḥ"}],
+    "components": [
+     {
+      "sa": "मति",
+      "iast": "mati",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "मन्", "iast": "man", "gana": 4, "gloss": {"en": "to think", "hi": "सोचना"}},
+      "formation": "√man + ktin (action noun)",
+      "sense": {"dict": "mw", "headword": "mati", "gloss": "the mind, perception, understanding"},
+      "meaning": {"en": "mind", "hi": "बुद्धि"}
+     }
+    ],
+    "meaning": {"en": "mind, way of thinking", "hi": "बुद्धि, सोच"},
+    "alternatives": [{"reading": {"en": "thought, intention", "hi": "विचार, इरादा"}, "note": "sastry-1927 and swami-krishnananda render 'thoughts'; MW also gives 'thought, design, intention'."}],
+    "confidence": "high",
+    "sources": ["mw-mati", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "भवन्ति", "iast": "bhavanti"}],
+    "components": [
+     {
+      "sa": "भवन्ति",
+      "iast": "bhavanti",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to arise", "hi": "होना, उत्पन्न होना"}},
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "to become, be, arise, come into being"},
+      "meaning": {"en": "arise", "hi": "उपजते हैं"}
+     }
+    ],
+    "meaning": {"en": "(they) arise, come to be", "hi": "(वे) उपजते हैं, होते हैं"},
+    "notes": {
+     "en": "A plural verb for the four faults together; the four na's turn it into 'none of them arises'.",
+     "hi": "चारों दोषों के लिए एक साथ बहुवचन क्रिया; चार 'न' इसे 'इनमें से कोई नहीं उपजता' बना देते हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-bhu", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w11": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "कृत", "iast": "kṛta"}, {"sa": "पुण्य", "iast": "puṇya"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m becomes the nasal dot before the bh of bhaktānām: kṛtapuṇyānām + bhaktānām → kṛtapuṇyānāṃ bhaktānāṃ.",
+       "hi": "आगे के 'भ' (भक्तानाम्) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: कृतपुण्यानाम् + भक्तानाम् → कृतपुण्यानां भक्तानां।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "कृत",
+      "iast": "kṛta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to do", "hi": "करना"}},
+      "formation": "√kṛ + kta (past participle)",
+      "sense": {"dict": "mw", "headword": "kṛta", "gloss": "done, made, accomplished, performed"},
+      "meaning": {"en": "done", "hi": "किया हुआ"}
+     },
+     {
+      "sa": "पुण्य",
+      "iast": "puṇya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "पुण्य", "iast": "puṇya"},
+      "sense": {"dict": "mw", "headword": "puṇya", "gloss": "good work, meritorious act"},
+      "meaning": {"en": "good deeds", "hi": "पुण्य"}
+     }
+    ],
+    "meaning": {"en": "who have done good deeds", "hi": "जिन्होंने पुण्य कर्म किए हैं, पुण्यात्मा"},
+    "literal": {"en": "by whom good deeds have been done", "hi": "जिनके द्वारा पुण्य किया गया है"},
+    "aside": {
+     "en": "*Kṛta-puṇya* is also used of a fortunate person, one whose good deeds from an earlier life now bear fruit.",
+     "hi": "*कृत-पुण्य* भाग्यशाली व्यक्ति के लिए भी आता है, जिसके पिछले जन्म के पुण्य अब फल दे रहे हैं।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-krtapunya", "mw-krta", "mw-punya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w12": {
+    "padaccheda": [{"sa": "भक्तानाम्", "iast": "bhaktānām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m becomes the nasal dot before the p of puruṣottame: bhaktānām + puruṣottame → bhaktānāṃ puruṣottame.",
+       "hi": "आगे के 'प' (पुरुषोत्तमे) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: भक्तानाम् + पुरुषोत्तमे → भक्तानां पुरुषोत्तमे।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "भक्त",
+      "iast": "bhakta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "भज्", "iast": "bhaj", "gana": 1, "gloss": {"en": "to share in, to worship", "hi": "भजना"}},
+      "formation": "√bhaj + kta",
+      "sense": {"dict": "mw", "headword": "bhakta", "gloss": "attached or devoted to, loyal, faithful"},
+      "meaning": {"en": "devoted", "hi": "भक्त"}
+     }
+    ],
+    "meaning": {"en": "of the devotees, in the devotees", "hi": "भक्तों में, भक्तों के"},
+    "aside": {
+     "en": "A *bhakta* is one who is devoted: loyal, faithful, worshipping and serving ([verse 148](#v148-a1)).",
+     "hi": "*भक्त* वह है जो समर्पित है: निष्ठावान, विश्वासी, पूजा और सेवा करने वाला ([श्लोक १४८](#v148-a1))।"
+    },
+    "confidence": "high",
+    "sources": ["mw-bhakta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w13": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "पुरुष", "iast": "puruṣa"}, {"sa": "उत्तम", "iast": "uttama"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + u → o",
+      "explanation": {
+       "en": "Inside the word, the a of puruṣa and the u of uttama merge into o: puruṣa + uttama → puruṣottama.",
+       "hi": "शब्द के भीतर 'पुरुष' का 'अ' और 'उत्तम' का 'उ' मिलकर 'ओ' बन जाते हैं: पुरुष + उत्तम → पुरुषोत्तम।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पुरुष",
+      "iast": "puruṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"},
+      "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "a person"},
+      "meaning": {"en": "person", "hi": "पुरुष"}
+     },
+     {
+      "sa": "उत्तम",
+      "iast": "uttama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "उत्तम", "iast": "uttama"},
+      "sense": {"dict": "mw", "headword": "uttama", "gloss": "uppermost, highest, chief"},
+      "meaning": {"en": "highest", "hi": "उत्तम"}
+     }
+    ],
+    "meaning": {"en": "to Puruṣottama, the Highest Person, i.e. Viṣṇu (the one they are devoted to)", "hi": "पुरुषोत्तम में, अर्थात् विष्णु में (जिनके वे भक्त हैं)"},
+    "literal": {"en": "in the highest of persons", "hi": "पुरुषों में उत्तम में"},
+    "epithet": true,
+    "aside": {
+     "en": "*Puruṣa* is a person, *uttama* the highest: Puruṣottama is the Highest Person ([verse 10](#v10-a1)). The *-e* ending here points the devotion toward Him.",
+     "hi": "*पुरुष* यानी व्यक्ति, *उत्तम* यानी सबसे ऊँचा: पुरुषोत्तम हैं परम पुरुष ([श्लोक १०](#v10-a1))। यहाँ *-ए* अन्त भक्ति को उनकी ओर मोड़ता है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-purushottama", "mw-purusha", "mw-uttama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

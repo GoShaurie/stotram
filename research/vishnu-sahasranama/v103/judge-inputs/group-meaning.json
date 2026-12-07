@@ -1,0 +1,486 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v103",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "मनोजवस्तीर्थकरो", "iast": "manojavastīrthakaro"}, {"id": "w2", "text": "वसुरेता", "iast": "vasuretā"}, {"id": "w3", "text": "वसुप्रदः", "iast": "vasupradaḥ"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "वसुप्रदो", "iast": "vasuprado"},
+     {"id": "w5", "text": "वासुदेवो", "iast": "vāsudevo"},
+     {"id": "w6", "text": "वसुर्वसुमना", "iast": "vasurvasumanā"},
+     {"id": "w7", "text": "हविः", "iast": "haviḥ"}
+    ],
+    "end": "॥ १०३ ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "mano-java",
+    "type": "bahuvrīhi",
+    "vigraha": "मनसः इव जवः यस्य सः",
+    "meaning": {"en": "the One whose speed is like that of the mind", "hi": "जिनका वेग मन के समान है, वे"},
+    "note": {"en": "Describes the One who is as fast as thought; it stands alone here as a name.", "hi": "जो विचार जितने वेगवान हैं, उनका वर्णन; यहाँ यह अकेला नाम बनकर आया है।"}
+   },
+   "c2": {
+    "members": ["w1"],
+    "iast": "tīrtha-kara",
+    "type": "upapada",
+    "vigraha": "तीर्थं करोति इति तीर्थकरः",
+    "meaning": {"en": "the Maker of fords", "hi": "घाट (पार उतरने का मार्ग) बनानेवाले"},
+    "note": {"en": "kara 'making' (from kṛ 'to make') comes at the end of a word; tīrtha says what is made.", "hi": "कर 'बनानेवाला' (कृ 'करना' से) शब्द के अन्त में आता है; तीर्थ बताता है कि क्या बनाया जाता है।"}
+   },
+   "c3": {
+    "members": ["w2"],
+    "iast": "vasu-retas",
+    "type": "bahuvrīhi",
+    "vigraha": "वसु (सुवर्णं) रेतः यस्य सः",
+    "meaning": {"en": "the One whose seed is gold", "hi": "जिनका बीज सोना है, वे"},
+    "note": {"en": "Describes the One who has golden seed; it stands alone here as a name.", "hi": "जिनका बीज सुनहरा है, उनका वर्णन; यहाँ यह अकेला नाम बनकर आया है।"}
+   },
+   "c4": {
+    "members": ["w3"],
+    "iast": "vasu-prada",
+    "type": "upapada",
+    "vigraha": "वसु प्रददाति इति वसुप्रदः",
+    "meaning": {"en": "the Giver of wealth", "hi": "धन देनेवाले"},
+    "note": {"en": "prada 'giving' (from pra + dā) comes at the end of a word; vasu says what is given.", "hi": "प्रद 'देनेवाला' (प्र + दा से) शब्द के अन्त में आता है; वसु बताता है कि क्या दिया जाता है।"}
+   },
+   "c5": {"members": ["w4"], "iast": "vasu-prada", "type": "upapada", "vigraha": "वसु प्रददाति इति वसुप्रदः", "meaning": {"en": "the Giver of wealth", "hi": "धन देनेवाले"}},
+   "c6": {"members": ["w6"], "iast": "vasu-manas", "type": "bahuvrīhi", "vigraha": "वसु (श्रेष्ठं) मनः यस्य सः", "meaning": {"en": "He whose mind is excellent", "hi": "जिनका मन श्रेष्ठ है, वे"}}
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "मनोजवः",
+    "iast": "manojavaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "मनोजव", "iast": "manojava"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "तीर्थकरः",
+    "iast": "tīrthakaraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तीर्थकर", "iast": "tīrthakara"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "वसुरेताः",
+    "iast": "vasuretāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वसुरेतस्", "iast": "vasuretas"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "वसुप्रदः",
+    "iast": "vasupradaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वसुप्रद", "iast": "vasuprada"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "वसुप्रदः",
+    "iast": "vasupradaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वसुप्रद", "iast": "vasuprada"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "वासुदेवः",
+    "iast": "vāsudevaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वासुदेव", "iast": "vāsudeva"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "वसुः",
+    "iast": "vasuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वसु", "iast": "vasu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "वसुमनाः",
+    "iast": "vasumanāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वसुमनस्", "iast": "vasumanas"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "हविः",
+    "iast": "haviḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "हविस्", "iast": "havis"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "मनस्", "iast": "manas"}, {"sa": "जवः", "iast": "javaḥ"}, {"sa": "तीर्थ", "iast": "tīrtha"}, {"sa": "करः", "iast": "karaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "as + voiced consonant → o",
+      "explanation": {
+       "en": "Inside the name, manas ends in -as, which becomes -o before the j of java: manas + java → manojava.",
+       "hi": "नाम के भीतर मनस् का '-अस्' आगे के 'ज' (जव) के कारण '-ओ' बन जाता है: मनस् + जव → मनोजव।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "ḥ + t → s + t",
+      "explanation": {
+       "en": "The final ḥ of manojavaḥ becomes s before the t of tīrthakaraḥ: manojavaḥ + tīrthakaraḥ → manojavastīrthakaraḥ.",
+       "hi": "मनोजवः का विसर्ग आगे के 'त' (तीर्थकरः) के कारण 'स्' बन जाता है: मनोजवः + तीर्थकरः → मनोजवस्तीर्थकरः।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "-aḥ becomes -o before the v of vasuretā: tīrthakaraḥ + vasuretā → tīrthakaro vasuretā.", "hi": "आगे 'व' (वसुरेता) होने से '-अः' '-ओ' बन जाता है: तीर्थकरः + वसुरेता → तीर्थकरो वसुरेता।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "मनस्",
+      "iast": "manas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "मनस्", "iast": "manas"},
+      "sense": {"dict": "mw", "headword": "manas", "gloss": "mind"},
+      "meaning": {"en": "mind", "hi": "मन"}
+     },
+     {
+      "sa": "जव",
+      "iast": "java",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "जव", "iast": "java"},
+      "sense": {"dict": "mw", "headword": "java", "gloss": "speed, velocity, swiftness"},
+      "meaning": {"en": "speed", "hi": "वेग"}
+     },
+     {
+      "sa": "तीर्थ",
+      "iast": "tīrtha",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "तीर्थ", "iast": "tīrtha"},
+      "sense": {"dict": "mw", "headword": "tīrtha", "gloss": "a passage, way, road, ford"},
+      "meaning": {"en": "ford", "hi": "घाट"}
+     },
+     {
+      "sa": "कर",
+      "iast": "kara",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make", "hi": "करना, बनाना"}},
+      "formation": "√kṛ + a (one who makes)",
+      "sense": {"dict": "mw", "headword": "kara", "gloss": "a doer, maker, causer"},
+      "meaning": {"en": "maker", "hi": "बनानेवाले"}
+     }
+    ],
+    "meaning": {"en": "Manojava, the One swift as thought, and Tīrthakara, the Maker of fords, i.e. the Lord", "hi": "मनोजव, मन के समान वेगवाले, और तीर्थकर, घाट बनानेवाले, अर्थात् भगवान"},
+    "literal": {"en": "whose speed is the mind's; maker of fords", "hi": "जिनका वेग मन का है; घाट बनानेवाले"},
+    "epithet": true,
+    "aside": {
+     "en": "Swift as thought: the mind can be anywhere in a moment. Tradition says He is that fast because He is already everywhere.",
+     "hi": "मन के समान वेगवाले: मन पल भर में कहीं भी पहुँच जाता है। परम्परा कहती है कि वे इतने वेगवान इसलिए हैं क्योंकि वे पहले से ही सब जगह हैं।"
+    },
+    "notes": {
+     "en": "Two names in one written word: manojavaḥ and tīrthakaraḥ. Elsewhere tīrthakara also names Śiva, and the founder of a sect.",
+     "hi": "एक लिखे शब्द में दो नाम: मनोजवः और तीर्थकरः। अन्यत्र तीर्थकर शिव का और किसी सम्प्रदाय के प्रवर्तक का भी नाम है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "fleet as the mind, because He is everywhere", "hi": "सर्वव्यापी होने से मन के समान वेगवाले"},
+      "note": "sastry-1927 (Śaṅkara, name 690: 'Being everywhere'); swami-krishnananda: 'being all-pervading'."
+     },
+     {
+      "reading": {"en": "the Teacher and author of all sacred learning", "hi": "समस्त विद्याओं के रचयिता और उपदेशक"},
+      "note": "sastry-1927 (Śaṅkara, name 691); swami-krishnananda: 'source of all sacred knowledge'; gita-press: समस्त विद्याओंके रचयिता और उपदेशकर्ता."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-manojava",
+     "mw-manas",
+     "mw-java",
+     "mw-tirtha",
+     "mw-tirthakara",
+     "mw-kara-maker",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   },
+   "w2": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "वसु", "iast": "vasu"}, {"sa": "रेताः", "iast": "retāḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "āḥ + voiced consonant → ā",
+      "explanation": {
+       "en": "After ā, the final ḥ drops before the v of vasupradaḥ: vasuretāḥ + vasupradaḥ → vasuretā vasupradaḥ.",
+       "hi": "'आ' के बाद का विसर्ग आगे के 'व' (वसुप्रदः) के कारण लुप्त हो जाता है: वसुरेताः + वसुप्रदः → वसुरेता वसुप्रदः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "वसु",
+      "iast": "vasu",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "वसु", "iast": "vasu"},
+      "sense": {"dict": "mw", "headword": "vasu", "gloss": "gold"},
+      "meaning": {"en": "gold", "hi": "सोना"}
+     },
+     {
+      "sa": "रेतस्",
+      "iast": "retas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "रेतस्", "iast": "retas"},
+      "sense": {"dict": "mw", "headword": "retas", "gloss": "seed"},
+      "meaning": {"en": "seed", "hi": "बीज"}
+     }
+    ],
+    "meaning": {"en": "Vasuretas, the One whose seed is gold, i.e. the Lord", "hi": "वसुरेता, जिनका बीज सोना है, अर्थात् भगवान"},
+    "epithet": true,
+    "notes": {"en": "Elsewhere vasuretas is a name of Agni, the fire, and of Śiva.", "hi": "अन्यत्र वसुरेता अग्नि का और शिव का भी नाम है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "whose seed, dropped into the first waters, became the golden egg from which Brahmā came", "hi": "जिनका बीज आदि-जल में पड़कर सोने का अण्डा बना, जो ब्रह्मा का उद्गम है"},
+      "note": "sastry-1927 (Śaṅkara, name 692, quoting Vyāsa); gita-press: सृष्टि का बीज, सुवर्णवीर्य (OCR); swami-krishnananda: 'creative essence is golden'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vasuretas", "mw-vasu", "mw-retas", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "वसु", "iast": "vasu"}, {"sa": "प्रदः", "iast": "pradaḥ"}],
+    "components": [
+     {
+      "sa": "वसु",
+      "iast": "vasu",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "वसु", "iast": "vasu"},
+      "sense": {"dict": "mw", "headword": "vasu", "gloss": "wealth, goods, riches, property"},
+      "meaning": {"en": "wealth", "hi": "धन"}
+     },
+     {
+      "sa": "प्रद",
+      "iast": "prada",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "दा", "iast": "dā", "gana": 3, "prefixes": ["pra"], "gloss": {"en": "to give", "hi": "देना"}},
+      "formation": "pra + √dā + a (one who gives)",
+      "sense": {"dict": "mw", "headword": "prada", "gloss": "giving, yielding, offering, granting, bestowing"},
+      "meaning": {"en": "giver", "hi": "देनेवाले"}
+     }
+    ],
+    "meaning": {"en": "Vasuprada, the Giver of wealth, i.e. the Lord", "hi": "वसुप्रद, धन देनेवाले, अर्थात् भगवान"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the Giver of wealth, by whose grace Kubera became lord of treasures", "hi": "धन देनेवाले, जिनकी कृपा से कुबेर धन के स्वामी बने"},
+      "note": "sastry-1927 (Śaṅkara, name 693); swami-krishnananda: 'the true master of all wealth'; gita-press: प्रचुर धन प्रदान करनेवाले."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vasuprada", "mw-vasu", "mw-prada", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "वसु", "iast": "vasu"}, {"sa": "प्रदः", "iast": "pradaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "-aḥ becomes -o before the v of vāsudevaḥ: vasupradaḥ + vāsudevaḥ → vasuprado vāsudevaḥ.", "hi": "आगे 'व' (वासुदेवः) होने से '-अः' '-ओ' बन जाता है: वसुप्रदः + वासुदेवः → वसुप्रदो वासुदेवः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "वसु",
+      "iast": "vasu",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "वसु", "iast": "vasu"},
+      "sense": {"dict": "mw", "headword": "vasu", "gloss": "wealth, goods, riches, property"},
+      "meaning": {"en": "wealth", "hi": "धन"}
+     },
+     {
+      "sa": "प्रद",
+      "iast": "prada",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "दा", "iast": "dā", "gana": 3, "prefixes": ["pra"], "gloss": {"en": "to give", "hi": "देना"}},
+      "formation": "pra + √dā + a (one who gives)",
+      "sense": {"dict": "mw", "headword": "prada", "gloss": "giving, yielding, offering, granting, bestowing"},
+      "meaning": {"en": "giver", "hi": "देनेवाले"}
+     }
+    ],
+    "meaning": {"en": "Vasuprada, the Giver of wealth (the name a second time), i.e. the Lord", "hi": "वसुप्रद, धन देनेवाले (यही नाम दूसरी बार), अर्थात् भगवान"},
+    "epithet": true,
+    "aside": {
+     "en": "Why the same name again? The thousand names are counted one by one, so a repeat counts as a new name, and tradition gives it a new sense: here, the highest wealth, freedom.",
+     "hi": "वही नाम दोबारा क्यों? हज़ार नाम एक-एक करके गिने जाते हैं, इसलिए दोहराया नाम भी नया नाम है, और परम्परा उसे नया अर्थ देती है: यहाँ सबसे बड़ा धन, मोक्ष।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Giver of the highest wealth, freedom (mokṣa), to those who love Him", "hi": "भक्तों को मोक्ष-रूपी सबसे बड़ा धन देनेवाले"},
+      "note": "sastry-1927 (Śaṅkara, name 694: 'The conferrer of Salvation'); swami-krishnananda: 'the highest wealth of all, Mokṣa'; gita-press: भक्तोंको मोक्षरूप महान् धन देनेवाले."
+     },
+     {"reading": {"en": "the One who takes away the demons' wealth", "hi": "असुरों का धन छीन लेनेवाले"}, "note": "sastry-1927 (Śaṅkara's second gloss on name 694)."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vasuprada", "mw-vasu", "mw-prada", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "वासुदेवः", "iast": "vāsudevaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "-aḥ becomes -o before the v of vasuḥ: vāsudevaḥ + vasuḥ → vāsudevo vasuḥ.", "hi": "आगे 'व' (वसुः) होने से '-अः' '-ओ' बन जाता है: वासुदेवः + वसुः → वासुदेवो वसुः।"}
+     }
+    ],
+    "meaning": {"en": "Vāsudeva, the son of Vasudeva, i.e. Kṛṣṇa; here a name of the Lord", "hi": "वासुदेव, अर्थात् वसुदेव के पुत्र कृष्ण; यहाँ भगवान का नाम"},
+    "epithet": true,
+    "aside": {
+     "en": "Vāsudeva came once before ([verse 65](#v65-a2)), where tradition hears 'the God who dwells in all'. This second time tradition takes it plainly: the son of Vasudeva, Kṛṣṇa.",
+     "hi": "वासुदेव नाम पहले भी आया है ([श्लोक ६५](#v65-a2)), जहाँ परम्परा इसे 'सबमें बसनेवाले देव' सुनती है। इस दूसरी बार परम्परा इसे सीधे लेती है: वसुदेव के पुत्र, कृष्ण।"
+    },
+    "notes": {
+     "en": "As a family name, vāsudeva is formed from vasudeva (the father's name) by lengthening the first vowel. The traditional explanation can also split it as vāsu + deva, 'the God who dwells in all'.",
+     "hi": "कुल-नाम के रूप में वासुदेव, वसुदेव (पिता का नाम) से पहला स्वर दीर्घ करके बना है। परम्परागत व्याख्या इसे वासु + देव, 'सबमें बसनेवाले देव', में भी बाँटती है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-vasudeva", "mw-vaasu", "mw-deva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v65/w6"
+   },
+   "w6": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "वसुः", "iast": "vasuḥ"}, {"sa": "वसु", "iast": "vasu"}, {"sa": "मनाः", "iast": "manāḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "uḥ + v → ur + v",
+      "explanation": {
+       "en": "After u, the final ḥ of vasuḥ becomes r before the v of vasumanāḥ: vasuḥ + vasumanāḥ → vasurvasumanāḥ.",
+       "hi": "'उ' के बाद वसुः का विसर्ग आगे के 'व' (वसुमनाः) के कारण 'र्' बन जाता है: वसुः + वसुमनाः → वसुर्वसुमनाः।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "āḥ + voiced consonant → ā",
+      "explanation": {"en": "After ā, the final ḥ drops before the h of haviḥ: vasumanāḥ + haviḥ → vasumanā haviḥ.", "hi": "'आ' के बाद का विसर्ग आगे के 'ह' (हविः) के कारण लुप्त हो जाता है: वसुमनाः + हविः → वसुमना हविः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "वसु",
+      "iast": "vasu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वसु", "iast": "vasu"},
+      "sense": {"dict": "mw", "headword": "vasu", "gloss": "excellent, good, beneficent"},
+      "meaning": {"en": "the Good One", "hi": "शुभ"}
+     },
+     {
+      "sa": "वसु",
+      "iast": "vasu",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "वसु", "iast": "vasu"},
+      "sense": {"dict": "mw", "headword": "vasu", "gloss": "excellent, good, beneficent"},
+      "meaning": {"en": "excellent", "hi": "श्रेष्ठ"}
+     },
+     {
+      "sa": "मनस्",
+      "iast": "manas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "मनस्", "iast": "manas"},
+      "sense": {"dict": "mw", "headword": "manas", "gloss": "mind"},
+      "meaning": {"en": "mind", "hi": "मन"}
+     }
+    ],
+    "meaning": {"en": "Vasu, the Good One, and Vasumanas, whose mind is excellent, i.e. the Lord", "hi": "वसु, शुभ, और वसुमना, श्रेष्ठ मनवाले, अर्थात् भगवान"},
+    "literal": {"en": "the Good; whose mind is excellent", "hi": "शुभ; जिनका मन श्रेष्ठ है"},
+    "epithet": true,
+    "aside": {
+     "en": "Both names came before, side by side ([verse 41](#v41-a1)). This time tradition reads both through dwelling: all beings live in Him, and His mind rests equally in all things.",
+     "hi": "ये दोनों नाम पहले भी साथ-साथ आए हैं ([श्लोक ४१](#v41-a1))। इस बार परम्परा दोनों को 'बसने' से पढ़ती है: सब प्राणी उनमें बसते हैं, और उनका मन सब वस्तुओं में समान रूप से रहता है।"
+    },
+    "notes": {"en": "Two names in one written word: vasuḥ and vasumanāḥ.", "hi": "एक लिखे शब्द में दो नाम: वसुः और वसुमनाः।"},
+    "alternatives": [
+     {
+      "reading": {"en": "Vasu, the Dweller: all beings live in Him, and He in them", "hi": "वसु, जिनमें सब प्राणी बसते हैं और जो सबमें बसते हैं"},
+      "note": "sastry-1927 (Śaṅkara, name 696: 'As all Beings dwell in Him, and He in them'; or He who hides His nature by Māyā); swami-krishnananda: 'He in whom all creation dwells'; gita-press: सबके अन्तःकरणमें निवास करनेवाले."
+     },
+     {
+      "reading": {"en": "Vasumanas, whose mind dwells equally in all things", "hi": "वसुमना, जिनका मन समान भाव से सबमें बसता है"},
+      "note": "sastry-1927 (Śaṅkara, name 697: 'As He remains in all objects without distinction'); swami-krishnananda; gita-press: समानभावसे सबमें निवास करनेकी शक्तिसे युक्त मनवाले (OCR cleaned)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vasu", "mw-vasumanas", "mw-manas", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "हविः", "iast": "haviḥ"}],
+    "components": [
+     {
+      "sa": "हविस्",
+      "iast": "havis",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "हविस्", "iast": "havis"},
+      "sense": {"dict": "mw", "headword": "havis", "gloss": "an oblation or burnt offering"},
+      "meaning": {"en": "offering", "hi": "हवि"}
+     }
+    ],
+    "meaning": {"en": "Havis, the Offering poured into the sacred fire, i.e. the Lord Himself", "hi": "हवि, यज्ञ की अग्नि में दी जानेवाली भेंट, अर्थात् स्वयं भगवान"},
+    "epithet": true,
+    "aside": {
+     "en": "Havis came before inside *havir-hari* ([verse 68](#v68-a3)). Here it stands alone: He is the offering itself. Tradition recalls the Gītā: Brahman is the offering.",
+     "hi": "हवि पहले *हविर्-हरि* के भीतर आया था ([श्लोक ६८](#v68-a3))। यहाँ यह अकेला है: वे स्वयं भेंट हैं। परम्परा गीता की बात याद करती है: ब्रह्म ही हवि है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-havis", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

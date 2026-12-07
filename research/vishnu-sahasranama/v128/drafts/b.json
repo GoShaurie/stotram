@@ -1,0 +1,539 @@
+{
+ "id": "v128",
+ "number": 128,
+ "kind": "verse",
+ "concepts": ["liberation", "divine-names"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "उत्तारणो", "iast": "uttāraṇo"},
+    {"id": "w2", "text": "दुष्कृतिहा", "iast": "duṣkṛtihā"},
+    {"id": "w3", "text": "पुण्यो", "iast": "puṇyo"},
+    {"id": "w4", "text": "दुःस्वप्ननाशनः", "iast": "duḥsvapnanāśanaḥ"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "वीरहा", "iast": "vīrahā"},
+    {"id": "w6", "text": "रक्षणः", "iast": "rakṣaṇaḥ"},
+    {"id": "w7", "text": "सन्तो", "iast": "santo"},
+    {"id": "w8", "text": "जीवनः", "iast": "jīvanaḥ"},
+    {"id": "w9", "text": "पर्यवस्थितः", "iast": "paryavasthitaḥ"}
+   ],
+   "end": "॥ १२८ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w2"],
+   "iast": "duṣkṛti-han",
+   "type": "upapada",
+   "vigraha": "दुष्कृतीन् हन्ति इति दुष्कृतिहा",
+   "meaning": {"en": "one who destroys evil deeds and evil-doers", "hi": "बुरे कर्मों और बुरा करनेवालों का नाश करनेवाला"},
+   "note": {
+    "en": "han 'destroyer' does not stand alone here; what is destroyed, duṣkṛti, comes in front of it. duṣkṛti joins dus 'bad' to kṛti 'action'.",
+    "hi": "हन् 'नाश करनेवाला' यहाँ अकेला नहीं आता; जिसका नाश होता है, वह (दुष्कृति) उसके आगे जुड़ता है। दुष्कृति = दुस् 'बुरा' + कृति 'कर्म'।"
+   }
+  },
+  "c2": {
+   "members": ["w4"],
+   "iast": "duḥ-svapna-nāśana",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "structure": "((duḥ-svapna)-nāśana)",
+   "vigraha": "दुष्टाः स्वप्नाः दुःस्वप्नाः, तेषां नाशनः",
+   "meaning": {"en": "the destroyer of bad dreams", "hi": "बुरे सपनों का नाश करनेवाला"}
+  },
+  "c3": {
+   "members": ["w5"],
+   "iast": "vīra-han",
+   "type": "upapada",
+   "vigraha": "वीरान् हन्ति इति वीरहा",
+   "meaning": {"en": "one who slays mighty foes", "hi": "वीर शत्रुओं को मारनेवाला"},
+   "note": {
+    "en": "The traditional explanation splits the word differently: vi 'many kinds of' + īra 'paths' + han 'one who ends', the One who ends the many paths of wandering.",
+    "hi": "परम्परा शब्द को दूसरी तरह तोड़ती है: वि 'अनेक प्रकार की' + ईर 'गतियाँ' + हन् 'नाश करनेवाला', अर्थात् भटकने की अनेक गतियों का अन्त करनेवाले।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1", "words": ["w1"], "sa": "उत्तारणः", "iast": "uttāraṇaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "उत्तारण", "iast": "uttāraṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa", "head": "x1"
+  },
+  {
+   "id": "p2", "words": ["w2"], "sa": "दुष्कृतिहा", "iast": "duṣkṛtihā",
+   "morph": {"type": "subanta", "stem": {"sa": "दुष्कृतिहन्", "iast": "duṣkṛtihan"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa", "head": "x1"
+  },
+  {
+   "id": "p3", "words": ["w3"], "sa": "पुण्यः", "iast": "puṇyaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "पुण्य", "iast": "puṇya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa", "head": "x1"
+  },
+  {
+   "id": "p4", "words": ["w4"], "sa": "दुःस्वप्ननाशनः", "iast": "duḥsvapnanāśanaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "दुःस्वप्ननाशन", "iast": "duḥsvapnanāśana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa", "head": "x1"
+  },
+  {
+   "id": "p5", "words": ["w5"], "sa": "वीरहा", "iast": "vīrahā",
+   "morph": {"type": "subanta", "stem": {"sa": "वीरहन्", "iast": "vīrahan"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa", "head": "x1"
+  },
+  {
+   "id": "p6", "words": ["w6"], "sa": "रक्षणः", "iast": "rakṣaṇaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "रक्षण", "iast": "rakṣaṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa", "head": "x1"
+  },
+  {
+   "id": "p7", "words": ["w7"], "sa": "सन्तः", "iast": "santaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "सत्", "iast": "sat"}, "gender": "masculine", "case": "nominative", "number": "plural", "krt": {"dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "suffix": "śatṛ"}},
+   "role": "samānādhikaraṇa", "head": "x1"
+  },
+  {
+   "id": "p8", "words": ["w8"], "sa": "जीवनः", "iast": "jīvanaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "जीवन", "iast": "jīvana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa", "head": "x1"
+  },
+  {
+   "id": "p9", "words": ["w9"], "sa": "पर्यवस्थितः", "iast": "paryavasthitaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "पर्यवस्थित", "iast": "paryavasthita"}, "gender": "masculine", "case": "nominative", "number": "singular", "krt": {"dhatu": {"sa": "स्था", "iast": "sthā", "gana": 1}, "prefixes": ["pari", "ava"], "suffix": "kta"}},
+   "role": "samānādhikaraṇa", "head": "x1"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1", "sa": "सः", "iast": "saḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "x2",
+   "meaning": {"en": "He (the One praised, i.e. Viṣṇu)", "hi": "वे (जिनकी स्तुति हो रही है, अर्थात् विष्णु)"}
+  },
+  {
+   "id": "x2", "sa": "अस्ति", "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null,
+   "meaning": {"en": "is", "hi": "हैं"}
+  }
+ ],
+ "anvaya": ["x1", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "x2"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["x1"], "text": "He"},
+     {"refs": ["x2"], "text": "is"},
+     {"refs": ["w1"], "text": "Uttāraṇa, who carries across to safety;"},
+     {"refs": ["w2"], "text": "Duṣkṛtihā, the Destroyer of evil deeds and evil-doers;"},
+     {"refs": ["w3"], "text": "Puṇya, the Holy One;"},
+     {"refs": ["w4"], "text": "Duḥsvapnanāśana, the Destroyer of bad dreams;"}
+    ],
+    [
+     {"refs": ["w5"], "text": "Vīrahā, the Slayer of mighty foes;"},
+     {"refs": ["w6"], "text": "Rakṣaṇa, the Protector;"},
+     {"refs": ["w7"], "text": "Santaḥ, the Good;"},
+     {"refs": ["w8"], "text": "Jīvana, the Giver of life;"},
+     {"refs": ["w9"], "text": "and Paryavasthita, who stands firm on every side."}
+    ]
+   ],
+   "bhavartha": "He carries us over and sets us down safe. He destroys evil deeds and those who do them. He is holy, and He drives bad dreams away. He strikes down the mighty foe, and He protects. He is the good, He gives life, and He stands firm on every side."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["x1"], "text": "वे"},
+     {"refs": ["w1"], "text": "उत्तारण (पार उतारनेवाले),"},
+     {"refs": ["w2"], "text": "दुष्कृतिहा (बुरे कर्मों और बुरा करनेवालों का नाश करनेवाले),"},
+     {"refs": ["w3"], "text": "पुण्य (पवित्र),"},
+     {"refs": ["w4"], "text": "दुःस्वप्ननाशन (बुरे सपनों का नाश करनेवाले),"}
+    ],
+    [
+     {"refs": ["w5"], "text": "वीरहा (बलवान शत्रुओं को मारनेवाले),"},
+     {"refs": ["w6"], "text": "रक्षण (रक्षा करनेवाले),"},
+     {"refs": ["w7"], "text": "सन्त (सज्जन),"},
+     {"refs": ["w8"], "text": "जीवन (जीवन देनेवाले)"},
+     {"refs": ["w9"], "text": "और पर्यवस्थित (चारों ओर स्थित)"},
+     {"refs": ["x2"], "text": "हैं।"}
+    ]
+   ],
+   "bhavartha": "वे हमें पार उतारकर सुरक्षित किनारे पर पहुँचाते हैं। वे बुरे कर्मों का और बुरा करनेवालों का नाश करते हैं। वे पवित्र हैं, और बुरे सपनों को दूर भगाते हैं। वे बलवान शत्रु को गिराते हैं, और रक्षा करते हैं। सज्जन वही हैं, जीवन वही देते हैं, और वे चारों ओर दृढ़ता से स्थित हैं।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1"],
+   "kind": "theology",
+   "body": {
+    "en": "*Uttāraṇa* is a carrying over: the word is used for ferrying someone across, for rescue, and for landing, being set down on the far bank. Which water? In the traditional explanation it is the ocean of *saṃsāra*, the round of birth and death, and He takes beings across it to the other shore. Names of crossing came before ([verse 66](#v66-a1)); this one ends on dry land.",
+    "hi": "*उत्तारण* है पार ले जाना: यह शब्द किसी को नदी पार कराने, बचाने और किनारे पर उतारने, यानी उस पार सुरक्षित पहुँचा देने के लिए आता है। कौन-सा जल? परम्परा के अनुसार यह *संसार* का सागर है, जन्म और मृत्यु का चक्र, और वे प्राणियों को इसके उस पार ले जाते हैं। पार उतारने के नाम पहले भी आए हैं ([श्लोक ६६](#v66-a1)); यह नाम किनारे पर पहुँचाकर पूरा होता है।"
+   },
+   "citations": [
+    {"source": "mw-uttarana", "locator": "MW ut-tāraṇa, p. 179", "quote": "the act of landing, delivering"},
+    {"source": "mw-uttarana", "locator": "MW ut-tāraṇa, p. 179", "quote": "rescuing, helping to cross over or escape"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "bhāṣya, name 923", "quote": "The redeemer (Uttaranah). From the ocean of Samsara."},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 99, name 923", "quote": "One who takes beings across to the other shore of the ocean of Saṃsāra."},
+    {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name ९२३", "quote": "संसार-सागरसे पार करनेवाले"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a2",
+   "refs": ["w5"],
+   "kind": "theology",
+   "body": {
+    "en": "Plainly, *vīra-hā* is one who strikes down *vīras*, brave fighters, foes in battle, and that is how the name read in [verse 47](#verse-47). Here tradition hears it another way, as *vi-īra-hā*: *vi*, 'of many kinds', *īra*, 'paths', and *hā*, 'the one who ends'. The paths are the roads of birth and death that beings wander, and He ends them by giving freedom. The same sound, a second victory.",
+    "hi": "सीधे अर्थ में *वीर-हा* वह है जो *वीरों*, यानी युद्ध में बलवान शत्रुओं को गिराता है, और [श्लोक ४७](#verse-47) में यह नाम इसी अर्थ में आया था। यहाँ परम्परा इसे दूसरी तरह सुनती है, *वि-ईर-हा*: *वि* 'अनेक प्रकार की', *ईर* 'गतियाँ', और *हा* 'अन्त करनेवाला'। ये गतियाँ जन्म-मृत्यु के वे रास्ते हैं जिन पर प्राणी भटकते हैं, और वे मुक्ति देकर उनका अन्त करते हैं। वही ध्वनि, एक दूसरी विजय।"
+   },
+   "citations": [
+    {"source": "mw-virahan", "locator": "MW vīra-han, p. 1006", "quote": "slaying men or enemies"},
+    {"source": "mw-vira", "locator": "MW vīra, p. 1005", "quote": "a man, (esp.) a brave or eminent man, hero"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "bhāṣya, name 927", "quote": "The destroyer (ha) of various (vi) evil paths. (ira) (Viraha). Of worldly men by conferring on them salvation."},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 99, name 927", "quote": "saving them from transmigratory paths by bestowing liberation"},
+    {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name ९२७", "quote": "विविध गतियोंका यानी संसार-चक्रका नाश करनेवाले"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a3",
+   "refs": ["w7"],
+   "kind": "theology",
+   "body": {
+    "en": "A name in the plural, said of the One. *Santaḥ* is 'the good', good people: *sat*, 'being, real', also means good, wise, honest ([verse 104](#v104-a1)), and here it takes the form for many. Why name Him by a crowd? In the traditional explanation the good are those who walk the good path, and the Lord Himself takes the shape of such people, to spread knowledge and modesty. He is the very soul of the good.",
+    "hi": "एक के लिए अनेक का रूप। *सन्तः* है 'सज्जन', भले लोग: *सत्* यानी 'होना, सच्चा', और साथ ही भला, ज्ञानी, ईमानदार ([श्लोक १०४](#v104-a1)); यहाँ यह अनेक लोगों वाले रूप में है। उन्हें लोगों के समूह के नाम से क्यों पुकारा? परम्परा के अनुसार सज्जन वे हैं जो अच्छे मार्ग पर चलते हैं, और विद्या तथा विनय फैलाने के लिए भगवान स्वयं ऐसे सन्तों का रूप लेते हैं। सज्जनों की आत्मा वही हैं।"
+   },
+   "citations": [
+    {"source": "mw-sat", "locator": "MW sat, p. 1134", "quote": "good or honest or wise or respectable people"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "bhāṣya, name 929", "quote": "Those who walk along the good path are holy men. The Lord himself has taken the shape of holy men for the increase of knowledge and modesty."},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 99, name 929", "quote": "the Lord is their very soul"},
+    {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name ९२९", "quote": "विद्या और व्रिनयका प्रचार करनेके लिये संतोंके रूपमें"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "उत्तारणः", "iast": "uttāraṇaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga → o",
+     "rule": "aḥ + voiced consonant → o",
+     "explanation": {
+      "en": "The final aḥ of uttāraṇaḥ becomes o before the d of duṣkṛtihā (next display word): uttāraṇaḥ + duṣkṛtihā → uttāraṇo duṣkṛtihā.",
+      "hi": "उत्तारणः का अन्तिम 'अः' आगे के 'द' (दुष्कृतिहा) से पहले 'ओ' बन जाता है: उत्तारणः + दुष्कृतिहा → उत्तारणो दुष्कृतिहा।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "उत्तारण",
+     "iast": "uttāraṇa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "तॄ", "iast": "tṝ", "gana": 1, "prefixes": ["ut"], "gloss": {"en": "to cross over", "hi": "पार करना"}},
+     "formation": "ut + √tṝ, causative ('make cross') + -ana (one who does it)",
+     "sense": {"dict": "mw", "headword": "uttāraṇa", "gloss": "transporting over, bringing over, rescuing"},
+     "meaning": {"en": "rescuer", "hi": "पार उतारनेवाला"}
+    }
+   ],
+   "meaning": {"en": "Uttāraṇa, the One who carries across to safety, i.e. Viṣṇu", "hi": "उत्तारण, पार उतारकर बचानेवाले, अर्थात् विष्णु"},
+   "literal": {"en": "one who brings over", "hi": "पार ले जानेवाला"},
+   "epithet": true,
+   "alternatives": [
+    {
+     "reading": {"en": "who takes beings across the ocean of birth and death", "hi": "संसार-सागर से पार करनेवाले"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 923; swami-krishnananda-vishnu-sahasranama name 923; gita-press-vishnu-sahasranama-hindi name 923."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-uttarana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w2": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "दुष्कृति", "iast": "duṣkṛti"}, {"sa": "हा", "iast": "hā"}],
+   "components": [
+    {
+     "sa": "दुष्कृति",
+     "iast": "duṣkṛti",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "दुष्कृति", "iast": "duṣkṛti"},
+     "sense": {"dict": "mw", "headword": "duṣkṛti", "gloss": "acting wickedly, an evil-doer"},
+     "meaning": {"en": "wrongdoing", "hi": "बुरा कर्म"}
+    },
+    {
+     "sa": "हन्",
+     "iast": "han",
+     "pos": "noun",
+     "root": {"kind": "dhatu", "sa": "हन्", "iast": "han", "gana": 2, "gloss": {"en": "to strike, to destroy", "hi": "मारना, नष्ट करना"}},
+     "formation": "√han + kvip (agent: 'one who destroys')",
+     "sense": {"dict": "mw", "headword": "han", "gloss": "to smite, slay, hit, kill, mar, destroy"},
+     "meaning": {"en": "destroyer", "hi": "नाशक"}
+    }
+   ],
+   "meaning": {"en": "Duṣkṛtihā, the Destroyer of evil deeds and evil-doers, i.e. Viṣṇu", "hi": "दुष्कृतिहा, बुरे कर्मों और बुरा करनेवालों का नाश करनेवाले, अर्थात् विष्णु"},
+   "epithet": true,
+   "aside": {
+    "en": "*Dus* is 'bad', *kṛti* 'doing': *duṣkṛti* can be the bad deed or the one who does it, so the name covers both. Tradition reads the deeds as sins.",
+    "hi": "*दुस्* यानी 'बुरा', *कृति* यानी 'करना': *दुष्कृति* बुरा कर्म भी है और उसे करनेवाला भी, इसलिए नाम दोनों को समेटता है। परम्परा इन कर्मों को पाप मानती है।"
+   },
+   "notes": {
+    "en": "Śaṅkara's count takes duṣkṛti as evil deeds (sins); the dictionary gives duṣkṛti as 'evil-doer', while kṛti alone is 'action'. Both senses stand in the meaning.",
+    "hi": "शंकर की गणना में दुष्कृति = बुरे कर्म (पाप); शब्दकोश दुष्कृति को 'बुरा करनेवाला' बताता है, और कृति अकेले 'कर्म' है। अर्थ में दोनों रखे गए हैं।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "who destroys sins", "hi": "पापों का नाश करनेवाले"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 924 ('Called sins'); swami-krishnananda name 924 gives both 'effaces the evil effects of evil actions' and 'destroys those who perform evil'; gita-press name 924: पापोंका और पापियोंका नाश करनेवाले."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-dushkrti", "mw-krti", "mw-dus", "mw-han", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "पुण्यः", "iast": "puṇyaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga → o",
+     "rule": "aḥ + voiced consonant → o",
+     "explanation": {
+      "en": "The final aḥ of puṇyaḥ becomes o before the d of duḥsvapnanāśanaḥ (next display word): puṇyaḥ + duḥsvapnanāśanaḥ → puṇyo duḥsvapnanāśanaḥ.",
+      "hi": "पुण्यः का अन्तिम 'अः' आगे के 'द' (दुःस्वप्ननाशनः) से पहले 'ओ' बन जाता है: पुण्यः + दुःस्वप्ननाशनः → पुण्यो दुःस्वप्ननाशनः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "पुण्य",
+     "iast": "puṇya",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "पुण्य", "iast": "puṇya"},
+     "sense": {"dict": "mw", "headword": "puṇya", "gloss": "auspicious, propitious, fair, pleasant, good, right, virtuous, meritorious, pure, holy, sacred"},
+     "meaning": {"en": "holy", "hi": "पवित्र"}
+    }
+   ],
+   "meaning": {"en": "Puṇya, the Holy One, i.e. Viṣṇu", "hi": "पुण्य, पवित्र, अर्थात् विष्णु"},
+   "epithet": true,
+   "aside": {
+    "en": "Named once before ([verse 102](#verse-102)). Here tradition says He makes holy those who remember Him, and keeps all on the right path through the Veda's teaching.",
+    "hi": "यह नाम पहले भी आया है ([श्लोक १०२](#verse-102))। यहाँ परम्परा कहती है: वे अपना स्मरण करनेवालों को पवित्र कर देते हैं, और वेद की शिक्षा से सबको सही मार्ग पर रखते हैं।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "who makes holy those who remember Him", "hi": "स्मरण करनेवालों को पवित्र कर देनेवाले"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 925; swami-krishnananda name 925; gita-press name 925."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-punya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w4": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "दुःस्वप्न", "iast": "duḥsvapna"}, {"sa": "नाशनः", "iast": "nāśanaḥ"}],
+   "components": [
+    {
+     "sa": "दुःस्वप्न",
+     "iast": "duḥsvapna",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "दुःस्वप्न", "iast": "duḥsvapna"},
+     "sense": {"dict": "mw", "headword": "duḥsvapna", "gloss": "a bad dream"},
+     "meaning": {"en": "bad dream", "hi": "बुरा सपना"}
+    },
+    {
+     "sa": "नाशन",
+     "iast": "nāśana",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "नश्", "iast": "naś", "gana": 4, "gloss": {"en": "to perish, to be lost", "hi": "नष्ट होना"}},
+     "formation": "√naś, causative ('make perish') + -ana (one who does it)",
+     "sense": {"dict": "mw", "headword": "nāśana", "gloss": "destroying"},
+     "meaning": {"en": "destroyer", "hi": "नाशक"}
+    }
+   ],
+   "meaning": {"en": "Duḥsvapnanāśana, the Destroyer of bad dreams, i.e. Viṣṇu", "hi": "दुःस्वप्ननाशन, बुरे सपनों का नाश करनेवाले, अर्थात् विष्णु"},
+   "epithet": true,
+   "aside": {
+    "en": "Tradition names the dreams: those that 'forebode the coming evils'. It also counts worldly life itself, *saṃsāra*, as one long bad dream that He ends.",
+    "hi": "परम्परा बताती है कि ये वे सपने हैं जो आनेवाले संकट की सूचना देते हैं। साथ ही वह संसार को भी एक बुरा सपना मानती है, जिसका वे नाश करते हैं।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "who destroys dreams that foretell danger, and the bad dream of worldly life", "hi": "बुरे स्वप्नों का और संसाररूप दुःस्वप्न का नाश करनेवाले"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 926 ('That forbode the coming evils'); swami-krishnananda name 926; gita-press name 926 adds संसाररूप दुःस्वप्न."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-duhsvapnanashana", "mw-duhsvapna", "mw-svapna", "mw-nashana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w5": {
+   "compound": "c3",
+   "padaccheda": [{"sa": "वीर", "iast": "vīra"}, {"sa": "हा", "iast": "hā"}],
+   "components": [
+    {
+     "sa": "वीर",
+     "iast": "vīra",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "वीर", "iast": "vīra"},
+     "sense": {"dict": "mw", "headword": "vīra", "gloss": "a man, (esp.) a brave or eminent man, hero"},
+     "meaning": {"en": "warrior", "hi": "वीर"}
+    },
+    {
+     "sa": "हन्",
+     "iast": "han",
+     "pos": "noun",
+     "root": {"kind": "dhatu", "sa": "हन्", "iast": "han", "gana": 2, "gloss": {"en": "to strike, to slay", "hi": "मारना"}},
+     "formation": "√han + kvip (agent: 'one who slays')",
+     "sense": {"dict": "mw", "headword": "han", "gloss": "to smite, slay, hit, kill, mar, destroy"},
+     "meaning": {"en": "slayer", "hi": "मारनेवाला"}
+    }
+   ],
+   "meaning": {"en": "Vīrahā, the Slayer of mighty foes, i.e. Viṣṇu", "hi": "वीरहा, बलवान शत्रुओं को मारनेवाले, अर्थात् विष्णु"},
+   "literal": {"en": "slayer of warriors", "hi": "वीरों को मारनेवाला"},
+   "epithet": true,
+   "alternatives": [
+    {
+     "reading": {"en": "who ends the many paths of birth and death by giving freedom (vi-īra-hā)", "hi": "मुक्ति देकर संसार की विविध गतियों का नाश करनेवाले (वि-ईर-हा)"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 927; swami-krishnananda-vishnu-sahasranama name 927; gita-press-vishnu-sahasranama-hindi name 927."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-virahan", "mw-vira", "mw-han", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "रक्षणः", "iast": "rakṣaṇaḥ"}],
+   "components": [
+    {
+     "sa": "रक्षण",
+     "iast": "rakṣaṇa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "रक्ष्", "iast": "rakṣ", "gana": 1, "gloss": {"en": "to guard, to protect", "hi": "रक्षा करना"}},
+     "formation": "√rakṣ + -ana (one who does it)",
+     "sense": {"dict": "mw", "headword": "rakṣaṇa", "gloss": "‘protector’, N. of Viṣṇu"},
+     "meaning": {"en": "protector", "hi": "रक्षक"}
+    }
+   ],
+   "meaning": {"en": "Rakṣaṇa, the Protector, i.e. Viṣṇu", "hi": "रक्षण, रक्षा करनेवाले, अर्थात् विष्णु"},
+   "epithet": true,
+   "aside": {
+    "en": "In the traditional explanation He guards the three worlds by taking on *sattva*, the quality of goodness and light.",
+    "hi": "परम्परा के अनुसार वे *सत्त्व* गुण धारण करके तीनों लोकों की रक्षा करते हैं।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "who protects the worlds, taking on the quality of sattva", "hi": "सत्त्वगुण धारण करके लोकों की रक्षा करनेवाले"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 928; swami-krishnananda-vishnu-sahasranama name 928."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-rakshana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "सन्तः", "iast": "santaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga → o",
+     "rule": "aḥ + voiced consonant → o",
+     "explanation": {
+      "en": "The final aḥ of santaḥ becomes o before the j of jīvanaḥ (next display word): santaḥ + jīvanaḥ → santo jīvanaḥ.",
+      "hi": "सन्तः का अन्तिम 'अः' आगे के 'ज' (जीवनः) से पहले 'ओ' बन जाता है: सन्तः + जीवनः → सन्तो जीवनः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "सत्",
+     "iast": "sat",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+     "formation": "√as + śatṛ ('being'), used as a noun: 'the good'",
+     "sense": {"dict": "mw", "headword": "sat", "gloss": "good or honest or wise or respectable people"},
+     "meaning": {"en": "the good", "hi": "सज्जन"}
+    }
+   ],
+   "meaning": {"en": "Santaḥ, the Good, i.e. Viṣṇu", "hi": "सन्त, सज्जन, अर्थात् विष्णु"},
+   "literal": {"en": "good people", "hi": "भले लोग"},
+   "epithet": true,
+   "notes": {
+    "en": "santaḥ is the plural of sat. It stands beside the supplied saḥ 'He' as one more name; such a name agrees with its head in case only, so a plural can name a single subject.",
+    "hi": "सन्तः, सत् का बहुवचन है। यह अध्याहृत 'सः' (वे) के साथ एक और नाम बनकर आता है; ऐसा नाम केवल विभक्ति में मेल खाता है, इसलिए बहुवचन नाम भी एक ही कर्ता का हो सकता है।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "the Lord in the form of good people, to spread knowledge and modesty", "hi": "विद्या और विनय के प्रचार के लिए सन्तों के रूप में प्रकट होनेवाले"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 929; gita-press-vishnu-sahasranama-hindi name 929; swami-krishnananda name 929: 'the Lord is their very soul'."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-sat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "जीवनः", "iast": "jīvanaḥ"}],
+   "components": [
+    {
+     "sa": "जीवन",
+     "iast": "jīvana",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "जीव्", "iast": "jīv", "gana": 1, "gloss": {"en": "to live", "hi": "जीना"}},
+     "formation": "√jīv + -ana (one who gives life)",
+     "sense": {"dict": "mw", "headword": "jīvana", "gloss": "vivifying, giving life, enlivening"},
+     "meaning": {"en": "life-giver", "hi": "जीवनदाता"}
+    }
+   ],
+   "meaning": {"en": "Jīvana, the Giver of life, i.e. Viṣṇu", "hi": "जीवन, जीवन देनेवाले, अर्थात् विष्णु"},
+   "epithet": true,
+   "aside": {
+    "en": "In the traditional explanation He keeps every being alive as *prāṇa*, the breath of life.",
+    "hi": "परम्परा के अनुसार वे *प्राण* बनकर सब प्राणियों को जीवित रखते हैं।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "who sustains the life of all beings as the breath of life", "hi": "प्राणरूप से समस्त प्रजा को जीवित रखनेवाले"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 930; swami-krishnananda name 930; gita-press name 930."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-jivana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w9": {
+   "padaccheda": [{"sa": "पर्यवस्थितः", "iast": "paryavasthitaḥ"}],
+   "components": [
+    {
+     "sa": "पर्यवस्थित",
+     "iast": "paryavasthita",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "स्था", "iast": "sthā", "gana": 1, "prefixes": ["pari", "ava"], "gloss": {"en": "to stand", "hi": "खड़ा होना, ठहरना"}},
+     "formation": "pari + ava + √sthā + kta ('stationed')",
+     "sense": {"dict": "mw", "headword": "paryavasthita", "gloss": "standing, stationed"},
+     "meaning": {"en": "stationed", "hi": "स्थित"}
+    }
+   ],
+   "meaning": {"en": "Paryavasthita, the One who stands firm on every side, i.e. Viṣṇu", "hi": "पर्यवस्थित, चारों ओर स्थित, अर्थात् विष्णु"},
+   "literal": {"en": "stationed all around", "hi": "चारों ओर ठहरा हुआ"},
+   "epithet": true,
+   "aside": {
+    "en": "*Pari* is 'around': He is stationed on all sides. Tradition reads it as filling the whole universe, present everywhere in it.",
+    "hi": "*परि* यानी 'चारों ओर': वे हर ओर स्थित हैं। परम्परा इसे यों पढ़ती है: वे पूरे विश्व में व्याप्त होकर स्थित हैं।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "who abides pervading the whole universe", "hi": "समस्त विश्व को व्याप्त करके स्थित रहनेवाले"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 931; swami-krishnananda name 931; gita-press name 931."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-paryavasthita", "mw-pari","sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]
+ }
+}

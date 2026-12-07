@@ -1,0 +1,498 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v30",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "विश्वं", "iast": "viśvaṃ"},
+     {"id": "w2", "text": "विष्णुर्", "iast": "viṣṇur"},
+     {"id": "w3", "text": "वषट्कारो", "iast": "vaṣaṭkāro"},
+     {"id": "w4", "text": "भूतभव्यभवत्प्रभुः", "iast": "bhūtabhavyabhavatprabhuḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "भूतकृद्", "iast": "bhūtakṛd"},
+     {"id": "w6", "text": "भूतभृद्", "iast": "bhūtabhṛd"},
+     {"id": "w7", "text": "भावो", "iast": "bhāvo"},
+     {"id": "w8", "text": "भूतात्मा", "iast": "bhūtātmā"},
+     {"id": "w9", "text": "भूतभावनः", "iast": "bhūtabhāvanaḥ"}
+    ],
+    "end": "॥ ३० ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w3"],
+    "iast": "vaṣaṭ-kāra",
+    "type": "tatpuruṣa",
+    "subtype": "gati",
+    "vigraha": "वषट् इति कारः (उच्चारणम्)",
+    "meaning": {"en": "the call 'vaṣaṭ!' at the sacrifice", "hi": "यज्ञ में 'वषट्' की पुकार"},
+    "note": {
+     "en": "vaṣaṭ is a sacrificial exclamation (an indeclinable); kāra 'making, uttering' (from kṛ) after it names the utterance of that word, as in a-kāra 'the sound a'.",
+     "hi": "वषट् यज्ञ का एक उद्गार (अव्यय) है; उसके बाद 'कार' (कृ से, 'करना, उच्चारण') उस शब्द के उच्चारण का नाम बनाता है, जैसे अ-कार 'अ ध्वनि'।"
+    }
+   },
+   "c2": {
+    "members": ["w4"],
+    "iast": "bhūta-bhavya-bhavat-prabhu",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "structure": "((bhūta-bhavya-bhavat)-prabhu)",
+    "vigraha": "भूतं च भव्यं च भवत् च = भूतभव्यभवत्, तस्य प्रभुः",
+    "meaning": {"en": "the Lord of past, future and present", "hi": "भूत, भविष्य और वर्तमान के स्वामी"},
+    "note": {
+     "en": "The first three members form a collective dvandva (past, future and present, taken as one whole); prabhu 'lord' governs it as a genitive tatpuruṣa.",
+     "hi": "पहले तीन पद एक समाहार द्वन्द्व हैं (भूत, भविष्य और वर्तमान, एक समूह के रूप में); 'प्रभु' के साथ यह षष्ठी तत्पुरुष बनता है।"
+    }
+   },
+   "c3": {
+    "members": ["w5"],
+    "iast": "bhūta-kṛt",
+    "type": "upapada",
+    "vigraha": "भूतानि करोति इति",
+    "meaning": {"en": "the maker of beings", "hi": "प्राणियों को रचने वाले"},
+    "note": {"en": "kṛt (from kṛ 'to make') is used only at the end of a compound, with its object as the first member.", "hi": "कृत् (कृ 'करना' से) केवल समास के अन्त में आता है; पहला पद उसका कर्म है।"}
+   },
+   "c4": {
+    "members": ["w6"],
+    "iast": "bhūta-bhṛt",
+    "type": "upapada",
+    "vigraha": "भूतानि बिभर्ति इति",
+    "meaning": {"en": "the upholder of beings", "hi": "प्राणियों का भरण-पोषण करने वाले"},
+    "note": {
+     "en": "bhṛt (from bhṛ 'to bear, to support') is used only at the end of a compound, with its object as the first member.",
+     "hi": "भृत् (भृ 'धारण करना, पालना' से) केवल समास के अन्त में आता है; पहला पद उसका कर्म है।"
+    }
+   },
+   "c5": {
+    "members": ["w8"],
+    "iast": "bhūta-ātman",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "भूतानाम् आत्मा",
+    "meaning": {"en": "the Self of beings", "hi": "प्राणियों की आत्मा"},
+    "note": {"en": "bhūta + ātman: the two a-sounds merge into one long ā (bhūtātman).", "hi": "भूत + आत्मन्: दोनों 'अ/आ' मिलकर एक दीर्घ 'आ' बनते हैं (भूतात्मन्)।"}
+   },
+   "c6": {
+    "members": ["w9"],
+    "iast": "bhūta-bhāvana",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "भूतानां भावनः",
+    "meaning": {"en": "the one who brings beings into being and makes them thrive", "hi": "प्राणियों को उत्पन्न करने और बढ़ाने वाले"},
+    "note": {"en": "bhāvana is an agent noun from the causative of bhū: 'one who causes to be'.", "hi": "भावन 'भू' के प्रेरणार्थक रूप से बना कर्ता-वाचक शब्द है: 'होने देने वाला, उत्पन्न करने वाला'।"}
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "विश्वम्",
+    "iast": "viśvam",
+    "morph": {"type": "subanta", "stem": {"sa": "विश्व", "iast": "viśva"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "विष्णुः",
+    "iast": "viṣṇuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "विष्णु", "iast": "viṣṇu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "वषट्कारः",
+    "iast": "vaṣaṭkāraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वषट्कार", "iast": "vaṣaṭkāra"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "भूतभव्यभवत्प्रभुः",
+    "iast": "bhūtabhavyabhavatprabhuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "भूतभव्यभवत्प्रभु", "iast": "bhūtabhavyabhavatprabhu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "भूतकृत्",
+    "iast": "bhūtakṛt",
+    "morph": {"type": "subanta", "stem": {"sa": "भूतकृत्", "iast": "bhūtakṛt"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "भूतभृत्",
+    "iast": "bhūtabhṛt",
+    "morph": {"type": "subanta", "stem": {"sa": "भूतभृत्", "iast": "bhūtabhṛt"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "भावः",
+    "iast": "bhāvaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "भाव", "iast": "bhāva"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "भूतात्मा",
+    "iast": "bhūtātmā",
+    "morph": {"type": "subanta", "stem": {"sa": "भूतात्मन्", "iast": "bhūtātman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w9"],
+    "sa": "भूतभावनः",
+    "iast": "bhūtabhāvanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "भूतभावन", "iast": "bhūtabhāvana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "विश्वम्", "iast": "viśvam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m is written as ṃ before the v of viṣṇuḥ: viśvam → viśvaṃ.", "hi": "विष्णुः के 'व' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: विश्वम् → विश्वं।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "विश्व",
+      "iast": "viśva",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "विश्व", "iast": "viśva"},
+      "sense": {"dict": "mw", "headword": "viśva", "gloss": "the whole world, universe"},
+      "meaning": {"en": "universe", "hi": "विश्व"}
+     }
+    ],
+    "meaning": {"en": "the Universe (a name of the Lord, i.e. Viṣṇu)", "hi": "विश्व (प्रभु का नाम, अर्थात् विष्णु)"},
+    "literal": {"en": "the universe, the whole", "hi": "सारा जगत, सम्पूर्ण"},
+    "epithet": true,
+    "aside": {"en": "The first of the thousand names: not 'He who…' but simply 'the Universe', everything that is.", "hi": "हज़ार नामों में पहला: 'वे जो…' नहीं, बस 'विश्व', जो कुछ भी है।"},
+    "notes": {
+     "en": "viśva as an adjective means 'all, whole'; as a neuter noun 'the whole world'. Here the neuter noun stands as a name, side by side with the masculine names that follow.",
+     "hi": "विशेषण के रूप में विश्व का अर्थ 'सब, सम्पूर्ण' है; नपुंसक संज्ञा के रूप में 'सारा जगत'। यहाँ यह संज्ञा नाम बनकर आगे के पुंलिंग नामों के साथ खड़ी है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-vishva", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "विष्णुः", "iast": "viṣṇuḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "uḥ + voiced consonant → ur",
+      "explanation": {
+       "en": "The final ḥ after u becomes r before the voiced v of vaṣaṭkāra: viṣṇuḥ + vaṣaṭkāraḥ → viṣṇur vaṣaṭkāraḥ.",
+       "hi": "'उ' के बाद का विसर्ग आगे के 'व' (वषट्कार) से पहले 'र्' बन जाता है: विष्णुः + वषट्कारः → विष्णुर्वषट्कारः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विष्णु",
+      "iast": "viṣṇu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "विष्णु", "iast": "viṣṇu"},
+      "sense": {"dict": "mw", "headword": "viṣṇu", "gloss": "prob. fr. √ viṣ, ‘All-pervader’ or ‘Worker’"},
+      "meaning": {"en": "Viṣṇu", "hi": "विष्णु"}
+     }
+    ],
+    "meaning": {"en": "Viṣṇu, the All-pervader", "hi": "विष्णु, सर्वव्यापी"},
+    "epithet": true,
+    "aside": {
+     "en": "The name is usually traced to a verb meaning 'to pervade': Viṣṇu is the One who fills everything.",
+     "hi": "यह नाम प्रायः 'व्याप्त होना' अर्थ वाली धातु से जोड़ा जाता है: विष्णु वे हैं जो सबमें भरे हैं।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-vishnu", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w3": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "वषट्", "iast": "vaṣaṭ"}, {"sa": "कारः", "iast": "kāraḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "Final aḥ becomes o before the voiced bh of bhūta: vaṣaṭkāraḥ + bhūta… → vaṣaṭkāro bhūta….", "hi": "अन्तिम 'अः' आगे के 'भ' (भूत) से पहले 'ओ' बन जाता है: वषट्कारः + भूत… → वषट्कारो भूत…।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "वषट्",
+      "iast": "vaṣaṭ",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "वषट्", "iast": "vaṣaṭ"},
+      "sense": {"dict": "mw", "headword": "vaṣaṭ", "gloss": "an exclamation uttered by the Hotṛ priest at the end of the sacrificial verse"},
+      "meaning": {"en": "vaṣaṭ!", "hi": "वषट्!"}
+     },
+     {
+      "sa": "कार",
+      "iast": "kāra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make, to do", "hi": "करना"}},
+      "formation": "√kṛ + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "kāra", "gloss": "the term used in designating a letter or sound or indeclinable word"},
+      "meaning": {"en": "uttering", "hi": "उच्चारण"}
+     }
+    ],
+    "meaning": {"en": "the call 'vaṣaṭ!' at the sacrifice (a name of the Lord, i.e. Viṣṇu)", "hi": "यज्ञ में 'वषट्' की पुकार (प्रभु का नाम, अर्थात् विष्णु)"},
+    "literal": {"en": "the uttering of 'vaṣaṭ'", "hi": "'वषट्' का उच्चारण"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-vashat", "mw-vashatkara", "mw-kara", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w4": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "भूत", "iast": "bhūta"}, {"sa": "भव्य", "iast": "bhavya"}, {"sa": "भवत्", "iast": "bhavat"}, {"sa": "प्रभुः", "iast": "prabhuḥ"}],
+    "components": [
+     {
+      "sa": "भूत",
+      "iast": "bhūta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}},
+      "formation": "√bhū + kta (past participle)",
+      "sense": {"dict": "mw", "headword": "bhūta", "gloss": "become, been, gone, past (n. the past)"},
+      "meaning": {"en": "past", "hi": "भूत"}
+     },
+     {
+      "sa": "भव्य",
+      "iast": "bhavya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}},
+      "formation": "√bhū + yat (future participle sense)",
+      "sense": {"dict": "mw", "headword": "bhavya", "gloss": "to be about to be or become, future"},
+      "meaning": {"en": "future", "hi": "भविष्य"}
+     },
+     {
+      "sa": "भवत्",
+      "iast": "bhavat",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be", "hi": "होना"}},
+      "formation": "śatṛ (present active participle)",
+      "sense": {"dict": "mw", "headword": "bhavat", "gloss": "being, present"},
+      "meaning": {"en": "present", "hi": "वर्तमान"}
+     },
+     {
+      "sa": "प्रभु",
+      "iast": "prabhu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["pra"], "gloss": {"en": "to be mighty, to rule", "hi": "समर्थ होना"}},
+      "sense": {"dict": "mw", "headword": "prabhu", "gloss": "a master, lord, king"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "the Lord of past, future and present (i.e. Viṣṇu)", "hi": "भूत, भविष्य और वर्तमान के स्वामी (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {
+     "en": "The order is past (bhūta), future (bhavya), present (bhavat). All three members come from bhū 'to be'; prabhu is from pra + bhū.",
+     "hi": "क्रम है: भूत, भव्य (भविष्य), भवत् (वर्तमान)। तीनों 'भू' (होना) से बने हैं; प्रभु प्र + भू से।"
+    },
+    "confidence": "high",
+    "sources": ["mw-bhuta", "mw-bhavya", "mw-bhavat", "mw-prabhu-lord", "mw-bhutabhavya", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w5": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "भूत", "iast": "bhūta"}, {"sa": "कृत्", "iast": "kṛt"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + voiced consonant → d",
+      "explanation": {
+       "en": "Final t becomes d before the voiced bh of bhūtabhṛt: bhūtakṛt + bhūtabhṛt → bhūtakṛd bhūtabhṛt.",
+       "hi": "अन्तिम 'त्' आगे के 'भ' (भूतभृत्) से पहले 'द्' बन जाता है: भूतकृत् + भूतभृत् → भूतकृद्भूतभृत्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "भूत",
+      "iast": "bhūta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भूत", "iast": "bhūta"},
+      "sense": {"dict": "mw", "headword": "bhūta", "gloss": "that which is or exists, any living being"},
+      "meaning": {"en": "beings", "hi": "प्राणी"}
+     },
+     {
+      "sa": "कृत्",
+      "iast": "kṛt",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make", "hi": "करना, बनाना"}},
+      "formation": "√kṛ + kvip (agent, only at the end of a compound)",
+      "sense": {"dict": "mw", "headword": "kṛt", "gloss": "making, doing, performing, accomplishing"},
+      "meaning": {"en": "maker", "hi": "रचने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Maker of beings (i.e. Viṣṇu)", "hi": "प्राणियों के रचयिता (अर्थात् विष्णु)"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-bhutakrt", "mw-krt", "mw-bhuta", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w6": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "भूत", "iast": "bhūta"}, {"sa": "भृत्", "iast": "bhṛt"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + voiced consonant → d",
+      "explanation": {"en": "Final t becomes d before the voiced bh of bhāvaḥ: bhūtabhṛt + bhāvaḥ → bhūtabhṛd bhāvaḥ.", "hi": "अन्तिम 'त्' आगे के 'भ' (भावः) से पहले 'द्' बन जाता है: भूतभृत् + भावः → भूतभृद्भावः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "भूत",
+      "iast": "bhūta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भूत", "iast": "bhūta"},
+      "sense": {"dict": "mw", "headword": "bhūta", "gloss": "that which is or exists, any living being"},
+      "meaning": {"en": "beings", "hi": "प्राणी"}
+     },
+     {
+      "sa": "भृत्",
+      "iast": "bhṛt",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "भृ", "iast": "bhṛ", "gana": 3, "gloss": {"en": "to bear, to support", "hi": "धारण करना, पालना"}},
+      "formation": "√bhṛ + kvip (agent, only at the end of a compound)",
+      "sense": {"dict": "mw", "headword": "bhṛt", "gloss": "bearing, carrying, nourishing, supporting, maintaining"},
+      "meaning": {"en": "upholder", "hi": "धारक"}
+     }
+    ],
+    "meaning": {"en": "the Upholder of beings (i.e. Viṣṇu)", "hi": "प्राणियों के पालनहार (अर्थात् विष्णु)"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-bhutabhrt", "mw-bhrt", "mw-bhuta", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "भावः", "iast": "bhāvaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "Final aḥ becomes o before the voiced bh of bhūtātmā: bhāvaḥ + bhūtātmā → bhāvo bhūtātmā.", "hi": "अन्तिम 'अः' आगे के 'भ' (भूतात्मा) से पहले 'ओ' बन जाता है: भावः + भूतात्मा → भावो भूतात्मा।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "भाव",
+      "iast": "bhāva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be", "hi": "होना"}},
+      "formation": "√bhū + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "bhāva", "gloss": "becoming, being, existing"},
+      "meaning": {"en": "being", "hi": "सत्ता"}
+     }
+    ],
+    "meaning": {"en": "Being itself (i.e. Viṣṇu)", "hi": "स्वयं सत्ता (अर्थात् विष्णु)"},
+    "literal": {"en": "being, existence", "hi": "होना, अस्तित्व"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "He who becomes (unfolds as) the universe", "hi": "जो विश्व बनकर फैलते हैं"}, "note": "sastry-1927: 'He expands himself as the Universe; or remains as pure existence alone.'"}],
+    "confidence": "high",
+    "sources": ["mw-bhaava", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w8": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "भूत", "iast": "bhūta"}, {"sa": "आत्मा", "iast": "ātmā"}],
+    "components": [
+     {
+      "sa": "भूत",
+      "iast": "bhūta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भूत", "iast": "bhūta"},
+      "sense": {"dict": "mw", "headword": "bhūta", "gloss": "that which is or exists, any living being"},
+      "meaning": {"en": "beings", "hi": "प्राणी"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "the soul, principle of life and sensation"},
+      "meaning": {"en": "Self", "hi": "आत्मा"}
+     }
+    ],
+    "meaning": {"en": "the Self of all beings (i.e. Viṣṇu)", "hi": "सब प्राणियों की आत्मा (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "In the traditional explanation, He is the Self within every being, the inner ruler who guides it from inside.",
+     "hi": "परम्परागत व्याख्या में वे हर प्राणी के भीतर की आत्मा हैं, वह अन्तर्यामी जो भीतर से उसका संचालन करते हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-bhutatman", "mw-atman", "mw-bhuta", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w9": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "भूत", "iast": "bhūta"}, {"sa": "भावनः", "iast": "bhāvanaḥ"}],
+    "components": [
+     {
+      "sa": "भूत",
+      "iast": "bhūta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भूत", "iast": "bhūta"},
+      "sense": {"dict": "mw", "headword": "bhūta", "gloss": "that which is or exists, any living being"},
+      "meaning": {"en": "beings", "hi": "प्राणी"}
+     },
+     {
+      "sa": "भावन",
+      "iast": "bhāvana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be; (causative) to cause to be", "hi": "होना; (प्रेरणार्थक) उत्पन्न करना"}},
+      "formation": "causative of √bhū + lyu (agent noun)",
+      "sense": {"dict": "mw", "headword": "bhāvana", "gloss": "causing to be, effecting, producing"},
+      "meaning": {"en": "producer", "hi": "उत्पन्न करने वाला"}
+     }
+    ],
+    "meaning": {"en": "the One who brings beings forth and makes them thrive (i.e. Viṣṇu)", "hi": "प्राणियों को उत्पन्न कर बढ़ाने वाले (अर्थात् विष्णु)"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-bhutabhavana", "mw-bhavana", "mw-bhuta", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   }
+  }
+ }
+}

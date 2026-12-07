@@ -1,0 +1,551 @@
+{
+ "id": "v9",
+ "number": 9,
+ "kind": "verse",
+ "concepts": ["bhishma-yudhishthira-dialogue", "liberation", "japa"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "को", "iast": "ko"},
+    {"id": "w2", "text": "धर्मः", "iast": "dharmaḥ"},
+    {"id": "w3", "text": "सर्वधर्माणां", "iast": "sarvadharmāṇāṃ"},
+    {"id": "w4", "text": "भवतः", "iast": "bhavataḥ"},
+    {"id": "w5", "text": "परमो", "iast": "paramo"},
+    {"id": "w6", "text": "मतः", "iast": "mataḥ"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w7", "text": "किं", "iast": "kiṃ"},
+    {"id": "w8", "text": "जपन्मुच्यते", "iast": "japanmucyate"},
+    {"id": "w9", "text": "जन्तुर्जन्मसंसारबन्धनात्", "iast": "janturjanmasaṃsārabandhanāt"}
+   ],
+   "end": "॥ ९ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w9"],
+   "iast": "janma-saṃsāra-bandhana",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "structure": "((janma-saṃsāra)-bandhana)",
+   "vigraha": "जन्म च संसारश्च जन्मसंसारौ, तयोः बन्धनम् जन्मसंसारबन्धनम्, तस्मात्",
+   "meaning": {
+    "en": "from the bonds of birth and the round of worldly life",
+    "hi": "जन्म और संसार के बन्धन से"
+   },
+   "note": {
+    "en": "Birth (janma) and the round of worldly life (saṃsāra) are first joined as a pair, and the pair is then tied to bandhana, 'bond': the bond made of birth and worldly life. The -āt ending means 'from'.",
+    "hi": "पहले जन्म और संसार को एक जोड़ी के रूप में जोड़ा गया है, फिर इस जोड़ी को बन्धन से जोड़ा गया है: जन्म और संसार का बन्धन। अन्त का -आत् 'से' का अर्थ देता है।"
+   }
+  },
+  "c2": {
+   "members": ["w3"],
+   "iast": "sarva-dharma",
+   "type": "karmadhāraya",
+   "vigraha": "सर्वे च ते धर्माः सर्वधर्माः, तेषाम्",
+   "meaning": {"en": "of all dharmas", "hi": "सब धर्मों में"},
+   "note": {
+    "en": "sarva 'all' describes dharma; the ending marks the group out of which one is picked: 'among all dharmas'.",
+    "hi": "सर्व 'सब' धर्म का विशेषण है; अन्त का रूप उस समूह को दिखाता है जिसमें से एक चुना जाता है: 'सब धर्मों में'।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "कः",
+   "iast": "kaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "किम्", "iast": "kim"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p2"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "धर्मः",
+   "iast": "dharmaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "धर्म", "iast": "dharma"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "सर्वधर्माणाम्",
+   "iast": "sarvadharmāṇām",
+   "morph": {"type": "subanta", "stem": {"sa": "सर्वधर्म", "iast": "sarvadharma"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+   "role": "sambandha",
+   "head": "p5"
+  },
+  {
+   "id": "p4",
+   "words": ["w4"],
+   "sa": "भवतः",
+   "iast": "bhavataḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "भवत्", "iast": "bhavat"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p6"
+  },
+  {
+   "id": "p5",
+   "words": ["w5"],
+   "sa": "परमः",
+   "iast": "paramaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "परम", "iast": "parama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p2"
+  },
+  {
+   "id": "p6",
+   "words": ["w6"],
+   "sa": "मतः",
+   "iast": "mataḥ",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "मत", "iast": "mata"},
+    "gender": "masculine",
+    "case": "nominative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "मन्", "iast": "man", "gana": 4}, "suffix": "kta"}
+   },
+   "role": "viśeṣaṇa",
+   "head": "p2"
+  },
+  {
+   "id": "p7",
+   "words": ["w7"],
+   "sa": "किम्",
+   "iast": "kim",
+   "morph": {"type": "subanta", "stem": {"sa": "किम्", "iast": "kim"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p8"
+  },
+  {
+   "id": "p8",
+   "words": ["w8"],
+   "sa": "जपन्",
+   "iast": "japan",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "जपत्", "iast": "japat"},
+    "gender": "masculine",
+    "case": "nominative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "जप्", "iast": "jap", "gana": 1}, "suffix": "śatṛ"}
+   },
+   "role": "viśeṣaṇa",
+   "head": "p10"
+  },
+  {
+   "id": "p9",
+   "words": ["w8"],
+   "sa": "मुच्यते",
+   "iast": "mucyate",
+   "morph": {
+    "type": "tinanta",
+    "dhatu": {"sa": "मुच्", "iast": "muc", "gana": 6},
+    "lakara": "laṭ",
+    "prayoga": "karmaṇi",
+    "person": 3,
+    "number": "singular",
+    "pada": "ātmanepada"
+   },
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p10",
+   "words": ["w9"],
+   "sa": "जन्तुः",
+   "iast": "jantuḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "जन्तु", "iast": "jantu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "karma",
+   "head": "p9"
+  },
+  {
+   "id": "p11",
+   "words": ["w9"],
+   "sa": "जन्मसंसारबन्धनात्",
+   "iast": "janmasaṃsārabandhanāt",
+   "morph": {"type": "subanta", "stem": {"sa": "जन्मसंसारबन्धन", "iast": "janmasaṃsārabandhana"}, "gender": "neuter", "case": "ablative", "number": "singular"},
+   "role": "apādāna",
+   "head": "p9"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "अस्ति",
+   "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "is", "hi": "है"}
+  }
+ ],
+ "anvaya": ["p3", "p1", "p2", "p4", "p5", "p6", "x1", "p7", "p8", "p10", "p11", "p9"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "Which"},
+     {"refs": ["w2"], "text": "dharma,"},
+     {"refs": ["w3"], "text": "out of all dharmas,"},
+     {"refs": ["x1", "w6"], "text": "is held"},
+     {"refs": ["w4"], "text": "by you"},
+     {"refs": ["w5"], "text": "to be the highest?"}
+    ],
+    [
+     {"refs": ["w8"], "text": "By repeating"},
+     {"refs": ["w7"], "text": "what"},
+     {"refs": ["w8"], "text": "is"},
+     {"refs": ["w9"], "text": "a living being"},
+     {"refs": ["w8"], "text": "set free"},
+     {"refs": ["w9"], "text": "from the ties of birth and the round of worldly life?"}
+    ]
+   ],
+   "bhavartha": "Yudhiṣṭhira asks Bhīṣma on: of all the ways of dharma, which one do you hold to be the highest? And what should a living being keep repeating, to be set free from the ties of birth and the endless round of worldly life?"
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w3"], "text": "सब धर्मों में"},
+     {"refs": ["w1"], "text": "कौन-सा"},
+     {"refs": ["w2"], "text": "धर्म"},
+     {"refs": ["w4"], "text": "आपके मत में"},
+     {"refs": ["w5"], "text": "सबसे श्रेष्ठ"},
+     {"refs": ["w6"], "text": "माना गया"},
+     {"refs": ["x1"], "text": "है?"}
+    ],
+    [
+     {"refs": ["w7"], "text": "किसका"},
+     {"refs": ["w8"], "text": "जप करता हुआ"},
+     {"refs": ["w9"], "text": "प्राणी"},
+     {"refs": ["w9"], "text": "जन्म और संसार के बन्धन से"},
+     {"refs": ["w8"], "text": "छूट जाता है?"}
+    ]
+   ],
+   "bhavartha": "युधिष्ठिर भीष्म से आगे पूछते हैं: सब धर्मों में आप किस धर्म को सबसे श्रेष्ठ मानते हैं? और किसका जप करते-करते प्राणी जन्म और संसार के बन्धन से छूट जाता है?"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3", "w4", "w5", "w6"],
+   "kind": "context",
+   "body": {
+    "en": "*Dharma* is many things at once: duty, right conduct, virtue, religion, the law that holds things firm. Yudhiṣṭhira ([see v7](#v7-a2)) does not ask what dharma is. He asks which one, out of all of them, stands highest.\n\nTradition counts six questions in these two verses ([see v8](#v8-a2)), and this is the fifth. The sixth, on what to repeat, follows at once, and it is that last question Bhīṣma takes up first, in the very next verse.",
+    "hi": "*धर्म* एक साथ कई बातें है: कर्तव्य, सही आचरण, पुण्य, उपासना, और वह नियम जो सबको स्थिर रखता है। युधिष्ठिर ([श्लोक ७ देखें](#v7-a2)) यह नहीं पूछते कि धर्म क्या है। वे पूछते हैं कि इन सबमें सबसे ऊँचा कौन-सा है।\n\nपरम्परा इन दो श्लोकों में छह प्रश्न गिनती है ([श्लोक ८ देखें](#v8-a2)), और यह पाँचवाँ है। छठा, कि क्या जपें, तुरन्त आता है, और भीष्म अगले ही श्लोक में सबसे पहले उसी अन्तिम प्रश्न का उत्तर देते हैं।"
+   },
+   "citations": [
+    {"source": "mw-dharma", "locator": "MW dharma, p. 510,3", "quote": "usage, practice, customary observance or prescribed conduct, duty"},
+    {"source": "mw-dharma", "locator": "MW dharma, p. 510,3", "quote": "that which is established or firm, steadfast decree, statute, ordinance, law"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.3", "quote": "What is that Dharma, etc., is the fifth question."},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.3", "quote": "Six questions are asked. The sixth and the last refer- ring to Japa is answered by the following verse"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w7", "w8", "w9"],
+   "kind": "theology",
+   "body": {
+    "en": "*Japa* is repeating: a prayer, a verse, the names of God, said over and over. It can be said aloud, just audibly, or only in the mind. And who may do it? The verse says *jantu*, simply 'a living being', not a priest or a scholar; tradition reads this as an open door: every person, in their own measure, may repeat and praise. What it frees from is the rope of birth and the round of worldly life ([see v6](#v6-a2)).",
+    "hi": "*जप* यानी दोहराना: कोई प्रार्थना, कोई श्लोक, भगवान के नाम, बार-बार। जप ऊँचे स्वर में, धीमे स्वर में या केवल मन में हो सकता है। और कौन जप कर सकता है? श्लोक *जन्तु* कहता है, बस 'प्राणी', पुरोहित या विद्वान नहीं; परम्परा इसे खुला द्वार मानती है: हर व्यक्ति अपनी सामर्थ्य के अनुसार जप और स्तुति कर सकता है। और यह जप जन्म और संसार के बन्धन की रस्सी से छुड़ाता है ([श्लोक ६ देखें](#v6-a2))।"
+   },
+   "citations": [
+    {"source": "mw-japa", "locator": "MW japa, p. 412,1", "quote": "repeating in a murmuring tone passages from scripture or charms or names of a deity"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.3", "quote": "Reciting Japa is of threefold nature, viz., loud, audible and mental"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.3", "quote": "all human beings are, according to their capabilities, entitled to perform Japa and worship, and to hymn His praises"},
+    {"source": "mw-jantu", "locator": "MW jantu, p. 411,2", "quote": "a creature, living being, man, person"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "कः", "iast": "kaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "aḥ + voiced consonant → o",
+     "explanation": {
+      "en": "The final -aḥ of kaḥ becomes -o before the voiced dh of dharmaḥ (next word): kaḥ + dharmaḥ → ko dharmaḥ.",
+      "hi": "कः का अन्तिम '-अः' आगे के 'ध' (धर्मः) से पहले '-ओ' बन जाता है: कः + धर्मः → को धर्मः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "किम्",
+     "iast": "kim",
+     "pos": "pronoun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "किम्", "iast": "kim"},
+     "sense": {"dict": "mw", "headword": "kim", "gloss": "what?"},
+     "meaning": {"en": "which", "hi": "कौन-सा"}
+    }
+   ],
+   "meaning": {"en": "which (dharma)?", "hi": "कौन-सा (धर्म)?"},
+   "confidence": "high",
+   "sources": ["mw-kim", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "धर्मः", "iast": "dharmaḥ"}],
+   "components": [
+    {
+     "sa": "धर्म",
+     "iast": "dharma",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "धर्म", "iast": "dharma"},
+     "sense": {"dict": "mw", "headword": "dharma", "gloss": "prescribed conduct, duty; virtue, religion"},
+     "meaning": {"en": "dharma", "hi": "धर्म"}
+    }
+   ],
+   "meaning": {"en": "dharma, the right way to live", "hi": "धर्म, जीने का सही मार्ग"},
+   "aside": {
+    "en": "Dharma is duty, right conduct and religion at once; here it is the path a person follows to reach the good.",
+    "hi": "धर्म एक साथ कर्तव्य, सदाचार और उपासना है; यहाँ यह वह मार्ग है जिस पर चलकर मनुष्य कल्याण पाता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-dharma", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w3": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "धर्माणाम्", "iast": "dharmāṇām"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m becomes ṃ before the bh of bhavataḥ (next word): dharmāṇām → dharmāṇāṃ.",
+      "hi": "आगे के 'भ' (भवतः) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: धर्माणाम् → धर्माणां।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "सर्व",
+     "iast": "sarva",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+     "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+     "meaning": {"en": "all", "hi": "सब"}
+    },
+    {
+     "sa": "धर्म",
+     "iast": "dharma",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "धर्म", "iast": "dharma"},
+     "sense": {"dict": "mw", "headword": "dharma", "gloss": "prescribed conduct, duty; virtue, religion"},
+     "meaning": {"en": "dharmas", "hi": "धर्म"}
+    }
+   ],
+   "meaning": {"en": "out of all dharmas", "hi": "सब धर्मों में"},
+   "confidence": "high",
+   "sources": ["mw-sarva", "mw-dharma", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "भवतः", "iast": "bhavataḥ"}],
+   "components": [
+    {
+     "sa": "भवत्",
+     "iast": "bhavat",
+     "pos": "pronoun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "भवत्", "iast": "bhavat"},
+     "sense": {"dict": "mw", "headword": "bhavat", "gloss": "your honour, your worship, your lordship"},
+     "meaning": {"en": "you (respectful)", "hi": "आप"}
+    }
+   ],
+   "meaning": {"en": "by you (i.e. Bhīṣma), in your view", "hi": "आपके (अर्थात् भीष्म के) मत में"},
+   "notes": {
+    "en": "bhavat is the respectful 'you'. Its -aḥ form here goes with mataḥ 'held, thought': 'held by you', i.e. in your view.",
+    "hi": "भवत् आदर वाला 'आप' है। यहाँ इसका '-अः' वाला रूप मतः ('माना गया') के साथ जुड़ता है: 'आपके द्वारा माना गया', यानी आपके मत में।"
+   },
+   "confidence": "high",
+   "sources": ["mw-bhavat", "mw-mata", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "परमः", "iast": "paramaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "aḥ + voiced consonant → o",
+     "explanation": {
+      "en": "The final -aḥ of paramaḥ becomes -o before the m of mataḥ (next word): paramaḥ + mataḥ → paramo mataḥ.",
+      "hi": "परमः का अन्तिम '-अः' आगे के 'म' (मतः) से पहले '-ओ' बन जाता है: परमः + मतः → परमो मतः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "परम",
+     "iast": "parama",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "परम", "iast": "parama"},
+     "sense": {"dict": "mw", "headword": "parama", "gloss": "chief, highest, primary"},
+     "meaning": {"en": "highest", "hi": "सबसे श्रेष्ठ"}
+    }
+   ],
+   "meaning": {"en": "the highest (dharma)", "hi": "सबसे श्रेष्ठ (धर्म)"},
+   "confidence": "high",
+   "sources": ["mw-parama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "मतः", "iast": "mataḥ"}],
+   "components": [
+    {
+     "sa": "मत",
+     "iast": "mata",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "मन्", "iast": "man", "gana": 4, "gloss": {"en": "to think, to regard as", "hi": "सोचना, मानना"}},
+     "formation": "kta (past passive participle)",
+     "sense": {"dict": "mw", "headword": "mata", "gloss": "regarded or considered as"},
+     "meaning": {"en": "held", "hi": "माना गया"}
+    }
+   ],
+   "meaning": {"en": "is held, is regarded (as)", "hi": "माना गया (है)"},
+   "confidence": "high",
+   "sources": ["mw-mata", "mw-man", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "किम्", "iast": "kim"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m becomes ṃ before the j of japan (next word): kim → kiṃ.",
+      "hi": "आगे के 'ज' (जपन्) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: किम् → किं।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "किम्",
+     "iast": "kim",
+     "pos": "pronoun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "किम्", "iast": "kim"},
+     "sense": {"dict": "mw", "headword": "kim", "gloss": "what?"},
+     "meaning": {"en": "what", "hi": "क्या"}
+    }
+   ],
+   "meaning": {"en": "what (prayer or name)?", "hi": "किसका (किस प्रार्थना या नाम का)?"},
+   "confidence": "high",
+   "sources": ["mw-kim", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "जपन्", "iast": "japan"}, {"sa": "मुच्यते", "iast": "mucyate"}],
+   "components": [
+    {
+     "sa": "जपत्",
+     "iast": "japat",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "जप्", "iast": "jap", "gana": 1, "gloss": {"en": "to repeat in a low voice", "hi": "धीमे स्वर में दोहराना, जपना"}},
+     "formation": "śatṛ (present active participle)",
+     "sense": {"dict": "mw", "headword": "jap", "gloss": "to utter in a low voice, whisper, mutter (esp. prayers or incantations)"},
+     "meaning": {"en": "repeating", "hi": "जपता हुआ"}
+    },
+    {
+     "sa": "मुच्यते",
+     "iast": "mucyate",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "मुच्", "iast": "muc", "gana": 6, "gloss": {"en": "to set free, to release", "hi": "छोड़ना, मुक्त करना"}},
+     "formation": "passive, present: 'is set free'",
+     "sense": {"dict": "mw", "headword": "muc", "gloss": "to be loosed, to be set free or released"},
+     "meaning": {"en": "is freed", "hi": "छूटता है"}
+    }
+   ],
+   "meaning": {"en": "by repeating … is set free", "hi": "जप करता हुआ … छूट जाता है"},
+   "literal": {"en": "repeating, (he) is freed", "hi": "जपता हुआ, मुक्त होता है"},
+   "notes": {
+    "en": "Two words written together: japan 'repeating' (it describes the living being, jantuḥ) and mucyate 'is set free'. japan is the standing form of japat; nothing changes where the two meet.",
+    "hi": "दो शब्द एक साथ लिखे गए हैं: जपन् 'जपता हुआ' (यह प्राणी, जन्तुः, का वर्णन करता है) और मुच्यते 'मुक्त होता है'। जपन्, जपत् का अपना रूप है; दोनों के मिलने पर कोई बदलाव नहीं होता।"
+   },
+   "confidence": "high",
+   "sources": ["mw-jap", "mw-muc", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w9": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "जन्तुः", "iast": "jantuḥ"}, {"sa": "जन्म", "iast": "janma"}, {"sa": "संसार", "iast": "saṃsāra"}, {"sa": "बन्धनात्", "iast": "bandhanāt"}],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "uḥ + voiced consonant → ur",
+     "explanation": {
+      "en": "The final ḥ of jantuḥ becomes r before the voiced j of janma (next part): jantuḥ + janma → janturjanma.",
+      "hi": "जन्तुः का अन्तिम विसर्ग आगे के 'ज' (जन्म) से पहले 'र्' बन जाता है: जन्तुः + जन्म → जन्तुर्जन्म।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "जन्तु",
+     "iast": "jantu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "जन्तु", "iast": "jantu"},
+     "sense": {"dict": "mw", "headword": "jantu", "gloss": "a creature, living being, man, person"},
+     "meaning": {"en": "living being", "hi": "प्राणी"}
+    },
+    {
+     "sa": "जन्मन्",
+     "iast": "janman",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "जन्मन्", "iast": "janman"},
+     "sense": {"dict": "mw", "headword": "janman", "gloss": "birth, production"},
+     "meaning": {"en": "birth", "hi": "जन्म"}
+    },
+    {
+     "sa": "संसार",
+     "iast": "saṃsāra",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "संसार", "iast": "saṃsāra"},
+     "sense": {"dict": "mw", "headword": "saṃsāra", "gloss": "circuit of mundane existence, transmigration"},
+     "meaning": {"en": "worldly round", "hi": "संसार"}
+    },
+    {
+     "sa": "बन्धन",
+     "iast": "bandhana",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "बन्धन", "iast": "bandhana"},
+     "sense": {"dict": "mw", "headword": "bandhana", "gloss": "a bond, tie"},
+     "meaning": {"en": "bond", "hi": "बन्धन"}
+    }
+   ],
+   "meaning": {"en": "a living being … from the ties of birth and the round of worldly life", "hi": "प्राणी … जन्म और संसार के बन्धन से"},
+   "notes": {
+    "en": "Two words written together: jantuḥ 'a living being', who is the one set free, and the compound janma-saṃsāra-bandhanāt 'from the bond of birth and worldly life'. In a compound janman drops its final n.",
+    "hi": "दो शब्द एक साथ लिखे गए हैं: जन्तुः 'प्राणी', जो मुक्त होता है, और समास जन्म-संसार-बन्धनात् 'जन्म और संसार के बन्धन से'। समास में जन्मन् का अन्तिम 'न्' हट जाता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-jantu", "mw-janman", "mw-samsara", "mw-bandhana", "mw-samsarabandhana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]
+ },
+ "_new_concepts": {
+  "japa": {
+   "name": {"en": "Repeating the Name", "hi": "नाम-जप"},
+   "description": {
+    "en": "Japa: repeating a prayer or the names of God, aloud, softly or in the mind. Yudhiṣṭhira asks what to repeat to be set free, and the Thousand Names are the answer.",
+    "hi": "जप: कोई प्रार्थना या भगवान के नाम दोहराना, ऊँचे स्वर में, धीमे या मन में। युधिष्ठिर पूछते हैं कि मुक्ति के लिए क्या जपें, और सहस्रनाम उसका उत्तर है।"
+   }
+  }
+ }
+}

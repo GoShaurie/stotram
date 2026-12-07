@@ -1,0 +1,440 @@
+{
+ "id": "v6",
+ "number": 6,
+ "kind": "verse",
+ "concepts": ["remembering-the-name", "liberation"],
+ "_new_concepts": {
+  "remembering-the-name": {
+   "name": {"en": "Remembering the Name", "hi": "नाम-स्मरण"},
+   "description": {
+    "en": "Calling the Lord to mind, often by quietly repeating His name. In a hymn made of names, remembering is the whole practice.",
+    "hi": "भगवान् को मन में लाना, प्रायः मन ही मन उनका नाम दोहराकर। नामों से बने स्तोत्र में स्मरण ही पूरी साधना है।"
+   }
+  },
+  "liberation": {
+   "name": {"en": "Freedom from the round of births", "hi": "जन्म-चक्र से मुक्ति"},
+   "description": {
+    "en": "Being set free from the bonds of birth and of wandering through life after life.",
+    "hi": "जन्म के बन्धन और एक जीवन से दूसरे जीवन में भटकने से छुटकारा।"
+   }
+  }
+ },
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "यस्य", "iast": "yasya"},
+    {"id": "w2", "text": "स्मरणमात्रेण", "iast": "smaraṇamātreṇa"},
+    {"id": "w3", "text": "जन्मसंसारबन्धनात्", "iast": "janmasaṃsārabandhanāt"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w4", "text": "विमुच्यते", "iast": "vimucyate"},
+    {"id": "w5", "text": "नमस्तस्मै", "iast": "namastasmai"},
+    {"id": "w6", "text": "विष्णवे", "iast": "viṣṇave"},
+    {"id": "w7", "text": "प्रभविष्णवे", "iast": "prabhaviṣṇave"}
+   ],
+   "end": "॥ ६ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w2"],
+   "iast": "smaraṇa-mātreṇa",
+   "type": "karmadhāraya",
+   "vigraha": "स्मरणम् एव स्मरणमात्रम्, तेन",
+   "meaning": {"en": "by nothing but remembering", "hi": "केवल स्मरण से"}
+  },
+  "c2": {
+   "members": ["w3"],
+   "iast": "janma-saṃsāra-bandhanāt",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "structure": "((janman-saṃsāra)-bandhana)",
+   "vigraha": "जन्म च संसारः च जन्मसंसारौ, तयोः बन्धनम्, तस्मात्",
+   "meaning": {"en": "from the bondage of birth and of worldly existence", "hi": "जन्म और संसार के बन्धन से"}
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "यस्य",
+   "iast": "yasya",
+   "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p2"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "स्मरणमात्रेण",
+   "iast": "smaraṇamātreṇa",
+   "morph": {"type": "subanta", "stem": {"sa": "स्मरणमात्र", "iast": "smaraṇamātra"}, "gender": "neuter", "case": "instrumental", "number": "singular"},
+   "role": "karaṇa",
+   "head": "p4"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "जन्मसंसारबन्धनात्",
+   "iast": "janmasaṃsārabandhanāt",
+   "morph": {"type": "subanta", "stem": {"sa": "जन्मसंसारबन्धन", "iast": "janmasaṃsārabandhana"}, "gender": "neuter", "case": "ablative", "number": "singular"},
+   "role": "apādāna",
+   "head": "p4"
+  },
+  {
+   "id": "p4",
+   "words": ["w4"],
+   "sa": "विमुच्यते",
+   "iast": "vimucyate",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "मुच्", "iast": "muc", "gana": 6}, "prefixes": ["vi"], "lakara": "laṭ", "prayoga": "karmaṇi", "person": 3, "number": "singular", "pada": "ātmanepada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p5",
+   "words": ["w5"],
+   "sa": "नमः",
+   "iast": "namaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "नमस्", "iast": "namas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x2"
+  },
+  {
+   "id": "p6",
+   "words": ["w5"],
+   "sa": "तस्मै",
+   "iast": "tasmai",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "dative", "number": "singular"},
+   "role": "sampradāna",
+   "head": "p5"
+  },
+  {
+   "id": "p7",
+   "words": ["w6"],
+   "sa": "विष्णवे",
+   "iast": "viṣṇave",
+   "morph": {"type": "subanta", "stem": {"sa": "विष्णु", "iast": "viṣṇu"}, "gender": "masculine", "case": "dative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p6"
+  },
+  {
+   "id": "p8",
+   "words": ["w7"],
+   "sa": "प्रभविष्णवे",
+   "iast": "prabhaviṣṇave",
+   "morph": {"type": "subanta", "stem": {"sa": "प्रभविष्णु", "iast": "prabhaviṣṇu"}, "gender": "masculine", "case": "dative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p7"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "जनः",
+   "iast": "janaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "जन", "iast": "jana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "karma",
+   "head": "p4",
+   "meaning": {"en": "a person, anyone", "hi": "मनुष्य, कोई भी"}
+  },
+  {
+   "id": "x2",
+   "sa": "अस्तु",
+   "iast": "astu",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "let (it) be", "hi": "हो"}
+  }
+ ],
+ "anvaya": ["p1", "p2", "x1", "p3", "p4", "p6", "p8", "p7", "p5", "x2"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "By the mere remembrance"},
+     {"refs": ["w1"], "text": "of whom (Viṣṇu)"},
+     {"refs": ["x1"], "text": "a person"},
+     {"refs": ["w3"], "text": "from the bonds of birth and worldly existence"}
+    ],
+    [
+     {"refs": ["w4"], "text": "is set free,"},
+     {"refs": ["x2"], "text": "let there be"},
+     {"refs": ["w5"], "text": "salutation to that"},
+     {"refs": ["w6"], "text": "Viṣṇu,"},
+     {"refs": ["w7"], "text": "the all-powerful."}
+    ]
+   ],
+   "bhavartha": "Only remember Viṣṇu, and that is enough: a person is set free from the bonds of being born and of wandering through this world. To that Viṣṇu, the all-powerful, I bow. He is everywhere, and He rules everywhere."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "जिनके (विष्णु के)"},
+     {"refs": ["w2"], "text": "स्मरण मात्र से"},
+     {"refs": ["x1"], "text": "मनुष्य"},
+     {"refs": ["w3"], "text": "जन्म और संसार के बन्धन से"}
+    ],
+    [
+     {"refs": ["w4"], "text": "छूट जाता है,"},
+     {"refs": ["w5"], "text": "उन"},
+     {"refs": ["w7"], "text": "सर्वसमर्थ"},
+     {"refs": ["w6"], "text": "विष्णु को"},
+     {"refs": ["w5"], "text": "नमस्कार"},
+     {"refs": ["x2"], "text": "हो।"}
+    ]
+   ],
+   "bhavartha": "विष्णु को केवल याद कर लेना ही बहुत है: इतने से मनुष्य जन्म के और इस संसार में भटकने के बन्धन से छूट जाता है। उन सर्वसमर्थ विष्णु को मैं नमन करता हूँ। वे सब जगह हैं, और सब जगह उन्हीं का राज है।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w2"],
+   "kind": "theology",
+   "body": {
+    "en": "Nothing is asked but remembering. *Smaraṇa* is calling someone to mind, and it is also the quiet saying of a god's name within. Both meet here, at the door of a hymn made of Viṣṇu's names: to say them, even silently, is to remember Him. *Mātra* adds 'nothing but': no offering, no long rite, only this.",
+    "hi": "स्मरण के सिवा कुछ नहीं माँगा गया। *स्मरण* किसी को मन में लाना है, और मन ही मन किसी देवता का नाम लेना भी। यहाँ दोनों अर्थ मिलते हैं, विष्णु के नामों से बने स्तोत्र के द्वार पर: इन नामों को मन में भी कहना उन्हें याद करना है। *मात्र* जोड़ता है 'केवल यही': न कोई भेंट, न लम्बा अनुष्ठान, बस स्मरण।"
+   },
+   "citations": [
+    {"source": "mw-smarana", "locator": "MW smaraṇa, p. 1272", "quote": "mental recitation (of the name of a deity), calling upon the name of a god"},
+    {"source": "mw-smarana", "locator": "MW smaraṇa, p. 1272", "quote": "the act of remembering or calling to mind"},
+    {"source": "mw-matra", "locator": "MW mātra, p. 804", "quote": "often = nothing but, entirely, only"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_invo.html, verse block", "quote": "whose mere remembrance frees one"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w3", "w4"],
+   "kind": "context",
+   "body": {
+    "en": "Picture a rope. Being born, and then wandering on through one life after another (*saṃsāra*), is called here a *bandhana*: a tie, a tether. The verb answers the picture. *Vi-muc* is what you do to a horse at the end of the road: unharness it and let it stop and rest. Remembering Viṣṇu loosens the knot, and the tired traveller is let go.",
+    "hi": "एक रस्सी की कल्पना कीजिए। जन्म लेना, और फिर एक जीवन से दूसरे जीवन में भटकते रहना (*संसार*), यहाँ *बन्धन* कहा गया है: एक डोर, एक खूँटे की रस्सी। क्रिया इसी चित्र का उत्तर है। *वि-मुच्* वह है जो यात्रा के अन्त में घोड़े के साथ किया जाता है: जुआ खोलकर उसे रुकने और विश्राम करने देना। विष्णु का स्मरण यह गाँठ खोल देता है, और थका यात्री छूट जाता है।"
+   },
+   "citations": [
+    {"source": "mw-bandhana", "locator": "MW bandhana, p. 721", "quote": "a bond, tie (also fig.), rope, cord, tether"},
+    {"source": "mw-samsara", "locator": "MW saṃsāra, p. 1119", "quote": "going or wandering through, undergoing transmigration"},
+    {"source": "mw-vimuc", "locator": "MW vi-muc, p. 980", "quote": "unyoke (i.e. ‘make to halt, cause to stop or rest’)"},
+    {"source": "mw-vimuc", "locator": "MW vi-muc, p. 980", "quote": "to be freed or delivered or released (esp. from the bonds of existence)"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a3",
+   "refs": ["w6", "w7"],
+   "kind": "wordplay",
+   "body": {
+    "en": "*Viṣṇave prabhaviṣṇave*: the verse ends on a chime, the name and then its echo. The two only sound alike. *Viṣṇu* most likely comes from *viṣ*, 'to pervade' or 'to work': the one who fills all things. *Prabhaviṣṇu* comes from *pra-bhū*, 'to prevail, to have power over': the mighty one, lord over all. One sound, two truths: He is everywhere, and He rules everywhere.",
+    "hi": "*विष्णवे प्रभविष्णवे*: श्लोक एक झंकार पर समाप्त होता है, पहले नाम और फिर उसकी गूँज। दोनों शब्द केवल सुनने में मिलते हैं। *विष्णु* सम्भवतः *विष्* से बना है, 'व्याप्त होना' या 'काम करना': जो सब में भरा है। *प्रभविष्णु* *प्र-भू* से बना है, 'प्रबल होना, अधिकार रखना': महाशक्तिमान्, सबके स्वामी। एक ध्वनि, दो सत्य: वे सब जगह हैं, और सब जगह उन्हीं का राज है।"
+   },
+   "citations": [
+    {"source": "mw-vishnu", "locator": "MW viṣṇu, p. 999", "quote": "prob. fr. √ viṣ, ‘All-pervader’ or ‘Worker’"},
+    {"source": "mw-prabhu", "locator": "MW pra-bhū, p. 684", "quote": "to rule, control, have power over, be master of"},
+    {"source": "mw-prabhavishnu", "locator": "MW prabhaviṣṇu, p. 684", "quote": "‘lord over’"},
+    {"source": "mw-prabhavitr", "locator": "MW prabhavitṛ, p. 684", "quote": "powerful, potent"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "यस्य", "iast": "yasya"}],
+   "components": [
+    {
+     "sa": "यस्य",
+     "iast": "yasya",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+     "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what"},
+     "meaning": {"en": "whose", "hi": "जिसके"}
+    }
+   ],
+   "meaning": {"en": "of whom, i.e. of Viṣṇu", "hi": "जिनके, अर्थात् विष्णु के"},
+   "notes": {
+    "en": "The relative 'of whom' opens the verse; its partner tasmai 'to that (one)' answers it in the second line, where the name Viṣṇu is given.",
+    "hi": "'जिनके' से श्लोक खुलता है; उसका जोड़ीदार 'तस्मै' ('उनको') दूसरी पंक्ति में आता है, जहाँ विष्णु नाम दिया गया है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-yad", "mw-tad", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w2": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "स्मरण", "iast": "smaraṇa"}, {"sa": "मात्र", "iast": "mātra"}],
+   "components": [
+    {
+     "sa": "स्मरण",
+     "iast": "smaraṇa",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "स्मृ", "iast": "smṛ", "gana": 1, "gloss": {"en": "to remember", "hi": "याद करना"}},
+     "formation": "√smṛ + lyuṭ (-ana, action noun)",
+     "sense": {"dict": "mw", "headword": "smaraṇa", "gloss": "the act of remembering or calling to mind"},
+     "meaning": {"en": "remembrance", "hi": "स्मरण"}
+    },
+    {
+     "sa": "मात्र",
+     "iast": "mātra",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "मात्र", "iast": "mātra"},
+     "sense": {"dict": "mw", "headword": "mātra", "gloss": "nothing but, entirely, only"},
+     "meaning": {"en": "mere", "hi": "मात्र"}
+    }
+   ],
+   "meaning": {"en": "by the mere remembrance (of Viṣṇu)", "hi": "(विष्णु के) स्मरण मात्र से"},
+   "literal": {"en": "by nothing but remembering", "hi": "केवल स्मरण से"},
+   "confidence": "high",
+   "sources": ["mw-smarana", "mw-matra", "mw-smr", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w3": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "जन्मन्", "iast": "janman"}, {"sa": "संसार", "iast": "saṃsāra"}, {"sa": "बन्धन", "iast": "bandhana"}],
+   "components": [
+    {
+     "sa": "जन्मन्",
+     "iast": "janman",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "जन्म लेना"}},
+     "sense": {"dict": "mw", "headword": "janman", "gloss": "birth, production"},
+     "meaning": {"en": "birth", "hi": "जन्म"}
+    },
+    {
+     "sa": "संसार",
+     "iast": "saṃsāra",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "सृ", "iast": "sṛ", "gana": 1, "prefixes": ["sam"], "gloss": {"en": "to move, to flow", "hi": "चलना, बहना"}},
+     "formation": "sam + √sṛ + ghañ (action noun)",
+     "sense": {"dict": "mw", "headword": "saṃsāra", "gloss": "circuit of mundane existence"},
+     "meaning": {"en": "worldly existence", "hi": "संसार"}
+    },
+    {
+     "sa": "बन्धन",
+     "iast": "bandhana",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "बन्ध्", "iast": "bandh", "gana": 9, "gloss": {"en": "to bind", "hi": "बाँधना"}},
+     "formation": "√bandh + lyuṭ (-ana, action noun)",
+     "sense": {"dict": "mw", "headword": "bandhana", "gloss": "a bond, tie"},
+     "meaning": {"en": "bondage", "hi": "बन्धन"}
+    }
+   ],
+   "meaning": {"en": "from the bonds of birth and worldly existence", "hi": "जन्म और संसार के बन्धन से"},
+   "notes": {
+    "en": "The ending -āt means 'from'. saṃsāra is the wandering round of life after life; bandhana is the rope that holds one to it.",
+    "hi": "अन्त का '-आत्' 'से' (अलग होना) बताता है। संसार एक जीवन से दूसरे जीवन में भटकना है; बन्धन वह डोर है जो उससे बाँधे रखती है।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "from the bondage of birth, which is worldly existence", "hi": "जन्म-रूपी संसार के बन्धन से"},
+     "note": "janma-saṃsāra can also be read as one idea, 'the world-round of births', rather than 'birth and worldly existence'; the sense stays the same."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-janman", "mw-samsara", "mw-bandhana", "mw-samsarabandhana", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "विमुच्यते", "iast": "vimucyate"}],
+   "components": [
+    {
+     "sa": "विमुच्यते",
+     "iast": "vimucyate",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "मुच्", "iast": "muc", "gana": 6, "prefixes": ["vi"], "gloss": {"en": "to free, to release", "hi": "छोड़ना, मुक्त करना"}},
+     "formation": "vi + √muc, passive, present, 3rd singular",
+     "sense": {"dict": "mw", "headword": "vimuc", "gloss": "to be freed or delivered or released"},
+     "meaning": {"en": "is set free", "hi": "छूट जाता है"}
+    }
+   ],
+   "meaning": {"en": "(a person) is set free", "hi": "(मनुष्य) छूट जाता है"},
+   "confidence": "high",
+   "sources": ["mw-vimuc", "mw-muc", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "नमः", "iast": "namaḥ"}, {"sa": "तस्मै", "iast": "tasmai"}],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "ḥ + t → s + t",
+     "explanation": {
+      "en": "The final ḥ of namaḥ becomes s before the t of tasmai: namaḥ + tasmai → namastasmai.",
+      "hi": "नमः का अन्तिम 'ः' आगे के 'त' (तस्मै) के कारण 'स्' बन जाता है: नमः + तस्मै → नमस्तस्मै।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "नमस्",
+     "iast": "namas",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "नमस्", "iast": "namas"},
+     "sense": {"dict": "mw", "headword": "namas", "gloss": "bow, obeisance, reverential salutation"},
+     "meaning": {"en": "salutation", "hi": "नमस्कार"}
+    },
+    {
+     "sa": "तस्मै",
+     "iast": "tasmai",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+     "sense": {"dict": "mw", "headword": "tad", "gloss": "he, that"},
+     "meaning": {"en": "to Him", "hi": "उनको"}
+    }
+   ],
+   "meaning": {"en": "salutation to Him, i.e. to Viṣṇu", "hi": "उनको, अर्थात् विष्णु को, नमस्कार"},
+   "notes": {
+    "en": "tasmai 'to that (one)' answers yasya 'of whom' in the first line.",
+    "hi": "'तस्मै' ('उनको') पहली पंक्ति के 'यस्य' ('जिनके') का उत्तर है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-namas", "mw-tad", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "विष्णवे", "iast": "viṣṇave"}],
+   "components": [
+    {
+     "sa": "विष्णु",
+     "iast": "viṣṇu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "विष्णु", "iast": "viṣṇu"},
+     "sense": {"dict": "mw", "headword": "viṣṇu", "gloss": "N. of one of the principal Hindū deities"},
+     "meaning": {"en": "Viṣṇu", "hi": "विष्णु"}
+    }
+   ],
+   "meaning": {"en": "to Viṣṇu", "hi": "विष्णु को"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-vishnu", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "प्रभविष्णवे", "iast": "prabhaviṣṇave"}],
+   "components": [
+    {
+     "sa": "प्रभविष्णु",
+     "iast": "prabhaviṣṇu",
+     "pos": "adjective",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["pra"], "gloss": {"en": "to prevail, to have power over", "hi": "प्रबल होना, अधिकार रखना"}},
+     "formation": "pra + √bhū + iṣṇuc (given to …)",
+     "sense": {"dict": "mw", "headword": "prabhaviṣṇu", "gloss": "lord over"},
+     "meaning": {"en": "all-powerful", "hi": "सर्वसमर्थ"}
+    }
+   ],
+   "meaning": {"en": "to the all-powerful (Viṣṇu)", "hi": "सर्वसमर्थ (विष्णु) को"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-prabhavishnu", "mw-prabhavitr", "mw-prabhu", "swami-krishnananda-vishnu-sahasranama"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]
+ }
+}

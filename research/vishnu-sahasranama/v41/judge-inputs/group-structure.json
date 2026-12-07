@@ -1,0 +1,486 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v41",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "वसुर्वसुमनाः", "iast": "vasurvasumanāḥ"},
+     {"id": "w2", "text": "सत्यः", "iast": "satyaḥ"},
+     {"id": "w3", "text": "समात्माऽसम्मितः", "iast": "samātmā'sammitaḥ"},
+     {"id": "w4", "text": "समः", "iast": "samaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "अमोघः", "iast": "amoghaḥ"},
+     {"id": "w6", "text": "पुण्डरीकाक्षो", "iast": "puṇḍarīkākṣo"},
+     {"id": "w7", "text": "वृषकर्मा", "iast": "vṛṣakarmā"},
+     {"id": "w8", "text": "वृषाकृतिः", "iast": "vṛṣākṛtiḥ"}
+    ],
+    "end": "॥ ४१ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "सः",
+    "iast": "saḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2",
+    "meaning": {"en": "He (the One praised, i.e. Viṣṇu)", "hi": "वे (जिनकी स्तुति हो रही है, अर्थात् विष्णु)"}
+   },
+   {
+    "id": "x2",
+    "sa": "अस्ति",
+    "iast": "asti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "is", "hi": "हैं"}
+   }
+  ],
+  "anvaya": ["x1", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "x2"],
+  "compounds": {
+   "c1": {"members": ["w1"], "iast": "vasu-manas", "type": "bahuvrīhi", "vigraha": "वसु (श्रेष्ठं) मनः यस्य सः", "meaning": {"en": "He whose mind is excellent", "hi": "जिनका मन श्रेष्ठ है, वे"}},
+   "c2": {"members": ["w3"], "iast": "sama-ātman", "type": "bahuvrīhi", "vigraha": "समः आत्मा यस्य सः", "meaning": {"en": "He whose self is even, the same", "hi": "जिनका आत्मा सम (एक-सा) है, वे"}},
+   "c3": {"members": ["w3"], "iast": "a-sammita", "type": "nañ-tatpuruṣa", "vigraha": "न सम्मितः", "meaning": {"en": "not measured, beyond measure", "hi": "जो मापा न गया हो, अपरिमित"}},
+   "c4": {
+    "members": ["w6"],
+    "iast": "puṇḍarīka-akṣa",
+    "type": "bahuvrīhi",
+    "vigraha": "पुण्डरीके इव अक्षिणी यस्य सः",
+    "meaning": {"en": "He whose eyes are like white lotuses", "hi": "जिनके नेत्र श्वेत कमल के समान हैं, वे"}
+   },
+   "c5": {"members": ["w7"], "iast": "vṛṣa-karman", "type": "bahuvrīhi", "vigraha": "वृषः (धर्मः) कर्म यस्य सः", "meaning": {"en": "He whose deeds are righteous", "hi": "जिनके कर्म धर्ममय हैं, वे"}},
+   "c6": {"members": ["w8"], "iast": "vṛṣa-ākṛti", "type": "bahuvrīhi", "vigraha": "वृषः (धर्मः) आकृतिः यस्य सः", "meaning": {"en": "He whose form is righteousness", "hi": "जिनका रूप ही धर्म है, वे"}}
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "वसुः",
+    "iast": "vasuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वसु", "iast": "vasu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "वसुमनाः",
+    "iast": "vasumanāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वसुमनस्", "iast": "vasumanas"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "सत्यः",
+    "iast": "satyaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सत्य", "iast": "satya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "समात्मा",
+    "iast": "samātmā",
+    "morph": {"type": "subanta", "stem": {"sa": "समात्मन्", "iast": "samātman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w3"],
+    "sa": "असम्मितः",
+    "iast": "asammitaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "असम्मित", "iast": "asammita"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w4"],
+    "sa": "समः",
+    "iast": "samaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सम", "iast": "sama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w5"],
+    "sa": "अमोघः",
+    "iast": "amoghaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अमोघ", "iast": "amogha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "पुण्डरीकाक्षः",
+    "iast": "puṇḍarīkākṣaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "पुण्डरीकाक्ष", "iast": "puṇḍarīkākṣa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "वृषकर्मा",
+    "iast": "vṛṣakarmā",
+    "morph": {"type": "subanta", "stem": {"sa": "वृषकर्मन्", "iast": "vṛṣakarman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w8"],
+    "sa": "वृषाकृतिः",
+    "iast": "vṛṣākṛtiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वृषाकृति", "iast": "vṛṣākṛti"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "वसुः", "iast": "vasuḥ"}, {"sa": "वसु", "iast": "vasu"}, {"sa": "मनाः", "iast": "manāḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "uḥ + v → ur + v",
+      "explanation": {
+       "en": "After u, the final ḥ of vasuḥ becomes r before the v of vasumanāḥ: vasuḥ + vasumanāḥ → vasurvasumanāḥ.",
+       "hi": "'उ' के बाद वसुः का विसर्ग आगे के 'व' (वसुमनाः) के कारण 'र्' बन जाता है: वसुः + वसुमनाः → वसुर्वसुमनाः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "वसु",
+      "iast": "vasu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वसु", "iast": "vasu"},
+      "sense": {"dict": "mw", "headword": "vasu", "gloss": "excellent, good, beneficent"},
+      "meaning": {"en": "the Good One", "hi": "शुभ"}
+     },
+     {
+      "sa": "वसु",
+      "iast": "vasu",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "वसु", "iast": "vasu"},
+      "sense": {"dict": "mw", "headword": "vasu", "gloss": "excellent, good, beneficent"},
+      "meaning": {"en": "excellent", "hi": "श्रेष्ठ"}
+     },
+     {
+      "sa": "मनस्",
+      "iast": "manas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "मनस्", "iast": "manas"},
+      "sense": {"dict": "mw", "headword": "manas", "gloss": "mind"},
+      "meaning": {"en": "mind", "hi": "मन"}
+     }
+    ],
+    "meaning": {"en": "Vasu, the Good One (i.e. Viṣṇu), and Vasumanas, whose mind is noble", "hi": "वसु, शुभ और धनरूप (अर्थात् विष्णु), और वसुमना, श्रेष्ठ मनवाले"},
+    "literal": {"en": "the Good / the Wealth; whose mind is excellent", "hi": "शुभ / धन; जिनका मन श्रेष्ठ है"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one written word: vasuḥ (104) and vasumanāḥ (105). vasu-manas describes the person who has an excellent mind.",
+     "hi": "एक लिखे शब्द में दो नाम: वसुः (१०४) और वसुमनाः (१०५)। वसु-मनस् उस व्यक्ति का वर्णन है जिसका मन श्रेष्ठ है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Vasu, the Dweller: in whom all beings live and who lives in all", "hi": "वसु, सब भूतों के वासस्थान"},
+      "note": "sastry-1927 (name 104: 'The dweller'), swami-krishnananda and gita-press ('सत्र भूर्तोके वासस्थान', OCR) read vasu as dweller; sastry also as one of the eight Vasus."
+     },
+     {
+      "reading": {"en": "Vasumanas, whose mind is free of craving and dislike", "hi": "वसुमना, राग-द्वेष से रहित, उदार मनवाले"},
+      "note": "sastry-1927 name 105; swami-krishnananda 'great, unattached mind'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vasu", "mw-manas", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "सत्यः", "iast": "satyaḥ"}],
+    "components": [
+     {
+      "sa": "सत्य",
+      "iast": "satya",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सत्य", "iast": "satya"},
+      "sense": {"dict": "mw", "headword": "satya", "gloss": "true, real, actual, genuine"},
+      "meaning": {"en": "true", "hi": "सत्य"}
+     }
+    ],
+    "meaning": {"en": "Satya, the True One (i.e. Viṣṇu)", "hi": "सत्य, सत्यस्वरूप (अर्थात् विष्णु)"},
+    "epithet": true,
+    "alternatives": [
+     {"reading": {"en": "the Real, as opposed to the unreal: the Supreme Self", "hi": "परमात्मा, जो असत् से भिन्न सत् है"}, "note": "sastry-1927 name 106 ('Being Paramâtman, the reverse of the unreal')."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-satya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "सम", "iast": "sama"}, {"sa": "आत्मा", "iast": "ātmā"}, {"sa": "अ", "iast": "a"}, {"sa": "सम्मितः", "iast": "sammitaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "The a of sama and the ā of ātman merge into one long ā: sama + ātmā → samātmā.", "hi": "सम का 'अ' और आत्मा का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: सम + आत्मा → समात्मा।"}
+     },
+     {
+      "name": "savarṇadīrgha",
+      "rule": "ā + a → ā",
+      "explanation": {
+       "en": "The long ā ending samātmā swallows the a of asammitaḥ; the mark ऽ is written to show where that a was: samātmā + asammitaḥ → samātmā'sammitaḥ.",
+       "hi": "समात्मा का अन्तिम 'आ' असम्मितः के 'अ' को अपने में मिला लेता है; वह 'अ' कहाँ था, यह दिखाने के लिए ऽ लिखा जाता है: समात्मा + असम्मितः → समात्माऽसम्मितः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सम",
+      "iast": "sama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सम", "iast": "sama"},
+      "sense": {"dict": "mw", "headword": "sama", "gloss": "always the same, constant, unchanged, fair, impartial"},
+      "meaning": {"en": "even", "hi": "सम"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "the individual soul, self"},
+      "meaning": {"en": "self", "hi": "आत्मा"}
+     },
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"}, "meaning": {"en": "not", "hi": "न"}},
+     {
+      "sa": "सम्मित",
+      "iast": "sammita",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "मा", "iast": "mā", "gana": 2, "prefixes": ["sam"], "gloss": {"en": "to measure", "hi": "मापना"}},
+      "formation": "sam + √mā + kta (past participle)",
+      "sense": {"dict": "mw", "headword": "sammita", "gloss": "measured out, measured, meted"},
+      "meaning": {"en": "measured", "hi": "मापा हुआ"}
+     }
+    ],
+    "meaning": {"en": "Samātman, whose self is even (i.e. Viṣṇu), and Asammita, beyond all measure", "hi": "समात्मा, सम आत्मावाले (अर्थात् विष्णु), और असम्मित, जिन्हें मापा न जा सके"},
+    "literal": {"en": "whose self is even; not measured", "hi": "जिनका आत्मा सम है; जो मापा न गया"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one written word: samātmā (107) and asammitaḥ (108). The text is also divided samātmā sammitaḥ, 'measured' (see the story card).",
+     "hi": "एक लिखे शब्द में दो नाम: समात्मा (१०७) और असम्मितः (१०८)। इसे समात्मा सम्मितः, 'मापा हुआ', भी तोड़ा जाता है (कथा-कार्ड देखें)।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Samātman, whose mind is untouched by love or hatred; or who is the same Self in all beings", "hi": "समात्मा, सम्पूर्ण प्राणियों में एक आत्मारूप से विराजनेवाले"},
+      "note": "sastry-1927 name 107; gita-press name 107; swami-krishnananda 'mind is the same towards all beings'."
+     },
+     {
+      "reading": {"en": "Sammita, measured", "hi": "सम्मित, मापे हुए"},
+      "note": "Division samātmā sammitaḥ: mbh-critical-edition-13-135, mbh-kumbhakonam-13-254, sastry-1927 appendix; sastry-1927 name 108 gives both."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sama", "mw-atman", "mw-sammita", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "समः", "iast": "samaḥ"}],
+    "components": [
+     {
+      "sa": "सम",
+      "iast": "sama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सम", "iast": "sama"},
+      "sense": {"dict": "mw", "headword": "sama", "gloss": "always the same, constant, unchanged"},
+      "meaning": {"en": "same", "hi": "सम"}
+     }
+    ],
+    "meaning": {"en": "Sama, ever the same (i.e. Viṣṇu)", "hi": "सम, सदा एक-से (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "*Sama* is level ground, an even balance, something that stays the same. Tradition reads it as the One untouched by change at every moment.",
+     "hi": "*सम* समतल भूमि है, बराबर तुला, जो सदा एक-सा रहे। परम्परा इसे हर समय हर विकार से रहित मानती है।"
+    },
+    "alternatives": [
+     {"reading": {"en": "free from all change at all times", "hi": "सब समय समस्त विकारों से रहित"}, "note": "sastry-1927 name 109; gita-press name 109."},
+     {"reading": {"en": "ever with Lakṣmī (sa 'with' + mā 'Lakṣmī')", "hi": "सदा लक्ष्मी के साथ (स + मा)"}, "note": "sastry-1927 name 109, second explanation."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-sama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "अमोघः", "iast": "amoghaḥ"}],
+    "components": [
+     {
+      "sa": "अमोघ",
+      "iast": "amogha",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अमोघ", "iast": "amogha"},
+      "sense": {"dict": "mw", "headword": "amogha", "gloss": "unerring, unfailing, not vain"},
+      "meaning": {"en": "unfailing", "hi": "अचूक"}
+     }
+    ],
+    "meaning": {"en": "Amogha, the Unfailing (i.e. Viṣṇu)", "hi": "अमोघ, कभी व्यर्थ न जानेवाले (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "*Mogha* is 'in vain', and *a-mogha* its opposite: the arrow that never misses. Tradition says worship, praise or even remembering Him never goes in vain.",
+     "hi": "*मोघ* का अर्थ है 'व्यर्थ', और *अ-मोघ* उसका उलटा: वह बाण जो कभी नहीं चूकता। परम्परा कहती है कि उनकी पूजा, स्तुति या स्मरण कभी व्यर्थ नहीं जाता।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "whose worship never goes in vain; or whose will is never blocked", "hi": "पूजन, स्तवन या स्मरण किए जाने पर पूरा फल देनेवाले"},
+      "note": "sastry-1927 name 110; gita-press name 110; swami-krishnananda name 110."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-amogha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "पुण्डरीक", "iast": "puṇḍarīka"}, {"sa": "अक्षः", "iast": "akṣaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "The a of puṇḍarīka and the a of akṣa merge into one long ā: puṇḍarīka + akṣa → puṇḍarīkākṣa.", "hi": "पुण्डरीक का 'अ' और अक्ष का 'अ' मिलकर दीर्घ 'आ' बनते हैं: पुण्डरीक + अक्ष → पुण्डरीकाक्ष।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + v → o + v",
+      "explanation": {
+       "en": "After a, the final ḥ becomes o before the v of vṛṣakarmā: puṇḍarīkākṣaḥ + vṛṣakarmā → puṇḍarīkākṣo vṛṣakarmā.",
+       "hi": "'अ' के बाद का विसर्ग आगे के 'व' (वृषकर्मा) के कारण 'ओ' बन जाता है: पुण्डरीकाक्षः + वृषकर्मा → पुण्डरीकाक्षो वृषकर्मा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पुण्डरीक",
+      "iast": "puṇḍarīka",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "पुण्डरीक", "iast": "puṇḍarīka"},
+      "sense": {"dict": "mw", "headword": "puṇḍarīka", "gloss": "a lotus-flower (esp. a white lotus"},
+      "meaning": {"en": "lotus", "hi": "कमल"}
+     },
+     {
+      "sa": "अक्ष",
+      "iast": "akṣa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अक्ष", "iast": "akṣa"},
+      "sense": {"dict": "mw", "headword": "akṣa", "gloss": "the eye"},
+      "meaning": {"en": "eye", "hi": "नेत्र"}
+     }
+    ],
+    "meaning": {"en": "Puṇḍarīkākṣa, the Lotus-eyed (i.e. Viṣṇu)", "hi": "पुण्डरीकाक्ष, कमल-नयन (अर्थात् विष्णु)"},
+    "literal": {"en": "whose eyes are like white lotuses", "hi": "जिनके नेत्र श्वेत कमल-से हैं"},
+    "epithet": true,
+    "aside": {
+     "en": "The Lotus-eyed: a name already met in [verse 14](#v14-a3). Tradition also hears it as the One seen in the lotus of the heart.",
+     "hi": "कमल-नयन: यह नाम [श्लोक १४](#v14-a3) में आ चुका है। परम्परा इसे हृदय-कमल में दिखनेवाले के रूप में भी सुनती है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "who pervades, or is seen in, the lotus of the heart", "hi": "हृदय-कमल में व्याप्त या उसमें दिखनेवाले"},
+      "note": "sastry-1927 name 111, first explanation; lotus-like eyes given as the other."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-pundarikaksha", "mw-pundarika", "mw-aksha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "वृष", "iast": "vṛṣa"}, {"sa": "कर्मा", "iast": "karmā"}],
+    "components": [
+     {
+      "sa": "वृष",
+      "iast": "vṛṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वृष", "iast": "vṛṣa"},
+      "sense": {"dict": "mw", "headword": "vṛṣa", "gloss": "just or virtuous act, virtue, moral merit"},
+      "meaning": {"en": "righteousness", "hi": "धर्म"}
+     },
+     {
+      "sa": "कर्मन्",
+      "iast": "karman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to do", "hi": "करना"}},
+      "formation": "√kṛ + manin (action noun)",
+      "sense": {"dict": "mw", "headword": "karman", "gloss": "act, action, performance"},
+      "meaning": {"en": "deed", "hi": "कर्म"}
+     }
+    ],
+    "meaning": {"en": "Vṛṣakarman, whose deeds are righteous (i.e. Viṣṇu)", "hi": "वृषकर्मा, धर्ममय कर्मोंवाले (अर्थात् विष्णु)"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "acting like a bull, mighty in deeds", "hi": "बैल-से बलशाली कर्मोंवाले"}, "note": "mw-vrshakarman: 'acting like a bull (as Viṣṇu)'."}],
+    "confidence": "medium",
+    "sources": ["mw-vrshakarman", "mw-vrsha", "mw-karman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "वृष", "iast": "vṛṣa"}, {"sa": "आकृतिः", "iast": "ākṛtiḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "The a of vṛṣa and the ā of ākṛti merge into one long ā: vṛṣa + ākṛti → vṛṣākṛti.", "hi": "वृष का 'अ' और आकृति का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: वृष + आकृति → वृषाकृति।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "वृष",
+      "iast": "vṛṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वृष", "iast": "vṛṣa"},
+      "sense": {"dict": "mw", "headword": "vṛṣa", "gloss": "just or virtuous act, virtue, moral merit"},
+      "meaning": {"en": "righteousness", "hi": "धर्म"}
+     },
+     {
+      "sa": "आकृति",
+      "iast": "ākṛti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "prefixes": ["ā"], "gloss": {"en": "to make", "hi": "बनाना"}},
+      "formation": "ā + √kṛ + ktin (noun)",
+      "sense": {"dict": "mw", "headword": "ākṛti", "gloss": "form, figure, shape, appearance"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     }
+    ],
+    "meaning": {"en": "Vṛṣākṛti, whose very form is righteousness (i.e. Viṣṇu)", "hi": "वृषाकृति, धर्म ही जिनका रूप है (अर्थात् विष्णु)"},
+    "epithet": true,
+    "alternatives": [
+     {"reading": {"en": "bull-shaped", "hi": "बैल के आकार वाले"}, "note": "mw-vrshakrti: 'bull-shaped (applied to Viṣṇu)'."},
+     {
+      "reading": {"en": "who takes a body to establish dharma", "hi": "धर्म की स्थापना के लिए विग्रह धारण करनेवाले"},
+      "note": "sastry-1927 name 113 (citing Gītā 4.8); gita-press name 113; swami-krishnananda name 113."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vrshakrti", "mw-vrsha", "mw-akrti", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

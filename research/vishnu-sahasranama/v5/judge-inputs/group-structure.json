@@ -1,0 +1,272 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v5",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "अविकाराय", "iast": "avikārāya"},
+     {"id": "w2", "text": "शुद्धाय", "iast": "śuddhāya"},
+     {"id": "w3", "text": "नित्याय", "iast": "nityāya"},
+     {"id": "w4", "text": "परमात्मने", "iast": "paramātmane"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w5", "text": "सदैकरूपरूपाय", "iast": "sadaikarūparūpāya"}, {"id": "w6", "text": "विष्णवे", "iast": "viṣṇave"}, {"id": "w7", "text": "सर्वजिष्णवे", "iast": "sarvajiṣṇave"}],
+    "end": "॥ ५ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [{"id": "x1", "sa": "नमः", "iast": "namaḥ", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null, "meaning": {"en": "salutation; I bow", "hi": "नमस्कार है"}}],
+  "anvaya": ["p1", "p2", "p3", "p4", "p5", "p7", "p6", "x1"],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "a-vikāra",
+    "type": "bahuvrīhi",
+    "subtype": "nañ-bahuvrīhi",
+    "vigraha": "न विद्यते विकारः यस्य सः, तस्मै",
+    "meaning": {"en": "to Him who has no change", "hi": "उन को, जिनमें कोई विकार नहीं"}
+   },
+   "c2": {"members": ["w4"], "iast": "parama-ātman", "type": "karmadhāraya", "vigraha": "परमः चासौ आत्मा च, तस्मै", "meaning": {"en": "to the Supreme Self", "hi": "परम आत्मा को"}},
+   "c3": {
+    "members": ["w5"],
+    "iast": "sadā-eka-rūpa-rūpa",
+    "type": "bahuvrīhi",
+    "structure": "((sadā-(eka-rūpa))-rūpa)",
+    "vigraha": "सदा एकं रूपं यस्य तत् सदैकरूपम्, सदैकरूपं रूपं यस्य सः, तस्मै",
+    "meaning": {"en": "to Him whose nature is to be always of one form", "hi": "उन को, जिनका स्वरूप सदा एक ही रूप वाला है"}
+   },
+   "c4": {"members": ["w7"], "iast": "sarva-jiṣṇu", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "सर्वेषां जिष्णुः, तस्मै", "meaning": {"en": "to the winner over all", "hi": "सब को जीतने वाले को"}}
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "अविकाराय",
+    "iast": "avikārāya",
+    "morph": {"type": "subanta", "stem": {"sa": "अविकार", "iast": "avikāra"}, "gender": "masculine", "case": "dative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p6"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "शुद्धाय",
+    "iast": "śuddhāya",
+    "morph": {"type": "subanta", "stem": {"sa": "शुद्ध", "iast": "śuddha"}, "gender": "masculine", "case": "dative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p6"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "नित्याय",
+    "iast": "nityāya",
+    "morph": {"type": "subanta", "stem": {"sa": "नित्य", "iast": "nitya"}, "gender": "masculine", "case": "dative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p6"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "परमात्मने",
+    "iast": "paramātmane",
+    "morph": {"type": "subanta", "stem": {"sa": "परमात्मन्", "iast": "paramātman"}, "gender": "masculine", "case": "dative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p6"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "सदैकरूपरूपाय",
+    "iast": "sadaikarūparūpāya",
+    "morph": {"type": "subanta", "stem": {"sa": "सदैकरूपरूप", "iast": "sadaikarūparūpa"}, "gender": "masculine", "case": "dative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p6"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "विष्णवे",
+    "iast": "viṣṇave",
+    "morph": {"type": "subanta", "stem": {"sa": "विष्णु", "iast": "viṣṇu"}, "gender": "masculine", "case": "dative", "number": "singular"},
+    "role": "sampradāna",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "सर्वजिष्णवे",
+    "iast": "sarvajiṣṇave",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्वजिष्णु", "iast": "sarvajiṣṇu"}, "gender": "masculine", "case": "dative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p6"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "अविकार", "iast": "avikāra"}],
+    "components": [
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "विकार",
+      "iast": "vikāra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "prefixes": ["vi"], "gloss": {"en": "to make, to do", "hi": "करना"}},
+      "formation": "vi + √kṛ + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "vikāra", "gloss": "change of form or nature, alteration"},
+      "meaning": {"en": "change", "hi": "बदलाव"}
+     }
+    ],
+    "meaning": {"en": "(to Him, i.e. Viṣṇu) who never changes", "hi": "(उन को, अर्थात् विष्णु को) जो कभी नहीं बदलते"},
+    "literal": {"en": "to the one without change", "hi": "विकार-रहित को"},
+    "confidence": "medium",
+    "sources": ["mw-avikara", "mw-vikara", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "शुद्धाय", "iast": "śuddhāya"}],
+    "meaning": {"en": "(to Him, i.e. Viṣṇu) who is pure", "hi": "(उन को, अर्थात् विष्णु को) जो शुद्ध हैं"},
+    "aside": {"en": "*Śuddha* is pure as in clean, and also pure as in unmixed: nothing else blended in.", "hi": "*शुद्ध* यानी स्वच्छ, और यह भी कि जिसमें कुछ और मिला न हो।"},
+    "confidence": "high",
+    "sources": ["mw-shuddha", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "shiva-panchakshara-stotram/v1/w6"
+   },
+   "w3": {
+    "padaccheda": [{"sa": "नित्याय", "iast": "nityāya"}],
+    "meaning": {"en": "(to Him, i.e. Viṣṇu) who is eternal", "hi": "(उन को, अर्थात् विष्णु को) जो नित्य, अविनाशी हैं"},
+    "confidence": "high",
+    "sources": ["mw-nitya", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "shiva-panchakshara-stotram/v1/w5"
+   },
+   "w4": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "परम", "iast": "parama"}, {"sa": "आत्मने", "iast": "ātmane"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside the word, the final a of parama and the first ā of ātman merge into one long ā: parama + ātmane → paramātmane.",
+       "hi": "शब्द के भीतर परम का अन्तिम 'अ' और आत्मन् का 'आ' मिलकर एक दीर्घ 'आ' बन जाते हैं: परम + आत्मने → परमात्मने।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "परम",
+      "iast": "parama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "परम", "iast": "parama"},
+      "sense": {"dict": "mw", "headword": "parama", "gloss": "chief, highest, primary"},
+      "meaning": {"en": "highest", "hi": "परम"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "the soul, principle of life and sensation"},
+      "meaning": {"en": "self", "hi": "आत्मा"}
+     }
+    ],
+    "meaning": {"en": "to the Supreme Self, i.e. Viṣṇu", "hi": "परमात्मा को, अर्थात् विष्णु को"},
+    "aside": {"en": "*Parama* 'highest' and *ātman* 'self': not one self among many, but the Self above them all.", "hi": "*परम* 'सबसे ऊँचा' और *आत्मा*: अनेक आत्माओं में से एक नहीं, सबसे ऊपर की आत्मा।"},
+    "confidence": "high",
+    "sources": ["mw-paramatman", "mw-parama", "mw-atman", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "सदा", "iast": "sadā"}, {"sa": "एक", "iast": "eka"}, {"sa": "रूप", "iast": "rūpa"}, {"sa": "रूपाय", "iast": "rūpāya"}],
+    "sandhi": [
+     {
+      "name": "vṛddhi",
+      "rule": "ā + e → ai",
+      "explanation": {"en": "Inside the word, the final ā of sadā and the e of eka merge into ai: sadā + eka → sadaika.", "hi": "शब्द के भीतर सदा का अन्तिम 'आ' और एक का 'ए' मिलकर 'ऐ' बन जाते हैं: सदा + एक → सदैक।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "सदा",
+      "iast": "sadā",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "सदा", "iast": "sadā"},
+      "sense": {"dict": "mw", "headword": "sadā", "gloss": "always, ever, every time"},
+      "meaning": {"en": "always", "hi": "सदा"}
+     },
+     {
+      "sa": "एक",
+      "iast": "eka",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "एक", "iast": "eka"},
+      "sense": {"dict": "mw", "headword": "eka", "gloss": "one and the same, identical"},
+      "meaning": {"en": "one", "hi": "एक"}
+     },
+     {
+      "sa": "रूप",
+      "iast": "rūpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+      "sense": {"dict": "mw", "headword": "rūpa", "gloss": "form, shape, figure"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     },
+     {
+      "sa": "रूप",
+      "iast": "rūpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+      "sense": {"dict": "mw", "headword": "rūpa", "gloss": "nature, character, peculiarity"},
+      "meaning": {"en": "nature", "hi": "स्वभाव"}
+     }
+    ],
+    "meaning": {"en": "(to Him, i.e. Viṣṇu) whose form is always one and the same", "hi": "(उन को, अर्थात् विष्णु को) जिनका रूप सदा एक ही रहता है"},
+    "literal": {"en": "to Him whose nature is a form always one", "hi": "उन को, जिनका स्वभाव सदा एक रूप वाला है"},
+    "confidence": "high",
+    "sources": ["mw-sadaikaruparupa", "mw-sada", "mw-eka", "mw-rupa", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "विष्णवे", "iast": "viṣṇave"}],
+    "meaning": {"en": "to Viṣṇu", "hi": "विष्णु को"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram", "mahabharata-anushasana-149"],
+    "same_as": "vishnu-sahasranama/v4/w4"
+   },
+   "w7": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "जिष्णवे", "iast": "jiṣṇave"}],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     },
+     {
+      "sa": "जिष्णु",
+      "iast": "jiṣṇu",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "जि", "iast": "ji", "gana": 1, "gloss": {"en": "to win, to conquer", "hi": "जीतना"}},
+      "formation": "√ji + gsnu (one who does it by nature)",
+      "sense": {"dict": "mw", "headword": "jiṣṇu", "gloss": "victorious, triumphant, winning"},
+      "meaning": {"en": "winner", "hi": "विजेता"}
+     }
+    ],
+    "meaning": {"en": "(to Him, i.e. Viṣṇu) who wins over all", "hi": "(उन को, अर्थात् विष्णु को) जो सब पर विजय पाते हैं"},
+    "confidence": "high",
+    "sources": ["mw-jishnu", "mw-sarva", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

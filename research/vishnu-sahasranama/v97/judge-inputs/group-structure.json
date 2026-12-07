@@ -1,0 +1,455 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v97",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "अर्चिष्मानर्चितः", "iast": "arciṣmānarcitaḥ"},
+     {"id": "w2", "text": "कुम्भो", "iast": "kumbho"},
+     {"id": "w3", "text": "विशुद्धात्मा", "iast": "viśuddhātmā"},
+     {"id": "w4", "text": "विशोधनः", "iast": "viśodhanaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w5", "text": "अनिरुद्धोऽप्रतिरथः", "iast": "aniruddho'pratirathaḥ"}, {"id": "w6", "text": "प्रद्युम्नोऽमितविक्रमः", "iast": "pradyumno'mitavikramaḥ"}],
+    "end": "॥ ९७ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "सः",
+    "iast": "saḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2",
+    "meaning": {"en": "He (the One praised, i.e. Viṣṇu)", "hi": "वे (जिनकी स्तुति हो रही है, अर्थात् विष्णु)"}
+   },
+   {
+    "id": "x2",
+    "sa": "अस्ति",
+    "iast": "asti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "is", "hi": "हैं"}
+   }
+  ],
+  "anvaya": ["x1", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "x2"],
+  "compounds": {
+   "c1": {"members": ["w3"], "iast": "viśuddha-ātman", "type": "bahuvrīhi", "vigraha": "विशुद्धः आत्मा यस्य सः", "meaning": {"en": "He whose self is wholly pure", "hi": "जिनकी आत्मा परम शुद्ध है"}},
+   "c2": {"members": ["w5"], "iast": "a-niruddha", "type": "nañ-tatpuruṣa", "vigraha": "न निरुद्धः", "meaning": {"en": "not held back", "hi": "जो रोका न जा सके"}},
+   "c3": {
+    "members": ["w5"],
+    "iast": "a-pratiratha",
+    "type": "bahuvrīhi",
+    "vigraha": "न विद्यते प्रतिरथः यस्य सः",
+    "meaning": {"en": "He who has no warrior to face Him", "hi": "जिनके सामने कोई प्रतिद्वन्द्वी योद्धा नहीं"}
+   },
+   "c4": {"members": ["w6"], "iast": "pra-dyumna", "type": "bahuvrīhi", "vigraha": "प्रकृष्टं द्युम्नं यस्य सः", "meaning": {"en": "He whose glory surpasses all", "hi": "जिनका तेज सबसे बढ़कर है"}},
+   "c5": {"members": ["w6"], "iast": "amita-vikrama", "type": "bahuvrīhi", "vigraha": "अमितः विक्रमः यस्य सः", "meaning": {"en": "He whose might has no measure", "hi": "जिनके पराक्रम की कोई सीमा नहीं"}}
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "अर्चिष्मान्",
+    "iast": "arciṣmān",
+    "morph": {"type": "subanta", "stem": {"sa": "अर्चिष्मत्", "iast": "arciṣmat"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "अर्चितः",
+    "iast": "arcitaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "अर्चित", "iast": "arcita"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "अर्च्", "iast": "arc", "gana": 1}, "prefixes": [], "suffix": "kta"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "कुम्भः",
+    "iast": "kumbhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "कुम्भ", "iast": "kumbha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "विशुद्धात्मा",
+    "iast": "viśuddhātmā",
+    "morph": {"type": "subanta", "stem": {"sa": "विशुद्धात्मन्", "iast": "viśuddhātman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "विशोधनः",
+    "iast": "viśodhanaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "विशोधन", "iast": "viśodhana"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "शुध्", "iast": "śudh", "gana": 4}, "prefixes": ["vi"], "suffix": "lyu"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "अनिरुद्धः",
+    "iast": "aniruddhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अनिरुद्ध", "iast": "aniruddha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w5"],
+    "sa": "अप्रतिरथः",
+    "iast": "apratirathaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अप्रतिरथ", "iast": "apratiratha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "प्रद्युम्नः",
+    "iast": "pradyumnaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "प्रद्युम्न", "iast": "pradyumna"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w6"],
+    "sa": "अमितविक्रमः",
+    "iast": "amitavikramaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अमितविक्रम", "iast": "amitavikrama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "अर्चिष्मान्", "iast": "arciṣmān"}, {"sa": "अर्चितः", "iast": "arcitaḥ"}],
+    "components": [
+     {
+      "sa": "अर्चिष्मत्",
+      "iast": "arciṣmat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अर्चिस्", "iast": "arcis"},
+      "formation": "arcis 'ray of light' + matup (having)",
+      "sense": {"dict": "mw", "headword": "arciṣmat", "gloss": "brilliant, resplendent"},
+      "meaning": {"en": "shining", "hi": "तेजोमय"}
+     },
+     {
+      "sa": "अर्चित",
+      "iast": "arcita",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "अर्च्", "iast": "arc", "gana": 1, "gloss": {"en": "to honour, to worship", "hi": "पूजना"}},
+      "formation": "√arc + kta (past participle)",
+      "sense": {"dict": "mw", "headword": "arcita", "gloss": "honoured, worshipped, respected, saluted"},
+      "meaning": {"en": "worshipped", "hi": "पूजित"}
+     }
+    ],
+    "meaning": {"en": "Arciṣmān, the Shining One, and Arcita, the Worshipped One, i.e. Viṣṇu", "hi": "अर्चिष्मान्, तेजोमय, और अर्चित, पूजित, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one written word: arciṣmān (633) and arcitaḥ (634). The n of arciṣmān simply runs on into the a of arcitaḥ.",
+     "hi": "एक लिखे शब्द में दो नाम: अर्चिष्मान् (६३३) और अर्चितः (६३४)। अर्चिष्मान् का 'न्' सीधे अर्चितः के 'अ' से जुड़ जाता है।"
+    },
+    "aside": {
+     "en": "Both names grow from *arc*, which means to shine and also to honour. *Arciṣmān* is full of rays of light (*arcis*); *arcita* is the One who is honoured and worshipped.",
+     "hi": "दोनों नाम *अर्च्* से बने हैं, जिसका अर्थ चमकना भी है और आदर करना भी। *अर्चिष्मान्* प्रकाश की किरणों (*अर्चिस्*) से भरे हैं; *अर्चित* वे हैं जिनका आदर और पूजन होता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Arciṣmān, by whose rays the sun, the moon and the other lights shine", "hi": "जिनकी किरणों से सूर्य, चन्द्र आदि सब ज्योतियाँ चमकती हैं"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 633 ('He by whose radiance the Sun and others shine'); swami-krishnananda-vishnu-sahasranama name 633; gita-press-vishnu-sahasranama-hindi name 633. The traditional explanation."
+     },
+     {
+      "reading": {"en": "Arcita, worshipped even by Brahmā and the gods whom all the worlds worship", "hi": "समस्त लोकों के पूज्य ब्रह्मा आदि से भी पूजे जानेवाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 634; swami-krishnananda-vishnu-sahasranama name 634; gita-press-vishnu-sahasranama-hindi name 634. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-arcishmat", "mw-arcis", "mw-arcita", "mw-arc", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "कुम्भः", "iast": "kumbhaḥ"}],
+    "sandhi": [
+     {
+      "name": "utva + guṇa",
+      "rule": "aḥ + v → o + v",
+      "explanation": {
+       "en": "The final -aḥ of kumbhaḥ becomes o before the soft v of viśuddhātmā (next word): kumbhaḥ + viśuddhātmā → kumbho viśuddhātmā.",
+       "hi": "कुम्भः का अन्तिम '-अः' आगे के कोमल 'व' (विशुद्धात्मा) के कारण 'ओ' बन जाता है: कुम्भः + विशुद्धात्मा → कुम्भो विशुद्धात्मा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "कुम्भ",
+      "iast": "kumbha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "कुम्भ", "iast": "kumbha"},
+      "sense": {"dict": "mw", "headword": "kumbha", "gloss": "a jar, pitcher, water-pot, ewer"},
+      "meaning": {"en": "jar", "hi": "घड़ा"}
+     }
+    ],
+    "meaning": {"en": "Kumbha, the Jar, i.e. Viṣṇu", "hi": "कुम्भ, घड़ा, अर्थात् विष्णु"},
+    "literal": {"en": "a pot, a jar", "hi": "घड़ा, कलश"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He in whom everything is held, as in a jar", "hi": "घड़े की भाँति सबके निवास-स्थान"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 635 ('As everything is contained in Him as in the pot'); swami-krishnananda-vishnu-sahasranama name 635; gita-press-vishnu-sahasranama-hindi name 635 (घटकी भाँति सबके निवासस्थान). The traditional explanation."
+     },
+     {
+      "reading": {"en": "He who shines (bha) at Puṣkara and the other holy places (ku)", "hi": "पुष्कर आदि तीर्थों (कु) में प्रकाशित होनेवाले (भ)"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 635, the later Vya. passage ('Ku Pushkara and other places of pilgrimage and Bha: He shines'). A further traditional reading."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-kumbha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "विशुद्ध", "iast": "viśuddha"}, {"sa": "आत्मा", "iast": "ātmā"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside the name, the final a of viśuddha and the ā of ātmā merge into one long ā: viśuddha + ātmā → viśuddhātmā.",
+       "hi": "नाम के भीतर विशुद्ध का अन्तिम 'अ' और आत्मा का 'आ' मिलकर एक दीर्घ 'आ' बन जाते हैं: विशुद्ध + आत्मा → विशुद्धात्मा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विशुद्ध",
+      "iast": "viśuddha",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "शुध्", "iast": "śudh", "gana": 4, "prefixes": ["vi"], "gloss": {"en": "to become pure", "hi": "शुद्ध होना"}},
+      "formation": "vi + √śudh + kta (past participle)",
+      "sense": {"dict": "mw", "headword": "viśuddha", "gloss": "completely cleansed or purified, clean, clear, pure"},
+      "meaning": {"en": "pure", "hi": "शुद्ध"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "the individual soul, self"},
+      "meaning": {"en": "self", "hi": "आत्मा"}
+     }
+    ],
+    "meaning": {"en": "Viśuddhātmā, He whose self is wholly pure, i.e. Viṣṇu", "hi": "विशुद्धात्मा, जिनकी आत्मा परम शुद्ध है, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Pure, then purifier: *vi-śuddha* is wholly cleansed, and the next name, *vi-śodhana*, is the One who makes clean. Both grow from *śudh*, 'to be pure'.",
+     "hi": "पहले शुद्ध, फिर शुद्ध करनेवाले: *वि-शुद्ध* यानी पूरी तरह निर्मल, और अगला नाम *वि-शोधन* यानी जो निर्मल करते हैं। दोनों *शुध्*, 'शुद्ध होना', से बने हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who is pure because He is beyond the three qualities (sattva, rajas and tamas)", "hi": "सत्त्व, रज और तम, तीनों गुणों से परे होने के कारण परम शुद्ध"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 636 ('Being free from the three qualities'); swami-krishnananda-vishnu-sahasranama name 636. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vishuddha", "mw-atman", "mw-shudh", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "विशोधनः", "iast": "viśodhanaḥ"}],
+    "components": [
+     {
+      "sa": "विशोधन",
+      "iast": "viśodhana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "शुध्", "iast": "śudh", "gana": 4, "prefixes": ["vi"], "gloss": {"en": "to make pure", "hi": "शुद्ध करना"}},
+      "formation": "vi + √śudh (in its 'make pure' form) + lyu (the one who does it)",
+      "sense": {"dict": "mw", "headword": "viśodhana", "gloss": "cleansing, purging, washing away; N. of Viṣṇu"},
+      "meaning": {"en": "purifier", "hi": "शोधक"}
+     }
+    ],
+    "meaning": {"en": "Viśodhana, the Purifier, i.e. Viṣṇu", "hi": "विशोधन, शुद्ध करनेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {"en": "The One who makes clean. Tradition says He washes away sins at the mere remembering of Him.", "hi": "जो निर्मल कर देते हैं। परम्परा कहती है कि वे केवल स्मरण से ही पापों को धो देते हैं।"},
+    "alternatives": [
+     {
+      "reading": {"en": "He who destroys all sins by mere remembrance of Him", "hi": "स्मरण मात्र से सब पापों का नाश करके भक्तों का मन शुद्ध करनेवाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 637 ('Of sins by mere remembrance of Him'); swami-krishnananda-vishnu-sahasranama name 637; gita-press-vishnu-sahasranama-hindi name 637. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vishodhana", "mw-shudh", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "अनिरुद्धः", "iast": "aniruddhaḥ"}, {"sa": "अप्रतिरथः", "iast": "apratirathaḥ"}],
+    "sandhi": [
+     {
+      "name": "utva + guṇa + pūrvarūpa",
+      "rule": "aḥ + a → o + ऽ",
+      "explanation": {
+       "en": "The final -aḥ of aniruddhaḥ becomes o before the a of apratirathaḥ, and that a then merges into the o, marked in writing by ऽ: aniruddhaḥ + apratirathaḥ → aniruddho'pratirathaḥ.",
+       "hi": "अनिरुद्धः का अन्तिम '-अः' आगे के 'अ' (अप्रतिरथः) से पहले 'ओ' बन जाता है, और वह 'अ' फिर 'ओ' में मिल जाता है, जिसे लिखने में ऽ से दिखाते हैं: अनिरुद्धः + अप्रतिरथः → अनिरुद्धोऽप्रतिरथः।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "निरुद्ध",
+      "iast": "niruddha",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "रुध्", "iast": "rudh", "gana": 7, "prefixes": ["ni"], "gloss": {"en": "to hold back, to stop", "hi": "रोकना"}},
+      "formation": "ni + √rudh + kta (past participle)",
+      "meaning": {"en": "held back", "hi": "रोका हुआ"}
+     },
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "without", "hi": "रहित"}},
+     {
+      "sa": "प्रतिरथ",
+      "iast": "pratiratha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "प्रतिरथ", "iast": "pratiratha"},
+      "sense": {"dict": "mw", "headword": "pratiratha", "gloss": "an opposite fighter in a war-chariot, an adversary in war"},
+      "meaning": {"en": "rival", "hi": "प्रतिद्वन्द्वी"}
+     }
+    ],
+    "meaning": {
+     "en": "Aniruddha, He whom no one can hold back, and Apratiratha, He whom no warrior can face, i.e. Viṣṇu",
+     "hi": "अनिरुद्ध, जिन्हें कोई रोक नहीं सकता, और अप्रतिरथ, जिनके सामने कोई योद्धा नहीं टिकता, अर्थात् विष्णु"
+    },
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one written word: aniruddhaḥ (638) and apratirathaḥ (639). Each is a small compound with 'not' in front.",
+     "hi": "एक लिखे शब्द में दो नाम: अनिरुद्धः (६३८) और अप्रतिरथः (६३९)। दोनों छोटे समास हैं, जिनके आगे 'न' लगा है।"
+    },
+    "aside": {
+     "en": "*Aniruddha*, the One no one can hold back, came before ([verse 49](#v49-a2)). *Prati-ratha* is the warrior in the chariot facing yours; *a-pratiratha* has no such match.",
+     "hi": "*अनिरुद्ध*, जिन्हें कोई रोक नहीं सकता, पहले भी आए थे ([श्लोक ४९](#v49-a2))। *प्रति-रथ* वह योद्धा है जिसका रथ आपके सामने हो; *अ-प्रतिरथ* का ऐसा कोई जोड़ नहीं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Aniruddha, the last of the Lord's four forms (vyūha)", "hi": "चतुर्व्यूह में अनिरुद्ध-रूप"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 638 ('The fourth of the four Vythas'); swami-krishnananda-vishnu-sahasranama name 638; gita-press-vishnu-sahasranama-hindi name 638. The traditional explanation."
+     },
+     {
+      "reading": {"en": "Apratiratha, He who has no enemy to stand against Him", "hi": "जिनका कोई प्रतिपक्षी नहीं"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 639 ('Without enemy'); swami-krishnananda-vishnu-sahasranama name 639; gita-press-vishnu-sahasranama-hindi name 639 (प्रतिपक्षसे रहित)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-aniruddha", "mw-rudh", "mw-apratiratha", "mw-pratiratha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "प्रद्युम्नः", "iast": "pradyumnaḥ"}, {"sa": "अमितविक्रमः", "iast": "amitavikramaḥ"}],
+    "sandhi": [
+     {
+      "name": "utva + guṇa + pūrvarūpa",
+      "rule": "aḥ + a → o + ऽ",
+      "explanation": {
+       "en": "The final -aḥ of pradyumnaḥ becomes o before the a of amitavikramaḥ, and that a then merges into the o, marked in writing by ऽ: pradyumnaḥ + amitavikramaḥ → pradyumno'mitavikramaḥ.",
+       "hi": "प्रद्युम्नः का अन्तिम '-अः' आगे के 'अ' (अमितविक्रमः) से पहले 'ओ' बन जाता है, और वह 'अ' फिर 'ओ' में मिल जाता है, जिसे लिखने में ऽ से दिखाते हैं: प्रद्युम्नः + अमितविक्रमः → प्रद्युम्नोऽमितविक्रमः।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "प्र", "iast": "pra", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "प्र", "iast": "pra"}, "meaning": {"en": "surpassing", "hi": "श्रेष्ठ"}},
+     {
+      "sa": "द्युम्न",
+      "iast": "dyumna",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "द्युम्न", "iast": "dyumna"},
+      "sense": {"dict": "mw", "headword": "dyumna", "gloss": "splendour, glory, majesty, power, strength"},
+      "meaning": {"en": "glory", "hi": "तेज"}
+     },
+     {
+      "sa": "अमित",
+      "iast": "amita",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अमित", "iast": "amita"},
+      "sense": {"dict": "mw", "headword": "amita", "gloss": "unmeasured, boundless, infinite"},
+      "meaning": {"en": "boundless", "hi": "असीम"}
+     },
+     {
+      "sa": "विक्रम",
+      "iast": "vikrama",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "क्रम्", "iast": "kram", "gana": 1, "prefixes": ["vi"], "gloss": {"en": "to stride", "hi": "डग भरना"}},
+      "formation": "vi + √kram + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "vikrama", "gloss": "a step, stride; valour, courage, heroism, power, strength"},
+      "meaning": {"en": "might", "hi": "पराक्रम"}
+     }
+    ],
+    "meaning": {
+     "en": "Pradyumna, He whose glory surpasses all, and Amitavikrama, He whose might has no measure, i.e. Viṣṇu",
+     "hi": "प्रद्युम्न, जिनका तेज सबसे बढ़कर है, और अमितविक्रम, जिनके पराक्रम की कोई सीमा नहीं, अर्थात् विष्णु"
+    },
+    "epithet": true,
+    "notes": {"en": "Two names in one written word: pradyumnaḥ (640) and amitavikramaḥ (641).", "hi": "एक लिखे शब्द में दो नाम: प्रद्युम्नः (६४०) और अमितविक्रमः (६४१)।"},
+    "aside": {
+     "en": "*Vikrama* is a stride, and also courage; *amita* is 'unmeasured'. So *Amita-vikrama* is the One whose might, like His strides ([verse 38](#v38-a2)), has no measure.",
+     "hi": "*विक्रम* डग भी है और पराक्रम भी; *अमित* यानी 'जिसे नापा न जा सके'। तो *अमित-विक्रम* वे हैं जिनका पराक्रम, उनके डगों की तरह ([श्लोक ३८](#v38-a2)), किसी नाप में नहीं आता।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Pradyumna, He whose wealth is of the highest kind", "hi": "परम श्रेष्ठ, अपार धन से युक्त"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 640 ('Very wealthy'); swami-krishnananda-vishnu-sahasranama name 640 ('One whose Dyumna (wealth) is of a superior and sacred order'); gita-press-vishnu-sahasranama-hindi name 640. The traditional explanation."
+     },
+     {
+      "reading": {"en": "Pradyumna, one of the Lord's four forms (vyūha)", "hi": "चतुर्व्यूह में प्रद्युम्न-रूप"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 640 ('Or one of the four Vyahas'); swami-krishnananda-vishnu-sahasranama name 640; gita-press-vishnu-sahasranama-hindi name 640."
+     },
+     {
+      "reading": {"en": "Amitavikrama, whose power nothing can affect or block", "hi": "जिनके पराक्रम को कोई रोक न सके"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 641 ('Or of unaffected power'); swami-krishnananda-vishnu-sahasranama name 641 ('whose courage cannot be obstructed by anyone')."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-pradyumna",
+     "mw-dyumna",
+     "mw-amitavikrama",
+     "mw-amita",
+     "mw-vikrama",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   }
+  }
+ }
+}

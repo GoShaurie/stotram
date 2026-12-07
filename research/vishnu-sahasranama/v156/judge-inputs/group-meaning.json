@@ -1,0 +1,446 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v156",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "योगो", "iast": "yogo"},
+     {"id": "w2", "text": "ज्ञानं", "iast": "jñānaṃ"},
+     {"id": "w3", "text": "तथा", "iast": "tathā"},
+     {"id": "w4", "text": "साङ्ख्यं", "iast": "sāṅkhyaṃ"},
+     {"id": "w5", "text": "विद्याः", "iast": "vidyāḥ"},
+     {"id": "w6", "text": "शिल्पादिकर्म", "iast": "śilpādikarma"},
+     {"id": "w7", "text": "च", "iast": "ca"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w8", "text": "वेदाः", "iast": "vedāḥ"},
+     {"id": "w9", "text": "शास्त्राणि", "iast": "śāstrāṇi"},
+     {"id": "w10", "text": "विज्ञानमेतत्सर्वं", "iast": "vijñānametatsarvaṃ"},
+     {"id": "w11", "text": "जनार्दनात्", "iast": "janārdanāt"}
+    ],
+    "end": "॥ १५६ ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w6"],
+    "iast": "śilpa-ādi-karma",
+    "type": "karmadhāraya",
+    "structure": "((śilpa-ādi)-karman)",
+    "vigraha": "शिल्पम् आदिः यस्य तत् शिल्पादि, शिल्पादि च तत् कर्म च शिल्पादिकर्म",
+    "meaning": {"en": "work of every kind, beginning with the crafts", "hi": "शिल्प से आरम्भ होने वाला हर प्रकार का कर्म"},
+    "note": {
+     "en": "śilpa 'craft' + ādi 'beginning': 'that which begins with craft', i.e. crafts and the like. This describes karman, 'work': work such as the crafts, and the rest.",
+     "hi": "शिल्प 'कला' + आदि 'आरम्भ': 'जिसका आरम्भ शिल्प से है', यानी शिल्प आदि। यह कर्म का वर्णन करता है: शिल्प जैसे काम, और बाकी सब।"
+    }
+   },
+   "c2": {"members": ["w11"], "iast": "jana-ardana", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "जनानाम् अर्दनः जनार्दनः", "meaning": {"en": "the stirrer of people", "hi": "लोगों को झकझोरने वाले"}}
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "योगः",
+    "iast": "yogaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "योग", "iast": "yoga"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p11"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "ज्ञानम्",
+    "iast": "jñānam",
+    "morph": {"type": "subanta", "stem": {"sa": "ज्ञान", "iast": "jñāna"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p11"
+   },
+   {"id": "p3", "words": ["w3"], "sa": "तथा", "iast": "tathā", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "साङ्ख्यम्",
+    "iast": "sāṅkhyam",
+    "morph": {"type": "subanta", "stem": {"sa": "साङ्ख्य", "iast": "sāṅkhya"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p11"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "विद्याः",
+    "iast": "vidyāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "विद्या", "iast": "vidyā"}, "gender": "feminine", "case": "nominative", "number": "plural"},
+    "role": "samānādhikaraṇa",
+    "head": "p11"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "शिल्पादिकर्म",
+    "iast": "śilpādikarma",
+    "morph": {"type": "subanta", "stem": {"sa": "शिल्पादिकर्मन्", "iast": "śilpādikarman"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p11"
+   },
+   {"id": "p7", "words": ["w7"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "वेदाः",
+    "iast": "vedāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वेद", "iast": "veda"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "samānādhikaraṇa",
+    "head": "p11"
+   },
+   {
+    "id": "p9",
+    "words": ["w9"],
+    "sa": "शास्त्राणि",
+    "iast": "śāstrāṇi",
+    "morph": {"type": "subanta", "stem": {"sa": "शास्त्र", "iast": "śāstra"}, "gender": "neuter", "case": "nominative", "number": "plural"},
+    "role": "samānādhikaraṇa",
+    "head": "p11"
+   },
+   {
+    "id": "p10",
+    "words": ["w10"],
+    "sa": "विज्ञानम्",
+    "iast": "vijñānam",
+    "morph": {"type": "subanta", "stem": {"sa": "विज्ञान", "iast": "vijñāna"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p11"
+   },
+   {
+    "id": "p11",
+    "words": ["w10"],
+    "sa": "एतत्",
+    "iast": "etat",
+    "morph": {"type": "subanta", "stem": {"sa": "एतद्", "iast": "etad"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x1"
+   },
+   {
+    "id": "p12",
+    "words": ["w10"],
+    "sa": "सर्वम्",
+    "iast": "sarvam",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्व", "iast": "sarva"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p11"
+   },
+   {
+    "id": "p13",
+    "words": ["w11"],
+    "sa": "जनार्दनात्",
+    "iast": "janārdanāt",
+    "morph": {"type": "subanta", "stem": {"sa": "जनार्दन", "iast": "janārdana"}, "gender": "masculine", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "योगः", "iast": "yogaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + j → o + j",
+      "explanation": {
+       "en": "The final -aḥ of yogaḥ becomes -o before the j of jñānam (next word): yogaḥ + jñānam → yogo jñānam.",
+       "hi": "योगः का अन्तिम '-अः' आगे के 'ज' (ज्ञानम्) से पहले '-ओ' बन जाता है: योगः + ज्ञानम् → योगो ज्ञानम्।"
+      }
+     }
+    ],
+    "meaning": {"en": "yoga, the discipline of meditation", "hi": "योग, ध्यान का अभ्यास"},
+    "confidence": "high",
+    "sources": ["mw-yoga", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v32/w1"
+   },
+   "w2": {
+    "padaccheda": [{"sa": "ज्ञानम्", "iast": "jñānam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of jñānam becomes the nasal dot (ṃ) before the t of tathā (next word): jñānam + tathā → jñānaṃ tathā.",
+       "hi": "ज्ञानम् का अन्तिम 'म्' आगे के 'त' (तथा) से पहले अनुस्वार (ं) बन जाता है: ज्ञानम् + तथा → ज्ञानं तथा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "ज्ञान",
+      "iast": "jñāna",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "ज्ञा", "iast": "jñā", "gana": 9, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "√jñā + lyuṭ (action noun)",
+      "sense": {"dict": "mw", "headword": "jñāna", "gloss": "knowing, becoming acquainted with, knowledge"},
+      "meaning": {"en": "knowledge", "hi": "ज्ञान"}
+     }
+    ],
+    "meaning": {"en": "knowledge", "hi": "ज्ञान"},
+    "confidence": "high",
+    "sources": ["mw-jnana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "तथा", "iast": "tathā"}],
+    "meaning": {"en": "and likewise", "hi": "और, उसी प्रकार"},
+    "confidence": "high",
+    "sources": ["mw-tatha", "mbh-critical-edition-13-135", "wikisource-vishnu-sahasranama-stotram"],
+    "same_as": "vishnu-sahasranama/v20/w6"
+   },
+   "w4": {
+    "padaccheda": [{"sa": "साङ्ख्यम्", "iast": "sāṅkhyam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of sāṅkhyam becomes the nasal dot (ṃ) before the v of vidyāḥ (next word): sāṅkhyam + vidyāḥ → sāṅkhyaṃ vidyāḥ.",
+       "hi": "साङ्ख्यम् का अन्तिम 'म्' आगे के 'व' (विद्याः) से पहले अनुस्वार (ं) बन जाता है: साङ्ख्यम् + विद्याः → साङ्ख्यं विद्याः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "साङ्ख्य",
+      "iast": "sāṅkhya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सङ्ख्या", "iast": "saṅkhyā"},
+      "formation": "saṅkhyā ('reckoning') + aṇ ('relating to')",
+      "sense": {"dict": "mw", "headword": "sāṃkhya", "gloss": "N. of one of the three great divisions of Hindū philosophy"},
+      "meaning": {"en": "Sāṅkhya", "hi": "सांख्य"}
+     }
+    ],
+    "meaning": {"en": "Sāṅkhya, the teaching that reckons up the elements of reality", "hi": "सांख्य, वह दर्शन जो सत्य के तत्त्वों को गिनाता है"},
+    "confidence": "high",
+    "sources": ["mw-saamkhya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "विद्याः", "iast": "vidyāḥ"}],
+    "components": [
+     {
+      "sa": "विद्या",
+      "iast": "vidyā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 2, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "√vid + kyap, feminine -ā",
+      "sense": {"dict": "mw", "headword": "vidyā", "gloss": "knowledge, science, learning, scholarship, philosophy"},
+      "meaning": {"en": "learning", "hi": "विद्या"}
+     }
+    ],
+    "meaning": {"en": "the branches of learning, the sciences", "hi": "विद्याएँ, ज्ञान की शाखाएँ"},
+    "confidence": "high",
+    "sources": ["mw-vidya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "शिल्प", "iast": "śilpa"}, {"sa": "आदि", "iast": "ādi"}, {"sa": "कर्म", "iast": "karma"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside the word, the a of śilpa and the ā of ādi merge into one long ā: śilpa + ādi → śilpādi.",
+       "hi": "शब्द के भीतर शिल्प का 'अ' और आदि का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: शिल्प + आदि → शिल्पादि।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "शिल्प",
+      "iast": "śilpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "शिल्प", "iast": "śilpa"},
+      "sense": {"dict": "mw", "headword": "śilpa", "gloss": "any manual art or craft, any handicraft"},
+      "meaning": {"en": "craft", "hi": "शिल्प"}
+     },
+     {
+      "sa": "आदि",
+      "iast": "ādi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+      "sense": {"dict": "mw", "headword": "ādi", "gloss": "beginning with, et cetera, and so on"},
+      "meaning": {"en": "and the rest", "hi": "आदि"}
+     },
+     {
+      "sa": "कर्मन्",
+      "iast": "karman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to do, to make", "hi": "करना"}},
+      "formation": "√kṛ + manin (action noun)",
+      "sense": {"dict": "mw", "headword": "karman", "gloss": "act, action, performance, business"},
+      "meaning": {"en": "work", "hi": "कर्म"}
+     }
+    ],
+    "meaning": {"en": "crafts and every other kind of work", "hi": "शिल्प आदि कर्म, हाथ के हुनर और हर प्रकार का काम"},
+    "literal": {"en": "work beginning with crafts", "hi": "शिल्प से आरम्भ होने वाला कर्म"},
+    "notes": {
+     "en": "Some texts of the Mahābhārata read śilpāni karma ca, 'the crafts, and work', as two separate words; the sense hardly changes.",
+     "hi": "महाभारत के कुछ पाठों में 'शिल्पानि कर्म च', 'शिल्प, और कर्म', दो अलग शब्द हैं; अर्थ में लगभग कोई अन्तर नहीं।"
+    },
+    "alternatives": [
+     {"reading": {"en": "all the mechanical arts", "hi": "सभी यान्त्रिक कलाएँ"}, "note": "sastry-1927 English for MBh 139: 'all mechanical arts'; krishnananda: 'arts, crafts'."},
+     {
+      "reading": {"en": "the crafts, and work (or rites)", "hi": "शिल्प, और कर्म (या कर्मकाण्ड)"},
+      "note": "mbh-critical-edition-13-135 reads śilpāni karma ca; mw-karman also gives 'any religious act or rite'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shilpa", "mw-adi", "mw-karman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "च", "iast": "ca"}],
+    "meaning": {"en": "and, as well", "hi": "और, भी"},
+    "confidence": "high",
+    "sources": ["mbh-critical-edition-13-135", "wikisource-vishnu-sahasranama-stotram", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v7/w4"
+   },
+   "w8": {
+    "padaccheda": [{"sa": "वेदाः", "iast": "vedāḥ"}],
+    "components": [
+     {
+      "sa": "वेद",
+      "iast": "veda",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 2, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "√vid + ghañ",
+      "sense": {"dict": "mw", "headword": "veda", "gloss": "knowledge, true or sacred knowledge or lore"},
+      "meaning": {"en": "Veda", "hi": "वेद"}
+     }
+    ],
+    "meaning": {"en": "the Vedas", "hi": "वेद"},
+    "confidence": "high",
+    "sources": ["mw-veda", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "शास्त्राणि", "iast": "śāstrāṇi"}],
+    "components": [
+     {
+      "sa": "शास्त्र",
+      "iast": "śāstra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "शास्", "iast": "śās", "gana": 2, "gloss": {"en": "to teach, to instruct", "hi": "सिखाना, उपदेश देना"}},
+      "formation": "√śās + ṣṭran (means of teaching)",
+      "sense": {"dict": "mw", "headword": "śāstra", "gloss": "teaching, instruction; any religious or scientific treatise"},
+      "meaning": {"en": "teaching", "hi": "शास्त्र"}
+     }
+    ],
+    "meaning": {"en": "the śāstras, the books of teaching", "hi": "शास्त्र, उपदेश के ग्रन्थ"},
+    "confidence": "high",
+    "sources": ["mw-shaastra", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "विज्ञानम्", "iast": "vijñānam"}, {"sa": "एतत्", "iast": "etat"}, {"sa": "सर्वम्", "iast": "sarvam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of sarvam becomes the nasal dot (ṃ) before the j of janārdanāt (next word): sarvam + janārdanāt → sarvaṃ janārdanāt. Before a vowel the m stays: vijñānam + etat → vijñānametat.",
+       "hi": "सर्वम् का अन्तिम 'म्' आगे के 'ज' (जनार्दनात्) से पहले अनुस्वार (ं) बन जाता है: सर्वम् + जनार्दनात् → सर्वं जनार्दनात्। स्वर से पहले 'म्' बना रहता है: विज्ञानम् + एतत् → विज्ञानमेतत्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विज्ञान",
+      "iast": "vijñāna",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "ज्ञा", "iast": "jñā", "gana": 9, "prefixes": ["vi"], "gloss": {"en": "to discern, to understand", "hi": "पहचानना, समझना"}},
+      "formation": "vi + √jñā + lyuṭ (action noun)",
+      "sense": {"dict": "mw", "headword": "vijñāna", "gloss": "the act of distinguishing or discerning, understanding"},
+      "meaning": {"en": "understanding", "hi": "समझ"}
+     },
+     {"sa": "एतद्", "iast": "etad", "pos": "pronoun", "root": {"kind": "pratipadika", "sa": "एतद्", "iast": "etad"}, "meaning": {"en": "this", "hi": "यह"}},
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     }
+    ],
+    "meaning": {"en": "understanding: all this (everything just listed)", "hi": "विज्ञान (गहरी समझ): यह सब (ऊपर गिनाई हर चीज़)"},
+    "notes": {
+     "en": "Three words written as one. vijñānam closes the list; etat sarvam, 'all this', sums up every item before it and is what 'springs from Janārdana'.",
+     "hi": "तीन शब्द एक साथ लिखे गए हैं। विज्ञानम् सूची को पूरा करता है; एतत् सर्वम्, 'यह सब', पहले गिनाई हर चीज़ को समेटता है, और वही 'जनार्दन से उत्पन्न' होता है।"
+    },
+    "alternatives": [
+     {"reading": {"en": "experiential wisdom", "hi": "अनुभव से मिला ज्ञान"}, "note": "swami-krishnananda phalaśruti 19: 'experiential wisdom'."},
+     {"reading": {"en": "all learning", "hi": "सारी विद्या"}, "note": "sastry-1927 English for MBh 139: 'and all learning'."},
+     {"reading": {"en": "worldly knowledge (as against knowledge of God)", "hi": "सांसारिक ज्ञान (ईश्वर-ज्ञान के सामने)"}, "note": "mw-vijnana: 'worldly or profane knowledge (opp. to jñāna …)'."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vijnana", "mw-etat", "mw-sarva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w11": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "जनार्दनात्", "iast": "janārdanāt"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the name, the a of jana and the a of ardana merge into one long ā: jana + ardana → janārdana.",
+       "hi": "नाम के भीतर जन का 'अ' और अर्दन का 'अ' मिलकर दीर्घ 'आ' बनते हैं: जन + अर्दन → जनार्दन।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "जन",
+      "iast": "jana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "जन", "iast": "jana"},
+      "sense": {"dict": "mw", "headword": "jana", "gloss": "creature, living being, man, person, people"},
+      "meaning": {"en": "people", "hi": "लोग"}
+     },
+     {
+      "sa": "अर्दन",
+      "iast": "ardana",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "अर्द्", "iast": "ard", "gana": 1, "gloss": {"en": "to stir up, to torment; to ask", "hi": "झकझोरना, सताना; माँगना"}},
+      "formation": "√ard + lyu (agent: 'one who stirs')",
+      "sense": {"dict": "mw", "headword": "ard", "gloss": "to make agitated, stir up; to torment; to ask, beg for"},
+      "meaning": {"en": "stirrer", "hi": "झकझोरने वाला"}
+     }
+    ],
+    "meaning": {"en": "from Janārdana, i.e. Viṣṇu", "hi": "जनार्दन से, अर्थात् विष्णु से"},
+    "epithet": true,
+    "aside": {
+     "en": "Janārdana, the One who stirs people and the One people come to with their prayers, is met in [verse 43](#v43-a1).",
+     "hi": "जनार्दन, लोगों को झकझोरने वाले और जिनसे लोग प्रार्थना में माँगते हैं, [श्लोक ४३](#v43-a1) में आ चुके हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-janardana", "mw-jana", "mw-ard", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

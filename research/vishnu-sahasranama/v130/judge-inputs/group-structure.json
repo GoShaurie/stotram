@@ -1,0 +1,517 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v130",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "अनादिर्भूर्भुवो", "iast": "anādirbhūrbhuvo"},
+     {"id": "w2", "text": "लक्ष्मीः", "iast": "lakṣmīḥ"},
+     {"id": "w3", "text": "सुवीरो", "iast": "suvīro"},
+     {"id": "w4", "text": "रुचिराङ्गदः", "iast": "rucirāṅgadaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w5", "text": "जननो", "iast": "janano"}, {"id": "w6", "text": "जनजन्मादिर्भीमो", "iast": "janajanmādirbhīmo"}, {"id": "w7", "text": "भीमपराक्रमः", "iast": "bhīmaparākramaḥ"}],
+    "end": "॥ १३० ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "सः",
+    "iast": "saḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2",
+    "meaning": {"en": "He (the One praised, i.e. Viṣṇu)", "hi": "वे (जिनकी स्तुति हो रही है, अर्थात् विष्णु)"}
+   },
+   {
+    "id": "x2",
+    "sa": "अस्ति",
+    "iast": "asti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "is", "hi": "हैं"}
+   }
+  ],
+  "anvaya": ["x1", "p1", "p3", "p2", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "x2"],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "an-ādi",
+    "type": "bahuvrīhi",
+    "subtype": "nañ-bahuvrīhi",
+    "vigraha": "न विद्यते आदिः यस्य सः",
+    "meaning": {"en": "He who has no beginning", "hi": "जिनका कोई आदि नहीं"},
+    "note": {
+     "en": "The first name in the written word: an 'not, without' + ādi 'beginning', describing the One who has no beginning.",
+     "hi": "लिखे शब्द का पहला नाम: अन् 'नहीं, रहित' + आदि 'आरम्भ', उनका वर्णन जिनका कोई आरम्भ नहीं।"
+    }
+   },
+   "c2": {
+    "members": ["w3"],
+    "iast": "su-vīra",
+    "type": "tatpuruṣa",
+    "subtype": "prādi",
+    "vigraha": "शोभनः वीरः",
+    "meaning": {"en": "a fine hero, a great hero", "hi": "श्रेष्ठ वीर"},
+    "note": {"en": "su 'good, very' + vīra 'hero'.", "hi": "सु 'अच्छा, बहुत' + वीर 'नायक'।"}
+   },
+   "c3": {
+    "members": ["w4"],
+    "iast": "rucira-aṅgada",
+    "type": "bahuvrīhi",
+    "vigraha": "रुचिरे अङ्गदे यस्य सः",
+    "meaning": {"en": "He whose armlets are bright", "hi": "जिनके बाजूबंद सुन्दर हैं"},
+    "note": {
+     "en": "rucira 'bright, beautiful' + aṅgada 'an armlet worn on the upper arm', describing the One who wears such armlets.",
+     "hi": "रुचिर 'चमकीला, सुन्दर' + अङ्गद 'बाँह के ऊपरी भाग पर पहना जानेवाला बाजूबंद', उनका वर्णन जो ऐसे बाजूबंद पहनते हैं।"
+    }
+   },
+   "c4": {
+    "members": ["w6"],
+    "iast": "jana-janma-ādi",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "structure": "((jana-janman)-ādi)",
+    "vigraha": "जनानां जन्म जनजन्म, तस्य आदिः",
+    "meaning": {"en": "the beginning of the birth of beings", "hi": "प्राणियों के जन्म का आदि"},
+    "note": {
+     "en": "jana 'creature, person' + janman 'birth' (janma inside a word) + ādi 'beginning': the first source from which the birth of beings starts.",
+     "hi": "जन 'प्राणी' + जन्मन् 'जन्म' (शब्द के भीतर जन्म) + आदि 'आरम्भ': वह पहला स्रोत जहाँ से प्राणियों का जन्म शुरू होता है।"
+    }
+   },
+   "c5": {
+    "members": ["w7"],
+    "iast": "bhīma-parākrama",
+    "type": "bahuvrīhi",
+    "vigraha": "भीमः पराक्रमः यस्य सः",
+    "meaning": {"en": "He whose might is fearsome", "hi": "जिनका पराक्रम भयंकर है"},
+    "note": {"en": "bhīma 'fearsome' + parākrama 'might, bold advance', describing the One whose might is such.", "hi": "भीम 'भयंकर' + पराक्रम 'बल, साहस', उनका वर्णन जिनका पराक्रम ऐसा है।"}
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "अनादिः",
+    "iast": "anādiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अनादि", "iast": "anādi"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "भूः",
+    "iast": "bhūḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "भू", "iast": "bhū"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w1"],
+    "sa": "भुवः",
+    "iast": "bhuvaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "भू", "iast": "bhū"}, "gender": "feminine", "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p2"
+   },
+   {
+    "id": "p4",
+    "words": ["w2"],
+    "sa": "लक्ष्मीः",
+    "iast": "lakṣmīḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "लक्ष्मी", "iast": "lakṣmī"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w3"],
+    "sa": "सुवीरः",
+    "iast": "suvīraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सुवीर", "iast": "suvīra"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w4"],
+    "sa": "रुचिराङ्गदः",
+    "iast": "rucirāṅgadaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "रुचिराङ्गद", "iast": "rucirāṅgada"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w5"],
+    "sa": "जननः",
+    "iast": "jananaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "जनन", "iast": "janana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "जनजन्मादिः",
+    "iast": "janajanmādiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "जनजन्मादि", "iast": "janajanmādi"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w6"],
+    "sa": "भीमः",
+    "iast": "bhīmaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "भीम", "iast": "bhīma"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w7"],
+    "sa": "भीमपराक्रमः",
+    "iast": "bhīmaparākramaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "भीमपराक्रम", "iast": "bhīmaparākrama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "अनादिः", "iast": "anādiḥ"}, {"sa": "भूः", "iast": "bhūḥ"}, {"sa": "भुवः", "iast": "bhuvaḥ"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "iḥ + voiced consonant → ir",
+      "explanation": {"en": "The final ḥ of anādiḥ becomes r before the bh of bhūḥ: anādiḥ + bhūḥ → anādir bhūḥ.", "hi": "अनादिः का अन्तिम विसर्ग आगे के 'भ' (भूः) से पहले 'र्' बन जाता है: अनादिः + भूः → अनादिर्भूः।"}
+     },
+     {
+      "name": "rutva",
+      "rule": "ūḥ + voiced consonant → ūr",
+      "explanation": {"en": "The final ḥ of bhūḥ becomes r before the bh of bhuvaḥ: bhūḥ + bhuvaḥ → bhūr bhuvaḥ.", "hi": "भूः का अन्तिम विसर्ग आगे के 'भ' (भुवः) से पहले 'र्' बन जाता है: भूः + भुवः → भूर्भुवः।"}
+     },
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "bhuvaḥ ends in -aḥ, which becomes -o before the l of lakṣmīḥ (next display word): bhuvaḥ + lakṣmīḥ → bhuvo lakṣmīḥ.",
+       "hi": "भुवः का अन्तिम '-अः' आगे के 'ल' (लक्ष्मीः) से पहले '-ओ' बन जाता है: भुवः + लक्ष्मीः → भुवो लक्ष्मीः।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "अन्", "iast": "an", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "without", "hi": "रहित"}},
+     {
+      "sa": "आदि",
+      "iast": "ādi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+      "sense": {"dict": "mw", "headword": "ādi", "gloss": "beginning, commencement"},
+      "meaning": {"en": "beginning", "hi": "आदि"}
+     },
+     {
+      "sa": "भू",
+      "iast": "bhū",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to come into being", "hi": "होना"}},
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "the place of being, space, world"},
+      "meaning": {"en": "support", "hi": "आधार"}
+     },
+     {
+      "sa": "भू",
+      "iast": "bhū",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to come into being", "hi": "होना"}},
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "the earth"},
+      "meaning": {"en": "earth", "hi": "पृथ्वी"}
+     }
+    ],
+    "meaning": {"en": "Anādi, the One without beginning; Bhūr-bhuvaḥ, the support of the earth (i.e. Viṣṇu)", "hi": "अनादि, जिनका कोई आदि नहीं; भूर्भुवः, पृथ्वी के आधार (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one written word: anādiḥ (941) and bhūr bhuvaḥ (942), counted as one name though it is two words, bhūḥ 'the support' and bhuvaḥ 'of the earth'. Both words come from bhū, the earth, the place where things are.",
+     "hi": "एक लिखे शब्द में दो नाम: अनादिः (९४१) और भूर्भुवः (९४२), जो दो शब्द होकर भी एक नाम गिना जाता है: भूः 'आधार' और भुवः 'पृथ्वी का'। दोनों शब्द भू से हैं: पृथ्वी, वह स्थान जहाँ सब कुछ है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Bhūr-bhuvaḥ, this world and the sky above it, as in the sacred calls", "hi": "भूर्भुवः, यह लोक और इसके ऊपर का आकाश, व्याहृतियों की तरह"},
+      "note": "sastry-1927 (Śaṅkara, alternative): Bhūḥ this world, Bhuvaḥ the firmament; mw-bhu records bhū as one of the three Vyāhṛtis."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-anadi", "mw-adi", "mw-bhu", "mw-bhuva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "लक्ष्मीः", "iast": "lakṣmīḥ"}],
+    "components": [
+     {
+      "sa": "लक्ष्मी",
+      "iast": "lakṣmī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "लक्ष्मी", "iast": "lakṣmī"},
+      "sense": {"dict": "mw", "headword": "lakṣmī", "gloss": "beauty, loveliness, grace, charm, splendour"},
+      "meaning": {"en": "splendour", "hi": "शोभा"}
+     }
+    ],
+    "meaning": {"en": "Lakṣmī, Splendour itself (i.e. Viṣṇu)", "hi": "लक्ष्मी, स्वयं शोभा (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 943. lakṣmī is a feminine word, best known as the name of Viṣṇu's wife; here it is a name of Viṣṇu Himself and stands beside 'He' as the other names do, keeping its own form (names of other genders do the same in this hymn).",
+     "hi": "नाम ९४३। लक्ष्मी स्त्रीलिंग शब्द है, जो विष्णु की पत्नी के नाम के रूप में प्रसिद्ध है; यहाँ यह स्वयं विष्णु का नाम है और बाकी नामों की तरह 'वे' के साथ खड़ा है, अपना रूप बनाए हुए (इस स्तोत्र में दूसरे लिंगों के नाम भी ऐसे ही आते हैं)।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the splendour of the earth and the sky", "hi": "पृथ्वी और आकाश की शोभा"},
+      "note": "sastry-1927 (Śaṅkara): He is also the splendour of the earth; or the beauty of the earth and the sky. gita-press: समस्त शोभायमान वस्तुओंकी शोभा."
+     },
+     {"reading": {"en": "the knowledge of the Self", "hi": "आत्मविद्या"}, "note": "sastry-1927 (Śaṅkara, alternative), citing the Śrī-stuti of the Viṣṇu Purāṇa (1.9.120)."},
+     {"reading": {"en": "the giver of all that is good to the earth", "hi": "पृथ्वी को सब शुभ देनेवाले"}, "note": "swami-krishnananda: bestower of all that is auspicious to the earth."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-lakshmi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "सुवीरः", "iast": "suvīraḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "suvīraḥ ends in -aḥ, which becomes -o before the r of rucirāṅgada (next display word): suvīraḥ + rucirāṅgadaḥ → suvīro rucirāṅgadaḥ.",
+       "hi": "सुवीरः का अन्तिम '-अः' आगे के 'र' (रुचिराङ्गद) से पहले '-ओ' बन जाता है: सुवीरः + रुचिराङ्गदः → सुवीरो रुचिराङ्गदः।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "सु", "iast": "su", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "सु", "iast": "su"}, "meaning": {"en": "very", "hi": "बहुत"}},
+     {
+      "sa": "वीर",
+      "iast": "vīra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वीर", "iast": "vīra"},
+      "sense": {"dict": "mw", "headword": "suvīra", "gloss": "a hero, warrior"},
+      "meaning": {"en": "hero", "hi": "वीर"}
+     }
+    ],
+    "meaning": {"en": "Suvīra, the great Hero (i.e. Viṣṇu)", "hi": "सुवीर, श्रेष्ठ वीर (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "*Su* is 'good, very', *vīra* a hero. Tradition also hears *vi + īr*, 'to move': the One whose ways of moving and showing Himself are many and fine.",
+     "hi": "*सु* यानी 'अच्छा, बहुत', *वीर* यानी नायक। परम्परा इसमें *वि + ईर्*, 'चलना', भी सुनती है: वे जिनकी गतियाँ और प्रकट होने के ढंग अनेक और सुन्दर हैं।"
+    },
+    "notes": {
+     "en": "Name 944. The dictionary gives suvīra as 'very heroic' and 'a hero'; the traditional explanation takes it as 'of various fine movements'.",
+     "hi": "नाम ९४४। शब्दकोश में सुवीर का अर्थ 'बहुत वीर', 'नायक' है; परम्परागत व्याख्या इसे 'अनेक सुन्दर गतियोंवाले' मानती है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He of many fine, auspicious movements", "hi": "अनेक सुन्दर, कल्याणमयी गतियोंवाले"},
+      "note": "sastry-1927 (Śaṅkara): 'Of various auspicious movements'; swami-krishnananda: many brilliant ways of manifestation; gita-press: विविध स्फुरणा करनेवाले."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-suvira", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "रुचिर", "iast": "rucira"}, {"sa": "अङ्गदः", "iast": "aṅgadaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the name, the a of rucira and the a of aṅgada merge into ā: rucira + aṅgada → rucirāṅgada.",
+       "hi": "नाम के भीतर रुचिर का 'अ' और अङ्गद का 'अ' मिलकर 'आ' बन जाते हैं: रुचिर + अङ्गद → रुचिराङ्गद।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "रुचिर",
+      "iast": "rucira",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "रुचिर", "iast": "rucira"},
+      "sense": {"dict": "mw", "headword": "rucira", "gloss": "bright, brilliant, radiant, splendid, beautiful"},
+      "meaning": {"en": "bright", "hi": "सुन्दर"}
+     },
+     {
+      "sa": "अङ्गद",
+      "iast": "aṅgada",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अङ्गद", "iast": "aṅgada"},
+      "sense": {"dict": "mw", "headword": "aṅgada", "gloss": "a bracelet worn on the upper arm"},
+      "meaning": {"en": "armlet", "hi": "बाजूबंद"}
+     }
+    ],
+    "meaning": {"en": "Rucirāṅgada, who wears bright armlets (i.e. Viṣṇu)", "hi": "रुचिराङ्गद, सुन्दर बाजूबंद पहननेवाले (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 945. An aṅgada is worn on the upper arm, one on each arm, so the traditional explanation speaks of two bright armlets.",
+     "hi": "नाम ९४५। अङ्गद बाँह के ऊपरी भाग पर पहना जाता है, दोनों बाँहों पर एक-एक, इसलिए परम्परागत व्याख्या दो सुन्दर बाजूबंदों की बात करती है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-rucira", "mw-angada", "mw-ruci", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "जननः", "iast": "jananaḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "jananaḥ ends in -aḥ, which becomes -o before the j of janajanmādi (next display word): jananaḥ + janajanmādiḥ → janano janajanmādiḥ.",
+       "hi": "जननः का अन्तिम '-अः' आगे के 'ज' (जनजन्मादि) से पहले '-ओ' बन जाता है: जननः + जनजन्मादिः → जननो जनजन्मादिः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "जनन",
+      "iast": "janana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born; to bring to birth", "hi": "जन्म लेना; जन्म देना"}},
+      "formation": "√jan + ana ('one who brings to birth')",
+      "sense": {"dict": "mw", "headword": "janana", "gloss": "a progenitor, creator"},
+      "meaning": {"en": "creator", "hi": "जन्म देनेवाला"}
+     }
+    ],
+    "meaning": {"en": "Janana, who brings beings to birth (i.e. Viṣṇu)", "hi": "जनन, प्राणियों को जन्म देनेवाले (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {"en": "Name 946. All the readings agree: He brings living beings to birth.", "hi": "नाम ९४६। सभी व्याख्याएँ एक हैं: वे प्राणियों को जन्म देते हैं।"},
+    "confidence": "high",
+    "sources": ["mw-janana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "जन", "iast": "jana"}, {"sa": "जन्म", "iast": "janma"}, {"sa": "आदिः", "iast": "ādiḥ"}, {"sa": "भीमः", "iast": "bhīmaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "Inside the name, the a of janma and the ā of ādi merge into ā: janma + ādi → janmādi.", "hi": "नाम के भीतर जन्म का 'अ' और आदि का 'आ' मिलकर 'आ' बन जाते हैं: जन्म + आदि → जन्मादि।"}
+     },
+     {
+      "name": "rutva",
+      "rule": "iḥ + voiced consonant → ir",
+      "explanation": {
+       "en": "The final ḥ of janajanmādiḥ becomes r before the bh of bhīmaḥ: janajanmādiḥ + bhīmaḥ → janajanmādir bhīmaḥ.",
+       "hi": "जनजन्मादिः का अन्तिम विसर्ग आगे के 'भ' (भीमः) से पहले 'र्' बन जाता है: जनजन्मादिः + भीमः → जनजन्मादिर्भीमः।"
+      }
+     },
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "bhīmaḥ ends in -aḥ, which becomes -o before the bh of bhīmaparākrama (next display word): bhīmaḥ + bhīmaparākramaḥ → bhīmo bhīmaparākramaḥ.",
+       "hi": "भीमः का अन्तिम '-अः' आगे के 'भ' (भीमपराक्रम) से पहले '-ओ' बन जाता है: भीमः + भीमपराक्रमः → भीमो भीमपराक्रमः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "जन",
+      "iast": "jana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "जन", "iast": "jana"},
+      "sense": {"dict": "mw", "headword": "jana", "gloss": "creature, living being, man, person"},
+      "meaning": {"en": "beings", "hi": "प्राणी"}
+     },
+     {
+      "sa": "जन्मन्",
+      "iast": "janman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "जन्मन्", "iast": "janman"},
+      "sense": {"dict": "mw", "headword": "janman", "gloss": "birth, production, origin"},
+      "meaning": {"en": "birth", "hi": "जन्म"}
+     },
+     {
+      "sa": "आदि",
+      "iast": "ādi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+      "sense": {"dict": "mw", "headword": "ādi", "gloss": "beginning, commencement"},
+      "meaning": {"en": "beginning", "hi": "आदि"}
+     },
+     {
+      "sa": "भीम",
+      "iast": "bhīma",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "भी", "iast": "bhī", "gana": 3, "gloss": {"en": "to fear", "hi": "डरना"}},
+      "sense": {"dict": "mw", "headword": "bhīma", "gloss": "fearful, terrific, terrible, awful, formidable"},
+      "meaning": {"en": "fearsome", "hi": "भयंकर"}
+     }
+    ],
+    "meaning": {"en": "Janajanmādi, the first source of the birth of beings; Bhīma, the Fearsome One (i.e. Viṣṇu)", "hi": "जनजन्मादि, प्राणियों के जन्म का पहला स्रोत; भीम, भयंकर (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "*Bhīma*, the Fearsome One, came before ([verse 68](#verse-68)); here it leads straight into *Bhīma-parākrama*, 'whose might is fearsome'.",
+     "hi": "*भीम*, भयंकर, नाम पहले भी आया है ([श्लोक 68](#verse-68)); यहाँ यह सीधे *भीम-पराक्रम*, 'जिनका पराक्रम भयंकर है', की ओर ले जाता है।"
+    },
+    "notes": {
+     "en": "Two names in one written word: janajanmādiḥ (947) and bhīmaḥ (948). In janajanmādi the word janman drops its final n inside the name (janma).",
+     "hi": "एक लिखे शब्द में दो नाम: जनजन्मादिः (९४७) और भीमः (९४८)। जनजन्मादि में जन्मन् शब्द नाम के भीतर अपना अन्तिम 'न्' छोड़ देता है (जन्म)।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-jana", "mw-janman", "mw-janma", "mw-adi", "mw-bhima", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "भीम", "iast": "bhīma"}, {"sa": "पराक्रमः", "iast": "parākramaḥ"}],
+    "components": [
+     {
+      "sa": "भीम",
+      "iast": "bhīma",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "भी", "iast": "bhī", "gana": 3, "gloss": {"en": "to fear", "hi": "डरना"}},
+      "sense": {"dict": "mw", "headword": "bhīma", "gloss": "fearful, terrific, terrible, awful, formidable"},
+      "meaning": {"en": "fearsome", "hi": "भयंकर"}
+     },
+     {
+      "sa": "पराक्रम",
+      "iast": "parākrama",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "क्रम्", "iast": "kram", "gana": 1, "prefixes": ["parā"], "gloss": {"en": "to step forward, to advance", "hi": "आगे बढ़ना"}},
+      "formation": "parā + √kram + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "parākrama", "gloss": "bold advance, attack, heroism, courage, power, strength"},
+      "meaning": {"en": "might", "hi": "पराक्रम"}
+     }
+    ],
+    "meaning": {"en": "Bhīmaparākrama, whose might is fearsome (i.e. Viṣṇu)", "hi": "भीमपराक्रम, जिनका पराक्रम भयंकर है (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "Fearsome to whom? Tradition says to the demons, in His descents, and recalls the Kaṭha Upaniṣad's picture of a great fear, like a thunderbolt raised to strike.",
+     "hi": "किसके लिए भयंकर? परम्परा कहती है, अवतारों में वे असुरों के लिए भय का कारण बने; और वह कठ उपनिषद् का चित्र याद करती है: उठे हुए वज्र जैसा महान भय।"
+    },
+    "notes": {"en": "Name 949. The dictionary records bhīma-parākrama as 'possessing formidable power or prowess'.", "hi": "नाम ९४९। शब्दकोश में भीम-पराक्रम का अर्थ 'भयंकर बल या पराक्रमवाला' है।"},
+    "confidence": "medium",
+    "sources": ["mw-bhimaparakrama", "mw-bhima", "mw-parakrama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

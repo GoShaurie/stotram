@@ -1,0 +1,596 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-atman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātman' (SLP1 key: Atman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atman"
+   },
+   {
+    "id": "mw-uttama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'uttama' (SLP1 key: uttama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=uttama"
+   },
+   {
+    "id": "mw-jna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jña' (SLP1 key: jYa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jYa"
+   },
+   {
+    "id": "mw-ishvara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'īśvara' (SLP1 key: ISvara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ISvara"
+   },
+   {
+    "id": "mw-duradharsha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'durādharṣa' (SLP1 key: durADarza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=durADarza"
+   },
+   {
+    "id": "mw-krama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'krama' (SLP1 key: krama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=krama"
+   },
+   {
+    "id": "mw-krtajna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛtajña' (SLP1 key: kftajYa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kftajYa"
+   },
+   {
+    "id": "mw-krti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛti' (SLP1 key: kfti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kfti"
+   },
+   {
+    "id": "mw-vikrama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vikrama' (SLP1 key: vikrama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vikrama"
+   },
+   {
+    "id": "mw-anuttama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anuttama' (SLP1 key: anuttama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anuttama"
+   },
+   {
+    "id": "mw-atmavat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātmavat' (SLP1 key: Atmavat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atmavat"
+   },
+   {
+    "id": "mw-dhanvan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhanvan' (SLP1 key: Danvan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Danvan"
+   },
+   {
+    "id": "mw-dhanvin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhanvin' (SLP1 key: Danvin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Danvin"
+   },
+   {
+    "id": "mw-dhrsh",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhṛṣ' (SLP1 key: Dfz)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Dfz"
+   },
+   {
+    "id": "mw-kram",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kram' (SLP1 key: kram)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kram"
+   },
+   {
+    "id": "mw-krta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛta' (SLP1 key: kfta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kfta"
+   },
+   {
+    "id": "mw-medha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'medhā' (SLP1 key: meDA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=meDA"
+   },
+   {
+    "id": "mw-medhavin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'medhāvin' (SLP1 key: meDAvin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=meDAvin"
+   },
+   {
+    "id": "mw-vikramin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vikramin' (SLP1 key: vikramin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vikramin"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v38",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "ईश्वरो", "iast": "īśvaro"},
+     {"id": "w2", "text": "विक्रमी", "iast": "vikramī"},
+     {"id": "w3", "text": "धन्वी", "iast": "dhanvī"},
+     {"id": "w4", "text": "मेधावी", "iast": "medhāvī"},
+     {"id": "w5", "text": "विक्रमः", "iast": "vikramaḥ"},
+     {"id": "w6", "text": "क्रमः", "iast": "kramaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w7", "text": "अनुत्तमो", "iast": "anuttamo"},
+     {"id": "w8", "text": "दुराधर्षः", "iast": "durādharṣaḥ"},
+     {"id": "w9", "text": "कृतज्ञः", "iast": "kṛtajñaḥ"},
+     {"id": "w10", "text": "कृतिरात्मवान्", "iast": "kṛtirātmavān"}
+    ],
+    "end": "॥ ३८ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "ईश्वरः", "iast": "īśvaraḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of īśvaraḥ becomes -o before the v of vikramī (next word): īśvaraḥ + vikramī → īśvaro vikramī.",
+       "hi": "ईश्वरः का अन्तिम -अः आगे के 'व' (विक्रमी) के कारण -ओ बन जाता है: ईश्वरः + विक्रमी → ईश्वरो विक्रमी।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "ईश्वर",
+      "iast": "īśvara",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "ईश्", "iast": "īś", "gana": 2, "gloss": {"en": "to own, to rule", "hi": "स्वामी होना, शासन करना"}},
+      "formation": "√īś + varac (one who does)",
+      "sense": {"dict": "mw", "headword": "īśvara", "gloss": "master, lord, prince, king"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "the Lord, the Master", "hi": "ईश्वर, स्वामी"},
+    "epithet": true,
+    "aside": {
+     "en": "*Īśvara*, 'the Lord, the one who rules', is already one of His names in [verse 33](#verse-33); here it heads a line of names about strength.",
+     "hi": "*ईश्वर*, 'स्वामी, शासन करने वाले', [श्लोक ३३](#verse-33) में भी उनका एक नाम है; यहाँ यह शक्ति के नामों की पंक्ति का पहला नाम है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-ishvara", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "विक्रमी", "iast": "vikramī"}],
+    "components": [
+     {
+      "sa": "विक्रमिन्",
+      "iast": "vikramin",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "क्रम्", "iast": "kram", "gana": 1, "prefixes": ["vi"], "gloss": {"en": "to step, to stride", "hi": "कदम रखना, डग भरना"}},
+      "formation": "vi + √kram + ghañ → vikrama, + ini (one who has)",
+      "sense": {"dict": "mw", "headword": "vikramin", "gloss": "striding (said of Viṣṇu); displaying valour, courageous"},
+      "meaning": {"en": "striding", "hi": "डग भरने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Valiant One, who strides", "hi": "पराक्रमी, लम्बे डग भरने वाले (भगवान्)"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-vikramin", "mw-kram", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "धन्वी", "iast": "dhanvī"}],
+    "components": [
+     {
+      "sa": "धन्विन्",
+      "iast": "dhanvin",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "धन्वन्", "iast": "dhanvan", "gloss": {"en": "a bow", "hi": "धनुष"}},
+      "formation": "dhanvan + ini (one who has)",
+      "sense": {"dict": "mw", "headword": "dhanvin", "gloss": "armed with a bow, a bowman"},
+      "meaning": {"en": "archer", "hi": "धनुर्धर"}
+     }
+    ],
+    "meaning": {"en": "the Archer, He who carries a bow", "hi": "धनुर्धारी (भगवान्)"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-dhanvin", "mw-dhanvan", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "मेधावी", "iast": "medhāvī"}],
+    "components": [
+     {
+      "sa": "मेधाविन्",
+      "iast": "medhāvin",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "मेधा", "iast": "medhā", "gloss": {"en": "intelligence, wisdom", "hi": "बुद्धि, प्रज्ञा"}},
+      "formation": "medhā + vini (one who has)",
+      "sense": {"dict": "mw", "headword": "medhā", "gloss": "mental vigour or power, intelligence, prudence, wisdom"},
+      "meaning": {"en": "wise", "hi": "बुद्धिमान्"}
+     }
+    ],
+    "meaning": {"en": "the Wise One, rich in understanding", "hi": "मेधावी, बुद्धिमान् (भगवान्)"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He whose mind can take in every scripture", "hi": "जिनकी बुद्धि हर शास्त्र को ग्रहण कर सकती है"},
+      "note": "swami-krishnananda-vishnu-sahasranama (following the traditional count): 'He of great intelligence capable of grasping all texts'. MW medhāvin = medhāvat, having intelligence."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-medhavin", "mw-medha", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "विक्रमः", "iast": "vikramaḥ"}],
+    "components": [
+     {
+      "sa": "विक्रम",
+      "iast": "vikrama",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "क्रम्", "iast": "kram", "gana": 1, "prefixes": ["vi"], "gloss": {"en": "to step, to stride", "hi": "कदम रखना, डग भरना"}},
+      "formation": "vi + √kram + ghañ (the act)",
+      "sense": {"dict": "mw", "headword": "vikrama", "gloss": "a step, stride, pace; valour"},
+      "meaning": {"en": "stride", "hi": "डग"}
+     }
+    ],
+    "meaning": {"en": "the Stride; Might itself", "hi": "स्वयं डग; पराक्रम-रूप (भगवान्)"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who goes beyond the round of births; or He whose mount is Garuḍa", "hi": "जो जन्म-मरण के चक्र के पार हैं; या जिनका वाहन गरुड़ है"},
+      "note": "swami-krishnananda-vishnu-sahasranama, name 78: 'He who transcends saṃsāra; or one whose mount is Garuḍa' (the traditional explanation). MW gives vikrama as a step/stride and as N. of Viṣṇu, MBh."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vikrama", "mw-kram", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "क्रमः", "iast": "kramaḥ"}],
+    "components": [
+     {
+      "sa": "क्रम",
+      "iast": "krama",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "क्रम्", "iast": "kram", "gana": 1, "gloss": {"en": "to step", "hi": "कदम रखना"}},
+      "formation": "√kram + ghañ (the act)",
+      "sense": {"dict": "mw", "headword": "krama", "gloss": "a step; order, series, succession"},
+      "meaning": {"en": "step", "hi": "कदम"}
+     }
+    ],
+    "meaning": {"en": "the Step; Order itself", "hi": "स्वयं कदम; क्रम (भगवान्)"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He through whom devotees cross the ocean of births", "hi": "जिनके सहारे भक्त जन्म-मरण का सागर पार करते हैं"},
+      "note": "swami-krishnananda-vishnu-sahasranama, name 79: 'The cause of crossing the ocean of saṃsāra for devotees' (the traditional explanation). MW krama: a step; order; also power, strength."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-krama", "mw-kram", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "अन्", "iast": "an"}, {"sa": "उत्तम", "iast": "uttama"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of anuttamaḥ becomes -o before the d of durādharṣaḥ (next word): anuttamaḥ + durādharṣaḥ → anuttamo durādharṣaḥ.",
+       "hi": "अनुत्तमः का अन्तिम -अः आगे के 'द' (दुराधर्षः) के कारण -ओ बन जाता है: अनुत्तमः + दुराधर्षः → अनुत्तमो दुराधर्षः।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "अन्", "iast": "an", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "उत्तम",
+      "iast": "uttama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "उत्तम", "iast": "uttama"},
+      "sense": {"dict": "mw", "headword": "uttama", "gloss": "uppermost, highest, chief"},
+      "meaning": {"en": "highest", "hi": "सबसे ऊँचा"}
+     }
+    ],
+    "meaning": {"en": "the Unsurpassed, He than whom no one is higher", "hi": "अनुत्तम, जिनसे बढ़कर कोई नहीं (भगवान्)"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-anuttama", "mw-uttama", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "दुराधर्षः", "iast": "durādharṣaḥ"}],
+    "components": [
+     {
+      "sa": "दुराधर्ष",
+      "iast": "durādharṣa",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "धृष्", "iast": "dhṛṣ", "gana": 10, "prefixes": ["ā"], "gloss": {"en": "to dare to attack, to overpower", "hi": "धावा बोलना, दबा लेना"}},
+      "formation": "dus (hard) + ā + √dhṛṣ + khal (hard to be …)",
+      "sense": {"dict": "mw", "headword": "durādharṣa", "gloss": "invincible, irresistible"},
+      "meaning": {"en": "invincible", "hi": "अजेय"}
+     }
+    ],
+    "meaning": {"en": "the Invincible, whom no one can overpower", "hi": "अजेय, जिन्हें कोई दबा न सके (भगवान्)"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-duradharsha", "mw-dhrsh", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w9": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "कृत", "iast": "kṛta"}, {"sa": "ज्ञ", "iast": "jña"}],
+    "components": [
+     {
+      "sa": "कृत",
+      "iast": "kṛta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to do, to make", "hi": "करना"}},
+      "formation": "√kṛ + kta (what is done)",
+      "sense": {"dict": "mw", "headword": "kṛta", "gloss": "deed; service done, kind action, benefit"},
+      "meaning": {"en": "deed", "hi": "किया हुआ"}
+     },
+     {
+      "sa": "ज्ञ",
+      "iast": "jña",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "ज्ञा", "iast": "jñā", "gana": 9, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "√jñā + ka (one who knows)",
+      "sense": {"dict": "mw", "headword": "jña", "gloss": "knowing, familiar with"},
+      "meaning": {"en": "knowing", "hi": "जानने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Grateful One, who remembers what is done", "hi": "कृतज्ञ, किए हुए को याद रखने वाले (भगवान्)"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who knows every deed of every being, and is pleased even by a simple offering", "hi": "जो हर प्राणी का हर कर्म जानते हैं, और साधारण भेंट से भी प्रसन्न होते हैं"},
+      "note": "swami-krishnananda-vishnu-sahasranama, name 82 (the traditional explanation). MW kṛtajña: grateful; also knowing what is right; also N. of Śiva."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-krtajna", "mw-krta", "mw-jna", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "कृतिः", "iast": "kṛtiḥ"}, {"sa": "आत्मवान्", "iast": "ātmavān"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "iḥ + vowel → ir",
+      "explanation": {
+       "en": "The final -iḥ of kṛtiḥ becomes -ir before the ā of ātmavān: kṛtiḥ + ātmavān → kṛtir ātmavān, written as one word.",
+       "hi": "कृतिः का अन्तिम -इः आगे के 'आ' (आत्मवान्) के कारण -इर् बन जाता है: कृतिः + आत्मवान् → कृतिरात्मवान्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "कृति",
+      "iast": "kṛti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to do, to make", "hi": "करना"}},
+      "formation": "√kṛ + ktin (the act)",
+      "sense": {"dict": "mw", "headword": "kṛti", "gloss": "the act of doing, making; action, activity"},
+      "meaning": {"en": "action", "hi": "कर्म"}
+     },
+     {
+      "sa": "आत्मवत्",
+      "iast": "ātmavat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman", "gloss": {"en": "self", "hi": "आत्मा, अपना-आप"}},
+      "formation": "ātman + matup (having)",
+      "sense": {"dict": "mw", "headword": "ātmavat", "gloss": "self-possessed, composed, prudent"},
+      "meaning": {"en": "self-possessed", "hi": "आत्मस्थ"}
+     }
+    ],
+    "meaning": {"en": "Action itself; the Self-possessed (two names of the Lord)", "hi": "स्वयं कर्म; आत्मवान्, अपने-आप में स्थिर (भगवान् के दो नाम)"},
+    "epithet": true,
+    "aside": {
+     "en": "Two names in one written word. *Ātman* is the self and *-vān* means 'having': *ātmavān* is one who has Himself in hand, calm and composed.",
+     "hi": "एक लिखे शब्द में दो नाम। *आत्मन्* अपना-आप है और *-वान्* का अर्थ 'वाला': *आत्मवान्* वह जो अपने-आप को साधे हुए है, शान्त और स्थिर।"
+    },
+    "alternatives": [
+     {
+      "reading": {
+       "en": "Kṛti: the goal all human effort reaches; Ātmavān: He who rests in His own greatness and needs no other support",
+       "hi": "कृति: जिन्हें सारे मानवीय प्रयत्न से पाया जाता है; आत्मवान्: जो अपनी ही महिमा में स्थित हैं, किसी और आधार के बिना"
+      },
+      "note": "swami-krishnananda-vishnu-sahasranama, names 83–84 (the traditional explanation): 'That which is achieved through all human effort'; 'One established in His own greatness, requiring no other support'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-krti", "mw-atmavat", "mw-atman", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "ईश्वरः",
+    "iast": "īśvaraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "ईश्वर", "iast": "īśvara"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "विक्रमी",
+    "iast": "vikramī",
+    "morph": {"type": "subanta", "stem": {"sa": "विक्रमिन्", "iast": "vikramin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "धन्वी",
+    "iast": "dhanvī",
+    "morph": {"type": "subanta", "stem": {"sa": "धन्विन्", "iast": "dhanvin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "मेधावी",
+    "iast": "medhāvī",
+    "morph": {"type": "subanta", "stem": {"sa": "मेधाविन्", "iast": "medhāvin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "विक्रमः",
+    "iast": "vikramaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "विक्रम", "iast": "vikrama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "क्रमः",
+    "iast": "kramaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "क्रम", "iast": "krama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "अनुत्तमः",
+    "iast": "anuttamaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अनुत्तम", "iast": "anuttama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "दुराधर्षः",
+    "iast": "durādharṣaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "दुराधर्ष", "iast": "durādharṣa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w9"],
+    "sa": "कृतज्ञः",
+    "iast": "kṛtajñaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "कृतज्ञ", "iast": "kṛtajña"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w10"],
+    "sa": "कृतिः",
+    "iast": "kṛtiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "कृति", "iast": "kṛti"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p11",
+    "words": ["w10"],
+    "sa": "आत्मवान्",
+    "iast": "ātmavān",
+    "morph": {"type": "subanta", "stem": {"sa": "आत्मवत्", "iast": "ātmavat"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w7"],
+    "iast": "an-uttama",
+    "type": "bahuvrīhi",
+    "vigraha": "न विद्यते उत्तमः यस्मात् सः",
+    "meaning": {"en": "He than whom there is no one higher", "hi": "वे, जिनसे उत्तम कोई नहीं"},
+    "note": {
+     "en": "an- 'not' + uttama 'highest': the name describes the One who has no one above Him, so it means 'unsurpassed', not 'not the best'.",
+     "hi": "अन्- 'नहीं' + उत्तम 'सबसे ऊँचा': यह नाम उनका वर्णन करता है जिनसे ऊपर कोई नहीं, इसलिए अर्थ है 'जिनसे बढ़कर कोई नहीं', 'जो उत्तम नहीं' नहीं।"
+    }
+   },
+   "c2": {
+    "members": ["w9"],
+    "iast": "kṛta-jña",
+    "type": "upapada",
+    "vigraha": "कृतं जानाति इति कृतज्ञः",
+    "meaning": {"en": "one who knows (remembers) what has been done", "hi": "जो किए हुए को जानता (याद रखता) है"},
+    "note": {
+     "en": "jña 'knowing' cannot stand alone; it needs the word before it, kṛta 'what was done', to say what is known.",
+     "hi": "ज्ञ 'जानने वाला' अकेला नहीं आता; क्या जाना जाता है, यह पहले शब्द कृत 'किया हुआ' से बनता है।"
+    }
+   }
+  }
+ }
+}

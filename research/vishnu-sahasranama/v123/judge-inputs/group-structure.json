@@ -1,0 +1,515 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v123",
+  "lines": [
+   {"words": [{"id": "w1", "text": "विहायसगतिर्ज्योतिः", "iast": "vihāyasagatirjyotiḥ"}, {"id": "w2", "text": "सुरुचिर्हुतभुग्विभुः", "iast": "surucirhutabhugvibhuḥ"}], "end": "।", "pada_count": 2},
+   {
+    "words": [
+     {"id": "w3", "text": "रविर्विरोचनः", "iast": "ravirvirocanaḥ"},
+     {"id": "w4", "text": "सूर्यः", "iast": "sūryaḥ"},
+     {"id": "w5", "text": "सविता", "iast": "savitā"},
+     {"id": "w6", "text": "रविलोचनः", "iast": "ravilocanaḥ"}
+    ],
+    "end": "॥ १२३ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "सः",
+    "iast": "saḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2",
+    "meaning": {"en": "He (the One praised, i.e. Viṣṇu)", "hi": "वे (जिनकी स्तुति हो रही है, अर्थात् विष्णु)"}
+   },
+   {
+    "id": "x2",
+    "sa": "अस्ति",
+    "iast": "asti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "is", "hi": "हैं"}
+   }
+  ],
+  "anvaya": ["x1", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "x2"],
+  "compounds": {
+   "c1": {"members": ["w1"], "iast": "vihāyasa-gati", "type": "bahuvrīhi", "vigraha": "विहायसं गतिः यस्य सः", "meaning": {"en": "He whose path is the sky", "hi": "जिनका मार्ग आकाश है"}},
+   "c2": {"members": ["w2"], "iast": "su-ruci", "type": "bahuvrīhi", "vigraha": "शोभना रुचिः यस्य सः", "meaning": {"en": "He whose brightness is lovely", "hi": "जिनकी कान्ति सुन्दर है"}},
+   "c3": {"members": ["w2"], "iast": "huta-bhuj", "type": "upapada", "vigraha": "हुतं भुङ्क्ते इति", "meaning": {"en": "He who eats what is offered into the fire", "hi": "जो अग्नि में अर्पित हवि को खाते हैं"}},
+   "c4": {"members": ["w6"], "iast": "ravi-locana", "type": "bahuvrīhi", "vigraha": "रविः लोचनं यस्य सः", "meaning": {"en": "He whose eye is the sun", "hi": "जिनका नेत्र सूर्य है"}}
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "विहायसगतिः",
+    "iast": "vihāyasagatiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "विहायसगति", "iast": "vihāyasagati"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "ज्योतिः",
+    "iast": "jyotiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "ज्योतिस्", "iast": "jyotis"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "सुरुचिः",
+    "iast": "suruciḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सुरुचि", "iast": "suruci"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w2"],
+    "sa": "हुतभुक्",
+    "iast": "hutabhuk",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "हुतभुज्", "iast": "hutabhuj"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "भुज्", "iast": "bhuj", "gana": 7}, "prefixes": [], "suffix": "kvip"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w2"],
+    "sa": "विभुः",
+    "iast": "vibhuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "विभु", "iast": "vibhu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w3"],
+    "sa": "रविः",
+    "iast": "raviḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "रवि", "iast": "ravi"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w3"],
+    "sa": "विरोचनः",
+    "iast": "virocanaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "विरोचन", "iast": "virocana"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "रुच्", "iast": "ruc", "gana": 1}, "prefixes": ["vi"], "suffix": "lyu"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w4"],
+    "sa": "सूर्यः",
+    "iast": "sūryaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सूर्य", "iast": "sūrya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w5"],
+    "sa": "सविता",
+    "iast": "savitā",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "सवितृ", "iast": "savitṛ"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "सू", "iast": "sū", "gana": 2}, "prefixes": [], "suffix": "tṛc"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w6"],
+    "sa": "रविलोचनः",
+    "iast": "ravilocanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "रविलोचन", "iast": "ravilocana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "विहायस", "iast": "vihāyasa"}, {"sa": "गतिः", "iast": "gatiḥ"}, {"sa": "ज्योतिः", "iast": "jyotiḥ"}],
+    "compound": "c1",
+    "sandhi": [
+     {
+      "name": "visarga → r",
+      "rule": "iḥ + voiced consonant → ir",
+      "explanation": {
+       "en": "Final -iḥ of vihāyasagatiḥ becomes -ir before the j of jyotiḥ: vihāyasagatiḥ + jyotiḥ → vihāyasagatirjyotiḥ.",
+       "hi": "विहायसगतिः का अन्तिम '-इः' आगे के 'ज' (ज्योतिः) से पहले '-इर्' बन जाता है: विहायसगतिः + ज्योतिः → विहायसगतिर्ज्योतिः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विहायस",
+      "iast": "vihāyasa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "विहायस", "iast": "vihāyasa"},
+      "sense": {"dict": "mw", "headword": "vihāyasa", "gloss": "heaven, sky, atmosphere"},
+      "meaning": {"en": "sky", "hi": "आकाश"}
+     },
+     {
+      "sa": "गति",
+      "iast": "gati",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "गम्", "iast": "gam", "gana": 1, "gloss": {"en": "to go", "hi": "जाना"}},
+      "formation": "√gam + ktin (action noun)",
+      "sense": {"dict": "mw", "headword": "gati", "gloss": "path, way, course"},
+      "meaning": {"en": "path", "hi": "मार्ग"}
+     },
+     {
+      "sa": "ज्योतिस्",
+      "iast": "jyotis",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "ज्योतिस्", "iast": "jyotis"},
+      "sense": {"dict": "mw", "headword": "jyotis", "gloss": "light (of the sun, dawn, fire, lightning, &c.)"},
+      "meaning": {"en": "light", "hi": "प्रकाश"}
+     }
+    ],
+    "meaning": {"en": "Vihāyasagati, He whose path is the sky, and Jyotiḥ, the Light, i.e. Viṣṇu", "hi": "विहायसगति, जिनका मार्ग आकाश है, और ज्योति, प्रकाश, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Two names: *vihāyasa* is the sky, *gati* a path. Then simply *Jyotiḥ*, 'light': not one who has light, but Light itself. The lights of the sky came up in [verse 95](#v95-a2).",
+     "hi": "दो नाम: *विहायस* है आकाश, *गति* मार्ग। फिर केवल *ज्योतिः*, 'प्रकाश': प्रकाशवाले नहीं, स्वयं प्रकाश। आकाश की ज्योतियाँ [श्लोक ९५](#v95-a2) में आई थीं।"
+    },
+    "notes": {
+     "en": "Two names in one written word: vihāyasagatiḥ (876) and jyotiḥ (877). jyotiḥ stays a word for a thing, 'light', yet stands beside the other names as a name of the same One.",
+     "hi": "एक लिखे शब्द में दो नाम: विहायसगतिः (८७६) और ज्योतिः (८७७)। ज्योतिः वस्तु-वाचक शब्द 'प्रकाश' ही रहता है, फिर भी बाकी नामों के साथ उसी एक का नाम बनकर खड़ा है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Vihāyasagati, He whose abode is the sky: the abode of Viṣṇu, or the sun", "hi": "जिनका निवास आकाश है: विष्णु का धाम, या सूर्य"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 876 ('He who has his abode in the firmament … the abode of Vishnu, or the Sun'). The traditional explanation."
+     },
+     {
+      "reading": {"en": "Vihāyasagati, He who moves in Viṣṇupada, the highest region", "hi": "विष्णुपद, सबसे ऊँचे लोक में विचरनेवाले"},
+      "note": "swami-krishnananda-vishnu-sahasranama name 876; gita-press-vishnu-sahasranama-hindi name 876 (आकाश में गमन करनेवाले)."
+     },
+     {
+      "reading": {"en": "Jyotiḥ, the Light that shines of itself", "hi": "स्वयंप्रकाशस्वरूप"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 877 ('He that shines of his own accord'); gita-press-vishnu-sahasranama-hindi name 877; swami-krishnananda-vishnu-sahasranama name 877. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-vihayasa",
+     "mw-vihayas",
+     "mw-gati",
+     "mw-jyotis",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "wikisource-vishnu-sahasranama-stotram",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254"
+    ]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "सु", "iast": "su"}, {"sa": "रुचिः", "iast": "ruciḥ"}, {"sa": "हुत", "iast": "huta"}, {"sa": "भुक्", "iast": "bhuk"}, {"sa": "विभुः", "iast": "vibhuḥ"}],
+    "compound": "c2",
+    "sandhi": [
+     {
+      "name": "visarga → r",
+      "rule": "iḥ + voiced consonant → ir",
+      "explanation": {
+       "en": "Final -iḥ of suruciḥ becomes -ir before the h of hutabhuk: suruciḥ + hutabhuk → surucirhutabhuk.",
+       "hi": "सुरुचिः का अन्तिम '-इः' आगे के 'ह' (हुतभुक्) से पहले '-इर्' बन जाता है: सुरुचिः + हुतभुक् → सुरुचिर्हुतभुक्।"
+      }
+     },
+     {
+      "name": "jaśtva",
+      "rule": "k + voiced consonant → g",
+      "explanation": {
+       "en": "Final k of hutabhuk becomes g before the v of vibhuḥ: hutabhuk + vibhuḥ → hutabhugvibhuḥ.",
+       "hi": "हुतभुक् का अन्तिम 'क्' आगे के 'व' (विभुः) से पहले 'ग्' बन जाता है: हुतभुक् + विभुः → हुतभुग्विभुः।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "सु", "iast": "su", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "सु", "iast": "su"}, "meaning": {"en": "lovely", "hi": "सुन्दर"}},
+     {
+      "sa": "रुचि",
+      "iast": "ruci",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "रुचि", "iast": "ruci"},
+      "sense": {"dict": "mw", "headword": "ruci", "gloss": "light, lustre, splendour, beauty"},
+      "meaning": {"en": "brightness", "hi": "कान्ति"}
+     },
+     {
+      "sa": "हुत",
+      "iast": "huta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "हु", "iast": "hu", "gana": 3, "gloss": {"en": "to offer into fire", "hi": "आहुति देना"}},
+      "formation": "√hu + kta (done-to form, used as a noun)",
+      "sense": {"dict": "mw", "headword": "huta", "gloss": "offered in fire; an oblation, offering"},
+      "meaning": {"en": "offering", "hi": "आहुति"}
+     },
+     {
+      "sa": "भुज्",
+      "iast": "bhuj",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "भुज्", "iast": "bhuj", "gana": 7, "gloss": {"en": "to eat, to enjoy", "hi": "खाना, भोगना"}},
+      "formation": "√bhuj + kvip (doer noun at the end of a compound)",
+      "sense": {"dict": "mw", "headword": "bhuj", "gloss": "to enjoy, use, possess, (esp.) enjoy a meal, eat"},
+      "meaning": {"en": "eater", "hi": "खानेवाला"}
+     },
+     {
+      "sa": "विभु",
+      "iast": "vibhu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["vi"], "gloss": {"en": "to be, to become", "hi": "होना"}},
+      "formation": "vi + √bhū + u",
+      "sense": {"dict": "mw", "headword": "vibhu", "gloss": "being everywhere, far-extending, all-pervading"},
+      "meaning": {"en": "all-pervading Lord", "hi": "सर्वव्यापी स्वामी"}
+     }
+    ],
+    "meaning": {
+     "en": "Suruci, He whose brightness is lovely; Hutabhuk, the Eater of offerings; and Vibhu, the Lord who is everywhere, i.e. Viṣṇu",
+     "hi": "सुरुचि, जिनकी कान्ति सुन्दर है; हुतभुक्, आहुति खानेवाले; और विभु, सर्वत्र व्याप्त स्वामी, अर्थात् विष्णु"
+    },
+    "literal": {"en": "lovely-bright; eater of what is offered into fire; pervading", "hi": "सुन्दर कान्तिवाले; अग्नि में अर्पित को खानेवाले; व्यापक"},
+    "epithet": true,
+    "aside": {
+     "en": "Three names in one word. The last, *vibhu*, the Lord who is everywhere, was met before in [verse 55](#verse-55).",
+     "hi": "एक शब्द में तीन नाम। अन्तिम, *विभु*, सब जगह व्याप्त स्वामी, पहले [श्लोक ५५](#verse-55) में आ चुका है।"
+    },
+    "notes": {
+     "en": "Three names: suruciḥ (878), hutabhuk (879), vibhuḥ (880). ruci means both brightness and liking, so suruci can also be 'whose wish is good'. hutabhuj, 'eater of offerings', is a common word for fire.",
+     "hi": "तीन नाम: सुरुचिः (८७८), हुतभुक् (८७९), विभुः (८८०)। रुचि का अर्थ कान्ति भी है और चाह भी, इसलिए सुरुचि का अर्थ 'जिनकी इच्छा शुभ है' भी हो सकता है। हुतभुज्, 'आहुति खानेवाला', अग्नि का प्रचलित नाम है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Suruci, He whose wish is good: the wish to lift up His devotees", "hi": "जिनकी इच्छा शुभ है"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 878 ('Of good effulgence (Suruchih). Or desire.'; the devotee-uplifting wish is the later Vya. gloss); swami-krishnananda-vishnu-sahasranama name 878 ('brilliance or will'). The traditional explanation."
+     },
+     {
+      "reading": {"en": "Hutabhuk, He who receives what is offered to any god in every sacrifice", "hi": "यज्ञ में किसी भी देवता को दी गई आहुति को अग्नि-रूप से ग्रहण करनेवाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 879; swami-krishnananda-vishnu-sahasranama name 879; gita-press-vishnu-sahasranama-hindi name 879. The traditional explanation."
+     },
+     {
+      "reading": {"en": "Vibhu, the Lord of the three worlds", "hi": "तीनों लोकों के स्वामी"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 880 ('Or the Lord of the three worlds'); swami-krishnananda-vishnu-sahasranama name 880."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-suruci",
+     "mw-ruci",
+     "mw-huta",
+     "mw-bhuj",
+     "mw-hutabhuj",
+     "mw-vibhu",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "wikisource-vishnu-sahasranama-stotram",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254"
+    ]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "रविः", "iast": "raviḥ"}, {"sa": "विरोचनः", "iast": "virocanaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → r",
+      "rule": "iḥ + voiced consonant → ir",
+      "explanation": {
+       "en": "Final -iḥ of raviḥ becomes -ir before the v of virocanaḥ: raviḥ + virocanaḥ → ravirvirocanaḥ.",
+       "hi": "रविः का अन्तिम '-इः' आगे के 'व' (विरोचनः) से पहले '-इर्' बन जाता है: रविः + विरोचनः → रविर्विरोचनः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "रवि",
+      "iast": "ravi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "रवि", "iast": "ravi"},
+      "sense": {"dict": "mw", "headword": "ravi", "gloss": "the sun (in general) or the sun-god"},
+      "meaning": {"en": "sun", "hi": "सूर्य"}
+     },
+     {
+      "sa": "विरोचन",
+      "iast": "virocana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "रुच्", "iast": "ruc", "gana": 1, "prefixes": ["vi"], "gloss": {"en": "to shine", "hi": "चमकना"}},
+      "formation": "vi + √ruc + lyu (doer noun)",
+      "sense": {"dict": "mw", "headword": "virocana", "gloss": "shining upon, brightening, illuminating"},
+      "meaning": {"en": "shining out", "hi": "चमकनेवाला"}
+     }
+    ],
+    "meaning": {"en": "Ravi, the Sun, and Virocana, He who shines out on all, i.e. Viṣṇu", "hi": "रवि, सूर्य, और विरोचन, सब पर चमकनेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Two names in one written word: raviḥ (881) and virocanaḥ (882).", "hi": "एक लिखे शब्द में दो नाम: रविः (८८१) और विरोचनः (८८२)।"},
+    "alternatives": [
+     {
+      "reading": {"en": "Ravi, the sun who draws up all the juices", "hi": "समस्त रसों का शोषण करनेवाले सूर्य"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 881; gita-press-vishnu-sahasranama-hindi name 881; swami-krishnananda-vishnu-sahasranama name 881. The traditional explanation."
+     },
+     {
+      "reading": {"en": "Virocana, He who shines in many ways", "hi": "विविध प्रकार से प्रकाश फैलानेवाले"},
+      "note": "swami-krishnananda-vishnu-sahasranama name 882; gita-press-vishnu-sahasranama-hindi name 882."
+     }
+    ],
+    "confidence": "high",
+    "sources": [
+     "mw-ravi",
+     "mw-virocana",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "wikisource-vishnu-sahasranama-stotram",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254"
+    ]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "सूर्यः", "iast": "sūryaḥ"}],
+    "components": [
+     {
+      "sa": "सूर्य",
+      "iast": "sūrya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "सूर्य", "iast": "sūrya"},
+      "sense": {"dict": "mw", "headword": "sūrya", "gloss": "the sun or its deity"},
+      "meaning": {"en": "sun", "hi": "सूर्य"}
+     }
+    ],
+    "meaning": {"en": "Sūrya, the sun in the sky, i.e. Viṣṇu", "hi": "सूर्य, आकाश का सूर्य, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "Sūrya, He who brings forth", "hi": "उत्पन्न करनेवाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 883 ('From the root sū to bring forth'). The traditional explanation."
+     },
+     {
+      "reading": {"en": "Sūrya, He who makes splendour appear", "hi": "शोभा को प्रकट करनेवाले"},
+      "note": "gita-press-vishnu-sahasranama-hindi name 883; swami-krishnananda-vishnu-sahasranama name 883 ('One who generates Śrī (brilliance) in Sūrya')."
+     }
+    ],
+    "confidence": "high",
+    "sources": [
+     "mw-surya",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "wikisource-vishnu-sahasranama-stotram",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254"
+    ]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "सविता", "iast": "savitā"}],
+    "components": [
+     {
+      "sa": "सवितृ",
+      "iast": "savitṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "सू", "iast": "sū", "gana": 2, "gloss": {"en": "to bring forth, to set going", "hi": "उत्पन्न करना, प्रेरित करना"}},
+      "formation": "√sū + tṛc (doer noun)",
+      "sense": {"dict": "mw", "headword": "savitṛ", "gloss": "a stimulator, rouser, vivifier; N. of a sun-deity"},
+      "meaning": {"en": "rouser", "hi": "प्रेरक"}
+     }
+    ],
+    "meaning": {"en": "Savitā, the sun who rouses and gives life, i.e. Viṣṇu", "hi": "सविता, जगानेवाले और जीवन देनेवाले सूर्य, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "Savitā, He who brings forth the whole universe", "hi": "समस्त जगत् को उत्पन्न करनेवाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 884; gita-press-vishnu-sahasranama-hindi name 884; swami-krishnananda-vishnu-sahasranama name 884. The traditional explanation."
+     }
+    ],
+    "confidence": "high",
+    "sources": [
+     "mw-savitr",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "wikisource-vishnu-sahasranama-stotram",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254"
+    ]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "रवि", "iast": "ravi"}, {"sa": "लोचनः", "iast": "locanaḥ"}],
+    "compound": "c4",
+    "components": [
+     {
+      "sa": "रवि",
+      "iast": "ravi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "रवि", "iast": "ravi"},
+      "sense": {"dict": "mw", "headword": "ravi", "gloss": "the sun (in general) or the sun-god"},
+      "meaning": {"en": "sun", "hi": "सूर्य"}
+     },
+     {
+      "sa": "लोचन",
+      "iast": "locana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "लोचन", "iast": "locana"},
+      "sense": {"dict": "mw", "headword": "locana", "gloss": "‘organ of sight’, the eye"},
+      "meaning": {"en": "eye", "hi": "नेत्र"}
+     }
+    ],
+    "meaning": {"en": "Ravilocana, He whose eye is the sun, i.e. Viṣṇu", "hi": "रविलोचन, जिनका नेत्र सूर्य है, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Name 885. The dictionary records ravilocana, 'sun-eyed', as a name of both Śiva and Viṣṇu.", "hi": "नाम ८८५। शब्दकोश रविलोचन, 'सूर्य-नेत्र', को शिव और विष्णु दोनों का नाम बताता है।"},
+    "confidence": "high",
+    "sources": [
+     "mw-ravilocana",
+     "mw-ravi",
+     "mw-locana",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "wikisource-vishnu-sahasranama-stotram",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254"
+    ]
+   }
+  }
+ }
+}

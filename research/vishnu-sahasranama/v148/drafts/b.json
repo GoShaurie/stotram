@@ -1,0 +1,389 @@
+{
+ "id": "v148",
+ "number": 148,
+ "kind": "verse",
+ "concepts": ["phalashruti", "bhakti"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "न", "iast": "na"},
+    {"id": "w2", "text": "वासुदेवभक्तानामशुभं", "iast": "vāsudevabhaktānāmaśubhaṃ"},
+    {"id": "w3", "text": "विद्यते", "iast": "vidyate"},
+    {"id": "w4", "text": "क्वचित्", "iast": "kvacit"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "जन्ममृत्युजराव्याधिभयं", "iast": "janmamṛtyujarāvyādhibhayaṃ"},
+    {"id": "w6", "text": "नैवोपजायते", "iast": "naivopajāyate"}
+   ],
+   "end": "॥ १४८ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w2"],
+   "iast": "vāsudeva-bhakta",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "वासुदेवस्य भक्ताः, तेषाम्",
+   "meaning": {"en": "of the devotees of Vāsudeva", "hi": "वासुदेव के भक्तों का"},
+   "note": {
+    "en": "Two members: Vāsudeva and bhakta 'devotee'; the first says whose devotees they are. The ending on the last member, -ānām, means 'of many' or 'for many': for the devotees.",
+    "hi": "दो पद: वासुदेव और भक्त; पहला पद बताता है कि वे किसके भक्त हैं। अन्तिम पद का अन्त -आनाम् 'अनेकों का' या 'अनेकों के लिए' का अर्थ देता है: भक्तों के लिए।"
+   }
+  },
+  "c2": {
+   "members": ["w5"],
+   "iast": "janma-mṛtyu-jarā-vyādhi-bhaya",
+   "type": "tatpuruṣa",
+   "subtype": "pañcamī",
+   "structure": "((janman-mṛtyu-jarā-vyādhi)-bhaya)",
+   "vigraha": "जन्म च मृत्युः च जरा च व्याधिः च जन्ममृत्युजराव्याधयः, तेभ्यः भयम्",
+   "meaning": {"en": "fear of birth, death, old age and illness", "hi": "जन्म, मृत्यु, बुढ़ापे और रोग का भय"},
+   "note": {
+    "en": "The first four members are simply listed side by side: birth and death and old age and illness. The group is then joined to bhaya 'fear', in the sense 'fear of these'. Only the last member carries an ending.",
+    "hi": "पहले चार पद बराबरी से एक साथ गिनाए गए हैं: जन्म, मृत्यु, बुढ़ापा और रोग। फिर यह समूह भय से जुड़ता है: 'इन सबसे भय'। विभक्ति केवल अन्तिम पद पर है।"
+   }
+  }
+ },
+ "padas": [
+  {"id": "p1", "words": ["w1"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "वासुदेवभक्तानाम्",
+   "iast": "vāsudevabhaktānām",
+   "morph": {"type": "subanta", "stem": {"sa": "वासुदेवभक्त", "iast": "vāsudevabhakta"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+   "role": "sambandha",
+   "head": "p3"
+  },
+  {
+   "id": "p3",
+   "words": ["w2"],
+   "sa": "अशुभम्",
+   "iast": "aśubham",
+   "morph": {"type": "subanta", "stem": {"sa": "अशुभ", "iast": "aśubha"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p4"
+  },
+  {
+   "id": "p4",
+   "words": ["w3"],
+   "sa": "विद्यते",
+   "iast": "vidyate",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "विद्", "iast": "vid", "gana": 4}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "ātmanepada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {"id": "p5", "words": ["w4"], "sa": "क्वचित्", "iast": "kvacit", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p4"},
+  {
+   "id": "p6",
+   "words": ["w5"],
+   "sa": "जन्ममृत्युजराव्याधिभयम्",
+   "iast": "janmamṛtyujarāvyādhibhayam",
+   "morph": {"type": "subanta", "stem": {"sa": "जन्ममृत्युजराव्याधिभय", "iast": "janmamṛtyujarāvyādhibhaya"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p9"
+  },
+  {"id": "p7", "words": ["w6"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p8", "words": ["w6"], "sa": "एव", "iast": "eva", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p9",
+   "words": ["w6"],
+   "sa": "उपजायते",
+   "iast": "upajāyate",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "जन्", "iast": "jan", "gana": 4}, "prefixes": ["upa"], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "ātmanepada"},
+   "role": "kriyā",
+   "head": null
+  }
+ ],
+ "adhyahara": [],
+ "anvaya": ["p2", "p5", "p3", "p1", "p4", "p6", "p7", "p8", "p9"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "For the devotees of Vāsudeva"},
+     {"refs": ["w1"], "text": "nothing"},
+     {"refs": ["w2"], "text": "inauspicious"},
+     {"refs": ["w3"], "text": "is found"},
+     {"refs": ["w4"], "text": "anywhere, at any time;"}
+    ],
+    [
+     {"refs": ["w5"], "text": "fear of birth, death, old age and illness"},
+     {"refs": ["w6"], "text": "does not arise at all."}
+    ]
+   ],
+   "bhavartha": "Bhīṣma's promise now turns to the devotees of Vāsudeva. For them nothing inauspicious exists, in any place or at any time. And the fear of birth, of death, of old age and of illness does not even arise in them."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "वासुदेव के भक्तों का"},
+     {"refs": ["w4"], "text": "कहीं भी, कभी भी"},
+     {"refs": ["w2"], "text": "अशुभ"},
+     {"refs": ["w1"], "text": "नहीं"},
+     {"refs": ["w3"], "text": "होता;"}
+    ],
+    [
+     {"refs": ["w5"], "text": "जन्म, मृत्यु, बुढ़ापे और रोग का भय"},
+     {"refs": ["w6"], "text": "उत्पन्न ही नहीं होता।"}
+    ]
+   ],
+   "bhavartha": "भीष्म का वचन अब वासुदेव के भक्तों के लिए है। उनका कहीं भी, कभी भी कोई अशुभ नहीं होता। और जन्म, मृत्यु, बुढ़ापे और रोग का भय उनमें उठता ही नहीं।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3", "w4"],
+   "kind": "wordplay",
+   "body": {
+    "en": "*A-śubha* is simply 'not good', and it is a wide word. It can mean anything ill-omened or unlucky, harm and misfortune, and also a wrong or shameful deed. Here it is first of all 'anything inauspicious', and the verse shuts it out for the devotees of Vāsudeva ([verse 65](#v65-a2)) with the same pair as before, *na … kvacit*: not anywhere, not at any time ([verse 144](#v144-a1)).",
+    "hi": "*अ-शुभ* का सीधा अर्थ है 'जो शुभ नहीं', और यह शब्द बहुत चौड़ा है। इसका अर्थ हो सकता है अपशकुन या दुर्भाग्य, हानि और विपत्ति, और कोई बुरा या लज्जाजनक काम भी। यहाँ पहला अर्थ है 'कुछ भी अशुभ', और श्लोक वासुदेव के भक्तों ([श्लोक 65](#v65-a2)) से उसे पहले जैसी जोड़ी *न … क्वचित्* से दूर कर देता है: न कहीं, न कभी ([श्लोक 144](#v144-a1))।"
+   },
+   "citations": [
+    {"source": "mw-ashubha", "locator": "MW a-śubha, p. 113,3", "quote": "inauspicious"},
+    {"source": "mw-ashubha", "locator": "MW a-śubha, p. 113,3", "quote": "misfortune, harm, mischief"},
+    {"source": "mw-ashubha", "locator": "MW a-śubha, p. 113,3", "quote": "a shameful deed, sin"},
+    {"source": "mw-kva", "locator": "MW kva, p. 324,2", "quote": "anywhere, somewhere, to any place, in a certain place"},
+    {"source": "mbh-critical-edition-13-135", "locator": "13,135.131a", "quote": "na vāsudevabhaktānām aśubhaṃ vidyate kva cit"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "Phalaśruti verse 11", "quote": "There is nothing inauspicious for the"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w5", "w6"],
+   "kind": "context",
+   "body": {
+    "en": "Four fears in one long word, and they come as a family. *Janma* is birth, *mṛtyu* death, *jarā* old age, *vyādhi* illness. In the Purāṇas, Old Age is pictured as a daughter of Death, and Disease as Death's child, so the list is Death with his household. What the verse takes away is the *bhaya*, the fear of them: it 'does not arise at all' (*naiva upajāyate*), not even as a first stirring.",
+    "hi": "एक लम्बे शब्द में चार भय, और वे एक परिवार की तरह आते हैं। *जन्म*, *मृत्यु*, *जरा* यानी बुढ़ापा, और *व्याधि* यानी रोग। पुराणों में जरा को मृत्यु की बेटी और व्याधि को मृत्यु की सन्तान बताया गया है, सो यह सूची अपने परिवार के साथ स्वयं मृत्यु है। श्लोक इनका *भय* दूर करता है: वह 'उत्पन्न ही नहीं होता' (*नैव उपजायते*), मन में उठता तक नहीं।"
+   },
+   "citations": [
+    {"source": "mw-janman", "locator": "MW janman, p. 411,3", "quote": "birth, production"},
+    {"source": "mw-mrtyu", "locator": "MW mṛtyu, p. 827,3", "quote": "death, dying"},
+    {"source": "mw-jara", "locator": "MW jarā, p. 413,3", "quote": "personified as a daughter of Death, VP. i, 7, 31"},
+    {"source": "mw-vyadhi", "locator": "MW vy-ādhi, p. 1037,1", "quote": "Disease personified (as a Child of Mṛtyu or Death), VP."},
+    {"source": "mw-bhaya", "locator": "MW bhaya, p. 747,1", "quote": "fear, alarm, dread apprehension"},
+    {"source": "mw-upajan", "locator": "MW upa-√jan, p. 198,1", "quote": "to be born, originate, come forth, appear"},
+    {"source": "mbh-critical-edition-13-135", "locator": "13,135.131c", "quote": "janmamṛtyujarāvyādhibhayaṃ"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "न", "iast": "na"}],
+   "components": [{"sa": "न", "iast": "na", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"}, "meaning": {"en": "not", "hi": "नहीं"}}],
+   "meaning": {"en": "not; with kvacit, nowhere, never", "hi": "नहीं; क्वचित् के साथ, कहीं भी नहीं, कभी नहीं"},
+   "notes": {
+    "en": "Negates vidyate 'is found'. Together with kvacit 'anywhere' it gives 'nowhere, at no time'.",
+    "hi": "विद्यते 'पाया जाता है' का निषेध। क्वचित् 'कहीं भी' के साथ इसका अर्थ बनता है 'कहीं भी नहीं, कभी नहीं'।"
+   },
+   "confidence": "high",
+   "sources": ["mw-na-not", "mbh-critical-edition-13-135", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w2": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "वासुदेव", "iast": "vāsudeva"}, {"sa": "भक्तानाम्", "iast": "bhaktānām"}, {"sa": "अशुभम्", "iast": "aśubham"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + v → ṃ v",
+     "explanation": {
+      "en": "Final m becomes the nasal dot (ṃ) before the v of vidyate (next word): aśubham + vidyate → aśubhaṃ vidyate. Before the vowel of aśubham the m of bhaktānām simply joins it: bhaktānāmaśubham.",
+      "hi": "अन्तिम 'म्' आगे के 'व' (विद्यते) के कारण अनुस्वार बन जाता है: अशुभम् + विद्यते → अशुभं विद्यते। भक्तानाम् का 'म्' आगे के स्वर (अशुभम्) से बस जुड़ जाता है: भक्तानामशुभम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "वासुदेव",
+     "iast": "vāsudeva",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "वासुदेव", "iast": "vāsudeva"},
+     "sense": {"dict": "mw", "headword": "vāsudeva", "gloss": "patr. of Kṛṣṇa"},
+     "meaning": {"en": "Vāsudeva, i.e. Kṛṣṇa", "hi": "वासुदेव, अर्थात् कृष्ण"}
+    },
+    {
+     "sa": "भक्त",
+     "iast": "bhakta",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "भज्", "iast": "bhaj", "gana": 1, "gloss": {"en": "to worship, to be devoted to", "hi": "भजना, सेवा करना"}},
+     "formation": "√bhaj + kta",
+     "sense": {"dict": "mw", "headword": "bhakta", "gloss": "a worshipper, votary"},
+     "meaning": {"en": "devotees", "hi": "भक्त"}
+    },
+    {
+     "sa": "अशुभ",
+     "iast": "aśubha",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अशुभ", "iast": "aśubha"},
+     "sense": {"dict": "mw", "headword": "aśubha", "gloss": "inauspicious"},
+     "meaning": {"en": "inauspicious", "hi": "अशुभ"}
+    }
+   ],
+   "meaning": {"en": "anything inauspicious for the devotees of Vāsudeva", "hi": "वासुदेव के भक्तों का कोई अशुभ"},
+   "notes": {
+    "en": "Two words written as one: vāsudeva-bhaktānām 'for the devotees of Vāsudeva' and aśubham 'anything inauspicious', the thing that is said not to exist. aśubha is a- 'not' + śubha 'good, lucky'.",
+    "hi": "एक साथ लिखे दो शब्द: वासुदेव-भक्तानाम् 'वासुदेव के भक्तों का' और अशुभम् 'कुछ भी अशुभ', जिसके न होने की बात कही गई है। अशुभ = अ 'नहीं' + शुभ 'भला, मंगल'।"
+   },
+   "alternatives": [
+    {"reading": {"en": "evil, harm", "hi": "बुराई, हानि"}, "note": "sastry-1927 renders 'never to encounter any evil'; mw-ashubha also gives misfortune, harm, and (as a deed) sin."}
+   ],
+   "confidence": "high",
+   "sources": ["mw-vasudeva", "mw-bhakta", "mw-ashubha", "mbh-critical-edition-13-135", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "विद्यते", "iast": "vidyate"}],
+   "components": [
+    {
+     "sa": "विद्यते",
+     "iast": "vidyate",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 4, "gloss": {"en": "to be, to exist", "hi": "होना, विद्यमान होना"}},
+     "sense": {"dict": "mw", "headword": "vid", "gloss": "to be found, exist, be"},
+     "meaning": {"en": "is found", "hi": "होता है"}
+    }
+   ],
+   "meaning": {"en": "is found, exists", "hi": "होता है, पाया जाता है"},
+   "notes": {
+    "en": "The vid that means 'to be found, to exist'. With na before it, 'there is not'.",
+    "hi": "विद् का वह अर्थ जो 'पाया जाना, होना' है। आगे न होने से 'नहीं होता'।"
+   },
+   "confidence": "high",
+   "sources": ["mw-vid", "mbh-critical-edition-13-135", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "क्वचित्", "iast": "kvacit"}],
+   "components": [
+    {"sa": "क्व", "iast": "kva", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "kva", "gloss": "where? in what place?"}, "meaning": {"en": "where", "hi": "कहाँ"}},
+    {"sa": "चित्", "iast": "cit", "pos": "indeclinable", "meaning": {"en": "-ever", "hi": "भी"}}
+   ],
+   "meaning": {"en": "anywhere, at any time; with na, nowhere, never", "hi": "कहीं भी, कभी भी; न के साथ, कहीं नहीं, कभी नहीं"},
+   "aside": {
+    "en": "The same *na … kvacit*, 'not anywhere, not at any time', closed the door on fear a few verses back ([verse 144](#v144-a1)).",
+    "hi": "यही *न … क्वचित्*, 'न कहीं, न कभी', कुछ श्लोक पहले भय के लिए द्वार बंद कर चुका है ([श्लोक 144](#v144-a1))।"
+   },
+   "confidence": "high",
+   "sources": ["mw-kva", "mbh-critical-edition-13-135", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w5": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "जन्म", "iast": "janma"}, {"sa": "मृत्यु", "iast": "mṛtyu"}, {"sa": "जरा", "iast": "jarā"}, {"sa": "व्याधि", "iast": "vyādhi"}, {"sa": "भयम्", "iast": "bhayam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + n → ṃ n",
+     "explanation": {
+      "en": "Final m becomes the nasal dot (ṃ) before the n of naiva (next word): bhayam + naiva → bhayaṃ naiva.",
+      "hi": "अन्तिम 'म्' आगे के 'न' (नैव) के कारण अनुस्वार बन जाता है: भयम् + नैव → भयं नैव।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "जन्मन्",
+     "iast": "janman",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "जन्म लेना"}},
+     "sense": {"dict": "mw", "headword": "janman", "gloss": "birth, production"},
+     "meaning": {"en": "birth", "hi": "जन्म"}
+    },
+    {
+     "sa": "मृत्यु",
+     "iast": "mṛtyu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "मृत्यु", "iast": "mṛtyu"},
+     "sense": {"dict": "mw", "headword": "mṛtyu", "gloss": "death, dying"},
+     "meaning": {"en": "death", "hi": "मृत्यु"}
+    },
+    {
+     "sa": "जरा",
+     "iast": "jarā",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "जरा", "iast": "jarā"},
+     "sense": {"dict": "mw", "headword": "jarā", "gloss": "the act of becoming old, old age"},
+     "meaning": {"en": "old age", "hi": "बुढ़ापा"}
+    },
+    {
+     "sa": "व्याधि",
+     "iast": "vyādhi",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "व्याधि", "iast": "vyādhi"},
+     "sense": {"dict": "mw", "headword": "vyādhi", "gloss": "disorder, disease, ailment, sickness"},
+     "meaning": {"en": "illness", "hi": "रोग"}
+    },
+    {
+     "sa": "भय",
+     "iast": "bhaya",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "भय", "iast": "bhaya"},
+     "sense": {"dict": "mw", "headword": "bhaya", "gloss": "fear, alarm, dread apprehension"},
+     "meaning": {"en": "fear", "hi": "भय"}
+    }
+   ],
+   "meaning": {"en": "fear of birth, death, old age and illness", "hi": "जन्म, मृत्यु, बुढ़ापे और रोग का भय"},
+   "notes": {
+    "en": "One word of five members: birth, death, old age and illness, then 'fear' of all four. janman loses its final n inside the word.",
+    "hi": "पाँच पदों का एक शब्द: जन्म, मृत्यु, बुढ़ापा और रोग, फिर इन चारों का 'भय'। शब्द के भीतर जन्मन् का अन्तिम न् हट जाता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-janman", "mw-mrtyu", "mw-jara", "mw-vyadhi", "mw-bhaya", "mw-janmamrtyu", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "न", "iast": "na"}, {"sa": "एव", "iast": "eva"}, {"sa": "उपजायते", "iast": "upajāyate"}],
+   "sandhi": [
+    {
+     "name": "vṛddhi",
+     "rule": "a + e → ai",
+     "explanation": {
+      "en": "The a of na and the e of eva merge into ai: na + eva → naiva.",
+      "hi": "न का 'अ' और एव का 'ए' मिलकर 'ऐ' बन जाते हैं: न + एव → नैव।"
+     }
+    },
+    {
+     "name": "guṇa",
+     "rule": "a + u → o",
+     "explanation": {
+      "en": "The final a of eva and the u of upajāyate merge into o: eva + upajāyate → evopajāyate.",
+      "hi": "एव का अन्तिम 'अ' और उपजायते का 'उ' मिलकर 'ओ' बन जाते हैं: एव + उपजायते → एवोपजायते।"
+     }
+    }
+   ],
+   "components": [
+    {"sa": "न", "iast": "na", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"}, "meaning": {"en": "not", "hi": "नहीं"}},
+    {"sa": "एव", "iast": "eva", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "eva", "gloss": "indeed, truly, really"}, "meaning": {"en": "at all", "hi": "ही"}},
+    {
+     "sa": "उपजायते",
+     "iast": "upajāyate",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "prefixes": ["upa"], "gloss": {"en": "to arise, to come forth", "hi": "उत्पन्न होना, उठना"}},
+     "sense": {"dict": "mw", "headword": "upajan", "gloss": "to be born, originate, come forth, appear"},
+     "meaning": {"en": "arises", "hi": "उत्पन्न होता है"}
+    }
+   ],
+   "meaning": {"en": "does not arise at all", "hi": "उत्पन्न ही नहीं होता"},
+   "notes": {
+    "en": "eva after na makes the 'not' firm: 'not at all'. The doer of upajāyate is the fear named in the word before.",
+    "hi": "न के बाद एव निषेध को पक्का करता है: 'बिल्कुल नहीं'। उपजायते का कर्ता पिछले शब्द में कहा गया भय है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-na-not", "mw-eva", "mw-upajan", "mbh-kumbhakonam-13-254", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-07", "by": "ai", "action": "Drafted from evidence pack."}]}
+}

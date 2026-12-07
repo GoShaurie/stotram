@@ -1,0 +1,555 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-janman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'janman' (SLP1 key: janman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=janman"
+   },
+   {
+    "id": "mw-atiga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'atiga' (SLP1 key: atiga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=atiga"
+   },
+   {
+    "id": "mw-prana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prāṇa' (SLP1 key: prARa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=prARa"
+   },
+   {
+    "id": "mw-mrtyu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mṛtyu' (SLP1 key: mftyu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mftyu"
+   },
+   {
+    "id": "mw-pramana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pramāṇa' (SLP1 key: pramARa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pramARa"
+   },
+   {
+    "id": "mw-nilaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nilaya' (SLP1 key: nilaya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nilaya"
+   },
+   {
+    "id": "mw-jivana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jīvana' (SLP1 key: jIvana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jIvana"
+   },
+   {
+    "id": "mw-pranabhrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prāṇabhṛt' (SLP1 key: prARaBft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=prARaBft"
+   },
+   {
+    "id": "mw-tattva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tattva' (SLP1 key: tattva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tattva"
+   },
+   {
+    "id": "mw-tattvavid",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tattvavid' (SLP1 key: tattvavid)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tattvavid"
+   },
+   {
+    "id": "mw-ekatman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ekātman' (SLP1 key: ekAtman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ekAtman"
+   },
+   {
+    "id": "mw-jara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jarā' (SLP1 key: jarA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jarA"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v132",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "प्रमाणं", "iast": "pramāṇaṃ"}, {"id": "w2", "text": "प्राणनिलयः", "iast": "prāṇanilayaḥ"}, {"id": "w3", "text": "प्राणभृत्प्राणजीवनः", "iast": "prāṇabhṛtprāṇajīvanaḥ"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w4", "text": "तत्त्वं", "iast": "tattvaṃ"}, {"id": "w5", "text": "तत्त्वविदेकात्मा", "iast": "tattvavidekātmā"}, {"id": "w6", "text": "जन्ममृत्युजरातिगः", "iast": "janmamṛtyujarātigaḥ"}],
+    "end": "॥ १३२ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w2", "w3"],
+    "kind": "theology",
+    "body": {
+     "en": "Three names in a row, all built on *prāṇa*, the breath of life. He is its *nilaya*, its resting place; its *bhṛt*, the one who bears and feeds it; and its *jīvana*, what makes it live. In the traditional explanation the breaths sink back into Him, He feeds them with food, and by them He keeps beings alive. The Kaṭha Upaniṣad goes further: no one lives by breathing in or out, but by another, on whom both rest. Breath came before as His gift ([verse 37](#v37-a2)).",
+     "hi": "तीन नाम एक साथ, तीनों *प्राण* पर बने, जीवन की साँस पर। वे उसका *निलय* हैं, विश्राम-स्थान; उसके *भृत्*, जो उसे धारण करते और पोसते हैं; और उसके *जीवन*, जिससे वह जीता है। परम्परागत व्याख्या में प्राण उन्हीं में लीन होते हैं, वे अन्न से उन्हें पोसते हैं, और उन्हीं से प्राणियों को जीवित रखते हैं। कठ उपनिषद् कहता है: कोई न प्राण से जीता है, न अपान से, बल्कि किसी और से, जिस पर दोनों टिके हैं। प्राण पहले उनकी देन बनकर आया था ([श्लोक 37](#v37-a2))।"
+    },
+    "citations": [
+     {"source": "mw-prana", "locator": "MW prāṇa, p. 705", "quote": "the breath of life, breath, respiration, spirit, vitality"},
+     {"source": "mw-nilaya", "locator": "MW nilaya, p. 558", "quote": "rest, resting-place"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 960, p. 153", "quote": "it may mean the supreme Person in whom the Prana or Jiva merges"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 961, p. 153", "quote": "The sustainer of Prana (Pranabhrit). By means of food."},
+     {
+      "source": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+      "locator": "name 962, p. 153",
+      "quote": "No mortal whatsoever lives by Prana, nor by Apāna; they live by another on which both are founded."
+     },
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "name 962", "quote": "He who keeps human beings alive through the Vāyus known as Prāṇa, Apāna, etc."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name ९६०", "quote": "प्राणोंके आधारभूत"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w4", "w5"],
+    "kind": "theology",
+    "body": {
+     "en": "The truth, the one who knows it, and the one Self, side by side. *Tattva* is *tat*, 'that', with *-tva*, '-ness': what a thing really is. Tradition takes *tattva*, *amṛta* and *satya* as words for one Brahman, the real truth. Then He is *tattva-vit*, who knows that truth as it is, and *ekātmā*, the one Self (on *ātman*, see [verse 19](#v19-a2)). In the Advaita reading these are not three: the truth, its knower and the Self are one.",
+     "hi": "सत्य, उसे जाननेवाला, और एक आत्मा, साथ-साथ। *तत्त्व* है *तत्* 'वह' और *-त्व* '-पन': कोई चीज़ सचमुच क्या है। परम्परा *तत्त्व*, *अमृत* और *सत्य* को एक ही ब्रह्म के नाम मानती है, जो वास्तविक सत्य है। फिर वे *तत्त्व-वित्* हैं, जो उस सत्य को जैसा है वैसा जानते हैं, और *एकात्मा*, एक आत्मा (*आत्मा* पर देखें [श्लोक 19](#v19-a2))। अद्वैत की दृष्टि में ये तीन नहीं हैं: सत्य, उसका ज्ञाता और आत्मा एक ही हैं।"
+    },
+    "citations": [
+     {"source": "mw-tattva", "locator": "MW tattva, p. 432–433", "quote": "the being that"},
+     {"source": "mw-tattvavid", "locator": "MW tattvavid, p. 433", "quote": "knowing the true nature of"},
+     {"source": "mw-ekatman", "locator": "MW ekātman, p. 230", "quote": "the one spirit"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 963, p. 154", "quote": "mean the same Brahman, which is the real Truth"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 964, p. 154", "quote": "The knower of the Truth (Tattvavit). As it is."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 965, p. 154", "quote": "This indeed was one Atman."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "name 964", "quote": "One who knows His own true nature."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w6"],
+    "kind": "theology",
+    "body": {
+     "en": "Every body walks the same road. Tradition counts six changes along it: a body is conceived, is born, grows, comes of age, wears down and dies. *Ati-ga* is 'one who goes beyond'. Birth (*janman*), death (*mṛtyu*) and old age (*jarā*) mark the road, and He has passed beyond the whole of it. The Kaṭha Upaniṣad says the same of the knowing Self: it is not born, and it does not die.",
+     "hi": "हर शरीर एक ही राह चलता है। परम्परा उस राह पर छह बदलाव गिनती है: शरीर गर्भ में आता है, जन्मता है, बढ़ता है, पकता है, घटता है और मरता है। *अति-ग* यानी 'पार जानेवाला'। जन्म (*जन्मन्*), मृत्यु (*मृत्यु*) और बुढ़ापा (*जरा*) उस राह के पड़ाव हैं, और वे पूरी राह के पार हैं। कठ उपनिषद् ज्ञानी आत्मा के बारे में यही कहता है: वह न जन्मता है, न मरता है।"
+    },
+    "citations": [
+     {"source": "mw-atiga", "locator": "MW atiga, p. 13", "quote": "exceeding, overcoming, surpassing"},
+     {"source": "mw-jara", "locator": "MW jarā, p. 413", "quote": "the act of becoming old, old age"},
+     {
+      "source": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+      "locator": "name 966, p. 154",
+      "quote": "He who goes transcending the six kinds of changes such as conception, birth, growth, maturity, decay and death."
+     },
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 966, p. 154", "quote": "He, the intelli- gent, is not born nor does he die."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "name 966", "quote": "the six kinds of transformation"},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name ९६६", "quote": "जन्मः मृत्यु ओर बुढापा"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "Pramāṇa, the measure of what is true;"},
+      {"refs": ["w2"], "text": "Prāṇanilaya, the resting place of the breath of life;"},
+      {"refs": ["w3"], "text": "Prāṇabhṛt, who sustains the breath, and Prāṇajīvana, who gives life through it;"}
+     ],
+     [
+      {"refs": ["w4"], "text": "Tattva, the Truth;"},
+      {"refs": ["w5"], "text": "Tattvavit, who knows the truth, and Ekātmā, the one Self;"},
+      {"refs": ["w6"], "text": "and Janmamṛtyujarātiga, who has gone beyond birth, death and old age."}
+     ]
+    ],
+    "bhavartha": "He is the measure of what is true. The breath of every living thing rests in Him; He holds it up, and through it He keeps all beings alive. He is the Truth itself and the One who knows it, the one Self, and birth, death and old age cannot touch Him."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "प्रमाण (सत्य का मापदण्ड),"},
+      {"refs": ["w2"], "text": "प्राणनिलय (प्राणों के आश्रय),"},
+      {"refs": ["w3"], "text": "प्राणभृत् (प्राणों को धारण करनेवाले) और प्राणजीवन (प्राणों के द्वारा जीवन देनेवाले),"}
+     ],
+     [
+      {"refs": ["w4"], "text": "तत्त्व (सत्यस्वरूप),"},
+      {"refs": ["w5"], "text": "तत्त्ववित् (तत्त्व को जाननेवाले), एकात्मा (एक आत्मा)"},
+      {"refs": ["w6"], "text": "और जन्ममृत्युजरातिग (जन्म, मृत्यु और बुढ़ापे से परे)"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "वे ही सत्य का मापदण्ड हैं। हर प्राणी के प्राण उन्हीं में टिके हैं; वे ही प्राणों को धारण करते हैं, और उन्हीं के द्वारा सब प्राणियों को जीवित रखते हैं। वे स्वयं सत्य हैं और सत्य को जाननेवाले भी, एक ही आत्मा; जन्म, मृत्यु और बुढ़ापा उन्हें छू नहीं पाते।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "प्रमाणम्", "iast": "pramāṇam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of pramāṇam becomes ṃ before the p of prāṇanilaya (next word): pramāṇam + prāṇanilayaḥ → pramāṇaṃ prāṇanilayaḥ.",
+       "hi": "प्रमाणम् का अन्तिम 'म्' आगे के 'प' (प्राणनिलय) के कारण अनुस्वार बन जाता है: प्रमाणम् + प्राणनिलयः → प्रमाणं प्राणनिलयः।"
+      }
+     }
+    ],
+    "meaning": {"en": "Pramāṇa, the measure of what is true, i.e. Viṣṇu", "hi": "प्रमाण, सत्य का मापदण्ड, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "This name came before ([verse 75](#verse-75)) and returns here as name 959: the measure, the proof that settles what is true.",
+     "hi": "यह नाम पहले आ चुका है ([श्लोक 75](#verse-75)) और यहाँ नाम ९५९ बनकर लौटता है: वह मापदण्ड, वह प्रमाण जो तय करे कि सच क्या है।"
+    },
+    "notes": {
+     "en": "Name 959; it is also name 428. A neuter word, standing beside the masculine names as one more name of the same One.",
+     "hi": "नाम ९५९; यही नाम ४२८ भी है। नपुंसक शब्द, जो पुंलिंग नामों के साथ उसी एक का एक और नाम बनकर खड़ा है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Proof in Himself, being self-shining wisdom", "hi": "स्वतःसिद्ध होने से स्वयं प्रमाणस्वरूप"},
+      "note": "The traditional explanation: sastry-1927-vishnu-sahasranama-shankara-bhashya name 959 ('Wisdom … self-shining'); swami-krishnananda-vishnu-sahasranama 959 ('self-certifying, being Pure Consciousness'); gita-press-vishnu-sahasranama-hindi ९५९."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-pramana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"],
+    "same_as": "vishnu-sahasranama/v75/w3"
+   },
+   "w2": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "प्राणनिलयः", "iast": "prāṇanilayaḥ"}],
+    "components": [
+     {
+      "sa": "प्राण",
+      "iast": "prāṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "अन्", "iast": "an", "gana": 2, "prefixes": ["pra"], "gloss": {"en": "to breathe", "hi": "साँस लेना"}},
+      "formation": "pra + √an + ghañ",
+      "sense": {"dict": "mw", "headword": "prāṇa", "gloss": "the breath of life, breath"},
+      "meaning": {"en": "breath", "hi": "प्राण"}
+     },
+     {
+      "sa": "निलय",
+      "iast": "nilaya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "ली", "iast": "lī", "gana": 4, "prefixes": ["ni"], "gloss": {"en": "to settle down, to rest", "hi": "टिकना, लीन होना"}},
+      "formation": "ni + √lī + ac (a place to rest in)",
+      "sense": {"dict": "mw", "headword": "nilaya", "gloss": "rest, resting-place"},
+      "meaning": {"en": "resting place", "hi": "आश्रय"}
+     }
+    ],
+    "meaning": {"en": "Prāṇanilaya, the resting place of the breath of life, i.e. Viṣṇu", "hi": "प्राणनिलय, प्राणों के आश्रय, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Name 960.", "hi": "नाम ९६०।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the One in whom the breaths, or the living selves, sink back and merge", "hi": "जिनमें प्राण या जीव लीन होते हैं"},
+      "note": "The traditional explanation: sastry-1927-vishnu-sahasranama-shankara-bhashya name 960; swami-krishnananda-vishnu-sahasranama 960 ('home and dissolving ground of the Prāṇas'); gita-press-vishnu-sahasranama-hindi ९६० ('प्राणोंके आधारभूत')."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-prana", "mw-nilaya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"]
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "प्राणभृत्", "iast": "prāṇabhṛt"}, {"sa": "प्राणजीवनः", "iast": "prāṇajīvanaḥ"}],
+    "components": [
+     {
+      "sa": "प्राण",
+      "iast": "prāṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "अन्", "iast": "an", "gana": 2, "prefixes": ["pra"], "gloss": {"en": "to breathe", "hi": "साँस लेना"}},
+      "formation": "pra + √an + ghañ",
+      "sense": {"dict": "mw", "headword": "prāṇa", "gloss": "the breath of life, breath"},
+      "meaning": {"en": "breath", "hi": "प्राण"}
+     },
+     {
+      "sa": "भृत्",
+      "iast": "bhṛt",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "भृ", "iast": "bhṛ", "gana": 3, "gloss": {"en": "to bear, to support", "hi": "धारण करना, पोसना"}},
+      "formation": "√bhṛ + kvip (one who bears)",
+      "meaning": {"en": "sustainer", "hi": "धारण करनेवाला"}
+     },
+     {
+      "sa": "प्राण",
+      "iast": "prāṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "अन्", "iast": "an", "gana": 2, "prefixes": ["pra"], "gloss": {"en": "to breathe", "hi": "साँस लेना"}},
+      "formation": "pra + √an + ghañ",
+      "sense": {"dict": "mw", "headword": "prāṇa", "gloss": "the breath of life, breath"},
+      "meaning": {"en": "breath", "hi": "प्राण"}
+     },
+     {
+      "sa": "जीवन",
+      "iast": "jīvana",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "जीव्", "iast": "jīv", "gana": 1, "gloss": {"en": "to live", "hi": "जीना"}},
+      "formation": "√jīv (made to live) + lyu (one who does it)",
+      "sense": {"dict": "mw", "headword": "jīvana", "gloss": "vivifying, giving life, enlivening"},
+      "meaning": {"en": "life-giving", "hi": "जीवन देनेवाला"}
+     }
+    ],
+    "meaning": {
+     "en": "Prāṇabhṛt, who sustains the breath of life; Prāṇajīvana, who gives life through the breath (i.e. Viṣṇu)",
+     "hi": "प्राणभृत्, प्राणों को धारण करनेवाले; प्राणजीवन, प्राणों के द्वारा जीवन देनेवाले (अर्थात् विष्णु)"
+    },
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one written word: prāṇabhṛt (961) and prāṇajīvanaḥ (962). The final t of bhṛt stays as it is before the p of prāṇa. The critical edition of the Mahābhārata reads prāṇakṛt, 'maker of breath', for prāṇabhṛt.",
+     "hi": "एक लिखे शब्द में दो नाम: प्राणभृत् (९६१) और प्राणजीवनः (९६२)। भृत् का अन्तिम 'त्' आगे के 'प' (प्राण) से पहले वैसा ही रहता है। महाभारत के समीक्षित संस्करण में प्राणभृत् की जगह प्राणकृत्, 'प्राणों को बनानेवाले', पाठ है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Prāṇabhṛt, who nourishes the breaths as food does", "hi": "प्राणभृत्, अन्न की तरह प्राणों को पोसनेवाले"},
+      "note": "The traditional explanation: sastry-1927-vishnu-sahasranama-shankara-bhashya name 961 ('by means of food'); swami-krishnananda-vishnu-sahasranama 961; gita-press-vishnu-sahasranama-hindi ९६१ ('समस्त प्राणोंका पोषण करनेवाले')."
+     },
+     {"reading": {"en": "Prāṇakṛt, maker of breath", "hi": "प्राणकृत्, प्राणों को बनानेवाले"}, "note": "Reading of mbh-critical-edition-13-135 (13,135.116a); the other witnesses read prāṇabhṛt."}
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-prana",
+     "mw-pranabhrt",
+     "mw-jivana",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254"
+    ]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "तत्त्वम्", "iast": "tattvam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of tattvam becomes ṃ before the t of tattvavit (next word): tattvam + tattvavit → tattvaṃ tattvavit.",
+       "hi": "तत्त्वम् का अन्तिम 'म्' आगे के 'त' (तत्त्ववित्) के कारण अनुस्वार बन जाता है: तत्त्वम् + तत्त्ववित् → तत्त्वं तत्त्ववित्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "तत्त्व",
+      "iast": "tattva",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "तत्त्व", "iast": "tattva"},
+      "formation": "tad 'that' + tva ('-ness')",
+      "sense": {"dict": "mw", "headword": "tattva", "gloss": "true or real state, truth, reality"},
+      "meaning": {"en": "truth", "hi": "सत्य"}
+     }
+    ],
+    "meaning": {"en": "Tattva, the Truth, what really is, i.e. Viṣṇu", "hi": "तत्त्व, सत्य, जो वास्तव में है, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Name 963. A neuter word, standing beside the masculine names as one more name of the same One.", "hi": "नाम ९६३। नपुंसक शब्द, जो पुंलिंग नामों के साथ उसी एक का एक और नाम बनकर खड़ा है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "Brahman, the real Truth, named like amṛta and satya", "hi": "ब्रह्म, वास्तविक सत्य (अमृत, सत्य आदि की तरह)"},
+      "note": "The traditional explanation: sastry-1927-vishnu-sahasranama-shankara-bhashya name 963; swami-krishnananda-vishnu-sahasranama 963; gita-press-vishnu-sahasranama-hindi ९६३ ('यथार्थ तत्त्वरूप')."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-tattva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"]
+   },
+   "w5": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "तत्त्ववित्", "iast": "tattvavit"}, {"sa": "एकात्मा", "iast": "ekātmā"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + vowel → d",
+      "explanation": {
+       "en": "The final t of tattvavit becomes d before the e of ekātmā: tattvavit + ekātmā → tattvavidekātmā.",
+       "hi": "तत्त्ववित् का अन्तिम 'त्' आगे के 'ए' (एकात्मा) से पहले 'द्' बन जाता है: तत्त्ववित् + एकात्मा → तत्त्वविदेकात्मा।"
+      }
+     },
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "Inside the name, the a of eka and the ā of ātman merge into ā: eka + ātmā → ekātmā.", "hi": "नाम के भीतर एक का 'अ' और आत्मा का 'आ' मिलकर 'आ' बन जाते हैं: एक + आत्मा → एकात्मा।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "तत्त्व",
+      "iast": "tattva",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "तत्त्व", "iast": "tattva"},
+      "sense": {"dict": "mw", "headword": "tattva", "gloss": "true or real state, truth, reality"},
+      "meaning": {"en": "truth", "hi": "तत्त्व"}
+     },
+     {
+      "sa": "विद्",
+      "iast": "vid",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 2, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "√vid + kvip (one who knows)",
+      "meaning": {"en": "knower", "hi": "जाननेवाला"}
+     },
+     {"sa": "एक", "iast": "eka", "pos": "numeral", "root": {"kind": "pratipadika", "sa": "एक", "iast": "eka"}, "meaning": {"en": "one", "hi": "एक"}},
+     {"sa": "आत्मन्", "iast": "ātman", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"}, "meaning": {"en": "Self", "hi": "आत्मा"}}
+    ],
+    "meaning": {"en": "Tattvavit, who knows the truth; Ekātmā, the one Self (i.e. Viṣṇu)", "hi": "तत्त्ववित्, तत्त्व को जाननेवाले; एकात्मा, एक आत्मा (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {"en": "Two names in one written word: tattvavit (964) and ekātmā (965).", "hi": "एक लिखे शब्द में दो नाम: तत्त्ववित् (९६४) और एकात्मा (९६५)।"},
+    "alternatives": [
+     {
+      "reading": {"en": "Tattvavit, who knows His own true nature", "hi": "तत्त्ववित्, अपने सच्चे स्वरूप को जाननेवाले"},
+      "note": "swami-krishnananda-vishnu-sahasranama name 964; sastry-1927-vishnu-sahasranama-shankara-bhashya 964 ('as it is'); gita-press-vishnu-sahasranama-hindi ९६४. The traditional explanation."
+     },
+     {
+      "reading": {"en": "Ekātmā, the sole being and the Self in all", "hi": "एकात्मा, अद्वितीयस्वरूप, सबमें एक आत्मा"},
+      "note": "The traditional explanation: sastry-1927-vishnu-sahasranama-shankara-bhashya name 965; swami-krishnananda-vishnu-sahasranama 965; gita-press-vishnu-sahasranama-hindi ९६५ ('अद्वितीयस्वरूप')."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-tattva",
+     "mw-tattvavid",
+     "mw-ekatman",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135"
+    ]
+   },
+   "w6": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "जन्ममृत्युजरातिगः", "iast": "janmamṛtyujarātigaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "ā + a → ā",
+      "explanation": {"en": "Inside the name, the ā of jarā and the a of atiga merge into ā: jarā + atiga → jarātiga.", "hi": "नाम के भीतर जरा का 'आ' और अतिग का 'अ' मिलकर 'आ' बन जाते हैं: जरा + अतिग → जरातिग।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "जन्मन्",
+      "iast": "janman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "जन्मन्", "iast": "janman"},
+      "sense": {"dict": "mw", "headword": "janman", "gloss": "birth, production"},
+      "meaning": {"en": "birth", "hi": "जन्म"}
+     },
+     {
+      "sa": "मृत्यु",
+      "iast": "mṛtyu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "मृत्यु", "iast": "mṛtyu"},
+      "sense": {"dict": "mw", "headword": "mṛtyu", "gloss": "death, dying"},
+      "meaning": {"en": "death", "hi": "मृत्यु"}
+     },
+     {
+      "sa": "जरा",
+      "iast": "jarā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "जरा", "iast": "jarā"},
+      "sense": {"dict": "mw", "headword": "jarā", "gloss": "the act of becoming old, old age"},
+      "meaning": {"en": "old age", "hi": "बुढ़ापा"}
+     },
+     {
+      "sa": "अतिग",
+      "iast": "atiga",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "गम्", "iast": "gam", "gana": 1, "prefixes": ["ati"], "gloss": {"en": "to go beyond", "hi": "पार जाना"}},
+      "formation": "ati + √gam + ḍa (one who goes)",
+      "sense": {"dict": "mw", "headword": "atiga", "gloss": "exceeding, overcoming, surpassing"},
+      "meaning": {"en": "beyond", "hi": "परे"}
+     }
+    ],
+    "meaning": {"en": "Janmamṛtyujarātiga, who has gone beyond birth, death and old age, i.e. Viṣṇu", "hi": "जन्ममृत्युजरातिग, जन्म, मृत्यु और बुढ़ापे से परे, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "Name 966, the last of this verse.", "hi": "नाम ९६६, इस श्लोक का अन्तिम नाम।"},
+    "alternatives": [
+     {
+      "reading": {"en": "beyond all six changes of a body, from conception to death", "hi": "शरीर के छहों विकारों से परे"},
+      "note": "The traditional explanation: sastry-1927-vishnu-sahasranama-shankara-bhashya name 966; swami-krishnananda-vishnu-sahasranama 966; gita-press-vishnu-sahasranama-hindi ९६६ ('सर्वथा अतीत', beyond the body's changes)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-janman",
+     "mw-mrtyu",
+     "mw-jara",
+     "mw-atiga",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135"
+    ]
+   }
+  }
+ }
+}

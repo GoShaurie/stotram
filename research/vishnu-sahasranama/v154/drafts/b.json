@@ -1,0 +1,495 @@
+{
+ "id": "v154",
+ "number": 154,
+ "kind": "verse",
+ "concepts": ["guardian-of-dharma", "right-conduct"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "सर्वागमानामाचारः", "iast": "sarvāgamānāmācāraḥ"},
+    {"id": "w2", "text": "प्रथमं", "iast": "prathamaṃ"},
+    {"id": "w3", "text": "परिकल्प्यते", "iast": "parikalpyate"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w4", "text": "आचारप्रभवो", "iast": "ācāraprabhavo"},
+    {"id": "w5", "text": "धर्मो", "iast": "dharmo"},
+    {"id": "w6", "text": "धर्मस्य", "iast": "dharmasya"},
+    {"id": "w7", "text": "प्रभुरच्युतः", "iast": "prabhuracyutaḥ"}
+   ],
+   "end": "॥ १५४ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w1"],
+   "iast": "sarva-āgamānām",
+   "type": "karmadhāraya",
+   "vigraha": "सर्वे आगमाः सर्वागमाः, तेषाम्",
+   "meaning": {"en": "of all the sacred teachings", "hi": "सब आगमों (शास्त्रों) का"},
+   "note": {
+    "en": "sarva 'all' describes āgama 'sacred teaching'. Only the first part of the written word; ācāraḥ follows as a separate word.",
+    "hi": "सर्व 'सब' आगम 'शास्त्र' का विशेषण है। यह लिखे हुए शब्द का केवल पहला भाग है; आचारः उसके बाद अलग शब्द है।"
+   }
+  },
+  "c2": {
+   "members": ["w4"],
+   "iast": "ācāra-prabhavaḥ",
+   "type": "bahuvrīhi",
+   "vigraha": "आचारः प्रभवः यस्य सः",
+   "meaning": {"en": "(dharma) whose source is conduct", "hi": "(धर्म) जिसका स्रोत आचार है"},
+   "note": {
+    "en": "ācāra 'conduct' + prabhava 'source': the whole describes dharma, the thing that has conduct as its source.",
+    "hi": "आचार 'आचरण' + प्रभव 'स्रोत': पूरा शब्द धर्म का वर्णन करता है, जिसका स्रोत आचार है।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "सर्वागमानाम्",
+   "iast": "sarvāgamānām",
+   "morph": {"type": "subanta", "stem": {"sa": "सर्वागम", "iast": "sarvāgama"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+   "role": "sambandha",
+   "head": "p3"
+  },
+  {
+   "id": "p2",
+   "words": ["w1"],
+   "sa": "आचारः",
+   "iast": "ācāraḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "आचार", "iast": "ācāra"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "karma",
+   "head": "p4"
+  },
+  {
+   "id": "p3",
+   "words": ["w2"],
+   "sa": "प्रथमम्",
+   "iast": "prathamam",
+   "morph": {"type": "subanta", "stem": {"sa": "प्रथम", "iast": "prathama"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "kriyā-viśeṣaṇa",
+   "head": "p4"
+  },
+  {
+   "id": "p4",
+   "words": ["w3"],
+   "sa": "परिकल्प्यते",
+   "iast": "parikalpyate",
+   "morph": {
+    "type": "tinanta",
+    "dhatu": {"sa": "कृप्", "iast": "kṛp", "gana": 1},
+    "prefixes": ["pari"],
+    "sanadi": "ṇic",
+    "lakara": "laṭ",
+    "prayoga": "karmaṇi",
+    "person": 3,
+    "number": "singular",
+    "pada": "ātmanepada"
+   },
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p5",
+   "words": ["w4"],
+   "sa": "आचारप्रभवः",
+   "iast": "ācāraprabhavaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "आचारप्रभव", "iast": "ācāraprabhava"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p6"
+  },
+  {
+   "id": "p6",
+   "words": ["w5"],
+   "sa": "धर्मः",
+   "iast": "dharmaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "धर्म", "iast": "dharma"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p7",
+   "words": ["w6"],
+   "sa": "धर्मस्य",
+   "iast": "dharmasya",
+   "morph": {"type": "subanta", "stem": {"sa": "धर्म", "iast": "dharma"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p8"
+  },
+  {
+   "id": "p8",
+   "words": ["w7"],
+   "sa": "प्रभुः",
+   "iast": "prabhuḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "प्रभु", "iast": "prabhu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p9"
+  },
+  {
+   "id": "p9",
+   "words": ["w7"],
+   "sa": "अच्युतः",
+   "iast": "acyutaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "अच्युत", "iast": "acyuta"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x2"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "अस्ति",
+   "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "is (dharma is born of conduct)", "hi": "है (धर्म आचार से उपजता है)"}
+  },
+  {
+   "id": "x2",
+   "sa": "अस्ति",
+   "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "is (Acyuta is the Lord of dharma)", "hi": "हैं (अच्युत धर्म के स्वामी हैं)"}
+  }
+ ],
+ "anvaya": ["p1", "p2", "p3", "p4", "p6", "p5", "x1", "p9", "p7", "p8", "x2"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "Of all the sacred teachings,"},
+     {"refs": ["w1"], "text": "good conduct"},
+     {"refs": ["w3"], "text": "is held to be"},
+     {"refs": ["w2"], "text": "the first;"}
+    ],
+    [
+     {"refs": ["w5"], "text": "dharma"},
+     {"refs": ["x1"], "text": "is"},
+     {"refs": ["w4"], "text": "born of conduct;"},
+     {"refs": ["w7"], "text": "the Lord"},
+     {"refs": ["w6"], "text": "of dharma"},
+     {"refs": ["x2"], "text": "is"},
+     {"refs": ["w7"], "text": "Acyuta (Viṣṇu)."}
+    ]
+   ],
+   "bhavartha": "Of all that the sacred teachings lay down, good conduct comes first. Dharma grows out of that conduct, and dharma has its Lord: Acyuta, that is Viṣṇu, the One who never falls."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "सभी आगमों (शास्त्रों) में"},
+     {"refs": ["w1"], "text": "आचार को"},
+     {"refs": ["w2"], "text": "पहला"},
+     {"refs": ["w3"], "text": "माना गया है;"}
+    ],
+    [
+     {"refs": ["w4"], "text": "आचार से"},
+     {"refs": ["w5"], "text": "धर्म"},
+     {"refs": ["w4"], "text": "उपजता"},
+     {"refs": ["x1"], "text": "है;"},
+     {"refs": ["w6"], "text": "धर्म के"},
+     {"refs": ["w7"], "text": "स्वामी"},
+     {"refs": ["w7"], "text": "अच्युत (विष्णु)"},
+     {"refs": ["x2"], "text": "हैं।"}
+    ]
+   ],
+   "bhavartha": "शास्त्र जो कुछ सिखाते हैं, उसमें सबसे पहले सदाचार आता है। उसी आचार से धर्म उपजता है, और धर्म के स्वामी हैं अच्युत, यानी विष्णु, जो कभी नहीं डिगते।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3"],
+   "kind": "context",
+   "body": {
+    "en": "Of everything the sacred teachings lay down, what comes first? Not a rite or a hymn, but *ācāra*: conduct, the way a person actually behaves, the good practice handed down. An *āgama* is a teaching that has come down to us ([verse 99](#v99-a2)), and among all of them this one is set first. Tradition adds the reason: only someone whose conduct is good can go on to practise the rest of dharma.",
+    "hi": "पवित्र शास्त्र जो कुछ सिखाते हैं, उसमें सबसे पहले क्या आता है? कोई अनुष्ठान या स्तुति नहीं, बल्कि *आचार*: आचरण, मनुष्य सचमुच कैसे बरतता है, परम्परा से चला आया सदाचार। *आगम* वह शिक्षा है जो हम तक चली आई है ([श्लोक ९९](#v99-a2)), और सब आगमों में इसी को पहला रखा गया है। परम्परा इसका कारण भी बताती है: जिसका आचरण अच्छा है, वही आगे चलकर धर्म के बाकी सब अंगों का पालन कर सकता है।"
+   },
+   "citations": [
+    {"source": "mw-acara", "locator": "MW ācāra, p. 131", "quote": "conduct, manner of action, behaviour, good behaviour, good conduct"},
+    {"source": "mw-acara", "locator": "MW ācāra, p. 131", "quote": "custom, practice, usage, traditional or immemorial usage"},
+    {"source": "mw-agama", "locator": "MW āgama, p. 129", "quote": "a traditional doctrine or precept, collection of such doctrines, sacred work"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "phalaśruti verse 17", "quote": "Conduct (ācāra) is considered the foremost of all āgamas"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "MBh 13.149.137, English bhāṣya", "quote": "This verse indicates that he only can aspire to practise all the Dharmas, who has got character in him."}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w4", "w5", "w6", "w7"],
+   "kind": "wordplay",
+   "body": {
+    "en": "Read the line as a chain. Dharma has conduct as its *prabhava*: its source, the place it springs from. And dharma has a *prabhu*: a master, a lord. Both words come from one verb, *pra-bhū*, so the same root names where dharma comes from and whom it answers to. That lord is *Acyuta*, 'not fallen', the One who never slips ([verse 40](#v40-a1)). Follow the chain upward and it ends in Him.",
+    "hi": "इस पंक्ति को एक कड़ी की तरह पढ़िए। धर्म का *प्रभव*, यानी उसका स्रोत, वह जगह जहाँ से वह उपजता है, आचार है। और धर्म का एक *प्रभु* भी है: स्वामी, मालिक। दोनों शब्द एक ही मूल *प्र-भू* से बने हैं, इसलिए एक ही मूल बताता है कि धर्म कहाँ से आता है और किसके अधीन है। वह प्रभु *अच्युत* हैं, 'जो गिरे नहीं', जो कभी नहीं डिगते ([श्लोक ४०](#v40-a1))। कड़ी को ऊपर तक चलिए, तो वह उन्हीं पर पहुँचती है।"
+   },
+   "citations": [
+    {"source": "mbh-critical-edition-13-135", "locator": "13,135.137c", "quote": "ācāraprabhavo dharmo dharmasya prabhur acyutaḥ"},
+    {"source": "mw-prabhava", "locator": "MW prabhava, p. 684", "quote": "production, source, origin, cause of existence"},
+    {"source": "mw-prabhava", "locator": "MW prabhava, p. 683", "quote": "See under pra-√ bhū."},
+    {"source": "mw-prabhu-lord", "locator": "MW prabhu, p. 684", "quote": "a master, lord, king"},
+    {"source": "mw-prabhu-lord", "locator": "MW prabhu, p. 684", "quote": "See under pra-√ bhū below."},
+    {"source": "mw-acyuta", "locator": "MW acyuta, p. 9", "quote": "not fallen"}
+   ],
+   "confidence": "high"
+  }
+ ],
+ "words": {
+  "w1": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "आगमानाम्", "iast": "āgamānām"}, {"sa": "आचारः", "iast": "ācāraḥ"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + ā → ā",
+     "explanation": {
+      "en": "The final a of sarva and the first ā of āgama merge into one long ā: sarva + āgamānām → sarvāgamānām.",
+      "hi": "सर्व का अन्तिम 'अ' और आगम का पहला 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: सर्व + आगमानाम् → सर्वागमानाम्।"
+     }
+    },
+    {
+     "name": "m before a vowel",
+     "rule": "m + vowel → m joined to the vowel",
+     "explanation": {
+      "en": "Before the vowel ā of ācāraḥ, the final m of āgamānām stays m and is written joined to it: āgamānām + ācāraḥ → āgamānāmācāraḥ.",
+      "hi": "आचारः के स्वर 'आ' से पहले आगमानाम् का अन्तिम 'म्' 'म्' ही रहता है और उससे जुड़कर लिखा जाता है: आगमानाम् + आचारः → आगमानामाचारः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "सर्व",
+     "iast": "sarva",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+     "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+     "meaning": {"en": "all", "hi": "सब"}
+    },
+    {
+     "sa": "आगम",
+     "iast": "āgama",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "गम्", "iast": "gam", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to come", "hi": "आना"}},
+     "formation": "ā + √gam + ap (what has come down)",
+     "sense": {"dict": "mw", "headword": "āgama", "gloss": "a traditional doctrine or precept, collection of such doctrines, sacred work"},
+     "meaning": {"en": "sacred teaching", "hi": "शास्त्र"}
+    },
+    {
+     "sa": "आचार",
+     "iast": "ācāra",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "चर्", "iast": "car", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to act, to practise", "hi": "आचरण करना"}},
+     "formation": "ā + √car + ghañ",
+     "sense": {"dict": "mw", "headword": "ācāra", "gloss": "conduct, manner of action, behaviour, good behaviour, good conduct"},
+     "meaning": {"en": "conduct", "hi": "आचार"}
+    }
+   ],
+   "meaning": {"en": "good conduct, (first) among all the sacred teachings", "hi": "सब आगमों (शास्त्रों) में आचार"},
+   "alternatives": [
+    {
+     "reading": {"en": "conduct, the foremost of all the topics the scriptures treat", "hi": "शास्त्रों के सब विषयों में सबसे प्रमुख आचार"},
+     "note": "sastry-1927 reads the genitive as 'of all topics treated of in the Scriptures'; swami-krishnananda: 'the foremost of all āgamas'; gita-press: 'सब शास्त्रोंमें'."
+    }
+   ],
+   "aside": {
+    "en": "*Ācāra* is conduct: how one behaves, and the good practice handed down from of old.",
+    "hi": "*आचार* यानी आचरण: मनुष्य कैसे बरतता है, और पुराने समय से चला आया सदाचार।"
+   },
+   "confidence": "high",
+   "sources": ["mw-sarva", "mw-agama", "mw-acara", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "प्रथमम्", "iast": "prathamam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "The final m of prathamam becomes ṃ before the p of parikalpyate: prathamam + parikalpyate → prathamaṃ parikalpyate.",
+      "hi": "प्रथमम् का अन्तिम 'म्' आगे के 'प' (परिकल्प्यते) के कारण अनुस्वार बन जाता है: प्रथमम् + परिकल्प्यते → प्रथमं परिकल्प्यते।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "प्रथम",
+     "iast": "prathama",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "प्रथम", "iast": "prathama"},
+     "sense": {"dict": "mw", "headword": "prathama", "gloss": "foremost, first (in time or in a series or in rank)"},
+     "meaning": {"en": "first", "hi": "पहला"}
+    }
+   ],
+   "meaning": {"en": "first, foremost", "hi": "पहला, सबसे प्रमुख"},
+   "confidence": "high",
+   "sources": ["mw-prathama", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "परिकल्प्यते", "iast": "parikalpyate"}],
+   "components": [
+    {
+     "sa": "परिकल्प्यते",
+     "iast": "parikalpyate",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "कॢप्", "iast": "kḷp", "gana": 1, "prefixes": ["pari"], "gloss": {"en": "to fix, to settle", "hi": "निश्चित करना"}},
+     "formation": "pari + √kḷp + ṇic, passive, present, 3rd person singular",
+     "sense": {"dict": "mw", "headword": "parikḷp", "gloss": "to fix, settle, determine"},
+     "meaning": {"en": "is held", "hi": "माना जाता है"}
+    }
+   ],
+   "meaning": {"en": "is held to be, is reckoned", "hi": "माना गया है, ठहराया गया है"},
+   "notes": {
+    "en": "The passive of the causative of pari-√kḷp 'to fix, settle' (listed in the Dhātupāṭha as kṛp; r turns to l in this root): 'is fixed, is reckoned'. Two printings (sastry-1927 and gita-press) read परिकल्पते, the plain middle form, with the same sense; W, SK, C and K read परिकल्प्यते.",
+    "hi": "परि-√कॢप् 'निश्चित करना' के प्रेरणार्थक का कर्मवाच्य रूप: 'ठहराया जाता है, माना जाता है'। दो छपे संस्करण (sastry-1927, gita-press) परिकल्पते पढ़ते हैं, अर्थ वही; W, SK, C और K परिकल्प्यते पढ़ते हैं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-pariklp", "mw-parikalpita", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"]
+  },
+  "w4": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "आचार", "iast": "ācāra"}, {"sa": "प्रभवः", "iast": "prabhavaḥ"}],
+   "sandhi": [
+    {
+     "name": "utva",
+     "rule": "aḥ + voiced consonant → o",
+     "explanation": {
+      "en": "The final -aḥ of prabhavaḥ becomes -o before the dh of dharmaḥ: ācāraprabhavaḥ + dharmaḥ → ācāraprabhavo dharmo.",
+      "hi": "प्रभवः का अन्तिम '-अः' आगे के 'ध' (धर्मः) के कारण '-ओ' बन जाता है: आचारप्रभवः + धर्मः → आचारप्रभवो धर्मो।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "आचार",
+     "iast": "ācāra",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "चर्", "iast": "car", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to act, to practise", "hi": "आचरण करना"}},
+     "formation": "ā + √car + ghañ",
+     "sense": {"dict": "mw", "headword": "ācāra", "gloss": "conduct, manner of action, behaviour, good behaviour, good conduct"},
+     "meaning": {"en": "conduct", "hi": "आचार"}
+    },
+    {
+     "sa": "प्रभव",
+     "iast": "prabhava",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["pra"], "gloss": {"en": "to come forth, to arise", "hi": "उत्पन्न होना"}},
+     "formation": "pra + √bhū + ap",
+     "sense": {"dict": "mw", "headword": "prabhava", "gloss": "production, source, origin, cause of existence"},
+     "meaning": {"en": "source", "hi": "स्रोत"}
+    }
+   ],
+   "meaning": {"en": "born of conduct, (dharma) whose source is conduct", "hi": "आचार से उपजा, (धर्म) जिसका स्रोत आचार है"},
+   "literal": {"en": "whose source is conduct", "hi": "जिसका उद्गम आचार है"},
+   "confidence": "high",
+   "sources": ["mw-acara", "mw-prabhava", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "धर्मः", "iast": "dharmaḥ"}],
+   "sandhi": [
+    {
+     "name": "utva",
+     "rule": "aḥ + voiced consonant → o",
+     "explanation": {
+      "en": "The final -aḥ of dharmaḥ becomes -o before the dh of dharmasya: dharmaḥ + dharmasya → dharmo dharmasya.",
+      "hi": "धर्मः का अन्तिम '-अः' आगे के 'ध' (धर्मस्य) के कारण '-ओ' बन जाता है: धर्मः + धर्मस्य → धर्मो धर्मस्य।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "धर्म",
+     "iast": "dharma",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "धर्म", "iast": "dharma"},
+     "sense": {"dict": "mw", "headword": "dharma", "gloss": "that which is established or firm, steadfast decree, statute, ordinance, law"},
+     "meaning": {"en": "dharma", "hi": "धर्म"}
+    }
+   ],
+   "meaning": {"en": "dharma, the right way of living", "hi": "धर्म"},
+   "aside": {
+    "en": "*Dharma* holds many senses at once: duty, right conduct, virtue, the law that holds things together ([verse 9](#v9-a1)).",
+    "hi": "*धर्म* में कई अर्थ एक साथ हैं: कर्तव्य, सही आचरण, सद्गुण, और वह नियम जो सबको थामे रखता है ([श्लोक ९](#v9-a1))।"
+   },
+   "confidence": "high",
+   "sources": ["mw-dharma", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "धर्मस्य", "iast": "dharmasya"}],
+   "components": [
+    {
+     "sa": "धर्म",
+     "iast": "dharma",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "धर्म", "iast": "dharma"},
+     "sense": {"dict": "mw", "headword": "dharma", "gloss": "that which is established or firm, steadfast decree, statute, ordinance, law"},
+     "meaning": {"en": "dharma", "hi": "धर्म"}
+    }
+   ],
+   "meaning": {"en": "of dharma", "hi": "धर्म का"},
+   "confidence": "high",
+   "sources": ["mw-dharma", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "प्रभुः", "iast": "prabhuḥ"}, {"sa": "अच्युतः", "iast": "acyutaḥ"}],
+   "sandhi": [
+    {
+     "name": "rutva",
+     "rule": "uḥ + vowel → ur",
+     "explanation": {
+      "en": "The final ḥ of prabhuḥ becomes r before the vowel a of acyutaḥ: prabhuḥ + acyutaḥ → prabhuracyutaḥ.",
+      "hi": "प्रभुः का अन्तिम विसर्ग आगे के स्वर 'अ' (अच्युतः) के कारण 'र्' बन जाता है: प्रभुः + अच्युतः → प्रभुरच्युतः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "प्रभु",
+     "iast": "prabhu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["pra"], "gloss": {"en": "to have power", "hi": "समर्थ होना"}},
+     "formation": "pra + √bhū + ḍu",
+     "sense": {"dict": "mw", "headword": "prabhu", "gloss": "a master, lord, king"},
+     "meaning": {"en": "lord", "hi": "स्वामी"}
+    },
+    {
+     "sa": "अच्युत",
+     "iast": "acyuta",
+     "pos": "adjective",
+     "root": {"kind": "dhatu", "sa": "च्यु", "iast": "cyu", "gana": 1, "gloss": {"en": "to fall, to slip away", "hi": "गिरना, डिगना"}},
+     "formation": "a- (not) + cyuta (fallen, √cyu + kta)",
+     "sense": {"dict": "mw", "headword": "acyuta", "gloss": "N. of Viṣṇu"},
+     "meaning": {"en": "Acyuta", "hi": "अच्युत"}
+    }
+   ],
+   "meaning": {"en": "the Lord (of dharma) is Acyuta, i.e. Viṣṇu", "hi": "(धर्म के) स्वामी अच्युत, अर्थात् विष्णु"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-prabhu-lord", "mw-acyuta", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-07", "by": "ai", "action": "Drafted from evidence pack."}]},
+ "_new_concepts": {
+  "right-conduct": {
+   "name": {"en": "Right conduct", "hi": "सदाचार"},
+   "description": {
+    "en": "Ācāra, the way a person actually lives and behaves, set first among the sacred teachings because dharma grows out of it.",
+    "hi": "आचार, यानी मनुष्य सचमुच कैसे जीता और बरतता है; इसे शास्त्रों में पहला स्थान मिला है, क्योंकि धर्म इसी से उपजता है।"
+   }
+  }
+ }
+}

@@ -1,0 +1,485 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v37",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "ईशानः", "iast": "īśānaḥ"},
+     {"id": "w2", "text": "प्राणदः", "iast": "prāṇadaḥ"},
+     {"id": "w3", "text": "प्राणो", "iast": "prāṇo"},
+     {"id": "w4", "text": "ज्येष्ठः", "iast": "jyeṣṭhaḥ"},
+     {"id": "w5", "text": "श्रेष्ठः", "iast": "śreṣṭhaḥ"},
+     {"id": "w6", "text": "प्रजापतिः", "iast": "prajāpatiḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w7", "text": "हिरण्यगर्भो", "iast": "hiraṇyagarbho"},
+     {"id": "w8", "text": "भूगर्भो", "iast": "bhūgarbho"},
+     {"id": "w9", "text": "माधवो", "iast": "mādhavo"},
+     {"id": "w10", "text": "मधुसूदनः", "iast": "madhusūdanaḥ"}
+    ],
+    "end": "॥ ३७ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "सः",
+    "iast": "saḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2",
+    "meaning": {"en": "He (the One praised, i.e. Viṣṇu)", "hi": "वे (जिनकी स्तुति हो रही है, अर्थात् विष्णु)"}
+   },
+   {
+    "id": "x2",
+    "sa": "अस्ति",
+    "iast": "asti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "is", "hi": "हैं"}
+   }
+  ],
+  "anvaya": ["x1", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "x2"],
+  "compounds": {
+   "c1": {
+    "members": ["w2"],
+    "iast": "prāṇa-da",
+    "type": "upapada",
+    "vigraha": "प्राणान् ददाति इति प्राणदः",
+    "meaning": {"en": "the giver of breath", "hi": "प्राण देनेवाले"},
+    "note": {"en": "-da 'giving' cannot stand alone; it only appears at the end of a word, after what is given.", "hi": "-द 'देनेवाला' अकेला नहीं आता; यह दी जानेवाली वस्तु के बाद, शब्द के अन्त में ही आता है।"}
+   },
+   "c2": {"members": ["w6"], "iast": "prajā-pati", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "प्रजानां पतिः", "meaning": {"en": "lord of creatures", "hi": "प्रजाओं के स्वामी"}},
+   "c3": {
+    "members": ["w7"],
+    "iast": "hiraṇya-garbha",
+    "type": "karmadhāraya",
+    "vigraha": "हिरण्मयः गर्भः",
+    "meaning": {"en": "the golden embryo", "hi": "सुनहरा गर्भ"},
+    "note": {"en": "Also analysable as 'he who has gold within', hiraṇyaṃ garbhe yasya.", "hi": "इसे 'जिसके भीतर सोना है' (हिरण्यं गर्भे यस्य) भी समझा जा सकता है।"}
+   },
+   "c4": {"members": ["w8"], "iast": "bhū-garbha", "type": "bahuvrīhi", "vigraha": "भूः गर्भे यस्य सः", "meaning": {"en": "He who holds the earth within", "hi": "जो पृथ्वी को अपने भीतर रखते हैं"}},
+   "c5": {"members": ["w10"], "iast": "madhu-sūdana", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "मधोः सूदनः", "meaning": {"en": "the slayer of Madhu", "hi": "मधु के संहारक"}}
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "ईशानः",
+    "iast": "īśānaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "ईशान", "iast": "īśāna"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "प्राणदः",
+    "iast": "prāṇadaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "प्राणद", "iast": "prāṇada"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "प्राणः",
+    "iast": "prāṇaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "प्राण", "iast": "prāṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "ज्येष्ठः",
+    "iast": "jyeṣṭhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "ज्येष्ठ", "iast": "jyeṣṭha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "श्रेष्ठः",
+    "iast": "śreṣṭhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रेष्ठ", "iast": "śreṣṭha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p4"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "प्रजापतिः",
+    "iast": "prajāpatiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "प्रजापति", "iast": "prajāpati"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "हिरण्यगर्भः",
+    "iast": "hiraṇyagarbhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "हिरण्यगर्भ", "iast": "hiraṇyagarbha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "भूगर्भः",
+    "iast": "bhūgarbhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "भूगर्भ", "iast": "bhūgarbha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w9"],
+    "sa": "माधवः",
+    "iast": "mādhavaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "माधव", "iast": "mādhava"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w10"],
+    "sa": "मधुसूदनः",
+    "iast": "madhusūdanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "मधुसूदन", "iast": "madhusūdana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "ईशानः", "iast": "īśānaḥ"}],
+    "components": [
+     {
+      "sa": "ईशान",
+      "iast": "īśāna",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "ईश्", "iast": "īś", "gana": 2, "gloss": {"en": "to rule, to own", "hi": "शासन करना, स्वामी होना"}},
+      "formation": "√īś + śānac (present participle, 'ruling')",
+      "sense": {"dict": "mw", "headword": "īśāna", "gloss": "a ruler, master"},
+      "meaning": {"en": "ruler", "hi": "शासक"}
+     }
+    ],
+    "meaning": {"en": "the Ruler, the Lord, i.e. Viṣṇu", "hi": "शासक, स्वामी, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {"en": "īśāna is also one of the oldest names of Śiva-Rudra.", "hi": "ईशान शिव-रुद्र के सबसे पुराने नामों में से भी एक है।"},
+    "alternatives": [{"reading": {"en": "He who controls and regulates everything", "hi": "जो सबका नियन्त्रण और नियमन करते हैं"}, "note": "swami-krishnananda-vishnu-sahasranama, name 64."}],
+    "confidence": "medium",
+    "sources": ["mw-ishana", "mw-ish", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+   },
+   "w2": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "प्राण", "iast": "prāṇa"}, {"sa": "द", "iast": "da"}],
+    "components": [
+     {
+      "sa": "प्राण",
+      "iast": "prāṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "अन्", "iast": "an", "gana": 2, "prefixes": ["pra"], "gloss": {"en": "to breathe", "hi": "साँस लेना"}},
+      "formation": "pra + √an + ghañ",
+      "sense": {"dict": "mw", "headword": "prāṇa", "gloss": "the breath of life, breath"},
+      "meaning": {"en": "breath", "hi": "प्राण"}
+     },
+     {
+      "sa": "द",
+      "iast": "da",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "दा", "iast": "dā", "gana": 3, "gloss": {"en": "to give", "hi": "देना"}},
+      "formation": "√dā + ka (at the end of a word: 'giving')",
+      "sense": {"dict": "mw", "headword": "da", "gloss": "giving, granting"},
+      "meaning": {"en": "giving", "hi": "देनेवाला"}
+     }
+    ],
+    "meaning": {"en": "the Giver of breath (of life), i.e. Viṣṇu", "hi": "प्राण देनेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {"reading": {"en": "He who bestows and stirs the life-breath", "hi": "जो प्राण-शक्ति देते और जगाते हैं"}, "note": "swami-krishnananda-vishnu-sahasranama, name 65: bestows and activates Prāṇa."},
+     {"reading": {"en": "the one who saves or keeps life", "hi": "जीवन की रक्षा करनेवाले"}, "note": "mw-pranada: life-giving, saving or preserving life."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-pranada", "mw-prana", "mw-da", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "प्राणः", "iast": "prāṇaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "prāṇaḥ ends in -aḥ, which becomes -o before the voiced j of jyeṣṭhaḥ: prāṇaḥ + jyeṣṭhaḥ → prāṇo jyeṣṭhaḥ.",
+       "hi": "प्राणः का अन्तिम '-अः' आगे के घोष 'ज' (ज्येष्ठः) के कारण '-ओ' बन जाता है: प्राणः + ज्येष्ठः → प्राणो ज्येष्ठः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "प्राण",
+      "iast": "prāṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "अन्", "iast": "an", "gana": 2, "prefixes": ["pra"], "gloss": {"en": "to breathe", "hi": "साँस लेना"}},
+      "formation": "pra + √an + ghañ",
+      "sense": {"dict": "mw", "headword": "prāṇa", "gloss": "the breath of life, breath"},
+      "meaning": {"en": "breath", "hi": "प्राण"}
+     }
+    ],
+    "meaning": {"en": "Breath, the breath of life itself, i.e. Viṣṇu", "hi": "प्राण, स्वयं जीवन की साँस, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "the Supreme Being", "hi": "परमात्मा"}, "note": "swami-krishnananda-vishnu-sahasranama, name 66."}],
+    "confidence": "medium",
+    "sources": ["mw-prana", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "ज्येष्ठः", "iast": "jyeṣṭhaḥ"}],
+    "components": [
+     {
+      "sa": "ज्येष्ठ",
+      "iast": "jyeṣṭha",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "वृद्ध", "iast": "vṛddha"},
+      "formation": "vṛddha ('old') + iṣṭhan ('most'), vṛddha replaced by jya: 'oldest'",
+      "sense": {"dict": "mw", "headword": "jyeṣṭha", "gloss": "eldest"},
+      "meaning": {"en": "eldest", "hi": "सबसे बड़ा"}
+     }
+    ],
+    "meaning": {"en": "the Eldest, i.e. Viṣṇu", "hi": "सबसे बड़े, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "In the count printed with the traditional commentary (nine names, 65–73), jyeṣṭhaḥ śreṣṭhaḥ is taken as one name, 'the Eldest and Best', and the draft follows it (śreṣṭhaḥ qualifies jyeṣṭhaḥ). The count that numbers this verse 64–73 lists them as two names.",
+     "hi": "परम्परागत भाष्य के साथ छपी गिनती में (नौ नाम, ६५–७३) ज्येष्ठः श्रेष्ठः एक ही नाम है, 'सबसे बड़े और श्रेष्ठ'; यहाँ वही अपनाया गया है (श्रेष्ठः ज्येष्ठः का विशेषण है)। जो गिनती इस श्लोक को ६४–७३ गिनती है, उसमें ये दो अलग नाम हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Eldest of all, for nothing came before Him (a separate name)", "hi": "सबसे बड़े, क्योंकि उनसे पहले कुछ नहीं था (अलग नाम)"},
+      "note": "swami-krishnananda-vishnu-sahasranama counts jyeṣṭhaḥ as name 67 on its own."
+     },
+     {"reading": {"en": "the most excellent, the chief", "hi": "सबसे उत्तम, प्रधान"}, "note": "mw-jyeshtha: most excellent, pre-eminent, first, chief."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-jyeshtha", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "श्रेष्ठः", "iast": "śreṣṭhaḥ"}],
+    "components": [
+     {
+      "sa": "श्रेष्ठ",
+      "iast": "śreṣṭha",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "प्रशस्य", "iast": "praśasya"},
+      "formation": "praśasya ('praiseworthy') + iṣṭhan ('most'), praśasya replaced by śra: 'best'",
+      "sense": {"dict": "mw", "headword": "śreṣṭha", "gloss": "most excellent, best"},
+      "meaning": {"en": "best", "hi": "श्रेष्ठ"}
+     }
+    ],
+    "meaning": {"en": "the Best (with 'the Eldest': the Eldest and Best), i.e. Viṣṇu", "hi": "सबसे श्रेष्ठ (ज्येष्ठ के साथ: सबसे बड़े और श्रेष्ठ), अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "One deserving the highest praise (a separate name)", "hi": "सर्वोच्च स्तुति के योग्य (अलग नाम)"},
+      "note": "swami-krishnananda-vishnu-sahasranama counts śreṣṭhaḥ as name 68 on its own."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shreshtha", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w6": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "प्रजा", "iast": "prajā"}, {"sa": "पति", "iast": "pati"}],
+    "components": [
+     {
+      "sa": "प्रजा",
+      "iast": "prajā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "prefixes": ["pra"], "gloss": {"en": "to be born", "hi": "जन्म लेना"}},
+      "formation": "pra + √jan + ḍa",
+      "sense": {"dict": "mw", "headword": "prajā", "gloss": "a creature, animal, man, mankind"},
+      "meaning": {"en": "creatures", "hi": "प्रजा"}
+     },
+     {
+      "sa": "पति",
+      "iast": "pati",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पति", "iast": "pati"},
+      "sense": {"dict": "mw", "headword": "pati", "gloss": "a master, owner, possessor, lord"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "the Lord of creatures, i.e. Viṣṇu", "hi": "प्रजाओं के स्वामी, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Prajāpati, 'lord of creatures', is an old Vedic name of the creator; later it was given to Viṣṇu, Śiva and others too.",
+     "hi": "प्रजापति, 'प्रजाओं के स्वामी', स्रष्टा का पुराना वैदिक नाम है; आगे यह विष्णु, शिव और दूसरों को भी दिया गया।"
+    },
+    "alternatives": [{"reading": {"en": "the master of all living beings", "hi": "सब प्राणियों के स्वामी"}, "note": "swami-krishnananda-vishnu-sahasranama, name 69."}],
+    "confidence": "medium",
+    "sources": ["mw-prajapati", "mw-praja", "mw-pati", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "हिरण्य", "iast": "hiraṇya"}, {"sa": "गर्भः", "iast": "garbhaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "-aḥ becomes -o before the voiced bh of bhūgarbhaḥ: hiraṇyagarbhaḥ + bhūgarbhaḥ → hiraṇyagarbho bhūgarbhaḥ.",
+       "hi": "'-अः' आगे के घोष 'भ' (भूगर्भः) के कारण '-ओ' बन जाता है: हिरण्यगर्भः + भूगर्भः → हिरण्यगर्भो भूगर्भः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "हिरण्य",
+      "iast": "hiraṇya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "हिरण्य", "iast": "hiraṇya"},
+      "sense": {"dict": "mw", "headword": "hiraṇya", "gloss": "golden, made of gold"},
+      "meaning": {"en": "golden", "hi": "सुनहरा"}
+     },
+     {
+      "sa": "गर्भ",
+      "iast": "garbha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "गर्भ", "iast": "garbha"},
+      "sense": {"dict": "mw", "headword": "garbha", "gloss": "a foetus or embryo"},
+      "meaning": {"en": "embryo", "hi": "गर्भ"}
+     }
+    ],
+    "meaning": {"en": "Hiraṇyagarbha, the Golden Embryo (a name of the Creator), i.e. Viṣṇu", "hi": "हिरण्यगर्भ, सुनहरा गर्भ (स्रष्टा का नाम), अर्थात् विष्णु"},
+    "literal": {"en": "golden embryo, golden womb", "hi": "सुनहरा गर्भ"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the inner Self even of Brahmā the creator", "hi": "स्रष्टा ब्रह्मा के भी अन्तरात्मा"},
+      "note": "swami-krishnananda-vishnu-sahasranama, name 70: the Ātman of even Brahmā the creator."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-hiranyagarbha", "mw-hiranya", "mw-garbha", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "भू", "iast": "bhū"}, {"sa": "गर्भः", "iast": "garbhaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "-aḥ becomes -o before the voiced m of mādhavaḥ: bhūgarbhaḥ + mādhavaḥ → bhūgarbho mādhavaḥ.", "hi": "'-अः' आगे के घोष 'म' (माधवः) के कारण '-ओ' बन जाता है: भूगर्भः + माधवः → भूगर्भो माधवः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "भू",
+      "iast": "bhū",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "भू", "iast": "bhū"},
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "the earth"},
+      "meaning": {"en": "earth", "hi": "पृथ्वी"}
+     },
+     {
+      "sa": "गर्भ",
+      "iast": "garbha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "गर्भ", "iast": "garbha"},
+      "sense": {"dict": "mw", "headword": "garbha", "gloss": "the womb"},
+      "meaning": {"en": "womb", "hi": "गर्भ"}
+     }
+    ],
+    "meaning": {"en": "the One who holds the earth within (as a womb holds a child), i.e. Viṣṇu", "hi": "पृथ्वी को अपने भीतर (गर्भ की तरह) रखनेवाले, अर्थात् विष्णु"},
+    "literal": {"en": "whose womb holds the earth", "hi": "जिनके गर्भ में पृथ्वी है"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "One who has the world within Himself", "hi": "जो सारे जगत् को अपने भीतर रखते हैं"}, "note": "swami-krishnananda-vishnu-sahasranama, name 71."}],
+    "confidence": "medium",
+    "sources": ["mw-bhu", "mw-garbha", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "माधवः", "iast": "mādhavaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "-aḥ becomes -o before the voiced m of madhusūdanaḥ: mādhavaḥ + madhusūdanaḥ → mādhavo madhusūdanaḥ.",
+       "hi": "'-अः' आगे के घोष 'म' (मधुसूदनः) के कारण '-ओ' बन जाता है: माधवः + मधुसूदनः → माधवो मधुसूदनः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "माधव",
+      "iast": "mādhava",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "मधु", "iast": "madhu"},
+      "formation": "madhu + aṇ ('born of, belonging to'): 'of Madhu'",
+      "sense": {"dict": "mw", "headword": "mādhava", "gloss": "a son or descendant of Madhu"},
+      "meaning": {"en": "descendant of Madhu", "hi": "मधु के वंशज"}
+     }
+    ],
+    "meaning": {"en": "Mādhava, the descendant of Madhu, i.e. Viṣṇu-Kṛṣṇa", "hi": "माधव, मधु के वंशज, अर्थात् विष्णु-कृष्ण"},
+    "epithet": true,
+    "alternatives": [
+     {"reading": {"en": "the husband of Mā, i.e. Lakṣmī", "hi": "मा, अर्थात् लक्ष्मी, के पति"}, "note": "swami-krishnananda-vishnu-sahasranama, name 72: the Consort of Mā (Mahālakṣmī)."},
+     {
+      "reading": {"en": "the one known through the Madhu-vidyā, the 'teaching of honey'", "hi": "मधु-विद्या से जाने जानेवाले"},
+      "note": "swami-krishnananda-vishnu-sahasranama, name 72: one known through Madhu-Vidyā."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-madhava", "mw-madhu", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w10": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "मधु", "iast": "madhu"}, {"sa": "सूदनः", "iast": "sūdanaḥ"}],
+    "components": [
+     {
+      "sa": "मधु",
+      "iast": "madhu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "मधु", "iast": "madhu"},
+      "sense": {"dict": "mw", "headword": "madhu", "gloss": "of two Asuras (the one killed by Viṣṇu"},
+      "meaning": {"en": "Madhu (a demon)", "hi": "मधु (दैत्य)"}
+     },
+     {
+      "sa": "सूदन",
+      "iast": "sūdana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "सूद्", "iast": "sūd", "gana": 10, "gloss": {"en": "to destroy", "hi": "नष्ट करना"}},
+      "formation": "√sūd + ana: 'one who destroys'",
+      "sense": {"dict": "mw", "headword": "sūdana", "gloss": "killing, destroying"},
+      "meaning": {"en": "slayer", "hi": "संहारक"}
+     }
+    ],
+    "meaning": {"en": "the Slayer of the demon Madhu, i.e. Viṣṇu", "hi": "मधु दैत्य के संहारक, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-madhusudana", "mw-madhu", "mw-sudana", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  }
+ }
+}

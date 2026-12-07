@@ -1,0 +1,696 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-sarva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarva' (SLP1 key: sarva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarva"
+   },
+   {
+    "id": "mw-jna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jña' (SLP1 key: jYa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jYa"
+   },
+   {
+    "id": "mw-amrta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'amṛta' (SLP1 key: amfta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=amfta"
+   },
+   {
+    "id": "mw-mukha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mukha' (SLP1 key: muKa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=muKa"
+   },
+   {
+    "id": "mw-anila",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anila' (SLP1 key: anila)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anila"
+   },
+   {
+    "id": "mw-vapus",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vapus' (SLP1 key: vapus)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vapus"
+   },
+   {
+    "id": "mw-pavana-wind",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pavana' (SLP1 key: pavana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pavana"
+   },
+   {
+    "id": "mw-sarvajna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarvajña' (SLP1 key: sarvajYa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarvajYa"
+   },
+   {
+    "id": "mw-kumuda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kumuda' (SLP1 key: kumuda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kumuda"
+   },
+   {
+    "id": "mw-ku",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ku' (SLP1 key: ku)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ku"
+   },
+   {
+    "id": "mw-mud",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mud' (SLP1 key: mud)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mud"
+   },
+   {
+    "id": "mw-sarvatas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarvatas' (SLP1 key: sarvatas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarvatas"
+   },
+   {
+    "id": "mw-amrtavapus",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'amṛtavapus' (SLP1 key: amftavapus)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=amftavapus"
+   },
+   {
+    "id": "mw-kunda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kunda' (SLP1 key: kunda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kunda"
+   },
+   {
+    "id": "mw-kundara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kundara' (SLP1 key: kundara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kundara"
+   },
+   {
+    "id": "mw-parjanya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'parjanya' (SLP1 key: parjanya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=parjanya"
+   },
+   {
+    "id": "mw-sarvatomukha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarvatomukha' (SLP1 key: sarvatomuKa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarvatomuKa"
+   },
+   {
+    "id": "mw-aasha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āśa' (SLP1 key: ASa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ASa"
+   },
+   {
+    "id": "mw-paavana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pāvana' (SLP1 key: pAvana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pAvana"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v116",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "कुमुदः", "iast": "kumudaḥ"},
+     {"id": "w2", "text": "कुन्दरः", "iast": "kundaraḥ"},
+     {"id": "w3", "text": "कुन्दः", "iast": "kundaḥ"},
+     {"id": "w4", "text": "पर्जन्यः", "iast": "parjanyaḥ"},
+     {"id": "w5", "text": "पावनोऽनिलः", "iast": "pāvano'nilaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w6", "text": "अमृताशोऽमृतवपुः", "iast": "amṛtāśo'mṛtavapuḥ"}, {"id": "w7", "text": "सर्वज्ञः", "iast": "sarvajñaḥ"}, {"id": "w8", "text": "सर्वतोमुखः", "iast": "sarvatomukhaḥ"}],
+    "end": "॥ ११६ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "कुमुदः", "iast": "kumudaḥ"}],
+    "components": [
+     {
+      "sa": "कु",
+      "iast": "ku",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "कु", "iast": "ku"},
+      "sense": {"dict": "mw", "headword": "ku", "gloss": "the earth"},
+      "meaning": {"en": "earth", "hi": "धरती"}
+     },
+     {
+      "sa": "मुद",
+      "iast": "muda",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "मुद्", "iast": "mud", "gana": 1, "gloss": {"en": "to rejoice", "hi": "आनन्दित होना"}},
+      "formation": "√mud + ka (one who …)",
+      "sense": {"dict": "mw", "headword": "mud", "gloss": "to be merry or glad or happy, rejoice, delight in"},
+      "meaning": {"en": "joy", "hi": "आनन्द"}
+     }
+    ],
+    "meaning": {"en": "Kumuda, the One who brings joy to the earth, i.e. Viṣṇu", "hi": "कुमुद, धरती को आनन्द देनेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Kumuda came before, read the same way, ku 'earth' and mud 'joy' ([verse 92](#v92-a1)). Here tradition adds how: He gladdens the earth by lifting her burden off her.",
+     "hi": "कुमुद पहले भी आया है, इसी तरह पढ़ा गया: कु 'धरती' और मुद् 'आनन्द' ([श्लोक ९२](#v92-a1))। यहाँ परम्परा बताती है कैसे: वे धरती का भार उतारकर उसे प्रसन्न करते हैं।"
+    },
+    "notes": {
+     "en": "Name 807. Taken as one word, kumuda is the white water-lily; the name is explained by splitting it into ku 'earth' and mud 'to rejoice'.",
+     "hi": "नाम ८०७। एक शब्द के रूप में कुमुद सफ़ेद कुमुदिनी है; नाम का अर्थ इसे कु 'धरती' और मुद् 'आनन्दित होना' में तोड़कर किया जाता है।"
+    },
+    "alternatives": [
+     {"reading": {"en": "the white water-lily", "hi": "सफ़ेद कुमुदिनी"}, "note": "mw-kumuda: 'the esculent white water-lily'; the plain noun, with no split."},
+     {
+      "reading": {"en": "He who gladdens the earth by relieving it of its burden", "hi": "धरती का भार उतारकर उसे प्रसन्न करनेवाले"},
+      "note": "sastry-1927 name 807: 'He that gladdens the Earth (Kumudah). By relieving it of its burden.'; swami-krishnananda and gita-press agree. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-ku", "mw-mud", "mw-kumuda", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "कुन्दरः", "iast": "kundaraḥ"}],
+    "components": [
+     {
+      "sa": "कुन्दर",
+      "iast": "kundara",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "कुन्दर", "iast": "kundara"},
+      "sense": {"dict": "mw", "headword": "kundara", "gloss": "N. of Viṣṇu"},
+      "meaning": {"en": "Kundara", "hi": "कुन्दर"}
+     }
+    ],
+    "meaning": {"en": "Kundara, a name of Viṣṇu, i.e. Viṣṇu", "hi": "कुन्दर, विष्णु का एक नाम, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 808. Outside this list the word names a kind of grass; as a name it is read through kunda, the jasmine, or split as ku 'earth' + dara 'tearing'.",
+     "hi": "नाम ८०८। इस सूची के बाहर यह शब्द एक घास का नाम है; नाम के रूप में इसे कुन्द (चमेली) से जोड़कर, या कु 'धरती' + दर 'चीरना' में तोड़कर पढ़ा जाता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who gives rewards as pure as the jasmine", "hi": "कुन्द-पुष्प जैसे शुद्ध फल देनेवाले"},
+      "note": "sastry-1927 name 808: 'He that bestows or receives fruits that are as pure as the Kunda flower'; swami-krishnananda 808 agrees. The traditional explanation."
+     },
+     {
+      "reading": {"en": "He who, as the Boar, tore open the earth to slay Hiraṇyākṣa", "hi": "हिरण्याक्ष को मारने के लिए धरती को चीरनेवाले (वराह)"},
+      "note": "sastry-1927 name 808 (second sense, ku + dara); gita-press ८०८: 'हिरण्याक्षको … मारनेके लिये प्रथ्वीको विदीर्ण करनेवाले'. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-kundara", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "कुन्दः", "iast": "kundaḥ"}],
+    "components": [
+     {
+      "sa": "कुन्द",
+      "iast": "kunda",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "कुन्द", "iast": "kunda"},
+      "sense": {"dict": "mw", "headword": "kunda", "gloss": "a kind of jasmine"},
+      "meaning": {"en": "jasmine", "hi": "कुन्द-पुष्प"}
+     }
+    ],
+    "meaning": {"en": "Kunda, the Jasmine, i.e. Viṣṇu", "hi": "कुन्द, चमेली का फूल, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 809. kunda is a jasmine; the dictionary also lists it as a name of Viṣṇu from this very passage.",
+     "hi": "नाम ८०९। कुन्द एक तरह की चमेली है; शब्दकोश इसी स्थल से इसे विष्णु का नाम भी बताता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He whose limbs are clear as the jasmine", "hi": "कुन्द-पुष्प जैसे निर्मल अंगोंवाले"},
+      "note": "sastry-1927 name 809: 'He who is of transparent limbs like the Kunda flower'; swami-krishnananda 809 agrees. The traditional explanation."
+     },
+     {
+      "reading": {"en": "He who gave the earth to Kaśyapa", "hi": "कश्यप को पृथ्वी दान करनेवाले"},
+      "note": "sastry-1927 name 809 (ku + da): 'He who made a gift (da) of this Earth (kum) unto Kasyapa'; gita-press ८०९ agrees. The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-kunda", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "पर्जन्यः", "iast": "parjanyaḥ"}],
+    "components": [
+     {
+      "sa": "पर्जन्य",
+      "iast": "parjanya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पर्जन्य", "iast": "parjanya"},
+      "sense": {"dict": "mw", "headword": "parjanya", "gloss": "a rain-cloud, cloud"},
+      "meaning": {"en": "rain-cloud", "hi": "वर्षा का मेघ"}
+     }
+    ],
+    "meaning": {"en": "the Rain-cloud, i.e. Viṣṇu", "hi": "वर्षा के मेघ, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Tradition reads the rain-cloud two ways: as rain cools the hot earth, He puts out the three kinds of suffering, and like rain He showers down all that is wished for.",
+     "hi": "परम्परा मेघ को दो तरह पढ़ती है: जैसे वर्षा तपती धरती को ठण्डा करती है, वैसे वे तीनों प्रकार के दुःख बुझाते हैं; और वर्षा की तरह सब मनचाही वस्तुएँ बरसाते हैं।"
+    },
+    "notes": {"en": "Name 810. parjanya is the rain-cloud, and also the god of rain.", "hi": "नाम ८१०। पर्जन्य वर्षा का मेघ है, और वर्षा के देवता भी।"},
+    "alternatives": [
+     {
+      "reading": {"en": "He who puts out the three kinds of suffering, as a rain-cloud cools the earth", "hi": "मेघ की तरह तीनों तापों को शान्त करनेवाले"},
+      "note": "sastry-1927 name 810; swami-krishnananda 810. The traditional explanation."
+     },
+     {"reading": {"en": "He who showers down all desired things like rain", "hi": "बादल की भाँति सब इष्ट वस्तुओं की वर्षा करनेवाले"}, "note": "sastry-1927 name 810 (second sense); gita-press ८१०."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-parjanya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "पावनः", "iast": "pāvanaḥ"}, {"sa": "अनिलः", "iast": "anilaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + a → o + ' (a dropped)",
+      "explanation": {
+       "en": "The -aḥ of pāvanaḥ becomes -o before the a of anilaḥ, and that a drops out, marked by the sign ऽ: pāvanaḥ + anilaḥ → pāvano'nilaḥ.",
+       "hi": "पावनः का '-अः' आगे के 'अ' (अनिलः) से पहले '-ओ' बन जाता है, और वह 'अ' लुप्त हो जाता है, जिसे ऽ से दिखाते हैं: पावनः + अनिलः → पावनोऽनिलः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पावन",
+      "iast": "pāvana",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "पू", "iast": "pū", "gana": 9, "gloss": {"en": "to cleanse, to purify", "hi": "शुद्ध करना"}},
+      "formation": "causative pāvi- + -ana (the one who makes pure)",
+      "sense": {"dict": "mw", "headword": "pāvana", "gloss": "purifying, purificatory"},
+      "meaning": {"en": "purifier", "hi": "पवित्र करनेवाले"}
+     },
+     {
+      "sa": "अनिल",
+      "iast": "anila",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "अन्", "iast": "an", "gana": 2, "gloss": {"en": "to breathe", "hi": "साँस लेना"}},
+      "formation": "√an + ila (Uṇādi)",
+      "sense": {"dict": "mw", "headword": "anila", "gloss": "air or wind"},
+      "meaning": {"en": "wind", "hi": "वायु"}
+     }
+    ],
+    "meaning": {"en": "the Purifier; the Wind, i.e. Viṣṇu", "hi": "पवित्र करनेवाले; वायु, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Both names came before ([verse 61](#v61-a1), [verse 54](#v54-a3)). Here tradition says He purifies just by being remembered, and hears a-nila as the One who never sleeps, ever awake.",
+     "hi": "दोनों नाम पहले आ चुके हैं ([श्लोक ६१](#v61-a1), [श्लोक ५४](#v54-a3))। यहाँ परम्परा कहती है कि वे केवल स्मरण से पवित्र कर देते हैं, और अ-निल में उन्हें देखती है जो कभी नहीं सोते, सदा जागे रहते हैं।"
+    },
+    "notes": {
+     "en": "Names 811 and 812, two names in one display word, joined only by sound. The text is also found as pavano 'nilaḥ, with pavana, 'the wind, the cleanser', in place of pāvana.",
+     "hi": "नाम ८११ और ८१२: एक ही लिखे शब्द में दो नाम, जो केवल उच्चारण में जुड़े हैं। यह पाठ 'पवनोऽनिलः' के रूप में भी मिलता है, जहाँ पावन की जगह पवन ('वायु, शुद्ध करनेवाला') है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Wind (pavana), in place of the Purifier", "hi": "पवन (वायु), पावन के स्थान पर"},
+      "note": "mbh-critical-edition-13-135 and mbh-kumbhakonam-13-254 read पवनो (pavano 'nilaḥ); mw-pavana-wind: 'purifier', wind. The sastry-1927 English takes both pavana and pāvana."
+     },
+     {
+      "reading": {"en": "He who purifies by mere remembrance", "hi": "स्मरण मात्र से पवित्र करनेवाले"},
+      "note": "sastry-1927 name 811: 'Solely by his remembrance'; swami-krishnananda 811; gita-press ८११. The traditional explanation."
+     },
+     {
+      "reading": {"en": "the Ever-awake (a-nila, 'not sleeping'); also the One easy for devotees to reach", "hi": "सदा जागे रहनेवाले; भक्तों को सहज ही मिलनेवाले"},
+      "note": "sastry-1927 name 812 ('Un-induceable … ever omniscient … easily accessible to his devotees'); swami-krishnananda 812 ('one who never sleeps'); gita-press ८१२ ('सदा प्रबुद्ध रहनेवाले'). The traditional explanation."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-paavana",
+     "mw-anila",
+     "mw-pavana-wind",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254"
+    ]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "अमृताशः", "iast": "amṛtāśaḥ"}, {"sa": "अमृतवपुः", "iast": "amṛtavapuḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "The final a of amṛta and the first ā of āśa merge into one long ā: amṛta + āśa → amṛtāśa.", "hi": "अमृत का अन्तिम 'अ' और आश का 'आ' मिलकर एक लम्बा 'आ' बन जाते हैं: अमृत + आश → अमृताश।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + a → o + ' (a dropped)",
+      "explanation": {
+       "en": "The -aḥ of amṛtāśaḥ becomes -o before the a of amṛtavapuḥ, and that a drops out, marked by the sign ऽ: amṛtāśaḥ + amṛtavapuḥ → amṛtāśo'mṛtavapuḥ.",
+       "hi": "अमृताशः का '-अः' आगे के 'अ' (अमृतवपुः) से पहले '-ओ' बन जाता है, और वह 'अ' लुप्त हो जाता है, जिसे ऽ से दिखाते हैं: अमृताशः + अमृतवपुः → अमृताशोऽमृतवपुः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "अमृत",
+      "iast": "amṛta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अमृत", "iast": "amṛta"},
+      "sense": {"dict": "mw", "headword": "amṛta", "gloss": "the nectar (conferring immortality, produced at the churning of the ocean), ambrosia"},
+      "meaning": {"en": "nectar", "hi": "अमृत"}
+     },
+     {
+      "sa": "आश",
+      "iast": "āśa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "अश्", "iast": "aś", "gana": 9, "gloss": {"en": "to eat", "hi": "खाना"}},
+      "formation": "√aś (to eat) + a (the one who …)",
+      "sense": {"dict": "mw", "headword": "āśa", "gloss": "eating"},
+      "meaning": {"en": "eating", "hi": "खानेवाले"}
+     },
+     {
+      "sa": "अमृत",
+      "iast": "amṛta",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अमृत", "iast": "amṛta"},
+      "sense": {"dict": "mw", "headword": "amṛta", "gloss": "immortal"},
+      "meaning": {"en": "deathless", "hi": "अमर"}
+     },
+     {
+      "sa": "वपुस्",
+      "iast": "vapus",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "वपुस्", "iast": "vapus"},
+      "sense": {"dict": "mw", "headword": "vapus", "gloss": "the body"},
+      "meaning": {"en": "body", "hi": "देह"}
+     }
+    ],
+    "meaning": {"en": "the Drinker of nectar; the One whose body is deathless, i.e. Viṣṇu", "hi": "अमृत का पान करनेवाले; अमर देहवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Names 813 and 814, two names in one display word. āśa 'eating' covers eating and drinking alike; amṛtavapus is listed in the dictionary as a name of Viṣṇu from this passage, 'of immortal form'.",
+     "hi": "नाम ८१३ और ८१४: एक ही लिखे शब्द में दो नाम। आश 'खाना' में खाना और पीना दोनों आते हैं; शब्दकोश इसी स्थल से अमृतवपुस् को विष्णु का नाम बताता है, 'अमर रूपवाले'।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He whose rays are nectar, i.e. the moon (reading amṛtāṃśa)", "hi": "जिनकी किरणें अमृत हैं, अर्थात् चन्द्रमा (अमृतांश पाठ)"},
+      "note": "wikisource-vishnu-sahasranama-stotram, mbh-critical-edition-13-135, mbh-kumbhakonam-13-254 and stotranidhi read अमृतांशो; see note a2."
+     },
+     {
+      "reading": {
+       "en": "He who is Himself the source of nectar; He who shared the churned nectar with the gods; He whose wish is for the deathless",
+       "hi": "स्वयं अमृत के स्रोत; मन्थन का अमृत देवताओं के साथ बाँटकर पीनेवाले; जिनकी चाह अमरता की है"
+      },
+      "note": "sastry-1927 name 813, three senses. The traditional explanation."
+     },
+     {"reading": {"en": "He whose hope never fails (āśā 'hope')", "hi": "जिनकी आशा कभी विफल न हो, ऐसे अमोघसंकल्प"}, "note": "gita-press ८१३ (OCR 'जिनको आशा कभी.व्रिफल न हो- ऐसे अमोसङ्कल्प')."},
+     {
+      "reading": {"en": "He who enjoys the nectar of bliss that is His own nature", "hi": "अपने स्वरूप-रूपी अमृत (आनन्द) का भोग करनेवाले"},
+      "note": "swami-krishnananda 813: 'One who consumes Amṛta (immortal bliss), which is His own nature.'"
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-amrta",
+     "mw-aasha",
+     "mw-vapus",
+     "mw-amrtavapus",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "wikisource-vishnu-sahasranama-stotram",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254"
+    ]
+   },
+   "w7": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "ज्ञः", "iast": "jñaḥ"}],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole"},
+      "meaning": {"en": "all", "hi": "सब"}
+     },
+     {
+      "sa": "ज्ञ",
+      "iast": "jña",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "ज्ञा", "iast": "jñā", "gana": 9, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "√jñā + ka (the one who knows)",
+      "sense": {"dict": "mw", "headword": "jña", "gloss": "knowing"},
+      "meaning": {"en": "knowing", "hi": "जाननेवाले"}
+     }
+    ],
+    "meaning": {"en": "the All-knowing, i.e. Viṣṇu", "hi": "सब कुछ जाननेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "This name came before ([verse 77](#v77-a2)). Here tradition backs it with an Upaniṣad line: He knows all, and knows every thing in it.",
+     "hi": "यह नाम पहले आ चुका है ([श्लोक ७७](#v77-a2))। यहाँ परम्परा इसे एक उपनिषद्-वाक्य से पुष्ट करती है: वे सब जानते हैं, और उसकी हर बात जानते हैं।"
+    },
+    "notes": {"en": "Name 815.", "hi": "नाम ८१५।"},
+    "alternatives": [
+     {
+      "reading": {"en": "He who knows how to give everything to His devotees", "hi": "भक्तों को सब कुछ देना जाननेवाले"},
+      "note": "sastry-1927 name 815, the later 'Vya.' gloss: 'He knows how to bestow everything on his devotees.'"
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sarvajna", "mw-sarva", "mw-jna", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "सर्वतः", "iast": "sarvataḥ"}, {"sa": "मुखः", "iast": "mukhaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of sarvataḥ becomes -o before the m of mukha: sarvataḥ + mukha → sarvatomukha.",
+       "hi": "सर्वतः का अन्तिम '-अः' आगे के 'म' (मुख) के कारण '-ओ' बन जाता है: सर्वतः + मुख → सर्वतोमुख।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्वतस्",
+      "iast": "sarvatas",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarvatas", "gloss": "from all sides, in every direction, everywhere"},
+      "meaning": {"en": "everywhere", "hi": "सब ओर"}
+     },
+     {
+      "sa": "मुख",
+      "iast": "mukha",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "मुख", "iast": "mukha"},
+      "sense": {"dict": "mw", "headword": "mukha", "gloss": "the mouth, face, countenance"},
+      "meaning": {"en": "face", "hi": "मुख"}
+     }
+    ],
+    "meaning": {"en": "the One whose faces are turned every way, i.e. Viṣṇu", "hi": "सब ओर मुखवाले, अर्थात् विष्णु"},
+    "literal": {"en": "facing in all directions", "hi": "सब दिशाओं की ओर मुख किए हुए"},
+    "epithet": true,
+    "notes": {"en": "Name 816. The word is old: in the Vedic texts it already means 'facing every way'.", "hi": "नाम ८१६। शब्द पुराना है: वैदिक ग्रन्थों में ही इसका अर्थ 'हर ओर मुख किए' मिलता है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "He who eats whatever His devotees offer anywhere with love", "hi": "जहाँ कहीं भक्त प्रेम से जो कुछ अर्पित करें, उसे खानेवाले"},
+      "note": "gita-press ८१६. The traditional explanation; see note a3."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sarvatomukha", "mw-sarvatas", "mw-mukha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "कुमुदः",
+    "iast": "kumudaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "कुमुद", "iast": "kumuda"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "कुन्दरः",
+    "iast": "kundaraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "कुन्दर", "iast": "kundara"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "कुन्दः",
+    "iast": "kundaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "कुन्द", "iast": "kunda"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "पर्जन्यः",
+    "iast": "parjanyaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "पर्जन्य", "iast": "parjanya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "पावनः",
+    "iast": "pāvanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "पावन", "iast": "pāvana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "अनिलः",
+    "iast": "anilaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अनिल", "iast": "anila"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "अमृताशः",
+    "iast": "amṛtāśaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अमृताश", "iast": "amṛtāśa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "अमृतवपुः",
+    "iast": "amṛtavapuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अमृतवपुस्", "iast": "amṛtavapus"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "सर्वज्ञः",
+    "iast": "sarvajñaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्वज्ञ", "iast": "sarvajña"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w8"],
+    "sa": "सर्वतोमुखः",
+    "iast": "sarvatomukhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्वतोमुख", "iast": "sarvatomukha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w6"],
+    "iast": "amṛta-āśa",
+    "type": "upapada",
+    "vigraha": "अमृतम् अश्नाति इति अमृताशः",
+    "meaning": {"en": "the One who eats or drinks the nectar", "hi": "अमृत का पान करनेवाले"},
+    "note": {"en": "amṛta 'nectar' + āśa 'eating', from aś 'to eat'.", "hi": "अमृत 'अमृत' + आश 'खाना', अश् 'खाना' से।"}
+   },
+   "c2": {
+    "members": ["w6"],
+    "iast": "amṛta-vapus",
+    "type": "bahuvrīhi",
+    "vigraha": "अमृतं वपुः यस्य सः",
+    "meaning": {"en": "He whose body is deathless", "hi": "जिनकी देह अमर है"},
+    "note": {"en": "amṛta 'deathless' + vapus 'body, form'; it names the One who has such a body.", "hi": "अमृत 'अमर' + वपुस् 'देह, रूप'; यह उनका नाम है जिनकी ऐसी देह है।"}
+   },
+   "c3": {
+    "members": ["w7"],
+    "iast": "sarva-jña",
+    "type": "upapada",
+    "vigraha": "सर्वं जानाति इति सर्वज्ञः",
+    "meaning": {"en": "the One who knows everything", "hi": "सब कुछ जाननेवाले"},
+    "note": {"en": "sarva 'all' + jña 'knowing', from jñā 'to know'.", "hi": "सर्व 'सब' + ज्ञ 'जाननेवाला', ज्ञा 'जानना' से।"}
+   },
+   "c4": {
+    "members": ["w8"],
+    "iast": "sarvato-mukha",
+    "type": "bahuvrīhi",
+    "vigraha": "सर्वतः मुखानि यस्य सः",
+    "meaning": {"en": "He whose faces are on every side", "hi": "जिनके मुख सब ओर हैं"},
+    "note": {"en": "sarvatas 'from every side' + mukha 'face'; it names the One who has faces everywhere.", "hi": "सर्वतस् 'सब ओर से' + मुख 'मुख'; यह उनका नाम है जिनके मुख सब ओर हैं।"}
+   }
+  }
+ }
+}

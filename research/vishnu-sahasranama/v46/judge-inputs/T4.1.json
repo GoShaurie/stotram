@@ -1,0 +1,642 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-atman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātman' (SLP1 key: Atman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atman"
+   },
+   {
+    "id": "mw-shuci",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śuci' (SLP1 key: Suci)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Suci"
+   },
+   {
+    "id": "mw-amogha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'amogha' (SLP1 key: amoGa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=amoGa"
+   },
+   {
+    "id": "mw-dhrta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhṛta' (SLP1 key: Dfta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Dfta"
+   },
+   {
+    "id": "mw-pramshu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prāṃśu' (SLP1 key: prAMSu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=prAMSu"
+   },
+   {
+    "id": "mw-samgraha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'saṃgraha' (SLP1 key: saMgraha)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=saMgraha"
+   },
+   {
+    "id": "mw-urjita",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ūrjita' (SLP1 key: Urjita)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Urjita"
+   },
+   {
+    "id": "mw-vamana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vāmana' (SLP1 key: vAmana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vAmana"
+   },
+   {
+    "id": "mw-yama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yama' (SLP1 key: yama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yama"
+   },
+   {
+    "id": "mw-dhrtatman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhṛtātman' (SLP1 key: DftAtman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=DftAtman"
+   },
+   {
+    "id": "mw-indra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'indra' (SLP1 key: indra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=indra"
+   },
+   {
+    "id": "mw-niyama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'niyama' (SLP1 key: niyama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=niyama"
+   },
+   {
+    "id": "mw-sarga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarga' (SLP1 key: sarga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarga"
+   },
+   {
+    "id": "mw-upa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'upa' (SLP1 key: upa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=upa"
+   },
+   {
+    "id": "mw-upendra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'upendra' (SLP1 key: upendra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=upendra"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v46",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "उपेन्द्रो", "iast": "upendro"},
+     {"id": "w2", "text": "वामनः", "iast": "vāmanaḥ"},
+     {"id": "w3", "text": "प्रांशुरमोघः", "iast": "prāṃśuramoghaḥ"},
+     {"id": "w4", "text": "शुचिरूर्जितः", "iast": "śucirūrjitaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "अतीन्द्रः", "iast": "atīndraḥ"},
+     {"id": "w6", "text": "सङ्ग्रहः", "iast": "saṅgrahaḥ"},
+     {"id": "w7", "text": "सर्गो", "iast": "sargo"},
+     {"id": "w8", "text": "धृतात्मा", "iast": "dhṛtātmā"},
+     {"id": "w9", "text": "नियमो", "iast": "niyamo"},
+     {"id": "w10", "text": "यमः", "iast": "yamaḥ"}
+    ],
+    "end": "॥ ४६ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "उप", "iast": "upa"}, {"sa": "इन्द्रः", "iast": "indraḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + i → e",
+      "explanation": {"en": "The a of upa and the i of indra merge into e: upa + indra → upendra.", "hi": "उप का 'अ' और इन्द्र का 'इ' मिलकर 'ए' बनते हैं: उप + इन्द्र → उपेन्द्र।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + v → o + v",
+      "explanation": {
+       "en": "After a, the final ḥ of upendraḥ turns into o before the v of vāmanaḥ: upendraḥ + vāmanaḥ → upendro vāmanaḥ.",
+       "hi": "'अ' के बाद उपेन्द्रः का विसर्ग आगे के 'व' (वामनः) के कारण 'ओ' बन जाता है: उपेन्द्रः + वामनः → उपेन्द्रो वामनः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "उप",
+      "iast": "upa",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "उप", "iast": "upa"},
+      "sense": {"dict": "mw", "headword": "upa", "gloss": "a younger brother"},
+      "meaning": {"en": "younger brother", "hi": "छोटा भाई"}
+     },
+     {
+      "sa": "इन्द्र",
+      "iast": "indra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "इन्द्र", "iast": "indra"},
+      "sense": {"dict": "mw", "headword": "indra", "gloss": "the god of the atmosphere and sky"},
+      "meaning": {"en": "Indra", "hi": "इन्द्र"}
+     }
+    ],
+    "meaning": {"en": "Upendra, Indra's younger brother (i.e. Viṣṇu)", "hi": "उपेन्द्र, इन्द्र के छोटे भाई (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "*Upa* before a name can mean 'younger brother': Viṣṇu, born to Aditi after Indra as the dwarf, is Indra's younger brother. Tradition also hears 'above Indra' in it.",
+     "hi": "नाम से पहले *उप* का अर्थ 'छोटा भाई' हो सकता है: इन्द्र के बाद अदिति से वामन बनकर जन्मे विष्णु इन्द्र के छोटे भाई हैं। परम्परा इसमें 'इन्द्र से ऊपर' भी सुनती है।"
+    },
+    "alternatives": [{"reading": {"en": "Upendra, above Indra: placed by the Vedas as lord over Indra", "hi": "उपेन्द्र, इन्द्र से ऊपर"}, "note": "sastry-1927 name 151 ('Above Indra', citing the Harivaṃśa)."}],
+    "confidence": "medium",
+    "sources": ["mw-upendra", "mw-upa", "mw-indra", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "वामनः", "iast": "vāmanaḥ"}],
+    "components": [
+     {
+      "sa": "वामन",
+      "iast": "vāmana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वामन", "iast": "vāmana"},
+      "sense": {"dict": "mw", "headword": "vāmana", "gloss": "dwarfish, small or short in stature, a dwarf"},
+      "meaning": {"en": "dwarf", "hi": "बौना"}
+     }
+    ],
+    "meaning": {"en": "Vāmana, the Dwarf (i.e. Viṣṇu)", "hi": "वामन, बौने रूपवाले (अर्थात् विष्णु)"},
+    "epithet": true,
+    "alternatives": [
+     {"reading": {"en": "Vāmana, who checked Bali's pride", "hi": "वामन, बलि का घमंड रोकनेवाले"}, "note": "sastry-1927 name 152, citing a gloss (vāmayati, 'he checked')."},
+     {
+      "reading": {"en": "the Dwarf seated in the middle of the heart, whom all the gods adore", "hi": "हृदय के बीच बैठे वामन, जिन्हें सब देवता पूजते हैं"},
+      "note": "sastry-1927 name 152, quoting the Kaṭha Upaniṣad."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-vamana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "प्रांशुः", "iast": "prāṃśuḥ"}, {"sa": "अमोघः", "iast": "amoghaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "uḥ + a → ur + a",
+      "explanation": {
+       "en": "After u, the final ḥ of prāṃśuḥ becomes r before the a of amoghaḥ: prāṃśuḥ + amoghaḥ → prāṃśuramoghaḥ.",
+       "hi": "'उ' के बाद प्रांशुः का विसर्ग आगे के 'अ' (अमोघः) के कारण 'र्' बन जाता है: प्रांशुः + अमोघः → प्रांशुरमोघः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "प्रांशु",
+      "iast": "prāṃśu",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "प्रांशु", "iast": "prāṃśu"},
+      "sense": {"dict": "mw", "headword": "prāṃśu", "gloss": "high, tall, long"},
+      "meaning": {"en": "tall", "hi": "ऊँचा"}
+     },
+     {
+      "sa": "अमोघ",
+      "iast": "amogha",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अमोघ", "iast": "amogha"},
+      "sense": {"dict": "mw", "headword": "amogha", "gloss": "unerring, unfailing, not vain"},
+      "meaning": {"en": "unfailing", "hi": "अचूक"}
+     }
+    ],
+    "meaning": {"en": "Prāṃśu, the Tall (i.e. Viṣṇu), and Amogha, the Unfailing", "hi": "प्रांशु, ऊँचे (अर्थात् विष्णु), और अमोघ, कभी व्यर्थ न जानेवाले"},
+    "epithet": true,
+    "notes": {"en": "Two names in one written word: prāṃśuḥ (153) and amoghaḥ (154).", "hi": "एक लिखे शब्द में दो नाम: प्रांशुः (१५३) और अमोघः (१५४)।"},
+    "aside": {
+     "en": "*Prāṃśu*, 'tall', answers the dwarf just before it (see the story). *Amogha*, the Unfailing, was already a name in [verse 41](#verse-41).",
+     "hi": "*प्रांशु*, 'ऊँचा', ठीक पहले आए बौने का उत्तर है (कथा देखें)। *अमोघ*, कभी न चूकनेवाले, [श्लोक ४१](#verse-41) में भी नाम था।"
+    },
+    "alternatives": [
+     {"reading": {"en": "Prāṃśu, who grew taller than the three worlds", "hi": "तीनों लोकों को लाँघने के लिए त्रिविक्रम रूप से ऊँचे होनेवाले"}, "note": "sastry-1927 name 153; gita-press name 153."},
+     {"reading": {"en": "Amogha, whose acts are never in vain", "hi": "अमोघ, जिनकी चेष्टा व्यर्थ नहीं जाती"}, "note": "sastry-1927 name 154; swami-krishnananda name 154; gita-press name 154."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-pramshu", "mw-amogha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "शुचिः", "iast": "śuciḥ"}, {"sa": "ऊर्जितः", "iast": "ūrjitaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "iḥ + ū → ir + ū",
+      "explanation": {
+       "en": "After i, the final ḥ of śuciḥ becomes r before the ū of ūrjitaḥ: śuciḥ + ūrjitaḥ → śucirūrjitaḥ.",
+       "hi": "'इ' के बाद शुचिः का विसर्ग आगे के 'ऊ' (ऊर्जितः) के कारण 'र्' बन जाता है: शुचिः + ऊर्जितः → शुचिरूर्जितः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "शुचि",
+      "iast": "śuci",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "शुचि", "iast": "śuci"},
+      "sense": {"dict": "mw", "headword": "śuci", "gloss": "clear, clean, pure"},
+      "meaning": {"en": "pure", "hi": "पवित्र"}
+     },
+     {
+      "sa": "ऊर्जित",
+      "iast": "ūrjita",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "ऊर्जित", "iast": "ūrjita"},
+      "sense": {"dict": "mw", "headword": "ūrjita", "gloss": "endowed with strength or power, strong, mighty"},
+      "meaning": {"en": "mighty", "hi": "बलशाली"}
+     }
+    ],
+    "meaning": {"en": "Śuci, the Pure (i.e. Viṣṇu), and Ūrjita, the Mighty", "hi": "शुचि, पवित्र (अर्थात् विष्णु), और ऊर्जित, महाबली"},
+    "epithet": true,
+    "notes": {"en": "Two names in one written word: śuciḥ (155) and ūrjitaḥ (156).", "hi": "एक लिखे शब्द में दो नाम: शुचिः (१५५) और ऊर्जितः (१५६)।"},
+    "aside": {
+     "en": "*Śuci*, the Pure, was already a name in [verse 42](#verse-42). *Ūrjita* is full of strength: tradition says His might has no end.",
+     "hi": "*शुचि*, पवित्र, [श्लोक ४२](#verse-42) में भी नाम था। *ऊर्जित* बल से भरे हैं: परम्परा कहती है कि उनका बल अपार है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Śuci, who makes pure those who remember, praise and worship Him", "hi": "स्मरण, स्तुति और पूजन करनेवालों को पवित्र कर देनेवाले"},
+      "note": "sastry-1927 name 155; swami-krishnananda name 155; gita-press name 155."
+     },
+     {"reading": {"en": "Ūrjita, of immense strength", "hi": "अत्यन्त बलशाली"}, "note": "sastry-1927 name 156; swami-krishnananda 'infinite strength'; gita-press name 156."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-shuci", "mw-urjita", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "अति", "iast": "ati"}, {"sa": "इन्द्रः", "iast": "indraḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "i + i → ī",
+      "explanation": {"en": "The i of ati and the i of indra merge into one long ī: ati + indra → atīndra.", "hi": "अति का 'इ' और इन्द्र का 'इ' मिलकर एक दीर्घ 'ई' बनते हैं: अति + इन्द्र → अतीन्द्र।"}
+     }
+    ],
+    "components": [
+     {"sa": "अति", "iast": "ati", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "अति", "iast": "ati"}, "meaning": {"en": "beyond", "hi": "परे"}},
+     {
+      "sa": "इन्द्र",
+      "iast": "indra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "इन्द्र", "iast": "indra"},
+      "sense": {"dict": "mw", "headword": "indra", "gloss": "the god of the atmosphere and sky"},
+      "meaning": {"en": "Indra", "hi": "इन्द्र"}
+     }
+    ],
+    "meaning": {"en": "Atīndra, who goes beyond Indra (i.e. Viṣṇu)", "hi": "अतीन्द्र, इन्द्र से भी आगे (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "The verse opened with Upendra, Indra's younger brother; here the younger brother goes beyond Indra. Tradition says He surpasses Indra in wisdom and greatness that are His by nature.",
+     "hi": "श्लोक उपेन्द्र, इन्द्र के छोटे भाई, से शुरू हुआ था; यहाँ वही छोटा भाई इन्द्र से आगे निकल जाता है। परम्परा कहती है कि अपने सहज ज्ञान और ऐश्वर्य में वे इन्द्र से बढ़कर हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "who surpasses Indra in His natural wisdom, greatness and the like", "hi": "स्वयंसिद्ध ज्ञान-ऐश्वर्य आदि के कारण इन्द्र से भी बढ़े-चढ़े"},
+      "note": "sastry-1927 name 157; gita-press name 157; swami-krishnananda 'superior to Indra'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-indra", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "सङ्ग्रहः", "iast": "saṅgrahaḥ"}],
+    "sandhi": [
+     {
+      "name": "parasavarṇa",
+      "rule": "m + g → ṅ + g",
+      "explanation": {"en": "The m of the prefix sam takes the nasal sound of the g that follows: sam + graha → saṅgraha.", "hi": "उपसर्ग सम् का 'म्' आगे के 'ग' के वर्ग का नासिक्य 'ङ्' बन जाता है: सम् + ग्रह → सङ्ग्रह।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "सङ्ग्रह",
+      "iast": "saṅgraha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "ग्रह्", "iast": "grah", "gana": 9, "prefixes": ["sam"], "gloss": {"en": "to seize, to hold", "hi": "पकड़ना, थामना"}},
+      "formation": "sam + √grah + ap (action noun)",
+      "sense": {"dict": "mw", "headword": "saṃgraha", "gloss": "holding together, seizing, grasping"},
+      "meaning": {"en": "gathering together", "hi": "समेटना"}
+     }
+    ],
+    "meaning": {"en": "Saṅgraha, who gathers all together (i.e. Viṣṇu)", "hi": "सङ्ग्रह, सबको समेटनेवाले (अर्थात् विष्णु)"},
+    "literal": {"en": "holding together, gathering", "hi": "समेटना, संग्रह"},
+    "epithet": true,
+    "alternatives": [
+     {"reading": {"en": "who draws everything in at the dissolution of the world", "hi": "प्रलय के समय सबको समेट लेनेवाले"}, "note": "gita-press name 158; sastry-1927 name 158 ('All-destroyer')."},
+     {"reading": {"en": "the subtle form of the universe still to be created", "hi": "रची जानेवाली सृष्टि का सूक्ष्म रूप"}, "note": "swami-krishnananda name 158."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-samgraha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "सर्गः", "iast": "sargaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + dh → o + dh",
+      "explanation": {
+       "en": "After a, the final ḥ of sargaḥ turns into o before the dh of dhṛtātmā: sargaḥ + dhṛtātmā → sargo dhṛtātmā.",
+       "hi": "'अ' के बाद सर्गः का विसर्ग आगे के 'ध' (धृतात्मा) के कारण 'ओ' बन जाता है: सर्गः + धृतात्मा → सर्गो धृतात्मा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्ग",
+      "iast": "sarga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "सृज्", "iast": "sṛj", "gana": 6, "gloss": {"en": "to let go, to pour out", "hi": "छोड़ना, रचना"}},
+      "formation": "√sṛj + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "sarga", "gloss": "creation of the world"},
+      "meaning": {"en": "creation", "hi": "सृष्टि"}
+     }
+    ],
+    "meaning": {"en": "Sarga, Creation poured forth (i.e. Viṣṇu)", "hi": "सर्ग, बह निकली सृष्टि (अर्थात् विष्णु)"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "both the world that comes forth and its cause", "hi": "सृष्टि के कारणरूप"},
+      "note": "sastry-1927 name 159 ('Being the matter evolved or the cause of evolution'); gita-press name 159."
+     },
+     {"reading": {"en": "who creates Himself", "hi": "स्वयं अपनी रचना करनेवाले"}, "note": "swami-krishnananda name 159."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sarga", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "धृत", "iast": "dhṛta"}, {"sa": "आत्मा", "iast": "ātmā"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "The a of dhṛta and the ā of ātman merge into one long ā: dhṛta + ātmā → dhṛtātmā.", "hi": "धृत का 'अ' और आत्मा का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: धृत + आत्मा → धृतात्मा।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "धृत",
+      "iast": "dhṛta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "धृ", "iast": "dhṛ", "gana": 1, "gloss": {"en": "to hold, to bear", "hi": "धारण करना"}},
+      "formation": "√dhṛ + kta (past participle)",
+      "sense": {"dict": "mw", "headword": "dhṛta", "gloss": "held, borne, maintained, supported"},
+      "meaning": {"en": "held firm", "hi": "धारण किया हुआ"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "the individual soul, self"},
+      "meaning": {"en": "self", "hi": "आत्मा"}
+     }
+    ],
+    "meaning": {"en": "Dhṛtātman, whose self is held firm (i.e. Viṣṇu)", "hi": "धृतात्मा, स्थिर आत्मावाले (अर्थात् विष्णु)"},
+    "literal": {"en": "whose self is held", "hi": "जिनका आत्मा धारण किया हुआ है"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "whose nature never changes, ever the same, free from birth and the rest", "hi": "जन्म आदि से रहित, सदा एक-से स्वरूपवाले"},
+      "note": "sastry-1927 name 160; swami-krishnananda name 160 ('ever in His inherent form')."
+     },
+     {"reading": {"en": "who, free from birth, takes on a form by His own will", "hi": "जन्मादि से रहित रहकर स्वेच्छा से स्वरूप धारण करनेवाले"}, "note": "gita-press name 160."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-dhrtatman", "mw-dhrta", "mw-atman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "नियमः", "iast": "niyamaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + y → o + y",
+      "explanation": {
+       "en": "After a, the final ḥ of niyamaḥ turns into o before the y of yamaḥ: niyamaḥ + yamaḥ → niyamo yamaḥ.",
+       "hi": "'अ' के बाद नियमः का विसर्ग आगे के 'य' (यमः) के कारण 'ओ' बन जाता है: नियमः + यमः → नियमो यमः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "नियम",
+      "iast": "niyama",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यम्", "iast": "yam", "gana": 1, "prefixes": ["ni"], "gloss": {"en": "to hold in, to restrain", "hi": "थामना, रोकना"}},
+      "formation": "ni + √yam + ap (action noun)",
+      "sense": {"dict": "mw", "headword": "niyama", "gloss": "restraining, checking, holding back, preventing, controlling"},
+      "meaning": {"en": "control", "hi": "नियन्त्रण"}
+     }
+    ],
+    "meaning": {"en": "Niyama, who keeps all in check (i.e. Viṣṇu)", "hi": "नियम, सबको वश में रखनेवाले (अर्थात् विष्णु)"},
+    "literal": {"en": "restraint, control", "hi": "नियन्त्रण, संयम"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "who sets each being to its own task", "hi": "प्रजा को अपने-अपने अधिकारों में नियमित करनेवाले"}, "note": "sastry-1927 name 161; swami-krishnananda name 161; gita-press name 161."}],
+    "confidence": "medium",
+    "sources": ["mw-niyama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "यमः", "iast": "yamaḥ"}],
+    "components": [
+     {
+      "sa": "यम",
+      "iast": "yama",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यम्", "iast": "yam", "gana": 1, "gloss": {"en": "to hold in, to restrain", "hi": "थामना, रोकना"}},
+      "formation": "√yam + ap (action noun)",
+      "sense": {"dict": "mw", "headword": "yama", "gloss": "a rein, curb, bridle"},
+      "meaning": {"en": "rein", "hi": "लगाम"}
+     }
+    ],
+    "meaning": {"en": "Yama, who holds the reins (i.e. Viṣṇu)", "hi": "यम, लगाम थामनेवाले (अर्थात् विष्णु)"},
+    "literal": {"en": "rein, restraint", "hi": "लगाम, संयम"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "who guides all from within", "hi": "अन्तःकरण में स्थित होकर नियमन करनेवाले"}, "note": "swami-krishnananda name 162; gita-press name 162; sastry-1927 name 162 (later gloss)."}],
+    "confidence": "medium",
+    "sources": ["mw-yama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "उपेन्द्रः",
+    "iast": "upendraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "उपेन्द्र", "iast": "upendra"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "वामनः",
+    "iast": "vāmanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वामन", "iast": "vāmana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "प्रांशुः",
+    "iast": "prāṃśuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "प्रांशु", "iast": "prāṃśu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "अमोघः",
+    "iast": "amoghaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अमोघ", "iast": "amogha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "शुचिः",
+    "iast": "śuciḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "शुचि", "iast": "śuci"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w4"],
+    "sa": "ऊर्जितः",
+    "iast": "ūrjitaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "ऊर्जित", "iast": "ūrjita"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w5"],
+    "sa": "अतीन्द्रः",
+    "iast": "atīndraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अतीन्द्र", "iast": "atīndra"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "सङ्ग्रहः",
+    "iast": "saṅgrahaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सङ्ग्रह", "iast": "saṅgraha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "सर्गः",
+    "iast": "sargaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्ग", "iast": "sarga"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w8"],
+    "sa": "धृतात्मा",
+    "iast": "dhṛtātmā",
+    "morph": {"type": "subanta", "stem": {"sa": "धृतात्मन्", "iast": "dhṛtātman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p11",
+    "words": ["w9"],
+    "sa": "नियमः",
+    "iast": "niyamaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "नियम", "iast": "niyama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p12",
+    "words": ["w10"],
+    "sa": "यमः",
+    "iast": "yamaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "यम", "iast": "yama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "compounds": {
+   "c1": {"members": ["w1"], "iast": "upa-indra", "type": "tatpuruṣa", "subtype": "prādi", "vigraha": "इन्द्रस्य उप (अनुजः)", "meaning": {"en": "the younger brother of Indra", "hi": "इन्द्र के छोटे भाई"}},
+   "c2": {"members": ["w5"], "iast": "ati-indra", "type": "tatpuruṣa", "subtype": "prādi", "vigraha": "इन्द्रम् अतिक्रान्तः", "meaning": {"en": "He who goes beyond Indra", "hi": "जो इन्द्र से भी आगे हैं, वे"}},
+   "c3": {"members": ["w8"], "iast": "dhṛta-ātman", "type": "bahuvrīhi", "vigraha": "धृतः आत्मा यस्य सः", "meaning": {"en": "He whose self is held firm", "hi": "जिनका आत्मा स्थिर रूप से धारण किया हुआ है, वे"}}
+  }
+ }
+}

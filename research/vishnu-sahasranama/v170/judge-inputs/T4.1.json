@@ -1,0 +1,607 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "mw-para",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'para' (SLP1 key: para)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=para"
+   },
+   {
+    "id": "mw-yad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yad' (SLP1 key: yad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yad"
+   },
+   {
+    "id": "mw-atman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātman' (SLP1 key: Atman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atman"
+   },
+   {
+    "id": "mw-kr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛ' (SLP1 key: kf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kf"
+   },
+   {
+    "id": "mw-va",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vā' (SLP1 key: vA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vA"
+   },
+   {
+    "id": "mw-manas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'manas' (SLP1 key: manas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=manas"
+   },
+   {
+    "id": "mw-indriya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'indriya' (SLP1 key: indriya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=indriya"
+   },
+   {
+    "id": "mw-buddhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'buddhi' (SLP1 key: budDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=budDi"
+   },
+   {
+    "id": "mw-narayana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nārāyaṇa' (SLP1 key: nArAyaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nArAyaRa"
+   },
+   {
+    "id": "mw-vaac",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vāc' (SLP1 key: vAc)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vAc"
+   },
+   {
+    "id": "mw-svabhava",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'svabhāva' (SLP1 key: svaBAva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=svaBAva"
+   },
+   {
+    "id": "mw-iti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'iti' (SLP1 key: iti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=iti"
+   },
+   {
+    "id": "mw-kaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kāya' (SLP1 key: kAya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kAya"
+   },
+   {
+    "id": "mw-prakrti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prakṛti' (SLP1 key: prakfti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=prakfti"
+   },
+   {
+    "id": "mw-sakala",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sakala' (SLP1 key: sakala)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sakala"
+   },
+   {
+    "id": "mw-samarpana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'samarpaṇa' (SLP1 key: samarpaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=samarpaRa"
+   },
+   {
+    "id": "mw-r",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ṛ' (SLP1 key: f)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=f"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v170",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "कायेन", "iast": "kāyena"},
+     {"id": "w2", "text": "वाचा", "iast": "vācā"},
+     {"id": "w3", "text": "मनसेन्द्रियैर्वा", "iast": "manasendriyairvā"},
+     {"id": "w4", "text": "बुद्ध्यात्मना", "iast": "buddhyātmanā"},
+     {"id": "w5", "text": "वा", "iast": "vā"},
+     {"id": "w6", "text": "प्रकृतिस्वभावात्", "iast": "prakṛtisvabhāvāt"}
+    ],
+    "end": "।"
+   },
+   {
+    "words": [
+     {"id": "w7", "text": "करोमि", "iast": "karomi"},
+     {"id": "w8", "text": "यद्यत्सकलं", "iast": "yadyatsakalaṃ"},
+     {"id": "w9", "text": "परस्मै", "iast": "parasmai"},
+     {"id": "w10", "text": "नारायणायेति", "iast": "nārāyaṇāyeti"},
+     {"id": "w11", "text": "समर्पयामि", "iast": "samarpayāmi"}
+    ],
+    "end": "॥ १७० ॥"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "कायेन", "iast": "kāyena"}],
+    "components": [
+     {
+      "sa": "काय",
+      "iast": "kāya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "काय", "iast": "kāya"},
+      "sense": {"dict": "mw", "headword": "kāya", "gloss": "the body"},
+      "meaning": {"en": "body", "hi": "शरीर"}
+     }
+    ],
+    "meaning": {"en": "with the body", "hi": "शरीर से"},
+    "confidence": "high",
+    "sources": ["mw-kaya", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "वाचा", "iast": "vācā"}],
+    "components": [
+     {
+      "sa": "वाच्",
+      "iast": "vāc",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "वाच्", "iast": "vāc"},
+      "sense": {"dict": "mw", "headword": "vāc", "gloss": "speech, voice"},
+      "meaning": {"en": "speech", "hi": "वाणी"}
+     }
+    ],
+    "meaning": {"en": "with speech, with words", "hi": "वाणी से"},
+    "confidence": "high",
+    "sources": ["mw-vaac", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "मनसा", "iast": "manasā"}, {"sa": "इन्द्रियैः", "iast": "indriyaiḥ"}, {"sa": "वा", "iast": "vā"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "ā + i → e",
+      "explanation": {
+       "en": "The final ā of manasā and the first i of indriyaiḥ merge into e: manasā + indriyaiḥ → manasendriyaiḥ.",
+       "hi": "मनसा का अन्तिम 'आ' और इन्द्रियैः का पहला 'इ' मिलकर 'ए' बन जाते हैं: मनसा + इन्द्रियैः → मनसेन्द्रियैः।"
+      }
+     },
+     {
+      "name": "visarga → r",
+      "rule": "aiḥ + v → air v",
+      "explanation": {
+       "en": "The final ḥ of indriyaiḥ becomes r before the soft v of vā: indriyaiḥ + vā → indriyair vā.",
+       "hi": "इन्द्रियैः का अन्तिम 'ः' आगे के 'व' (वा) से पहले 'र्' बन जाता है: इन्द्रियैः + वा → इन्द्रियैर्वा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "मनस्",
+      "iast": "manas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "मनस्", "iast": "manas"},
+      "sense": {"dict": "mw", "headword": "manas", "gloss": "mind"},
+      "meaning": {"en": "mind", "hi": "मन"}
+     },
+     {
+      "sa": "इन्द्रिय",
+      "iast": "indriya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "इन्द्रिय", "iast": "indriya"},
+      "sense": {"dict": "mw", "headword": "indriya", "gloss": "faculty of sense, sense, organ of sense"},
+      "meaning": {"en": "senses", "hi": "इन्द्रियाँ"}
+     },
+     {"sa": "वा", "iast": "vā", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "vā", "gloss": "or"}, "meaning": {"en": "or", "hi": "या"}}
+    ],
+    "meaning": {"en": "with the mind or with the senses", "hi": "मन से या इन्द्रियों से"},
+    "aside": {
+     "en": "Senses, mind and intellect came up together before, in a list that walks from the outside in ([verse 153](#v153-a1)).",
+     "hi": "इन्द्रियाँ, मन और बुद्धि पहले भी एक साथ आए हैं, एक ऐसी सूची में जो बाहर से भीतर की ओर चलती है ([श्लोक 153](#v153-a1))।"
+    },
+    "confidence": "high",
+    "sources": ["mw-manas", "mw-indriya", "mw-va", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "बुद्ध्या", "iast": "buddhyā"}, {"sa": "आत्मना", "iast": "ātmanā"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "ā + ā → ā",
+      "explanation": {
+       "en": "The final ā of buddhyā and the first ā of ātmanā merge into one long ā: buddhyā + ātmanā → buddhyātmanā.",
+       "hi": "बुद्ध्या का अन्तिम 'आ' और आत्मना का पहला 'आ' मिलकर एक 'आ' बन जाते हैं: बुद्ध्या + आत्मना → बुद्ध्यात्मना।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "बुद्धि",
+      "iast": "buddhi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "बुद्धि", "iast": "buddhi"},
+      "sense": {"dict": "mw", "headword": "buddhi", "gloss": "intelligence, reason, intellect"},
+      "meaning": {"en": "intellect", "hi": "बुद्धि"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "the individual soul, self"},
+      "meaning": {"en": "self", "hi": "आत्मा"}
+     }
+    ],
+    "meaning": {"en": "with the intellect, with the self", "hi": "बुद्धि से, आत्मा से"},
+    "notes": {
+     "en": "Read as two words, buddhyā ātmanā, 'by the intellect, by the self'; the line lists one means after another. The letters could also be read as one word, buddhi-ātmanā, 'by the self that is intellect', since buddhi + ātmanā gives the same spelling.",
+     "hi": "दो शब्दों के रूप में पढ़ा गया है, बुद्ध्या आत्मना, 'बुद्धि से, आत्मा से'; पंक्ति एक के बाद एक साधन गिनाती है। अक्षरों को एक शब्द बुद्धि-आत्मना ('बुद्धि-रूपी आत्मा से') भी पढ़ा जा सकता है, क्योंकि बुद्धि + आत्मना की वर्तनी भी यही बनती है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "with the self that is the intellect", "hi": "बुद्धि-रूपी आत्मा से"},
+      "note": "Vidyut also offers the split buddhi + ātmanā (one compound word); MW ātman lists '(ifc.) the understanding, intellect, mind'. The swami-krishnananda translation keeps them as two ('intellect, soul')."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-buddhi", "mw-atman", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "वा", "iast": "vā"}],
+    "meaning": {"en": "or", "hi": "या"},
+    "confidence": "high",
+    "sources": ["mw-va", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"],
+    "same_as": "karacharana-kritam-va/v1/w10"
+   },
+   "w6": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "प्रकृति", "iast": "prakṛti"}, {"sa": "स्वभावात्", "iast": "svabhāvāt"}],
+    "components": [
+     {
+      "sa": "प्रकृति",
+      "iast": "prakṛti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "प्रकृति", "iast": "prakṛti"},
+      "sense": {"dict": "mw", "headword": "prakṛti", "gloss": "nature, character, constitution, temper, disposition"},
+      "meaning": {"en": "nature", "hi": "प्रकृति"}
+     },
+     {
+      "sa": "स्वभाव",
+      "iast": "svabhāva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "स्वभाव", "iast": "svabhāva"},
+      "sense": {"dict": "mw", "headword": "svabhāva", "gloss": "innate or inherent disposition, nature, impulse"},
+      "meaning": {"en": "bent", "hi": "स्वभाव"}
+     }
+    ],
+    "meaning": {"en": "from the pull of one's own nature, i.e. without choosing", "hi": "अपनी प्रकृति के स्वभाव से, अर्थात् अपने-आप"},
+    "literal": {"en": "from the own way of (one's) nature", "hi": "प्रकृति के अपने भाव से"},
+    "notes": {
+     "en": "The -āt ending gives the cause: 'out of, because of'. The text is also printed as two words, prakṛteḥ svabhāvāt, 'from the bent of nature', with the same sense.",
+     "hi": "-आत् अन्त कारण बताता है: 'के कारण, से'। पाठ दो शब्दों में भी छपा है, प्रकृतेः स्वभावात्, 'प्रकृति के स्वभाव से'; अर्थ वही है।"
+    },
+    "aside": {
+     "en": "*Sva-bhāva* is 'own being': what a thing is by itself. An earlier verse turns the same word into a name for the Lord ([verse 85](#v85-a1)).",
+     "hi": "*स्व-भाव* यानी 'अपना होना': जो कुछ कोई वस्तु अपने-आप में है। एक पिछले श्लोक में यही शब्द प्रभु का नाम बनता है ([श्लोक 85](#v85-a1))।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-prakrti", "mw-svabhava", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram", "stotranidhi-vishnu-sahasranama"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "करोमि", "iast": "karomi"}],
+    "components": [
+     {
+      "sa": "करोमि",
+      "iast": "karomi",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to do, to make", "hi": "करना"}},
+      "meaning": {"en": "I do", "hi": "करता हूँ"}
+     }
+    ],
+    "meaning": {"en": "I do", "hi": "मैं करता हूँ"},
+    "confidence": "high",
+    "sources": ["mw-kr", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "यत्", "iast": "yat"}, {"sa": "यत्", "iast": "yat"}, {"sa": "सकलम्", "iast": "sakalam"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + y → d y",
+      "explanation": {"en": "The t of the first yat softens to d before the y of the second: yat + yat → yad yat.", "hi": "पहले यत् का 'त्' आगे के 'य' से पहले 'द्' बन जाता है: यत् + यत् → यद्यत्।"}
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + p → ṃ p",
+      "explanation": {
+       "en": "The final m of sakalam becomes ṃ before the p of parasmai (next word): sakalam + parasmai → sakalaṃ parasmai.",
+       "hi": "सकलम् का अन्तिम 'म्' आगे के 'प' (परस्मै) से पहले अनुस्वार बन जाता है: सकलम् + परस्मै → सकलं परस्मै।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "यद्",
+      "iast": "yad",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+      "sense": {"dict": "mw", "headword": "yad", "gloss": "whatever"},
+      "meaning": {"en": "whatever", "hi": "जो-जो"}
+     },
+     {
+      "sa": "सकल",
+      "iast": "sakala",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सकल", "iast": "sakala"},
+      "sense": {"dict": "mw", "headword": "sakala", "gloss": "complete, entire, whole, all"},
+      "meaning": {"en": "all", "hi": "सब"}
+     }
+    ],
+    "meaning": {"en": "whatever (I do), all of it", "hi": "जो-जो (करता हूँ), वह सब"},
+    "notes": {
+     "en": "Saying yat twice gives 'whatever at all', every single thing. sakalam, 'all, the whole', gathers it up again as the thing that is offered.",
+     "hi": "यत् को दो बार कहने से अर्थ होता है 'जो कुछ भी', हर एक चीज़। सकलम्, 'सब, पूरा', उसे फिर समेटकर अर्पित की जाने वाली वस्तु बना देता है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-yad", "mw-sakala", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "परस्मै", "iast": "parasmai"}],
+    "components": [
+     {
+      "sa": "पर",
+      "iast": "para",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "पर", "iast": "para"},
+      "sense": {"dict": "mw", "headword": "para", "gloss": "highest, supreme"},
+      "meaning": {"en": "supreme", "hi": "परम"}
+     }
+    ],
+    "meaning": {"en": "to the Supreme, i.e. Nārāyaṇa", "hi": "परम को, अर्थात् नारायण को"},
+    "confidence": "high",
+    "sources": ["mw-para", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "नारायणाय", "iast": "nārāyaṇāya"}, {"sa": "इति", "iast": "iti"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + i → e",
+      "explanation": {"en": "The final a of nārāyaṇāya and the i of iti merge into e: nārāyaṇāya + iti → nārāyaṇāyeti.", "hi": "नारायणाय का अन्तिम 'अ' और इति का 'इ' मिलकर 'ए' बन जाते हैं: नारायणाय + इति → नारायणायेति।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "नारायण",
+      "iast": "nārāyaṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "नारायण", "iast": "nārāyaṇa"},
+      "sense": {"dict": "mw", "headword": "nārāyaṇa", "gloss": "the son of the original Man, identified with Viṣṇu"},
+      "meaning": {"en": "Nārāyaṇa", "hi": "नारायण"}
+     },
+     {"sa": "इति", "iast": "iti", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "iti", "gloss": "thus (marks quoted words)"}, "meaning": {"en": "thus", "hi": "ऐसा कहकर"}}
+    ],
+    "meaning": {"en": "with the words 'to Nārāyaṇa', i.e. Viṣṇu", "hi": "'नारायण के लिए' ऐसा कहकर, अर्थात् विष्णु को"},
+    "epithet": true,
+    "notes": {
+     "en": "nārāyaṇa is formed from nara, 'the original Man', and the dictionary identifies Nārāyaṇa with Viṣṇu. The -āya ending means 'to, for'. iti marks 'to Nārāyaṇa' as the words said while offering.",
+     "hi": "नारायण शब्द नर ('आदि पुरुष') से बना है, और शब्दकोश नारायण को विष्णु मानता है। -आय अन्त का अर्थ है 'को, के लिए'। इति बताता है कि 'नारायण के लिए' वे शब्द हैं जो अर्पण करते समय कहे जाते हैं।"
+    },
+    "aside": {"en": "*Nārāyaṇa* came before as a name of its own, beside *Nara* ([verse 55](#v55-a3)).", "hi": "*नारायण* पहले भी अपने आप में एक नाम के रूप में, *नर* के साथ आया है ([श्लोक 55](#v55-a3))।"},
+    "confidence": "high",
+    "sources": ["mw-narayana", "mw-iti", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w11": {
+    "padaccheda": [{"sa": "समर्पयामि", "iast": "samarpayāmi"}],
+    "components": [
+     {
+      "sa": "समर्पयामि",
+      "iast": "samarpayāmi",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "ऋ", "iast": "ṛ", "gana": 3, "prefixes": ["sam"], "gloss": {"en": "to hand over, to offer", "hi": "सौंपना, अर्पित करना"}},
+      "formation": "sam + √ṛ, causing form arpaya- 'make go to, hand over'",
+      "sense": {"dict": "mw", "headword": "ṛ", "gloss": "Caus. arpayati: to deliver up, surrender, offer"},
+      "meaning": {"en": "I offer", "hi": "अर्पित करता हूँ"}
+     }
+    ],
+    "meaning": {"en": "I offer, I hand over completely", "hi": "मैं अर्पित करता हूँ, पूरी तरह सौंप देता हूँ"},
+    "confidence": "high",
+    "sources": ["mw-r", "mw-samarpana", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "कायेन",
+    "iast": "kāyena",
+    "morph": {"type": "subanta", "stem": {"sa": "काय", "iast": "kāya"}, "gender": "masculine", "case": "instrumental", "number": "singular"},
+    "role": "karaṇa",
+    "head": "p10"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "वाचा",
+    "iast": "vācā",
+    "morph": {"type": "subanta", "stem": {"sa": "वाच्", "iast": "vāc"}, "gender": "feminine", "case": "instrumental", "number": "singular"},
+    "role": "karaṇa",
+    "head": "p10"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "मनसा",
+    "iast": "manasā",
+    "morph": {"type": "subanta", "stem": {"sa": "मनस्", "iast": "manas"}, "gender": "neuter", "case": "instrumental", "number": "singular"},
+    "role": "karaṇa",
+    "head": "p10"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "इन्द्रियैः",
+    "iast": "indriyaiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "इन्द्रिय", "iast": "indriya"}, "gender": "neuter", "case": "instrumental", "number": "plural"},
+    "role": "karaṇa",
+    "head": "p10"
+   },
+   {"id": "p5", "words": ["w3"], "sa": "वा", "iast": "vā", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p6",
+    "words": ["w4"],
+    "sa": "बुद्ध्या",
+    "iast": "buddhyā",
+    "morph": {"type": "subanta", "stem": {"sa": "बुद्धि", "iast": "buddhi"}, "gender": "feminine", "case": "instrumental", "number": "singular"},
+    "role": "karaṇa",
+    "head": "p10"
+   },
+   {
+    "id": "p7",
+    "words": ["w4"],
+    "sa": "आत्मना",
+    "iast": "ātmanā",
+    "morph": {"type": "subanta", "stem": {"sa": "आत्मन्", "iast": "ātman"}, "gender": "masculine", "case": "instrumental", "number": "singular"},
+    "role": "karaṇa",
+    "head": "p10"
+   },
+   {"id": "p8", "words": ["w5"], "sa": "वा", "iast": "vā", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p9",
+    "words": ["w6"],
+    "sa": "प्रकृतिस्वभावात्",
+    "iast": "prakṛtisvabhāvāt",
+    "morph": {"type": "subanta", "stem": {"sa": "प्रकृतिस्वभाव", "iast": "prakṛtisvabhāva"}, "gender": "masculine", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "p10"
+   },
+   {
+    "id": "p10",
+    "words": ["w7"],
+    "sa": "करोमि",
+    "iast": "karomi",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "कृ", "iast": "kṛ", "gana": 8}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 1, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p11",
+    "words": ["w8"],
+    "sa": "यत्",
+    "iast": "yat",
+    "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p10"
+   },
+   {
+    "id": "p12",
+    "words": ["w8"],
+    "sa": "यत्",
+    "iast": "yat",
+    "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p11"
+   },
+   {
+    "id": "p13",
+    "words": ["w8"],
+    "sa": "सकलम्",
+    "iast": "sakalam",
+    "morph": {"type": "subanta", "stem": {"sa": "सकल", "iast": "sakala"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p17"
+   },
+   {
+    "id": "p14",
+    "words": ["w9"],
+    "sa": "परस्मै",
+    "iast": "parasmai",
+    "morph": {"type": "subanta", "stem": {"sa": "पर", "iast": "para"}, "gender": "masculine", "case": "dative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p15"
+   },
+   {
+    "id": "p15",
+    "words": ["w10"],
+    "sa": "नारायणाय",
+    "iast": "nārāyaṇāya",
+    "morph": {"type": "subanta", "stem": {"sa": "नारायण", "iast": "nārāyaṇa"}, "gender": "masculine", "case": "dative", "number": "singular"},
+    "role": "sampradāna",
+    "head": "p17"
+   },
+   {"id": "p16", "words": ["w10"], "sa": "इति", "iast": "iti", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p17",
+    "words": ["w11"],
+    "sa": "समर्पयामि",
+    "iast": "samarpayāmi",
+    "morph": {
+     "type": "tinanta",
+     "dhatu": {"sa": "ऋ", "iast": "ṛ", "gana": 3},
+     "prefixes": ["sam"],
+     "sanadi": "ṇic",
+     "lakara": "laṭ",
+     "prayoga": "kartari",
+     "person": 1,
+     "number": "singular",
+     "pada": "parasmaipada"
+    },
+    "role": "kriyā",
+    "head": null
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w6"],
+    "iast": "prakṛti-svabhāva",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "प्रकृतेः स्वभावः, तस्मात्",
+    "meaning": {"en": "from the bent of one's nature", "hi": "प्रकृति के स्वभाव से, अपने सहज स्वभाव से"},
+    "note": {
+     "en": "prakṛteḥ svabhāvaḥ, 'the own way of one's nature'. One printing writes the two words apart as prakṛteḥ svabhāvāt, which spells out the same link.",
+     "hi": "प्रकृतेः स्वभावः, 'प्रकृति का अपना ढंग'। एक प्रति में दोनों शब्द अलग लिखे हैं, प्रकृतेः स्वभावात्, जिससे यही सम्बन्ध स्पष्ट दिखता है।"
+    }
+   }
+  }
+ }
+}

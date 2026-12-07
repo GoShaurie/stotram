@@ -1,0 +1,489 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-yad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yad' (SLP1 key: yad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yad"
+   },
+   {
+    "id": "mw-daivata",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'daivata' (SLP1 key: dEvata)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dEvata"
+   },
+   {
+    "id": "mw-avyaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'avyaya' (SLP1 key: avyaya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=avyaya"
+   },
+   {
+    "id": "mw-bhuta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhūta' (SLP1 key: BUta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BUta"
+   },
+   {
+    "id": "mw-devata",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'devatā' (SLP1 key: devatA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=devatA"
+   },
+   {
+    "id": "mw-pavitra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pavitra' (SLP1 key: pavitra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pavitra"
+   },
+   {
+    "id": "mw-mangala",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'maṅgala' (SLP1 key: maNgala)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=maNgala"
+   },
+   {
+    "id": "mw-pitr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pitṛ' (SLP1 key: pitf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pitf"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v16",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "पवित्राणां", "iast": "pavitrāṇāṃ"},
+     {"id": "w2", "text": "पवित्रं", "iast": "pavitraṃ"},
+     {"id": "w3", "text": "यो", "iast": "yo"},
+     {"id": "w4", "text": "मङ्गलानां", "iast": "maṅgalānāṃ"},
+     {"id": "w5", "text": "च", "iast": "ca"},
+     {"id": "w6", "text": "मङ्गलम्", "iast": "maṅgalam"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w7", "text": "दैवतं", "iast": "daivataṃ"},
+     {"id": "w8", "text": "देवतानां", "iast": "devatānāṃ"},
+     {"id": "w9", "text": "च", "iast": "ca"},
+     {"id": "w10", "text": "भूतानां", "iast": "bhūtānāṃ"},
+     {"id": "w11", "text": "योऽव्ययः", "iast": "yo'vyayaḥ"},
+     {"id": "w12", "text": "पिता", "iast": "pitā"}
+    ],
+    "end": "॥ १६ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "पवित्राणाम्", "iast": "pavitrāṇām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m becomes ṃ before the p of pavitram (next word): pavitrāṇām → pavitrāṇāṃ.", "hi": "आगे के 'प' (पवित्रम्) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: पवित्राणाम् → पवित्राणां।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "पवित्र",
+      "iast": "pavitra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "पवित्र", "iast": "pavitra"},
+      "sense": {"dict": "mw", "headword": "pavitra", "gloss": "pure, holy, sacred"},
+      "meaning": {"en": "holy", "hi": "पवित्र"}
+     }
+    ],
+    "meaning": {"en": "of (all) holy things", "hi": "पवित्रों में, सब पवित्र वस्तुओं में"},
+    "confidence": "high",
+    "sources": ["mw-pavitra", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "पवित्रम्", "iast": "pavitram"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m becomes ṃ before the y of yaḥ (next word): pavitram → pavitraṃ.", "hi": "आगे के 'य' (यः) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: पवित्रम् → पवित्रं।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "पवित्र",
+      "iast": "pavitra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "पवित्र", "iast": "pavitra"},
+      "sense": {"dict": "mw", "headword": "pavitra", "gloss": "purifying, averting evil, pure, holy"},
+      "meaning": {"en": "purifier", "hi": "पवित्र करने वाला"}
+     }
+    ],
+    "meaning": {"en": "the holiest, the purifier (of them), i.e. Viṣṇu", "hi": "सबसे पवित्र, उन्हें भी पवित्र करने वाले, अर्थात् विष्णु"},
+    "literal": {"en": "the holy one", "hi": "पवित्र"},
+    "confidence": "high",
+    "sources": ["mw-pavitra", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "यः", "iast": "yaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "Final -aḥ becomes -o before the m of maṅgalānām (next word): yaḥ → yo.", "hi": "आगे के 'म' (मङ्गलानाम्) से पहले अन्तिम 'अः' 'ओ' बन जाता है: यः → यो।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "यद्",
+      "iast": "yad",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+      "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what"},
+      "meaning": {"en": "who", "hi": "जो"}
+     }
+    ],
+    "meaning": {"en": "(He) who, i.e. Viṣṇu", "hi": "जो, अर्थात् विष्णु"},
+    "aside": {
+     "en": "Still the same long sentence: 'who… who…'. The name it all points to comes only a couple of verses later.",
+     "hi": "वही लम्बा वाक्य चल रहा है: 'जो… जो…'। जिसकी ओर यह सब संकेत करता है, उसका नाम दो श्लोक बाद आता है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-yad", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "मङ्गलानाम्", "iast": "maṅgalānām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m becomes ṃ before the c of ca (next word): maṅgalānām → maṅgalānāṃ.", "hi": "आगे के 'च' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: मङ्गलानाम् → मङ्गलानां।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "मङ्गल",
+      "iast": "maṅgala",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "मङ्गल", "iast": "maṅgala"},
+      "sense": {"dict": "mw", "headword": "maṅgala", "gloss": "anything auspicious or tending to a lucky issue"},
+      "meaning": {"en": "blessing", "hi": "मंगल"}
+     }
+    ],
+    "meaning": {"en": "of (all) blessings, of all auspicious things", "hi": "मंगलों में, सब शुभ वस्तुओं में"},
+    "confidence": "high",
+    "sources": ["mw-mangala", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "च", "iast": "ca"}],
+    "meaning": {"en": "and", "hi": "और"},
+    "confidence": "high",
+    "sources": ["swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"],
+    "same_as": "vishnu-sahasranama/v7/w4"
+   },
+   "w6": {
+    "padaccheda": [{"sa": "मङ्गलम्", "iast": "maṅgalam"}],
+    "components": [
+     {
+      "sa": "मङ्गल",
+      "iast": "maṅgala",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "मङ्गल", "iast": "maṅgala"},
+      "sense": {"dict": "mw", "headword": "maṅgala", "gloss": "happiness, felicity, welfare, bliss"},
+      "meaning": {"en": "blessing", "hi": "मंगल"}
+     }
+    ],
+    "meaning": {"en": "the blessing (above them), the most auspicious, i.e. Viṣṇu", "hi": "परम मंगल, सबसे शुभ, अर्थात् विष्णु"},
+    "aside": {
+     "en": "*Maṅgala* is anything that brings good fortune: a good omen, a prayer, a festival, a lucky charm. He is the good fortune inside all of them.",
+     "hi": "*मंगल* वह सब है जो शुभ लाए: अच्छा शकुन, प्रार्थना, उत्सव, शुभ ताबीज़। वे इन सबके भीतर का मंगल हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-mangala", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "दैवतम्", "iast": "daivatam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m becomes ṃ before the d of devatānām (next word): daivatam → daivataṃ.", "hi": "आगे के 'द' (देवतानाम्) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: दैवतम् → दैवतं।"}
+     }
+    ],
+    "meaning": {"en": "the God (over them), i.e. Viṣṇu", "hi": "देवता, उनके भी देवता, अर्थात् विष्णु"},
+    "confidence": "high",
+    "sources": ["mw-daivata", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "vishnu-sahasranama/v8/w2"
+   },
+   "w8": {
+    "padaccheda": [{"sa": "देवतानाम्", "iast": "devatānām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m becomes ṃ before the c of ca (next word): devatānām → devatānāṃ.", "hi": "आगे के 'च' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: देवतानाम् → देवतानां।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "देवता",
+      "iast": "devatā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "देवता", "iast": "devatā"},
+      "sense": {"dict": "mw", "headword": "devatā", "gloss": "godhead, divinity"},
+      "meaning": {"en": "god", "hi": "देवता"}
+     }
+    ],
+    "meaning": {"en": "of the gods", "hi": "देवताओं के"},
+    "aside": {
+     "en": "Many printings read *daivatānāṃ* here. Both words mean 'deity', so the sense stays the same: the God of the gods.",
+     "hi": "कई पुस्तकों में यहाँ *दैवतानां* छपा है। दोनों शब्दों का अर्थ 'देवता' है, इसलिए भाव वही रहता है: देवताओं के देवता।"
+    },
+    "confidence": "high",
+    "sources": ["mw-devata", "mbh-critical-edition-13-135", "mbh-kumbhakonam-13-254", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "च", "iast": "ca"}],
+    "meaning": {"en": "and", "hi": "और"},
+    "confidence": "high",
+    "sources": ["swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"],
+    "same_as": "vishnu-sahasranama/v7/w4"
+   },
+   "w10": {
+    "padaccheda": [{"sa": "भूतानाम्", "iast": "bhūtānām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m becomes ṃ before the y of yaḥ (next word): bhūtānām → bhūtānāṃ.", "hi": "आगे के 'य' (यः) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: भूतानाम् → भूतानां।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "भूत",
+      "iast": "bhūta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}},
+      "formation": "√bhū + kta ('what has come to be')",
+      "sense": {"dict": "mw", "headword": "bhūta", "gloss": "that which is or exists, any living being"},
+      "meaning": {"en": "being", "hi": "प्राणी"}
+     }
+    ],
+    "meaning": {"en": "of (all) beings", "hi": "सब प्राणियों के"},
+    "confidence": "high",
+    "sources": ["mw-bhuta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w11": {
+    "padaccheda": [{"sa": "यः", "iast": "yaḥ"}, {"sa": "अव्ययः", "iast": "avyayaḥ"}],
+    "sandhi": [
+     {
+      "name": "pūrvarūpa",
+      "rule": "aḥ + a → o + ' (a dropped)",
+      "explanation": {
+       "en": "Final -aḥ of yaḥ becomes -o before the a of avyayaḥ, and that a is swallowed (shown by ऽ): yaḥ + avyayaḥ → yo'vyayaḥ.",
+       "hi": "यः का अन्तिम 'अः' आगे के 'अ' (अव्ययः) से पहले 'ओ' बन जाता है और वह 'अ' लुप्त हो जाता है (ऽ से दिखाया जाता है): यः + अव्ययः → योऽव्ययः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "यद्",
+      "iast": "yad",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+      "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what"},
+      "meaning": {"en": "who", "hi": "जो"}
+     },
+     {
+      "sa": "अव्यय",
+      "iast": "avyaya",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अव्यय", "iast": "avyaya"},
+      "formation": "a- 'not' + vyaya 'decay'",
+      "sense": {"dict": "mw", "headword": "avyaya", "gloss": "not liable to change, imperishable, undecaying"},
+      "meaning": {"en": "undying", "hi": "अविनाशी"}
+     }
+    ],
+    "meaning": {"en": "who (is) the undying one, i.e. Viṣṇu", "hi": "जो अविनाशी हैं, अर्थात् विष्णु"},
+    "confidence": "high",
+    "sources": ["mw-yad", "mw-avyaya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w12": {
+    "padaccheda": [{"sa": "पिता", "iast": "pitā"}],
+    "components": [
+     {
+      "sa": "पितृ",
+      "iast": "pitṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पितृ", "iast": "pitṛ"},
+      "sense": {"dict": "mw", "headword": "pitṛ", "gloss": "a father"},
+      "meaning": {"en": "father", "hi": "पिता"}
+     }
+    ],
+    "meaning": {"en": "the Father (of all beings), i.e. Viṣṇu", "hi": "पिता (सब प्राणियों के), अर्थात् विष्णु"},
+    "confidence": "high",
+    "sources": ["mw-pitr", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "पवित्राणाम्",
+    "iast": "pavitrāṇām",
+    "morph": {"type": "subanta", "stem": {"sa": "पवित्र", "iast": "pavitra"}, "gender": "neuter", "case": "genitive", "number": "plural"},
+    "role": "sambandha",
+    "head": "p2"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "पवित्रम्",
+    "iast": "pavitram",
+    "morph": {"type": "subanta", "stem": {"sa": "पवित्र", "iast": "pavitra"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p3"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "यः",
+    "iast": "yaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "मङ्गलानाम्",
+    "iast": "maṅgalānām",
+    "morph": {"type": "subanta", "stem": {"sa": "मङ्गल", "iast": "maṅgala"}, "gender": "neuter", "case": "genitive", "number": "plural"},
+    "role": "sambandha",
+    "head": "p6"
+   },
+   {"id": "p5", "words": ["w5"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "मङ्गलम्",
+    "iast": "maṅgalam",
+    "morph": {"type": "subanta", "stem": {"sa": "मङ्गल", "iast": "maṅgala"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p3"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "दैवतम्",
+    "iast": "daivatam",
+    "morph": {"type": "subanta", "stem": {"sa": "दैवत", "iast": "daivata"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p3"
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "देवतानाम्",
+    "iast": "devatānām",
+    "morph": {"type": "subanta", "stem": {"sa": "देवता", "iast": "devatā"}, "gender": "feminine", "case": "genitive", "number": "plural"},
+    "role": "sambandha",
+    "head": "p7"
+   },
+   {"id": "p9", "words": ["w9"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p10",
+    "words": ["w10"],
+    "sa": "भूतानाम्",
+    "iast": "bhūtānām",
+    "morph": {"type": "subanta", "stem": {"sa": "भूत", "iast": "bhūta"}, "gender": "neuter", "case": "genitive", "number": "plural"},
+    "role": "sambandha",
+    "head": "p13"
+   },
+   {
+    "id": "p11",
+    "words": ["w11"],
+    "sa": "यः",
+    "iast": "yaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2"
+   },
+   {
+    "id": "p12",
+    "words": ["w11"],
+    "sa": "अव्ययः",
+    "iast": "avyayaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अव्यय", "iast": "avyaya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p13"
+   },
+   {
+    "id": "p13",
+    "words": ["w12"],
+    "sa": "पिता",
+    "iast": "pitā",
+    "morph": {"type": "subanta", "stem": {"sa": "पितृ", "iast": "pitṛ"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p11"
+   }
+  ],
+  "compounds": {}
+ }
+}

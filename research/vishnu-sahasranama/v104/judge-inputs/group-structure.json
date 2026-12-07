@@ -1,0 +1,538 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v104",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "सद्गतिः", "iast": "sadgatiḥ"},
+     {"id": "w2", "text": "सत्कृतिः", "iast": "satkṛtiḥ"},
+     {"id": "w3", "text": "सत्ता", "iast": "sattā"},
+     {"id": "w4", "text": "सद्भूतिः", "iast": "sadbhūtiḥ"},
+     {"id": "w5", "text": "सत्परायणः", "iast": "satparāyaṇaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "शूरसेनो", "iast": "śūraseno"},
+     {"id": "w7", "text": "यदुश्रेष्ठः", "iast": "yaduśreṣṭhaḥ"},
+     {"id": "w8", "text": "सन्निवासः", "iast": "sannivāsaḥ"},
+     {"id": "w9", "text": "सुयामुनः", "iast": "suyāmunaḥ"}
+    ],
+    "end": "॥ १०४ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "सः",
+    "iast": "saḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2",
+    "meaning": {"en": "He (the One praised, i.e. Viṣṇu)", "hi": "वे (जिनकी स्तुति हो रही है, अर्थात् विष्णु)"}
+   },
+   {
+    "id": "x2",
+    "sa": "अस्ति",
+    "iast": "asti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "is", "hi": "हैं"}
+   }
+  ],
+  "anvaya": ["x1", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "x2"],
+  "compounds": {
+   "c1": {"members": ["w1"], "iast": "sad-gati", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "सतां गतिः", "meaning": {"en": "the way of the good", "hi": "सज्जनों की गति"}},
+   "c2": {"members": ["w2"], "iast": "sat-kṛti", "type": "karmadhāraya", "vigraha": "सती कृतिः", "meaning": {"en": "good action", "hi": "शुभ कर्म"}},
+   "c3": {"members": ["w4"], "iast": "sad-bhūti", "type": "karmadhāraya", "vigraha": "सती भूतिः", "meaning": {"en": "true being", "hi": "सच्चा अस्तित्व"}},
+   "c4": {"members": ["w5"], "iast": "sat-parāyaṇa", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "सतां परायणम्", "meaning": {"en": "the highest refuge of the good", "hi": "सज्जनों का परम आश्रय"}},
+   "c5": {
+    "members": ["w6"],
+    "iast": "śūra-sena",
+    "type": "bahuvrīhi",
+    "vigraha": "शूराः सेनायां यस्य सः",
+    "meaning": {"en": "He whose army is of heroes", "hi": "जिनकी सेना में वीर हैं, वे"},
+    "note": {
+     "en": "Word by word, 'whose army is heroes'. As a name it is also the land around Mathurā, its people and its king.",
+     "hi": "शब्दशः 'जिनकी सेना वीरों की है'। नाम के रूप में यह मथुरा के आसपास का देश, वहाँ के लोग और उसका राजा भी है।"
+    }
+   },
+   "c6": {"members": ["w7"], "iast": "yadu-śreṣṭha", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "यदूनां श्रेष्ठः", "meaning": {"en": "the best of the Yadus", "hi": "यदुवंशियों में श्रेष्ठ"}},
+   "c7": {"members": ["w8"], "iast": "san-nivāsa", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "सतां निवासः", "meaning": {"en": "the home of the good", "hi": "सज्जनों का निवास"}},
+   "c8": {
+    "members": ["w9"],
+    "iast": "su-yāmuna",
+    "type": "tatpuruṣa",
+    "subtype": "prādi",
+    "vigraha": "शोभनः यामुनः",
+    "meaning": {"en": "the lovely One of the Yamunā", "hi": "यमुना के सुन्दर (कृष्ण)"},
+    "note": {
+     "en": "The traditional explanation takes it the other way round: 'He whose people of the Yamunā are good' (शोभनाः यामुनाः यस्य).",
+     "hi": "परम्परागत व्याख्या इसे दूसरी तरह लेती है: 'जिनके यमुना-तट के लोग सुन्दर हैं' (शोभनाः यामुनाः यस्य)।"
+    }
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "सद्गतिः",
+    "iast": "sadgatiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सद्गति", "iast": "sadgati"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "सत्कृतिः",
+    "iast": "satkṛtiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सत्कृति", "iast": "satkṛti"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "सत्ता",
+    "iast": "sattā",
+    "morph": {"type": "subanta", "stem": {"sa": "सत्ता", "iast": "sattā"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "सद्भूतिः",
+    "iast": "sadbhūtiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सद्भूति", "iast": "sadbhūti"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "सत्परायणः",
+    "iast": "satparāyaṇaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सत्परायण", "iast": "satparāyaṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "शूरसेनः",
+    "iast": "śūrasenaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "शूरसेन", "iast": "śūrasena"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "यदुश्रेष्ठः",
+    "iast": "yaduśreṣṭhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "यदुश्रेष्ठ", "iast": "yaduśreṣṭha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "सन्निवासः",
+    "iast": "sannivāsaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सन्निवास", "iast": "sannivāsa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w9"],
+    "sa": "सुयामुनः",
+    "iast": "suyāmunaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सुयामुन", "iast": "suyāmuna"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "सत्", "iast": "sat"}, {"sa": "गतिः", "iast": "gatiḥ"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + g → d + g",
+      "explanation": {
+       "en": "Inside the word, the final t of sat becomes d before the g of gati: sat + gati → sadgati.",
+       "hi": "शब्द के भीतर 'सत्' का अन्तिम 'त्' आगे के 'ग' (गति) के कारण 'द्' बन जाता है: सत् + गति → सद्गति।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सत्",
+      "iast": "sat",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "formation": "śatṛ (present participle of as, 'being')",
+      "sense": {"dict": "mw", "headword": "sat", "gloss": "real, actual, true, good, right"},
+      "meaning": {"en": "the good", "hi": "सज्जन"}
+     },
+     {
+      "sa": "गति",
+      "iast": "gati",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "गम्", "iast": "gam", "gana": 1, "gloss": {"en": "to go", "hi": "जाना"}},
+      "formation": "√gam + ktin (action noun)",
+      "sense": {"dict": "mw", "headword": "gati", "gloss": "path, way, course"},
+      "meaning": {"en": "way", "hi": "राह"}
+     }
+    ],
+    "meaning": {"en": "Sadgati, the way of the good (i.e. Viṣṇu)", "hi": "सद्गति, सज्जनों की गति (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "*Gati* is a going, a path and the place it leads to ([verse 31](#v31-a1)). Here it is the road the good walk, and where it ends.",
+     "hi": "*गति* यानी जाना, राह और वह जगह जहाँ राह पहुँचती है ([श्लोक ३१](#v31-a1))। यहाँ यह वह राह है जिस पर सज्जन चलते हैं, और जहाँ वह पूरी होती है।"
+    },
+    "notes": {"en": "Name 699 in the traditional count.", "hi": "परम्परागत गिनती में नाम ६९९।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the refuge of the good, those who know that Brahman is; or He whose understanding is excellent", "hi": "सज्जनों के आश्रय, जो जानते हैं कि ब्रह्म है; या जिनकी बुद्धि श्रेष्ठ है"},
+      "note": "The traditional explanation (sastry-1927-vishnu-sahasranama-shankara-bhashya, name 699; swami-krishnananda-vishnu-sahasranama): 'The refuge of the good … or of superior intellect.'"
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sadgati", "mw-sat", "mw-gati", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "सत्", "iast": "sat"}, {"sa": "कृतिः", "iast": "kṛtiḥ"}],
+    "components": [
+     {
+      "sa": "सत्",
+      "iast": "sat",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "formation": "śatṛ (present participle of as, 'being')",
+      "sense": {"dict": "mw", "headword": "sat", "gloss": "true, good, right"},
+      "meaning": {"en": "good", "hi": "शुभ"}
+     },
+     {
+      "sa": "कृति",
+      "iast": "kṛti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to do, to make", "hi": "करना"}},
+      "formation": "√kṛ + ktin (action noun)",
+      "sense": {"dict": "mw", "headword": "kṛti", "gloss": "action, activity"},
+      "meaning": {"en": "deed", "hi": "कर्म"}
+     }
+    ],
+    "meaning": {"en": "Satkṛti, the One of good deeds (i.e. Viṣṇu)", "hi": "सत्कृति, शुभ कर्मोंवाले (अर्थात् विष्णु)"},
+    "literal": {"en": "good action", "hi": "शुभ कर्म"},
+    "epithet": true,
+    "notes": {"en": "Name 700 in the traditional count. The word also means a kind welcome, hospitality.", "hi": "परम्परागत गिनती में नाम ७००। इस शब्द का अर्थ आदर-सत्कार भी है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "whose deeds are for the protection of the world", "hi": "जिनके कर्म जगत की रक्षा के लिए हैं"},
+      "note": "The traditional explanation (sastry-1927-vishnu-sahasranama-shankara-bhashya, name 700: 'As the protector of the Universe'; swami-krishnananda-vishnu-sahasranama)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-satkrti", "mw-sat", "mw-krti", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "सत्ता", "iast": "sattā"}],
+    "components": [
+     {
+      "sa": "सत्ता",
+      "iast": "sattā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "सत्", "iast": "sat"},
+      "formation": "sat + tal (-tā, 'the state of')",
+      "sense": {"dict": "mw", "headword": "sattā", "gloss": "existence, being"},
+      "meaning": {"en": "being", "hi": "अस्तित्व"}
+     }
+    ],
+    "meaning": {"en": "Sattā, Being itself (i.e. Viṣṇu)", "hi": "सत्ता, स्वयं अस्तित्व (अर्थात् विष्णु)"},
+    "literal": {"en": "being, existence", "hi": "होना, अस्तित्व"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 701 in the traditional count. Built from sat 'being' with -tā 'the state of': the very fact of being.",
+     "hi": "परम्परागत गिनती में नाम ७०१। 'सत्' (होना) में '-ता' (का भाव) जुड़कर बना: होने का भाव ही।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "pure Being, with no difference inside it or outside it", "hi": "शुद्ध सत्ता, जिसमें भीतर या बाहर कोई भेद नहीं"},
+      "note": "The traditional explanation (sastry-1927-vishnu-sahasranama-shankara-bhashya, name 701; swami-krishnananda-vishnu-sahasranama: 'without any internal or external differences – Pure Being')."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-satta", "mw-sat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "सत्", "iast": "sat"}, {"sa": "भूतिः", "iast": "bhūtiḥ"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + bh → d + bh",
+      "explanation": {
+       "en": "Inside the word, the final t of sat becomes d before the bh of bhūti: sat + bhūti → sadbhūti.",
+       "hi": "शब्द के भीतर 'सत्' का अन्तिम 'त्' आगे के 'भ' (भूति) के कारण 'द्' बन जाता है: सत् + भूति → सद्भूति।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सत्",
+      "iast": "sat",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "formation": "śatṛ (present participle of as, 'being')",
+      "sense": {"dict": "mw", "headword": "sat", "gloss": "real, actual, true"},
+      "meaning": {"en": "true", "hi": "सच्चा"}
+     },
+     {
+      "sa": "भूति",
+      "iast": "bhūti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}},
+      "formation": "√bhū + ktin (action noun)",
+      "sense": {"dict": "mw", "headword": "bhūti", "gloss": "existence, being"},
+      "meaning": {"en": "being", "hi": "अस्तित्व"}
+     }
+    ],
+    "meaning": {"en": "Sadbhūti, whose being is true (i.e. Viṣṇu)", "hi": "सद्भूति, जिनका अस्तित्व सच्चा है (अर्थात् विष्णु)"},
+    "literal": {"en": "true being", "hi": "सच्चा अस्तित्व"},
+    "epithet": true,
+    "aside": {
+     "en": "*Bhūti* is being, and also well-being and glory, and it is listed as a name of Viṣṇu. So *Sad-bhūti* can also be heard as 'true glory'.",
+     "hi": "*भूति* यानी होना, और कल्याण और वैभव भी; यह विष्णु का एक नाम भी है। इसलिए *सद्-भूति* को 'सच्चा वैभव' भी सुना जा सकता है।"
+    },
+    "notes": {"en": "Name 702 in the traditional count.", "hi": "परम्परागत गिनती में नाम ७०२।"},
+    "alternatives": [
+     {
+      "reading": {"en": "who shines forth in many ways, in many forms", "hi": "जो बहुत प्रकार से, बहुत रूपों में प्रकट होते हैं"},
+      "note": "gita-press-vishnu-sahasranama-hindi, name ७०२ ('बहुत प्रकारसे बहुत रूपोमें भासित होनेवाले'); swami-krishnananda-vishnu-sahasranama ('manifesting in many ways')."
+     },
+     {
+      "reading": {"en": "the Supreme Self, ever-existing and shining, unlike the limited world", "hi": "परमात्मा, जो सदा हैं और प्रकाशमान हैं, सीमित जगत से भिन्न"},
+      "note": "The traditional explanation (sastry-1927-vishnu-sahasranama-shankara-bhashya, name 702)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-bhuti", "mw-sat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "सत्", "iast": "sat"}, {"sa": "परायणः", "iast": "parāyaṇaḥ"}],
+    "components": [
+     {
+      "sa": "सत्",
+      "iast": "sat",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "formation": "śatṛ (present participle of as, 'being')",
+      "sense": {"dict": "mw", "headword": "sat", "gloss": "good or honest or wise or respectable people"},
+      "meaning": {"en": "the good", "hi": "सज्जन"}
+     },
+     {
+      "sa": "परायण",
+      "iast": "parāyaṇa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "इ", "iast": "i", "gana": 2, "prefixes": ["parā"], "gloss": {"en": "to go", "hi": "जाना"}},
+      "formation": "parā + √i + lyuṭ (-ana, the place of going)",
+      "sense": {"dict": "mw", "headword": "parāyaṇa", "gloss": "final end or aim, last resort or refuge"},
+      "meaning": {"en": "refuge", "hi": "आश्रय"}
+     }
+    ],
+    "meaning": {"en": "Satparāyaṇa, the highest refuge of the good (i.e. Viṣṇu)", "hi": "सत्परायण, सज्जनों के परम आश्रय (अर्थात् विष्णु)"},
+    "epithet": true,
+    "aside": {
+     "en": "*Parāyaṇa*, the end of the road and the last refuge, was the word of Yudhiṣṭhira's question ([verse 8](#v8-a1)). Here it is a name: He is that refuge for the good.",
+     "hi": "*परायण*, राह का अन्त और अन्तिम आश्रय, युधिष्ठिर के प्रश्न का शब्द था ([श्लोक ८](#v8-a1))। यहाँ यह नाम है: सज्जनों के लिए वही आश्रय वे हैं।"
+    },
+    "notes": {"en": "Name 703 in the traditional count.", "hi": "परम्परागत गिनती में नाम ७०३।"},
+    "alternatives": [
+     {
+      "reading": {"en": "the highest goal of those who know the Truth", "hi": "सत्य को जाननेवालों का परम लक्ष्य"},
+      "note": "The traditional explanation (sastry-1927-vishnu-sahasranama-shankara-bhashya, name 703, footnote 'Of the knowers of Reality'; swami-krishnananda-vishnu-sahasranama)."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-parayana", "mw-sat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "शूर", "iast": "śūra"}, {"sa": "सेनः", "iast": "senaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + y → o + y",
+      "explanation": {
+       "en": "The ending -aḥ of śūrasenaḥ becomes -o before the y of yaduśreṣṭhaḥ (next word): śūrasenaḥ + yaduśreṣṭhaḥ → śūraseno yaduśreṣṭhaḥ.",
+       "hi": "शूरसेनः का अन्तिम '-अः' आगे के 'य' (यदुश्रेष्ठः) के कारण '-ओ' बन जाता है: शूरसेनः + यदुश्रेष्ठः → शूरसेनो यदुश्रेष्ठः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "शूर",
+      "iast": "śūra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "शूर", "iast": "śūra"},
+      "sense": {"dict": "mw", "headword": "śūra", "gloss": "a strong or mighty or valiant man, warrior, champion, hero"},
+      "meaning": {"en": "hero", "hi": "वीर"}
+     },
+     {
+      "sa": "सेना",
+      "iast": "senā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "सेना", "iast": "senā"},
+      "sense": {"dict": "mw", "headword": "senā", "gloss": "an army, armament, battle-array, armed force"},
+      "meaning": {"en": "army", "hi": "सेना"}
+     }
+    ],
+    "meaning": {"en": "Śūrasena, king of the Śūrasena land around Mathurā (i.e. Kṛṣṇa)", "hi": "शूरसेन, मथुरा के आसपास के शूरसेन देश के राजा (अर्थात् कृष्ण)"},
+    "literal": {"en": "He whose army is of heroes", "hi": "जिनकी सेना वीरों की है"},
+    "epithet": true,
+    "notes": {"en": "Name 704 in the traditional count. Inside the compound senā shortens to sena.", "hi": "परम्परागत गिनती में नाम ७०४। समास के भीतर 'सेना' छोटा होकर 'सेन' बन जाता है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "whose army has heroes like Hanumān", "hi": "जिनकी सेना में हनुमान जैसे वीर हैं"},
+      "note": "The traditional explanation (sastry-1927-vishnu-sahasranama-shankara-bhashya, name 704; swami-krishnananda-vishnu-sahasranama; gita-press-vishnu-sahasranama-hindi, name ७०४)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shurasena", "mw-shura", "mw-sena", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "यदु", "iast": "yadu"}, {"sa": "श्रेष्ठः", "iast": "śreṣṭhaḥ"}],
+    "components": [
+     {
+      "sa": "यदु",
+      "iast": "yadu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "यदु", "iast": "yadu"},
+      "sense": {"dict": "mw", "headword": "yadu", "gloss": "the people of Yadu or the descendants of king Yadu"},
+      "meaning": {"en": "the Yadus", "hi": "यदुवंशी"}
+     },
+     {
+      "sa": "श्रेष्ठ",
+      "iast": "śreṣṭha",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "श्रेष्ठ", "iast": "śreṣṭha"},
+      "sense": {"dict": "mw", "headword": "śreṣṭha", "gloss": "most excellent, best, first, chief"},
+      "meaning": {"en": "best", "hi": "श्रेष्ठ"}
+     }
+    ],
+    "meaning": {"en": "Yaduśreṣṭha, the best of the Yadus (i.e. Kṛṣṇa)", "hi": "यदुश्रेष्ठ, यदुवंशियों में सबसे श्रेष्ठ (अर्थात् कृष्ण)"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 705 in the traditional count. Yadu was the ancient hero from whom Kṛṣṇa's people descend; his line also appears in the Daśārha and Sātvata names ([verse 83](#v83-a3)).",
+     "hi": "परम्परागत गिनती में नाम ७०५। यदु वे प्राचीन वीर थे जिनसे कृष्ण के लोग उतरे; उनका वंश दाशार्ह और सात्वत नामों में भी आता है ([श्लोक ८३](#v83-a3))।"
+    },
+    "confidence": "high",
+    "sources": ["mw-yadushreshtha", "mw-yadu", "mw-shreshtha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "सत्", "iast": "sat"}, {"sa": "निवासः", "iast": "nivāsaḥ"}],
+    "sandhi": [
+     {
+      "name": "anunāsika",
+      "rule": "t + n → n + n",
+      "explanation": {
+       "en": "Inside the word, the final t of sat becomes n before the n of nivāsa: sat + nivāsa → sannivāsa.",
+       "hi": "शब्द के भीतर 'सत्' का अन्तिम 'त्' आगे के 'न' (निवास) के कारण 'न्' बन जाता है: सत् + निवास → सन्निवास।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सत्",
+      "iast": "sat",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "formation": "śatṛ (present participle of as, 'being')",
+      "sense": {"dict": "mw", "headword": "sat", "gloss": "good or honest or wise or respectable people"},
+      "meaning": {"en": "the good", "hi": "सज्जन"}
+     },
+     {
+      "sa": "निवास",
+      "iast": "nivāsa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "वस्", "iast": "vas", "gana": 1, "prefixes": ["ni"], "gloss": {"en": "to dwell", "hi": "बसना"}},
+      "formation": "ni + √vas + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "nivāsa", "gloss": "dwelling-place, abode, house"},
+      "meaning": {"en": "home", "hi": "निवास"}
+     }
+    ],
+    "meaning": {"en": "Sannivāsa, the home of the good (i.e. Viṣṇu)", "hi": "सन्निवास, सज्जनों के निवास (अर्थात् विष्णु)"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 706 in the traditional count. Nivāsa is both dwelling and the place one dwells in, so the name also reads 'the One who stays with the good'.",
+     "hi": "परम्परागत गिनती में नाम ७०६। 'निवास' बसना भी है और बसने की जगह भी, इसलिए इस नाम का अर्थ 'सज्जनों के साथ रहनेवाले' भी है।"
+    },
+    "alternatives": [{"reading": {"en": "the One who stays with the good", "hi": "सज्जनों के साथ रहनेवाले"}, "note": "mw-sannivasa records the name, from this passage, as 'staying with the good (Viṣṇu)'."}],
+    "confidence": "medium",
+    "sources": ["mw-sannivasa", "mw-nivasa", "mw-sat", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "compound": "c8",
+    "padaccheda": [{"sa": "सु", "iast": "su"}, {"sa": "यामुनः", "iast": "yāmunaḥ"}],
+    "components": [
+     {
+      "sa": "सु",
+      "iast": "su",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "सु", "iast": "su"},
+      "sense": {"dict": "mw", "headword": "su", "gloss": "good, excellent, right, virtuous, beautiful"},
+      "meaning": {"en": "lovely", "hi": "सुन्दर"}
+     },
+     {
+      "sa": "यामुन",
+      "iast": "yāmuna",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "यमुना", "iast": "yamunā"},
+      "formation": "yamunā + aṇ ('belonging to')",
+      "sense": {"dict": "mw", "headword": "yāmuna", "gloss": "belonging or relating to the river Yamunā"},
+      "meaning": {"en": "of the Yamunā", "hi": "यमुना का"}
+     }
+    ],
+    "meaning": {"en": "Suyāmuna, the lovely One of the Yamunā (i.e. Kṛṣṇa)", "hi": "सुयामुन, यमुना के सुन्दर (अर्थात् कृष्ण)"},
+    "epithet": true,
+    "notes": {
+     "en": "Name 707 in the traditional count, the last name of this verse. Suyāmuna is also listed as a name of Viṣṇu.",
+     "hi": "परम्परागत गिनती में नाम ७०७, इस श्लोक का अन्तिम नाम। सुयामुन विष्णु के नाम के रूप में भी दर्ज है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "whose people of the Yamunā are good: Devakī, Vasudeva, Nanda, Yaśodā, Balarāma, Subhadrā and others", "hi": "जिनके यमुना-तट के लोग सुन्दर हैं: देवकी, वसुदेव, नन्द, यशोदा, बलराम, सुभद्रा आदि"},
+      "note": "The traditional explanation (sastry-1927-vishnu-sahasranama-shankara-bhashya, name 707; swami-krishnananda-vishnu-sahasranama; gita-press-vishnu-sahasranama-hindi, name ७०७, of the cowherd boys of the Yamunā bank)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-suyamuna", "mw-yamuna", "mw-yamunaa", "mw-su", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

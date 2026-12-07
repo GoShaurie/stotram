@@ -1,0 +1,554 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-bhu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhū' (SLP1 key: BU)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BU"
+   },
+   {
+    "id": "mw-mahatman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahātman' (SLP1 key: mahAtman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahAtman"
+   },
+   {
+    "id": "mw-candra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'candra' (SLP1 key: candra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=candra"
+   },
+   {
+    "id": "mw-div",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'div' (SLP1 key: div)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=div"
+   },
+   {
+    "id": "mw-virya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vīrya' (SLP1 key: vIrya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vIrya"
+   },
+   {
+    "id": "mw-dish",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'diś' (SLP1 key: diS)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=diS"
+   },
+   {
+    "id": "mw-vasudeva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vāsudeva' (SLP1 key: vAsudeva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vAsudeva"
+   },
+   {
+    "id": "mw-nakshatra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nakṣatra' (SLP1 key: nakzatra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nakzatra"
+   },
+   {
+    "id": "mw-mahodadhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahodadhi' (SLP1 key: mahodaDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahodaDi"
+   },
+   {
+    "id": "mw-udadhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'udadhi' (SLP1 key: udaDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=udaDi"
+   },
+   {
+    "id": "mw-arka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'arka' (SLP1 key: arka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=arka"
+   },
+   {
+    "id": "mw-dyu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dyu' (SLP1 key: dyu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dyu"
+   },
+   {
+    "id": "mw-kha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kha' (SLP1 key: Ka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Ka"
+   },
+   {
+    "id": "mw-vidhr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vidhṛ' (SLP1 key: viDf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viDf"
+   },
+   {
+    "id": "mw-vidhrta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vidhṛta' (SLP1 key: viDfta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viDfta"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v151",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "द्यौः", "iast": "dyauḥ"},
+     {"id": "w2", "text": "सचन्द्रार्कनक्षत्रा", "iast": "sacandrārkanakṣatrā"},
+     {"id": "w3", "text": "खं", "iast": "khaṃ"},
+     {"id": "w4", "text": "दिशो", "iast": "diśo"},
+     {"id": "w5", "text": "भूर्महोदधिः", "iast": "bhūrmahodadhiḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "वासुदेवस्य", "iast": "vāsudevasya"},
+     {"id": "w7", "text": "वीर्येण", "iast": "vīryeṇa"},
+     {"id": "w8", "text": "विधृतानि", "iast": "vidhṛtāni"},
+     {"id": "w9", "text": "महात्मनः", "iast": "mahātmanaḥ"}
+    ],
+    "end": "॥ १५१ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "द्यौः", "iast": "dyauḥ"}],
+    "components": [
+     {
+      "sa": "दिव्",
+      "iast": "div",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "दिव्", "iast": "div"},
+      "sense": {"dict": "mw", "headword": "div", "gloss": "heaven, the sky"},
+      "meaning": {"en": "sky", "hi": "आकाश"}
+     }
+    ],
+    "meaning": {"en": "the sky, the heavens", "hi": "द्युलोक, ऊपर का आकाश"},
+    "aside": {
+     "en": "The bright sky overhead, home of the moon, sun and stars; the next word fills it with them. For the sky, sun and moon as parts of His own body, see [verse 24](#v24-a1).",
+     "hi": "ऊपर का चमकता आकाश, चन्द्रमा, सूर्य और तारों का घर; अगला शब्द उसे इन्हीं से भर देता है। आकाश, सूर्य और चन्द्रमा उनके ही शरीर के अंग कैसे हैं, यह [श्लोक २४](#v24-a1) में देखें।"
+    },
+    "confidence": "high",
+    "sources": ["mw-div", "mw-dyu", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w2": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "स", "iast": "sa"}, {"sa": "चन्द्र", "iast": "candra"}, {"sa": "अर्क", "iast": "arka"}, {"sa": "नक्षत्रा", "iast": "nakṣatrā"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the word, the final a of candra and the first a of arka merge into one long ā: candra + arka → candrārka.",
+       "hi": "शब्द के भीतर चन्द्र का अन्तिम 'अ' और अर्क का पहला 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: चन्द्र + अर्क → चन्द्रार्क।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "स",
+      "iast": "sa",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "सह", "iast": "saha"},
+      "formation": "saha 'with' takes the form sa- at the start of this compound",
+      "meaning": {"en": "with", "hi": "सहित"}
+     },
+     {
+      "sa": "चन्द्र",
+      "iast": "candra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "चन्द्र", "iast": "candra"},
+      "sense": {"dict": "mw", "headword": "candra", "gloss": "the moon"},
+      "meaning": {"en": "moon", "hi": "चन्द्रमा"}
+     },
+     {
+      "sa": "अर्क",
+      "iast": "arka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अर्क", "iast": "arka"},
+      "sense": {"dict": "mw", "headword": "arka", "gloss": "the sun"},
+      "meaning": {"en": "sun", "hi": "सूर्य"}
+     },
+     {
+      "sa": "नक्षत्र",
+      "iast": "nakṣatra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "नक्षत्र", "iast": "nakṣatra"},
+      "sense": {"dict": "mw", "headword": "nakṣatra", "gloss": "a star or any heavenly body"},
+      "meaning": {"en": "stars", "hi": "तारे"}
+     }
+    ],
+    "meaning": {"en": "with the moon, the sun and the stars (describing the sky)", "hi": "चन्द्रमा, सूर्य और तारों सहित (आकाश का विशेषण)"},
+    "confidence": "high",
+    "sources": ["mw-candra", "mw-arka", "mw-nakshatra", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "खम्", "iast": "kham"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m becomes the nasal dot ṃ before the d of diśaḥ (next word): kham + diśaḥ → khaṃ diśo.", "hi": "अन्तिम 'म्' आगे के 'द' (दिशः) के कारण अनुस्वार बन जाता है: खम् + दिशः → खं दिशो।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "ख",
+      "iast": "kha",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "ख", "iast": "kha"},
+      "sense": {"dict": "mw", "headword": "kha", "gloss": "vacuity, empty space, air, ether, sky"},
+      "meaning": {"en": "space", "hi": "अन्तरिक्ष"}
+     }
+    ],
+    "meaning": {"en": "open space, the empty sky between", "hi": "अन्तरिक्ष, बीच का खुला आकाश"},
+    "aside": {
+     "en": "*Kha* first means a hollow, an opening; from there, the empty open space in which everything stands.",
+     "hi": "*ख* का पहला अर्थ है खोखली जगह, छेद; उसी से यह खुला, खाली अन्तरिक्ष, जिसमें सब कुछ टिका है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-kha", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "दिशः", "iast": "diśaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-sandhi",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "Final aḥ becomes o before the voiced bh of bhūḥ (next word): diśaḥ + bhūḥ → diśo bhūr.", "hi": "अन्तिम 'अः' आगे के घोष वर्ण 'भ' (भूः) के कारण 'ओ' बन जाता है: दिशः + भूः → दिशो भूर्।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "दिश्",
+      "iast": "diś",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "दिश्", "iast": "diś"},
+      "sense": {"dict": "mw", "headword": "diś", "gloss": "quarter or region pointed at, direction, cardinal point"},
+      "meaning": {"en": "direction", "hi": "दिशा"}
+     }
+    ],
+    "meaning": {"en": "the directions", "hi": "दिशाएँ"},
+    "confidence": "high",
+    "sources": ["mw-dish", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "भूः", "iast": "bhūḥ"}, {"sa": "महा", "iast": "mahā"}, {"sa": "उदधिः", "iast": "udadhiḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-sandhi",
+      "rule": "ḥ (after ū) + voiced consonant → r",
+      "explanation": {
+       "en": "The final ḥ of bhūḥ becomes r before the m of mahodadhiḥ: bhūḥ + mahodadhiḥ → bhūr mahodadhiḥ.",
+       "hi": "भूः का अन्तिम विसर्ग आगे के 'म' (महोदधिः) के कारण 'र्' बन जाता है: भूः + महोदधिः → भूर्महोदधिः।"
+      }
+     },
+     {
+      "name": "guṇa",
+      "rule": "ā + u → o",
+      "explanation": {"en": "Inside the word, the ā of mahā and the u of udadhi blend into o: mahā + udadhi → mahodadhi.", "hi": "शब्द के भीतर महा का 'आ' और उदधि का 'उ' मिलकर 'ओ' बन जाते हैं: महा + उदधि → महोदधि।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "भू",
+      "iast": "bhū",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "भू", "iast": "bhū"},
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "the earth"},
+      "meaning": {"en": "earth", "hi": "पृथ्वी"}
+     },
+     {
+      "sa": "महत्",
+      "iast": "mahat",
+      "pos": "compound-member",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā- at the start of this compound",
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "उदधि",
+      "iast": "udadhi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "उदधि", "iast": "udadhi"},
+      "sense": {"dict": "mw", "headword": "udadhi", "gloss": "the ocean"},
+      "meaning": {"en": "ocean", "hi": "समुद्र"}
+     }
+    ],
+    "meaning": {"en": "the earth and the great ocean", "hi": "पृथ्वी और महासागर"},
+    "notes": {"en": "One written word holding two: bhūḥ 'the earth' and mahodadhiḥ 'the great ocean'.", "hi": "एक लिखे शब्द में दो शब्द: भूः 'पृथ्वी' और महोदधिः 'महासागर'।"},
+    "confidence": "medium",
+    "sources": ["mw-bhu", "mw-mahodadhi", "mw-udadhi", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "वासुदेवस्य", "iast": "vāsudevasya"}],
+    "meaning": {"en": "of Vāsudeva, i.e. Kṛṣṇa, the Lord Viṣṇu", "hi": "वासुदेव के, अर्थात् श्रीकृष्ण, भगवान विष्णु के"},
+    "epithet": true,
+    "aside": {
+     "en": "Vāsudeva is Kṛṣṇa, the son of Vasudeva; for the deeper sense tradition hears in the name, see [verse 65](#v65-a2).",
+     "hi": "वासुदेव श्रीकृष्ण हैं, वसुदेव के पुत्र; परम्परा इस नाम में जो गहरा अर्थ सुनती है, उसके लिए [श्लोक ६५](#v65-a2) देखें।"
+    },
+    "confidence": "high",
+    "sources": ["mw-vasudeva", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v142/w6"
+   },
+   "w7": {
+    "padaccheda": [{"sa": "वीर्येण", "iast": "vīryeṇa"}],
+    "components": [
+     {
+      "sa": "वीर्य",
+      "iast": "vīrya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "वीर्य", "iast": "vīrya"},
+      "sense": {"dict": "mw", "headword": "vīrya", "gloss": "manliness, valour, strength, power, energy"},
+      "meaning": {"en": "power", "hi": "पराक्रम"}
+     }
+    ],
+    "meaning": {"en": "by the power, by the strength", "hi": "पराक्रम से, शक्ति से"},
+    "confidence": "high",
+    "sources": ["mw-virya", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "विधृतानि", "iast": "vidhṛtāni"}],
+    "components": [
+     {
+      "sa": "विधृत",
+      "iast": "vidhṛta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "धृ", "iast": "dhṛ", "gana": 1, "prefixes": ["vi"], "gloss": {"en": "to hold, to bear", "hi": "धारण करना, थामना"}},
+      "formation": "vi + √dhṛ + kta (done-to participle)",
+      "sense": {"dict": "mw", "headword": "vidhṛta", "gloss": "held, borne"},
+      "meaning": {"en": "held", "hi": "धारण किया हुआ"}
+     }
+    ],
+    "meaning": {"en": "are held up, kept in place (sky, space, directions, earth and ocean together)", "hi": "धारण किए हुए हैं, थामे हुए हैं (आकाश, अन्तरिक्ष, दिशाएँ, पृथ्वी और सागर, सब)"},
+    "aside": {
+     "en": "*Vi-dhṛ* is to hold, and also to hold apart: each part of the world is kept in its own place. On the One who holds up the earth and is held by nothing, see [verse 119](#v119-a2).",
+     "hi": "*वि-धृ* का अर्थ है थामना, और अलग-अलग थामे रखना भी: जगत् का हर भाग अपनी जगह टिका है। जो पृथ्वी को थामते हैं और जिन्हें कोई नहीं थामता, उनके लिए [श्लोक ११९](#v119-a2) देखें।"
+    },
+    "notes": {
+     "en": "The list joins sky (feminine), space (neuter), directions, earth and ocean (masculine); when things of different kinds are summed up together, the describing word takes the neuter plural, so vidhṛtāni covers them all.",
+     "hi": "सूची में आकाश, अन्तरिक्ष, दिशाएँ, पृथ्वी और सागर अलग-अलग लिंग के हैं; ऐसे मिले-जुले समूह को एक साथ कहने के लिए विशेषण नपुंसक बहुवचन में आता है, इसलिए विधृतानि सबको समेटता है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-vidhrta", "mw-vidhr", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "आत्मनः", "iast": "ātmanaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "ā + ā → ā",
+      "explanation": {
+       "en": "Inside the word, the ā of mahā and the ā of ātman merge into one long ā: mahā + ātmanaḥ → mahātmanaḥ.",
+       "hi": "शब्द के भीतर महा का 'आ' और आत्मन् का 'आ' मिलकर एक दीर्घ 'आ' बन जाते हैं: महा + आत्मनः → महात्मनः।"
+      }
+     }
+    ],
+    "meaning": {"en": "of the great-souled One, i.e. Vāsudeva", "hi": "महात्मा के, अर्थात् वासुदेव के"},
+    "literal": {"en": "of the one whose self is great", "hi": "महान् आत्मा वाले के"},
+    "aside": {
+     "en": "*Mahātman*, 'great-souled', can be said of any noble person; why it is kept here for the Lord is told in [verse 19](#v19-a2).",
+     "hi": "*महात्मन्*, 'महान् आत्मा वाला', किसी भी श्रेष्ठ व्यक्ति के लिए कहा जा सकता है; यहाँ यह भगवान के लिए क्यों है, यह [श्लोक १९](#v19-a2) में है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-mahatman", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"],
+    "same_as": "vishnu-sahasranama/v19/w5"
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "द्यौः",
+    "iast": "dyauḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "दिव्", "iast": "div"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "karma",
+    "head": "p9"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "सचन्द्रार्कनक्षत्रा",
+    "iast": "sacandrārkanakṣatrā",
+    "morph": {"type": "subanta", "stem": {"sa": "सचन्द्रार्कनक्षत्रा", "iast": "sacandrārkanakṣatrā"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "खम्",
+    "iast": "kham",
+    "morph": {"type": "subanta", "stem": {"sa": "ख", "iast": "kha"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "karma",
+    "head": "p9"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "दिशः",
+    "iast": "diśaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "दिश्", "iast": "diś"}, "gender": "feminine", "case": "nominative", "number": "plural"},
+    "role": "karma",
+    "head": "p9"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "भूः",
+    "iast": "bhūḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "भू", "iast": "bhū"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "karma",
+    "head": "p9"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "महोदधिः",
+    "iast": "mahodadhiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महोदधि", "iast": "mahodadhi"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "karma",
+    "head": "p9"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "वासुदेवस्य",
+    "iast": "vāsudevasya",
+    "morph": {"type": "subanta", "stem": {"sa": "वासुदेव", "iast": "vāsudeva"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p8"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "वीर्येण",
+    "iast": "vīryeṇa",
+    "morph": {"type": "subanta", "stem": {"sa": "वीर्य", "iast": "vīrya"}, "gender": "neuter", "case": "instrumental", "number": "singular"},
+    "role": "karaṇa",
+    "head": "p9"
+   },
+   {
+    "id": "p9",
+    "words": ["w8"],
+    "sa": "विधृतानि",
+    "iast": "vidhṛtāni",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "विधृत", "iast": "vidhṛta"},
+     "gender": "neuter",
+     "case": "nominative",
+     "number": "plural",
+     "krt": {"dhatu": {"sa": "धृ", "iast": "dhṛ", "gana": 1}, "prefixes": ["vi"], "suffix": "kta"}
+    },
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p10",
+    "words": ["w9"],
+    "sa": "महात्मनः",
+    "iast": "mahātmanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महात्मन्", "iast": "mahātman"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p7"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w2"],
+    "iast": "sa-candra-arka-nakṣatrā",
+    "type": "bahuvrīhi",
+    "structure": "(sa-(candra-arka-nakṣatra))",
+    "vigraha": "चन्द्रश्च अर्कश्च नक्षत्राणि च चन्द्रार्कनक्षत्राणि, तैः सह वर्तते या सा सचन्द्रार्कनक्षत्रा (द्यौः)",
+    "meaning": {"en": "(the sky) together with the moon, the sun and the stars", "hi": "चन्द्रमा, सूर्य और तारों सहित (आकाश)"},
+    "note": {
+     "en": "Inside, candra 'moon', arka 'sun' and nakṣatra 'stars' are simply listed side by side. sa- (from saha, 'with') in front turns the list into a description: 'the one that has them with it'. The whole ends in -ā to match dyauḥ, the sky.",
+     "hi": "भीतर चन्द्र 'चन्द्रमा', अर्क 'सूर्य' और नक्षत्र 'तारे' बराबरी से गिनाए गए हैं। आगे लगा स- (सह, 'साथ') इस सूची को विशेषण बना देता है: 'जिसके साथ ये हैं'। पूरा शब्द -आ पर समाप्त होता है ताकि द्यौः (आकाश) से मेल खाए।"
+    }
+   },
+   "c2": {
+    "members": ["w5"],
+    "iast": "mahā-udadhi",
+    "type": "karmadhāraya",
+    "vigraha": "महान् उदधिः महोदधिः",
+    "meaning": {"en": "the great ocean", "hi": "महासागर"},
+    "note": {
+     "en": "mahat 'great' + udadhi 'ocean'; at the start of the compound mahat takes the form mahā-, and ā + u blend into o: mahodadhi.",
+     "hi": "महत् 'महान्' + उदधि 'समुद्र'; समास के आरम्भ में महत् 'महा' बनता है, और आ + उ मिलकर ओ हो जाते हैं: महोदधि।"
+    }
+   },
+   "c3": {
+    "members": ["w9"],
+    "iast": "mahā-ātman",
+    "type": "bahuvrīhi",
+    "vigraha": "महान् आत्मा यस्य सः महात्मा, तस्य",
+    "meaning": {"en": "of the great-souled one, i.e. Vāsudeva", "hi": "महान् आत्मा वाले के, अर्थात् वासुदेव के"},
+    "note": {
+     "en": "mahat 'great' + ātman 'self, soul'; at the start of the compound mahat takes the form mahā-. The whole describes Vāsudeva: the one whose self is great.",
+     "hi": "महत् 'महान्' + आत्मन् 'आत्मा'; समास के आरम्भ में महत् का रूप 'महा' हो जाता है। पूरा शब्द वासुदेव का वर्णन करता है: जिनकी आत्मा महान् है।"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,374 @@
+{
+ "id": "v163",
+ "number": 163,
+ "kind": "verse",
+ "concepts": ["divine-names", "japa"],
+ "_new_concepts": {
+  "shiva-parvati-dialogue": {
+   "name": {"en": "Pārvatī asks, Śiva answers", "hi": "पार्वती पूछती हैं, शिव उत्तर देते हैं"},
+   "description": {"en": "The closing exchange in which the goddess Pārvatī asks her Lord, Śiva, for a short way to the thousand names.", "hi": "समापन का वह संवाद जिसमें देवी पार्वती अपने प्रभु शिव से सहस्रनाम का छोटा मार्ग पूछती हैं।"}
+  }
+ },
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "केनोपायेन", "iast": "kenopāyena"},
+    {"id": "w2", "text": "लघुना", "iast": "laghunā"},
+    {"id": "w3", "text": "विष्णोर्नामसहस्रकम्", "iast": "viṣṇornāmasahasrakam"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w4", "text": "पठ्यते", "iast": "paṭhyate"},
+    {"id": "w5", "text": "पण्डितैर्नित्यं", "iast": "paṇḍitairnityaṃ"},
+    {"id": "w6", "text": "श्रोतुमिच्छाम्यहं", "iast": "śrotumicchāmyahaṃ"},
+    {"id": "w7", "text": "प्रभो", "iast": "prabho"}
+   ],
+   "end": "॥ १६३ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w3"],
+   "iast": "nāma-sahasraka",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "नाम्नां सहस्रकम्",
+   "meaning": {"en": "the thousand names", "hi": "हज़ार नाम, सहस्रनाम"},
+   "note": {
+    "en": "nāman 'name' + sahasraka 'a thousand': 'a thousand of names'. The final n of nāman drops at the front of a compound. sahasraka is sahasra 'a thousand' with a small ending -ka that does not change the sense.",
+    "hi": "नामन् 'नाम' + सहस्रक 'हज़ार': 'नामों का सहस्र'। समास के आरम्भ में नामन् का अन्तिम 'न्' हट जाता है। सहस्रक, सहस्र ('हज़ार') में छोटा-सा '-क' जुड़कर बना है; अर्थ वही रहता है।"
+   }
+  }
+ },
+ "padas": [
+  {"id": "p1", "words": ["w1"], "sa": "केन", "iast": "kena", "morph": {"type": "subanta", "stem": {"sa": "किम्", "iast": "kim"}, "gender": "masculine", "case": "instrumental", "number": "singular"}, "role": "viśeṣaṇa", "head": "p2"},
+  {"id": "p2", "words": ["w1"], "sa": "उपायेन", "iast": "upāyena", "morph": {"type": "subanta", "stem": {"sa": "उपाय", "iast": "upāya"}, "gender": "masculine", "case": "instrumental", "number": "singular"}, "role": "karaṇa", "head": "p6"},
+  {"id": "p3", "words": ["w2"], "sa": "लघुना", "iast": "laghunā", "morph": {"type": "subanta", "stem": {"sa": "लघु", "iast": "laghu"}, "gender": "masculine", "case": "instrumental", "number": "singular"}, "role": "viśeṣaṇa", "head": "p2"},
+  {"id": "p4", "words": ["w3"], "sa": "विष्णोः", "iast": "viṣṇoḥ", "morph": {"type": "subanta", "stem": {"sa": "विष्णु", "iast": "viṣṇu"}, "gender": "masculine", "case": "genitive", "number": "singular"}, "role": "sambandha", "head": "p5"},
+  {"id": "p5", "words": ["w3"], "sa": "नामसहस्रकम्", "iast": "nāmasahasrakam", "morph": {"type": "subanta", "stem": {"sa": "नामसहस्रक", "iast": "nāmasahasraka"}, "gender": "neuter", "case": "nominative", "number": "singular"}, "role": "karma", "head": "p6"},
+  {"id": "p6", "words": ["w4"], "sa": "पठ्यते", "iast": "paṭhyate", "morph": {"type": "tinanta", "dhatu": {"sa": "पठ्", "iast": "paṭh", "gana": 1}, "prefixes": [], "lakara": "laṭ", "prayoga": "karmaṇi", "person": 3, "number": "singular", "pada": "ātmanepada"}, "role": "kriyā", "head": null},
+  {"id": "p7", "words": ["w5"], "sa": "पण्डितैः", "iast": "paṇḍitaiḥ", "morph": {"type": "subanta", "stem": {"sa": "पण्डित", "iast": "paṇḍita"}, "gender": "masculine", "case": "instrumental", "number": "plural"}, "role": "kartā", "head": "p6"},
+  {"id": "p8", "words": ["w5"], "sa": "नित्यम्", "iast": "nityam", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p6"},
+  {"id": "p9", "words": ["w6"], "sa": "श्रोतुम्", "iast": "śrotum", "morph": {"type": "avyaya", "krt": {"dhatu": {"sa": "श्रु", "iast": "śru", "gana": 1}, "prefixes": [], "suffix": "tumun"}}, "role": "karma", "head": "p10"},
+  {"id": "p10", "words": ["w6"], "sa": "इच्छामि", "iast": "icchāmi", "morph": {"type": "tinanta", "dhatu": {"sa": "इष्", "iast": "iṣ", "gana": 6}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 1, "number": "singular", "pada": "parasmaipada"}, "role": "kriyā", "head": null},
+  {"id": "p11", "words": ["w6"], "sa": "अहम्", "iast": "aham", "morph": {"type": "subanta", "stem": {"sa": "अस्मद्", "iast": "asmad"}, "case": "nominative", "number": "singular"}, "role": "kartā", "head": "p10"},
+  {"id": "p12", "words": ["w7"], "sa": "प्रभो", "iast": "prabho", "morph": {"type": "subanta", "stem": {"sa": "प्रभु", "iast": "prabhu"}, "gender": "masculine", "case": "vocative", "number": "singular"}, "role": "sambodhana", "head": null}
+ ],
+ "adhyahara": [],
+ "anvaya": ["p12", "p11", "p1", "p3", "p2", "p7", "p8", "p4", "p5", "p6", "p9", "p10"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "By what"},
+     {"refs": ["w2"], "text": "short, easy"},
+     {"refs": ["w1"], "text": "means"},
+     {"refs": ["w3"], "text": "the thousand names of Viṣṇu"}
+    ],
+    [
+     {"refs": ["w4"], "text": "are recited"},
+     {"refs": ["w5"], "text": "by the learned every day,"},
+     {"refs": ["w6"], "text": "I wish to hear,"},
+     {"refs": ["w7"], "text": "O Lord."}
+    ]
+   ],
+   "bhavartha": "Pārvatī turns to her Lord. The learned recite Viṣṇu's thousand names every day; what short and easy way do they have for it? She wants to hear it from Him."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "किस"},
+     {"refs": ["w2"], "text": "छोटे, सरल"},
+     {"refs": ["w1"], "text": "उपाय से"},
+     {"refs": ["w3"], "text": "विष्णु के सहस्रनाम"}
+    ],
+    [
+     {"refs": ["w5"], "text": "विद्वानों द्वारा नित्य"},
+     {"refs": ["w4"], "text": "पढ़े जाते हैं,"},
+     {"refs": ["w6"], "text": "मैं सुनना चाहती हूँ,"},
+     {"refs": ["w7"], "text": "हे प्रभो।"}
+    ]
+   ],
+   "bhavartha": "पार्वती अपने प्रभु से पूछती हैं: विद्वान लोग विष्णु के हज़ार नाम हर दिन पढ़ते हैं; इसका छोटा और सरल उपाय क्या है? यह वे उन्हीं से सुनना चाहती हैं।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2"],
+   "kind": "wordplay",
+   "body": {
+    "en": "*Laghu* is 'light', the opposite of heavy, and from there easy, quick and short. All of these fit the question. A thousand names take time to say, and Pārvatī asks for an *upāya*: a means, the way by which one reaches one's aim. She does not ask to stop the recitation, only for a lighter road to it. Kṛṣṇa has just said that one verse can count for all thousand ([verse 161](#v161-a2)); here the same need is asked again, by another voice.",
+    "hi": "*लघु* का अर्थ है 'हल्का', भारी का उलटा, और उसी से सरल, शीघ्र और छोटा। ये सभी अर्थ इस प्रश्न पर बैठते हैं। हज़ार नाम बोलने में समय लगता है, और पार्वती एक *उपाय* माँगती हैं: वह साधन, जिससे लक्ष्य तक पहुँचा जाए। वे पाठ छोड़ने की बात नहीं करतीं, बस उस तक जाने का हल्का रास्ता पूछती हैं। अभी-अभी कृष्ण कह चुके हैं कि एक श्लोक भी पूरे हज़ार के बराबर है ([श्लोक १६१](#v161-a2)); यहाँ वही आवश्यकता फिर उठती है, दूसरे स्वर में।"
+   },
+   "citations": [
+    {"source": "mw-laghu", "locator": "MW laghu, p. 893", "quote": "light, easy, not heavy or difficult"},
+    {"source": "mw-laghu", "locator": "MW laghu, p. 893", "quote": "light, quick, swift, active, prompt, nimble"},
+    {"source": "mw-upaya", "locator": "MW upāya, p. 215", "quote": "that by which one reaches one's aim, a means or expedient (of any kind), way"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_phala.html, phalaśruti verse 26", "quote": "by some brief and easy method"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w6", "w7"],
+   "kind": "context",
+   "body": {
+    "en": "A new voice. The printings head this verse *pārvaty uvāca*, 'Pārvatī said'. The goddess speaks to her Lord, Śiva, and calls Him *prabhu*, master. Her request is to listen: *śrotum icchāmi*, 'I wish to hear'. So the thousand names of Viṣṇu are now talked over between Śiva and Pārvatī, and the one who asks is herself a goddess.",
+    "hi": "एक नया स्वर। छपे पाठ इस श्लोक से पहले लिखते हैं *पार्वत्युवाच*, 'पार्वती ने कहा'। देवी अपने प्रभु शिव से बोलती हैं और उन्हें *प्रभु*, स्वामी, कहकर पुकारती हैं। उनकी माँग सुनने की है: *श्रोतुम् इच्छामि*, 'मैं सुनना चाहती हूँ'। अब विष्णु के हज़ार नामों की चर्चा शिव और पार्वती के बीच होती है, और पूछने वाली स्वयं एक देवी हैं।"
+   },
+   "citations": [
+    {"source": "wikisource-vishnu-sahasranama-stotram", "locator": "phalaśruti śloka 26", "quote": "पार्वत्युवाच।"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_phala.html, phalaśruti verse 26", "quote": "Goddess Parvati said: O Lord, I wish to hear"},
+    {"source": "stotranidhi-vishnu-sahasranama", "locator": "OCR line 781", "quote": "पार्वत्युवाच-"},
+    {"source": "mw-prabhu-lord", "locator": "MW prabhu, p. 684", "quote": "a master, lord, king (also applied to gods"},
+    {"source": "mw-ish-wish", "locator": "MW iṣ, p. 169", "quote": "to desire, wish, long for, request"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "केन", "iast": "kena"}, {"sa": "उपायेन", "iast": "upāyena"}],
+   "sandhi": [
+    {
+     "name": "guṇa",
+     "rule": "a + u → o",
+     "explanation": {
+      "en": "The final a of kena and the first u of upāyena merge into o: kena + upāyena → kenopāyena.",
+      "hi": "केन का अन्तिम 'अ' और उपायेन का पहला 'उ' मिलकर 'ओ' बन जाते हैं: केन + उपायेन → केनोपायेन।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "किम्",
+     "iast": "kim",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "किम्", "iast": "kim"},
+     "formation": "kena is the 'by which?' form of the question word kim",
+     "sense": {"dict": "mw", "headword": "kim", "gloss": "what? how?"},
+     "meaning": {"en": "what", "hi": "किस"}
+    },
+    {
+     "sa": "उपाय",
+     "iast": "upāya",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "इ", "iast": "i", "gana": 2, "prefixes": ["upa"], "gloss": {"en": "to go", "hi": "जाना"}},
+     "formation": "upa 'near' + √i 'to go': a coming near, then the means by which one gets there",
+     "sense": {"dict": "mw", "headword": "upāya", "gloss": "that by which one reaches one's aim, a means or expedient, way"},
+     "meaning": {"en": "means", "hi": "उपाय"}
+    }
+   ],
+   "meaning": {"en": "by what means", "hi": "किस उपाय से"},
+   "confidence": "high",
+   "sources": ["mw-kim", "mw-upaya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w2": {
+   "components": [
+    {
+     "sa": "लघु",
+     "iast": "laghu",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "लघु", "iast": "laghu"},
+     "sense": {"dict": "mw", "headword": "laghu", "gloss": "light, easy, not heavy or difficult"},
+     "meaning": {"en": "easy", "hi": "सरल"}
+    }
+   ],
+   "padaccheda": [{"sa": "लघुना", "iast": "laghunā"}],
+   "meaning": {"en": "short and easy (describing the means)", "hi": "छोटे और सरल (उपाय से)"},
+   "confidence": "high",
+   "sources": ["mw-laghu", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w3": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "विष्णोः", "iast": "viṣṇoḥ"}, {"sa": "नाम", "iast": "nāma"}, {"sa": "सहस्रकम्", "iast": "sahasrakam"}],
+   "sandhi": [
+    {
+     "name": "rutva",
+     "rule": "oḥ + voiced consonant → or",
+     "explanation": {
+      "en": "The final ḥ of viṣṇoḥ becomes r before the n of nāma: viṣṇoḥ + nāma → viṣṇornāma.",
+      "hi": "विष्णोः का अन्तिम विसर्ग आगे के 'न' (नाम) से पहले 'र्' बन जाता है: विष्णोः + नाम → विष्णोर्नाम।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "विष्णु",
+     "iast": "viṣṇu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "विष्णु", "iast": "viṣṇu"},
+     "formation": "viṣṇoḥ is the 'of' form: 'of Viṣṇu'",
+     "sense": {"dict": "mw", "headword": "viṣṇu", "gloss": "N. of one of the principal Hindū deities"},
+     "meaning": {"en": "of Viṣṇu", "hi": "विष्णु के"}
+    },
+    {
+     "sa": "नामन्",
+     "iast": "nāman",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "नामन्", "iast": "nāman"},
+     "formation": "the final n drops at the start of a compound: nāman → nāma",
+     "sense": {"dict": "mw", "headword": "nāman", "gloss": "name, appellation"},
+     "meaning": {"en": "names", "hi": "नाम"}
+    },
+    {
+     "sa": "सहस्रक",
+     "iast": "sahasraka",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "सहस्रक", "iast": "sahasraka"},
+     "sense": {"dict": "mw", "headword": "sahasraka", "gloss": "a thousand"},
+     "meaning": {"en": "thousand", "hi": "हज़ार"}
+    }
+   ],
+   "meaning": {"en": "the thousand names of Viṣṇu, i.e. this hymn", "hi": "विष्णु के सहस्रनाम, अर्थात् यही स्तोत्र"},
+   "aside": {
+    "en": "A thousand names, all of one bearer: see [verse 18](#v18-a2). On the name Viṣṇu itself, see [verse 6](#v6-a3).",
+    "hi": "हज़ार नाम, पर सब एक ही के: देखें [श्लोक १८](#v18-a2)। स्वयं 'विष्णु' नाम पर देखें [श्लोक ६](#v6-a3)।"
+   },
+   "confidence": "high",
+   "sources": ["mw-vishnu", "mw-naman", "mw-sahasraka", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "पठ्यते", "iast": "paṭhyate"}],
+   "components": [
+    {
+     "sa": "पठ्यते",
+     "iast": "paṭhyate",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "पठ्", "iast": "paṭh", "gana": 1, "gloss": {"en": "to recite", "hi": "पढ़ना, पाठ करना"}},
+     "formation": "laṭ, karmaṇi, 3rd person singular, ātmanepada: 'is recited'",
+     "sense": {"dict": "mw", "headword": "paṭh", "gloss": "to be read or recited"},
+     "meaning": {"en": "is recited", "hi": "पढ़ा जाता है"}
+    }
+   ],
+   "meaning": {"en": "is recited (the thousand names)", "hi": "(सहस्रनाम) पढ़ा जाता है"},
+   "confidence": "high",
+   "sources": ["mw-path", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "पण्डितैः", "iast": "paṇḍitaiḥ"}, {"sa": "नित्यम्", "iast": "nityam"}],
+   "sandhi": [
+    {
+     "name": "rutva",
+     "rule": "aiḥ + voiced consonant → air",
+     "explanation": {
+      "en": "The final ḥ of paṇḍitaiḥ becomes r before the n of nityam: paṇḍitaiḥ + nityam → paṇḍitairnityam.",
+      "hi": "पण्डितैः का अन्तिम विसर्ग आगे के 'न' (नित्यम्) से पहले 'र्' बन जाता है: पण्डितैः + नित्यम् → पण्डितैर्नित्यम्।"
+     }
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "The final m of nityam becomes ṃ before the ś of śrotum (next word): nityam śrotum → nityaṃ śrotum.",
+      "hi": "नित्यम् का अन्तिम 'म्' आगे के 'श' (श्रोतुम्) से पहले अनुस्वार बन जाता है: नित्यम् श्रोतुम् → नित्यं श्रोतुम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "पण्डित",
+     "iast": "paṇḍita",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "पण्डित", "iast": "paṇḍita"},
+     "formation": "paṇḍitaiḥ is the 'by' form for many: 'by the learned'",
+     "sense": {"dict": "mw", "headword": "paṇḍita", "gloss": "a scholar, a learned man"},
+     "meaning": {"en": "the learned", "hi": "विद्वान"}
+    },
+    {
+     "sa": "नित्यम्",
+     "iast": "nityam",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "नित्य", "iast": "nitya"},
+     "sense": {"dict": "mw", "headword": "nitya", "gloss": "continual, perpetual"},
+     "meaning": {"en": "daily", "hi": "नित्य"}
+    }
+   ],
+   "meaning": {"en": "by the learned, every day", "hi": "विद्वानों द्वारा, नित्य"},
+   "confidence": "high",
+   "sources": ["mw-pandita", "mw-nitya", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "श्रोतुम्", "iast": "śrotum"}, {"sa": "इच्छामि", "iast": "icchāmi"}, {"sa": "अहम्", "iast": "aham"}],
+   "sandhi": [
+    {
+     "name": "yaṇ",
+     "rule": "i + a → ya",
+     "explanation": {
+      "en": "The final i of icchāmi becomes y before the a of aham: icchāmi + aham → icchāmyaham.",
+      "hi": "इच्छामि का अन्तिम 'इ' आगे के 'अ' (अहम्) से पहले 'य्' बन जाता है: इच्छामि + अहम् → इच्छाम्यहम्।"
+     }
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "The final m of aham becomes ṃ before the p of prabho (next word): aham prabho → ahaṃ prabho.",
+      "hi": "अहम् का अन्तिम 'म्' आगे के 'प' (प्रभो) से पहले अनुस्वार बन जाता है: अहम् प्रभो → अहं प्रभो।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "श्रोतुम्",
+     "iast": "śrotum",
+     "pos": "indeclinable",
+     "root": {"kind": "dhatu", "sa": "श्रु", "iast": "śru", "gana": 1, "gloss": {"en": "to hear", "hi": "सुनना"}},
+     "formation": "√śru + tum: 'to hear'",
+     "sense": {"dict": "mw", "headword": "śru", "gloss": "to hear, listen or attend to anything"},
+     "meaning": {"en": "to hear", "hi": "सुनना"}
+    },
+    {
+     "sa": "इच्छामि",
+     "iast": "icchāmi",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "इष्", "iast": "iṣ", "gana": 6, "gloss": {"en": "to wish", "hi": "चाहना"}},
+     "formation": "laṭ, kartari, 1st person singular, parasmaipada",
+     "sense": {"dict": "mw", "headword": "iṣ", "gloss": "to desire, wish, long for, request"},
+     "meaning": {"en": "wish", "hi": "चाहती हूँ"}
+    },
+    {
+     "sa": "अस्मद्",
+     "iast": "asmad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "अस्मद्", "iast": "asmad"},
+     "formation": "aham: 'I'",
+     "sense": {"dict": "mw", "headword": "aham", "gloss": "I"},
+     "meaning": {"en": "I", "hi": "मैं"}
+    }
+   ],
+   "meaning": {"en": "I wish to hear (I, Pārvatī)", "hi": "मैं (पार्वती) सुनना चाहती हूँ"},
+   "confidence": "high",
+   "sources": ["mw-shru", "mw-ish-wish", "mw-aham", "swami-krishnananda-vishnu-sahasranama"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "प्रभो", "iast": "prabho"}],
+   "components": [
+    {
+     "sa": "प्रभु",
+     "iast": "prabhu",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "प्रभु", "iast": "prabhu"},
+     "sense": {"dict": "mw", "headword": "prabhu", "gloss": "a master, lord, king (also applied to gods)"},
+     "meaning": {"en": "lord", "hi": "प्रभु"}
+    }
+   ],
+   "meaning": {"en": "O Lord, i.e. Śiva", "hi": "हे प्रभो, अर्थात् हे शिव"},
+   "notes": {"en": "The calling-out form of prabhu: the final -u becomes -o.", "hi": "प्रभु का पुकारने वाला रूप: अन्तिम '-उ' '-ओ' बन जाता है।"},
+   "confidence": "high",
+   "sources": ["mw-prabhu-lord", "swami-krishnananda-vishnu-sahasranama"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-07", "by": "ai", "action": "Drafted from evidence pack."}]}
+}

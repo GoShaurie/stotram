@@ -1,0 +1,461 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-janman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'janman' (SLP1 key: janman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=janman"
+   },
+   {
+    "id": "mw-jan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jan' (SLP1 key: jan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jan"
+   },
+   {
+    "id": "mw-eva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'eva' (SLP1 key: eva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=eva"
+   },
+   {
+    "id": "mw-bhaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhaya' (SLP1 key: Baya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Baya"
+   },
+   {
+    "id": "mw-vid",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vid' (SLP1 key: vid)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vid"
+   },
+   {
+    "id": "mw-mrtyu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mṛtyu' (SLP1 key: mftyu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mftyu"
+   },
+   {
+    "id": "mw-vasudeva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vāsudeva' (SLP1 key: vAsudeva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vAsudeva"
+   },
+   {
+    "id": "mw-bhakta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhakta' (SLP1 key: Bakta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Bakta"
+   },
+   {
+    "id": "mw-janmamrtyu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'janmamṛtyu' (SLP1 key: janmamftyu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=janmamftyu"
+   },
+   {
+    "id": "mw-jara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jarā' (SLP1 key: jarA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jarA"
+   },
+   {
+    "id": "mw-ashubha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aśubha' (SLP1 key: aSuBa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aSuBa"
+   },
+   {
+    "id": "mw-na-not",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'na' (SLP1 key: na)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=na"
+   },
+   {
+    "id": "mw-kva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kva' (SLP1 key: kva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kva"
+   },
+   {
+    "id": "mw-upajan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'upajan' (SLP1 key: upajan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=upajan"
+   },
+   {
+    "id": "mw-vyadhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vyādhi' (SLP1 key: vyADi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vyADi"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v148",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "न", "iast": "na"},
+     {"id": "w2", "text": "वासुदेवभक्तानामशुभं", "iast": "vāsudevabhaktānāmaśubhaṃ"},
+     {"id": "w3", "text": "विद्यते", "iast": "vidyate"},
+     {"id": "w4", "text": "क्वचित्", "iast": "kvacit"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {"words": [{"id": "w5", "text": "जन्ममृत्युजराव्याधिभयं", "iast": "janmamṛtyujarāvyādhibhayaṃ"}, {"id": "w6", "text": "नैवोपजायते", "iast": "naivopajāyate"}], "end": "॥ १४८ ॥", "pada_count": 2}
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "न", "iast": "na"}],
+    "meaning": {"en": "not; with kvacit, nowhere, never", "hi": "नहीं; क्वचित् के साथ, कहीं भी नहीं, कभी नहीं"},
+    "notes": {
+     "en": "Negates vidyate 'exists'. Together with kvacit 'anywhere, at any time' it gives 'nowhere, never'.",
+     "hi": "विद्यते 'होता है' का निषेध। क्वचित् 'कहीं भी, कभी भी' के साथ इसका अर्थ बनता है 'कहीं भी नहीं, कभी नहीं'।"
+    },
+    "confidence": "high",
+    "sources": ["mw-na-not", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi", "mbh-critical-edition-13-135"],
+    "same_as": "vishnu-sahasranama/v144/w1"
+   },
+   "w2": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "वासुदेव", "iast": "vāsudeva"}, {"sa": "भक्तानाम्", "iast": "bhaktānām"}, {"sa": "अशुभम्", "iast": "aśubham"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + v → ṃ v",
+      "explanation": {
+       "en": "Final m becomes the nasal dot (ṃ) before the v of vidyate (next word): aśubham + vidyate → aśubhaṃ vidyate. Before that, bhaktānām and aśubham are simply written together, the m running into the a.",
+       "hi": "अन्तिम 'म्' आगे के 'व' (विद्यते) के कारण अनुस्वार बन जाता है: अशुभम् + विद्यते → अशुभं विद्यते। उससे पहले भक्तानाम् और अशुभम् बस मिलाकर लिखे गए हैं, 'म्' आगे के 'अ' से जुड़ जाता है।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "वासुदेव",
+      "iast": "vāsudeva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वासुदेव", "iast": "vāsudeva"},
+      "sense": {"dict": "mw", "headword": "vāsudeva", "gloss": "patr. of Kṛṣṇa"},
+      "meaning": {"en": "Vāsudeva", "hi": "वासुदेव"}
+     },
+     {
+      "sa": "भक्त",
+      "iast": "bhakta",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भज्", "iast": "bhaj", "gana": 1},
+      "formation": "√bhaj + kta",
+      "sense": {"dict": "mw", "headword": "bhakta", "gloss": "a worshipper, votary"},
+      "meaning": {"en": "devotee", "hi": "भक्त"}
+     },
+     {
+      "sa": "अशुभ",
+      "iast": "aśubha",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अशुभ", "iast": "aśubha"},
+      "formation": "a (not) + śubha (good)",
+      "sense": {"dict": "mw", "headword": "aśubha", "gloss": "misfortune, harm, mischief"},
+      "meaning": {"en": "harm", "hi": "अशुभ"}
+     }
+    ],
+    "meaning": {"en": "harm (for) the devotees of Vāsudeva, i.e. Kṛṣṇa", "hi": "वासुदेव (अर्थात् कृष्ण) के भक्तों का अशुभ"},
+    "notes": {
+     "en": "Two words written as one: vāsudeva-bhaktānām 'of Vāsudeva's devotees' and aśubham 'harm, anything not good', the thing that 'does not exist' (na … vidyate).",
+     "hi": "एक साथ लिखे दो शब्द: वासुदेव-भक्तानाम् 'वासुदेव के भक्तों का' और अशुभम् 'अनिष्ट, जो शुभ नहीं', वही जो 'नहीं होता' (न … विद्यते)।"
+    },
+    "aside": {
+     "en": "Vāsudeva is Kṛṣṇa, the son of Vasudeva; the name came up among the thousand names ([verse 65](#v65-a2)).",
+     "hi": "वासुदेव हैं कृष्ण, वसुदेव के पुत्र; यह नाम सहस्र नामों में भी आया है ([श्लोक 65](#v65-a2))।"
+    },
+    "alternatives": [{"reading": {"en": "nothing inauspicious, no sin", "hi": "कोई अमंगल, कोई पाप नहीं"}, "note": "mw-ashubha also gives 'a shameful deed, sin'; swami-krishnananda renders 'nothing inauspicious'."}],
+    "confidence": "high",
+    "sources": [
+     "mw-vasudeva",
+     "mw-bhakta",
+     "mw-ashubha",
+     "mbh-critical-edition-13-135",
+     "swami-krishnananda-vishnu-sahasranama",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "विद्यते", "iast": "vidyate"}],
+    "components": [
+     {
+      "sa": "विद्यते",
+      "iast": "vidyate",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 4, "gloss": {"en": "to be, to exist", "hi": "होना, विद्यमान होना"}},
+      "sense": {"dict": "mw", "headword": "vid", "gloss": "to be found, exist, be"},
+      "meaning": {"en": "exists", "hi": "होता है"}
+     }
+    ],
+    "meaning": {"en": "exists, is there", "hi": "होता है, विद्यमान है"},
+    "notes": {"en": "With na in front, 'there is not', the common later use of vidyate.", "hi": "आगे न के साथ, 'नहीं होता'; विद्यते का यह प्रचलित प्रयोग है।"},
+    "confidence": "high",
+    "sources": ["mw-vid", "mbh-critical-edition-13-135", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "क्वचित्", "iast": "kvacit"}],
+    "components": [
+     {"sa": "क्व", "iast": "kva", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "kva", "gloss": "where? in what place?"}, "meaning": {"en": "where", "hi": "कहाँ"}},
+     {"sa": "चित्", "iast": "cit", "pos": "indeclinable", "meaning": {"en": "-ever", "hi": "भी"}}
+    ],
+    "meaning": {"en": "anywhere, at any time; with na, nowhere, never", "hi": "कहीं भी, कभी भी; न के साथ, कहीं नहीं, कभी नहीं"},
+    "aside": {
+     "en": "*Na … kvacit*, 'not anywhere, not ever': the same pair shut out fear for the reciter a few verses back ([verse 144](#v144-a1)).",
+     "hi": "*न … क्वचित्*, 'न कहीं, न कभी': यही जोड़ी कुछ श्लोक पहले पाठ करने वाले से भय को दूर रखती थी ([श्लोक 144](#v144-a1))।"
+    },
+    "confidence": "high",
+    "sources": ["mw-kva", "mbh-critical-edition-13-135", "gita-press-vishnu-sahasranama-hindi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "जन्मन्", "iast": "janman"}, {"sa": "मृत्यु", "iast": "mṛtyu"}, {"sa": "जरा", "iast": "jarā"}, {"sa": "व्याधि", "iast": "vyādhi"}, {"sa": "भयम्", "iast": "bhayam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + n → ṃ n",
+      "explanation": {"en": "Final m becomes the nasal dot (ṃ) before the n of naiva (next word): bhayam + naiva → bhayaṃ naiva.", "hi": "अन्तिम 'म्' आगे के 'न' (नैव) के कारण अनुस्वार बन जाता है: भयम् + नैव → भयं नैव।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "जन्मन्",
+      "iast": "janman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "जन्मन्", "iast": "janman"},
+      "sense": {"dict": "mw", "headword": "janman", "gloss": "birth, production"},
+      "meaning": {"en": "birth", "hi": "जन्म"}
+     },
+     {
+      "sa": "मृत्यु",
+      "iast": "mṛtyu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "मृत्यु", "iast": "mṛtyu"},
+      "sense": {"dict": "mw", "headword": "mṛtyu", "gloss": "death, dying"},
+      "meaning": {"en": "death", "hi": "मृत्यु"}
+     },
+     {
+      "sa": "जरा",
+      "iast": "jarā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "जरा", "iast": "jarā"},
+      "sense": {"dict": "mw", "headword": "jarā", "gloss": "old age"},
+      "meaning": {"en": "old age", "hi": "बुढ़ापा"}
+     },
+     {
+      "sa": "व्याधि",
+      "iast": "vyādhi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "व्याधि", "iast": "vyādhi"},
+      "sense": {"dict": "mw", "headword": "vyādhi", "gloss": "disorder, disease, ailment, sickness"},
+      "meaning": {"en": "illness", "hi": "रोग"}
+     },
+     {
+      "sa": "भय",
+      "iast": "bhaya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भय", "iast": "bhaya"},
+      "sense": {"dict": "mw", "headword": "bhaya", "gloss": "fear, alarm, dread apprehension"},
+      "meaning": {"en": "fear", "hi": "भय"}
+     }
+    ],
+    "meaning": {"en": "fear of birth, death, old age and illness", "hi": "जन्म, मृत्यु, बुढ़ापे और रोग का भय"},
+    "confidence": "medium",
+    "sources": [
+     "mw-janman",
+     "mw-mrtyu",
+     "mw-jara",
+     "mw-vyadhi",
+     "mw-bhaya",
+     "mw-janmamrtyu",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "न", "iast": "na"}, {"sa": "एव", "iast": "eva"}, {"sa": "उपजायते", "iast": "upajāyate"}],
+    "sandhi": [
+     {"name": "vṛddhi", "rule": "a + e → ai", "explanation": {"en": "The a of na and the e of eva merge into ai: na + eva → naiva.", "hi": "न का 'अ' और एव का 'ए' मिलकर 'ऐ' बन जाते हैं: न + एव → नैव।"}},
+     {
+      "name": "guṇa",
+      "rule": "a + u → o",
+      "explanation": {"en": "The final a of eva and the u of upajāyate merge into o: eva + upajāyate → evopajāyate.", "hi": "एव का अन्तिम 'अ' और उपजायते का 'उ' मिलकर 'ओ' बन जाते हैं: एव + उपजायते → एवोपजायते।"}
+     }
+    ],
+    "components": [
+     {"sa": "न", "iast": "na", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {"sa": "एव", "iast": "eva", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "eva", "gloss": "just, exactly, very, same, only, even"}, "meaning": {"en": "even", "hi": "ही"}},
+     {
+      "sa": "उपजायते",
+      "iast": "upajāyate",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "prefixes": ["upa"], "gloss": {"en": "to be born, to arise", "hi": "जन्म लेना, उत्पन्न होना"}},
+      "sense": {"dict": "mw", "headword": "upajan", "gloss": "to be born, originate, come forth, appear"},
+      "meaning": {"en": "arises", "hi": "उत्पन्न होता है"}
+     }
+    ],
+    "meaning": {"en": "never even arises", "hi": "उत्पन्न ही नहीं होता"},
+    "notes": {
+     "en": "na eva, 'not even, not at all', makes the 'not' strong. The text is also found as vāpy upajāyate, 'nor does (fear) arise', with the 'not' of the first line carried over; the sense is the same.",
+     "hi": "न एव, 'बिल्कुल नहीं', निषेध को दृढ़ करता है। पाठ 'वाप्युपजायते' भी मिलता है, 'और न (भय) उत्पन्न होता है', जहाँ पहली पंक्ति का 'न' आगे चलता है; अर्थ वही है।"
+    },
+    "confidence": "high",
+    "sources": [
+     "mw-na-not",
+     "mw-eva",
+     "mw-upajan",
+     "mw-jan",
+     "mbh-kumbhakonam-13-254",
+     "mbh-critical-edition-13-135",
+     "wikisource-vishnu-sahasranama-stotram",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   }
+  },
+  "padas": [
+   {"id": "p1", "words": ["w1"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "वासुदेवभक्तानाम्",
+    "iast": "vāsudevabhaktānām",
+    "morph": {"type": "subanta", "stem": {"sa": "वासुदेवभक्त", "iast": "vāsudevabhakta"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+    "role": "sambandha",
+    "head": "p3"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "अशुभम्",
+    "iast": "aśubham",
+    "morph": {"type": "subanta", "stem": {"sa": "अशुभ", "iast": "aśubha"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p4"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "विद्यते",
+    "iast": "vidyate",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "विद्", "iast": "vid", "gana": 4}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {"id": "p5", "words": ["w4"], "sa": "क्वचित्", "iast": "kvacit", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p4"},
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "जन्ममृत्युजराव्याधिभयम्",
+    "iast": "janmamṛtyujarāvyādhibhayam",
+    "morph": {"type": "subanta", "stem": {"sa": "जन्ममृत्युजराव्याधिभय", "iast": "janmamṛtyujarāvyādhibhaya"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p9"
+   },
+   {"id": "p7", "words": ["w6"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {"id": "p8", "words": ["w6"], "sa": "एव", "iast": "eva", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p9",
+    "words": ["w6"],
+    "sa": "उपजायते",
+    "iast": "upajāyate",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "जन्", "iast": "jan", "gana": 4}, "prefixes": ["upa"], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w2"],
+    "iast": "vāsudeva-bhakta",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "वासुदेवस्य भक्ताः वासुदेवभक्ताः, तेषाम्",
+    "meaning": {"en": "of the devotees of Vāsudeva, i.e. Kṛṣṇa", "hi": "वासुदेव (अर्थात् कृष्ण) के भक्तों का"},
+    "note": {
+     "en": "Two words: vāsudeva 'Vāsudeva' and bhakta 'devoted one', read as 'Vāsudeva's devotees'. Only the last member takes an ending, -ānām, 'of many': 'of (or for) the devotees'.",
+     "hi": "दो शब्द: वासुदेव और भक्त, अर्थात् 'वासुदेव के भक्त'। अन्त का -आनाम् 'बहुतों का' बताता है: 'भक्तों का (या भक्तों के लिए)'।"
+    }
+   },
+   "c2": {
+    "members": ["w2"],
+    "iast": "a-śubha",
+    "type": "nañ-tatpuruṣa",
+    "vigraha": "न शुभम् अशुभम्",
+    "meaning": {"en": "anything not good: misfortune, harm", "hi": "जो शुभ नहीं: अनिष्ट, हानि"},
+    "note": {
+     "en": "The little a- in front means 'not': a-śubha is 'not good, not bright', used for misfortune and harm, and also for a wrong deed.",
+     "hi": "आगे का अ- 'नहीं' का अर्थ देता है: अ-शुभ यानी 'जो शुभ नहीं', अनिष्ट और हानि के लिए, और बुरे कर्म के लिए भी।"
+    }
+   },
+   "c3": {
+    "members": ["w5"],
+    "iast": "janma-mṛtyu-jarā-vyādhi-bhaya",
+    "type": "tatpuruṣa",
+    "subtype": "pañcamī",
+    "structure": "((janman-mṛtyu-jarā-vyādhi)-bhaya)",
+    "vigraha": "जन्म च मृत्युः च जरा च व्याधिः च जन्ममृत्युजराव्याधयः, तेभ्यः भयम्",
+    "meaning": {"en": "fear of birth, death, old age and illness", "hi": "जन्म, मृत्यु, बुढ़ापे और रोग का भय"},
+    "note": {
+     "en": "First four things are simply listed side by side: birth, death, old age, illness. The group is then joined to bhaya, 'fear', in the sense 'fear from these'. Only the last member carries an ending.",
+     "hi": "पहले चार बातें बराबरी से गिनाई गई हैं: जन्म, मृत्यु, बुढ़ापा, रोग। फिर यह समूह भय से जुड़ता है: 'इनसे होने वाला भय'। विभक्ति केवल अन्तिम पद पर है।"
+    }
+   }
+  }
+ }
+}

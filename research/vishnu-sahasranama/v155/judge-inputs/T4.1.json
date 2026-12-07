@@ -1,0 +1,536 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-deva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'deva' (SLP1 key: deva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=deva"
+   },
+   {
+    "id": "mw-jagat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jagat' (SLP1 key: jagat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jagat"
+   },
+   {
+    "id": "mw-ca",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ca' (SLP1 key: ca)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ca"
+   },
+   {
+    "id": "mw-udbhava",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'udbhava' (SLP1 key: udBava)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=udBava"
+   },
+   {
+    "id": "mw-pitr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pitṛ' (SLP1 key: pitf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pitf"
+   },
+   {
+    "id": "mw-rshi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ṛṣi' (SLP1 key: fzi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=fzi"
+   },
+   {
+    "id": "mw-dhatu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhātu' (SLP1 key: DAtu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=DAtu"
+   },
+   {
+    "id": "mw-narayana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nārāyaṇa' (SLP1 key: nArAyaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nArAyaRa"
+   },
+   {
+    "id": "mw-a",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'a' (SLP1 key: a)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=a"
+   },
+   {
+    "id": "mw-mahabhuta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahābhūta' (SLP1 key: mahABUta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahABUta"
+   },
+   {
+    "id": "mw-idam",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'idam' (SLP1 key: idam)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=idam"
+   },
+   {
+    "id": "mw-jangama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jaṅgama' (SLP1 key: jaNgama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jaNgama"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v155",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "ऋषयः", "iast": "ṛṣayaḥ"},
+     {"id": "w2", "text": "पितरो", "iast": "pitaro"},
+     {"id": "w3", "text": "देवा", "iast": "devā"},
+     {"id": "w4", "text": "महाभूतानि", "iast": "mahābhūtāni"},
+     {"id": "w5", "text": "धातवः", "iast": "dhātavaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w6", "text": "जङ्गमाजङ्गमं", "iast": "jaṅgamājaṅgamaṃ"}, {"id": "w7", "text": "चेदं", "iast": "cedaṃ"}, {"id": "w8", "text": "जगन्नारायणोद्भवम्", "iast": "jagannārāyaṇodbhavam"}],
+    "end": "॥ १५५ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "ऋषयः", "iast": "ṛṣayaḥ"}],
+    "components": [
+     {
+      "sa": "ऋषि",
+      "iast": "ṛṣi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ऋषि", "iast": "ṛṣi"},
+      "sense": {"dict": "mw", "headword": "ṛṣi", "gloss": "an inspired poet or sage"},
+      "meaning": {"en": "sage", "hi": "ऋषि"}
+     }
+    ],
+    "meaning": {"en": "the sages, the seers", "hi": "ऋषि, द्रष्टा"},
+    "confidence": "high",
+    "sources": ["mw-rshi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "पितरः", "iast": "pitaraḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of pitaraḥ becomes -o before the voiced d of devāḥ (next word): pitaraḥ + devāḥ → pitaro devāḥ.",
+       "hi": "पितरः का अन्तिम '-अः' आगे के 'द' (देवाः) से पहले '-ओ' बन जाता है: पितरः + देवाः → पितरो देवाः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पितृ",
+      "iast": "pitṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पितृ", "iast": "pitṛ"},
+      "sense": {"dict": "mw", "headword": "pitṛ", "gloss": "the fathers, forefathers, ancestors"},
+      "meaning": {"en": "ancestors", "hi": "पितर"}
+     }
+    ],
+    "meaning": {"en": "the ancestors, the departed forefathers", "hi": "पितर, दिवंगत पूर्वज"},
+    "confidence": "high",
+    "sources": ["mw-pitr", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "देवाः", "iast": "devāḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "āḥ + m → ā + m",
+      "explanation": {
+       "en": "After ā the final ḥ drops before the m of mahābhūtāni (next word): devāḥ + mahābhūtāni → devā mahābhūtāni.",
+       "hi": "'आ' के बाद का विसर्ग आगे के 'म' (महाभूतानि) से पहले लुप्त हो जाता है: देवाः + महाभूतानि → देवा महाभूतानि।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "देव",
+      "iast": "deva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "देव", "iast": "deva"},
+      "sense": {"dict": "mw", "headword": "deva", "gloss": "a deity, god"},
+      "meaning": {"en": "god", "hi": "देवता"}
+     }
+    ],
+    "meaning": {"en": "the gods", "hi": "देवता"},
+    "confidence": "high",
+    "sources": ["mw-deva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "भूतानि", "iast": "bhūtāni"}],
+    "components": [
+     {"sa": "महत्", "iast": "mahat", "pos": "adjective", "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"}, "meaning": {"en": "great", "hi": "महान्"}},
+     {
+      "sa": "भूत",
+      "iast": "bhūta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}},
+      "formation": "√bhū + kta (what has come to be)",
+      "meaning": {"en": "element", "hi": "तत्त्व"}
+     }
+    ],
+    "meaning": {"en": "the great elements (space, air, fire, water and earth)", "hi": "महाभूत (आकाश, वायु, अग्नि, जल और पृथ्वी)"},
+    "literal": {"en": "the great things that have come to be", "hi": "बड़े भूत (उत्पन्न पदार्थ)"},
+    "confidence": "high",
+    "sources": ["mw-mahabhuta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "धातवः", "iast": "dhātavaḥ"}],
+    "components": [
+     {
+      "sa": "धातु",
+      "iast": "dhātu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "धातु", "iast": "dhātu"},
+      "sense": {"dict": "mw", "headword": "dhātu", "gloss": "constituent part, ingredient"},
+      "meaning": {"en": "basic substance", "hi": "धातु"}
+     }
+    ],
+    "meaning": {"en": "the dhātus, the basic substances things are made of", "hi": "धातुएँ, वे मूल पदार्थ जिनसे वस्तुएँ बनती हैं"},
+    "notes": {
+     "en": "dhātu is a building block: an ingredient, an element, a metal or ore, or one of the substances that make up the body. The verse does not say which; renderings range from 'the bodily constituents' to 'the souls'.",
+     "hi": "धातु मूल घटक है: कोई अंश, तत्त्व, खनिज, या शरीर बनाने वाले पदार्थों में से एक। श्लोक यह नहीं बताता कि कौन-सा अर्थ है; अनुवादों में 'शरीर के घटक' से लेकर 'जीवात्माएँ' तक अर्थ मिलते हैं।"
+    },
+    "alternatives": [
+     {"reading": {"en": "the bodily constituents", "hi": "शरीर के घटक"}, "note": "swami-krishnananda-vishnu-sahasranama: 'the bodily constituents'; MW dhātu lists the constituents of the body."},
+     {"reading": {"en": "the souls", "hi": "जीवात्माएँ"}, "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya renders dhātavaḥ as 'the Souls'."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-dhatu", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "जङ्गम", "iast": "jaṅgama"}, {"sa": "अजङ्गमम्", "iast": "ajaṅgamam"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "The final a of jaṅgama and the a of ajaṅgama merge into one long ā: jaṅgama + ajaṅgama → jaṅgamājaṅgama.",
+       "hi": "जङ्गम का अन्तिम 'अ' और अजङ्गम का 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: जङ्गम + अजङ्गम → जङ्गमाजङ्गम।"
+      }
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m is written as ṃ before the consonant c of cedaṃ (next word): jaṅgamājaṅgamam → jaṅgamājaṅgamaṃ.",
+       "hi": "अगले शब्द (चेदं) के व्यंजन 'च' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: जङ्गमाजङ्गमम् → जङ्गमाजङ्गमं।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "जङ्गम",
+      "iast": "jaṅgama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "जङ्गम", "iast": "jaṅgama"},
+      "sense": {"dict": "mw", "headword": "jaṅgama", "gloss": "moving, locomotive"},
+      "meaning": {"en": "moving", "hi": "चलने वाला"}
+     },
+     {
+      "sa": "अ",
+      "iast": "a",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"},
+      "sense": {"dict": "mw", "headword": "a", "gloss": "having a negative or privative or contrary sense"},
+      "meaning": {"en": "not", "hi": "नहीं"}
+     },
+     {
+      "sa": "जङ्गम",
+      "iast": "jaṅgama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "जङ्गम", "iast": "jaṅgama"},
+      "sense": {"dict": "mw", "headword": "jaṅgama", "gloss": "moving, locomotive"},
+      "meaning": {"en": "moving", "hi": "चलने वाला"}
+     }
+    ],
+    "meaning": {"en": "(this world) of moving and unmoving things", "hi": "चर-अचर, चलने वाला और स्थिर (यह जगत्)"},
+    "confidence": "medium",
+    "sources": ["mw-jangama", "mw-a", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "च", "iast": "ca"}, {"sa": "इदम्", "iast": "idam"}],
+    "sandhi": [
+     {"name": "guṇa", "rule": "a + i → e", "explanation": {"en": "The a of ca and the i of idam merge into e: ca + idam → cedam.", "hi": "च का 'अ' और इदम् का 'इ' मिलकर 'ए' बनते हैं: च + इदम् → चेदम्।"}},
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m is written as ṃ before the consonant j of jagat (next word): cedam → cedaṃ.", "hi": "अगले शब्द (जगत्) के व्यंजन 'ज' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: चेदम् → चेदं।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "च",
+      "iast": "ca",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "च", "iast": "ca"},
+      "sense": {"dict": "mw", "headword": "ca", "gloss": "and, both, also, moreover, as well as"},
+      "meaning": {"en": "and", "hi": "और"}
+     },
+     {
+      "sa": "इदम्",
+      "iast": "idam",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+      "sense": {"dict": "mw", "headword": "idam", "gloss": "this, this here, referring to something near the speaker"},
+      "meaning": {"en": "this", "hi": "यह"}
+     }
+    ],
+    "meaning": {"en": "and this (world)", "hi": "और यह (जगत्)"},
+    "notes": {
+     "en": "One written word, two words: ca 'and', joining the list to the world, and idam 'this', pointing at the world we live in.",
+     "hi": "लिखा एक शब्द, पर दो पद: च 'और', जो सूची को जगत् से जोड़ता है, और इदम् 'यह', जो हमारे इसी जगत् की ओर संकेत करता है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-ca", "mw-idam", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "जगत्", "iast": "jagat"}, {"sa": "नारायण", "iast": "nārāyaṇa"}, {"sa": "उद्भवम्", "iast": "udbhavam"}],
+    "sandhi": [
+     {
+      "name": "anunāsika",
+      "rule": "t + n → n + n",
+      "explanation": {
+       "en": "The final t of jagat becomes n before the n of nārāyaṇa: jagat + nārāyaṇa → jagannārāyaṇa.",
+       "hi": "जगत् का अन्तिम 'त्' आगे के 'न' (नारायण) के कारण 'न्' बन जाता है: जगत् + नारायण → जगन्नारायण।"
+      }
+     },
+     {
+      "name": "guṇa",
+      "rule": "a + u → o",
+      "explanation": {
+       "en": "Inside the compound, the final a of nārāyaṇa and the u of udbhava merge into o: nārāyaṇa + udbhava → nārāyaṇodbhava.",
+       "hi": "समास के भीतर नारायण का अन्तिम 'अ' और उद्भव का 'उ' मिलकर 'ओ' बनते हैं: नारायण + उद्भव → नारायणोद्भव।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "जगत्",
+      "iast": "jagat",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "जगत्", "iast": "jagat"},
+      "sense": {"dict": "mw", "headword": "jagat", "gloss": "the world, esp. this world, earth"},
+      "meaning": {"en": "world", "hi": "जगत्"}
+     },
+     {
+      "sa": "नारायण",
+      "iast": "nārāyaṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "नारायण", "iast": "nārāyaṇa"},
+      "sense": {"dict": "mw", "headword": "nārāyaṇa", "gloss": "the son of the original Man"},
+      "meaning": {"en": "Nārāyaṇa, i.e. Viṣṇu", "hi": "नारायण, अर्थात् विष्णु"}
+     },
+     {
+      "sa": "उद्भव",
+      "iast": "udbhava",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["ud"], "gloss": {"en": "to come up, to arise", "hi": "उत्पन्न होना"}},
+      "formation": "ud + √bhū + ap (action noun)",
+      "sense": {"dict": "mw", "headword": "udbhava", "gloss": "existence, generation, origin, production, birth"},
+      "meaning": {"en": "origin", "hi": "उत्पत्ति"}
+     }
+    ],
+    "meaning": {"en": "the world, born of Nārāyaṇa, i.e. Viṣṇu", "hi": "जगत्, जो नारायण (अर्थात् विष्णु) से उत्पन्न है"},
+    "literal": {"en": "the world, whose origin is Nārāyaṇa", "hi": "जगत्, जिसका उद्भव नारायण हैं"},
+    "aside": {
+     "en": "Nārāyaṇa is one of the great names gathered in the prayer after the thousand ([verse 137](#v137-a2)); for Nara and Nārāyaṇa as a pair, see [verse 55](#v55-a3).",
+     "hi": "नारायण उन बड़े नामों में है जो सहस्र नामों के बाद की प्रार्थना में एकत्र हैं ([श्लोक १३७](#v137-a2)); नर और नारायण की जोड़ी के लिए देखें [श्लोक ५५](#v55-a3)।"
+    },
+    "notes": {
+     "en": "One written word, two words: jagat 'the world', the subject, and nārāyaṇodbhavam 'whose origin is Nārāyaṇa', which describes it. There is no verb; 'is' is understood.",
+     "hi": "लिखा एक शब्द, पर दो पद: जगत् 'संसार', जो कर्ता है, और नारायणोद्भवम् 'जिसका उद्भव नारायण हैं', जो उसका वर्णन करता है। श्लोक में क्रिया नहीं है; 'है' समझा जाता है।"
+    },
+    "confidence": "high",
+    "sources": [
+     "mw-jagat",
+     "mw-narayana",
+     "mw-udbhava",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135"
+    ]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "ऋषयः",
+    "iast": "ṛṣayaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "ऋषि", "iast": "ṛṣi"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "samānādhikaraṇa",
+    "head": "p9"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "पितरः",
+    "iast": "pitaraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "पितृ", "iast": "pitṛ"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "samānādhikaraṇa",
+    "head": "p9"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "देवाः",
+    "iast": "devāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "देव", "iast": "deva"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "samānādhikaraṇa",
+    "head": "p9"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "महाभूतानि",
+    "iast": "mahābhūtāni",
+    "morph": {"type": "subanta", "stem": {"sa": "महाभूत", "iast": "mahābhūta"}, "gender": "neuter", "case": "nominative", "number": "plural"},
+    "role": "samānādhikaraṇa",
+    "head": "p9"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "धातवः",
+    "iast": "dhātavaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "धातु", "iast": "dhātu"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "samānādhikaraṇa",
+    "head": "p9"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "जङ्गमाजङ्गमम्",
+    "iast": "jaṅgamājaṅgamam",
+    "morph": {"type": "subanta", "stem": {"sa": "जङ्गमाजङ्गम", "iast": "jaṅgamājaṅgama"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p9"
+   },
+   {"id": "p7", "words": ["w7"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "इदम्",
+    "iast": "idam",
+    "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p9"
+   },
+   {
+    "id": "p9",
+    "words": ["w8"],
+    "sa": "जगत्",
+    "iast": "jagat",
+    "morph": {"type": "subanta", "stem": {"sa": "जगत्", "iast": "jagat"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w8"],
+    "sa": "नारायणोद्भवम्",
+    "iast": "nārāyaṇodbhavam",
+    "morph": {"type": "subanta", "stem": {"sa": "नारायणोद्भव", "iast": "nārāyaṇodbhava"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p9"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w4"],
+    "iast": "mahā-bhūta",
+    "type": "karmadhāraya",
+    "vigraha": "महान्ति भूतानि महाभूतानि",
+    "meaning": {"en": "the great elements", "hi": "महाभूत, बड़े तत्त्व"},
+    "note": {
+     "en": "mahat 'great' + bhūta 'element, what has come to be'; at the start of the compound mahat takes the form mahā-.",
+     "hi": "महत् 'महान्' + भूत 'तत्त्व, जो उत्पन्न हुआ है'; समास के आरम्भ में महत् 'महा' बन जाता है।"
+    }
+   },
+   "c2": {
+    "members": ["w6"],
+    "iast": "jaṅgama-a-jaṅgama",
+    "type": "dvandva",
+    "structure": "(jaṅgama-(a-jaṅgama))",
+    "vigraha": "जङ्गमं च अजङ्गमं च जङ्गमाजङ्गमम्",
+    "meaning": {"en": "moving and unmoving", "hi": "चर और अचर, चलने वाला और स्थिर"},
+    "note": {
+     "en": "Two opposites side by side: jaṅgama 'moving' and a-jaṅgama 'not moving' (a- means 'not'). Together they describe the world, so the pair takes the single form -am to match jagat.",
+     "hi": "दो विपरीत शब्द साथ-साथ: जङ्गम 'चलने वाला' और अ-जङ्गम 'न चलने वाला' ('अ-' का अर्थ 'नहीं')। दोनों मिलकर जगत् का वर्णन करते हैं, इसलिए जोड़ी जगत् के मेल में '-अम्' पर समाप्त होती है।"
+    }
+   },
+   "c3": {
+    "members": ["w8"],
+    "iast": "nārāyaṇa-udbhava",
+    "type": "bahuvrīhi",
+    "vigraha": "नारायणः उद्भवः यस्य तत् नारायणोद्भवम्",
+    "meaning": {"en": "(the world) whose origin is Nārāyaṇa, i.e. born of Nārāyaṇa", "hi": "(जगत्) जिसका उद्भव नारायण हैं, अर्थात् नारायण से उत्पन्न"},
+    "note": {
+     "en": "nārāyaṇa + udbhava 'origin, birth': 'that whose origin is Nārāyaṇa'. It describes jagat, the world, and ends in -am to match it.",
+     "hi": "नारायण + उद्भव 'उत्पत्ति, जन्म': 'जिसकी उत्पत्ति नारायण से है'। यह जगत् का वर्णन करता है और उसी के मेल में '-अम्' पर समाप्त होता है।"
+    }
+   }
+  }
+ }
+}

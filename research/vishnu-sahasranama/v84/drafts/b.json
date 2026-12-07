@@ -1,0 +1,581 @@
+{
+ "id": "v84",
+ "number": 84,
+ "kind": "verse",
+ "concepts": ["liberation", "creation-and-dissolution", "inner-witness"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "जीवो", "iast": "jīvo"},
+    {"id": "w2", "text": "विनयिता", "iast": "vinayitā"},
+    {"id": "w3", "text": "साक्षी", "iast": "sākṣī"},
+    {"id": "w4", "text": "मुकुन्दोऽमितविक्रमः", "iast": "mukundo'mitavikramaḥ"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "अम्भोनिधिरनन्तात्मा", "iast": "ambhonidhiranantātmā"},
+    {"id": "w6", "text": "महोदधिशयोऽन्तकः", "iast": "mahodadhiśayo'ntakaḥ"}
+   ],
+   "end": "॥ ८४ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w2", "w3"],
+   "iast": "vinayitā-sākṣin",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "विनयितायाः साक्षी",
+   "meaning": {"en": "the Witness of humility", "hi": "विनय के साक्षी"}
+  },
+  "c2": {
+   "members": ["w4"],
+   "iast": "amita-vikrama",
+   "type": "bahuvrīhi",
+   "vigraha": "अमितः विक्रमः यस्य सः",
+   "meaning": {"en": "He whose might has no measure", "hi": "जिनके पराक्रम की कोई सीमा नहीं"}
+  },
+  "c3": {
+   "members": ["w5"],
+   "iast": "ambho-nidhi",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "अम्भसां निधिः",
+   "meaning": {"en": "the store of waters, the ocean", "hi": "जल का भण्डार, समुद्र"}
+  },
+  "c4": {
+   "members": ["w5"],
+   "iast": "ananta-ātman",
+   "type": "bahuvrīhi",
+   "vigraha": "अनन्तः आत्मा यस्य सः",
+   "meaning": {"en": "He whose Self has no end", "hi": "जिनकी आत्मा अनन्त है"}
+  },
+  "c5": {
+   "members": ["w6"],
+   "iast": "mahā-udadhi-śaya",
+   "type": "upapada",
+   "structure": "((mahā-udadhi)-śaya)",
+   "vigraha": "महान् उदधिः महोदधिः, तस्मिन् शेते इति",
+   "meaning": {"en": "He who lies on the great ocean", "hi": "जो महासागर पर शयन करते हैं"}
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "जीवः",
+   "iast": "jīvaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "जीव", "iast": "jīva"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p2",
+   "words": ["w2", "w3"],
+   "sa": "विनयितासाक्षी",
+   "iast": "vinayitāsākṣī",
+   "morph": {"type": "subanta", "stem": {"sa": "विनयितासाक्षिन्", "iast": "vinayitāsākṣin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p3",
+   "words": ["w4"],
+   "sa": "मुकुन्दः",
+   "iast": "mukundaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "मुकुन्द", "iast": "mukunda"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p4",
+   "words": ["w4"],
+   "sa": "अमितविक्रमः",
+   "iast": "amitavikramaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "अमितविक्रम", "iast": "amitavikrama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p5",
+   "words": ["w5"],
+   "sa": "अम्भोनिधिः",
+   "iast": "ambhonidhiḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "अम्भोनिधि", "iast": "ambhonidhi"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p6",
+   "words": ["w5"],
+   "sa": "अनन्तात्मा",
+   "iast": "anantātmā",
+   "morph": {"type": "subanta", "stem": {"sa": "अनन्तात्मन्", "iast": "anantātman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p7",
+   "words": ["w6"],
+   "sa": "महोदधिशयः",
+   "iast": "mahodadhiśayaḥ",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "महोदधिशय", "iast": "mahodadhiśaya"},
+    "gender": "masculine",
+    "case": "nominative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "शी", "iast": "śī", "gana": 2}, "prefixes": [], "suffix": "ac"}
+   },
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p8",
+   "words": ["w6"],
+   "sa": "अन्तकः",
+   "iast": "antakaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "अन्तक", "iast": "antaka"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "सः",
+   "iast": "saḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x2",
+   "meaning": {"en": "He (the One praised, i.e. Viṣṇu)", "hi": "वे (जिनकी स्तुति हो रही है, अर्थात् विष्णु)"}
+  },
+  {
+   "id": "x2",
+   "sa": "अस्ति",
+   "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "is", "hi": "हैं"}
+  }
+ ],
+ "anvaya": ["x1", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "x2"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["x1"], "text": "He"},
+     {"refs": ["x2"], "text": "is"},
+     {"refs": ["w1"], "text": "Jīva, the Living One;"},
+     {"refs": ["w2", "w3"], "text": "Vinayitā-sākṣī, the Witness of humility;"},
+     {"refs": ["w4"], "text": "Mukunda, the Giver of freedom, and Amitavikrama, whose might has no measure;"}
+    ],
+    [
+     {"refs": ["w5"], "text": "Ambhonidhi, the Ocean, and Anantātmā, whose Self has no end;"},
+     {"refs": ["w6"], "text": "Mahodadhiśaya, who lies on the great ocean, and Antaka, the Ender."}
+    ]
+   ],
+   "bhavartha": "He is the Living One, and He sees all humility as its witness. He gives freedom, and His might has no measure. He is the ocean, and He lies on the great ocean; His Self has no end, and He brings all things to their end."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["x1"], "text": "वे"},
+     {"refs": ["w1"], "text": "जीव (जीवनस्वरूप),"},
+     {"refs": ["w2", "w3"], "text": "विनयितासाक्षी (विनय के साक्षी),"},
+     {"refs": ["w4"], "text": "मुकुन्द (मुक्ति देनेवाले) और अमितविक्रम (जिनके पराक्रम की कोई सीमा नहीं),"}
+    ],
+    [
+     {"refs": ["w5"], "text": "अम्भोनिधि (समुद्र) और अनन्तात्मा (जिनकी आत्मा अनन्त है),"},
+     {"refs": ["w6"], "text": "महोदधिशय (महासागर पर शयन करनेवाले) और अन्तक (अन्त करनेवाले)"},
+     {"refs": ["x2"], "text": "हैं।"}
+    ]
+   ],
+   "bhavartha": "वे जीवनस्वरूप हैं, और हर विनय के साक्षी हैं। वे मुक्ति देते हैं, और उनके पराक्रम की कोई सीमा नहीं। वे स्वयं समुद्र हैं, और महासागर पर शयन करते हैं; उनकी आत्मा अनन्त है, और वही सबका अन्त करते हैं।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w4"],
+   "kind": "context",
+   "body": {
+    "en": "How does *Mukunda* come to mean 'the Giver of freedom'? Tradition cuts the name in two: *muku*, a word for *mukti*, freedom, and *da*, 'giver'. The same word also names a precious stone, and one of the nine treasures of Kubera, the god of wealth. So the name of a treasure belongs to the One who gives the greatest treasure of all. Mukunda first came in the picture of Viṣṇu by the Ocean of Milk ([verse 23](#v23-a3)).",
+    "hi": "*मुकुन्द* का अर्थ 'मुक्ति देनेवाले' कैसे बनता है? परम्परा इस नाम को दो भागों में बाँटती है: *मुकु*, यानी *मुक्ति*, और *द*, यानी 'देनेवाला'। यही शब्द एक रत्न का नाम भी है, और धन के देवता कुबेर की नौ निधियों में से एक का भी। तो एक खज़ाने का नाम उनका है जो सबसे बड़ा खज़ाना, मुक्ति, देते हैं। मुकुन्द नाम पहले क्षीरसागर के तट पर बैठे विष्णु के चित्र में आया था ([श्लोक २३](#v23-a3))।"
+   },
+   "citations": [
+    {"source": "mw-muku", "locator": "MW muku, p. 819", "quote": "giver of liberation"},
+    {"source": "mw-mukunda", "locator": "MW mukunda, p. 819", "quote": "a kind of precious stone"},
+    {"source": "mw-nidhi", "locator": "MW ni-dhi, p. 548", "quote": "nine of which are enumerated"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 515", "quote": "The conferrer of Salvation (Mukundah)."},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 55, name 515", "quote": "One who bestows Mukti or Liberation."},
+    {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name 515", "quote": "मुक्तिदाता"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w5", "w6"],
+   "kind": "theology",
+   "body": {
+    "en": "Picture the end of a world. Everything has gone back into the waters, and on that one great ocean He lies at rest: *Mahodadhi-śaya*, 'He who lies on the great ocean'. Tradition sees these waters here, the ones all things dissolve into. Read so, the line is one scene. He is the ocean itself (*ambho-nidhi*, 'store of waters'); He lies on it; He is *Antaka*, who brings all to an end; and He is *Ananta-ātmā*, whose own Self has no end.",
+    "hi": "एक संसार के अन्त का चित्र देखिए। सब कुछ फिर से जल में लौट गया है, और उस एक महासागर पर वे विश्राम कर रहे हैं: *महोदधि-शय*, 'महासागर पर शयन करनेवाले'। परम्परा यहाँ वही जल देखती है, जिसमें सब कुछ विलीन हो जाता है। ऐसे पढ़ें तो पूरी पंक्ति एक दृश्य है। वे स्वयं समुद्र हैं (*अम्भो-निधि*, 'जल का भण्डार'); वे उस पर लेटे हैं; वे *अन्तक* हैं, जो सबका अन्त करते हैं; और वे *अनन्त-आत्मा* हैं, जिनकी अपनी आत्मा का कोई अन्त नहीं।"
+   },
+   "citations": [
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 519", "quote": "reclines on the primeval waters"},
+    {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 55, name 519", "quote": "One who lies in the water of Cosmic Dissolution"},
+    {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name 519", "quote": "समुद्रमे शयन करनेवाले"},
+    {"source": "mw-ambhonidhi", "locator": "MW ambho-nidhi, p. 84", "quote": "the ocean"},
+    {"source": "mw-mahodadhi", "locator": "MW mahodadhi, p. 802", "quote": "the gr˚ ocean"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 520", "quote": "As He brings about the end of all."},
+    {"source": "mw-antaka", "locator": "MW antaka, p. 43", "quote": "making an end, causing death"},
+    {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 518", "quote": "Being unlimited by Space, Time and Substance."}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "जीवः", "iast": "jīvaḥ"}],
+   "sandhi": [
+    {
+     "name": "utva + guṇa",
+     "rule": "aḥ + voiced consonant → o",
+     "explanation": {
+      "en": "The final -aḥ of jīvaḥ becomes o before the v of vinayitā (next word): jīvaḥ + vinayitā → jīvo vinayitā.",
+      "hi": "जीवः का अन्तिम '-अः' आगे के 'व' (विनयिता) से पहले 'ओ' बन जाता है: जीवः + विनयिता → जीवो विनयिता।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "जीव",
+     "iast": "jīva",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "जीव्", "iast": "jīv", "gana": 1, "gloss": {"en": "to live", "hi": "जीना"}},
+     "formation": "√jīv + ka (one who lives)",
+     "sense": {"dict": "mw", "headword": "jīva", "gloss": "living, existing, alive; the principle of life, the living or personal soul"},
+     "meaning": {"en": "living", "hi": "जीवित"}
+    }
+   ],
+   "meaning": {"en": "Jīva, the Living One, i.e. Viṣṇu", "hi": "जीव, जीवनस्वरूप, अर्थात् विष्णु"},
+   "epithet": true,
+   "aside": {
+    "en": "*Jīva* is the living one, and also life itself, the living soul in a body. Tradition reads it so: as the knower of the body ([verse 31](#v31-a3)), He holds up the breaths of life.",
+    "hi": "*जीव* यानी जो जीवित है, और जीवन भी, शरीर में बसी आत्मा। परम्परा इसे ऐसे पढ़ती है: शरीर को जाननेवाले के रूप में ([श्लोक ३१](#v31-a3)) वे प्राणों को धारण करते हैं।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "He who, as the knower of the body, holds up the life-breaths", "hi": "क्षेत्रज्ञ के रूप में प्राणों को धारण करनेवाले"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 513 ('As He supports the Pranas or senses, etc., in the form of Kshetrajna'); swami-krishnananda-vishnu-sahasranama name 513; gita-press-vishnu-sahasranama-hindi name 513. The traditional explanation."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-jiva", "mw-jiv", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w2": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "विनयिता", "iast": "vinayitā"}],
+   "components": [
+    {
+     "sa": "विनयिता",
+     "iast": "vinayitā",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "विनय", "iast": "vinaya"},
+     "formation": "vinaya + in ('having') + tā ('-ness'): the state of being modest",
+     "sense": {"dict": "mw", "headword": "vinaya", "gloss": "good breeding, propriety of conduct, decency, modesty, mildness"},
+     "meaning": {"en": "humility", "hi": "विनय"}
+    }
+   ],
+   "meaning": {"en": "(of) humility", "hi": "विनय (के)"},
+   "notes": {
+    "en": "First part of one name, vinayitā-sākṣī (514), 'the Witness of humility'; the text writes the two parts as separate words.",
+    "hi": "एक ही नाम विनयिता-साक्षी (५१४) का पहला भाग, 'विनय के साक्षी'; पाठ में दोनों भाग अलग शब्दों की तरह लिखे हैं।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "two names: Vinayitā, the One who trains and disciplines, and Sākṣī, the Witness", "hi": "दो नाम: विनयिता (शिक्षा और अनुशासन देनेवाले) और साक्षी"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya footnote to name 514: 'This makes two names' (for other readers); sense of vinaya 'guidance, training, discipline' from mw-vinaya."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-vinaya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w3": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "साक्षी", "iast": "sākṣī"}],
+   "components": [
+    {
+     "sa": "साक्षिन्",
+     "iast": "sākṣin",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "साक्षिन्", "iast": "sākṣin"},
+     "sense": {"dict": "mw", "headword": "sākṣin", "gloss": "seeing with the eyes, observing, witnessing"},
+     "meaning": {"en": "witness", "hi": "साक्षी"}
+    }
+   ],
+   "meaning": {"en": "the Witness (of humility), i.e. Viṣṇu", "hi": "(विनय के) साक्षी, अर्थात् विष्णु"},
+   "epithet": true,
+   "aside": {
+    "en": "*Vinaya* is good training, and so humility. Tradition reads the two words as one name: the One who sees, first-hand, the humility of those who turn to Him. The Witness came before ([verse 31](#v31-a2)).",
+    "hi": "*विनय* यानी अच्छी शिक्षा, और इसी से नम्रता। परम्परा दोनों शब्दों को एक नाम मानती है: जो अपनी शरण आए भक्तों की नम्रता को स्वयं देखते हैं। साक्षी नाम पहले भी आया है ([श्लोक ३१](#v31-a2))।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "the One who witnesses the humble, worshipful attitude of all devotees", "hi": "शरण आए भक्तों के विनय-भाव को प्रत्यक्ष अनुभव करनेवाले"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 514 ('The witness of modesty ... Of the creatures; or as he perceives nothing outside Himself'); swami-krishnananda-vishnu-sahasranama name 514; gita-press-vishnu-sahasranama-hindi name 514. The traditional explanation."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-sakshin", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w4": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "मुकुन्दः", "iast": "mukundaḥ"}, {"sa": "अमितविक्रमः", "iast": "amitavikramaḥ"}],
+   "sandhi": [
+    {
+     "name": "utva + guṇa + pūrvarūpa",
+     "rule": "aḥ + a → o + ऽ",
+     "explanation": {
+      "en": "The final -aḥ of mukundaḥ becomes o before the a of amitavikramaḥ, and that a then merges into the o, marked in writing by ऽ: mukundaḥ + amitavikramaḥ → mukundo'mitavikramaḥ.",
+      "hi": "मुकुन्दः का अन्तिम '-अः' आगे के 'अ' (अमितविक्रमः) से पहले 'ओ' बन जाता है, और वह 'अ' फिर 'ओ' में मिल जाता है, जिसे लिखने में ऽ से दिखाते हैं: मुकुन्दः + अमितविक्रमः → मुकुन्दोऽमितविक्रमः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "मुकुन्द",
+     "iast": "mukunda",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "मुकुन्द", "iast": "mukunda"},
+     "sense": {"dict": "mw", "headword": "mukunda", "gloss": "N. of Viṣṇu"},
+     "meaning": {"en": "Mukunda", "hi": "मुकुन्द"}
+    },
+    {
+     "sa": "अमित",
+     "iast": "amita",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "अमित", "iast": "amita"},
+     "sense": {"dict": "mw", "headword": "amita", "gloss": "unmeasured, boundless, infinite"},
+     "meaning": {"en": "boundless", "hi": "असीम"}
+    },
+    {
+     "sa": "विक्रम",
+     "iast": "vikrama",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "क्रम्", "iast": "kram", "gana": 1, "prefixes": ["vi"], "gloss": {"en": "to stride", "hi": "डग भरना"}},
+     "formation": "vi + √kram + ghañ (action noun)",
+     "sense": {"dict": "mw", "headword": "vikrama", "gloss": "a step, stride; valour, courage, heroism, power, strength"},
+     "meaning": {"en": "might", "hi": "पराक्रम"}
+    }
+   ],
+   "meaning": {
+    "en": "Mukunda, the Giver of freedom, and Amitavikrama, He whose might has no measure, i.e. Viṣṇu",
+    "hi": "मुकुन्द, मुक्ति देनेवाले, और अमितविक्रम, जिनके पराक्रम की कोई सीमा नहीं, अर्थात् विष्णु"
+   },
+   "epithet": true,
+   "notes": {
+    "en": "Two names in one written word: mukundaḥ (515) and amitavikramaḥ (516).",
+    "hi": "एक लिखे शब्द में दो नाम: मुकुन्दः (५१५) और अमितविक्रमः (५१६)।"
+   },
+   "aside": {
+    "en": "*Amita-vikrama* came before ([verse 97](#verse-97)): He whose might has no measure. *Vikrama* is also a stride, and tradition hears the steps that were beyond all measure.",
+    "hi": "*अमित-विक्रम* पहले भी आया है ([श्लोक ९७](#verse-97)): जिनके पराक्रम की कोई सीमा नहीं। *विक्रम* डग भी है, और परम्परा यहाँ उन डगों को सुनती है जो हर नाप से परे थे।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "Amitavikrama, He whose strides (as Trivikrama) were beyond measure", "hi": "वामनावतार में पृथ्वी नापते समय अत्यन्त विस्तृत पैर रखनेवाले"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 516 ('Or whose steps were immeasurable (during the Trivik- rama incarnation)'); swami-krishnananda-vishnu-sahasranama name 516 ('One whose three strides were limitless'); gita-press-vishnu-sahasranama-hindi name 516. The traditional explanation."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-mukunda", "mw-muku", "mw-amitavikrama", "mw-amita", "mw-vikrama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w5": {
+   "compound": "c4",
+   "padaccheda": [{"sa": "अम्भोनिधिः", "iast": "ambhonidhiḥ"}, {"sa": "अनन्तात्मा", "iast": "anantātmā"}],
+   "sandhi": [
+    {
+     "name": "rutva + utva + guṇa",
+     "rule": "as + voiced consonant → o",
+     "explanation": {
+      "en": "Inside the name, the final -as of ambhas becomes o before the n of nidhi: ambhas + nidhi → ambhonidhi.",
+      "hi": "नाम के भीतर अम्भस् का अन्तिम '-अस्' आगे के 'न' (निधि) से पहले 'ओ' बन जाता है: अम्भस् + निधि → अम्भोनिधि।"
+     }
+    },
+    {
+     "name": "rutva",
+     "rule": "iḥ + vowel → ir",
+     "explanation": {
+      "en": "The final ḥ of nidhiḥ becomes r before the a of anantātmā: ambhonidhiḥ + anantātmā → ambhonidhir anantātmā.",
+      "hi": "निधिः का अन्तिम 'ः' आगे के 'अ' (अनन्तात्मा) से पहले 'र्' बन जाता है: अम्भोनिधिः + अनन्तात्मा → अम्भोनिधिरनन्तात्मा।"
+     }
+    },
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + ā → ā",
+     "explanation": {
+      "en": "Inside the name, the a of ananta and the ā of ātman merge into one long ā: ananta + ātmā → anantātmā.",
+      "hi": "नाम के भीतर अनन्त का 'अ' और आत्मा का 'आ' मिलकर एक दीर्घ 'आ' बन जाते हैं: अनन्त + आत्मा → अनन्तात्मा।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "अम्भस्",
+     "iast": "ambhas",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अम्भस्", "iast": "ambhas"},
+     "sense": {"dict": "mw", "headword": "ambhas", "gloss": "water, the celestial waters"},
+     "meaning": {"en": "water", "hi": "जल"}
+    },
+    {
+     "sa": "निधि",
+     "iast": "nidhi",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "prefixes": ["ni"], "gloss": {"en": "to put down, to store", "hi": "रखना"}},
+     "formation": "ni + √dhā + ki",
+     "sense": {"dict": "mw", "headword": "nidhi", "gloss": "a place for deposits or storing up, a receptacle"},
+     "meaning": {"en": "store", "hi": "भण्डार"}
+    },
+    {
+     "sa": "अनन्त",
+     "iast": "ananta",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "अनन्त", "iast": "ananta"},
+     "sense": {"dict": "mw", "headword": "ananta", "gloss": "endless, boundless, eternal, infinite"},
+     "meaning": {"en": "endless", "hi": "अनन्त"}
+    },
+    {
+     "sa": "आत्मन्",
+     "iast": "ātman",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+     "sense": {"dict": "mw", "headword": "ātman", "gloss": "the soul, principle of life and sensation"},
+     "meaning": {"en": "Self", "hi": "आत्मा"}
+    }
+   ],
+   "meaning": {
+    "en": "Ambhonidhi, the Ocean, and Anantātmā, He whose Self has no end, i.e. Viṣṇu",
+    "hi": "अम्भोनिधि, समुद्र, और अनन्तात्मा, जिनकी आत्मा अनन्त है, अर्थात् विष्णु"
+   },
+   "literal": {"en": "the store of waters; He whose Self is endless", "hi": "जल का भण्डार; जिनकी आत्मा अनन्त है"},
+   "epithet": true,
+   "notes": {
+    "en": "Two names in one written word: ambhonidhiḥ (517) and anantātmā (518).",
+    "hi": "एक लिखे शब्द में दो नाम: अम्भोनिधिः (५१७) और अनन्तात्मा (५१८)।"
+   },
+   "aside": {
+    "en": "*Ambhas* is water, *nidhi* a store ([verse 4](#v4-a2)): the ocean. *Ambhas* also names, together, gods, men, ancestors and asuras, so tradition hears 'He in whom all beings dwell'.",
+    "hi": "*अम्भस्* यानी जल, *निधि* यानी भण्डार ([श्लोक ४](#v4-a2)): समुद्र। *अम्भस्* देवता, मनुष्य, पितर और असुर, इन सबका साझा नाम भी है, इसलिए परम्परा यहाँ 'जिनमें सब प्राणी बसते हैं' सुनती है।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "Ambhonidhi, the One in whom gods, men, ancestors and asuras all dwell", "hi": "जिनमें देवता, मनुष्य, पितर और असुर सब निवास करते हैं"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 517 ('The resting place of Devas and others', citing Tai. Br. 2-3-8; 'or the ocean'); swami-krishnananda-vishnu-sahasranama name 517; plural sense of ambhas in mw-ambhas. The traditional explanation."
+    },
+    {
+     "reading": {"en": "Anantātmā, He who is in the form of Ananta (Ādiśeṣa)", "hi": "अनन्त (आदिशेष) के रूप वाले"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 518, the later 'Vya.' gloss ('He is in the form of Ananta (Adisesha)'); Śaṅkara's own gloss is 'unlimited by Space, Time and Substance'."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-ambhonidhi", "mw-ambhas", "mw-nidhi", "mw-anantatman", "mw-ananta", "mw-atman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  },
+  "w6": {
+   "compound": "c5",
+   "padaccheda": [{"sa": "महोदधिशयः", "iast": "mahodadhiśayaḥ"}, {"sa": "अन्तकः", "iast": "antakaḥ"}],
+   "sandhi": [
+    {
+     "name": "guṇa",
+     "rule": "ā + u → o",
+     "explanation": {
+      "en": "Inside the name, the ā of mahā and the u of udadhi merge into o: mahā + udadhi → mahodadhi.",
+      "hi": "नाम के भीतर महा का 'आ' और उदधि का 'उ' मिलकर 'ओ' बन जाते हैं: महा + उदधि → महोदधि।"
+     }
+    },
+    {
+     "name": "utva + guṇa + pūrvarūpa",
+     "rule": "aḥ + a → o + ऽ",
+     "explanation": {
+      "en": "The final -aḥ of mahodadhiśayaḥ becomes o before the a of antakaḥ, and that a then merges into the o, marked in writing by ऽ: mahodadhiśayaḥ + antakaḥ → mahodadhiśayo'ntakaḥ.",
+      "hi": "महोदधिशयः का अन्तिम '-अः' आगे के 'अ' (अन्तकः) से पहले 'ओ' बन जाता है, और वह 'अ' फिर 'ओ' में मिल जाता है, जिसे लिखने में ऽ से दिखाते हैं: महोदधिशयः + अन्तकः → महोदधिशयोऽन्तकः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "महा",
+     "iast": "mahā",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+     "formation": "mahat takes the form mahā at the start of a compound",
+     "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+     "meaning": {"en": "great", "hi": "महान"}
+    },
+    {
+     "sa": "उदधि",
+     "iast": "udadhi",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "उदधि", "iast": "udadhi"},
+     "sense": {"dict": "mw", "headword": "udadhi", "gloss": "'water-receptacle', a cloud; river, sea; the ocean"},
+     "meaning": {"en": "ocean", "hi": "सागर"}
+    },
+    {
+     "sa": "शय",
+     "iast": "śaya",
+     "pos": "adjective",
+     "root": {"kind": "dhatu", "sa": "शी", "iast": "śī", "gana": 2, "gloss": {"en": "to lie, to rest", "hi": "लेटना, सोना"}},
+     "formation": "√śī + ac (one who lies)",
+     "sense": {"dict": "mw", "headword": "śaya", "gloss": "lying, sleeping, resting, abiding"},
+     "meaning": {"en": "lying", "hi": "शयन करनेवाले"}
+    },
+    {
+     "sa": "अन्तक",
+     "iast": "antaka",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "अन्तक", "iast": "antaka"},
+     "sense": {"dict": "mw", "headword": "antaka", "gloss": "making an end, causing death; death"},
+     "meaning": {"en": "ender", "hi": "अन्त करनेवाले"}
+    }
+   ],
+   "meaning": {
+    "en": "Mahodadhiśaya, He who lies on the great ocean, and Antaka, the Ender, i.e. Viṣṇu",
+    "hi": "महोदधिशय, महासागर पर शयन करनेवाले, और अन्तक, अन्त करनेवाले, अर्थात् विष्णु"
+   },
+   "epithet": true,
+   "notes": {
+    "en": "Two names in one written word: mahodadhiśayaḥ (519) and antakaḥ (520).",
+    "hi": "एक लिखे शब्द में दो नाम: महोदधिशयः (५१९) और अन्तकः (५२०)।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "Mahodadhiśaya, He who lies on the waters of the world's dissolution", "hi": "प्रलयकाल के महान समुद्र में शयन करनेवाले"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 519 ('When having disintegrated everything he reduces them into homogeneity and reclines on the primeval waters'); swami-krishnananda-vishnu-sahasranama name 519; gita-press-vishnu-sahasranama-hindi name 519. The traditional explanation."
+    },
+    {
+     "reading": {"en": "Antaka, Death, who brings all beings to their end", "hi": "प्राणियों का संहार करनेवाले मृत्युस्वरूप"},
+     "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya name 520 ('The Death ... As He brings about the end of all'); swami-krishnananda-vishnu-sahasranama name 520; gita-press-vishnu-sahasranama-hindi name 520; mw-antaka 'death, Yama'."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-mahodadhi", "mw-mahat", "mw-udadhi", "mw-shaya", "mw-antaka", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-05", "by": "ai", "action": "Drafted from evidence pack."}]}
+}

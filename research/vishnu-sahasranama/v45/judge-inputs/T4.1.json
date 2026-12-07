@@ -1,0 +1,644 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-adi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ādi' (SLP1 key: Adi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Adi"
+   },
+   {
+    "id": "mw-ja",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ja' (SLP1 key: ja)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ja"
+   },
+   {
+    "id": "mw-ji",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ji' (SLP1 key: ji)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ji"
+   },
+   {
+    "id": "mw-jan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jan' (SLP1 key: jan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jan"
+   },
+   {
+    "id": "mw-punar",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'punar' (SLP1 key: punar)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=punar"
+   },
+   {
+    "id": "mw-jagat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jagat' (SLP1 key: jagat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jagat"
+   },
+   {
+    "id": "mw-vishva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśva' (SLP1 key: viSva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSva"
+   },
+   {
+    "id": "mw-vishvayoni",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśvayoni' (SLP1 key: viSvayoni)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSvayoni"
+   },
+   {
+    "id": "mw-vasu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vasu' (SLP1 key: vasu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vasu"
+   },
+   {
+    "id": "mw-yoni",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yoni' (SLP1 key: yoni)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yoni"
+   },
+   {
+    "id": "mw-bhojana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhojana' (SLP1 key: Bojana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Bojana"
+   },
+   {
+    "id": "mw-bhrajishnu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhrājiṣṇu' (SLP1 key: BrAjizRu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BrAjizRu"
+   },
+   {
+    "id": "mw-jagadadija",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jagadādija' (SLP1 key: jagadAdija)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jagadAdija"
+   },
+   {
+    "id": "mw-punarvasu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'punarvasu' (SLP1 key: punarvasu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=punarvasu"
+   },
+   {
+    "id": "mw-sahishnu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sahiṣṇu' (SLP1 key: sahizRu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sahizRu"
+   },
+   {
+    "id": "mw-agha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'agha' (SLP1 key: aGa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aGa"
+   },
+   {
+    "id": "mw-anagha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anagha' (SLP1 key: anaGa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anaGa"
+   },
+   {
+    "id": "mw-bhoktr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhoktṛ' (SLP1 key: Boktf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Boktf"
+   },
+   {
+    "id": "mw-jetr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jetṛ' (SLP1 key: jetf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jetf"
+   },
+   {
+    "id": "mw-vijaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vijaya' (SLP1 key: vijaya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vijaya"
+   },
+   {
+    "id": "mw-bhraj",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhrāj' (SLP1 key: BrAj)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BrAj"
+   },
+   {
+    "id": "mw-bhuj",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhuj' (SLP1 key: Buj)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Buj"
+   },
+   {
+    "id": "mw-sah",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sah' (SLP1 key: sah)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sah"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v45",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "भ्राजिष्णुर्भोजनं", "iast": "bhrājiṣṇurbhojanaṃ"}, {"id": "w2", "text": "भोक्ता", "iast": "bhoktā"}, {"id": "w3", "text": "सहिष्णुर्जगदादिजः", "iast": "sahiṣṇurjagadādijaḥ"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "अनघो", "iast": "anagho"},
+     {"id": "w5", "text": "विजयो", "iast": "vijayo"},
+     {"id": "w6", "text": "जेता", "iast": "jetā"},
+     {"id": "w7", "text": "विश्वयोनिः", "iast": "viśvayoniḥ"},
+     {"id": "w8", "text": "पुनर्वसुः", "iast": "punarvasuḥ"}
+    ],
+    "end": "॥ ४५ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "भ्राजिष्णुः", "iast": "bhrājiṣṇuḥ"}, {"sa": "भोजनम्", "iast": "bhojanam"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + bh → r + bh",
+      "explanation": {
+       "en": "The final ḥ of bhrājiṣṇuḥ becomes r before the bh of bhojanam: bhrājiṣṇuḥ + bhojanam → bhrājiṣṇurbhojanam.",
+       "hi": "भ्राजिष्णुः का अन्तिम 'ः' आगे के 'भ' के कारण 'र्' बन जाता है: भ्राजिष्णुः + भोजनम् → भ्राजिष्णुर्भोजनम्।"
+      }
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of bhojanam becomes ṃ before the bh of bhoktā (next word): bhojanam + bhoktā → bhojanaṃ bhoktā.",
+       "hi": "भोजनम् का अन्तिम 'म्' आगे के 'भ' (भोक्ता) के कारण अनुस्वार बन जाता है: भोजनम् + भोक्ता → भोजनं भोक्ता।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "भ्राजिष्णु",
+      "iast": "bhrājiṣṇu",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "भ्राज्", "iast": "bhrāj", "gana": 1, "gloss": {"en": "to shine", "hi": "चमकना"}},
+      "formation": "√bhrāj + iṣṇuc (given to doing)",
+      "sense": {"dict": "mw", "headword": "bhrājiṣṇu", "gloss": "shining, splendid, radiant"},
+      "meaning": {"en": "shining", "hi": "दीप्तिमान"}
+     },
+     {
+      "sa": "भोजन",
+      "iast": "bhojana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "भुज्", "iast": "bhuj", "gana": 7, "gloss": {"en": "to enjoy, to eat", "hi": "भोगना, खाना"}},
+      "formation": "√bhuj + lyuṭ (-ana)",
+      "sense": {"dict": "mw", "headword": "bhojana", "gloss": "a meal, food; anything enjoyed or used"},
+      "meaning": {"en": "food", "hi": "भोजन"}
+     }
+    ],
+    "meaning": {"en": "the Shining One; the Food (two names, i.e. of the Lord)", "hi": "दीप्तिमान; भोजन (दो नाम, अर्थात् भगवान् के)"},
+    "epithet": true,
+    "notes": {
+     "en": "One written word holding two names: bhrājiṣṇuḥ 'the Shining One' and bhojanam 'food'. The second keeps its own neuter form while standing beside the other names of the Lord.",
+     "hi": "एक लिखित शब्द में दो नाम: भ्राजिष्णुः 'दीप्तिमान' और भोजनम् 'भोजन'। दूसरा नाम अपना अलग रूप रखते हुए भी भगवान् के बाकी नामों के साथ खड़ा है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Food: Prakṛti or Māyā, what is there to be enjoyed", "hi": "भोजन: प्रकृति या माया, जो भोगने योग्य है"},
+      "note": "sastry-1927 (Śaṅkara, name 142) and swami-krishnananda read bhojanam as Prakṛti/Māyā, the object of enjoyment."
+     },
+     {
+      "reading": {"en": "the deathless nectar the wise enjoy", "hi": "ज्ञानियों द्वारा भोगने योग्य अमृतस्वरूप"},
+      "note": "gita-press Hindi gloss on name 142; compare the Vya. note in sastry-1927 citing 'He is indeed the Rasa'."
+     },
+     {
+      "reading": {"en": "the One who is pure light", "hi": "एकरस प्रकाशस्वरूप"},
+      "note": "Śaṅkara (sastry-1927, name 141): 'the very essence of light'; gita-press: एकरस प्रकाशस्वरूप; swami-krishnananda: pure luminosity."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-bhrajishnu", "mw-bhraj", "mw-bhojana", "mw-bhuj", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "भोक्ता", "iast": "bhoktā"}],
+    "components": [
+     {
+      "sa": "भोक्तृ",
+      "iast": "bhoktṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भुज्", "iast": "bhuj", "gana": 7, "gloss": {"en": "to enjoy, to eat", "hi": "भोगना, खाना"}},
+      "formation": "√bhuj + tṛc (the doer)",
+      "sense": {"dict": "mw", "headword": "bhoktṛ", "gloss": "one who enjoys or eats, enjoyer, eater"},
+      "meaning": {"en": "eater", "hi": "भोक्ता"}
+     }
+    ],
+    "meaning": {"en": "the Eater, the One who enjoys, i.e. the Lord", "hi": "भोक्ता, भोगने वाले, अर्थात् भगवान्"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the Puruṣa who enjoys Prakṛti", "hi": "पुरुष-रूप से प्रकृति को भोगने वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 143): 'As Purusha he enjoys'; swami-krishnananda: 'He who enjoys Prakṛti'; gita-press: पुरुषरूपसे भोक्ता."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-bhoktr", "mw-bhuj", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "सहिष्णुः", "iast": "sahiṣṇuḥ"}, {"sa": "जगत्", "iast": "jagat"}, {"sa": "आदि", "iast": "ādi"}, {"sa": "जः", "iast": "jaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + j → r + j",
+      "explanation": {
+       "en": "The final ḥ of sahiṣṇuḥ becomes r before the j of jagat: sahiṣṇuḥ + jagat… → sahiṣṇurjagat….",
+       "hi": "सहिष्णुः का अन्तिम 'ः' आगे के 'ज' के कारण 'र्' बन जाता है: सहिष्णुः + जगत्… → सहिष्णुर्जगत्…।"
+      }
+     },
+     {
+      "name": "jaśtva",
+      "rule": "t + vowel → d + vowel",
+      "explanation": {"en": "The final t of jagat becomes d before the ā of ādi: jagat + ādi → jagadādi.", "hi": "जगत् का अन्तिम 'त्' आगे के स्वर 'आ' के कारण 'द्' बन जाता है: जगत् + आदि → जगदादि।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "सहिष्णु",
+      "iast": "sahiṣṇu",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "सह्", "iast": "sah", "gana": 1, "gloss": {"en": "to bear, to endure", "hi": "सहना"}},
+      "formation": "√sah + iṣṇuc (given to doing)",
+      "sense": {"dict": "mw", "headword": "sahiṣṇu", "gloss": "patient, forbearing; bearing, enduring"},
+      "meaning": {"en": "patient", "hi": "सहनशील"}
+     },
+     {
+      "sa": "जगत्",
+      "iast": "jagat",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "जगत्", "iast": "jagat"},
+      "sense": {"dict": "mw", "headword": "jagat", "gloss": "the world"},
+      "meaning": {"en": "world", "hi": "जगत्"}
+     },
+     {
+      "sa": "आदि",
+      "iast": "ādi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+      "sense": {"dict": "mw", "headword": "ādi", "gloss": "beginning, commencement"},
+      "meaning": {"en": "beginning", "hi": "आरम्भ"}
+     },
+     {
+      "sa": "ज",
+      "iast": "ja",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "जन्म लेना"}},
+      "formation": "√jan + ḍa (born)",
+      "sense": {"dict": "mw", "headword": "ja", "gloss": "born or descended from, born or produced in or at"},
+      "meaning": {"en": "born", "hi": "जन्मा"}
+     }
+    ],
+    "meaning": {"en": "the Patient One; the One born at the beginning of the world (two names, i.e. of the Lord)", "hi": "सहनशील; जगत् के आदि में जन्मे (दो नाम, अर्थात् भगवान् के)"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one written word: sahiṣṇuḥ 'patient, enduring', and jagad-ādi-jaḥ 'born at the world's beginning'. The root of sahiṣṇu, sah, means both to bear and to overcome.",
+     "hi": "एक लिखित शब्द में दो नाम: सहिष्णुः 'सहनशील', और जगदादिजः 'जगत् के आरम्भ में जन्मे'। सहिष्णु की धातु सह् का अर्थ सहना भी है और जीतना भी।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the One who subdues demons such as Hiraṇyākṣa", "hi": "हिरण्याक्ष आदि असुरों को दबाने वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 144) and swami-krishnananda; MW sah also means 'to overcome, vanquish'."
+     },
+     {
+      "reading": {"en": "He who appears first as Hiraṇyagarbha when the world begins", "hi": "जगत् के आदि में हिरण्यगर्भ-रूप से स्वयं उत्पन्न होने वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 145), swami-krishnananda, gita-press."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-sahishnu",
+     "mw-sah",
+     "mw-jagadadija",
+     "mw-jagat",
+     "mw-adi",
+     "mw-ja",
+     "mw-jan",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   },
+   "w4": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "अन्", "iast": "an"}, {"sa": "अघः", "iast": "aghaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "-aḥ becomes -o before the v of vijayaḥ (next word): anaghaḥ + vijayaḥ → anagho vijayaḥ.", "hi": "'-अः' आगे के 'व' (विजयः) के कारण 'ओ' बन जाता है: अनघः + विजयः → अनघो विजयः।"}
+     }
+    ],
+    "components": [
+     {"sa": "अन्", "iast": "an", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"}, "meaning": {"en": "without", "hi": "रहित"}},
+     {
+      "sa": "अघ",
+      "iast": "agha",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अघ", "iast": "agha"},
+      "sense": {"dict": "mw", "headword": "agha", "gloss": "sin, impurity"},
+      "meaning": {"en": "sin", "hi": "पाप"}
+     }
+    ],
+    "meaning": {"en": "the Sinless One, i.e. the Lord", "hi": "निष्पाप, अर्थात् भगवान्"},
+    "literal": {"en": "He who has no sin", "hi": "जिनमें कोई पाप नहीं"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "untouched by sin even while living in the world", "hi": "संसार में रहते हुए भी पाप से अछूते"}, "note": "Vya. note in sastry-1927 (name 146), a later commentator, not Śaṅkara."}],
+    "confidence": "medium",
+    "sources": ["mw-anagha", "mw-agha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "विजयः", "iast": "vijayaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "-aḥ becomes -o before the j of jetā (next word): vijayaḥ + jetā → vijayo jetā.", "hi": "'-अः' आगे के 'ज' (जेता) के कारण 'ओ' बन जाता है: विजयः + जेता → विजयो जेता।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "विजय",
+      "iast": "vijaya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "जि", "iast": "ji", "gana": 1, "prefixes": ["vi"], "gloss": {"en": "to win", "hi": "जीतना"}},
+      "formation": "vi + √ji + ac",
+      "sense": {"dict": "mw", "headword": "vijaya", "gloss": "victory, conquest, triumph, superiority"},
+      "meaning": {"en": "victory", "hi": "विजय"}
+     }
+    ],
+    "meaning": {"en": "Victory, i.e. the Lord as victory itself", "hi": "विजय, अर्थात् स्वयं विजय-रूप भगवान्"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the One who excels all in wisdom, detachment and greatness", "hi": "ज्ञान, वैराग्य और ऐश्वर्य आदि गुणों में सबसे बढ़कर"},
+      "note": "sastry-1927 (Śaṅkara, name 147) and gita-press; swami-krishnananda: mastery over the whole universe."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-vijaya", "mw-ji", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "जेता", "iast": "jetā"}],
+    "components": [
+     {
+      "sa": "जेतृ",
+      "iast": "jetṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "जि", "iast": "ji", "gana": 1, "gloss": {"en": "to win", "hi": "जीतना"}},
+      "formation": "√ji + tṛc (the doer)",
+      "sense": {"dict": "mw", "headword": "jetṛ", "gloss": "victorious, triumphant, conqueror"},
+      "meaning": {"en": "winner", "hi": "जेता"}
+     }
+    ],
+    "meaning": {"en": "the Winner, i.e. the Lord", "hi": "जेता, जीतने वाले, अर्थात् भगवान्"},
+    "epithet": true,
+    "aside": {
+     "en": "Right after *vijaya*, 'victory', comes *jetā*, 'the one who wins': the deed and the doer side by side, just as food and eater stood together in the first line.",
+     "hi": "*विजय* के ठीक बाद *जेता*, 'जीतने वाला': काम और करने वाला साथ-साथ, जैसे पहली पंक्ति में भोजन और भोक्ता साथ खड़े थे।"
+    },
+    "alternatives": [{"reading": {"en": "by His very nature, the winner over all beings", "hi": "स्वभाव से ही समस्त भूतों को जीतने वाले"}, "note": "sastry-1927 (Śaṅkara, name 148), swami-krishnananda, gita-press."}],
+    "confidence": "high",
+    "sources": ["mw-jetr", "mw-ji", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "विश्व", "iast": "viśva"}, {"sa": "योनिः", "iast": "yoniḥ"}],
+    "components": [
+     {
+      "sa": "विश्व",
+      "iast": "viśva",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "विश्व", "iast": "viśva"},
+      "sense": {"dict": "mw", "headword": "viśva", "gloss": "all, whole, entire, universal"},
+      "meaning": {"en": "universe", "hi": "विश्व"}
+     },
+     {
+      "sa": "योनि",
+      "iast": "yoni",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "योनि", "iast": "yoni"},
+      "sense": {"dict": "mw", "headword": "yoni", "gloss": "place of birth, source, origin"},
+      "meaning": {"en": "source", "hi": "उद्गम"}
+     }
+    ],
+    "meaning": {"en": "the Source of the universe, i.e. the Lord", "hi": "विश्व के उद्गम, अर्थात् भगवान्"},
+    "epithet": true,
+    "aside": {
+     "en": "This name came once already, in [verse 42](#verse-42). *Yoni* is a womb, a birthplace: the universe is born from Him.",
+     "hi": "यह नाम पहले भी आ चुका है, [श्लोक ४२](#verse-42) में। *योनि* यानी गर्भ, जन्म-स्थान: विश्व उन्हीं से जन्म लेता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who has the universe as His womb; the cause of all", "hi": "प्रकृतिस्वरूप; सबके कारण"},
+      "note": "sastry-1927 (Śaṅkara, name 149): 'Having the Universe as His womb… Or he who is the all-cause'; gita-press: प्रकृतिस्वरूप."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-vishvayoni", "mw-vishva", "mw-yoni", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "पुनर्", "iast": "punar"}, {"sa": "वसुः", "iast": "vasuḥ"}],
+    "components": [
+     {
+      "sa": "पुनर्",
+      "iast": "punar",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "पुनर्", "iast": "punar"},
+      "sense": {"dict": "mw", "headword": "punar", "gloss": "again, once more"},
+      "meaning": {"en": "again", "hi": "फिर"}
+     },
+     {
+      "sa": "वसु",
+      "iast": "vasu",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "वसु", "iast": "vasu"},
+      "sense": {"dict": "mw", "headword": "vasu", "gloss": "wealth, goods, riches"},
+      "meaning": {"en": "wealth", "hi": "धन"}
+     }
+    ],
+    "meaning": {"en": "Punarvasu, the One whose wealth comes again, i.e. the Lord", "hi": "पुनर्वसु, जिनका धन फिर-फिर लौटता है, अर्थात् भगवान्"},
+    "literal": {"en": "again-wealth", "hi": "फिर-धन"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the One who dwells again and again in bodies, as the self that knows the body", "hi": "बार-बार शरीरों में आत्मा-रूप से बसने वाले"},
+      "note": "sastry-1927 (Śaṅkara, name 150), swami-krishnananda, gita-press."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-punarvasu", "mw-punar", "mw-vasu", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "भ्राजिष्णुः",
+    "iast": "bhrājiṣṇuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "भ्राजिष्णु", "iast": "bhrājiṣṇu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "भोजनम्",
+    "iast": "bhojanam",
+    "morph": {"type": "subanta", "stem": {"sa": "भोजन", "iast": "bhojana"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "भोक्ता",
+    "iast": "bhoktā",
+    "morph": {"type": "subanta", "stem": {"sa": "भोक्तृ", "iast": "bhoktṛ"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "सहिष्णुः",
+    "iast": "sahiṣṇuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सहिष्णु", "iast": "sahiṣṇu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w3"],
+    "sa": "जगदादिजः",
+    "iast": "jagadādijaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "जगदादिज", "iast": "jagadādija"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w4"],
+    "sa": "अनघः",
+    "iast": "anaghaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अनघ", "iast": "anagha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w5"],
+    "sa": "विजयः",
+    "iast": "vijayaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "विजय", "iast": "vijaya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "जेता",
+    "iast": "jetā",
+    "morph": {"type": "subanta", "stem": {"sa": "जेतृ", "iast": "jetṛ"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "विश्वयोनिः",
+    "iast": "viśvayoniḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "विश्वयोनि", "iast": "viśvayoni"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w8"],
+    "sa": "पुनर्वसुः",
+    "iast": "punarvasuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "पुनर्वसु", "iast": "punarvasu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w3"],
+    "iast": "jagad-ādi-ja",
+    "type": "upapada",
+    "structure": "((jagat-ādi)-ja)",
+    "vigraha": "जगतः आदौ जायते इति जगदादिजः",
+    "meaning": {"en": "born at the beginning of the world", "hi": "जगत् के आदि में जन्म लेने वाला"}
+   },
+   "c2": {"members": ["w4"], "iast": "an-agha", "type": "bahuvrīhi", "subtype": "nañ", "vigraha": "न विद्यते अघं यस्य सः", "meaning": {"en": "He who has no sin", "hi": "जिनमें कोई पाप नहीं"}},
+   "c3": {"members": ["w7"], "iast": "viśva-yoni", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "विश्वस्य योनिः", "meaning": {"en": "the source of the universe", "hi": "विश्व का उद्गम"}},
+   "c4": {"members": ["w8"], "iast": "punar-vasu", "type": "bahuvrīhi", "vigraha": "पुनः वसु यस्य सः", "meaning": {"en": "He whose wealth comes again", "hi": "जिनका धन फिर-फिर लौट आता है"}}
+  }
+ }
+}

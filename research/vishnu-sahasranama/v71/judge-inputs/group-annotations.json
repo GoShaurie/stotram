@@ -1,0 +1,578 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-para",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'para' (SLP1 key: para)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=para"
+   },
+   {
+    "id": "mw-parama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'parama' (SLP1 key: parama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=parama"
+   },
+   {
+    "id": "mw-shubha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śubha' (SLP1 key: SuBa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SuBa"
+   },
+   {
+    "id": "mw-ikshana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'īkṣaṇa' (SLP1 key: IkzaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=IkzaRa"
+   },
+   {
+    "id": "mw-dhruva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhruva' (SLP1 key: Druva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Druva"
+   },
+   {
+    "id": "mw-da",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'da' (SLP1 key: da)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=da"
+   },
+   {
+    "id": "mw-pushta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'puṣṭa' (SLP1 key: puzwa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=puzwa"
+   },
+   {
+    "id": "mw-samsthana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'saṃsthāna' (SLP1 key: saMsTAna)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=saMsTAna"
+   },
+   {
+    "id": "mw-shubhekshana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śubhekṣaṇa' (SLP1 key: SuBekzaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SuBekzaRa"
+   },
+   {
+    "id": "mw-tushta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tuṣṭa' (SLP1 key: tuzwa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tuzwa"
+   },
+   {
+    "id": "mw-vyavasthana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vyavasthāna' (SLP1 key: vyavasTAna)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vyavasTAna"
+   },
+   {
+    "id": "mw-rddhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ṛddhi' (SLP1 key: fdDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=fdDi"
+   },
+   {
+    "id": "mw-spashta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'spaṣṭa' (SLP1 key: spazwa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=spazwa"
+   },
+   {
+    "id": "mw-sthana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sthāna' (SLP1 key: sTAna)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sTAna"
+   },
+   {
+    "id": "mw-vyavasaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vyavasāya' (SLP1 key: vyavasAya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vyavasAya"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v71",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "व्यवसायो", "iast": "vyavasāyo"},
+     {"id": "w2", "text": "व्यवस्थानः", "iast": "vyavasthānaḥ"},
+     {"id": "w3", "text": "संस्थानः", "iast": "saṃsthānaḥ"},
+     {"id": "w4", "text": "स्थानदो", "iast": "sthānado"},
+     {"id": "w5", "text": "ध्रुवः", "iast": "dhruvaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "परर्द्धिः", "iast": "pararddhiḥ"},
+     {"id": "w7", "text": "परमस्पष्टस्तुष्टः", "iast": "paramaspaṣṭastuṣṭaḥ"},
+     {"id": "w8", "text": "पुष्टः", "iast": "puṣṭaḥ"},
+     {"id": "w9", "text": "शुभेक्षणः", "iast": "śubhekṣaṇaḥ"}
+    ],
+    "end": "॥ ७१ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w4", "w5"],
+    "kind": "context",
+    "body": {
+     "en": "Two names side by side: *Sthānada*, 'the Giver of place', and *Dhruva*, 'the Steadfast'. *Sthāna* is a place to stand, and also a rank or station. The traditional explanation says He gives every being its station by its own deeds, and names Dhruva first: the one who reached a state few others reach, and who shines as the pole star (see [verse 35](#v35-a3)). Then the next name turns the word on Him: He is *Dhruva* too, the One who never moves.",
+     "hi": "दो नाम साथ-साथ: *स्थानद*, 'स्थान देने वाले', और *ध्रुव*, 'अटल'। *स्थान* खड़े होने की जगह है, और पद या ओहदा भी। परम्परागत व्याख्या कहती है कि वे हर प्राणी को उसके कर्मों के अनुसार उसका पद देते हैं, और सबसे पहले ध्रुव का नाम लेती है: जिन्होंने वह पद पाया जो दूसरों के लिए दुर्लभ है, और जो ध्रुवतारा बनकर चमकते हैं (देखें [श्लोक ३५](#v35-a3))। फिर अगला नाम यही शब्द उन्हीं पर रखता है: वे स्वयं *ध्रुव* हैं, जो कभी नहीं डिगते।"
+    },
+    "citations": [
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 387, Sthanadah", "quote": "In Dhruva and others according to their Karma."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 388, Dhruvah (Vya.)", "quote": "Dhruva attained the state which it is very difficult for others to reach."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name meaning ३८७", "quote": "स्थानदः-"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "name 387", "quote": "One who gives their particular status to persons like Dhruva according to their Karma."},
+     {"source": "mw-sthana", "locator": "MW sthāna, p. 1263,1", "quote": "station, rank, office, appointment, dignity, degree"},
+     {"source": "mw-dhruva", "locator": "MW dhruva, p. 521,3", "quote": "the polar star"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w7"],
+    "kind": "variant",
+    "body": {
+     "en": "Where the words break changes the names. Most texts read *paramaspaṣṭaḥ* as one name, 'the Clear beyond all', followed by *tuṣṭaḥ*, 'the Content'. The critical edition of the Mahābhārata reads *paramaḥ spaṣṭaḥ*: two names, 'the Highest' and 'the Clear'. The traditional count keeps one name and explains it: He is supremely plain because He is pure knowledge and needs nothing else to be complete, and in His descents He stands openly before every eye.",
+     "hi": "शब्द कहाँ टूटते हैं, इससे नाम बदल जाते हैं। अधिकांश पाठ *परमस्पष्टः* को एक नाम मानते हैं, 'परम स्पष्ट', जिसके बाद *तुष्टः*, 'सन्तुष्ट' आता है। महाभारत का समीक्षित संस्करण *परमः स्पष्टः* पढ़ता है: दो नाम, 'सर्वोच्च' और 'स्पष्ट'। परम्परागत गिनती इसे एक ही नाम मानकर समझाती है: वे ज्ञान-स्वरूप हैं और पूर्ण होने के लिए किसी पर निर्भर नहीं, इसलिए परम स्पष्ट हैं; और अवतार में वे सबकी आँखों के सामने प्रकट होते हैं।"
+    },
+    "citations": [
+     {"source": "mbh-critical-edition-13-135", "locator": "13,135.055c", "quote": "pararddhiḥ paramaḥ spaṣṭas tuṣṭaḥ puṣṭaḥ śubhekṣaṇaḥ"},
+     {"source": "mbh-kumbhakonam-13-254", "locator": "13.254.57", "quote": "परर्द्धिः परमस्पष्टस्तुष्टः पुष्टः शुभेक्षणः।।"},
+     {"source": "wikisource-vishnu-sahasranama-stotram", "locator": "name-śloka ४२", "quote": "परर्द्धिः परमस्पष्टस्तुष्टः पुष्टः शुभेक्षणः॥४२॥"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 42", "quote": "pararddhiḥ paramaspaṣṭas tuṣṭaḥ puṣṭaḥ śubhekṣaṇaḥ. (42)"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 390, Paramaspashtah", "quote": "Being dependent on none for perfection and being pure wisdom."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name meaning ३९०", "quote": "ज्ञानस्वरूप होनेसे परम स्पष्टरूप, अवतार-विग्रहमें सबके"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w9"],
+    "kind": "theology",
+    "body": {
+     "en": "*Śubha* is good, bright, lucky; *īkṣaṇa* is a look, and also the eye. So *Śubhekṣaṇa* is the One whose glance is a blessing. Tradition spells out what that one look does: it frees those who seek freedom, gives enjoyment to those who want it, clears every doubt, burns away past deeds and cuts the knots of the heart, the knots the Upaniṣad says are broken apart.",
+     "hi": "*शुभ* यानी अच्छा, उजला, मंगलमय; *ईक्षण* यानी दृष्टि, और आँख भी। तो *शुभेक्षण* वे हैं जिनकी दृष्टि ही आशीर्वाद है। परम्परा बताती है कि वह एक दृष्टि क्या करती है: मुक्ति चाहने वाले को मुक्ति देती है, भोग चाहने वाले को भोग, हर संशय मिटाती है, कर्मों को जला देती है और हृदय की गाँठें काट देती है, वही गाँठें जिनके टूटने की बात उपनिषद् कहता है।"
+    },
+    "citations": [
+     {"source": "mw-shubhekshana", "locator": "MW śubhekṣaṇa, p. 1083,3", "quote": "having auspicious or fair eyes"},
+     {"source": "mw-ikshana", "locator": "MW īkṣaṇa, p. 170,1", "quote": "a look, view, aspect sight"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 393, Subhekshanah", "quote": "removes all doubts, breaks all the knots of the heart, burns up all karma"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "name 393", "quote": "gives liberation to those who want Mokṣa and enjoyments to those who are after it"},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name meaning ३९३", "quote": "दर्शनमात्रसे कल्याण करनेवाले"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "Resolve itself,"},
+      {"refs": ["w2"], "text": "the Ground of all order,"},
+      {"refs": ["w3"], "text": "the final Resting-place,"},
+      {"refs": ["w4"], "text": "the Giver of place,"},
+      {"refs": ["w5"], "text": "the Steadfast;"}
+     ],
+     [
+      {"refs": ["w6"], "text": "the One whose riches are highest,"},
+      {"refs": ["w7"], "text": "the Clear beyond all, the Content,"},
+      {"refs": ["w8"], "text": "the Full,"},
+      {"refs": ["w9"], "text": "the One whose glance brings good."}
+     ]
+    ],
+    "bhavartha": "He is firm resolve itself, and all things keep their order in Him; in the end everything comes to rest in Him. He gives each one its place to stand, and He Himself never moves. His riches are the highest of all. He is clear beyond anything else, content and full, and His glance brings only good."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "दृढ़ निश्चय-स्वरूप,"},
+      {"refs": ["w2"], "text": "सारी व्यवस्था के आधार,"},
+      {"refs": ["w3"], "text": "अन्तिम आश्रय,"},
+      {"refs": ["w4"], "text": "स्थान देने वाले,"},
+      {"refs": ["w5"], "text": "अटल,"}
+     ],
+     [
+      {"refs": ["w6"], "text": "सबसे ऊँचे ऐश्वर्य वाले,"},
+      {"refs": ["w7"], "text": "परम स्पष्ट, सन्तुष्ट,"},
+      {"refs": ["w8"], "text": "परिपूर्ण"},
+      {"refs": ["w9"], "text": "और शुभ दृष्टि वाले"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "वे दृढ़ निश्चय-स्वरूप हैं, और सब कुछ उन्हीं में अपनी व्यवस्था पाता है; अन्त में सब उन्हीं में आकर ठहरता है। वे हर एक को उसका स्थान देते हैं, और स्वयं कभी नहीं डिगते। उनका ऐश्वर्य सबसे ऊँचा है। वे सबसे अधिक स्पष्ट हैं, सन्तुष्ट हैं, परिपूर्ण हैं, और उनकी दृष्टि केवल कल्याण करती है।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "व्यवसायः", "iast": "vyavasāyaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of vyavasāyaḥ becomes -o before the v of vyavasthānaḥ (next word): vyavasāyaḥ + vyavasthānaḥ → vyavasāyo vyavasthānaḥ.",
+       "hi": "व्यवसायः का अन्तिम '-अः' आगे के 'व' (व्यवस्थानः) के कारण '-ओ' बन जाता है: व्यवसायः + व्यवस्थानः → व्यवसायो व्यवस्थानः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "व्यवसाय",
+      "iast": "vyavasāya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "सो", "iast": "so", "gana": 4, "prefixes": ["vi", "ava"], "gloss": {"en": "to settle, to decide (with vi-ava)", "hi": "निश्चय करना"}},
+      "formation": "vi + ava + √so + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "vyavasāya", "gloss": "settled determination, resolve"},
+      "meaning": {"en": "resolve", "hi": "निश्चय"}
+     }
+    ],
+    "meaning": {"en": "Resolve itself, i.e. Viṣṇu", "hi": "दृढ़ निश्चय-स्वरूप, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who is pure knowledge", "hi": "ज्ञानमात्र-स्वरूप"},
+      "note": "Traditional explanation: sastry-1927 (name 384) 'Being of pure wisdom'; swami-krishnananda 'wholly of the nature of knowledge'; gita-press ज्ञानमात्रस्वरूप."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vyavasaya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "व्यवस्थानः", "iast": "vyavasthānaḥ"}],
+    "components": [
+     {
+      "sa": "व्यवस्थान",
+      "iast": "vyavasthāna",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "स्था", "iast": "sthā", "gana": 1, "prefixes": ["vi", "ava"], "gloss": {"en": "to stand, to be settled in order (with vi-ava)", "hi": "व्यवस्थित होना"}},
+      "formation": "vi + ava + √sthā + lyuṭ (-ana)",
+      "sense": {"dict": "mw", "headword": "vyavasthāna", "gloss": "regular arrangement or distribution"},
+      "meaning": {"en": "order", "hi": "व्यवस्था"}
+     }
+    ],
+    "meaning": {"en": "the Ground of all order, i.e. Viṣṇu, in whom everything keeps its set place", "hi": "सारी व्यवस्था के आधार, अर्थात् विष्णु, जिनमें सब कुछ अपनी जगह टिका है"},
+    "epithet": true,
+    "alternatives": [
+     {"reading": {"en": "the Persistent, the Steady", "hi": "स्थिर, दृढ़"}, "note": "mw-vyavasthana: 'persistent (applied to Viṣṇu)', also 'steadiness, firmness'."},
+     {
+      "reading": {
+       "en": "the One who arranges the guardians of the world, all beings, and the classes and stages of life with their duties",
+       "hi": "लोकपालों, सब जीवों और वर्णाश्रमों तथा उनके धर्मों की व्यवस्था करने वाले"
+      },
+      "note": "Traditional explanation: sastry-1927 name 385; gita-press ३८५."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vyavasthana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "संस्थानः", "iast": "saṃsthānaḥ"}],
+    "components": [
+     {
+      "sa": "संस्थान",
+      "iast": "saṃsthāna",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "स्था", "iast": "sthā", "gana": 1, "prefixes": ["sam"], "gloss": {"en": "to come to rest, to end (with sam)", "hi": "ठहरना"}},
+      "formation": "sam + √sthā + lyuṭ (-ana)",
+      "sense": {"dict": "mw", "headword": "saṃsthāna", "gloss": "abode, dwelling-place; termination, end"},
+      "meaning": {"en": "resting-place", "hi": "आश्रय"}
+     }
+    ],
+    "meaning": {"en": "the final Resting-place, i.e. Viṣṇu, in whom all comes to rest", "hi": "अन्तिम आश्रय, अर्थात् विष्णु, जिनमें सब आकर ठहरता है"},
+    "epithet": true,
+    "aside": {
+     "en": "Tradition reads it as the place where all things settle when the world dissolves, and so the highest goal.",
+     "hi": "परम्परा इसे वह स्थान मानती है जहाँ प्रलय में सब कुछ ठहर जाता है, और इसलिए परम लक्ष्य।"
+    },
+    "alternatives": [{"reading": {"en": "the supreme Goal", "hi": "परम लक्ष्य"}, "note": "Traditional explanation, sastry-1927 name 386: 'Of the elements during Pralaya; or he who is the supreme goal'."}],
+    "confidence": "medium",
+    "sources": ["mw-samsthana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "स्थान", "iast": "sthāna"}, {"sa": "दः", "iast": "daḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final -aḥ of sthānadaḥ becomes -o before the dh of dhruvaḥ (next word): sthānadaḥ + dhruvaḥ → sthānado dhruvaḥ.",
+       "hi": "स्थानदः का अन्तिम '-अः' आगे के 'ध' (ध्रुवः) के कारण '-ओ' बन जाता है: स्थानदः + ध्रुवः → स्थानदो ध्रुवः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "स्थान",
+      "iast": "sthāna",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "स्थान", "iast": "sthāna"},
+      "sense": {"dict": "mw", "headword": "sthāna", "gloss": "station, rank, office; place of standing or staying"},
+      "meaning": {"en": "place", "hi": "स्थान"}
+     },
+     {
+      "sa": "द",
+      "iast": "da",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "दा", "iast": "dā", "gana": 3, "gloss": {"en": "to give", "hi": "देना"}},
+      "formation": "√dā + ka, at the end of a compound: 'giving'",
+      "sense": {"dict": "mw", "headword": "da", "gloss": "giving, granting, offering"},
+      "meaning": {"en": "giver", "hi": "देने वाले"}
+     }
+    ],
+    "meaning": {"en": "the Giver of place, i.e. Viṣṇu, who gives each one its station", "hi": "स्थान देने वाले, अर्थात् विष्णु, जो हर एक को उसका पद देते हैं"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-sthana", "mw-da", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "ध्रुवः", "iast": "dhruvaḥ"}],
+    "components": [
+     {
+      "sa": "ध्रुव",
+      "iast": "dhruva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "ध्रुव", "iast": "dhruva"},
+      "sense": {"dict": "mw", "headword": "dhruva", "gloss": "fixed, firm, immovable, unchangeable"},
+      "meaning": {"en": "steadfast", "hi": "अटल"}
+     }
+    ],
+    "meaning": {"en": "the Steadfast, i.e. Viṣṇu, who never moves or changes", "hi": "अटल, अर्थात् विष्णु, जो कभी नहीं डिगते, नहीं बदलते"},
+    "epithet": true,
+    "aside": {
+     "en": "Already heard in [verse 35](#v35-a3), there joined with 'the Ancient'. Here it stands alone, and the traditional explanation adds: He never perishes.",
+     "hi": "यह नाम [श्लोक ३५](#v35-a3) में 'पुरातन' के साथ आ चुका है। यहाँ यह अकेला है, और परम्परागत व्याख्या जोड़ती है: वे अविनाशी हैं।"
+    },
+    "alternatives": [{"reading": {"en": "the Imperishable", "hi": "अविनाशी"}, "note": "Traditional explanation: sastry-1927 name 388 'Being imperishable'; swami-krishnananda 'indestructible'; gita-press अविनाशी."}],
+    "confidence": "high",
+    "sources": ["mw-dhruva", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "पर", "iast": "para"}, {"sa": "ऋद्धिः", "iast": "ṛddhiḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + ṛ → ar",
+      "explanation": {
+       "en": "The final a of para and the ṛ of ṛddhi merge into ar: para + ṛddhi → pararddhi (the dh after r is written double).",
+       "hi": "पर का अन्तिम 'अ' और ऋद्धि का 'ऋ' मिलकर 'अर्' बनते हैं: पर + ऋद्धि → परर्द्धि (र् के बाद ध दोहरा लिखा गया है)।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पर",
+      "iast": "para",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "पर", "iast": "para"},
+      "sense": {"dict": "mw", "headword": "para", "gloss": "highest, supreme, chief"},
+      "meaning": {"en": "highest", "hi": "सर्वोच्च"}
+     },
+     {
+      "sa": "ऋद्धि",
+      "iast": "ṛddhi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "ऋद्धि", "iast": "ṛddhi"},
+      "sense": {"dict": "mw", "headword": "ṛddhi", "gloss": "increase, growth, prosperity, success, wealth, abundance"},
+      "meaning": {"en": "riches", "hi": "ऐश्वर्य"}
+     }
+    ],
+    "meaning": {"en": "He whose riches and glory are the highest, i.e. Viṣṇu", "hi": "जिनका ऐश्वर्य सबसे ऊँचा है, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Ṛddhi* is growth and plenty, success and power; the word is also a name of Lakṣmī. *Para* makes it the highest of its kind.",
+     "hi": "*ऋद्धि* यानी बढ़ती, समृद्धि, सफलता और शक्ति; यह लक्ष्मी का भी एक नाम है। *पर* इसे सबसे ऊँचा बना देता है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-para", "mw-rddhi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "परम", "iast": "parama"}, {"sa": "स्पष्टः", "iast": "spaṣṭaḥ"}, {"sa": "तुष्टः", "iast": "tuṣṭaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + t → s t",
+      "explanation": {
+       "en": "The final -ḥ of paramaspaṣṭaḥ becomes s before the t of tuṣṭaḥ: paramaspaṣṭaḥ + tuṣṭaḥ → paramaspaṣṭas tuṣṭaḥ.",
+       "hi": "परमस्पष्टः का अन्तिम विसर्ग आगे के 'त' (तुष्टः) के कारण 'स्' बन जाता है: परमस्पष्टः + तुष्टः → परमस्पष्टस्तुष्टः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "परम",
+      "iast": "parama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "परम", "iast": "parama"},
+      "sense": {"dict": "mw", "headword": "parama", "gloss": "chief, highest, primary, most prominent or conspicuous"},
+      "meaning": {"en": "supremely", "hi": "परम"}
+     },
+     {
+      "sa": "स्पष्ट",
+      "iast": "spaṣṭa",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "स्पष्ट", "iast": "spaṣṭa"},
+      "sense": {"dict": "mw", "headword": "spaṣṭa", "gloss": "clearly perceived, distinctly visible, clear, evident, plain"},
+      "meaning": {"en": "clear", "hi": "स्पष्ट"}
+     },
+     {
+      "sa": "तुष्ट",
+      "iast": "tuṣṭa",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "तुष्", "iast": "tuṣ", "gana": 4, "gloss": {"en": "to be satisfied", "hi": "सन्तुष्ट होना"}},
+      "formation": "kta (past participle)",
+      "sense": {"dict": "mw", "headword": "tuṣṭa", "gloss": "satisfied, pleased"},
+      "meaning": {"en": "content", "hi": "सन्तुष्ट"}
+     }
+    ],
+    "meaning": {"en": "two names: the Clear beyond all, and the Content, i.e. Viṣṇu", "hi": "दो नाम: परम स्पष्ट, और सन्तुष्ट, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He in whom the supreme Mā, Lakṣmī, is plainly present (para-mā-spaṣṭa)", "hi": "जिनमें परम 'मा' अर्थात् लक्ष्मी स्पष्ट रूप से रहती हैं"},
+      "note": "swami-krishnananda name 390: 'One in whom 'Para' or supremely glorious 'Ma' or Lakshmi dwells'."
+     },
+     {
+      "reading": {"en": "the Content: He who is supreme bliss", "hi": "सन्तुष्ट: एकमात्र परमानन्द-स्वरूप"},
+      "note": "Traditional explanation of tuṣṭa: sastry-1927 name 391 'Being Supreme Bliss'; gita-press परमानन्दस्वरूप."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-parama",
+     "mw-spashta",
+     "mw-tushta",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135"
+    ]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "पुष्टः", "iast": "puṣṭaḥ"}],
+    "components": [
+     {
+      "sa": "पुष्ट",
+      "iast": "puṣṭa",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "पुष्", "iast": "puṣ", "gana": 4, "gloss": {"en": "to thrive, to be full", "hi": "पुष्ट होना"}},
+      "formation": "kta (past participle)",
+      "sense": {"dict": "mw", "headword": "puṣṭa", "gloss": "full, complete, perfect, abundant"},
+      "meaning": {"en": "full", "hi": "परिपूर्ण"}
+     }
+    ],
+    "meaning": {"en": "the Full, i.e. Viṣṇu", "hi": "परिपूर्ण, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {"en": "Tradition says He is full because He is present everywhere, filling all things.", "hi": "परम्परा कहती है कि वे सर्वत्र उपस्थित हैं, सब कुछ भरते हैं, इसलिए परिपूर्ण हैं।"},
+    "confidence": "high",
+    "sources": ["mw-pushta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w9": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "शुभ", "iast": "śubha"}, {"sa": "ईक्षणः", "iast": "īkṣaṇaḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + ī → e",
+      "explanation": {"en": "The final a of śubha and the ī of īkṣaṇa merge into e: śubha + īkṣaṇa → śubhekṣaṇa.", "hi": "शुभ का अन्तिम 'अ' और ईक्षण का 'ई' मिलकर 'ए' बनते हैं: शुभ + ईक्षण → शुभेक्षण।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "शुभ",
+      "iast": "śubha",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "शुभ", "iast": "śubha"},
+      "sense": {"dict": "mw", "headword": "śubha", "gloss": "auspicious, fortunate"},
+      "meaning": {"en": "auspicious", "hi": "शुभ"}
+     },
+     {
+      "sa": "ईक्षण",
+      "iast": "īkṣaṇa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "ईक्षण", "iast": "īkṣaṇa"},
+      "sense": {"dict": "mw", "headword": "īkṣaṇa", "gloss": "a look, view"},
+      "meaning": {"en": "glance", "hi": "दृष्टि"}
+     }
+    ],
+    "meaning": {"en": "He whose glance brings good, i.e. Viṣṇu", "hi": "जिनकी दृष्टि शुभ है, अर्थात् विष्णु"},
+    "literal": {"en": "having auspicious eyes", "hi": "शुभ नेत्रों वाले"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-shubhekshana", "mw-shubha", "mw-ikshana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

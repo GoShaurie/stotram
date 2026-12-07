@@ -1,0 +1,539 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "deities": ["vishnu"],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v121",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "धनुर्धरो", "iast": "dhanurdharo"},
+     {"id": "w2", "text": "धनुर्वेदो", "iast": "dhanurvedo"},
+     {"id": "w3", "text": "दण्डो", "iast": "daṇḍo"},
+     {"id": "w4", "text": "दमयिता", "iast": "damayitā"},
+     {"id": "w5", "text": "दमः", "iast": "damaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w6", "text": "अपराजितः", "iast": "aparājitaḥ"}, {"id": "w7", "text": "सर्वसहो", "iast": "sarvasaho"}, {"id": "w8", "text": "नियन्ताऽनियमोऽयमः", "iast": "niyantā'niyamo'yamaḥ"}],
+    "end": "॥ १२१ ॥",
+    "pada_count": 2,
+    "meter_irregular": "Epic: pāda c (अपराजितः सर्वसहो) has 9 syllables, so this half-verse has 17. Every witness has this reading (MBh critical edition 13.135.105c, Kumbhakonam 13.254.107, Wikisource, Krishnananda, Śaṅkara's text); a hypermetric pāda of the epic, kept as found."
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "dhanus-dhara",
+    "type": "upapada",
+    "vigraha": "धनुः धरति इति धनुर्धरः",
+    "meaning": {"en": "the one who holds the bow, the Bowman", "hi": "धनुष धारण करनेवाले, धनुर्धारी"},
+    "note": {
+     "en": "-dhara 'holding' (from dhṛ 'to hold') comes at the end of a word; dhanus 'bow' says what is held.",
+     "hi": "-धर 'धारण करनेवाला' (धृ 'धारण करना' से) शब्द के अन्त में आता है; धनुस् 'धनुष' बताता है कि क्या धारण किया गया है।"
+    }
+   },
+   "c2": {
+    "members": ["w2"],
+    "iast": "dhanus-veda",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "धनुषः वेदः",
+    "meaning": {"en": "the science of the bow, archery", "hi": "धनुष की विद्या, धनुर्विद्या"},
+    "note": {"en": "dhanus 'bow' + veda 'knowledge': the knowledge of the bow.", "hi": "धनुस् 'धनुष' + वेद 'ज्ञान': धनुष का ज्ञान।"}
+   },
+   "c3": {
+    "members": ["w6"],
+    "iast": "a-parājita",
+    "type": "nañ-tatpuruṣa",
+    "vigraha": "न पराजितः अपराजितः",
+    "meaning": {"en": "the Unconquered", "hi": "जो कभी पराजित नहीं होते"},
+    "note": {"en": "a- 'not' + parājita 'defeated'.", "hi": "अ- 'नहीं' + पराजित 'हारा हुआ'।"}
+   },
+   "c4": {
+    "members": ["w7"],
+    "iast": "sarva-saha",
+    "type": "upapada",
+    "vigraha": "सर्वं सहते इति सर्वसहः",
+    "meaning": {"en": "the One who bears all", "hi": "सब कुछ सहनेवाले"},
+    "note": {
+     "en": "-saha 'bearing' (from sah 'to bear') comes at the end of a word; sarva 'all' says what is borne.",
+     "hi": "-सह 'सहनेवाला' (सह् 'सहना' से) शब्द के अन्त में आता है; सर्व 'सब' बताता है कि क्या सहा जाता है।"
+    }
+   },
+   "c5": {
+    "members": ["w8"],
+    "iast": "a-niyama",
+    "type": "bahuvrīhi",
+    "vigraha": "न विद्यते नियमः यस्य सः अनियमः",
+    "meaning": {"en": "the One over whom there is no control", "hi": "जिन पर कोई नियन्त्रण नहीं"},
+    "note": {"en": "a- 'no' + niyama 'control': He who has no control over Him.", "hi": "अ- 'नहीं' + नियम 'नियन्त्रण': जिन पर कोई नियन्त्रण नहीं है।"}
+   },
+   "c6": {
+    "members": ["w8"],
+    "iast": "a-yama",
+    "type": "bahuvrīhi",
+    "vigraha": "न विद्यते यमः यस्य सः अयमः",
+    "meaning": {"en": "the One with no Yama, no death, over Him", "hi": "जिन पर यम, अर्थात् मृत्यु, का कोई वश नहीं"},
+    "note": {"en": "a- 'no' + yama 'Yama, death': He over whom death has no hold.", "hi": "अ- 'नहीं' + यम 'यम, मृत्यु': जिन पर मृत्यु का वश नहीं चलता।"}
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "धनुर्धरः",
+    "iast": "dhanurdharaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "धनुर्धर", "iast": "dhanurdhara"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "धनुर्वेदः",
+    "iast": "dhanurvedaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "धनुर्वेद", "iast": "dhanurveda"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "दण्डः",
+    "iast": "daṇḍaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "दण्ड", "iast": "daṇḍa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "दमयिता",
+    "iast": "damayitā",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "दमयितृ", "iast": "damayitṛ"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "दम्", "iast": "dam", "gana": 4}, "prefixes": [], "suffix": "tṛc"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "दमः",
+    "iast": "damaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "दम", "iast": "dama"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "दम्", "iast": "dam", "gana": 4}, "prefixes": [], "suffix": "ghañ"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "अपराजितः",
+    "iast": "aparājitaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अपराजित", "iast": "aparājita"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "सर्वसहः",
+    "iast": "sarvasahaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्वसह", "iast": "sarvasaha"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "नियन्ता",
+    "iast": "niyantā",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "नियन्तृ", "iast": "niyantṛ"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "यम्", "iast": "yam", "gana": 1}, "prefixes": ["ni"], "suffix": "tṛc"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w8"],
+    "sa": "अनियमः",
+    "iast": "aniyamaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अनियम", "iast": "aniyama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w8"],
+    "sa": "अयमः",
+    "iast": "ayamaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अयम", "iast": "ayama"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "धनुर्धरः", "iast": "dhanurdharaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "s + dh → r + dh",
+      "explanation": {"en": "The final s of dhanus becomes r before the dh of dhara: dhanus + dhara → dhanurdhara.", "hi": "धनुस् का अन्तिम 'स्' आगे के 'ध' (धर) के कारण 'र्' बन जाता है: धनुस् + धर → धनुर्धर।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + dh → o + dh",
+      "explanation": {
+       "en": "After a, the final ḥ of dhanurdharaḥ turns into o before the dh of dhanurvedaḥ: dhanurdharaḥ + dhanurvedaḥ → dhanurdharo dhanurvedaḥ.",
+       "hi": "'अ' के बाद धनुर्धरः का विसर्ग आगे के 'ध' (धनुर्वेदः) के कारण 'ओ' बन जाता है: धनुर्धरः + धनुर्वेदः → धनुर्धरो धनुर्वेदः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "धनुस्",
+      "iast": "dhanus",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "धनुस्", "iast": "dhanus"},
+      "sense": {"dict": "mw", "headword": "dhanus", "gloss": "a bow"},
+      "meaning": {"en": "bow", "hi": "धनुष"}
+     },
+     {
+      "sa": "धर",
+      "iast": "dhara",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "धृ", "iast": "dhṛ", "gana": 1, "gloss": {"en": "to hold, to bear", "hi": "धारण करना"}},
+      "formation": "√dhṛ + ac (one who holds)",
+      "sense": {"dict": "mw", "headword": "dhara", "gloss": "holding, bearing, carrying, wearing"},
+      "meaning": {"en": "holder", "hi": "धारण करनेवाला"}
+     }
+    ],
+    "meaning": {"en": "the Bowman, the One who holds the bow, i.e. Viṣṇu", "hi": "धनुषधारी, अर्थात् विष्णु"},
+    "literal": {"en": "bow-holder", "hi": "धनुष धारण करनेवाला"},
+    "epithet": true,
+    "alternatives": [{"reading": {"en": "who, as Rāma, wielded the great bow", "hi": "धनुषधारी श्रीराम"}, "note": "sastry-1927 (Śaṅkara) name 857; swami-krishnananda name 857; gita-press name 857 (धनुषधारी श्रीराम)."}],
+    "confidence": "high",
+    "sources": ["mw-dhanurdhara", "mw-dhanus", "mw-dhara", "mw-dhr", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "धनुर्वेदः", "iast": "dhanurvedaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "s + v → r + v",
+      "explanation": {"en": "The final s of dhanus becomes r before the v of veda: dhanus + veda → dhanurveda.", "hi": "धनुस् का अन्तिम 'स्' आगे के 'व' (वेद) के कारण 'र्' बन जाता है: धनुस् + वेद → धनुर्वेद।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + d → o + d",
+      "explanation": {
+       "en": "After a, the final ḥ of dhanurvedaḥ turns into o before the d of daṇḍaḥ: dhanurvedaḥ + daṇḍaḥ → dhanurvedo daṇḍaḥ.",
+       "hi": "'अ' के बाद धनुर्वेदः का विसर्ग आगे के 'द' (दण्डः) के कारण 'ओ' बन जाता है: धनुर्वेदः + दण्डः → धनुर्वेदो दण्डः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "धनुस्",
+      "iast": "dhanus",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "धनुस्", "iast": "dhanus"},
+      "sense": {"dict": "mw", "headword": "dhanus", "gloss": "a bow"},
+      "meaning": {"en": "bow", "hi": "धनुष"}
+     },
+     {
+      "sa": "वेद",
+      "iast": "veda",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 2, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "√vid + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "veda", "gloss": "knowledge, true or sacred knowledge or lore"},
+      "meaning": {"en": "knowledge", "hi": "ज्ञान"}
+     }
+    ],
+    "meaning": {"en": "the Science of the bow, i.e. Viṣṇu", "hi": "धनुर्विद्या-स्वरूप, अर्थात् विष्णु"},
+    "literal": {"en": "the science of archery", "hi": "धनुर्विद्या"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the knower of the science of archery, as Rāma, son of Daśaratha", "hi": "धनुर्विद्या को जाननेवाले श्रीराम"},
+      "note": "sastry-1927 (Śaṅkara) name 858; swami-krishnananda name 858; gita-press name 858."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-dhanurveda", "mw-dhanus", "mw-veda", "mw-vid", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "दण्डः", "iast": "daṇḍaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + d → o + d",
+      "explanation": {
+       "en": "After a, the final ḥ of daṇḍaḥ turns into o before the d of damayitā: daṇḍaḥ + damayitā → daṇḍo damayitā.",
+       "hi": "'अ' के बाद दण्डः का विसर्ग आगे के 'द' (दमयिता) के कारण 'ओ' बन जाता है: दण्डः + दमयिता → दण्डो दमयिता।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "दण्ड",
+      "iast": "daṇḍa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "दण्ड", "iast": "daṇḍa"},
+      "sense": {"dict": "mw", "headword": "daṇḍa", "gloss": "the rod as a symbol of judicial authority and punishment"},
+      "meaning": {"en": "rod", "hi": "दण्ड"}
+     }
+    ],
+    "meaning": {"en": "the Rod (that punishes), i.e. Viṣṇu", "hi": "दण्ड (सज़ा देनेवाली छड़ी), अर्थात् विष्णु"},
+    "literal": {"en": "a staff, a rod", "hi": "डंडा, छड़ी"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the rod among those who punish (as in the Gītā)", "hi": "दमन करनेवालों की दमन-शक्ति"},
+      "note": "sastry-1927 (Śaṅkara) name 859, citing Gītā 10.38; gita-press name 859; swami-krishnananda: discipline personified."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-danda", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "दमयिता", "iast": "damayitā"}],
+    "components": [
+     {
+      "sa": "दमयितृ",
+      "iast": "damayitṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "दम्", "iast": "dam", "gana": 4, "gloss": {"en": "to tame", "hi": "वश में करना"}},
+      "formation": "√dam, 'make tame' (damayati) + tṛc (one who does)",
+      "sense": {"dict": "mw", "headword": "damayitṛ", "gloss": "a tamer"},
+      "meaning": {"en": "tamer", "hi": "दमन करनेवाला"}
+     }
+    ],
+    "meaning": {"en": "the Tamer, i.e. Viṣṇu", "hi": "दमन करनेवाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "who tames beings through Yama, kings and others", "hi": "यम और राजा आदि के रूप में दमन करनेवाले"},
+      "note": "sastry-1927 (Śaṅkara) name 860; gita-press name 860; swami-krishnananda name 860."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-damayitr", "mw-dam", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "दमः", "iast": "damaḥ"}],
+    "components": [
+     {
+      "sa": "दम",
+      "iast": "dama",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "दम्", "iast": "dam", "gana": 4, "gloss": {"en": "to tame", "hi": "वश में करना"}},
+      "formation": "√dam + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "dama", "gloss": "taming"},
+      "meaning": {"en": "taming", "hi": "दमन"}
+     }
+    ],
+    "meaning": {"en": "Taming itself, i.e. Viṣṇu", "hi": "स्वयं दमन, अर्थात् विष्णु"},
+    "literal": {"en": "taming; self-control", "hi": "दमन; संयम"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "the punishment itself, given to those who deserve it", "hi": "दण्ड का कार्य, अर्थात् दण्डितों का सुधार"},
+      "note": "sastry-1927 (Śaṅkara) name 861; gita-press name 861 (the reform of the punished); swami-krishnananda: self-discipline in men."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-dama", "mw-dam", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "अपराजितः", "iast": "aparājitaḥ"}],
+    "components": [
+     {"sa": "अ", "iast": "a", "pos": "prefix", "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "पराजित",
+      "iast": "parājita",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "जि", "iast": "ji", "gana": 1, "prefixes": ["parā"], "gloss": {"en": "to conquer", "hi": "जीतना"}},
+      "formation": "parā + √ji + kta",
+      "sense": {"dict": "mw", "headword": "parājita", "gloss": "conquered, defeated, overthrown"},
+      "meaning": {"en": "defeated", "hi": "हारा हुआ"}
+     }
+    ],
+    "meaning": {"en": "the Unconquered, i.e. Viṣṇu", "hi": "अपराजित, जिन्हें कोई नहीं हराता, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {"en": "*Aparājita* came before ([verse 105](#v105-a3)): the One no enemy ever defeats.", "hi": "*अपराजित* पहले भी आया है ([श्लोक १०५](#v105-a3)): जिन्हें कोई शत्रु कभी नहीं हरा पाता।"},
+    "confidence": "high",
+    "sources": ["mw-aparajita", "mw-parajita", "mw-ji", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "सर्वसहः", "iast": "sarvasahaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + n → o + n",
+      "explanation": {
+       "en": "After a, the final ḥ of sarvasahaḥ turns into o before the n of niyantā: sarvasahaḥ + niyantā → sarvasaho niyantā.",
+       "hi": "'अ' के बाद सर्वसहः का विसर्ग आगे के 'न' (नियन्ता) के कारण 'ओ' बन जाता है: सर्वसहः + नियन्ता → सर्वसहो नियन्ता।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     },
+     {
+      "sa": "सह",
+      "iast": "saha",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "सह्", "iast": "sah", "gana": 1, "gloss": {"en": "to bear, to endure", "hi": "सहना"}},
+      "formation": "√sah + ac (one who bears)",
+      "sense": {"dict": "mw", "headword": "saha", "gloss": "bearing, enduring, withstanding"},
+      "meaning": {"en": "bearing", "hi": "सहनेवाला"}
+     }
+    ],
+    "meaning": {"en": "the One who bears all, i.e. Viṣṇu", "hi": "सब कुछ सहनेवाले, अर्थात् विष्णु"},
+    "literal": {"en": "all-enduring, very patient", "hi": "सब कुछ सहनेवाला, अत्यन्त धैर्यवान"},
+    "epithet": true,
+    "aside": {
+     "en": "*Saha* is 'bearing, enduring': He puts up with everything, even His enemies. Tradition also hears in it skill in every kind of work.",
+     "hi": "*सह* का अर्थ है 'सहनेवाला': वे सब कुछ सह लेते हैं, अपने शत्रुओं को भी। परम्परा इसमें हर काम में कुशलता भी सुनती है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "who bears with His enemies; or skilled in all actions", "hi": "शत्रुओं को सहनेवाले; या सब कर्मों में कुशल"},
+      "note": "sastry-1927 (Śaṅkara) name 863; swami-krishnananda name 863 (expert in all works, bears all with equanimity); gita-press name 863 (अतिशय तितिक्षु)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sarvasaha", "mw-sarva", "mw-saha", "mw-sah", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w8": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "नियन्ता", "iast": "niyantā"}, {"sa": "अनियमः", "iast": "aniyamaḥ"}, {"sa": "अयमः", "iast": "ayamaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "ā + a → ā",
+      "explanation": {
+       "en": "The final ā of niyantā and the first a of aniyamaḥ merge into one long ā; the mark ऽ shows that an a was swallowed: niyantā + aniyamaḥ → niyantā'niyamaḥ.",
+       "hi": "नियन्ता का अन्तिम 'आ' और अनियमः का पहला 'अ' मिलकर एक दीर्घ 'आ' बनते हैं; ऽ चिह्न दिखाता है कि एक 'अ' लुप्त हुआ: नियन्ता + अनियमः → नियन्ताऽनियमः।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + a → o + ' (a dropped)",
+      "explanation": {
+       "en": "The -aḥ of aniyamaḥ becomes -o before the a of ayamaḥ, and that a drops out, marked by ऽ: aniyamaḥ + ayamaḥ → aniyamo'yamaḥ.",
+       "hi": "अनियमः का '-अः' आगे के 'अ' (अयमः) से पहले '-ओ' बन जाता है, और वह 'अ' लुप्त हो जाता है, जिसे ऽ से दिखाते हैं: अनियमः + अयमः → अनियमोऽयमः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "नियन्तृ",
+      "iast": "niyantṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यम्", "iast": "yam", "gana": 1, "prefixes": ["ni"], "gloss": {"en": "to hold in, to restrain", "hi": "थामना, रोकना"}},
+      "formation": "ni + √yam + tṛc (one who does)",
+      "sense": {"dict": "mw", "headword": "niyantṛ", "gloss": "a restrainer, governor, tamer"},
+      "meaning": {"en": "controller", "hi": "नियन्ता"}
+     },
+     {"sa": "अ", "iast": "a", "pos": "prefix", "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"}, "meaning": {"en": "no", "hi": "नहीं"}},
+     {
+      "sa": "नियम",
+      "iast": "niyama",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यम्", "iast": "yam", "gana": 1, "prefixes": ["ni"], "gloss": {"en": "to hold in, to restrain", "hi": "थामना, रोकना"}},
+      "formation": "ni + √yam + ap (action noun)",
+      "sense": {"dict": "mw", "headword": "niyama", "gloss": "restraining, checking, holding back, preventing, controlling"},
+      "meaning": {"en": "control", "hi": "नियन्त्रण"}
+     },
+     {"sa": "अ", "iast": "a", "pos": "prefix", "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"}, "meaning": {"en": "no", "hi": "नहीं"}},
+     {
+      "sa": "यम",
+      "iast": "yama",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यम्", "iast": "yam", "gana": 1, "gloss": {"en": "to hold in, to restrain", "hi": "थामना, रोकना"}},
+      "formation": "√yam + ap",
+      "sense": {"dict": "mw", "headword": "yama", "gloss": "N. of the god who presides over the Pitṛs (q.v.) and rules the spirits of the dead"},
+      "meaning": {"en": "Yama (death)", "hi": "यम (मृत्यु)"}
+     }
+    ],
+    "meaning": {"en": "the Controller; the One no one controls; the One beyond death (i.e. Viṣṇu)", "hi": "सबको वश में रखनेवाले; जिन्हें कोई वश में नहीं रखता; मृत्यु से परे (अर्थात् विष्णु)"},
+    "literal": {"en": "the restrainer, the unrestrained, the one without Yama", "hi": "नियन्ता, अनियम, अयम"},
+    "epithet": true,
+    "notes": {"en": "Three names in one written word: niyantā, aniyamaḥ and ayamaḥ.", "hi": "एक लिखे हुए शब्द में तीन नाम: नियन्ता, अनियमः और अयमः।"},
+    "alternatives": [
+     {
+      "reading": {"en": "(niyantā) who appoints all to their own tasks", "hi": "सबको अपने-अपने कर्तव्य में नियुक्त करनेवाले"},
+      "note": "sastry-1927 (Śaṅkara) name 864; swami-krishnananda name 864; gita-press name 864."
+     },
+     {"reading": {"en": "(ayamaḥ) over whom there is no ruler", "hi": "जिनका कोई शासक नहीं"}, "note": "gita-press name 866; swami-krishnananda name 866 (upon whom Yama has no control)."},
+     {
+      "reading": {"en": "divided niyantā niyamo yamaḥ: the Controller, the Rule, the Restrainer", "hi": "नियन्ता, नियम, यम"},
+      "note": "mbh-critical-edition-13-135 (13,135.105c) and mbh-kumbhakonam-13-254 (13.254.107) print niyamo yamaḥ; sastry-1927 (Śaṅkara) names 865–866 give Niyama and Yama as the two means of Yoga, as a second reading."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-niyantr",
+     "mw-niyama",
+     "mw-yama",
+     "mw-yam",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "wikisource-vishnu-sahasranama-stotram",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254"
+    ]
+   }
+  }
+ }
+}

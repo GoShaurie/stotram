@@ -1,0 +1,612 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-atman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ātman' (SLP1 key: Atman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Atman"
+   },
+   {
+    "id": "mw-parama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'parama' (SLP1 key: parama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=parama"
+   },
+   {
+    "id": "mw-paramatman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'paramātman' (SLP1 key: paramAtman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=paramAtman"
+   },
+   {
+    "id": "mw-eva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'eva' (SLP1 key: eva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=eva"
+   },
+   {
+    "id": "mbh-critical-edition-bhagavad-gita",
+    "name": "Mahābhārata critical edition, Bhīṣmaparvan (Bhagavad Gītā = MBh 6.23–40), GRETIL electronic text (mbh_06_u.htm)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_06_u.htm"
+   },
+   {
+    "id": "mw-purusha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'puruṣa' (SLP1 key: puruza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=puruza"
+   },
+   {
+    "id": "mw-avyaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'avyaya' (SLP1 key: avyaya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=avyaya"
+   },
+   {
+    "id": "mw-ca",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ca' (SLP1 key: ca)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ca"
+   },
+   {
+    "id": "mw-mukta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mukta' (SLP1 key: mukta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mukta"
+   },
+   {
+    "id": "mw-akshara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'akṣara' (SLP1 key: akzara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=akzara"
+   },
+   {
+    "id": "mw-gati",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'gati' (SLP1 key: gati)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=gati"
+   },
+   {
+    "id": "mw-kshetra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṣetra' (SLP1 key: kzetra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kzetra"
+   },
+   {
+    "id": "mw-kshetrajna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṣetrajña' (SLP1 key: kzetrajYa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kzetrajYa"
+   },
+   {
+    "id": "mw-puta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pūta' (SLP1 key: pUta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pUta"
+   },
+   {
+    "id": "mw-putatman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pūtātman' (SLP1 key: pUtAtman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pUtAtman"
+   },
+   {
+    "id": "mw-sakshin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sākṣin' (SLP1 key: sAkzin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sAkzin"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v31",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "पूतात्मा", "iast": "pūtātmā"},
+     {"id": "w2", "text": "परमात्मा", "iast": "paramātmā"},
+     {"id": "w3", "text": "च", "iast": "ca"},
+     {"id": "w4", "text": "मुक्तानां", "iast": "muktānāṃ"},
+     {"id": "w5", "text": "परमा", "iast": "paramā"},
+     {"id": "w6", "text": "गतिः", "iast": "gatiḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w7", "text": "अव्ययः", "iast": "avyayaḥ"},
+     {"id": "w8", "text": "पुरुषः", "iast": "puruṣaḥ"},
+     {"id": "w9", "text": "साक्षी", "iast": "sākṣī"},
+     {"id": "w10", "text": "क्षेत्रज्ञोऽक्षर", "iast": "kṣetrajño'kṣara"},
+     {"id": "w11", "text": "एव", "iast": "eva"},
+     {"id": "w12", "text": "च", "iast": "ca"}
+    ],
+    "end": "॥ ३१ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "पूत", "iast": "pūta"}, {"sa": "आत्मा", "iast": "ātmā"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside the word, the final a of pūta and the opening ā of ātman merge into one long ā: pūta + ātmā → pūtātmā.",
+       "hi": "शब्द के भीतर पूत का अन्तिम 'अ' और आत्मन् का पहला 'आ' मिलकर एक दीर्घ 'आ' बन जाते हैं: पूत + आत्मा → पूतात्मा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पूत",
+      "iast": "pūta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "पू", "iast": "pū", "gana": 9, "gloss": {"en": "to make clean, to purify", "hi": "पवित्र करना"}},
+      "formation": "√pū + kta (past passive participle)",
+      "sense": {"dict": "mw", "headword": "pūta", "gloss": "cleaned, purified, pure, clear, bright"},
+      "meaning": {"en": "pure", "hi": "पवित्र"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "the soul, principle of life and sensation"},
+      "meaning": {"en": "self", "hi": "आत्मा"}
+     }
+    ],
+    "meaning": {"en": "He whose self is pure, i.e. Viṣṇu", "hi": "जिनकी आत्मा पवित्र है, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Pūta* is cleaned, made pure. Tradition explains why this name comes right after names of making and keeping the world: though He makes it, its qualities never stain Him.",
+     "hi": "*पूत* यानी धुला हुआ, पवित्र। परम्परा बताती है कि यह नाम संसार को रचने और पालने वाले नामों के ठीक बाद क्यों आता है: वे उसे रचते हैं, पर उसके गुण उन्हें छूते नहीं।"
+    },
+    "alternatives": [{"reading": {"en": "the Pure Self", "hi": "पवित्र आत्मा"}, "note": "sastry-1927 renders the name 'Pure Self'; swami-krishnananda gives 'One whose nature is purity'; MW pūtātman mfn. 'pure-minded'."}],
+    "confidence": "medium",
+    "sources": ["mw-puta", "mw-atman", "mw-putatman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "परम", "iast": "parama"}, {"sa": "आत्मा", "iast": "ātmā"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside the word, the final a of parama and the opening ā of ātman merge into one long ā: parama + ātmā → paramātmā.",
+       "hi": "शब्द के भीतर परम का अन्तिम 'अ' और आत्मन् का पहला 'आ' मिलकर एक दीर्घ 'आ' बन जाते हैं: परम + आत्मा → परमात्मा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "परम",
+      "iast": "parama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "परम", "iast": "parama"},
+      "sense": {"dict": "mw", "headword": "parama", "gloss": "chief, highest, primary"},
+      "meaning": {"en": "highest", "hi": "सर्वोच्च"}
+     },
+     {
+      "sa": "आत्मन्",
+      "iast": "ātman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आत्मन्", "iast": "ātman"},
+      "sense": {"dict": "mw", "headword": "ātman", "gloss": "the soul, principle of life and sensation"},
+      "meaning": {"en": "self", "hi": "आत्मा"}
+     }
+    ],
+    "meaning": {"en": "the Supreme Self, i.e. Viṣṇu", "hi": "परमात्मा, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Parama* 'highest' + *ātman* 'self'. Tradition explains the Supreme Self as the One beyond cause and effect: eternal, pure, awareness itself, and free.",
+     "hi": "*परम* 'सर्वोच्च' + *आत्मन्* 'आत्मा'। परम्परा परमात्मा को कारण और कार्य से परे बताती है: नित्य, शुद्ध, स्वयं चेतना, और मुक्त।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-paramatman", "mw-parama", "mw-atman", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "च", "iast": "ca"}],
+    "meaning": {"en": "and", "hi": "और"},
+    "confidence": "high",
+    "sources": ["mw-ca", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"],
+    "same_as": "vishnu-sahasranama/v7/w4"
+   },
+   "w4": {
+    "padaccheda": [{"sa": "मुक्तानाम्", "iast": "muktānām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of muktānām is written as ṃ before the p of paramā (next word): muktānām + paramā → muktānāṃ paramā.",
+       "hi": "मुक्तानाम् का अन्तिम 'म्' आगे के 'प' (परमा) से पहले अनुस्वार बन जाता है: मुक्तानाम् + परमा → मुक्तानां परमा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "मुक्त",
+      "iast": "mukta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "मुच्", "iast": "muc", "gana": 6, "gloss": {"en": "to set free, to let loose", "hi": "छोड़ना, मुक्त करना"}},
+      "formation": "√muc + kta (past passive participle)",
+      "sense": {"dict": "mw", "headword": "mukta", "gloss": "liberated, delivered, emancipated (esp. from sin or worldly existence)"},
+      "meaning": {"en": "freed", "hi": "मुक्त"}
+     }
+    ],
+    "meaning": {"en": "of the freed, those set loose from the round of births", "hi": "मुक्तों की, जन्म-मरण के बन्धन से छूटे हुओं की"},
+    "notes": {
+     "en": "The -ānām ending means 'of' many: 'of the freed ones'. It leans on gatiḥ; muktānāṃ paramā gatiḥ counts as one name of three words.",
+     "hi": "-आनाम् अन्त का अर्थ है अनेकों 'का/की': 'मुक्तों की'। यह गतिः से जुड़ता है; मुक्तानां परमा गतिः तीन शब्दों का एक नाम गिना जाता है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-mukta", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "परमा", "iast": "paramā"}],
+    "components": [
+     {
+      "sa": "परम",
+      "iast": "parama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "परम", "iast": "parama"},
+      "sense": {"dict": "mw", "headword": "parama", "gloss": "chief, highest, primary"},
+      "meaning": {"en": "highest", "hi": "परम"}
+     }
+    ],
+    "meaning": {"en": "the highest (goal)", "hi": "परम, सबसे ऊँची (गति)"},
+    "confidence": "high",
+    "sources": ["mw-parama", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "गतिः", "iast": "gatiḥ"}],
+    "components": [
+     {
+      "sa": "गति",
+      "iast": "gati",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "गम्", "iast": "gam", "gana": 1, "gloss": {"en": "to go", "hi": "जाना"}},
+      "formation": "√gam + ktin (action noun)",
+      "sense": {"dict": "mw", "headword": "gati", "gloss": "path, way, course"},
+      "meaning": {"en": "goal", "hi": "गति"}
+     }
+    ],
+    "meaning": {"en": "the goal, the place the path leads to, i.e. Viṣṇu", "hi": "गति, मंज़िल जहाँ राह पहुँचती है, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-gati", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "अव्ययः", "iast": "avyayaḥ"}],
+    "components": [
+     {
+      "sa": "अव्यय",
+      "iast": "avyaya",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अव्यय", "iast": "avyaya"},
+      "formation": "a- (not) + vyaya (wasting away)",
+      "sense": {"dict": "mw", "headword": "a-vyaya", "gloss": "not liable to change, imperishable, undecaying"},
+      "meaning": {"en": "unchanging", "hi": "अविनाशी"}
+     }
+    ],
+    "meaning": {"en": "the Unchanging One, who never wears away, i.e. Viṣṇu", "hi": "अविनाशी, जो कभी घटते नहीं, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*A-vyaya*: 'not wearing away'. Whatever is spent runs out; He is never spent and never changes.",
+     "hi": "*अ-व्यय*: 'जो कभी घटे नहीं'। जो खर्च होता है वह चुक जाता है; वे न कभी चुकते हैं, न बदलते हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-avyaya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "पुरुषः", "iast": "puruṣaḥ"}],
+    "components": [
+     {
+      "sa": "पुरुष",
+      "iast": "puruṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"},
+      "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "the Supreme Being or Soul of the universe"},
+      "meaning": {"en": "Person", "hi": "पुरुष"}
+     }
+    ],
+    "meaning": {"en": "the Person, the Supreme Being, i.e. Viṣṇu", "hi": "पुरुष, परम पुरुष, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Tradition hears *pura*, 'city', in *puruṣa*: He lives in the body, a city with nine gates. It also hears *pura* as 'before': He who was there before everything.",
+     "hi": "परम्परा *पुरुष* में *पुर*, 'नगर', सुनती है: वे शरीर में रहते हैं, जो नौ द्वारों वाला नगर है। *पुर* को 'पहले' भी पढ़ा जाता है: जो सबसे पहले थे।"
+    },
+    "confidence": "high",
+    "sources": ["mw-purusha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "साक्षी", "iast": "sākṣī"}],
+    "components": [
+     {
+      "sa": "साक्षिन्",
+      "iast": "sākṣin",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "साक्षिन्", "iast": "sākṣin"},
+      "sense": {"dict": "mw", "headword": "sākṣin", "gloss": "seeing with the eyes, observing, witnessing"},
+      "meaning": {"en": "witness", "hi": "साक्षी"}
+     }
+    ],
+    "meaning": {"en": "the Witness, who sees everything, i.e. Viṣṇu", "hi": "साक्षी, जो सब कुछ देखते हैं, अर्थात् विष्णु"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-sakshin", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w10": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "क्षेत्रज्ञः", "iast": "kṣetrajñaḥ"}, {"sa": "अक्षरः", "iast": "akṣaraḥ"}],
+    "sandhi": [
+     {
+      "name": "pūrvarūpa",
+      "rule": "aḥ + a → o '",
+      "explanation": {
+       "en": "The -aḥ of kṣetrajñaḥ becomes o before the a of akṣaraḥ, and that a is swallowed (marked by the sign ऽ): kṣetrajñaḥ + akṣaraḥ → kṣetrajño'kṣaraḥ.",
+       "hi": "क्षेत्रज्ञः का '-अः' आगे के 'अ' (अक्षरः) से पहले 'ओ' बन जाता है, और वह 'अ' लुप्त हो जाता है (ऽ चिह्न से दिखाया जाता है): क्षेत्रज्ञः + अक्षरः → क्षेत्रज्ञोऽक्षरः।"
+      }
+     },
+     {
+      "name": "visarga-lopa",
+      "rule": "aḥ + vowel (not a) → a",
+      "explanation": {
+       "en": "The final -ḥ of akṣaraḥ drops before the e of eva (next word), leaving a gap: akṣaraḥ + eva → akṣara eva.",
+       "hi": "अक्षरः का अन्तिम 'ः' आगे के 'ए' (एव) से पहले लुप्त हो जाता है और बीच में अन्तर रह जाता है: अक्षरः + एव → अक्षर एव।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "क्षेत्र",
+      "iast": "kṣetra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "क्षेत्र", "iast": "kṣetra"},
+      "sense": {"dict": "mw", "headword": "kṣetra", "gloss": "the body (considered as the field of the indwelling soul)"},
+      "meaning": {"en": "field", "hi": "क्षेत्र"}
+     },
+     {
+      "sa": "ज्ञ",
+      "iast": "jña",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "ज्ञा", "iast": "jñā", "gana": 9, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "√jñā + ka (doer: 'one who knows')",
+      "meaning": {"en": "knower", "hi": "जानने वाला"}
+     },
+     {
+      "sa": "अक्षर",
+      "iast": "akṣara",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अक्षर", "iast": "akṣara"},
+      "sense": {"dict": "mw", "headword": "a-kṣara", "gloss": "imperishable"},
+      "meaning": {"en": "imperishable", "hi": "अविनाशी"}
+     }
+    ],
+    "meaning": {"en": "the Knower of the Field (the body), and the Imperishable, i.e. Viṣṇu", "hi": "क्षेत्रज्ञ (शरीर-रूपी खेत को जानने वाले) और अक्षर (अविनाशी), अर्थात् विष्णु"},
+    "literal": {"en": "the field-knower, the imperishable", "hi": "खेत को जानने वाला, जो नष्ट न हो"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names joined in one written word: kṣetrajñaḥ (name 16) and akṣaraḥ (name 17), counted as two names in the traditional count.",
+     "hi": "एक लिखित शब्द में दो नाम जुड़े हैं: क्षेत्रज्ञः (नाम १६) और अक्षरः (नाम १७), जो पारम्परिक गिनती में दो नाम हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-kshetrajna", "mw-kshetra", "mw-akshara", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w11": {
+    "padaccheda": [{"sa": "एव", "iast": "eva"}],
+    "components": [
+     {
+      "sa": "एव",
+      "iast": "eva",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "एव", "iast": "eva"},
+      "sense": {"dict": "mw", "headword": "eva", "gloss": "just, exactly, very, same, only"},
+      "meaning": {"en": "very", "hi": "ही"}
+     }
+    ],
+    "meaning": {"en": "indeed, also", "hi": "ही, भी"},
+    "confidence": "medium",
+    "sources": ["mw-eva", "sastry-1927-vishnu-sahasranama-shankara-bhashya"],
+    "alternatives": [
+     {
+      "reading": {"en": "that very one: the Knower of the Field is Himself the Imperishable", "hi": "वही: क्षेत्रज्ञ ही स्वयं अक्षर हैं"},
+      "note": "The Advaita reading takes eva as joining the two names into one (see the card on these words)."
+     }
+    ]
+   },
+   "w12": {
+    "padaccheda": [{"sa": "च", "iast": "ca"}],
+    "meaning": {"en": "and", "hi": "और"},
+    "confidence": "high",
+    "sources": ["mw-ca", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama"],
+    "same_as": "vishnu-sahasranama/v7/w4"
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "पूतात्मा",
+    "iast": "pūtātmā",
+    "morph": {"type": "subanta", "stem": {"sa": "पूतात्मन्", "iast": "pūtātman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "परमात्मा",
+    "iast": "paramātmā",
+    "morph": {"type": "subanta", "stem": {"sa": "परमात्मन्", "iast": "paramātman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {"id": "p3", "words": ["w3"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "मुक्तानाम्",
+    "iast": "muktānām",
+    "morph": {"type": "subanta", "stem": {"sa": "मुक्त", "iast": "mukta"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+    "role": "sambandha",
+    "head": "p6"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "परमा",
+    "iast": "paramā",
+    "morph": {"type": "subanta", "stem": {"sa": "परम", "iast": "parama"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p6"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "गतिः",
+    "iast": "gatiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "गति", "iast": "gati"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "अव्ययः",
+    "iast": "avyayaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अव्यय", "iast": "avyaya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "पुरुषः",
+    "iast": "puruṣaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "पुरुष", "iast": "puruṣa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w9"],
+    "sa": "साक्षी",
+    "iast": "sākṣī",
+    "morph": {"type": "subanta", "stem": {"sa": "साक्षिन्", "iast": "sākṣin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w10"],
+    "sa": "क्षेत्रज्ञः",
+    "iast": "kṣetrajñaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "क्षेत्रज्ञ", "iast": "kṣetrajña"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p11",
+    "words": ["w10"],
+    "sa": "अक्षरः",
+    "iast": "akṣaraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अक्षर", "iast": "akṣara"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {"id": "p12", "words": ["w11"], "sa": "एव", "iast": "eva", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {"id": "p13", "words": ["w12"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null}
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "pūta-ātman",
+    "type": "bahuvrīhi",
+    "vigraha": "पूतः आत्मा यस्य सः",
+    "meaning": {"en": "He whose self is pure", "hi": "जिनकी आत्मा पवित्र है"},
+    "note": {
+     "en": "Read as 'He whose self is pure', matching the dictionary's 'pure-minded' and its listing of the word as a name of Viṣṇu. It can also be read as 'the Pure Self' (pure + self as one thing).",
+     "hi": "'जिनकी आत्मा पवित्र है' के रूप में पढ़ा गया है, जो शब्दकोश के 'पवित्र मन वाला' अर्थ और विष्णु के नाम के रूप में इसकी प्रविष्टि से मेल खाता है। इसे 'पवित्र आत्मा' (पवित्र + आत्मा, एक ही वस्तु) भी पढ़ा जा सकता है।"
+    }
+   },
+   "c2": {
+    "members": ["w2"],
+    "iast": "parama-ātman",
+    "type": "karmadhāraya",
+    "vigraha": "परमः आत्मा",
+    "meaning": {"en": "the Supreme Self", "hi": "परम आत्मा, परमात्मा"},
+    "note": {"en": "parama 'highest' describes ātman 'self': the highest Self.", "hi": "परम 'सर्वोच्च' आत्मा का विशेषण है: सर्वोच्च आत्मा।"}
+   },
+   "c3": {
+    "members": ["w10"],
+    "iast": "kṣetra-jña",
+    "type": "upapada",
+    "vigraha": "क्षेत्रं जानाति इति क्षेत्रज्ञः",
+    "meaning": {"en": "the knower of the field (the body)", "hi": "क्षेत्र (शरीर) को जानने वाला"},
+    "note": {
+     "en": "jña 'knowing' is made from the verb jñā 'to know' and cannot stand alone; it takes its object kṣetra 'field' in front of it: 'one who knows the field'. Only the first half of the display word (kṣetrajño) belongs to this compound; akṣara is a separate name.",
+     "hi": "ज्ञ 'जानने वाला' ज्ञा 'जानना' धातु से बना है और अकेला नहीं आता; यह अपना कर्म क्षेत्र 'खेत' आगे रखता है: 'जो क्षेत्र को जानता है'। प्रदर्शित शब्द का केवल पहला भाग (क्षेत्रज्ञो) इस समास का है; अक्षर अलग नाम है।"
+    }
+   }
+  }
+ }
+}

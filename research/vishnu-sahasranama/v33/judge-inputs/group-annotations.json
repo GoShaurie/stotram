@@ -1,0 +1,633 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-sarva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarva' (SLP1 key: sarva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarva"
+   },
+   {
+    "id": "mw-adi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ādi' (SLP1 key: Adi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Adi"
+   },
+   {
+    "id": "mw-nidhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nidhi' (SLP1 key: niDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=niDi"
+   },
+   {
+    "id": "mw-bhu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhū' (SLP1 key: BU)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BU"
+   },
+   {
+    "id": "mw-prabhu-lord",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prabhu' (SLP1 key: praBu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=praBu"
+   },
+   {
+    "id": "mw-avyaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'avyaya' (SLP1 key: avyaya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=avyaya"
+   },
+   {
+    "id": "mw-bhuta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhūta' (SLP1 key: BUta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BUta"
+   },
+   {
+    "id": "mw-ishvara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'īśvara' (SLP1 key: ISvara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ISvara"
+   },
+   {
+    "id": "mw-bhavana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhāvana' (SLP1 key: BAvana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BAvana"
+   },
+   {
+    "id": "mw-prabhava",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prabhava' (SLP1 key: praBava)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=praBava"
+   },
+   {
+    "id": "mw-sharva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śarva' (SLP1 key: Sarva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Sarva"
+   },
+   {
+    "id": "mw-shiva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śiva' (SLP1 key: Siva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Siva"
+   },
+   {
+    "id": "mw-sthanu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sthāṇu' (SLP1 key: sTARu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sTARu"
+   },
+   {
+    "id": "mw-bhartr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhartṛ' (SLP1 key: Bartf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Bartf"
+   },
+   {
+    "id": "mw-bhr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhṛ' (SLP1 key: Bf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Bf"
+   },
+   {
+    "id": "mw-bhutadi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhūtādi' (SLP1 key: BUtAdi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BUtAdi"
+   },
+   {
+    "id": "mw-sambhava",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sambhava' (SLP1 key: samBava)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=samBava"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v33",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "सर्वः", "iast": "sarvaḥ"},
+     {"id": "w2", "text": "शर्वः", "iast": "śarvaḥ"},
+     {"id": "w3", "text": "शिवः", "iast": "śivaḥ"},
+     {"id": "w4", "text": "स्थाणुर्", "iast": "sthāṇur"},
+     {"id": "w5", "text": "भूतादिर्", "iast": "bhūtādir"},
+     {"id": "w6", "text": "निधिरव्ययः", "iast": "nidhiravyayaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w7", "text": "सम्भवो", "iast": "sambhavo"},
+     {"id": "w8", "text": "भावनो", "iast": "bhāvano"},
+     {"id": "w9", "text": "भर्ता", "iast": "bhartā"},
+     {"id": "w10", "text": "प्रभवः", "iast": "prabhavaḥ"},
+     {"id": "w11", "text": "प्रभुरीश्वरः", "iast": "prabhurīśvaraḥ"}
+    ],
+    "end": "॥ ३३ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1", "w2", "w3", "w4"],
+    "kind": "theology",
+    "body": {
+     "en": "*Sarvaḥ, śarvaḥ*: one sound apart, and then a surprise. *Śarva*, *Śiva* and *Sthāṇu* are three well-known names of Śiva. Śarva is the god who strikes with arrows; Śiva is 'the Auspicious'; Sthāṇu is 'the post', for Śiva sitting as still as a tree trunk in his long austerities. Here they stand in Viṣṇu's thousand names. Tradition reads each as a quality of the One praised: the destroyer, the pure, the changeless.",
+     "hi": "*सर्वः, शर्वः*: केवल एक ध्वनि का अन्तर, और फिर एक आश्चर्य। *शर्व*, *शिव* और *स्थाणु* शिव के तीन प्रसिद्ध नाम हैं। शर्व बाणों से प्रहार करने वाले देव हैं; शिव 'मंगलमय' हैं; स्थाणु 'खूँटा' हैं, क्योंकि लम्बी तपस्या में शिव पेड़ के ठूँठ जैसे अचल बैठे रहते हैं। यहाँ ये विष्णु के सहस्र नामों में हैं। परम्परा हर नाम को उसी एक स्तुत प्रभु का गुण मानती है: संहारक, पवित्र, अविकारी।"
+    },
+    "citations": [
+     {"source": "mw-sharva", "locator": "MW śarva, p. 1057", "quote": "N. of a god who kills people with arrows"},
+     {"source": "mw-sharva", "locator": "MW śarva, p. 1057", "quote": "N. of the god Śiva"},
+     {"source": "mw-shiva", "locator": "MW śiva, p. 1074", "quote": "N. of the disintegrating or destroying and reproducing deity"},
+     {"source": "mw-sthanu", "locator": "MW sthāṇu, p. 1262", "quote": "as motionless as the trunk of a tree during his austerities"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "Ślokas 1–36, names 26–28", "quote": "Śarvaḥ – Destroyer."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "Ślokas 1–36, names 26–28", "quote": "Śivaḥ – The pure one."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "Ślokas 1–36, names 26–28", "quote": "Sthāṇuḥ – One who is steady, immovable and changeless."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w6"],
+    "kind": "theology",
+    "body": {
+     "en": "A *nidhi* is a treasure, and also the place where treasure is kept ([verse 4](#v4-a2)). The word comes from *ni-dhā*, 'to set down': a nidhi is where things are laid away. In the traditional explanation the whole universe goes back into Him when it dissolves at the end of an age. *Avyaya* adds that this store never decays ([verse 31](#verse-31)). The two words can also be heard as one name: the Imperishable Treasure.",
+     "hi": "*निधि* खज़ाना है, और वह स्थान भी जहाँ खज़ाना रखा जाता है ([श्लोक ४](#v4-a2))। यह शब्द *नि-धा*, 'नीचे रखना', से बना है: निधि वह है जहाँ चीज़ें सँभालकर रखी जाती हैं। परम्परागत व्याख्या में युग के अन्त में प्रलय होने पर सारा जगत् उन्हीं में लौट जाता है। *अव्यय* जोड़ता है कि यह भण्डार कभी क्षीण नहीं होता ([श्लोक ३१](#verse-31))। दोनों शब्दों को एक ही नाम भी माना जा सकता है: अविनाशी निधि।"
+    },
+    "citations": [
+     {"source": "mw-nidhi", "locator": "MW nidhi, p. 548", "quote": "a place for deposits or storing up, a receptacle"},
+     {"source": "mw-nidhi", "locator": "MW nidhi, p. 548", "quote": "a store, hoard, treasure"},
+     {"source": "mw-nidhi", "locator": "MW nidhi, p. 548", "quote": "setting down or serving up"},
+     {"source": "mw-avyaya", "locator": "MW avyaya, p. 111", "quote": "not liable to change, imperishable, undecaying"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "Ślokas 1–36, name 30", "quote": "in whom the universe dissolves at Pralaya"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w7", "w8", "w9", "w10", "w11"],
+    "kind": "context",
+    "body": {
+     "en": "Listen for *bhū*, 'to be, to come to be', in the second line. *Sam-bhava* is coming to be; *bhāvana* is making things be; *pra-bhava* is the source things come forth from; *pra-bhu* is the one who stands above, mighty. In the middle stands *bhartā*, from *bhṛ*, 'to bear' (the same old word as English 'bear'): He carries what has come to be. [Verse 30](#v30-a4) rang with the same root. Tradition hears in Sambhava the One who takes birth by His own will.",
+     "hi": "दूसरी पंक्ति में *भू*, 'होना, उत्पन्न होना', को सुनिए। *सम्-भव* है उत्पन्न होना; *भावन* है उत्पन्न करना; *प्र-भव* वह उद्गम है जिससे सब निकलता है; *प्र-भु* वह है जो सबसे ऊपर है, समर्थ। बीच में है *भर्ता*, *भृ* 'धारण करना' से: जो उत्पन्न हुआ है, उसे वे धारण करते हैं। [श्लोक ३०](#v30-a4) में भी यही धातु गूँजी थी। परम्परा सम्भव नाम में उन प्रभु को देखती है जो अपनी इच्छा से जन्म लेते हैं।"
+    },
+    "citations": [
+     {"source": "mw-bhu", "locator": "MW bhū, p. 760", "quote": "to become, be"},
+     {"source": "mw-bhu", "locator": "MW bhū, p. 760", "quote": "to cause to be or become, call into existence or life"},
+     {"source": "mw-sambhava", "locator": "MW sambhava, p. 1179", "quote": "birth, production, origin, source"},
+     {"source": "mw-prabhava", "locator": "MW prabhava, p. 684", "quote": "production, source, origin, cause of existence"},
+     {"source": "mw-prabhu-lord", "locator": "MW prabhu, p. 684", "quote": "excelling, mighty, powerful"},
+     {"source": "mw-bhr", "locator": "MW bhṛ, p. 764", "quote": "Eng. bear."},
+     {"source": "mw-bhartr", "locator": "MW bhartṛ, p. 748", "quote": "one who bears or carries or maintains"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "Ślokas 1–36, name 31", "quote": "One who incarnates by His own will."}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "the All,"},
+      {"refs": ["w2"], "text": "Śarva the Destroyer,"},
+      {"refs": ["w3"], "text": "Śiva the Auspicious,"},
+      {"refs": ["w4"], "text": "Sthāṇu the Unmoving,"},
+      {"refs": ["w5"], "text": "the First of beings,"},
+      {"refs": ["w6"], "text": "the Treasure-house,"},
+      {"refs": ["w6"], "text": "the Imperishable;"}
+     ],
+     [
+      {"refs": ["w7"], "text": "He who comes forth,"},
+      {"refs": ["w8"], "text": "the Maker,"},
+      {"refs": ["w9"], "text": "the Sustainer,"},
+      {"refs": ["w10"], "text": "the Source,"},
+      {"refs": ["w11"], "text": "the Mighty One,"},
+      {"refs": ["w11"], "text": "the Lord."}
+     ]
+    ],
+    "bhavartha": "He is everything there is. Śarva who destroys, Śiva who blesses, Sthāṇu who never moves: these names too are His. He was there before all beings, a treasure that never decays. He comes forth, He brings all things into being, He carries them, they spring from Him, and over them He is Master and Lord."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "सर्व (सब कुछ),"},
+      {"refs": ["w2"], "text": "शर्व (संहार करने वाले),"},
+      {"refs": ["w3"], "text": "शिव (मंगलमय),"},
+      {"refs": ["w4"], "text": "स्थाणु (अचल),"},
+      {"refs": ["w5"], "text": "प्राणियों के आदि,"},
+      {"refs": ["w6"], "text": "निधि (भण्डार),"},
+      {"refs": ["w6"], "text": "अव्यय (अविनाशी),"}
+     ],
+     [
+      {"refs": ["w7"], "text": "सम्भव (प्रकट होने वाले),"},
+      {"refs": ["w8"], "text": "भावन (उत्पन्न करने वाले),"},
+      {"refs": ["w9"], "text": "भर्ता (धारण करने वाले),"},
+      {"refs": ["w10"], "text": "प्रभव (सबके उद्गम),"},
+      {"refs": ["w11"], "text": "प्रभु (समर्थ),"},
+      {"refs": ["w11"], "text": "ईश्वर (स्वामी)"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "वे ही सब कुछ हैं। संहार करने वाले शर्व, मंगल करने वाले शिव, कभी न डिगने वाले स्थाणु: ये नाम भी उन्हीं के हैं। वे सब प्राणियों से पहले हैं, ऐसा भण्डार जो कभी नष्ट नहीं होता। वे प्रकट होते हैं, सबको उत्पन्न करते हैं, सबको धारण करते हैं, सब उन्हीं से निकलता है, और सबके वे ही प्रभु और स्वामी हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "सर्वः", "iast": "sarvaḥ"}],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     }
+    ],
+    "meaning": {"en": "the All, He who is everything, i.e. Viṣṇu", "hi": "सर्व, जो सब कुछ हैं, अर्थात् विष्णु"},
+    "literal": {"en": "all, every", "hi": "सब, सम्पूर्ण"},
+    "epithet": true,
+    "aside": {
+     "en": "The everyday word for 'all' turned into a name. In the traditional explanation He is called Sarva because everything that exists comes from Him and He knows it all.",
+     "hi": "'सब' के लिए रोज़ का शब्द यहाँ नाम बन गया है। परम्परागत व्याख्या में वे सर्व इसलिए हैं कि जो कुछ है, सब उन्हीं से है और वे सब जानते हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-sarva", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "शर्वः", "iast": "śarvaḥ"}],
+    "components": [
+     {
+      "sa": "शर्व",
+      "iast": "śarva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "शर्व", "iast": "śarva"},
+      "sense": {"dict": "mw", "headword": "śarva", "gloss": "N. of the god Śiva"},
+      "meaning": {"en": "Śarva", "hi": "शर्व"}
+     }
+    ],
+    "meaning": {"en": "Śarva, the Destroyer (here a name of Viṣṇu)", "hi": "शर्व, संहार करने वाले (यहाँ विष्णु का नाम)"},
+    "epithet": true,
+    "notes": {
+     "en": "Śarva is an old name of Rudra-Śiva, linked with śaru, 'arrow': the god who strikes with arrows.",
+     "hi": "शर्व रुद्र-शिव का पुराना नाम है, जिसका सम्बन्ध शरु 'बाण' से है: बाणों से प्रहार करने वाले देव।"
+    },
+    "confidence": "high",
+    "sources": ["mw-sharva", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "शिवः", "iast": "śivaḥ"}],
+    "meaning": {"en": "Śiva, the Auspicious One (here a name of Viṣṇu)", "hi": "शिव, मंगलमय (यहाँ विष्णु का नाम)"},
+    "literal": {"en": "auspicious, kind", "hi": "मंगलकारी, कल्याणकारी"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-shiva", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"],
+    "same_as": "shiva-tandava-stotram/v11/w10"
+   },
+   "w4": {
+    "padaccheda": [{"sa": "स्थाणुः", "iast": "sthāṇuḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-sandhi",
+      "rule": "uḥ + voiced consonant → ur",
+      "explanation": {
+       "en": "The final ḥ of sthāṇuḥ becomes r before the bh of bhūtādiḥ (next word): sthāṇuḥ + bhūtādiḥ → sthāṇur bhūtādiḥ.",
+       "hi": "स्थाणुः का अन्तिम विसर्ग आगे के 'भ' (भूतादिः) के कारण 'र्' बन जाता है: स्थाणुः + भूतादिः → स्थाणुर्भूतादिः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "स्थाणु",
+      "iast": "sthāṇu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "स्थाणु", "iast": "sthāṇu"},
+      "sense": {"dict": "mw", "headword": "sthāṇu", "gloss": "standing firmly, stationary, firm, fixed, immovable, motionless"},
+      "meaning": {"en": "unmoving", "hi": "अचल"}
+     }
+    ],
+    "meaning": {"en": "Sthāṇu, the Unmoving One (here a name of Viṣṇu)", "hi": "स्थाणु, अचल (यहाँ विष्णु का नाम)"},
+    "literal": {"en": "a post, a stump; standing firm", "hi": "खूँटा, ठूँठ; अटल"},
+    "epithet": true,
+    "aside": {
+     "en": "A sthāṇu is a post or tree stump, the picture of stillness. It is also a name of Śiva, still as a stump in his austerities.",
+     "hi": "स्थाणु खूँटा या पेड़ का ठूँठ है, अचलता का चित्र। यह शिव का भी नाम है, जो तपस्या में ठूँठ जैसे स्थिर रहते हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-sthanu", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+   },
+   "w5": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "भूत", "iast": "bhūta"}, {"sa": "आदि", "iast": "ādi"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "Inside the word, the a of bhūta and the ā of ādi merge into one long ā: bhūta + ādi → bhūtādi.", "hi": "शब्द के भीतर भूत का 'अ' और आदि का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: भूत + आदि → भूतादि।"}
+     },
+     {
+      "name": "visarga-sandhi",
+      "rule": "iḥ + voiced consonant → ir",
+      "explanation": {
+       "en": "The final ḥ of bhūtādiḥ becomes r before the n of nidhiḥ (next word): bhūtādiḥ + nidhiḥ → bhūtādir nidhiḥ.",
+       "hi": "भूतादिः का अन्तिम विसर्ग आगे के 'न' (निधिः) के कारण 'र्' बन जाता है: भूतादिः + निधिः → भूतादिर्निधिः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "भूत",
+      "iast": "bhūta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to come to be", "hi": "होना"}},
+      "formation": "√bhū + kta (what has come to be)",
+      "sense": {"dict": "mw", "headword": "bhūta", "gloss": "that which is or exists, any living being"},
+      "meaning": {"en": "beings", "hi": "प्राणी"}
+     },
+     {
+      "sa": "आदि",
+      "iast": "ādi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+      "sense": {"dict": "mw", "headword": "ādi", "gloss": "beginning, commencement"},
+      "meaning": {"en": "beginning", "hi": "आरम्भ"}
+     }
+    ],
+    "meaning": {"en": "the First of beings, the beginning of all that exists, i.e. Viṣṇu", "hi": "प्राणियों के आदि, जो कुछ है उसका आरम्भ, अर्थात् विष्णु"},
+    "literal": {"en": "the beginning of beings", "hi": "भूतों का आदि"},
+    "epithet": true,
+    "notes": {
+     "en": "Elsewhere bhūtādi is also a word for the principle from which the elements unfold; here it is a name of the Lord as the origin of all beings.",
+     "hi": "अन्यत्र भूतादि उस तत्त्व का भी नाम है जिससे पंचभूत निकलते हैं; यहाँ यह प्रभु का नाम है, सब प्राणियों के मूल के रूप में।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-bhutadi", "mw-bhuta", "mw-adi", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "निधिः", "iast": "nidhiḥ"}, {"sa": "अव्ययः", "iast": "avyayaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-sandhi",
+      "rule": "iḥ + vowel → ir",
+      "explanation": {
+       "en": "The final ḥ of nidhiḥ becomes r before the a of avyayaḥ, and the two words are written together: nidhiḥ + avyayaḥ → nidhiravyayaḥ.",
+       "hi": "निधिः का अन्तिम विसर्ग आगे के 'अ' (अव्ययः) के कारण 'र्' बन जाता है और दोनों शब्द जुड़कर लिखे जाते हैं: निधिः + अव्ययः → निधिरव्ययः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "निधि",
+      "iast": "nidhi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "prefixes": ["ni"], "gloss": {"en": "to put, to set down", "hi": "रखना"}},
+      "formation": "ni + √dhā + ki (place where things are laid down)",
+      "sense": {"dict": "mw", "headword": "nidhi", "gloss": "a store, hoard, treasure"},
+      "meaning": {"en": "treasure", "hi": "निधि"}
+     },
+     {
+      "sa": "अव्यय",
+      "iast": "avyaya",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अव्यय", "iast": "avyaya"},
+      "formation": "a- (not) + vyaya (loss, decay)",
+      "sense": {"dict": "mw", "headword": "avyaya", "gloss": "not liable to change, imperishable, undecaying"},
+      "meaning": {"en": "imperishable", "hi": "अविनाशी"}
+     }
+    ],
+    "meaning": {"en": "the Treasure-house, the Imperishable One, i.e. Viṣṇu", "hi": "निधि (भण्डार), अव्यय (अविनाशी), अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one display word. They can also be taken together, avyaya describing nidhi: 'the imperishable treasure'.",
+     "hi": "एक लिखित शब्द में दो नाम। इन्हें साथ भी लिया जा सकता है, अव्यय निधि का विशेषण: 'अविनाशी निधि'।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the Imperishable Treasure (one name)", "hi": "अविनाशी निधि (एक नाम)"},
+      "note": "swami-krishnananda-vishnu-sahasranama numbers 'Nidhir-avyayaḥ' as a single name (30); the count in sastry-1927 ends this śloka at 37, taking nidhiḥ and avyayaḥ as two."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-nidhi", "mw-avyaya", "swami-krishnananda-vishnu-sahasranama", "sastry-1927-vishnu-sahasranama-shankara-bhashya"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "सम्भवः", "iast": "sambhavaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-sandhi",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final aḥ of sambhavaḥ becomes o before the bh of bhāvanaḥ (next word): sambhavaḥ + bhāvanaḥ → sambhavo bhāvanaḥ.",
+       "hi": "सम्भवः का अन्तिम 'अः' आगे के 'भ' (भावनः) के कारण 'ओ' बन जाता है: सम्भवः + भावनः → सम्भवो भावनः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सम्भव",
+      "iast": "sambhava",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["sam"], "gloss": {"en": "to come into being, to arise", "hi": "उत्पन्न होना"}},
+      "formation": "sam + √bhū + ap",
+      "sense": {"dict": "mw", "headword": "sambhava", "gloss": "birth, production, origin, source"},
+      "meaning": {"en": "coming-forth", "hi": "प्राकट्य"}
+     }
+    ],
+    "meaning": {"en": "Sambhava, He who comes forth, i.e. Viṣṇu", "hi": "सम्भव, जो प्रकट होते हैं, अर्थात् विष्णु"},
+    "literal": {"en": "coming into being, birth", "hi": "उत्पत्ति, जन्म"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-sambhava", "mw-bhu", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "भावनः", "iast": "bhāvanaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-sandhi",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The final aḥ of bhāvanaḥ becomes o before the bh of bhartā (next word): bhāvanaḥ + bhartā → bhāvano bhartā.",
+       "hi": "भावनः का अन्तिम 'अः' आगे के 'भ' (भर्ता) के कारण 'ओ' बन जाता है: भावनः + भर्ता → भावनो भर्ता।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "भावन",
+      "iast": "bhāvana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "(causative) to cause to be, to produce", "hi": "उत्पन्न करना"}},
+      "formation": "causative of √bhū + lyu (-ana, the one who does it)",
+      "sense": {"dict": "mw", "headword": "bhāvana", "gloss": "a creator, producer"},
+      "meaning": {"en": "maker", "hi": "उत्पादक"}
+     }
+    ],
+    "meaning": {"en": "Bhāvana, the Maker who brings all into being, i.e. Viṣṇu", "hi": "भावन, सबको उत्पन्न करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "In the traditional explanation, Bhāvana is the One who brings to every living being the fruit of its own deeds.",
+     "hi": "परम्परागत व्याख्या में भावन वे हैं जो हर जीव को उसके अपने कर्मों का फल देते हैं।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-bhavana", "mw-bhu", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "भर्ता", "iast": "bhartā"}],
+    "components": [
+     {
+      "sa": "भर्तृ",
+      "iast": "bhartṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भृ", "iast": "bhṛ", "gana": 3, "gloss": {"en": "to bear, to support", "hi": "धारण करना, पालना"}},
+      "formation": "√bhṛ + tṛc (the doer)",
+      "sense": {"dict": "mw", "headword": "bhartṛ", "gloss": "a preserver, protector, maintainer"},
+      "meaning": {"en": "sustainer", "hi": "धारक"}
+     }
+    ],
+    "meaning": {"en": "the Sustainer, who bears and keeps all, i.e. Viṣṇu", "hi": "भर्ता, सबको धारण और पालन करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "bhartā can also be a future verb form ('he will bear'), but in this list of names it is the noun bhartṛ, 'the bearer, the supporter'.",
+     "hi": "भर्ता भविष्यत् क्रिया-रूप ('वह धारण करेगा') भी हो सकता है, पर नामों की इस सूची में यह संज्ञा भर्तृ है, 'धारण करने वाला, पालक'।"
+    },
+    "confidence": "high",
+    "sources": ["mw-bhartr", "mw-bhr", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "प्रभवः", "iast": "prabhavaḥ"}],
+    "components": [
+     {
+      "sa": "प्रभव",
+      "iast": "prabhava",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["pra"], "gloss": {"en": "to come forth, to arise", "hi": "उत्पन्न होना"}},
+      "formation": "pra + √bhū + ap",
+      "sense": {"dict": "mw", "headword": "prabhava", "gloss": "production, source, origin, cause of existence"},
+      "meaning": {"en": "source", "hi": "उद्गम"}
+     }
+    ],
+    "meaning": {"en": "Prabhava, the Source from whom all things come forth, i.e. Viṣṇu", "hi": "प्रभव, सबके उद्गम, जिनसे सब निकलता है, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "The same letters could spell a plural of prabhu ('lords'), but a single name fits this list of singular names.",
+     "hi": "यही अक्षर प्रभु का बहुवचन ('प्रभु लोग') भी हो सकते हैं, पर एकवचन नामों की इस सूची में यह एक नाम, प्रभव, है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-prabhava", "mw-bhu", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w11": {
+    "padaccheda": [{"sa": "प्रभुः", "iast": "prabhuḥ"}, {"sa": "ईश्वरः", "iast": "īśvaraḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-sandhi",
+      "rule": "uḥ + vowel → ur",
+      "explanation": {
+       "en": "The final ḥ of prabhuḥ becomes r before the ī of īśvaraḥ, and the two words are written together: prabhuḥ + īśvaraḥ → prabhurīśvaraḥ.",
+       "hi": "प्रभुः का अन्तिम विसर्ग आगे के 'ई' (ईश्वरः) के कारण 'र्' बन जाता है और दोनों शब्द जुड़कर लिखे जाते हैं: प्रभुः + ईश्वरः → प्रभुरीश्वरः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "प्रभु",
+      "iast": "prabhu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["pra"], "gloss": {"en": "to be above, to have power", "hi": "समर्थ होना"}},
+      "formation": "pra + √bhū + ḍu",
+      "sense": {"dict": "mw", "headword": "prabhu", "gloss": "excelling, mighty, powerful"},
+      "meaning": {"en": "mighty", "hi": "समर्थ"}
+     },
+     {
+      "sa": "ईश्वर",
+      "iast": "īśvara",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "ईश्", "iast": "īś", "gana": 2, "gloss": {"en": "to rule, to own", "hi": "शासन करना"}},
+      "formation": "√īś + varac",
+      "sense": {"dict": "mw", "headword": "īśvara", "gloss": "master, lord, prince, king"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "the Mighty One, the Lord, i.e. Viṣṇu", "hi": "प्रभु (समर्थ), ईश्वर (स्वामी), अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Two names for power. Prabhu is the one who is mighty and stands above; Īśvara is the one who rules and owns. In the traditional explanation, His lordship over all things has no limit.",
+     "hi": "शक्ति के दो नाम। प्रभु वे हैं जो समर्थ हैं और सबसे ऊपर हैं; ईश्वर वे हैं जो शासन करते हैं। परम्परागत व्याख्या में सब पर उनका स्वामित्व असीम है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-prabhu-lord", "mw-ishvara", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+   }
+  }
+ }
+}

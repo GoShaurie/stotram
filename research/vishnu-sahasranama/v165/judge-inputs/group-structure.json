@@ -1,0 +1,465 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "vishnu-sahasranama", "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"}},
+ "verse": {
+  "id": "v165",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "नमोऽस्त्वनन्ताय", "iast": "namo'stvanantāya"},
+     {"id": "w2", "text": "सहस्रमूर्तये", "iast": "sahasramūrtaye"},
+     {"id": "w3", "text": "सहस्रपादाक्षिशिरोरुबाहवे", "iast": "sahasrapādākṣiśirorubāhave"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "सहस्रनाम्ने", "iast": "sahasranāmne"},
+     {"id": "w5", "text": "पुरुषाय", "iast": "puruṣāya"},
+     {"id": "w6", "text": "शाश्वते", "iast": "śāśvate"},
+     {"id": "w7", "text": "सहस्रकोटियुगधारिणे", "iast": "sahasrakoṭiyugadhāriṇe"},
+     {"id": "w8", "text": "नमः", "iast": "namaḥ"}
+    ],
+    "end": "॥ १६५ ॥",
+    "pada_count": 2,
+    "meter_irregular": "Pāda d: the common reading सहस्रकोटि has a light 5th syllable; vaṃśastha needs it heavy (only the critical edition's appendix reads कोटी). Kept by majority of witnesses."
+   }
+  ],
+  "adhyahara": null,
+  "anvaya": ["p4", "p5", "p3", "p1", "p2", "p6", "p8", "p9", "p7", "p10"],
+  "compounds": {
+   "c1": {
+    "members": ["w2"],
+    "iast": "sahasra-mūrtaye",
+    "type": "bahuvrīhi",
+    "vigraha": "सहस्रं मूर्तयः यस्य सः, तस्मै",
+    "meaning": {"en": "to Him who has a thousand forms", "hi": "उन्हें, जिनके हज़ार रूप हैं"}
+   },
+   "c2": {
+    "members": ["w3"],
+    "iast": "sahasra-pāda-akṣi-śiras-ūru-bāhave",
+    "type": "bahuvrīhi",
+    "structure": "(sahasra-(pāda-akṣi-śiras-ūru-bāhu))",
+    "vigraha": "पादाश्च अक्षीणि च शिरांसि च ऊरवश्च बाहवश्च पादाक्षिशिरोरुबाहवः; सहस्रं पादाक्षिशिरोरुबाहवः यस्य सः, तस्मै",
+    "meaning": {"en": "to Him who has a thousand feet, eyes, heads, thighs and arms", "hi": "उन्हें, जिनके हज़ार पैर, आँखें, सिर, जाँघें और भुजाएँ हैं"},
+    "note": {
+     "en": "Five body parts are first joined as a list (feet, eyes, heads, thighs, arms); 'a thousand' then counts them all, and the whole describes the One who has them.",
+     "hi": "पहले पाँच अंग एक सूची में जुड़ते हैं (पैर, आँखें, सिर, जाँघें, भुजाएँ); फिर 'हज़ार' इन सबको गिनता है, और पूरा शब्द उनका वर्णन करता है जिनके ये अंग हैं।"
+    }
+   },
+   "c3": {"members": ["w4"], "iast": "sahasra-nāmne", "type": "bahuvrīhi", "vigraha": "सहस्रं नामानि यस्य सः, तस्मै", "meaning": {"en": "to Him who has a thousand names", "hi": "उन्हें, जिनके हज़ार नाम हैं"}},
+   "c4": {
+    "members": ["w7"],
+    "iast": "sahasra-koṭi-yuga-dhāriṇe",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "structure": "(((sahasra-koṭi)-yuga)-dhārin)",
+    "vigraha": "सहस्रं कोटयः सहस्रकोटयः; सहस्रकोटयः युगानि सहस्रकोटियुगानि; तेषां धारी, तस्मै",
+    "meaning": {"en": "to Him who holds up a thousand crore ages", "hi": "उन्हें, जो हज़ार करोड़ युगों को धारण करते हैं"},
+    "note": {
+     "en": "Read from the inside: a thousand crores, then ages numbering a thousand crores, then the One who holds those ages up.",
+     "hi": "भीतर से पढ़ें: हज़ार करोड़, फिर हज़ार करोड़ की गिनती वाले युग, फिर वे जो उन युगों को धारण करते हैं।"
+    }
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "नमः",
+    "iast": "namaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "नमस्", "iast": "namas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p2"
+   },
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "अस्तु",
+    "iast": "astu",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p3",
+    "words": ["w1"],
+    "sa": "अनन्ताय",
+    "iast": "anantāya",
+    "morph": {"type": "subanta", "stem": {"sa": "अनन्त", "iast": "ananta"}, "gender": "masculine", "case": "dative", "number": "singular"},
+    "role": "sampradāna",
+    "head": "p1"
+   },
+   {
+    "id": "p4",
+    "words": ["w2"],
+    "sa": "सहस्रमूर्तये",
+    "iast": "sahasramūrtaye",
+    "morph": {"type": "subanta", "stem": {"sa": "सहस्रमूर्ति", "iast": "sahasramūrti"}, "gender": "masculine", "case": "dative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p3"
+   },
+   {
+    "id": "p5",
+    "words": ["w3"],
+    "sa": "सहस्रपादाक्षिशिरोरुबाहवे",
+    "iast": "sahasrapādākṣiśirorubāhave",
+    "morph": {"type": "subanta", "stem": {"sa": "सहस्रपादाक्षिशिरोरुबाहु", "iast": "sahasrapādākṣiśirorubāhu"}, "gender": "masculine", "case": "dative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p3"
+   },
+   {
+    "id": "p6",
+    "words": ["w4"],
+    "sa": "सहस्रनाम्ने",
+    "iast": "sahasranāmne",
+    "morph": {"type": "subanta", "stem": {"sa": "सहस्रनामन्", "iast": "sahasranāman"}, "gender": "masculine", "case": "dative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p7"
+   },
+   {
+    "id": "p7",
+    "words": ["w5"],
+    "sa": "पुरुषाय",
+    "iast": "puruṣāya",
+    "morph": {"type": "subanta", "stem": {"sa": "पुरुष", "iast": "puruṣa"}, "gender": "masculine", "case": "dative", "number": "singular"},
+    "role": "sampradāna",
+    "head": "p10"
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "शाश्वते",
+    "iast": "śāśvate",
+    "morph": {"type": "subanta", "stem": {"sa": "शाश्वत्", "iast": "śāśvat"}, "gender": "masculine", "case": "dative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p7"
+   },
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "सहस्रकोटियुगधारिणे",
+    "iast": "sahasrakoṭiyugadhāriṇe",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "सहस्रकोटियुगधारिन्", "iast": "sahasrakoṭiyugadhārin"},
+     "gender": "masculine",
+     "case": "dative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "धृ", "iast": "dhṛ", "gana": 1}, "prefixes": [], "suffix": "ṇini"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "p7"
+   },
+   {
+    "id": "p10",
+    "words": ["w8"],
+    "sa": "नमः",
+    "iast": "namaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "नमस्", "iast": "namas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p2"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "नमः", "iast": "namaḥ"}, {"sa": "अस्तु", "iast": "astu"}, {"sa": "अनन्ताय", "iast": "anantāya"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + a → o + ' ",
+      "explanation": {
+       "en": "The -aḥ of namaḥ becomes o before the a of astu, and that a drops out (marked ऽ): namaḥ + astu → namo'stu.",
+       "hi": "नमः का -अः आगे के 'अ' (अस्तु) से पहले 'ओ' बन जाता है, और वह 'अ' लुप्त हो जाता है (ऽ चिह्न): नमः + अस्तु → नमोऽस्तु।"
+      }
+     },
+     {
+      "name": "yaṇ",
+      "rule": "u + a → va",
+      "explanation": {
+       "en": "The final u of astu turns into v before the a of anantāya: astu + anantāya → astvanantāya.",
+       "hi": "अस्तु का अन्तिम 'उ' आगे के 'अ' (अनन्ताय) से पहले 'व्' बन जाता है: अस्तु + अनन्ताय → अस्त्वनन्ताय।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "नमस्",
+      "iast": "namas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "नम्", "iast": "nam", "gana": 1, "gloss": {"en": "to bow", "hi": "झुकना"}},
+      "sense": {"dict": "mw", "headword": "namas", "gloss": "bow, obeisance, reverential salutation, adoration"},
+      "meaning": {"en": "salutation", "hi": "नमस्कार"}
+     },
+     {
+      "sa": "अस्तु",
+      "iast": "astu",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+      "meaning": {"en": "let (it) be", "hi": "हो"}
+     },
+     {
+      "sa": "अनन्त",
+      "iast": "ananta",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अनन्त", "iast": "ananta"},
+      "formation": "an- 'not' + anta 'end'",
+      "sense": {"dict": "mw", "headword": "ananta", "gloss": "endless, boundless, eternal, infinite"},
+      "meaning": {"en": "endless", "hi": "अनन्त"}
+     }
+    ],
+    "meaning": {"en": "salutation be to the Endless One (Ananta, i.e. the Lord)", "hi": "अनन्त (प्रभु) को नमस्कार हो"},
+    "epithet": true,
+    "notes": {
+     "en": "Three words run together: namaḥ 'salutation', astu 'let it be', anantāya 'to the Endless One'. Ananta, 'without end', is also a name of Viṣṇu.",
+     "hi": "तीन शब्द एक साथ जुड़े हैं: नमः 'नमस्कार', अस्तु 'हो', अनन्ताय 'अनन्त को'। अनन्त, 'जिसका अन्त नहीं', विष्णु का नाम भी है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-namas", "mw-as", "mw-ananta", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w2": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "सहस्र", "iast": "sahasra"}, {"sa": "मूर्तये", "iast": "mūrtaye"}],
+    "components": [
+     {
+      "sa": "सहस्र",
+      "iast": "sahasra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+      "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+      "meaning": {"en": "thousand", "hi": "हज़ार"}
+     },
+     {
+      "sa": "मूर्ति",
+      "iast": "mūrti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "मूर्ति", "iast": "mūrti"},
+      "sense": {"dict": "mw", "headword": "mūrti", "gloss": "embodiment, manifestation, incarnation"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     }
+    ],
+    "meaning": {"en": "(to Him, i.e. the Lord) who has a thousand forms", "hi": "(उन्हें, अर्थात् प्रभु को) जिनके हज़ार रूप हैं"},
+    "confidence": "medium",
+    "sources": ["mw-sahasra", "mw-murti", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "सहस्र", "iast": "sahasra"}, {"sa": "पाद", "iast": "pāda"}, {"sa": "अक्षि", "iast": "akṣi"}, {"sa": "शिरस्", "iast": "śiras"}, {"sa": "ऊरु", "iast": "ūru"}, {"sa": "बाहवे", "iast": "bāhave"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "The a of pāda and the a of akṣi merge into one long ā: pāda + akṣi → pādākṣi.", "hi": "पाद का 'अ' और अक्षि का 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: पाद + अक्षि → पादाक्षि।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "as + ū → o",
+      "explanation": {
+       "en": "The s of śiras drops before ūru, and the a and ū then merge into o: śiras + ūru → śiroru.",
+       "hi": "ऊरु से पहले शिरस् का 'स्' हट जाता है, फिर 'अ' और 'ऊ' मिलकर 'ओ' बनते हैं: शिरस् + ऊरु → शिरोरु।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सहस्र",
+      "iast": "sahasra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+      "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+      "meaning": {"en": "thousand", "hi": "हज़ार"}
+     },
+     {
+      "sa": "पाद",
+      "iast": "pāda",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पाद", "iast": "pāda"},
+      "sense": {"dict": "mw", "headword": "pāda", "gloss": "the foot"},
+      "meaning": {"en": "feet", "hi": "पैर"}
+     },
+     {
+      "sa": "अक्षि",
+      "iast": "akṣi",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अक्षि", "iast": "akṣi"},
+      "sense": {"dict": "mw", "headword": "akṣi", "gloss": "the eye"},
+      "meaning": {"en": "eyes", "hi": "आँखें"}
+     },
+     {
+      "sa": "शिरस्",
+      "iast": "śiras",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "शिरस्", "iast": "śiras"},
+      "sense": {"dict": "mw", "headword": "śiras", "gloss": "the head, skull"},
+      "meaning": {"en": "heads", "hi": "सिर"}
+     },
+     {
+      "sa": "ऊरु",
+      "iast": "ūru",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ऊरु", "iast": "ūru"},
+      "sense": {"dict": "mw", "headword": "ūru", "gloss": "the thigh, shank"},
+      "meaning": {"en": "thighs", "hi": "जाँघें"}
+     },
+     {
+      "sa": "बाहु",
+      "iast": "bāhu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "बाहु", "iast": "bāhu"},
+      "sense": {"dict": "mw", "headword": "bāhu", "gloss": "the arm"},
+      "meaning": {"en": "arms", "hi": "भुजाएँ"}
+     }
+    ],
+    "meaning": {"en": "(to Him, i.e. the Lord) who has a thousand feet, eyes, heads, thighs and arms", "hi": "(उन्हें, अर्थात् प्रभु को) जिनके हज़ार पैर, आँखें, सिर, जाँघें और भुजाएँ हैं"},
+    "confidence": "medium",
+    "sources": ["mw-sahasra", "mw-pada", "mw-akshi", "mw-shiras", "mw-uru", "mw-bahu", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "सहस्र", "iast": "sahasra"}, {"sa": "नाम्ने", "iast": "nāmne"}],
+    "components": [
+     {
+      "sa": "सहस्र",
+      "iast": "sahasra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+      "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+      "meaning": {"en": "thousand", "hi": "हज़ार"}
+     },
+     {
+      "sa": "नामन्",
+      "iast": "nāman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "नामन्", "iast": "nāman"},
+      "sense": {"dict": "mw", "headword": "nāman", "gloss": "name, appellation"},
+      "meaning": {"en": "names", "hi": "नाम"}
+     }
+    ],
+    "meaning": {"en": "(to the Person, i.e. the Lord) who has a thousand names", "hi": "(पुरुष को, अर्थात् प्रभु को) जिनके हज़ार नाम हैं"},
+    "alternatives": [
+     {
+      "reading": {"en": "who is praised by a thousand names", "hi": "जिनकी स्तुति हज़ार नामों से होती है"},
+      "note": "swami-krishnananda-vishnu-sahasranama renders 'who is praised by a thousand names'; the words themselves only say 'having a thousand names'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sahasra", "mw-naman", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "पुरुषाय", "iast": "puruṣāya"}],
+    "components": [
+     {
+      "sa": "पुरुष",
+      "iast": "puruṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"},
+      "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "the Supreme Being or Soul of the universe"},
+      "meaning": {"en": "Person", "hi": "पुरुष"}
+     }
+    ],
+    "meaning": {"en": "to the Person (the Supreme Being, i.e. the Lord)", "hi": "पुरुष को (परम पुरुष, अर्थात् प्रभु को)"},
+    "epithet": true,
+    "aside": {
+     "en": "*Puruṣa* is a person; here, the one Person behind the whole world, as in Bhīṣma's opening words ([verse 10](#v10-a1)).",
+     "hi": "*पुरुष* यानी व्यक्ति; यहाँ वह एक पुरुष जो सारे संसार के पीछे है, जैसा भीष्म के आरम्भिक वचनों में ([श्लोक १०](#v10-a1))।"
+    },
+    "confidence": "high",
+    "sources": ["mw-purusha", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "शाश्वते", "iast": "śāśvate"}],
+    "components": [
+     {
+      "sa": "शाश्वत्",
+      "iast": "śāśvat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "शाश्वत्", "iast": "śāśvat"},
+      "formation": "short form of śāśvata, from śaśvat 'ever'",
+      "sense": {"dict": "mw", "headword": "śāśvata", "gloss": "eternal, constant, perpetual"},
+      "meaning": {"en": "eternal", "hi": "सनातन"}
+     }
+    ],
+    "meaning": {"en": "(to the Person) who is eternal", "hi": "सनातन (पुरुष को)"},
+    "notes": {
+     "en": "The usual word is śāśvata, 'eternal', and its 'to' form would be śāśvatāya. Here the shorter form śāśvate is used, as if from a stem śāśvat; it fits the line, and the sense is the same.",
+     "hi": "सामान्य शब्द शाश्वत है, 'सनातन', और उसका 'को' वाला रूप शाश्वताय होता। यहाँ छोटा रूप शाश्वते आया है, मानो शाश्वत् से बना हो; यह पंक्ति में ठीक बैठता है, और अर्थ वही है।"
+    },
+    "aside": {"en": "*Śāśvata*, 'lasting for ever', came before among the names ([verse 42](#v42-a3)).", "hi": "*शाश्वत*, 'सदा रहने वाला', नामों में पहले भी आया था ([श्लोक ४२](#v42-a3))।"},
+    "confidence": "medium",
+    "sources": ["mw-shashvata", "mw-shashvat", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w7": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "सहस्र", "iast": "sahasra"}, {"sa": "कोटि", "iast": "koṭi"}, {"sa": "युग", "iast": "yuga"}, {"sa": "धारिणे", "iast": "dhāriṇe"}],
+    "components": [
+     {
+      "sa": "सहस्र",
+      "iast": "sahasra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+      "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+      "meaning": {"en": "thousand", "hi": "हज़ार"}
+     },
+     {
+      "sa": "कोटि",
+      "iast": "koṭi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "कोटि", "iast": "koṭi"},
+      "sense": {"dict": "mw", "headword": "koṭi", "gloss": "a Krore or ten millions"},
+      "meaning": {"en": "crore", "hi": "करोड़"}
+     },
+     {
+      "sa": "युग",
+      "iast": "yuga",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "युग", "iast": "yuga"},
+      "sense": {"dict": "mw", "headword": "yuga", "gloss": "an age of the world"},
+      "meaning": {"en": "ages", "hi": "युग"}
+     },
+     {
+      "sa": "धारिन्",
+      "iast": "dhārin",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "धृ", "iast": "dhṛ", "gana": 1, "gloss": {"en": "to hold, to bear", "hi": "धारण करना"}},
+      "formation": "√dhṛ + ṇini (one who holds)",
+      "sense": {"dict": "mw", "headword": "dhārin", "gloss": "bearing, wearing, holding, possessing"},
+      "meaning": {"en": "holder", "hi": "धारण करने वाले"}
+     }
+    ],
+    "meaning": {"en": "(to the Person) who holds up a thousand crore (ten billion) ages", "hi": "(पुरुष को) जो हज़ार करोड़ युगों को धारण करते हैं"},
+    "aside": {
+     "en": "A *yuga* is an age of the world ([verse 17](#v17-a2)), and the ages come round again and again ([verse 62](#v62-a1)).",
+     "hi": "*युग* संसार का एक काल है ([श्लोक १७](#v17-a2)), और युग बार-बार लौटकर आते हैं ([श्लोक ६२](#v62-a1))।"
+    },
+    "alternatives": [{"reading": {"en": "who upholds countless cosmic cycles", "hi": "जो अनगिनत युग-चक्रों को धारण करते हैं"}, "note": "swami-krishnananda-vishnu-sahasranama renders the number loosely as 'countless'."}],
+    "confidence": "medium",
+    "sources": ["mw-sahasra", "mw-koti", "mw-kotii", "mw-yuga", "mw-dharin", "mw-dhr", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "नमः", "iast": "namaḥ"}],
+    "meaning": {"en": "salutation (again, closing the verse)", "hi": "नमस्कार (फिर से, श्लोक के अन्त में)"},
+    "confidence": "high",
+    "sources": ["mw-namas", "swami-krishnananda-vishnu-sahasranama", "wikisource-vishnu-sahasranama-stotram"],
+    "same_as": "vishnu-sahasranama/v4/w10"
+   }
+  }
+ }
+}

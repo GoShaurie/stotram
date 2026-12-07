@@ -1,0 +1,12 @@
+# v14: stotram-refine run, 2026-12-05
+
+**Outcome:** `ai_verified`. Penalty 0 → 0. 6/9 words agreed across 2 drafts. Exit-ready: True.
+
+## Needs a human
+
+1. **Confirm the text lock** after reading `text-report.md`:
+   `.venv/bin/python -m checks lock data/stotrams/vishnu-sahasranama.json --verse v14 --sources gita-press-vishnu-sahasranama-hindi,mbh-critical-edition-13-135,mbh-critical-edition-bhagavad-gita,mbh-kumbhakonam-13-254,sastry-1927-vishnu-sahasranama-shankara-bhashya,stotranidhi-vishnu-sahasranama,swami-krishnananda-vishnu-sahasranama,wikisource-vishnu-sahasranama-stotram --confirm "<your name>"`
+- T2.1 `words.w4.padaccheda`: Vidyut's sandhi rules can't split 'dharmo'dhikatamo' into dharmaḥ + adhikatamaḥ; verify by hand
+- T2.8 `p9`: bahuvrīhi c2 has role 'karma'; it should qualify something unless it stands alone as a name: confirm
+- T4.4 `words.w7.notes`: Optional: Śaṅkara also reads puṇḍarīkākṣa as one shining (akṣa) in the lotus of the heart (sastry-1927, name 8); the word note gives only lotus-eyed. Human may add a line.
+- T1.9 `v9.p7`: 'kim' is analysed differently in v8 and v9; fine if the context differs, but say why

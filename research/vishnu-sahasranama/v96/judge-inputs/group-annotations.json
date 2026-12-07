@@ -1,0 +1,626 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-bhu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhū' (SLP1 key: BU)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BU"
+   },
+   {
+    "id": "mw-bhuti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhūti' (SLP1 key: BUti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BUti"
+   },
+   {
+    "id": "mw-isha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'īśa' (SLP1 key: ISa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ISa"
+   },
+   {
+    "id": "mw-shashvata",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śāśvata' (SLP1 key: SASvata)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SASvata"
+   },
+   {
+    "id": "mw-sthira",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sthira' (SLP1 key: sTira)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sTira"
+   },
+   {
+    "id": "mw-ir",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'īr' (SLP1 key: Ir)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Ir"
+   },
+   {
+    "id": "mw-shoka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śoka' (SLP1 key: Soka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Soka"
+   },
+   {
+    "id": "mw-shuc",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śuc' (SLP1 key: Suc)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Suc"
+   },
+   {
+    "id": "mw-shaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śaya' (SLP1 key: Saya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Saya"
+   },
+   {
+    "id": "mw-shi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śī' (SLP1 key: SI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SI"
+   },
+   {
+    "id": "mw-anisha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anīśa' (SLP1 key: anISa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anISa"
+   },
+   {
+    "id": "mw-sarvatashcakshus",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarvataścakṣus' (SLP1 key: sarvataScakzus)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarvataScakzus"
+   },
+   {
+    "id": "mw-shokanashana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śokanāśana' (SLP1 key: SokanASana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SokanASana"
+   },
+   {
+    "id": "mw-udirna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'udīrṇa' (SLP1 key: udIrRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=udIrRa"
+   },
+   {
+    "id": "mw-vishoka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśoka' (SLP1 key: viSoka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSoka"
+   },
+   {
+    "id": "mw-bhush",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhūṣ' (SLP1 key: BUz)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BUz"
+   },
+   {
+    "id": "mw-bhushana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhūṣaṇa' (SLP1 key: BUzaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BUzaRa"
+   },
+   {
+    "id": "mw-bhushaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhūśaya' (SLP1 key: BUSaya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BUSaya"
+   },
+   {
+    "id": "mw-cakshus",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'cakṣus' (SLP1 key: cakzus)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=cakzus"
+   },
+   {
+    "id": "mw-nash",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'naś' (SLP1 key: naS)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=naS"
+   },
+   {
+    "id": "mw-nashana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nāśana' (SLP1 key: nASana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nASana"
+   },
+   {
+    "id": "mw-sarvatas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarvatas' (SLP1 key: sarvatas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarvatas"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v96",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "उदीर्णः", "iast": "udīrṇaḥ"}, {"id": "w2", "text": "सर्वतश्चक्षुरनीशः", "iast": "sarvataścakṣuranīśaḥ"}, {"id": "w3", "text": "शाश्वतस्थिरः", "iast": "śāśvatasthiraḥ"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "भूशयो", "iast": "bhūśayo"},
+     {"id": "w5", "text": "भूषणो", "iast": "bhūṣaṇo"},
+     {"id": "w6", "text": "भूतिर्विशोकः", "iast": "bhūtirviśokaḥ"},
+     {"id": "w7", "text": "शोकनाशनः", "iast": "śokanāśanaḥ"}
+    ],
+    "end": "॥ ९६ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w2"],
+    "kind": "theology",
+    "body": {
+     "en": "Not a face that looks one way, but eyes on every side. *Sarvatas* is 'from all sides', *cakṣus* the eye: whichever way you turn, His sight is already there. In the traditional explanation He sees all things through His own awareness, and a Vedic line is quoted: 'He who has eyes on all sides.' Then a twist: *an-īśa* can mean 'powerless', 'no lord'. Said of Him, it turns round: there is no lord over Him.",
+     "hi": "एक ओर देखता चेहरा नहीं, सब ओर आँखें। *सर्वतः* यानी सब ओर से, *चक्षुस्* यानी आँख: आप जिधर भी मुड़ें, उनकी दृष्टि वहाँ पहले से है। परम्परागत व्याख्या में वे अपनी ही चेतना से सब कुछ देखते हैं, और वेद की एक पंक्ति उद्धृत होती है: 'जिसकी आँखें सब ओर हैं।' फिर एक मोड़: *अन्-ईश* का अर्थ 'असमर्थ', 'जो स्वामी नहीं' भी हो सकता है। उनके लिए यह उलट जाता है: उन पर कोई स्वामी नहीं।"
+    },
+    "citations": [
+     {"source": "mw-sarvatas", "locator": "MW sarvatas, p. 1189", "quote": "from all sides, in every direction, everywhere"},
+     {"source": "mw-cakshus", "locator": "MW cakṣus, p. 382", "quote": "the eye, RV."},
+     {"source": "mw-sarvatashcakshus", "locator": "MW sarvataścakṣus, p. 1189", "quote": "having eyes everywhere"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 625, Sarvataschakshuh", "quote": "Perceiving everything through His consciousness."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 625, Sarvataschakshuh", "quote": "The Sruti (Nara. Up., 1) says: \"He who has eyes on all sides.\""},
+     {"source": "mw-anisha", "locator": "MW anīśa, p. 30", "quote": "powerless, unable"},
+     {"source": "mw-anisha", "locator": "MW anīśa, p. 30", "quote": "one who has not a lord or superior, paramount"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 626, Anisah", "quote": "None rules over Him."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w4", "w5"],
+    "kind": "mythology",
+    "body": {
+     "en": "Three names open on one sound: *bhū-śaya*, *bhū-ṣaṇa*, *bhūti*. *Bhū* is the earth, and *Bhūśaya* is the One who lies on the ground. Tradition sees Rāma on the seashore, on his way to Laṅkā, sleeping on the bare sand while he sought a way across the sea. *Bhūṣaṇa* only sounds alike: it comes from *bhūṣ*, 'to adorn'. Tradition hears it as the Lord adorning the earth by coming down in His many forms.",
+     "hi": "तीन नाम एक ही ध्वनि से खुलते हैं: *भू-शय*, *भू-षण*, *भूति*। *भू* धरती है, और *भूशय* वे हैं जो भूमि पर सोते हैं। परम्परा यहाँ राम को देखती है: लंका जाते समय समुद्र-तट पर, समुद्र पार करने का मार्ग खोजते हुए, नंगी रेत पर सोते हुए। *भूषण* केवल सुनने में मिलता-जुलता है: यह *भूष्*, 'सजाना', से बना है। परम्परा इसे ऐसे सुनती है कि भगवान् अनेक रूपों में अवतार लेकर धरती को सजाते हैं।"
+    },
+    "citations": [
+     {"source": "mw-bhu", "locator": "MW bhū, p. 761", "quote": "earth (as a substance), ground, soil, land"},
+     {"source": "mw-bhushaya", "locator": "MW bhūśaya, p. 761", "quote": "‘lying or dwelling on the earth’, N. of Viṣṇu, MBh."},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 628, Bhusayah", "quote": "On the shores of the ocean when on his way to Lanka (referring to Sri Rama)."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 67, name 628", "quote": "while seeking the means to cross over to Lanka, had to sleep on the ground of the sea-beach"},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name 628, भूशयः", "quote": "समुद्रतटकी भूमि-"},
+     {"source": "mw-bhush", "locator": "MW bhūṣ, p. 764", "quote": "to adorn, embellish, attire"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 629, Bhushanah", "quote": "By his various incarnations at his wish."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "śloka 67, name 629", "quote": "One who adorned the earth by manifesting as various incarnations."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w6", "w7"],
+    "kind": "theology",
+    "body": {
+     "en": "Two names, one turn: first sorrow cannot touch Him, then He takes ours away. *Śoka*, grief, first meant a flame, a glowing heat, from *śuc*, 'to burn': grief pictured as a fire inside. *Vi-śoka* is the One that fire never reaches, because, in the traditional explanation, He is pure bliss. *Śoka-nāśana* puts the fire out in others, and tradition adds: in His devotees, just by their remembering Him. ([A-śoka](#v66-a1) came earlier.)",
+     "hi": "दो नाम, एक मोड़: पहले शोक उन्हें छू नहीं सकता, फिर वे हमारा शोक हर लेते हैं। *शोक* का पहला अर्थ था लौ, तपन, *शुच्*, 'जलना', से: दुःख मानो भीतर जलती आग। *वि-शोक* वे हैं जिन तक यह आग कभी नहीं पहुँचती, क्योंकि परम्परागत व्याख्या में वे शुद्ध आनन्द हैं। *शोक-नाशन* दूसरों में यह आग बुझाते हैं, और परम्परा जोड़ती है: भक्तों में, केवल उनके स्मरण से। ([अ-शोक](#v66-a1) पहले आ चुका है।)"
+    },
+    "citations": [
+     {"source": "mw-shoka", "locator": "MW śoka, p. 1091", "quote": "flame, glow, heat, RV."},
+     {"source": "mw-shoka", "locator": "MW śoka, p. 1091", "quote": "sorrow, affliction, anguish, pain, trouble"},
+     {"source": "mw-shuc", "locator": "MW śuc, p. 1081", "quote": "to shine, flame, gleam, glow, burn"},
+     {"source": "mw-vishoka", "locator": "MW viśoka, p. 953", "quote": "free from sorrow"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 631, Visokah", "quote": "The griefless (Visokah). Being absolute Bliss."},
+     {"source": "mw-shokanashana", "locator": "MW śokanāśana, p. 1091", "quote": "a remover of grief"},
+     {"source": "sastry-1927-vishnu-sahasranama-shankara-bhashya", "locator": "name 632, Sokanas'anah", "quote": "Of the devotees by their very remembrance of Him."},
+     {"source": "gita-press-vishnu-sahasranama-hindi", "locator": "name 631, विशोकः", "quote": "शोकरहित"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "the Exalted One,"},
+      {"refs": ["w2"], "text": "the One with eyes on every side,"},
+      {"refs": ["w2"], "text": "the One with no lord over Him,"},
+      {"refs": ["w3"], "text": "the Eternal and Steady;"}
+     ],
+     [
+      {"refs": ["w4"], "text": "the One who lies on the ground,"},
+      {"refs": ["w5"], "text": "the Adorner,"},
+      {"refs": ["w6"], "text": "Being and Glory,"},
+      {"refs": ["w6"], "text": "the Sorrowless,"},
+      {"refs": ["w7"], "text": "and the Destroyer of sorrow."}
+     ]
+    ],
+    "bhavartha": "He stands raised above everything. His eyes look out on every side, and no one is lord over Him. He lasts for ever and never wavers. He lies on the bare ground, and He is the one who adorns. He is being itself and every glory; sorrow never touches Him, and He wipes sorrow away."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "सबसे ऊपर उठे हुए,"},
+      {"refs": ["w2"], "text": "सब ओर आँखों वाले,"},
+      {"refs": ["w2"], "text": "जिनका कोई स्वामी नहीं ऐसे,"},
+      {"refs": ["w3"], "text": "सनातन और स्थिर,"}
+     ],
+     [
+      {"refs": ["w4"], "text": "भूमि पर सोने वाले,"},
+      {"refs": ["w5"], "text": "शोभा बढ़ाने वाले,"},
+      {"refs": ["w6"], "text": "सत्ता और ऐश्वर्य-रूप,"},
+      {"refs": ["w6"], "text": "शोक-रहित"},
+      {"refs": ["w7"], "text": "और शोक का नाश करने वाले"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "वे सबसे ऊपर उठे हुए हैं। उनकी आँखें हर ओर देखती हैं, और उन पर कोई स्वामी नहीं। वे सदा रहते हैं और कभी डगमगाते नहीं। वे नंगी भूमि पर सोते हैं, और वे ही शोभा बढ़ाने वाले हैं। वे स्वयं सत्ता और सारा ऐश्वर्य हैं; शोक उन्हें छूता तक नहीं, और वे शोक को मिटा देते हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "उदीर्णः", "iast": "udīrṇaḥ"}],
+    "components": [
+     {
+      "sa": "उदीर्ण",
+      "iast": "udīrṇa",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "ईर्", "iast": "īr", "gana": 2, "prefixes": ["ud"], "gloss": {"en": "to move, to rise", "hi": "चलना, उठना"}},
+      "formation": "ud + √īr + kta (done or become)",
+      "sense": {"dict": "mw", "headword": "udīrṇa", "gloss": "issued out, excited, increased, elevated"},
+      "meaning": {"en": "raised", "hi": "उठा हुआ"}
+     }
+    ],
+    "meaning": {"en": "the Exalted One, raised above all, i.e. Viṣṇu", "hi": "सबसे ऊपर उठे हुए, अर्थात् विष्णु"},
+    "literal": {"en": "risen up, raised", "hi": "ऊपर उठा हुआ"},
+    "epithet": true,
+    "aside": {
+     "en": "*Ud-īrṇa* grows from *īr*, 'to move, to rise', with *ud*, 'up': risen up, raised high. As a name: the One who stands above everything.",
+     "hi": "*उद्-ईर्ण* *ईर्*, 'चलना, उठना', और *उद्*, 'ऊपर', से बना है: ऊपर उठा हुआ। नाम के रूप में: वे जो सबसे ऊपर हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who is above everything, superior to all beings", "hi": "सबसे ऊपर, सब प्राणियों से श्रेष्ठ"},
+      "note": "sastry-1927 (Śaṅkara) 624 'As He is above everything'; swami-krishnananda 624; gita-press 624 सब प्राणियोंसे श्रेष्ठ."
+     },
+     {"reading": {"en": "He who cannot be seen with the eyes", "hi": "जो आँखों से देखे नहीं जा सकते"}, "note": "Later commentator marked Vya. in sastry-1927, name 624."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-udirna", "mw-ir", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w2": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "सर्वतश्चक्षुः", "iast": "sarvataścakṣuḥ"}, {"sa": "अनीशः", "iast": "anīśaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + c → ś + c",
+      "explanation": {
+       "en": "Inside the first name, the final ḥ of sarvataḥ becomes ś before the c of cakṣuḥ: sarvataḥ + cakṣuḥ → sarvataścakṣuḥ.",
+       "hi": "पहले नाम के भीतर सर्वतः का विसर्ग आगे के 'च' (चक्षुः) से पहले 'श्' बन जाता है: सर्वतः + चक्षुः → सर्वतश्चक्षुः।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "uḥ + a → ur + a",
+      "explanation": {
+       "en": "After u the final ḥ becomes r before the a of anīśaḥ: sarvataścakṣuḥ + anīśaḥ → sarvataścakṣuranīśaḥ.",
+       "hi": "'उ' के बाद का विसर्ग आगे के 'अ' (अनीशः) से पहले 'र्' बन जाता है: सर्वतश्चक्षुः + अनीशः → सर्वतश्चक्षुरनीशः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्वतस्",
+      "iast": "sarvatas",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "formation": "sarva + tas (from, on the side of)",
+      "sense": {"dict": "mw", "headword": "sarvatas", "gloss": "from all sides, in every direction, everywhere"},
+      "meaning": {"en": "on every side", "hi": "सब ओर"}
+     },
+     {
+      "sa": "चक्षुस्",
+      "iast": "cakṣus",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "चक्षुस्", "iast": "cakṣus"},
+      "sense": {"dict": "mw", "headword": "cakṣus", "gloss": "the eye"},
+      "meaning": {"en": "eye", "hi": "आँख"}
+     },
+     {"sa": "अन्", "iast": "an", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "अन्", "iast": "an"}, "meaning": {"en": "without", "hi": "रहित"}},
+     {
+      "sa": "ईश",
+      "iast": "īśa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "ईश्", "iast": "īś", "gana": 2, "gloss": {"en": "to own, to rule", "hi": "स्वामी होना, शासन करना"}},
+      "sense": {"dict": "mw", "headword": "īśa", "gloss": "a ruler, master, lord"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     }
+    ],
+    "meaning": {"en": "the One with eyes on every side, and the One with no lord over Him, i.e. Viṣṇu", "hi": "सब ओर आँखों वाले, और जिन पर कोई स्वामी नहीं, अर्थात् विष्णु"},
+    "literal": {"en": "eyes from all sides; lordless", "hi": "सब ओर से आँखें; स्वामी-रहित"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who, being pure awareness, sees everything in every direction", "hi": "जो चेतना-स्वरूप होकर सब दिशाओं में सब कुछ देखते हैं"},
+      "note": "sastry-1927 (Śaṅkara) 625 'Perceiving everything through His consciousness'; swami-krishnananda 625; gita-press 625."
+     }
+    ],
+    "confidence": "high",
+    "sources": [
+     "mw-sarvatashcakshus",
+     "mw-sarvatas",
+     "mw-cakshus",
+     "mw-anisha",
+     "mw-isha",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "शाश्वतस्थिरः", "iast": "śāśvatasthiraḥ"}],
+    "components": [
+     {
+      "sa": "शाश्वत",
+      "iast": "śāśvata",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "शाश्वत", "iast": "śāśvata"},
+      "sense": {"dict": "mw", "headword": "śāśvata", "gloss": "eternal, constant, perpetual"},
+      "meaning": {"en": "eternal", "hi": "सनातन"}
+     },
+     {
+      "sa": "स्थिर",
+      "iast": "sthira",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "स्थिर", "iast": "sthira"},
+      "sense": {"dict": "mw", "headword": "sthira", "gloss": "unfluctuating, durable, lasting, permanent, changeless"},
+      "meaning": {"en": "steady", "hi": "स्थिर"}
+     }
+    ],
+    "meaning": {"en": "the Eternal and Steady, i.e. Viṣṇu", "hi": "सनातन और स्थिर, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "Counted as one name; the text is also found as two, *śāśvataḥ sthiraḥ*. It echoes [Śāśvata-sthāṇu](#v42-a3), the Eternal and Unmoving.",
+     "hi": "एक नाम गिना गया है; पाठ दो नामों में भी मिलता है, *शाश्वतः स्थिरः*। यह [शाश्वत-स्थाणु](#v42-a3), सनातन और अचल, की याद दिलाता है।"
+    },
+    "alternatives": [{"reading": {"en": "He who, though eternal, is also unchanging", "hi": "जो सनातन होकर भी निर्विकार हैं"}, "note": "swami-krishnananda 627; gita-press 627 सदा एकरस स्थिर रहनेवाले, निर्विकार."}],
+    "confidence": "high",
+    "sources": [
+     "mw-shashvata",
+     "mw-sthira",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "mbh-critical-edition-13-135",
+     "mbh-kumbhakonam-13-254"
+    ]
+   },
+   "w4": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "भूशयः", "iast": "bhūśayaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + bh → o + bh",
+      "explanation": {
+       "en": "The final -aḥ of bhūśayaḥ becomes -o before the bh of bhūṣaṇaḥ (next word): bhūśayaḥ + bhūṣaṇaḥ → bhūśayo bhūṣaṇaḥ.",
+       "hi": "भूशयः का अन्तिम '-अः' आगे के 'भ' (भूषणः) के कारण '-ओ' बन जाता है: भूशयः + भूषणः → भूशयो भूषणः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "भू",
+      "iast": "bhū",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "भू", "iast": "bhū"},
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "earth (as a substance), ground, soil, land"},
+      "meaning": {"en": "ground", "hi": "भूमि"}
+     },
+     {
+      "sa": "शय",
+      "iast": "śaya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "शी", "iast": "śī", "gana": 2, "gloss": {"en": "to lie, to sleep", "hi": "लेटना, सोना"}},
+      "formation": "√śī + ac (the one who does it)",
+      "sense": {"dict": "mw", "headword": "śaya", "gloss": "lying, sleeping, resting, abiding"},
+      "meaning": {"en": "lying", "hi": "सोने वाला"}
+     }
+    ],
+    "meaning": {"en": "the One who lies on the ground, i.e. Viṣṇu", "hi": "भूमि पर सोने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "Rāma, who slept on the ground of the seashore while seeking a way to Laṅkā", "hi": "लंका जाने का मार्ग माँगते समय समुद्र-तट की भूमि पर सोने वाले राम"},
+      "note": "sastry-1927 (Śaṅkara) 628; swami-krishnananda 628; gita-press 628."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-bhushaya", "mw-bhu", "mw-shaya", "mw-shi", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "भूषणः", "iast": "bhūṣaṇaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + bh → o + bh",
+      "explanation": {
+       "en": "The final -aḥ of bhūṣaṇaḥ becomes -o before the bh of bhūtiḥ (next word): bhūṣaṇaḥ + bhūtiḥ → bhūṣaṇo bhūtiḥ.",
+       "hi": "भूषणः का अन्तिम '-अः' आगे के 'भ' (भूतिः) के कारण '-ओ' बन जाता है: भूषणः + भूतिः → भूषणो भूतिः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "भूषण",
+      "iast": "bhūṣaṇa",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "भूष्", "iast": "bhūṣ", "gana": 1, "gloss": {"en": "to adorn", "hi": "सजाना"}},
+      "formation": "√bhūṣ + lyu (the one who does it)",
+      "sense": {"dict": "mw", "headword": "bhūṣaṇa", "gloss": "decorating, adorning"},
+      "meaning": {"en": "adorning", "hi": "सजाने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Adorner, the One who adorns, i.e. Viṣṇu", "hi": "शोभा बढ़ाने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who adorns the earth by His many descents, taken at will", "hi": "अपनी इच्छा से अनेक अवतार लेकर धरती को सजाने वाले"},
+      "note": "sastry-1927 (Śaṅkara) 629; swami-krishnananda 629; gita-press 629 (with His footprints)."
+     },
+     {"reading": {"en": "He who is to be adorned with every jewel", "hi": "जो सब रत्नों से सजाए जाने योग्य हैं"}, "note": "Later commentator marked Vya. in sastry-1927, name 629."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-bhushana", "mw-bhush", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w6": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "भूतिः", "iast": "bhūtiḥ"}, {"sa": "विशोकः", "iast": "viśokaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "iḥ + v → ir + v",
+      "explanation": {
+       "en": "After i the final ḥ becomes r before the v of viśokaḥ: bhūtiḥ + viśokaḥ → bhūtirviśokaḥ.",
+       "hi": "'इ' के बाद का विसर्ग आगे के 'व' (विशोकः) से पहले 'र्' बन जाता है: भूतिः + विशोकः → भूतिर्विशोकः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "भूति",
+      "iast": "bhūti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}},
+      "formation": "√bhū + ktin (action noun)",
+      "sense": {"dict": "mw", "headword": "bhūti", "gloss": "existence, being; well-being, prosperity, might"},
+      "meaning": {"en": "being, glory", "hi": "सत्ता, ऐश्वर्य"}
+     },
+     {"sa": "वि", "iast": "vi", "pos": "prefix", "root": {"kind": "pratipadika", "sa": "वि", "iast": "vi"}, "meaning": {"en": "without", "hi": "रहित"}},
+     {
+      "sa": "शोक",
+      "iast": "śoka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "शुच्", "iast": "śuc", "gana": 1, "gloss": {"en": "to burn, to grieve", "hi": "जलना, शोक करना"}},
+      "formation": "√śuc + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "śoka", "gloss": "sorrow, affliction, anguish, pain, trouble"},
+      "meaning": {"en": "sorrow", "hi": "शोक"}
+     }
+    ],
+    "meaning": {"en": "Being and Glory, and the Sorrowless, i.e. Viṣṇu", "hi": "सत्ता और ऐश्वर्य-रूप, और शोक-रहित, अर्थात् विष्णु"},
+    "literal": {"en": "being, prosperity; free from sorrow", "hi": "होना, समृद्धि; शोक से रहित"},
+    "epithet": true,
+    "aside": {
+     "en": "*Bhūti* grows from *bhū*, 'to be': being itself, and then well-being, plenty, power and glory.",
+     "hi": "*भूति* *भू*, 'होना', से बना है: स्वयं होना, सत्ता, और फिर कुशल, समृद्धि, शक्ति और ऐश्वर्य।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "bhūti: He who is the source of all glories", "hi": "भूति: सारी विभूतियों के आधार"},
+      "note": "sastry-1927 (Śaṅkara) 630 'Or glorious, or He is the source of all glories'; swami-krishnananda 630; gita-press 630."
+     },
+     {
+      "reading": {"en": "viśoka: free from all sorrow, being bliss itself", "hi": "विशोक: आनन्द-स्वरूप होने से सब शोक से रहित"},
+      "note": "sastry-1927 (Śaṅkara) 631 'Being absolute Bliss'; swami-krishnananda 631."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-bhuti", "mw-bhu", "mw-vishoka", "mw-shoka", "mw-shuc", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w7": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "शोकनाशनः", "iast": "śokanāśanaḥ"}],
+    "components": [
+     {
+      "sa": "शोक",
+      "iast": "śoka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "शुच्", "iast": "śuc", "gana": 1, "gloss": {"en": "to grieve", "hi": "शोक करना"}},
+      "formation": "√śuc + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "śoka", "gloss": "sorrow, affliction, anguish, pain, trouble"},
+      "meaning": {"en": "sorrow", "hi": "शोक"}
+     },
+     {
+      "sa": "नाशन",
+      "iast": "nāśana",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "नश्", "iast": "naś", "gana": 4, "gloss": {"en": "to perish; (causative) to destroy", "hi": "नष्ट होना; (प्रेरणार्थक) नष्ट करना"}},
+      "formation": "√naś, causative nāśay- 'make perish', + lyu (the one who does it)",
+      "sense": {"dict": "mw", "headword": "nāśana", "gloss": "destroying"},
+      "meaning": {"en": "destroying", "hi": "नाश करने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Destroyer of sorrow, i.e. Viṣṇu", "hi": "शोक का नाश करने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who wipes out His devotees' sorrow when they simply remember Him", "hi": "स्मरण मात्र से भक्तों का शोक मिटाने वाले"},
+      "note": "sastry-1927 (Śaṅkara) 632; swami-krishnananda 632; gita-press 632."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-shokanashana", "mw-shoka", "mw-nashana", "mw-nash", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  }
+ }
+}

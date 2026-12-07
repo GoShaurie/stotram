@@ -1,0 +1,578 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "attribution": {
+   "en": "The thousand names and Bhīṣma's dialogue with Yudhiṣṭhira are from the Mahābhārata (Anuśāsana Parva), composed by Vyāsa. The opening invocations, meditation verses and some closing verses were added later in the recited text.",
+   "hi": "हज़ार नाम और भीष्म-युधिष्ठिर संवाद महाभारत (अनुशासन पर्व) से हैं, जिसके रचयिता व्यास हैं। आरम्भ के मंगल-श्लोक, ध्यान-श्लोक और अन्त के कुछ श्लोक पाठ-परम्परा में बाद में जुड़े।"
+  },
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "stotranidhi-vishnu-sahasranama",
+    "name": "Stotra Nidhi, Viṣṇu Sahasranāma (Telugu PDF, archive.org)",
+    "kind": "text",
+    "url": "https://archive.org/details/vishnu_sahasranama_stotram_stotranidhi"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-adi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ādi' (SLP1 key: Adi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Adi"
+   },
+   {
+    "id": "mw-uttama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'uttama' (SLP1 key: uttama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=uttama"
+   },
+   {
+    "id": "mw-anadinidhana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anādinidhana' (SLP1 key: anAdiniDana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anAdiniDana"
+   },
+   {
+    "id": "mw-aksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'akṣa' (SLP1 key: akza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=akza"
+   },
+   {
+    "id": "mw-nidhana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nidhana' (SLP1 key: niDana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=niDana"
+   },
+   {
+    "id": "mw-mahat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahat' (SLP1 key: mahat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahat"
+   },
+   {
+    "id": "mw-aditya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āditya' (SLP1 key: Aditya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Aditya"
+   },
+   {
+    "id": "mw-dhatu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhātu' (SLP1 key: DAtu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=DAtu"
+   },
+   {
+    "id": "mw-mahasvana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahāsvana' (SLP1 key: mahAsvana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahAsvana"
+   },
+   {
+    "id": "mw-pushkara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'puṣkara' (SLP1 key: puzkara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=puzkara"
+   },
+   {
+    "id": "mw-svayambhu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'svayambhū' (SLP1 key: svayamBU)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=svayamBU"
+   },
+   {
+    "id": "mw-dha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhā' (SLP1 key: DA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=DA"
+   },
+   {
+    "id": "mw-dhatr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhātṛ' (SLP1 key: DAtf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=DAtf"
+   },
+   {
+    "id": "mw-pushkaraksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'puṣkarākṣa' (SLP1 key: puzkarAkza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=puzkarAkza"
+   },
+   {
+    "id": "mw-shambhu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śambhu' (SLP1 key: SamBu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SamBu"
+   },
+   {
+    "id": "mw-svana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'svana' (SLP1 key: svana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=svana"
+   },
+   {
+    "id": "mw-vidhatr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vidhātṛ' (SLP1 key: viDAtf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viDAtf"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v34",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "स्वयम्भूः", "iast": "svayambhūḥ"},
+     {"id": "w2", "text": "शम्भुरादित्यः", "iast": "śambhurādityaḥ"},
+     {"id": "w3", "text": "पुष्कराक्षो", "iast": "puṣkarākṣo"},
+     {"id": "w4", "text": "महास्वनः", "iast": "mahāsvanaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "अनादिनिधनो", "iast": "anādinidhano"},
+     {"id": "w6", "text": "धाता", "iast": "dhātā"},
+     {"id": "w7", "text": "विधाता", "iast": "vidhātā"},
+     {"id": "w8", "text": "धातुरुत्तमः", "iast": "dhāturuttamaḥ"}
+    ],
+    "end": "॥ ३४ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1"],
+    "kind": "theology",
+    "body": {
+     "en": "Everything we know comes from something: a tree from a seed, a child from its parents. *Svayam-bhū* breaks the chain. *Svayam* is 'by oneself', *bhū* 'to come to be': the One who comes to be by Himself, with no maker before Him. The word is old; the Veda uses it for what is self-existing and free, and the epic also gives it to Brahmā the creator. Here it is Viṣṇu's name, and the traditional explanation is plain: He exists by Himself, caused by nothing.",
+     "hi": "जो कुछ हम जानते हैं, वह किसी से आया है: पेड़ बीज से, बच्चा माता-पिता से। *स्वयम्-भू* यह कड़ी तोड़ देता है। *स्वयम्* यानी 'अपने-आप', *भू* यानी 'होना': वे जो अपने-आप हुए, जिनसे पहले कोई बनाने वाला नहीं। यह शब्द पुराना है; वेद इसे अपने-आप में स्थित और स्वतन्त्र के लिए बरतता है, और महाभारत इसे सृष्टिकर्ता ब्रह्मा का नाम भी बनाता है। यहाँ यह विष्णु का नाम है, और परम्परा की व्याख्या सीधी है: वे स्वयं से हैं, किसी कारण से नहीं।"
+    },
+    "citations": [
+     {"source": "mw-svayambhu", "locator": "MW svayambhū, p. 1278", "quote": "self-existing, independent, RV."},
+     {"source": "mw-svayambhu", "locator": "MW svayambhū, p. 1278", "quote": "N. of Brahman, Mn.; MBh."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_1.html, name 37", "quote": "Svayambhūḥ – One who exists by Himself, uncaused."}
+    ],
+    "confidence": "high"
+   },
+   {
+    "id": "a2",
+    "refs": ["w2"],
+    "kind": "context",
+    "body": {
+     "en": "Hear *Śambhu* anywhere else and you think of Śiva; it is one of His names in the epic and in poetry. The word itself means 'existing for good', the one who brings happiness. Then *Āditya*, 'son of Aditi': the sun, and also Viṣṇu Himself, born to Aditi as the Dwarf. So names of other gods become His names (compare [verse 33](#verse-33)). The traditional explanation: Śambhu gives joy to His devotees, Āditya is the golden person in the sun.",
+     "hi": "*शम्भु* कहीं और सुनें तो शिव याद आते हैं; महाभारत और काव्य में यह उनका नाम है। शब्द का अपना अर्थ है 'कल्याण के लिए होने वाले', सुख देने वाले। फिर *आदित्य*, 'अदिति के पुत्र': सूर्य, और स्वयं विष्णु भी, जो वामन बनकर अदिति से जन्मे। इस तरह दूसरे देवों के नाम उनके नाम बन जाते हैं ([श्लोक ३३](#verse-33) भी देखें)। परम्परा की व्याख्या: शम्भु भक्तों को सुख देते हैं, आदित्य सूर्य-मण्डल में स्वर्णिम पुरुष हैं।"
+    },
+    "citations": [
+     {"source": "mw-shambhu", "locator": "MW śambhu, p. 1055", "quote": "being or existing for happiness or welfare, granting or causing happiness"},
+     {"source": "mw-shambhu", "locator": "MW śambhu, p. 1055", "quote": "N. of Śiva, MBh.; Kāv. &c."},
+     {"source": "mw-aditya", "locator": "MW āditya, p. 137", "quote": "N. of Viṣṇu in his Vāmana or dwarf avatāra (as son of Kaśyapa and Aditi)"},
+     {"source": "mw-aditya", "locator": "MW āditya, p. 137", "quote": "especially of Sūrya (the sun)"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_1.html, names 38–39", "quote": "Śambhuḥ – One who bestows happiness on devotees."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_1.html, names 38–39", "quote": "Ādityaḥ – The golden-hued person in the sun's orb."}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w6", "w7", "w8"],
+    "kind": "context",
+    "body": {
+     "en": "Three names that echo: *dhātā*, *vidhātā*, *dhātuḥ*. The first two grow from *dhā*, 'to put, to hold'. *Dhātā* sets things in place and holds them up; *vidhātā* sorts, arranges and hands out each share. In the epic they are two brothers, sons of Brahmā, and *vidhātā* can even mean fate. Here both are one Lord. The traditional explanation: He is the support of the universe, He brings forth actions and their fruits, and He is the final support of all.",
+     "hi": "तीन नाम, एक ही गूँज: *धाता*, *विधाता*, *धातुः*। पहले दो *धा* से बने हैं, 'रखना, थामना'। *धाता* हर चीज़ को उसकी जगह रखते और थामते हैं; *विधाता* छाँटते, सजाते और सबको उसका हिस्सा देते हैं। महाभारत में ये दो भाई हैं, ब्रह्मा के पुत्र, और *विधाता* का अर्थ भाग्य भी होता है। यहाँ दोनों एक ही प्रभु हैं। परम्परा की व्याख्या: वे जगत् का आधार हैं, कर्म और उनके फल उपजाते हैं, और सबके अन्तिम आधार हैं।"
+    },
+    "citations": [
+     {"source": "mw-dha", "locator": "MW dhā, p. 513", "quote": "to put, place, set, lay in or on"},
+     {"source": "mw-dhatr", "locator": "MW dhātṛ, p. 514", "quote": "establisher, founder, creator, bearer, supporter"},
+     {"source": "mw-dhatr", "locator": "MW dhātṛ, p. 514", "quote": "brother of Vi-dhātṛ and Lakṣmī, son of Brahmā, MBh."},
+     {"source": "mw-vidhatr", "locator": "MW vidhātṛ, p. 967", "quote": "a distributer, disposer, arranger"},
+     {"source": "mw-vidhatr", "locator": "MW vidhātṛ, p. 967", "quote": "Fate or Destiny (personified)"},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_1.html, names 43–45", "quote": "Dhātā – One who is the support of the universe."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_1.html, names 43–45", "quote": "Vidhātā – He who generates Karmas and their fruits."},
+     {"source": "swami-krishnananda-vishnu-sahasranama", "locator": "page vishnu_1.html, names 43–45", "quote": "Dhāturuttamaḥ – The ultimate support of everything."}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "He"},
+      {"refs": ["x2"], "text": "is"},
+      {"refs": ["w1"], "text": "the Self-born,"},
+      {"refs": ["w2"], "text": "Śambhu the giver of good, Āditya the son of Aditi,"},
+      {"refs": ["w3"], "text": "the Lotus-eyed,"},
+      {"refs": ["w4"], "text": "the One of the great sound;"}
+     ],
+     [{"refs": ["w5"], "text": "without beginning or end,"}, {"refs": ["w6"], "text": "the Upholder,"}, {"refs": ["w7"], "text": "the Arranger,"}, {"refs": ["w8"], "text": "the highest Element."}]
+    ],
+    "bhavartha": "Nothing made Him; He came to be by Himself. He is Śambhu, who brings good, and Āditya, the son of Aditi. His eyes are lotuses, and His is the great sound. He has no beginning and no end. He sets all things in place and holds them up, He arranges them, and He is the highest element of all."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["x1"], "text": "वे"},
+      {"refs": ["w1"], "text": "स्वयम्भू (अपने-आप होने वाले),"},
+      {"refs": ["w2"], "text": "कल्याण देने वाले शम्भु, अदिति के पुत्र आदित्य,"},
+      {"refs": ["w3"], "text": "कमल-नयन,"},
+      {"refs": ["w4"], "text": "महान ध्वनि वाले,"}
+     ],
+     [
+      {"refs": ["w5"], "text": "आदि और अन्त से रहित,"},
+      {"refs": ["w6"], "text": "धाता (धारण करने वाले),"},
+      {"refs": ["w7"], "text": "विधाता (व्यवस्था करने वाले)"},
+      {"refs": ["w8"], "text": "और सबसे उत्तम धातु (तत्त्व)"},
+      {"refs": ["x2"], "text": "हैं।"}
+     ]
+    ],
+    "bhavartha": "उन्हें किसी ने नहीं बनाया; वे अपने-आप हुए हैं। वे कल्याण देने वाले शम्भु हैं और अदिति के पुत्र आदित्य हैं। उनकी आँखें कमल हैं, और महान ध्वनि उन्हीं की है। उनका न कोई आरम्भ है, न अन्त। वे सब कुछ को उसकी जगह रखते और थामते हैं, सबकी व्यवस्था करते हैं, और सबसे ऊँचा तत्त्व वही हैं।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "स्वयम्भूः", "iast": "svayambhūḥ"}],
+    "components": [
+     {"sa": "स्वयम्", "iast": "svayam", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "स्वयम्", "iast": "svayam"}, "meaning": {"en": "by oneself", "hi": "अपने-आप"}},
+     {
+      "sa": "भू",
+      "iast": "bhū",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to come to be", "hi": "होना"}},
+      "formation": "kvip (agent: 'one who comes to be')",
+      "meaning": {"en": "coming to be", "hi": "होने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Self-born, who comes to be by Himself, i.e. Viṣṇu", "hi": "स्वयम्भू, जो अपने-आप होते हैं, अर्थात् विष्णु"},
+    "literal": {"en": "self-existing", "hi": "अपने-आप होने वाले"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who exists by Himself, uncaused", "hi": "जो स्वयं से हैं, बिना किसी कारण के"},
+      "note": "Traditional (Śaṅkara-based) explanation as given by swami-krishnananda-vishnu-sahasranama, name 37."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-svayambhu", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135", "wikisource-vishnu-sahasranama-stotram"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "शम्भुः", "iast": "śambhuḥ"}, {"sa": "आदित्यः", "iast": "ādityaḥ"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "uḥ + vowel → ur",
+      "explanation": {
+       "en": "The final -ḥ of śambhuḥ becomes r before the vowel ā of ādityaḥ: śambhuḥ + ādityaḥ → śambhur ādityaḥ.",
+       "hi": "शम्भुः का अन्तिम विसर्ग आगे के स्वर 'आ' (आदित्यः) के कारण 'र्' बन जाता है: शम्भुः + आदित्यः → शम्भुरादित्यः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "शम्भु",
+      "iast": "śambhu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "शम्भु", "iast": "śambhu"},
+      "sense": {"dict": "mw", "headword": "śambhu", "gloss": "being or existing for happiness or welfare, granting or causing happiness, beneficent"},
+      "meaning": {"en": "giver of good", "hi": "कल्याणकारी"}
+     },
+     {
+      "sa": "आदित्य",
+      "iast": "āditya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आदित्य", "iast": "āditya"},
+      "sense": {"dict": "mw", "headword": "āditya", "gloss": "son of Aditi"},
+      "meaning": {"en": "son of Aditi", "hi": "अदिति-पुत्र"}
+     }
+    ],
+    "meaning": {"en": "Śambhu, the giver of good, and Āditya, the son of Aditi: two names of Viṣṇu", "hi": "शम्भु, कल्याण देने वाले, और आदित्य, अदिति के पुत्र: विष्णु के दो नाम"},
+    "epithet": true,
+    "notes": {
+     "en": "Two names in one written word: śambhuḥ and ādityaḥ, joined by sandhi. Śambhu is also a name of Śiva and of Brahmā; Āditya is also the sun.",
+     "hi": "एक लिखे शब्द में दो नाम: शम्भुः और आदित्यः, सन्धि से जुड़े। शम्भु शिव और ब्रह्मा का भी नाम है; आदित्य सूर्य भी है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Śambhu, who gives happiness to His devotees; Āditya, the golden person in the sun", "hi": "शम्भु, जो भक्तों को सुख देते हैं; आदित्य, सूर्य-मण्डल में स्वर्णिम पुरुष"},
+      "note": "Traditional (Śaṅkara-based) explanation as given by swami-krishnananda-vishnu-sahasranama, names 38–39."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-shambhu", "mw-aditya", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "पुष्कर", "iast": "puṣkara"}, {"sa": "अक्षः", "iast": "akṣaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the word, the final a of puṣkara and the first a of akṣa merge into a long ā: puṣkara + akṣa → puṣkarākṣa.",
+       "hi": "शब्द के भीतर पुष्कर का अन्तिम 'अ' और अक्ष का पहला 'अ' मिलकर दीर्घ 'आ' बनते हैं: पुष्कर + अक्ष → पुष्कराक्ष।"
+      }
+     },
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The ending -aḥ becomes -o before the m of mahāsvanaḥ (next word): puṣkarākṣaḥ + mahāsvanaḥ → puṣkarākṣo mahāsvanaḥ.",
+       "hi": "अन्त का '-अः' आगे के 'म' (महास्वनः) के कारण '-ओ' बन जाता है: पुष्कराक्षः + महास्वनः → पुष्कराक्षो महास्वनः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पुष्कर",
+      "iast": "puṣkara",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "पुष्कर", "iast": "puṣkara"},
+      "sense": {"dict": "mw", "headword": "puṣkara", "gloss": "a blue lotus-flower, a lotus"},
+      "meaning": {"en": "lotus", "hi": "कमल"}
+     },
+     {
+      "sa": "अक्ष",
+      "iast": "akṣa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अक्ष", "iast": "akṣa"},
+      "sense": {"dict": "mw", "headword": "akṣa", "gloss": "the eye (only at the end of a compound)"},
+      "meaning": {"en": "eye", "hi": "आँख"}
+     }
+    ],
+    "meaning": {"en": "the Lotus-eyed, i.e. Viṣṇu", "hi": "कमल-नयन, अर्थात् विष्णु"},
+    "literal": {"en": "whose eyes are lotuses", "hi": "जिनकी आँखें कमल हैं"},
+    "epithet": true,
+    "aside": {
+     "en": "*Puṣkara* is a lotus, *akṣa* at the end of a word the eye: the same picture as *puṇḍarīkākṣa*, eyes like lotuses ([verse 14](#v14-a3)).",
+     "hi": "*पुष्कर* कमल है, और शब्द के अन्त में *अक्ष* आँख: वही चित्र जो *पुण्डरीकाक्ष* में है, कमल-सी आँखें ([श्लोक १४](#v14-a3))।"
+    },
+    "alternatives": [{"reading": {"en": "He whose eyes are like lotus petals", "hi": "जिनकी आँखें कमल-पंखुड़ियों जैसी हैं"}, "note": "swami-krishnananda-vishnu-sahasranama, name 40: 'eyes resembling lotus petals'."}],
+    "confidence": "high",
+    "sources": ["mw-pushkaraksha", "mw-pushkara", "mw-aksha", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "स्वनः", "iast": "svanaḥ"}],
+    "components": [
+     {
+      "sa": "महत्",
+      "iast": "mahat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā at the start of a compound",
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान"}
+     },
+     {
+      "sa": "स्वन",
+      "iast": "svana",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "स्वन", "iast": "svana"},
+      "sense": {"dict": "mw", "headword": "svana", "gloss": "sound, noise"},
+      "meaning": {"en": "sound", "hi": "ध्वनि"}
+     }
+    ],
+    "meaning": {"en": "the One of the great sound, i.e. Viṣṇu", "hi": "महान ध्वनि वाले, अर्थात् विष्णु"},
+    "literal": {"en": "loud-sounding", "hi": "ऊँची ध्वनि वाले"},
+    "epithet": true,
+    "aside": {
+     "en": "*Svana* is sound; in the oldest Sanskrit it is the roar of wind, thunder and water. Tradition hears in this name the great sound of the Veda.",
+     "hi": "*स्वन* ध्वनि है; सबसे पुरानी संस्कृत में यह हवा, गरज और जल की गड़गड़ाहट है। परम्परा इस नाम में वेद की महान ध्वनि सुनती है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He from whom the great sound, the Veda, comes", "hi": "जिनसे महान ध्वनि, अर्थात् वेद, निकली"},
+      "note": "Traditional (Śaṅkara-based) explanation as given by swami-krishnananda-vishnu-sahasranama, name 41."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-mahasvana", "mw-mahat", "mw-svana", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w5": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "अन्", "iast": "an"}, {"sa": "आदि", "iast": "ādi"}, {"sa": "निधनः", "iast": "nidhanaḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "The ending -aḥ becomes -o before the dh of dhātā (next word): anādinidhanaḥ + dhātā → anādinidhano dhātā.",
+       "hi": "अन्त का '-अः' आगे के 'ध' (धाता) के कारण '-ओ' बन जाता है: अनादिनिधनः + धाता → अनादिनिधनो धाता।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "अ",
+      "iast": "a",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "नञ्", "iast": "nañ"},
+      "formation": "the negative a-, written an- before a vowel",
+      "meaning": {"en": "without", "hi": "बिना"}
+     },
+     {
+      "sa": "आदि",
+      "iast": "ādi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+      "sense": {"dict": "mw", "headword": "ādi", "gloss": "beginning, commencement"},
+      "meaning": {"en": "beginning", "hi": "आरम्भ"}
+     },
+     {
+      "sa": "निधन",
+      "iast": "nidhana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "निधन", "iast": "nidhana"},
+      "sense": {"dict": "mw", "headword": "nidhana", "gloss": "conclusion, end, death, destruction"},
+      "meaning": {"en": "end", "hi": "अन्त"}
+     }
+    ],
+    "meaning": {"en": "without beginning or end, i.e. Viṣṇu", "hi": "आदि और अन्त से रहित, अर्थात् विष्णु"},
+    "epithet": true,
+    "aside": {
+     "en": "*Ādi* is a beginning, *nidhana* an ending of any kind; the same word is opened up in [verse 12](#v12-a1).",
+     "hi": "*आदि* आरम्भ है, *निधन* किसी भी तरह का अन्त; यही शब्द [श्लोक १२](#v12-a1) में खोलकर समझाया गया है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-anadinidhana", "mw-adi", "mw-nidhana", "swami-krishnananda-vishnu-sahasranama"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "धाता", "iast": "dhātā"}],
+    "components": [
+     {
+      "sa": "धातृ",
+      "iast": "dhātṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "gloss": {"en": "to put, to hold", "hi": "रखना, धारण करना"}},
+      "formation": "tṛc (agent: 'one who …')",
+      "sense": {"dict": "mw", "headword": "dhātṛ", "gloss": "establisher, founder, creator, bearer, supporter"},
+      "meaning": {"en": "upholder", "hi": "धारण करने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Upholder, who sets all in place and holds it up, i.e. Viṣṇu", "hi": "धाता, जो सबको उसकी जगह रखते और थामते हैं, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {"reading": {"en": "He who is the support of the universe", "hi": "जो जगत् के आधार हैं"}, "note": "Traditional (Śaṅkara-based) explanation as given by swami-krishnananda-vishnu-sahasranama, name 43."}
+    ],
+    "confidence": "high",
+    "sources": ["mw-dhatr", "mw-dha", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "विधाता", "iast": "vidhātā"}],
+    "components": [
+     {
+      "sa": "विधातृ",
+      "iast": "vidhātṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "prefixes": ["vi"], "gloss": {"en": "to arrange, to dispose", "hi": "व्यवस्था करना"}},
+      "formation": "vi + √dhā + tṛc (agent: 'one who …')",
+      "sense": {"dict": "mw", "headword": "vidhātṛ", "gloss": "a distributer, disposer, arranger, accomplisher, maker"},
+      "meaning": {"en": "arranger", "hi": "व्यवस्था करने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Arranger, who orders all things and hands out their shares, i.e. Viṣṇu", "hi": "विधाता, जो सबकी व्यवस्था करते और सबको उसका भाग देते हैं, अर्थात् विष्णु"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who brings forth actions and their fruits", "hi": "जो कर्म और उनके फल उत्पन्न करते हैं"},
+      "note": "Traditional (Śaṅkara-based) explanation as given by swami-krishnananda-vishnu-sahasranama, name 44."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-vidhatr", "mw-dha", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "धातुः", "iast": "dhātuḥ"}, {"sa": "उत्तमः", "iast": "uttamaḥ"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "uḥ + vowel → ur",
+      "explanation": {
+       "en": "The final -ḥ of dhātuḥ becomes r before the vowel u of uttamaḥ: dhātuḥ + uttamaḥ → dhātur uttamaḥ.",
+       "hi": "धातुः का अन्तिम विसर्ग आगे के स्वर 'उ' (उत्तमः) के कारण 'र्' बन जाता है: धातुः + उत्तमः → धातुरुत्तमः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "धातु",
+      "iast": "dhātu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "धातु", "iast": "dhātu"},
+      "sense": {"dict": "mw", "headword": "dhātu", "gloss": "element, primitive matter"},
+      "meaning": {"en": "element", "hi": "तत्त्व"}
+     },
+     {
+      "sa": "उत्तम",
+      "iast": "uttama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "उत्तम", "iast": "uttama"},
+      "sense": {"dict": "mw", "headword": "uttama", "gloss": "uppermost, highest, chief"},
+      "meaning": {"en": "highest", "hi": "सर्वोत्तम"}
+     }
+    ],
+    "meaning": {"en": "the highest Element, i.e. Viṣṇu", "hi": "सबसे उत्तम धातु (तत्त्व), अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "Two words, but the traditional count takes dhātur uttamaḥ as a single name (the 45th or 46th, depending on the list): uttamaḥ describes dhātuḥ.",
+     "hi": "दो शब्द, पर परम्परागत गणना धातुरुत्तमः को एक ही नाम मानती है (सूची के अनुसार ४५वाँ या ४६वाँ): उत्तमः धातुः का विशेषण है।"
+    },
+    "alternatives": [{"reading": {"en": "the final support of everything", "hi": "सबके अन्तिम आधार"}, "note": "Traditional (Śaṅkara-based) explanation as given by swami-krishnananda-vishnu-sahasranama, name 45."}],
+    "confidence": "medium",
+    "sources": ["mw-dhatu", "mw-uttama", "swami-krishnananda-vishnu-sahasranama", "mbh-critical-edition-13-135"]
+   }
+  }
+ }
+}

@@ -1,0 +1,730 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-adi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ādi' (SLP1 key: Adi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Adi"
+   },
+   {
+    "id": "mw-rupa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'rūpa' (SLP1 key: rUpa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=rUpa"
+   },
+   {
+    "id": "mw-ji",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ji' (SLP1 key: ji)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ji"
+   },
+   {
+    "id": "mw-ananta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ananta' (SLP1 key: ananta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ananta"
+   },
+   {
+    "id": "mw-sahasra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sahasra' (SLP1 key: sahasra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sahasra"
+   },
+   {
+    "id": "mw-ca",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ca' (SLP1 key: ca)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ca"
+   },
+   {
+    "id": "mw-mahat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahat' (SLP1 key: mahat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahat"
+   },
+   {
+    "id": "mw-yuga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yuga' (SLP1 key: yuga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yuga"
+   },
+   {
+    "id": "mw-krt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛt' (SLP1 key: kft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kft"
+   },
+   {
+    "id": "mw-maya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'māyā' (SLP1 key: mAyA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mAyA"
+   },
+   {
+    "id": "mw-naika",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'naika' (SLP1 key: nEka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nEka"
+   },
+   {
+    "id": "mw-anantajit",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anantajit' (SLP1 key: anantajit)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anantajit"
+   },
+   {
+    "id": "mw-mahashana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahāśana' (SLP1 key: mahASana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahASana"
+   },
+   {
+    "id": "mw-sahasrajit",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sahasrajit' (SLP1 key: sahasrajit)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sahasrajit"
+   },
+   {
+    "id": "mw-vyakta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vyakta' (SLP1 key: vyakta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vyakta"
+   },
+   {
+    "id": "mw-yugadikrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yugādikṛt' (SLP1 key: yugAdikft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yugAdikft"
+   },
+   {
+    "id": "mw-vrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vṛt' (SLP1 key: vft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vft"
+   },
+   {
+    "id": "mw-ash",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aś' (SLP1 key: aS)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aS"
+   },
+   {
+    "id": "mw-ashana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aśana' (SLP1 key: aSana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aSana"
+   },
+   {
+    "id": "mw-avarta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āvarta' (SLP1 key: Avarta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Avarta"
+   },
+   {
+    "id": "mw-drshya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dṛśya' (SLP1 key: dfSya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=dfSya"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v62",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "युगादिकृद्युगावर्तो", "iast": "yugādikṛdyugāvarto"}, {"id": "w2", "text": "नैकमायो", "iast": "naikamāyo"}, {"id": "w3", "text": "महाशनः", "iast": "mahāśanaḥ"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w4", "text": "अदृश्यो", "iast": "adṛśyo"}, {"id": "w5", "text": "व्यक्तरूपश्च", "iast": "vyaktarūpaśca"}, {"id": "w6", "text": "सहस्रजिदनन्तजित्", "iast": "sahasrajidanantajit"}],
+    "end": "॥ ६२ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "युग", "iast": "yuga"}, {"sa": "आदि", "iast": "ādi"}, {"sa": "कृत्", "iast": "kṛt"}, {"sa": "युग", "iast": "yuga"}, {"sa": "आवर्तः", "iast": "āvartaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside each name, a meets ā and they merge into one long ā: yuga + ādi → yugādi, yuga + āvarta → yugāvarta.",
+       "hi": "हर नाम के भीतर 'अ' और 'आ' मिलकर एक लम्बा 'आ' बन जाते हैं: युग + आदि → युगादि, युग + आवर्त → युगावर्त।"
+      }
+     },
+     {
+      "name": "jaśtva",
+      "rule": "t + y → d + y",
+      "explanation": {
+       "en": "The final t of kṛt becomes d before the y of the next name: yugādikṛt + yugāvartaḥ → yugādikṛd yugāvartaḥ.",
+       "hi": "कृत् का अन्तिम 'त्' अगले नाम के 'य' से पहले 'द्' बन जाता है: युगादिकृत् + युगावर्तः → युगादिकृद्युगावर्तः।"
+      }
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + n → o + n",
+      "explanation": {
+       "en": "The final -aḥ becomes -o before the n of naikamāyaḥ: yugāvartaḥ + naikamāyaḥ → yugāvarto naikamāyaḥ.",
+       "hi": "अन्तिम '-अः' आगे के 'न' (नैकमायः) से पहले '-ओ' बन जाता है: युगावर्तः + नैकमायः → युगावर्तो नैकमायः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "युग",
+      "iast": "yuga",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "युग", "iast": "yuga"},
+      "sense": {"dict": "mw", "headword": "yuga", "gloss": "an age of the world"},
+      "meaning": {"en": "age", "hi": "युग"}
+     },
+     {
+      "sa": "आदि",
+      "iast": "ādi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+      "sense": {"dict": "mw", "headword": "ādi", "gloss": "beginning, commencement"},
+      "meaning": {"en": "beginning", "hi": "आरम्भ"}
+     },
+     {
+      "sa": "कृत्",
+      "iast": "kṛt",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make", "hi": "करना, बनाना"}},
+      "formation": "√kṛ + kvip (agent, only at the end of a compound)",
+      "sense": {"dict": "mw", "headword": "kṛt", "gloss": "making, doing, performing, accomplishing"},
+      "meaning": {"en": "maker", "hi": "करने वाला"}
+     },
+     {
+      "sa": "युग",
+      "iast": "yuga",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "युग", "iast": "yuga"},
+      "sense": {"dict": "mw", "headword": "yuga", "gloss": "an age of the world"},
+      "meaning": {"en": "age", "hi": "युग"}
+     },
+     {
+      "sa": "आवर्त",
+      "iast": "āvarta",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "वृत्", "iast": "vṛt", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to turn", "hi": "घूमना"}},
+      "formation": "ā + √vṛt + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "āvarta", "gloss": "turning, winding, turning round, revolving"},
+      "meaning": {"en": "turning", "hi": "चक्र"}
+     }
+    ],
+    "meaning": {"en": "the Maker of the ages' beginnings and the One who turns the ages round, i.e. Viṣṇu", "hi": "युगों का आरम्भ करने वाले और युगों का चक्र घुमाने वाले, अर्थात् विष्णु"},
+    "literal": {"en": "maker of the beginning of the ages; the turning round of the ages", "hi": "युगों के आदि को करने वाले; युगों का घूमना"},
+    "epithet": true,
+    "notes": {
+     "en": "One display word holding two names: yugādikṛt and yugāvartaḥ (names 300 and 301 in the traditional count).",
+     "hi": "एक ही शब्द में दो नाम: युगादिकृत् और युगावर्तः (परम्परागत गिनती में नाम ३०० और ३०१)।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who, being Time Himself, brings round the four ages, Kṛta and the rest (for yugāvarta)", "hi": "स्वयं काल होकर कृत आदि चारों युगों को घुमाने वाले (युगावर्त का अर्थ)"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 301); swami-krishnananda-vishnu-sahasranama and gita-press-vishnu-sahasranama-hindi (चारों युगको चक्रके समान घुमानेवाले) agree."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-yuga",
+     "mw-adi",
+     "mw-krt",
+     "mw-avarta",
+     "mw-vrt",
+     "mw-yugadikrt",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   },
+   "w2": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "नैक", "iast": "naika"}, {"sa": "मायः", "iast": "māyaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + m → o + m",
+      "explanation": {
+       "en": "The final -aḥ becomes -o before the m of mahāśanaḥ: naikamāyaḥ + mahāśanaḥ → naikamāyo mahāśanaḥ.",
+       "hi": "अन्तिम '-अः' आगे के 'म' (महाशनः) से पहले '-ओ' बन जाता है: नैकमायः + महाशनः → नैकमायो महाशनः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "नैक",
+      "iast": "naika",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "नैक", "iast": "naika"},
+      "sense": {"dict": "mw", "headword": "naika", "gloss": "not one, more than one, various, manifold, numerous, many"},
+      "meaning": {"en": "many", "hi": "अनेक"}
+     },
+     {
+      "sa": "माया",
+      "iast": "māyā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "माया", "iast": "māyā"},
+      "sense": {"dict": "mw", "headword": "māyā", "gloss": "art, wisdom, extraordinary or supernatural power"},
+      "meaning": {"en": "wondrous power", "hi": "माया"}
+     }
+    ],
+    "meaning": {"en": "the One of many māyās, many wondrous powers, i.e. Viṣṇu", "hi": "अनेक मायाओं वाले, अर्थात् विष्णु"},
+    "literal": {"en": "having not one māyā", "hi": "जिनकी माया एक नहीं"},
+    "epithet": true,
+    "aside": {
+     "en": "*Naika* is 'not one', and so 'many': His *māyās*, His wondrous powers to make things appear, are many. A near-twin of *mahā-māya*, 'whose māyā is great' ([verse 47](#v47-a3)).",
+     "hi": "*नैक* यानी 'एक नहीं', अर्थात् 'अनेक': उनकी *माया*, चीज़ें प्रकट कर दिखाने की अद्भुत शक्तियाँ, अनेक हैं। *महा-माय*, 'जिनकी माया महान् है', का निकट साथी ([श्लोक ४७](#v47-a3))।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who takes on many forms of māyā, not one only", "hi": "जो एक नहीं, अनेक मायाएँ धारण करते हैं"},
+      "note": "swami-krishnananda-vishnu-sahasranama (name 302); gita-press-vishnu-sahasranama-hindi: अनेकों मायाओंको धारण करनेवाले."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-naika", "mw-maya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "अशनः", "iast": "aśanaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "ā + a → ā",
+      "explanation": {
+       "en": "Inside the name, the ā of mahā and the a of aśana merge into one long ā: mahā + aśana → mahāśana.",
+       "hi": "नाम के भीतर महा का 'आ' और अशन का 'अ' मिलकर एक लम्बा 'आ' बन जाते हैं: महा + अशन → महाशन।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "महत्",
+      "iast": "mahat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+      "meaning": {"en": "great", "hi": "महान्"}
+     },
+     {
+      "sa": "अशन",
+      "iast": "aśana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "अश्", "iast": "aś", "gana": 9, "gloss": {"en": "to eat", "hi": "खाना"}},
+      "formation": "√aś + lyuṭ (action noun)",
+      "sense": {"dict": "mw", "headword": "aśana", "gloss": "eating"},
+      "meaning": {"en": "eating", "hi": "भोजन"}
+     }
+    ],
+    "meaning": {"en": "the Great Eater, i.e. Viṣṇu", "hi": "महान् भक्षक, अर्थात् विष्णु"},
+    "literal": {"en": "whose eating is great", "hi": "जिनका भोजन महान् है"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "He who swallows everything at the end of a kalpa, when the world dissolves", "hi": "कल्प के अन्त में सबको निगल जाने वाले"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 303, 'during Pralaya'); swami-krishnananda-vishnu-sahasranama and gita-press-vishnu-sahasranama-hindi agree."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-mahashana", "mw-mahat", "mw-ashana", "mw-ash", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "अ", "iast": "a"}, {"sa": "दृश्यः", "iast": "dṛśyaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + v → o + v",
+      "explanation": {
+       "en": "The final -aḥ becomes -o before the v of vyaktarūpaḥ: adṛśyaḥ + vyaktarūpaḥ → adṛśyo vyaktarūpaḥ.",
+       "hi": "अन्तिम '-अः' आगे के 'व' (व्यक्तरूपः) से पहले '-ओ' बन जाता है: अदृश्यः + व्यक्तरूपः → अदृश्यो व्यक्तरूपः।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "अ", "iast": "a", "pos": "prefix", "root": {"kind": "pratipadika", "sa": "न", "iast": "na"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "दृश्य",
+      "iast": "dṛśya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "दृश्", "iast": "dṛś", "gana": 1, "gloss": {"en": "to see", "hi": "देखना"}},
+      "formation": "√dṛś + kyap (what can be seen)",
+      "sense": {"dict": "mw", "headword": "dṛśya", "gloss": "visible, conspicuous"},
+      "meaning": {"en": "visible", "hi": "दिखने योग्य"}
+     }
+    ],
+    "meaning": {"en": "the Unseen, i.e. Viṣṇu", "hi": "अदृश्य, अर्थात् विष्णु"},
+    "literal": {"en": "not visible", "hi": "जो दिखाई न दे"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "beyond the reach of the mind and of every sense", "hi": "बुद्धि और सभी ज्ञानेन्द्रियों की पहुँच से परे"},
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 304: 'To the intellect and all other senses'); swami-krishnananda-vishnu-sahasranama and gita-press-vishnu-sahasranama-hindi (ज्ञानेन्द्रियोक्रे अविषय) agree."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-drshya", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "व्यक्त", "iast": "vyakta"}, {"sa": "रूपः", "iast": "rūpaḥ"}, {"sa": "च", "iast": "ca"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ + c → ś + c",
+      "explanation": {"en": "The final -ḥ becomes ś before the c of ca: vyaktarūpaḥ + ca → vyaktarūpaś ca.", "hi": "अन्तिम '-ः' आगे के 'च' से पहले 'श्' बन जाता है: व्यक्तरूपः + च → व्यक्तरूपश्च।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "व्यक्त",
+      "iast": "vyakta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "अञ्ज्", "iast": "añj", "gana": 7, "prefixes": ["vi"], "gloss": {"en": "to make clear, to show", "hi": "प्रकट करना"}},
+      "formation": "vi + √añj + kta",
+      "sense": {"dict": "mw", "headword": "vyakta", "gloss": "caused to appear, manifested, apparent, visible, evident"},
+      "meaning": {"en": "manifest", "hi": "प्रकट"}
+     },
+     {
+      "sa": "रूप",
+      "iast": "rūpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+      "sense": {"dict": "mw", "headword": "rūpa", "gloss": "form, shape, figure"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     },
+     {
+      "sa": "च",
+      "iast": "ca",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "च", "iast": "ca"},
+      "sense": {"dict": "mw", "headword": "ca", "gloss": "and, both, also"},
+      "meaning": {"en": "and", "hi": "और"}
+     }
+    ],
+    "meaning": {"en": "and (He) whose form is manifest, i.e. Viṣṇu", "hi": "और जिनका रूप प्रकट है, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "The Sanskrit appendix of the 1927 edition prints adṛśyo 'vyaktarūpaś ca ('of unmanifest form'); every other witness reads vyaktarūpaś ca, and the bhāṣya in the same book explains vyaktarūpa, 'having a manifested form'. The chosen text keeps vyakta.",
+     "hi": "१९२७ संस्करण के संस्कृत परिशिष्ट में 'अदृश्यो ऽव्यक्तरूपश्च' ('अप्रकट रूप वाले') छपा है; बाकी सभी पाठ 'व्यक्तरूपश्च' पढ़ते हैं, और उसी पुस्तक का भाष्य 'व्यक्तरूप' की ही व्याख्या करता है। चुना गया पाठ 'व्यक्त' रखता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {
+       "en": "whose solid form, the universe, is plain to see; who, shining by His own light, is known to yogis",
+       "hi": "जिनका स्थूल रूप, यह जगत्, साफ़ दिखता है; जो अपने प्रकाश से योगियों को ज्ञात होते हैं"
+      },
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (name 305); swami-krishnananda-vishnu-sahasranama ('gross form as universe') and gita-press-vishnu-sahasranama-hindi (स्थूलरूपसे व्यक्त) give the first part."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-vyakta",
+     "mw-rupa",
+     "mw-ca",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi",
+     "wikisource-vishnu-sahasranama-stotram",
+     "mbh-critical-edition-13-135"
+    ]
+   },
+   "w6": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "सहस्र", "iast": "sahasra"}, {"sa": "जित्", "iast": "jit"}, {"sa": "अनन्त", "iast": "ananta"}, {"sa": "जित्", "iast": "jit"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + a → d + a",
+      "explanation": {
+       "en": "The final t of sahasrajit becomes d before the vowel a of the next name: sahasrajit + anantajit → sahasrajid anantajit.",
+       "hi": "सहस्रजित् का अन्तिम 'त्' अगले नाम के स्वर 'अ' से पहले 'द्' बन जाता है: सहस्रजित् + अनन्तजित् → सहस्रजिदनन्तजित्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सहस्र",
+      "iast": "sahasra",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+      "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+      "meaning": {"en": "thousand", "hi": "हज़ार"}
+     },
+     {
+      "sa": "जित्",
+      "iast": "jit",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "जि", "iast": "ji", "gana": 1, "gloss": {"en": "to win, to conquer", "hi": "जीतना"}},
+      "formation": "√ji + kvip (agent, only at the end of a compound)",
+      "sense": {"dict": "mw", "headword": "ji", "gloss": "to win or acquire (by conquest or in gambling), conquer"},
+      "meaning": {"en": "winner", "hi": "जीतने वाला"}
+     },
+     {
+      "sa": "अनन्त",
+      "iast": "ananta",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अनन्त", "iast": "ananta"},
+      "sense": {"dict": "mw", "headword": "ananta", "gloss": "endless, boundless, eternal, infinite"},
+      "meaning": {"en": "endless", "hi": "अनन्त"}
+     },
+     {
+      "sa": "जित्",
+      "iast": "jit",
+      "pos": "noun",
+      "root": {"kind": "dhatu", "sa": "जि", "iast": "ji", "gana": 1, "gloss": {"en": "to win, to conquer", "hi": "जीतना"}},
+      "formation": "√ji + kvip (agent, only at the end of a compound)",
+      "sense": {"dict": "mw", "headword": "ji", "gloss": "to win or acquire (by conquest or in gambling), conquer"},
+      "meaning": {"en": "winner", "hi": "जीतने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Winner of thousands and the Winner of the endless, i.e. Viṣṇu", "hi": "हज़ारों को जीतने वाले और अनन्त को जीतने वाले, अर्थात् विष्णु"},
+    "epithet": true,
+    "notes": {
+     "en": "One display word holding two names: sahasrajit and anantajit (names 306 and 307 in the traditional count).",
+     "hi": "एक ही शब्द में दो नाम: सहस्रजित् और अनन्तजित् (परम्परागत गिनती में नाम ३०६ और ३०७)।"
+    },
+    "aside": {
+     "en": "*Jit* is 'winner'. *Sahasra-jit* wins thousands; *ananta-jit* goes one step further and wins the *an-anta*, 'what has no end'. A thousand can still be counted; the endless cannot.",
+     "hi": "*जित्* यानी 'जीतने वाला'। *सहस्र-जित्* हज़ारों को जीतते हैं; *अनन्त-जित्* एक कदम आगे जाकर *अन्-अन्त*, 'जिसका अन्त नहीं', उसे जीतते हैं। हज़ार फिर भी गिने जा सकते हैं; अनन्त नहीं।"
+    },
+    "alternatives": [
+     {
+      "reading": {
+       "en": "who defeats thousands of the gods' enemies in battle; who outdoes every being, in war, in play and everywhere",
+       "hi": "युद्ध में हज़ारों देवशत्रुओं को जीतने वाले; युद्ध, क्रीड़ा आदि में सर्वत्र सब प्राणियों को जीतने वाले"
+      },
+      "note": "sastry-1927-vishnu-sahasranama-shankara-bhashya (names 306–307); gita-press-vishnu-sahasranama-hindi and swami-krishnananda-vishnu-sahasranama agree."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sahasrajit", "mw-sahasra", "mw-ji", "mw-ananta", "mw-anantajit", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "युगादिकृत्",
+    "iast": "yugādikṛt",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "युगादिकृत्", "iast": "yugādikṛt"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "कृ", "iast": "kṛ", "gana": 8}, "prefixes": [], "suffix": "kvip"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "युगावर्तः",
+    "iast": "yugāvartaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "युगावर्त", "iast": "yugāvarta"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "नैकमायः",
+    "iast": "naikamāyaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "नैकमाय", "iast": "naikamāya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "महाशनः",
+    "iast": "mahāśanaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महाशन", "iast": "mahāśana"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "अदृश्यः",
+    "iast": "adṛśyaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अदृश्य", "iast": "adṛśya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "व्यक्तरूपः",
+    "iast": "vyaktarūpaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "व्यक्तरूप", "iast": "vyaktarūpa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {"id": "p7", "words": ["w5"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "सहस्रजित्",
+    "iast": "sahasrajit",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "सहस्रजित्", "iast": "sahasrajit"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "जि", "iast": "ji", "gana": 1}, "prefixes": [], "suffix": "kvip"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w6"],
+    "sa": "अनन्तजित्",
+    "iast": "anantajit",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "अनन्तजित्", "iast": "anantajit"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "जि", "iast": "ji", "gana": 1}, "prefixes": [], "suffix": "kvip"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "yuga-ādi-kṛt",
+    "type": "upapada",
+    "structure": "((yuga-ādi)-kṛt)",
+    "vigraha": "युगानाम् आदिः = युगादिः, तं करोति इति",
+    "meaning": {"en": "the Maker of the ages' beginnings", "hi": "युगों का आरम्भ करने वाले"},
+    "note": {
+     "en": "yuga-ādi 'the beginning of the ages' (genitive tatpuruṣa) is the object of kṛt 'maker', which stands only at the end of a compound.",
+     "hi": "युग-आदि 'युगों का आरम्भ' (षष्ठी तत्पुरुष) कृत् 'करने वाला' का कर्म है; कृत् केवल समास के अन्त में आता है।"
+    }
+   },
+   "c2": {
+    "members": ["w1"],
+    "iast": "yuga-āvarta",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "युगानाम् आवर्तः",
+    "meaning": {"en": "the turning round of the ages, He who turns the ages round", "hi": "युगों का चक्र, युगों को घुमाने वाले"},
+    "note": {
+     "en": "āvarta (ā + vṛt 'to turn') is a turning round, a revolving; as a name it identifies Him with the turning of the ages.",
+     "hi": "आवर्त (आ + वृत् 'घूमना') घूमना, चक्कर है; नाम के रूप में यह उन्हें युगों के चक्र से जोड़ता है।"
+    }
+   },
+   "c3": {
+    "members": ["w2"],
+    "iast": "naika-māya",
+    "type": "bahuvrīhi",
+    "subtype": "samānādhikaraṇa",
+    "vigraha": "नैकाः मायाः यस्य सः",
+    "meaning": {"en": "He whose māyās, wondrous powers, are many", "hi": "जिनकी मायाएँ अनेक हैं"},
+    "note": {
+     "en": "naika 'not one, many' (na + eka); māyā 'wondrous power' takes the short form -māya at the end of a name for a male bearer.",
+     "hi": "नैक 'एक नहीं, अनेक' (न + एक); पुरुष के नाम के अन्त में माया छोटा रूप '-माय' लेती है।"
+    }
+   },
+   "c4": {
+    "members": ["w3"],
+    "iast": "mahā-aśana",
+    "type": "bahuvrīhi",
+    "subtype": "samānādhikaraṇa",
+    "vigraha": "महत् अशनं यस्य सः",
+    "meaning": {"en": "He whose eating is great, the Great Eater", "hi": "जिनका भोजन महान् है, महान् भक्षक"},
+    "note": {"en": "mahat 'great' becomes mahā at the head of a compound; mahā + aśana merge as mahāśana.", "hi": "समास के आरम्भ में महत् 'महा' बन जाता है; महा + अशन मिलकर महाशन।"}
+   },
+   "c5": {"members": ["w4"], "iast": "a-dṛśya", "type": "nañ-tatpuruṣa", "vigraha": "न दृश्यः", "meaning": {"en": "not visible, the Unseen", "hi": "जो दिखाई न दे, अदृश्य"}},
+   "c6": {
+    "members": ["w5"],
+    "iast": "vyakta-rūpa",
+    "type": "bahuvrīhi",
+    "subtype": "samānādhikaraṇa",
+    "vigraha": "व्यक्तं रूपं यस्य सः",
+    "meaning": {"en": "He whose form is manifest", "hi": "जिनका रूप प्रकट है"}
+   },
+   "c7": {
+    "members": ["w6"],
+    "iast": "sahasra-jit",
+    "type": "upapada",
+    "vigraha": "सहस्रं जयति इति",
+    "meaning": {"en": "the Winner of thousands", "hi": "हज़ारों को जीतने वाले"},
+    "note": {
+     "en": "jit (from ji 'to win, to conquer') stands only at the end of a compound, with its object as the first member.",
+     "hi": "जित् (जि 'जीतना' से) केवल समास के अन्त में आता है; पहला पद उसका कर्म है।"
+    }
+   },
+   "c8": {
+    "members": ["w6"],
+    "iast": "an-anta-jit",
+    "type": "upapada",
+    "structure": "((an-anta)-jit)",
+    "vigraha": "न विद्यते अन्तः यस्य = अनन्तः, तं जयति इति",
+    "meaning": {"en": "the Winner of the endless", "hi": "अनन्त को जीतने वाले"},
+    "note": {"en": "an-anta 'that which has no end' is itself a compound; it is the object of jit 'winner'.", "hi": "अन्-अन्त 'जिसका अन्त नहीं' स्वयं एक समास है; यह जित् 'जीतने वाला' का कर्म है।"}
+   }
+  }
+ }
+}

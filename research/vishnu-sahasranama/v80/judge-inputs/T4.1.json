@@ -1,0 +1,677 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "vishnu-sahasranama",
+  "title": {"sa": "श्रीविष्णुसहस्रनामस्तोत्रम्", "iast": "Śrī Viṣṇu Sahasranāma Stotram", "en": "Vishnu Sahasranama", "hi": "श्रीविष्णुसहस्रनाम स्तोत्र"},
+  "sources": [
+   {
+    "id": "wikisource-vishnu-sahasranama-stotram",
+    "name": "Sanskrit Wikisource, Viṣṇu Sahasranāma Stotram (from the sanskritdocuments.org file)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%B0%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D"
+   },
+   {
+    "id": "swami-krishnananda-vishnu-sahasranama",
+    "name": "swami-krishnananda.org, Viṣṇu Sahasranāma with name-by-name English meanings",
+    "kind": "translation",
+    "url": "https://www.swami-krishnananda.org/vishnu/vishnu_invo.html"
+   },
+   {
+    "id": "gita-press-vishnu-sahasranama-hindi",
+    "name": "Gītā Press, Viṣṇusahasranāma with Hindi translation",
+    "kind": "text",
+    "url": "https://archive.org/details/DuUQ_vishnu-sahasranam-stotra-with-hindi-translation-gita-press-gorakhpur"
+   },
+   {
+    "id": "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+    "name": "R. Ananthakrishna Sastry (1927), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, English translation",
+    "kind": "translation",
+    "url": "https://ambuda.org/proofing/vissnnushsrnaamaavlih-shaangkrbhaassysmetaa/download/text"
+   },
+   {
+    "id": "mbh-critical-edition-13-135",
+    "name": "Mahābhārata critical edition (BORI) 13.135, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm"
+   },
+   {
+    "id": "mbh-kumbhakonam-13-254",
+    "name": "Mahābhārata, Kumbhakonam edition 13.254 (Sanskrit Wikisource)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A4%AE%E0%A5%8D-13-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5-254"
+   },
+   {
+    "id": "mw-kr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛ' (SLP1 key: kf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kf"
+   },
+   {
+    "id": "mw-dharma",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dharma' (SLP1 key: Darma)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Darma"
+   },
+   {
+    "id": "mw-sahasra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sahasra' (SLP1 key: sahasra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sahasra"
+   },
+   {
+    "id": "mw-amshu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aṃśu' (SLP1 key: aMSu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aMSu"
+   },
+   {
+    "id": "mw-akshara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'akṣara' (SLP1 key: akzara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=akzara"
+   },
+   {
+    "id": "mw-dha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhā' (SLP1 key: DA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=DA"
+   },
+   {
+    "id": "mw-vidhatr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vidhātṛ' (SLP1 key: viDAtf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viDAtf"
+   },
+   {
+    "id": "mw-krta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛta' (SLP1 key: kfta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kfta"
+   },
+   {
+    "id": "mw-sat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sat' (SLP1 key: sat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sat"
+   },
+   {
+    "id": "mw-jnaa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jñā' (SLP1 key: jYA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jYA"
+   },
+   {
+    "id": "mw-lakshana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'lakṣaṇa' (SLP1 key: lakzaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=lakzaRa"
+   },
+   {
+    "id": "mw-kshara",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṣara' (SLP1 key: kzara)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kzara"
+   },
+   {
+    "id": "mw-gup",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'gup' (SLP1 key: gup)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=gup"
+   },
+   {
+    "id": "mw-dharmagup",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dharmagup' (SLP1 key: Darmagup)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Darmagup"
+   },
+   {
+    "id": "mw-krtalakshana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛtalakṣaṇa' (SLP1 key: kftalakzaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kftalakzaRa"
+   },
+   {
+    "id": "mw-sadasat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sadasat' (SLP1 key: sadasat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sadasat"
+   },
+   {
+    "id": "mw-sahasramshu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sahasrāṃśu' (SLP1 key: sahasrAMSu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sahasrAMSu"
+   },
+   {
+    "id": "mw-asat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'asat' (SLP1 key: asat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=asat"
+   },
+   {
+    "id": "mw-dharmakrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dharmakṛt' (SLP1 key: Darmakft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Darmakft"
+   },
+   {
+    "id": "mw-dharmin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dharmin' (SLP1 key: Darmin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Darmin"
+   },
+   {
+    "id": "mw-vijnatr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vijñātṛ' (SLP1 key: vijYAtf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vijYAtf"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v80",
+  "lines": [
+   {"words": [{"id": "w1", "text": "धर्मगुब्धर्मकृद्धर्मी", "iast": "dharmagubdharmakṛddharmī"}, {"id": "w2", "text": "सदसत्क्षरमक्षरम्", "iast": "sadasatkṣaramakṣaram"}], "end": "।", "pada_count": 2},
+   {
+    "words": [{"id": "w3", "text": "अविज्ञाता", "iast": "avijñātā"}, {"id": "w4", "text": "सहस्रांशुर्विधाता", "iast": "sahasrāṃśurvidhātā"}, {"id": "w5", "text": "कृतलक्षणः", "iast": "kṛtalakṣaṇaḥ"}],
+    "end": "॥ ८० ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "धर्मगुप्", "iast": "dharmagup"}, {"sa": "धर्मकृत्", "iast": "dharmakṛt"}, {"sa": "धर्मी", "iast": "dharmī"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "p + dh → b + dh",
+      "explanation": {
+       "en": "The final p of dharmagup becomes b before the dh of dharmakṛt: dharmagup + dharmakṛt → dharmagub dharmakṛt.",
+       "hi": "धर्मगुप् का अन्तिम 'प्' आगे के 'ध' (धर्मकृत्) के कारण 'ब्' बन जाता है: धर्मगुप् + धर्मकृत् → धर्मगुब्धर्मकृत्।"
+      }
+     },
+     {
+      "name": "jaśtva",
+      "rule": "t + dh → d + dh",
+      "explanation": {
+       "en": "The final t of dharmakṛt becomes d before the dh of dharmī: dharmakṛt + dharmī → dharmakṛd dharmī.",
+       "hi": "धर्मकृत् का अन्तिम 'त्' आगे के 'ध' (धर्मी) के कारण 'द्' बन जाता है: धर्मकृत् + धर्मी → धर्मकृद्धर्मी।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "धर्म",
+      "iast": "dharma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "धर्म", "iast": "dharma"},
+      "sense": {"dict": "mw", "headword": "dharma", "gloss": "law, duty, right"},
+      "meaning": {"en": "dharma", "hi": "धर्म"}
+     },
+     {
+      "sa": "गुप्",
+      "iast": "gup",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "गुप्", "iast": "gup", "gana": 1, "gloss": {"en": "to guard", "hi": "रक्षा करना"}},
+      "formation": "√gup + kvip (one who guards)",
+      "sense": {"dict": "mw", "headword": "dharmagup", "gloss": "protecting or observing the law"},
+      "meaning": {"en": "guarding", "hi": "रक्षक"}
+     },
+     {
+      "sa": "धर्म",
+      "iast": "dharma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "धर्म", "iast": "dharma"},
+      "sense": {"dict": "mw", "headword": "dharma", "gloss": "law, duty, right"},
+      "meaning": {"en": "dharma", "hi": "धर्म"}
+     },
+     {
+      "sa": "कृत्",
+      "iast": "kṛt",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to do", "hi": "करना"}},
+      "formation": "√kṛ + kvip (one who does)",
+      "sense": {"dict": "mw", "headword": "dharmakṛt", "gloss": "doing one's duty, virtuous"},
+      "meaning": {"en": "doing", "hi": "करने वाला"}
+     },
+     {
+      "sa": "धर्मिन्",
+      "iast": "dharmin",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "धर्म", "iast": "dharma"},
+      "formation": "dharma + in (one who has)",
+      "sense": {"dict": "mw", "headword": "dharmin", "gloss": "knowing or obeying the law, faithful to duty"},
+      "meaning": {"en": "holding dharma", "hi": "धर्म-धारी"}
+     }
+    ],
+    "meaning": {"en": "the Guardian of dharma, the Doer of dharma, the Holder of dharma: three names of Viṣṇu", "hi": "धर्म के रक्षक, धर्म का आचरण करने वाले, धर्म को धारण करने वाले: विष्णु के तीन नाम"},
+    "epithet": true,
+    "notes": {"en": "Three names in one written word: dharmagup (475), dharmakṛt (476) and dharmī (477).", "hi": "एक लिखे शब्द में तीन नाम: धर्मगुप् (४७५), धर्मकृत् (४७६) और धर्मी (४७७)।"},
+    "alternatives": [
+     {
+      "reading": {"en": "Dharmakṛt: He who, though beyond right and wrong, acts rightly to protect dharma", "hi": "धर्मकृत्: जो धर्म-अधर्म से परे होकर भी धर्म की रक्षा के लिए धर्म का ही आचरण करते हैं"},
+      "note": "sastry-1927 (Śaṅkara, name 476), swami-krishnananda and gita-press (name 476)."
+     },
+     {"reading": {"en": "Dharmī: the support of all dharmas", "hi": "धर्मी: सम्पूर्ण धर्मों के आधार"}, "note": "gita-press, name 477; sastry-1927 title 'The supporter of Dharma'."}
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-dharmagup",
+     "mw-dharmakrt",
+     "mw-dharmin",
+     "mw-dharma",
+     "mw-gup",
+     "mw-kr",
+     "sastry-1927-vishnu-sahasranama-shankara-bhashya",
+     "swami-krishnananda-vishnu-sahasranama",
+     "gita-press-vishnu-sahasranama-hindi"
+    ]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "सत्", "iast": "sat"}, {"sa": "असत्", "iast": "asat"}, {"sa": "क्षरम्", "iast": "kṣaram"}, {"sa": "अक्षरम्", "iast": "akṣaram"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + vowel → d + vowel",
+      "explanation": {"en": "The final t of sat becomes d before the a of asat: sat + asat → sad asat.", "hi": "सत् का अन्तिम 'त्' आगे के स्वर 'अ' (असत्) के कारण 'द्' बन जाता है: सत् + असत् → सदसत्।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "सत्",
+      "iast": "sat",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "formation": "√as + śatṛ (being)",
+      "sense": {"dict": "mw", "headword": "sat", "gloss": "being, existing"},
+      "meaning": {"en": "being", "hi": "सत्"}
+     },
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "सत्",
+      "iast": "sat",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "formation": "√as + śatṛ (being)",
+      "sense": {"dict": "mw", "headword": "sat", "gloss": "being, existing"},
+      "meaning": {"en": "being", "hi": "सत्"}
+     },
+     {
+      "sa": "क्षर",
+      "iast": "kṣara",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "क्षर्", "iast": "kṣar", "gana": 1, "gloss": {"en": "to flow away, to melt", "hi": "बह जाना, गलना"}},
+      "formation": "√kṣar + ac",
+      "sense": {"dict": "mw", "headword": "kṣara", "gloss": "melting away, perishable"},
+      "meaning": {"en": "perishable", "hi": "नश्वर"}
+     },
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "क्षर",
+      "iast": "kṣara",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "क्षर्", "iast": "kṣar", "gana": 1, "gloss": {"en": "to flow away, to melt", "hi": "बह जाना, गलना"}},
+      "formation": "√kṣar + ac",
+      "sense": {"dict": "mw", "headword": "kṣara", "gloss": "melting away, perishable"},
+      "meaning": {"en": "perishable", "hi": "नश्वर"}
+     }
+    ],
+    "meaning": {"en": "Being and Non-being, the Perishable and the Imperishable: four names of Viṣṇu", "hi": "सत् और असत्, क्षर (नश्वर) और अक्षर (अविनाशी): विष्णु के चार नाम"},
+    "epithet": true,
+    "notes": {
+     "en": "Four names in one written word: sat (478), asat (479), kṣaram (480) and akṣaram (481), all in the form used for things, not persons, yet all naming the Lord.",
+     "hi": "एक लिखे शब्द में चार नाम: सत् (४७८), असत् (४७९), क्षरम् (४८०) और अक्षरम् (४८१); सब वस्तु-वाचक रूप में हैं, फिर भी सब भगवान् के नाम हैं।"
+    },
+    "alternatives": [
+     {"reading": {"en": "Sat: the Supreme Brahman, the Real", "hi": "सत्: परब्रह्म, सत्यस्वरूप"}, "note": "sastry-1927 (Śaṅkara, name 478), swami-krishnananda, gita-press."},
+     {
+      "reading": {"en": "Asat: the same Brahman as the world, an effect and a name only", "hi": "असत्: जगत् के रूप में वही ब्रह्म, स्थूल जगत्स्वरूप"},
+      "note": "sastry-1927 (Śaṅkara, name 479), swami-krishnananda, gita-press."
+     },
+     {"reading": {"en": "Kṣaram: all beings", "hi": "क्षरम्: सब भूतों के रूप में"}, "note": "sastry-1927 (Śaṅkara, name 480), gita-press (सव भूतमय)."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sadasat", "mw-sat", "mw-asat", "mw-kshara", "mw-akshara", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w3": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "अविज्ञाता", "iast": "avijñātā"}],
+    "components": [
+     {"sa": "अ", "iast": "a", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "अ", "iast": "a"}, "meaning": {"en": "not", "hi": "नहीं"}},
+     {
+      "sa": "विज्ञातृ",
+      "iast": "vijñātṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "ज्ञा", "iast": "jñā", "gana": 9, "prefixes": ["vi"], "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "vi + √jñā + tṛc (one who knows)",
+      "sense": {"dict": "mw", "headword": "vijñātṛ", "gloss": "one who knows, a knower"},
+      "meaning": {"en": "knower", "hi": "ज्ञाता"}
+     }
+    ],
+    "meaning": {"en": "the One who is no knower, i.e. Viṣṇu", "hi": "जो ज्ञाता नहीं हैं, अर्थात् विष्णु"},
+    "literal": {"en": "not a knower", "hi": "ज्ञाता नहीं"},
+    "epithet": true,
+    "aside": {
+     "en": "A strange name: 'not a knower'. In the traditional explanation the 'knower' is the embodied self, who wrongly thinks 'I am the one who acts'. The Lord is free of that, so He is no knower.",
+     "hi": "एक अनोखा नाम: 'ज्ञाता नहीं'। पारम्परिक व्याख्या में 'ज्ञाता' देहधारी जीव है, जो भूल से मानता है कि 'मैं ही करने वाला हूँ'। भगवान् इससे मुक्त हैं, इसलिए वे ज्ञाता नहीं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He who is unlike the embodied self, free from the false sense of being the doer", "hi": "क्षेत्रज्ञ जीवात्मा से विलक्षण, कर्तापन के भ्रम से रहित"},
+      "note": "sastry-1927 (Śaṅkara, name 482), swami-krishnananda, gita-press."
+     },
+     {"reading": {"en": "He who overlooks the faults of His devotees", "hi": "जो भक्तों के दोषों को नहीं देखते"}, "note": "Later vyākhyā (Vya.) in sastry-1927 at name 482, not Śaṅkara."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-vijnatr", "mw-jnaa", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w4": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "सहस्रांशुः", "iast": "sahasrāṃśuḥ"}, {"sa": "विधाता", "iast": "vidhātā"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "uḥ + voiced consonant → ur",
+      "explanation": {
+       "en": "The final -ḥ of sahasrāṃśuḥ becomes r before the v of vidhātā: sahasrāṃśuḥ + vidhātā → sahasrāṃśur vidhātā.",
+       "hi": "सहस्रांशुः का अन्तिम विसर्ग आगे के 'व' (विधाता) के कारण 'र्' बन जाता है: सहस्रांशुः + विधाता → सहस्रांशुर्विधाता।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सहस्र",
+      "iast": "sahasra",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+      "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+      "meaning": {"en": "thousand", "hi": "हज़ार"}
+     },
+     {
+      "sa": "अंशु",
+      "iast": "aṃśu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अंशु", "iast": "aṃśu"},
+      "sense": {"dict": "mw", "headword": "aṃśu", "gloss": "a ray, sunbeam"},
+      "meaning": {"en": "ray", "hi": "किरण"}
+     },
+     {
+      "sa": "विधातृ",
+      "iast": "vidhātṛ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "prefixes": ["vi"], "gloss": {"en": "to arrange", "hi": "व्यवस्था करना"}},
+      "formation": "vi + √dhā + tṛc (one who …)",
+      "sense": {"dict": "mw", "headword": "vidhātṛ", "gloss": "a distributer, disposer, arranger"},
+      "meaning": {"en": "arranger", "hi": "व्यवस्था करने वाला"}
+     }
+    ],
+    "meaning": {"en": "the Thousand-rayed, i.e. the sun, and the Arranger: two names of Viṣṇu", "hi": "हज़ार किरणों वाले, अर्थात् सूर्य, और विधाता: विष्णु के दो नाम"},
+    "epithet": true,
+    "aside": {
+     "en": "*Sahasrāṃśu*, 'thousand-rayed', is the sun; tradition says the sun's rays are His. *Vidhātā* came before ([verse 34](#v34-a3)); here tradition sees Him holding up the world as Śeṣa and the great mountains.",
+     "hi": "*सहस्रांशु*, 'हज़ार किरणों वाला', सूर्य है; परम्परा कहती है कि सूर्य की किरणें उन्हीं की हैं। *विधाता* पहले आ चुका है ([श्लोक ३४](#v34-a3)); यहाँ परम्परा उन्हें शेष और महापर्वतों के रूप में जगत् को थामे देखती है।"
+    },
+    "notes": {"en": "Two names in one written word: sahasrāṃśuḥ (483) and vidhātā (484). Vidhātā is also name 44.", "hi": "एक लिखे शब्द में दो नाम: सहस्रांशुः (४८३) और विधाता (४८४)। विधाता नाम ४४ भी है।"},
+    "alternatives": [
+     {
+      "reading": {"en": "Sahasrāṃśu: the true Sun, whose rays shine in the sun and every light", "hi": "सहस्रांशु: सच्चे सूर्य, जिनकी किरणें सूर्य आदि में चमकती हैं"},
+      "note": "sastry-1927 (Śaṅkara, name 483), swami-krishnananda, gita-press."
+     },
+     {
+      "reading": {"en": "Vidhātā: the support of all supporters, such as Ādiśeṣa, the elephants of the directions and the mountains", "hi": "विधाता: शेष, दिग्गज और पर्वत आदि सब धारकों के आधार"},
+      "note": "sastry-1927 (Śaṅkara, name 484), swami-krishnananda; gita-press (सबको धारण करनेवाले)."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sahasramshu", "mw-sahasra", "mw-amshu", "mw-vidhatr", "mw-dha", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "कृत", "iast": "kṛta"}, {"sa": "लक्षणः", "iast": "lakṣaṇaḥ"}],
+    "components": [
+     {
+      "sa": "कृत",
+      "iast": "kṛta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make", "hi": "बनाना"}},
+      "formation": "√kṛ + kta (made)",
+      "sense": {"dict": "mw", "headword": "kṛta", "gloss": "done, made"},
+      "meaning": {"en": "made", "hi": "बना हुआ"}
+     },
+     {
+      "sa": "लक्षण",
+      "iast": "lakṣaṇa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "लक्षण", "iast": "lakṣaṇa"},
+      "sense": {"dict": "mw", "headword": "lakṣaṇa", "gloss": "a mark, sign"},
+      "meaning": {"en": "mark", "hi": "चिह्न"}
+     }
+    ],
+    "meaning": {"en": "the One who bears the marks, i.e. Viṣṇu", "hi": "चिह्नों को धारण करने वाले, अर्थात् विष्णु"},
+    "literal": {"en": "one on whom a mark is made, marked", "hi": "जिन पर चिह्न बना है"},
+    "epithet": true,
+    "compound": "c7",
+    "aside": {
+     "en": "Tradition reads this name several ways: He who wears the Śrīvatsa mark on His chest ([verse 26](#v26-a2)), the author of the scriptures, or the One who gave every kind of being its own marks.",
+     "hi": "परम्परा इस नाम को कई तरह पढ़ती है: छाती पर श्रीवत्स चिह्न धारण करने वाले ([श्लोक २६](#v26-a2)), शास्त्रों के रचयिता, या हर प्रकार के प्राणी को उसके अपने चिह्न देने वाले।"
+    },
+    "alternatives": [
+     {"reading": {"en": "He who bears the Śrīvatsa and other marks", "hi": "श्रीवत्स आदि चिह्नों को धारण करने वाले"}, "note": "gita-press, name 485; sastry-1927 (Śaṅkara, name 485, third explanation)."},
+     {"reading": {"en": "The author of the scriptures", "hi": "शास्त्रों के रचयिता"}, "note": "sastry-1927 (Śaṅkara, name 485, first explanation)."},
+     {"reading": {"en": "He who is of the nature of consciousness", "hi": "चैतन्य-स्वरूप"}, "note": "swami-krishnananda, name 485; also the heading in sastry-1927."}
+    ],
+    "confidence": "medium",
+    "sources": ["mw-krtalakshana", "mw-krta", "mw-lakshana", "sastry-1927-vishnu-sahasranama-shankara-bhashya", "swami-krishnananda-vishnu-sahasranama", "gita-press-vishnu-sahasranama-hindi"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "धर्मगुप्",
+    "iast": "dharmagup",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "धर्मगुप्", "iast": "dharmagup"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "गुप्", "iast": "gup", "gana": 1}, "prefixes": [], "suffix": "kvip"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "धर्मकृत्",
+    "iast": "dharmakṛt",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "धर्मकृत्", "iast": "dharmakṛt"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "कृ", "iast": "kṛ", "gana": 8}, "prefixes": [], "suffix": "kvip"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w1"],
+    "sa": "धर्मी",
+    "iast": "dharmī",
+    "morph": {"type": "subanta", "stem": {"sa": "धर्मिन्", "iast": "dharmin"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w2"],
+    "sa": "सत्",
+    "iast": "sat",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "सत्", "iast": "sat"},
+     "gender": "neuter",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "suffix": "śatṛ"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w2"],
+    "sa": "असत्",
+    "iast": "asat",
+    "morph": {"type": "subanta", "stem": {"sa": "असत्", "iast": "asat"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w2"],
+    "sa": "क्षरम्",
+    "iast": "kṣaram",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "क्षर", "iast": "kṣara"},
+     "gender": "neuter",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "क्षर्", "iast": "kṣar", "gana": 1}, "prefixes": [], "suffix": "ac"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w2"],
+    "sa": "अक्षरम्",
+    "iast": "akṣaram",
+    "morph": {"type": "subanta", "stem": {"sa": "अक्षर", "iast": "akṣara"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w3"],
+    "sa": "अविज्ञाता",
+    "iast": "avijñātā",
+    "morph": {"type": "subanta", "stem": {"sa": "अविज्ञातृ", "iast": "avijñātṛ"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w4"],
+    "sa": "सहस्रांशुः",
+    "iast": "sahasrāṃśuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सहस्रांशु", "iast": "sahasrāṃśu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p10",
+    "words": ["w4"],
+    "sa": "विधाता",
+    "iast": "vidhātā",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "विधातृ", "iast": "vidhātṛ"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "धा", "iast": "dhā", "gana": 3}, "prefixes": ["vi"], "suffix": "tṛc"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p11",
+    "words": ["w5"],
+    "sa": "कृतलक्षणः",
+    "iast": "kṛtalakṣaṇaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "कृतलक्षण", "iast": "kṛtalakṣaṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "x1"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "dharma-gup",
+    "type": "upapada",
+    "vigraha": "धर्मं गोपायति इति धर्मगुप्",
+    "meaning": {"en": "He who guards dharma", "hi": "जो धर्म की रक्षा करते हैं"},
+    "note": {"en": "The first name in the written word: dharma + gup 'guarding'.", "hi": "लिखे शब्द का पहला नाम: धर्म + गुप् 'रक्षा करने वाला'।"}
+   },
+   "c2": {
+    "members": ["w1"],
+    "iast": "dharma-kṛt",
+    "type": "upapada",
+    "vigraha": "धर्मं करोति इति धर्मकृत्",
+    "meaning": {"en": "He who does dharma", "hi": "जो धर्म का आचरण करते हैं"},
+    "note": {
+     "en": "The second name in the written word: dharma + kṛt 'doing'. The third, dharmī, is a single word, not a compound.",
+     "hi": "लिखे शब्द का दूसरा नाम: धर्म + कृत् 'करने वाला'। तीसरा, धर्मी, एक ही शब्द है, समास नहीं।"
+    }
+   },
+   "c3": {
+    "members": ["w2"],
+    "iast": "a-sat",
+    "type": "nañ-tatpuruṣa",
+    "vigraha": "न सत् असत्",
+    "meaning": {"en": "what is not, non-being", "hi": "जो नहीं है, असत्"},
+    "note": {"en": "a 'not' + sat 'being'.", "hi": "अ 'नहीं' + सत् 'होना'।"}
+   },
+   "c4": {
+    "members": ["w2"],
+    "iast": "a-kṣara",
+    "type": "nañ-tatpuruṣa",
+    "vigraha": "न क्षरम् अक्षरम्",
+    "meaning": {"en": "what does not perish", "hi": "जो नष्ट नहीं होता"},
+    "note": {
+     "en": "a 'not' + kṣara 'perishing'. Only asat and akṣaram in this written word are compounds; sat and kṣaram are single words.",
+     "hi": "अ 'नहीं' + क्षर 'नष्ट होने वाला'। इस लिखे शब्द में केवल असत् और अक्षरम् समास हैं; सत् और क्षरम् एक-एक शब्द हैं।"
+    }
+   },
+   "c5": {
+    "members": ["w3"],
+    "iast": "a-vijñātṛ",
+    "type": "nañ-tatpuruṣa",
+    "vigraha": "न विज्ञाता अविज्ञाता",
+    "meaning": {"en": "not a knower", "hi": "जो ज्ञाता नहीं"},
+    "note": {"en": "a 'not' + vijñātṛ 'knower'.", "hi": "अ 'नहीं' + विज्ञातृ 'जानने वाला'।"}
+   },
+   "c6": {
+    "members": ["w4"],
+    "iast": "sahasra-aṃśu",
+    "type": "bahuvrīhi",
+    "vigraha": "सहस्रम् अंशवः यस्य सः सहस्रांशुः",
+    "meaning": {"en": "He who has a thousand rays", "hi": "जिनकी हज़ार किरणें हैं"},
+    "note": {
+     "en": "sahasra 'a thousand' + aṃśu 'ray': the one who has a thousand rays, the sun. Only the first name in the written word is a compound.",
+     "hi": "सहस्र 'हज़ार' + अंशु 'किरण': जिसकी हज़ार किरणें हैं, सूर्य। लिखे शब्द का केवल पहला नाम समास है।"
+    }
+   },
+   "c7": {
+    "members": ["w5"],
+    "iast": "kṛta-lakṣaṇa",
+    "type": "bahuvrīhi",
+    "vigraha": "कृतं लक्षणं यस्य सः कृतलक्षणः",
+    "meaning": {"en": "He on whom a mark is made, the Marked One", "hi": "जिन पर चिह्न बना है"},
+    "note": {"en": "kṛta 'made' + lakṣaṇa 'mark': one who bears a mark.", "hi": "कृत 'बना हुआ' + लक्षण 'चिह्न': जो चिह्न धारण करता है।"}
+   }
+  }
+ }
+}
