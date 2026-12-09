@@ -1,0 +1,737 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "nasadiya-sukta",
+  "title": {"sa": "नासदीय सूक्त", "iast": "Nāsadīya Sūkta", "en": "Nasadiya Sukta", "hi": "नासदीय सूक्त"},
+  "attribution": {
+   "en": "Hymn 129 of the tenth book of the Ṛgveda. Its seer is Prajāpati Parameṣṭhin, and its subject is the coming-into-being of the world. It is also recited in the Taittirīya Brāhmaṇa.",
+   "hi": "ऋग्वेद के दसवें मण्डल का 129वाँ सूक्त। इसके द्रष्टा प्रजापति परमेष्ठी हैं और इसका विषय है जगत् का उत्पन्न होना। यह तैत्तिरीय ब्राह्मण में भी पढ़ा जाता है।"
+  },
+  "sources": [
+   {
+    "id": "gretil-rv-aufrecht",
+    "name": "GRETIL, Ṛgveda-Saṃhitā (sa_Rgveda-edAufrecht; accented romanized text, HTML transformation of the TEI file)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+   },
+   {
+    "id": "griffith-rv-10-129",
+    "name": "English Wikisource, \"The Hymns of the Rigveda/Book 10/Hymn 129\", tr. Ralph T. H. Griffith (1896)",
+    "kind": "translation",
+    "url": "https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_129"
+   },
+   {
+    "id": "lrc-rv-metrically-restored",
+    "name": "The Rigveda: Metrically Restored Text, Book 10 (B. van Nooten and G. Holland, online edition, Linguistics Research Center, University of Texas at Austin)",
+    "kind": "text",
+    "url": "https://lrc.la.utexas.edu/books/rigveda/RV10"
+   },
+   {
+    "id": "wikisource-rv-10-129-sayana",
+    "name": "Sanskrit Wikisource, ऋग्वेदः सूक्तं १०.१२९ (plain saṃhitā text, accented text, accented and plain padapāṭha, Sāyaṇa's Vedārthaprakāśa bhāṣya, editorial notes)",
+    "kind": "commentary",
+    "url": "https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.१२९"
+   },
+   {
+    "id": "wikisource-tb-2-8-9",
+    "name": "Sanskrit Wikisource, तैत्तिरीयब्राह्मणम् (विस्वरपाठः)/काण्डः २/प्रपाठकः ०८, anuvāka 2.8.9 \"काम्यपशूनां याज्यानुवाक्याः\" (unaccented digital text)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/तैत्तिरीयब्राह्मणम्_(विस्वरपाठः)/काण्डः_२/प्रपाठकः_०८"
+   },
+   {
+    "id": "mw-as",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'as' (SLP1 key: as)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=as"
+   },
+   {
+    "id": "mw-asat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'asat' (SLP1 key: asat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=asat"
+   },
+   {
+    "id": "mw-sat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sat' (SLP1 key: sat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sat"
+   },
+   {
+    "id": "mw-tad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tad' (SLP1 key: tad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tad"
+   },
+   {
+    "id": "mw-yad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yad' (SLP1 key: yad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yad"
+   },
+   {
+    "id": "mw-agre",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'agre' (SLP1 key: agre)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=agre"
+   },
+   {
+    "id": "wisdomlib-rv-10-129-4",
+    "name": "wisdomlib.org, \"Rig Veda (translation and commentary)\", Rig Veda 10.129.4 (H. H. Wilson's English translation with Sāyaṇa's commentary in English summary; accented/plain text; padapāṭha; ṛṣi/devatā/chandas details)",
+    "kind": "translation",
+    "url": "https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc840082.html"
+   },
+   {
+    "id": "mw-adhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ādhi' (SLP1 key: ADi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ADi"
+   },
+   {
+    "id": "mw-hrdi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'hṛdi' (SLP1 key: hfdi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=hfdi"
+   },
+   {
+    "id": "mw-kama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kāma' (SLP1 key: kAma)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kAma"
+   },
+   {
+    "id": "mw-manas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'manas' (SLP1 key: manas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=manas"
+   },
+   {
+    "id": "mw-manisha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'manīṣā' (SLP1 key: manIzA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=manIzA"
+   },
+   {
+    "id": "mw-pratish",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pratīṣ' (SLP1 key: pratIz)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pratIz"
+   },
+   {
+    "id": "mw-sam",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sam' (SLP1 key: sam)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sam"
+   },
+   {
+    "id": "mw-bandhu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bandhu' (SLP1 key: banDu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=banDu"
+   },
+   {
+    "id": "mw-hrd",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'hṛd' (SLP1 key: hfd)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=hfd"
+   },
+   {
+    "id": "mw-ish",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'iṣ' (SLP1 key: iz)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=iz"
+   },
+   {
+    "id": "mw-kavi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kavi' (SLP1 key: kavi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kavi"
+   },
+   {
+    "id": "mw-nis",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nis' (SLP1 key: nis)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nis"
+   },
+   {
+    "id": "mw-prathama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prathama' (SLP1 key: praTama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=praTama"
+   },
+   {
+    "id": "mw-retas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'retas' (SLP1 key: retas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=retas"
+   },
+   {
+    "id": "mw-vid",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vid' (SLP1 key: vid)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vid"
+   },
+   {
+    "id": "mw-vrt",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vṛt' (SLP1 key: vft)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vft"
+   },
+   {
+    "id": "mw-vind",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vind' (SLP1 key: vind)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vind"
+   }
+  ],
+  "tradition": {
+   "id": "vaidika",
+   "note": {"en": "A hymn of the Ṛgveda (10.129), the Veda's own question about how the world began.", "hi": "ऋग्वेद (10.129) का एक सूक्त, सृष्टि कैसे आरम्भ हुई, इस पर वेद का अपना प्रश्न।"}
+  }
+ },
+ "verse": {
+  "id": "v4",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "कामस्", "iast": "kāmas"},
+     {"id": "w2", "text": "तदग्रे", "iast": "tadagre"},
+     {"id": "w3", "text": "समवर्तताधि", "iast": "samavartatādhi"},
+     {"id": "w4", "text": "मनसो", "iast": "manaso"},
+     {"id": "w5", "text": "रेतः", "iast": "retaḥ"},
+     {"id": "w6", "text": "प्रथमं", "iast": "prathamaṃ"},
+     {"id": "w7", "text": "यदासीत्", "iast": "yadāsīt"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w8", "text": "सतो", "iast": "sato"},
+     {"id": "w9", "text": "बन्धुमसति", "iast": "bandhumasati"},
+     {"id": "w10", "text": "निरविन्दन्", "iast": "niravindan"},
+     {"id": "w11", "text": "हृदि", "iast": "hṛdi"},
+     {"id": "w12", "text": "प्रतीष्या", "iast": "pratīṣyā"},
+     {"id": "w13", "text": "कवयो", "iast": "kavayo"},
+     {"id": "w14", "text": "मनीषा", "iast": "manīṣā"}
+    ],
+    "end": "॥ ४ ॥",
+    "pada_count": 2
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1", "w2", "w3"],
+    "kind": "theology",
+    "body": {
+     "en": "Before any world, the first thing to stir is a wish. *Kāma* here is not yet romance; it is plain wanting, a pull toward something more. Tradition hears in it the wish to create, and a later Vedic text tells it as a scene: He desired, 'May I be many, may I be born,' then warmed Himself with *tapas* and brought forth all this. The hymn itself names no one. It only says that desire came first.",
+     "hi": "किसी भी संसार से पहले सबसे पहले जो जागती है, वह एक चाह है। यहाँ *काम* अभी प्रेम-प्रसंग नहीं, बस सीधी चाह है, कुछ और होने की खिंचावट। परम्परा इसमें रचने की इच्छा सुनती है, और एक बाद का वैदिक ग्रन्थ इसे एक दृश्य की तरह कहता है: उसने चाहा, 'मैं बहुत हो जाऊँ, जन्म लूँ', फिर *तप* किया और यह सब रच दिया। सूक्त स्वयं किसी का नाम नहीं लेता। वह बस इतना कहता है कि पहले कामना आई।"
+    },
+    "citations": [
+     {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.4, Sāyaṇa bhāṣya", "quote": "सिसृक्षा जातेत्यर्थः"},
+     {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.4, Sāyaṇa bhāṣya (quoting TĀ 8.6)", "quote": "सोऽकामयत बहुः स्यां प्रजायेयेति स तपोऽतप्यत"},
+     {"source": "mw-kama", "locator": "MW kāma, p. 271,3", "quote": "wish, desire, longing"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w4", "w5", "w6", "w7"],
+    "kind": "theology",
+    "body": {
+     "en": "*Retas* first means a flow, and then a seed of life. Calling desire mind's first seed is a picture of planting: thought has not grown yet, but here is what it will grow from. Tradition takes the seed one step further: it is the ripened deeds of beings from an earlier age, ready to bear fruit, and these stir the wish to make a new world.",
+     "hi": "*रेतस्* का पहला अर्थ है धारा, फिर जीवन का बीज। कामना को मन का पहला बीज कहना बोने का चित्र है: विचार अभी उगा नहीं, पर यह वह है जिससे वह उगेगा। परम्परा बीज को एक कदम आगे ले जाती है: यह पिछले युग में प्राणियों के किए वे कर्म हैं जो अब पककर फल देने को तैयार हैं, और यही नया संसार रचने की इच्छा जगाते हैं।"
+    },
+    "citations": [
+     {"source": "mw-retas", "locator": "MW retas, p. 887,3", "quote": "a flow, stream, current"},
+     {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.4, Sāyaṇa bhāṣya", "quote": "भाविनः प्रपञ्चस्य बीजभूतं"},
+     {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.4, Sāyaṇa bhāṣya", "quote": "अतीते कल्पे प्राणिभिः कृतं पुण्यात्मकं कर्म"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w8", "w9", "w10"],
+    "kind": "theology",
+    "body": {
+     "en": "The hymn opened by saying there was neither being nor non-being ([verse 1](#v1-a1)). Now the seers find a link between the two: being has its *bandhu*, its kin or tie, in non-being. What is grows out of what is not yet. In the traditional reading *asat* here is not empty nothing but the unformed cause, the world before it took shape, and the tie is what binds the coming world to it.",
+     "hi": "सूक्त यह कहकर शुरू हुआ था कि न सत् था, न असत् ([श्लोक 1](#v1-a1))। अब ऋषि दोनों के बीच एक कड़ी पाते हैं: सत् का *बन्धु*, उसका सगा या नाता, असत् में है। जो है, वह उससे उगता है जो अभी नहीं है। परम्परागत अर्थ में यहाँ *असत्* कोरा शून्य नहीं, बल्कि बिना रूप का कारण है, आकार लेने से पहले का संसार, और यह नाता वह है जो आने वाले संसार को उससे बाँधता है।"
+    },
+    "citations": [
+     {"source": "mw-bandhu", "locator": "MW bandhu, p. 721,1", "quote": "connection, relation, association"},
+     {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.4, Sāyaṇa bhāṣya", "quote": "बन्धकं हेतुभूतं"},
+     {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.4, Sāyaṇa bhāṣya", "quote": "सद्विलक्षणेऽव्याकृते कारणे"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a4",
+    "refs": ["w11", "w12", "w13", "w14"],
+    "kind": "context",
+    "body": {
+     "en": "How did they find it? Not by looking out, but by looking in. The *kavayaḥ* are seers rather than poets: in the tradition, those whose sight reaches past, present and future. They searched within the heart, with *manīṣā*, thought held steady. Knowledge of the very beginning comes here as something found inside, by people who looked.",
+     "hi": "उन्होंने इसे कैसे पाया? बाहर देखकर नहीं, भीतर देखकर। *कवयः* यहाँ कवि नहीं, द्रष्टा हैं: परम्परा में वे, जिनकी दृष्टि भूत, वर्तमान और भविष्य तक पहुँचती है। उन्होंने हृदय के भीतर, *मनीषा* से, यानी थमे हुए स्थिर विचार से, खोज की। आरम्भ का ज्ञान यहाँ भीतर पाई गई चीज़ बनकर आता है, उन लोगों का पाया हुआ जिन्होंने देखा।"
+    },
+    "citations": [
+     {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.4, Sāyaṇa bhāṣya", "quote": "क्रान्तदर्शना अतीतानागतवर्तमानाभिज्ञा योगिनः"},
+     {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.4, Sāyaṇa bhāṣya", "quote": "मनीषया बुद्ध्या"},
+     {"source": "mw-kavi", "locator": "MW kavi, p. 264,2", "quote": "a wise man, sage, seer, prophet"},
+     {"source": "griffith-rv-10-129", "locator": "Book 10, Hymn 129, verse 4", "quote": "Sages who searched with their heart's thought"},
+     {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.4, Sāyaṇa bhāṣya", "quote": "हृदि हृदये निरुद्धया “मनीषा मनीषया बुद्ध्या"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["w2"], "text": "Then, in the beginning,"},
+      {"refs": ["w1"], "text": "desire"},
+      {"refs": ["w3"], "text": "arose,"},
+      {"refs": ["w1"], "text": "desire"},
+      {"refs": ["w7"], "text": "that was"},
+      {"refs": ["w4"], "text": "mind's"},
+      {"refs": ["w6"], "text": "first"},
+      {"refs": ["w5"], "text": "seed."}
+     ],
+     [
+      {"refs": ["w13"], "text": "Seers,"},
+      {"refs": ["w12"], "text": "searching"},
+      {"refs": ["w11"], "text": "in the heart"},
+      {"refs": ["w14"], "text": "with insight,"},
+      {"refs": ["w10"], "text": "found"},
+      {"refs": ["w9"], "text": "the bond"},
+      {"refs": ["w8"], "text": "of being"},
+      {"refs": ["w9"], "text": "in non-being."}
+     ]
+    ],
+    "bhavartha": "Then, at the very beginning, desire arose. This desire was the first seed of mind. Seers searched within their hearts with insight, and there they found the tie that binds what is to what is not."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["w2"], "text": "तब आरम्भ में"},
+      {"refs": ["w1"], "text": "कामना"},
+      {"refs": ["w3"], "text": "उत्पन्न हुई,"},
+      {"refs": ["w1"], "text": "वह कामना"},
+      {"refs": ["w7"], "text": "जो"},
+      {"refs": ["w4"], "text": "मन का"},
+      {"refs": ["w6"], "text": "पहला"},
+      {"refs": ["w5"], "text": "बीज"},
+      {"refs": ["w7"], "text": "थी।"}
+     ],
+     [
+      {"refs": ["w13"], "text": "ऋषियों ने"},
+      {"refs": ["w11"], "text": "हृदय में"},
+      {"refs": ["w14"], "text": "बुद्धि से"},
+      {"refs": ["w12"], "text": "खोजकर"},
+      {"refs": ["w9"], "text": "असत् में"},
+      {"refs": ["w8"], "text": "सत् का"},
+      {"refs": ["w9"], "text": "नाता"},
+      {"refs": ["w10"], "text": "ढूँढ निकाला।"}
+     ]
+    ],
+    "bhavartha": "तब, बिलकुल आरम्भ में, कामना उत्पन्न हुई। यही कामना मन का पहला बीज थी। ऋषियों ने अपने हृदय में बुद्धि से खोज की, और वहाँ उन्होंने वह नाता पाया जो सत् को असत् से बाँधता है।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "कामः", "iast": "kāmaḥ"}],
+    "sandhi": [
+     {
+      "name": "satva",
+      "rule": "ḥ + t → s + t",
+      "explanation": {"en": "The final ḥ of kāmaḥ becomes s before the t of tad: kāmaḥ + tad → kāmas tad.", "hi": "कामः का अन्तिम विसर्ग आगे के 'त' (तद्) से पहले 'स्' बन जाता है: कामः + तद् → कामस्तद्।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "काम",
+      "iast": "kāma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "काम", "iast": "kāma"},
+      "sense": {"dict": "mw", "headword": "kāma", "gloss": "wish, desire, longing"},
+      "meaning": {"en": "desire", "hi": "कामना"}
+     }
+    ],
+    "meaning": {"en": "desire", "hi": "कामना, इच्छा"},
+    "aside": {"en": "Not yet love between people: the plain wish for more, the first stirring in the stillness.", "hi": "अभी लोगों के बीच का प्रेम नहीं: कुछ और होने की सीधी चाह, उस निःस्तब्धता में पहली हलचल।"},
+    "confidence": "high",
+    "sources": ["mw-kama", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-4", "griffith-rv-10-129"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "तत्", "iast": "tat"}, {"sa": "अग्रे", "iast": "agre"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + vowel → d",
+      "explanation": {"en": "Final t becomes d before the vowel of agre: tat + agre → tadagre.", "hi": "अग्रे के स्वर से पहले अन्तिम 'त्' 'द्' बन जाता है: तत् + अग्रे → तदग्रे।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "तत्",
+      "iast": "tat",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+      "sense": {"dict": "mw", "headword": "tad", "gloss": "then, at that time"},
+      "meaning": {"en": "then", "hi": "तब"}
+     },
+     {
+      "sa": "अग्रे",
+      "iast": "agre",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "अग्र", "iast": "agra"},
+      "formation": "agra 'front, beginning' with the -e ending meaning 'at'",
+      "sense": {"dict": "mw", "headword": "agre", "gloss": "in front, ahead of, in the beginning, first"},
+      "meaning": {"en": "in the beginning", "hi": "आरम्भ में"}
+     }
+    ],
+    "meaning": {"en": "then, in the beginning", "hi": "तब, आरम्भ में"},
+    "alternatives": [
+     {
+      "reading": {"en": "upon that (One), in the beginning", "hi": "आरम्भ में उस (एक) पर"},
+      "note": "tat can also be the pronoun 'that', the object of adhi samavartata ('came upon that'), pointing back to tad ekam of v2–3 (MW tad, pronoun). Sāyaṇa takes tat as tataḥ 'then, therefore'; Griffith 'Thereafter'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-tad", "mw-agre", "wikisource-rv-10-129-sayana", "griffith-rv-10-129", "wisdomlib-rv-10-129-4"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "सम्", "iast": "sam"}, {"sa": "अवर्तत", "iast": "avartata"}, {"sa": "अधि", "iast": "adhi"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "The final a of avartata and the a of adhi merge into one long ā: avartata + adhi → avartatādhi.",
+       "hi": "अवर्तत का अन्तिम 'अ' और अधि का 'अ' मिलकर दीर्घ 'आ' बनते हैं: अवर्तत + अधि → अवर्तताधि।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सम्",
+      "iast": "sam",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "सम्", "iast": "sam"},
+      "sense": {"dict": "mw", "headword": "sam", "gloss": "with, together with, along with, together"},
+      "meaning": {"en": "together", "hi": "साथ"}
+     },
+     {
+      "sa": "अवर्तत",
+      "iast": "avartata",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "वृत्", "iast": "vṛt", "gana": 1, "gloss": {"en": "to turn, to come about", "hi": "घूमना, होना"}},
+      "sense": {"dict": "mw", "headword": "vṛt", "gloss": "to turn, turn round, revolve, roll"},
+      "meaning": {"en": "arose", "hi": "उठी"}
+     },
+     {
+      "sa": "अधि",
+      "iast": "adhi",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "अधि", "iast": "adhi"},
+      "sense": {"dict": "mw", "headword": "adhi", "gloss": "above, over and above, besides"},
+      "meaning": {"en": "upon", "hi": "ऊपर"}
+     }
+    ],
+    "meaning": {"en": "arose", "hi": "उत्पन्न हुई"},
+    "notes": {
+     "en": "sam belongs with avartata: sam + vṛt, 'to come about, come into being'. The word-by-word recitation writes sam apart, as Vedic often keeps the prefix separate from its verb. adhi 'upon' also goes with the verb; the verse does not say upon what, and read with verses 2–3 it is That One. Sāyaṇa glosses samavartata as 'arose' (सम्यगजायत).",
+     "hi": "सम् का सम्बन्ध अवर्तत से है: सम् + वृत्, 'उत्पन्न होना'। पद-पाठ सम् को अलग लिखता है, क्योंकि वेद में उपसर्ग प्रायः क्रिया से अलग रहता है। अधि 'ऊपर' भी क्रिया के साथ जाता है; श्लोक नहीं कहता कि किस पर, और श्लोक 2–3 के साथ पढ़ने पर वह 'वह एक' है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "arose out of the mind (adhi with manasaḥ)", "hi": "मन से उत्पन्न हुई"},
+      "note": "adhi can also govern the next word manasaḥ as 'from' (MW adhi, with abl. Ved. 'from'), giving 'desire arose from mind'. Sāyaṇa, Wilson and Griffith instead read manasaḥ with retaḥ, 'seed of mind'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sam", "mw-vrt", "mw-adhi", "wikisource-rv-10-129-sayana", "griffith-rv-10-129"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "मनसः", "iast": "manasaḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "The ending aḥ becomes o before the r of retaḥ: manasaḥ + retaḥ → manaso retaḥ.", "hi": "अन्त का 'अः' आगे के 'र' (रेतः) से पहले 'ओ' बन जाता है: मनसः + रेतः → मनसो रेतः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "मनस्",
+      "iast": "manas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "मनस्", "iast": "manas"},
+      "sense": {"dict": "mw", "headword": "manas", "gloss": "mind (in its widest sense as applied to all the mental powers)"},
+      "meaning": {"en": "mind", "hi": "मन"}
+     }
+    ],
+    "meaning": {"en": "of mind", "hi": "मन का"},
+    "confidence": "medium",
+    "sources": ["mw-manas", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-4", "griffith-rv-10-129"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "रेतः", "iast": "retaḥ"}],
+    "components": [
+     {
+      "sa": "रेतस्",
+      "iast": "retas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "रेतस्", "iast": "retas"},
+      "sense": {"dict": "mw", "headword": "retas", "gloss": "seed"},
+      "meaning": {"en": "seed", "hi": "बीज"}
+     }
+    ],
+    "meaning": {"en": "seed (that desire, the seed of all that follows)", "hi": "बीज (वह कामना, आगे की हर चीज़ का बीज)"},
+    "confidence": "medium",
+    "sources": ["mw-retas", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-4", "griffith-rv-10-129"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "प्रथमम्", "iast": "prathamam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of prathamam becomes ṃ before the y of yat: prathamam + yat → prathamaṃ yat.",
+       "hi": "प्रथमम् का अन्तिम 'म्' आगे के 'य' (यत्) से पहले अनुस्वार बन जाता है: प्रथमम् + यत् → प्रथमं यत्।"
+      }
+     }
+    ],
+    "meaning": {"en": "first (seed)", "hi": "पहला (बीज)"},
+    "confidence": "medium",
+    "sources": ["mw-prathama", "wisdomlib-rv-10-129-4", "griffith-rv-10-129"],
+    "same_as": "vishnu-sahasranama/v154/w2"
+   },
+   "w7": {
+    "padaccheda": [{"sa": "यत्", "iast": "yat"}, {"sa": "आसीत्", "iast": "āsīt"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + vowel → d",
+      "explanation": {"en": "Final t becomes d before the vowel of āsīt: yat + āsīt → yadāsīt.", "hi": "आसीत् के स्वर से पहले अन्तिम 'त्' 'द्' बन जाता है: यत् + आसीत् → यदासीत्।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "यत्",
+      "iast": "yat",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+      "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what"},
+      "meaning": {"en": "which", "hi": "जो"}
+     },
+     {
+      "sa": "आसीत्",
+      "iast": "āsīt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+      "meaning": {"en": "was", "hi": "था"}
+     }
+    ],
+    "meaning": {"en": "which (desire) was", "hi": "जो (कामना) थी"},
+    "notes": {
+     "en": "yat points back to desire, but takes the form of the word right beside it, retaḥ 'seed', as relative words often do in the Veda.",
+     "hi": "यत् कामना की ओर संकेत करता है, पर पास के शब्द रेतः 'बीज' का रूप ले लेता है, जैसा वेद में सम्बन्ध-सूचक शब्द प्रायः करते हैं।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-yad", "mw-as", "wisdomlib-rv-10-129-4", "griffith-rv-10-129"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "सतः", "iast": "sataḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "The ending aḥ becomes o before the b of bandhum: sataḥ + bandhum → sato bandhum.", "hi": "अन्त का 'अः' आगे के 'ब' (बन्धुम्) से पहले 'ओ' बन जाता है: सतः + बन्धुम् → सतो बन्धुम्।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "सत्",
+      "iast": "sat",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "formation": "śatṛ (present participle of as, 'to be'): 'being, what is'",
+      "sense": {"dict": "mw", "headword": "sat", "gloss": "being, existing"},
+      "meaning": {"en": "being", "hi": "सत्"}
+     }
+    ],
+    "meaning": {"en": "of being, of what is", "hi": "सत् का, जो है उसका"},
+    "confidence": "medium",
+    "sources": ["mw-sat", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-4", "griffith-rv-10-129"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "बन्धुम्", "iast": "bandhum"}, {"sa": "असति", "iast": "asati"}],
+    "components": [
+     {
+      "sa": "बन्धु",
+      "iast": "bandhu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "बन्धु", "iast": "bandhu"},
+      "sense": {"dict": "mw", "headword": "bandhu", "gloss": "connection, relation, association"},
+      "meaning": {"en": "bond", "hi": "नाता"}
+     },
+     {
+      "sa": "असत्",
+      "iast": "asat",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "असत्", "iast": "asat"},
+      "sense": {"dict": "mw", "headword": "a-sat", "gloss": "nonexistence, nonentity"},
+      "meaning": {"en": "non-being", "hi": "असत्"}
+     }
+    ],
+    "meaning": {"en": "the bond (of being) in non-being", "hi": "असत् में (सत् का) नाता"},
+    "notes": {
+     "en": "bandhu is a tie of kinship: a relative, a connection. The -i of asati means 'in'. Sāyaṇa explains bandhu as what binds, the cause, and asat as the unformed cause the world comes from.",
+     "hi": "बन्धु रिश्ते का नाता है: सगा, सम्बन्ध। असति का '-इ' 'में' का अर्थ देता है। बन्धु वह है जो बाँधता है, यानी कारण, और असत् वह रूपहीन कारण जिससे संसार आता है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-bandhu", "mw-asat", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-4", "griffith-rv-10-129"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "निः", "iast": "niḥ"}, {"sa": "अविन्दन्", "iast": "avindan"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "iḥ + vowel → ir",
+      "explanation": {"en": "The final ḥ of niḥ becomes r before the vowel of avindan: niḥ + avindan → niravindan.", "hi": "निः का विसर्ग अविन्दन् के स्वर से पहले 'र्' बन जाता है: निः + अविन्दन् → निरविन्दन्।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "निस्",
+      "iast": "nis",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "निस्", "iast": "nis"},
+      "sense": {"dict": "mw", "headword": "nis", "gloss": "out, forth, away"},
+      "meaning": {"en": "out", "hi": "बाहर"}
+     },
+     {
+      "sa": "अविन्दन्",
+      "iast": "avindan",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 6, "gloss": {"en": "to find", "hi": "पाना"}},
+      "sense": {"dict": "mw", "headword": "vid", "gloss": "to find, discover"},
+      "meaning": {"en": "found", "hi": "पाया"}
+     }
+    ],
+    "meaning": {"en": "(they, i.e. the seers) found out", "hi": "(उन्होंने, अर्थात् ऋषियों ने) ढूँढ निकाला"},
+    "notes": {
+     "en": "nis 'out' is written apart in the word-by-word recitation but belongs with the verb: nis + vid, 'to find out, pick out'. Sāyaṇa: 'they drew it out and grasped it' (निष्कृष्यालभन्त).",
+     "hi": "निस् 'बाहर' पद-पाठ में अलग लिखा है, पर क्रिया के साथ जाता है: निस् + विद्, 'ढूँढ निकालना', 'अलग करके पहचानना'।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-nis", "mw-vid", "mw-vind", "wikisource-rv-10-129-sayana", "griffith-rv-10-129"]
+   },
+   "w11": {
+    "padaccheda": [{"sa": "हृदि", "iast": "hṛdi"}],
+    "components": [
+     {
+      "sa": "हृद्",
+      "iast": "hṛd",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "हृद्", "iast": "hṛd"},
+      "sense": {"dict": "mw", "headword": "hṛd", "gloss": "the heart"},
+      "meaning": {"en": "heart", "hi": "हृदय"}
+     }
+    ],
+    "meaning": {"en": "in the heart", "hi": "हृदय में"},
+    "confidence": "high",
+    "sources": ["mw-hrd", "mw-hrdi", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-4"]
+   },
+   "w12": {
+    "padaccheda": [{"sa": "प्रतीष्य", "iast": "pratīṣya"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "i + i → ī",
+      "explanation": {"en": "The i of prati and the i of iṣya merge into one long ī: prati + iṣya → pratīṣya.", "hi": "प्रति का 'इ' और इष्य का 'इ' मिलकर दीर्घ 'ई' बनते हैं: प्रति + इष्य → प्रतीष्य।"}
+     },
+     {
+      "name": "saṃhitā-dīrgha",
+      "rule": "a → ā (Vedic recitation)",
+      "explanation": {
+       "en": "In the joined recitation the final a is sung long: pratīṣya → pratīṣyā. The word-by-word recitation has the short form प्रतिऽइष्य.",
+       "hi": "संहिता-पाठ में अन्तिम 'अ' लम्बा गाया जाता है: प्रतीष्य → प्रतीष्या। पद-पाठ में छोटा रूप प्रतिऽइष्य है।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "प्रतीष्य",
+      "iast": "pratīṣya",
+      "pos": "indeclinable",
+      "root": {"kind": "dhatu", "sa": "इष्", "iast": "iṣ", "gana": 6, "prefixes": ["prati"], "gloss": {"en": "to seek", "hi": "खोजना"}},
+      "formation": "prati + √iṣ + lyap: 'having …'",
+      "sense": {"dict": "mw", "headword": "pratīṣ", "gloss": "to strive after, seek"},
+      "meaning": {"en": "having searched", "hi": "खोजकर"}
+     }
+    ],
+    "meaning": {"en": "searching, having sought", "hi": "खोजकर"},
+    "notes": {
+     "en": "Sāyaṇa: pratīṣya means 'having weighed it up' (विचार्य), and the long final ā is a lengthening of the joined recitation ('अन्येषामपि' इति सांहितिको दीर्घः).",
+     "hi": "प्रतीष्य = 'विचार करके'; अन्तिम दीर्घ 'आ' संहिता-पाठ का लम्बा स्वर है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-pratish", "mw-ish", "wikisource-rv-10-129-sayana", "griffith-rv-10-129"]
+   },
+   "w13": {
+    "padaccheda": [{"sa": "कवयः", "iast": "kavayaḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "The ending aḥ becomes o before the m of manīṣā: kavayaḥ + manīṣā → kavayo manīṣā.", "hi": "अन्त का 'अः' आगे के 'म' (मनीषा) से पहले 'ओ' बन जाता है: कवयः + मनीषा → कवयो मनीषा।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "कवि",
+      "iast": "kavi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "कवि", "iast": "kavi"},
+      "sense": {"dict": "mw", "headword": "kavi", "gloss": "a wise man, sage, seer, prophet"},
+      "meaning": {"en": "seer", "hi": "ऋषि"}
+     }
+    ],
+    "meaning": {"en": "seers, the wise", "hi": "ऋषि, ज्ञानी"},
+    "confidence": "high",
+    "sources": ["mw-kavi", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-4", "griffith-rv-10-129"]
+   },
+   "w14": {
+    "padaccheda": [{"sa": "मनीषा", "iast": "manīṣā"}],
+    "components": [
+     {
+      "sa": "मनीषा",
+      "iast": "manīṣā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "मनीषा", "iast": "manīṣā"},
+      "sense": {"dict": "mw", "headword": "manīṣā", "gloss": "thought, reflection, consideration, wisdom"},
+      "meaning": {"en": "insight", "hi": "बुद्धि"}
+     }
+    ],
+    "meaning": {"en": "with insight, with deep thought", "hi": "बुद्धि से, गहरे विचार से"},
+    "notes": {
+     "en": "The form means 'with insight' although it looks like the plain word: the Veda sometimes drops the ending, and manīṣā stands for manīṣayā. Sāyaṇa glosses it मनीषया बुद्ध्या.",
+     "hi": "रूप सादा शब्द जैसा दिखता है, पर अर्थ है 'बुद्धि से': वेद कभी-कभी अन्त का अंश छोड़ देता है, और मनीषा यहाँ मनीषया के स्थान पर है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-manisha", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-4"]
+   }
+  }
+ }
+}

@@ -1,0 +1,671 @@
+{
+ "group": "structure",
+ "checks": {"T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "nasadiya-sukta", "title": {"sa": "नासदीय सूक्त", "iast": "Nāsadīya Sūkta", "en": "Nasadiya Sukta", "hi": "नासदीय सूक्त"}},
+ "verse": {
+  "id": "v1",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "नासदासीन्नो", "iast": "nāsadāsīnno"},
+     {"id": "w2", "text": "सदासीत्तदानीं", "iast": "sadāsīttadānīṃ"},
+     {"id": "w3", "text": "नासीद्रजो", "iast": "nāsīdrajo"},
+     {"id": "w4", "text": "नो", "iast": "no"},
+     {"id": "w5", "text": "व्योमा", "iast": "vyomā"},
+     {"id": "w6", "text": "परो", "iast": "paro"},
+     {"id": "w7", "text": "यत्", "iast": "yat"}
+    ],
+    "end": "।",
+    "pada_count": 2,
+    "meter_irregular": "Pāda b (nāsīd rajo no vyomā) has 10 written syllables in every witness; it scans as 11 when vyomā is sounded vi-omā, as Vedic recitation allows."
+   },
+   {
+    "words": [
+     {"id": "w8", "text": "किमावरीवः", "iast": "kimāvarīvaḥ"},
+     {"id": "w9", "text": "कुह", "iast": "kuha"},
+     {"id": "w10", "text": "कस्य", "iast": "kasya"},
+     {"id": "w11", "text": "शर्मन्नम्भः", "iast": "śarmannambhaḥ"},
+     {"id": "w12", "text": "किमासीद्गहनं", "iast": "kimāsīdgahanaṃ"},
+     {"id": "w13", "text": "गभीरम्", "iast": "gabhīram"}
+    ],
+    "end": "॥ १ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "अस्ति",
+    "iast": "asti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "is (lies)", "hi": "है"}
+   },
+   {
+    "id": "x2",
+    "sa": "तत्",
+    "iast": "tat",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x1",
+    "meaning": {"en": "that (what lies beyond the sky)", "hi": "वह (जो आकाश के परे है)"}
+   }
+  ],
+  "anvaya": ["p7", "p1", "p2", "p3", "p4", "p5", "p6", "p8", "p10", "p9", "p11", "p12", "p14", "p13", "x1", "x2", "p15", "p16", "p17", "p18", "p19", "p21", "p23", "p24", "p20", "p22"],
+  "padas": [
+   {"id": "p1", "words": ["w1"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "असत्",
+    "iast": "asat",
+    "morph": {"type": "subanta", "stem": {"sa": "असत्", "iast": "asat"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p3"
+   },
+   {
+    "id": "p3",
+    "words": ["w1"],
+    "sa": "आसीत्",
+    "iast": "āsīt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {"id": "p4", "words": ["w1"], "sa": "नो", "iast": "no", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p5",
+    "words": ["w2"],
+    "sa": "सत्",
+    "iast": "sat",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "सत्", "iast": "sat"},
+     "gender": "neuter",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "suffix": "śatṛ"}
+    },
+    "role": "kartā",
+    "head": "p6"
+   },
+   {
+    "id": "p6",
+    "words": ["w2"],
+    "sa": "आसीत्",
+    "iast": "āsīt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {"id": "p7", "words": ["w2"], "sa": "तदानीम्", "iast": "tadānīm", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p6"},
+   {"id": "p8", "words": ["w3"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p9",
+    "words": ["w3"],
+    "sa": "आसीत्",
+    "iast": "āsīt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p10",
+    "words": ["w3"],
+    "sa": "रजः",
+    "iast": "rajaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "रजस्", "iast": "rajas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p9"
+   },
+   {"id": "p11", "words": ["w4"], "sa": "नो", "iast": "no", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p12",
+    "words": ["w5"],
+    "sa": "व्योम",
+    "iast": "vyoma",
+    "morph": {"type": "subanta", "stem": {"sa": "व्योमन्", "iast": "vyoman"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p9"
+   },
+   {"id": "p13", "words": ["w6"], "sa": "परः", "iast": "paraḥ", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "x1"},
+   {
+    "id": "p14",
+    "words": ["w7"],
+    "sa": "यत्",
+    "iast": "yat",
+    "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x1"
+   },
+   {
+    "id": "p15",
+    "words": ["w8"],
+    "sa": "किम्",
+    "iast": "kim",
+    "morph": {"type": "subanta", "stem": {"sa": "किम्", "iast": "kim"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p16"
+   },
+   {
+    "id": "p16",
+    "words": ["w8"],
+    "sa": "आवरीवः",
+    "iast": "āvarīvaḥ",
+    "morph": {
+     "type": "tinanta",
+     "dhatu": {"sa": "वृ", "iast": "vṛ", "gana": 5},
+     "prefixes": ["ā"],
+     "sanadi": "yaṅ",
+     "lakara": "laṅ",
+     "prayoga": "kartari",
+     "person": 3,
+     "number": "singular",
+     "pada": "parasmaipada"
+    },
+    "role": "kriyā",
+    "head": null,
+    "irregular": {
+     "note": "Vedic intensive without the -ya- syllable (yaṅ-luk), past tense: the traditional commentary says 'वृणोतेर्यङ्लुगन्ताच्छान्दसे लङि तिपि रूपमैतत्'. The generator only builds the -ya- intensive (āvevrīyata)."
+    }
+   },
+   {"id": "p17", "words": ["w9"], "sa": "कुह", "iast": "kuha", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p16"},
+   {
+    "id": "p18",
+    "words": ["w10"],
+    "sa": "कस्य",
+    "iast": "kasya",
+    "morph": {"type": "subanta", "stem": {"sa": "किम्", "iast": "kim"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p19"
+   },
+   {
+    "id": "p19",
+    "words": ["w11"],
+    "sa": "शर्मन्",
+    "iast": "śarman",
+    "morph": {"type": "subanta", "stem": {"sa": "शर्मन्", "iast": "śarman"}, "gender": "neuter", "case": "locative", "number": "singular"},
+    "role": "adhikaraṇa",
+    "head": "p16",
+    "irregular": {"note": "Vedic locative with the ending dropped (śarman for śarmaṇi); the padapāṭha reads शर्मन् and the traditional commentary explains it by 'सुपां सुलुक्'."}
+   },
+   {
+    "id": "p20",
+    "words": ["w11"],
+    "sa": "अम्भः",
+    "iast": "ambhaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अम्भस्", "iast": "ambhas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p22"
+   },
+   {"id": "p21", "words": ["w12"], "sa": "किम्", "iast": "kim", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p22",
+    "words": ["w12"],
+    "sa": "आसीत्",
+    "iast": "āsīt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p23",
+    "words": ["w12"],
+    "sa": "गहनम्",
+    "iast": "gahanam",
+    "morph": {"type": "subanta", "stem": {"sa": "गहन", "iast": "gahana"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p20"
+   },
+   {
+    "id": "p24",
+    "words": ["w13"],
+    "sa": "गभीरम्",
+    "iast": "gabhīram",
+    "morph": {"type": "subanta", "stem": {"sa": "गभीर", "iast": "gabhīra"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p20"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "न", "iast": "na"}, {"sa": "असत्", "iast": "asat"}, {"sa": "आसीत्", "iast": "āsīt"}, {"sa": "नो", "iast": "no"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "The a of na and the a of asat merge into one long ā: na + asat → nāsat.", "hi": "न का 'अ' और असत् का 'अ' मिलकर दीर्घ 'आ' बनते हैं: न + असत् → नासत्।"}
+     },
+     {
+      "name": "jaśtva",
+      "rule": "t + vowel → d",
+      "explanation": {"en": "Final t becomes d before the vowel of āsīt: asat + āsīt → asadāsīt.", "hi": "आसीत् के स्वर से पहले अन्तिम 'त्' 'द्' बन जाता है: असत् + आसीत् → असदासीत्।"}
+     },
+     {
+      "name": "anunāsika",
+      "rule": "t + n → n + n",
+      "explanation": {"en": "Final t becomes n before the n of no: āsīt + no → āsīnno.", "hi": "आगे के 'न' (नो) के कारण अन्तिम 'त्' 'न्' बन जाता है: आसीत् + नो → आसीन्नो।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "न",
+      "iast": "na",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "न", "iast": "na"},
+      "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"},
+      "meaning": {"en": "not", "hi": "नहीं"}
+     },
+     {
+      "sa": "असत्",
+      "iast": "asat",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "असत्", "iast": "asat"},
+      "sense": {"dict": "mw", "headword": "a-sat", "gloss": "not being, not existing, unreal"},
+      "meaning": {"en": "non-being", "hi": "असत्"}
+     },
+     {
+      "sa": "आसीत्",
+      "iast": "āsīt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+      "meaning": {"en": "was", "hi": "था"}
+     },
+     {
+      "sa": "नो",
+      "iast": "no",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "न", "iast": "na"},
+      "formation": "na 'not' + the Vedic particle u",
+      "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"},
+      "meaning": {"en": "nor", "hi": "न ही"}
+     }
+    ],
+    "meaning": {"en": "non-being was not, nor (was …)", "hi": "असत् (कोरा शून्य) नहीं था, न ही …"},
+    "notes": {
+     "en": "asat is a- 'not' + sat 'being': what does not exist at all; the first na denies even that. no is na + u, not the pronoun 'our': the word-by-word recitation writes it 'नो इति', a vowel never joined to the next word.",
+     "hi": "असत् = अ 'नहीं' + सत् 'होना': जो बिलकुल नहीं है; पहला 'न' उसका भी निषेध करता है। नो = न + उ है, 'हमारा' नहीं: पद-पाठ इसे 'नो इति' लिखता है, ऐसा स्वर जो अगले शब्द से कभी नहीं जुड़ता।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-na", "mw-asat", "mw-as", "mw-u", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-1", "griffith-rv-10-129"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "सत्", "iast": "sat"}, {"sa": "आसीत्", "iast": "āsīt"}, {"sa": "तदानीम्", "iast": "tadānīm"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + vowel → d",
+      "explanation": {"en": "Final t becomes d before the vowel of āsīt: sat + āsīt → sadāsīt.", "hi": "आसीत् के स्वर से पहले अन्तिम 'त्' 'द्' बन जाता है: सत् + आसीत् → सदासीत्।"}
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m is written as anusvāra (ṃ) before the n of nāsīd (next word): tadānīm → tadānīṃ.", "hi": "अगले शब्द (नासीद्) के 'न' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: तदानीम् → तदानीं।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "सत्",
+      "iast": "sat",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "formation": "śatṛ (present participle, 'being')",
+      "sense": {"dict": "mw", "headword": "sat", "gloss": "being, existing, occurring, happening, being present"},
+      "meaning": {"en": "being", "hi": "सत्"}
+     },
+     {
+      "sa": "आसीत्",
+      "iast": "āsīt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+      "meaning": {"en": "was", "hi": "था"}
+     },
+     {
+      "sa": "तदानीम्",
+      "iast": "tadānīm",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+      "sense": {"dict": "mw", "headword": "tadānīm", "gloss": "at that time, then"},
+      "meaning": {"en": "then", "hi": "तब"}
+     }
+    ],
+    "meaning": {"en": "being was (not) then, at that time (before anything was made)", "hi": "सत् (जो है) तब (नहीं) था, उस समय (सृष्टि से पहले)"},
+    "confidence": "high",
+    "sources": ["mw-sat", "mw-as", "mw-tadaaniim", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-1", "griffith-rv-10-129"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "न", "iast": "na"}, {"sa": "आसीत्", "iast": "āsīt"}, {"sa": "रजः", "iast": "rajaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "The a of na and the ā of āsīt merge into one long ā: na + āsīt → nāsīt.", "hi": "न का 'अ' और आसीत् का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: न + आसीत् → नासीत्।"}
+     },
+     {
+      "name": "jaśtva",
+      "rule": "t + r → d + r",
+      "explanation": {"en": "Final t becomes d before the r of rajaḥ: nāsīt + rajaḥ → nāsīdrajaḥ.", "hi": "आगे के 'र' (रजः) से पहले अन्तिम 'त्' 'द्' बन जाता है: नासीत् + रजः → नासीद्रजः।"}
+     },
+     {
+      "name": "visarga",
+      "rule": "aḥ + n → o + n",
+      "explanation": {"en": "-aḥ before a voiced sound like the n of no (next word) turns into -o: rajaḥ + no → rajo no.", "hi": "'अः' आगे घोष ध्वनि (नो का 'न') होने पर 'ओ' बन जाता है: रजः + नो → रजो नो।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "न",
+      "iast": "na",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "न", "iast": "na"},
+      "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"},
+      "meaning": {"en": "not", "hi": "नहीं"}
+     },
+     {
+      "sa": "आसीत्",
+      "iast": "āsīt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+      "meaning": {"en": "was", "hi": "था"}
+     },
+     {
+      "sa": "रजस्",
+      "iast": "rajas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "रजस्", "iast": "rajas"},
+      "sense": {"dict": "mw", "headword": "rajas", "gloss": "the sphere of vapour or mist, region of clouds, atmosphere, air"},
+      "meaning": {"en": "air", "hi": "अन्तरिक्ष"}
+     }
+    ],
+    "meaning": {"en": "there was not the realm of air (the misty space below the sky)", "hi": "अन्तरिक्ष (आकाश के नीचे का धुँधला लोक) नहीं था"},
+    "aside": {
+     "en": "Three layers are emptied in one breath: the air (*rajas*), the sky (*vyoma*), and whatever lies beyond the sky. Nothing below, nothing above.",
+     "hi": "एक ही साँस में तीन परतें खाली कर दी जाती हैं: अन्तरिक्ष (*रजस्*), आकाश (*व्योम*), और आकाश के परे जो कुछ है। न नीचे कुछ, न ऊपर।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "the worlds (from the lowest up to the earth) were not", "hi": "लोक (नीचे के लोकों से पृथ्वी तक) नहीं थे"},
+      "note": "wikisource-rv-10-129-sayana takes rajas as 'the worlds', quoting Yāska: लोका रजांस्युच्यन्ते; MW records 'world' as a Nirukta sense; Wilson (wisdomlib-rv-10-129-1): 'the world was not'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-na", "mw-as", "mw-rajas", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-1", "griffith-rv-10-129"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "नो", "iast": "no"}],
+    "components": [
+     {
+      "sa": "नो",
+      "iast": "no",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "न", "iast": "na"},
+      "formation": "na 'not' + the Vedic particle u",
+      "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"},
+      "meaning": {"en": "nor", "hi": "न ही"}
+     }
+    ],
+    "meaning": {"en": "nor", "hi": "न ही"},
+    "notes": {"en": "na + u, not the pronoun 'our' (naḥ): the word-by-word recitation writes it 'नो इति'.", "hi": "न + उ, 'हमारा' (नः) नहीं: पद-पाठ इसे 'नो इति' लिखता है।"},
+    "confidence": "medium",
+    "sources": ["mw-na", "mw-u", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-1"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "व्योम", "iast": "vyoma"}],
+    "components": [
+     {
+      "sa": "व्योमन्",
+      "iast": "vyoman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "व्योमन्", "iast": "vyoman"},
+      "sense": {"dict": "mw", "headword": "vyoman", "gloss": "heaven, sky, atmosphere, air"},
+      "meaning": {"en": "sky", "hi": "आकाश"}
+     }
+    ],
+    "meaning": {"en": "the sky", "hi": "आकाश"},
+    "notes": {
+     "en": "The word is vyoma; the recited text lengthens its last vowel to vyomā, and the word-by-word recitation restores vyoma (written vi-oma). Sounded vi-omā, it also gives the line its full eleven syllables.",
+     "hi": "शब्द व्योम है; पाठ में इसका अन्तिम स्वर लम्बा होकर व्योमा हो जाता है, और पद-पाठ फिर व्योम (विऽओम) लिखता है। वि-ओमा बोलने पर पंक्ति के पूरे ग्यारह अक्षर बनते हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-vyoman", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-1", "lrc-rv-metrically-restored"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "परः", "iast": "paraḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + y → o + y",
+      "explanation": {"en": "-aḥ before a voiced sound like the y of yat turns into -o: paraḥ + yat → paro yat.", "hi": "'अः' आगे घोष ध्वनि (यत् का 'य') होने पर 'ओ' बन जाता है: परः + यत् → परो यत्।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "परस्",
+      "iast": "paras",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "परस्", "iast": "paras"},
+      "sense": {"dict": "mw", "headword": "paras", "gloss": "beyond, further, off, away"},
+      "meaning": {"en": "beyond", "hi": "परे"}
+     }
+    ],
+    "meaning": {"en": "beyond (the sky)", "hi": "(आकाश के) परे"},
+    "notes": {
+     "en": "paraḥ here is the s-ending word paras 'beyond', not para 'other'; the traditional commentary glosses it परस्तात्, 'above, further on'.",
+     "hi": "यहाँ परः 'स्' अन्त वाला शब्द परस् 'परे' है, 'पर' (दूसरा) नहीं; परम्परागत भाष्य इसका अर्थ परस्तात्, 'ऊपर, आगे' देता है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "nor the sky that is beyond", "hi": "न वह आकाश जो परे है"},
+      "note": "griffith-rv-10-129 joins paraḥ yat to the sky: 'no sky beyond it'. wikisource-rv-10-129-sayana and Wilson (wisdomlib-rv-10-129-1) read it as a further region: what lies above the sky."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-paras", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-1", "griffith-rv-10-129"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "यत्", "iast": "yat"}],
+    "meaning": {"en": "that which (lies beyond the sky)", "hi": "जो (आकाश के परे है)"},
+    "confidence": "high",
+    "sources": ["mw-yad", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-1"],
+    "same_as": "vishnu-sahasranama/v107/w6"
+   },
+   "w8": {
+    "padaccheda": [{"sa": "किम्", "iast": "kim"}, {"sa": "आ", "iast": "ā"}, {"sa": "अवरीवः", "iast": "avarīvaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "ā + a → ā",
+      "explanation": {"en": "The prefix ā and the a at the start of avarīvaḥ merge into one long ā: ā + avarīvaḥ → āvarīvaḥ.", "hi": "उपसर्ग 'आ' और अवरीवः का 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: आ + अवरीवः → आवरीवः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "किम्",
+      "iast": "kim",
+      "pos": "pronoun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "किम्", "iast": "kim"},
+      "sense": {"dict": "mw", "headword": "kim", "gloss": "what?"},
+      "meaning": {"en": "what", "hi": "क्या"}
+     },
+     {
+      "sa": "आ",
+      "iast": "ā",
+      "pos": "prefix",
+      "root": {"kind": "pratipadika", "sa": "आ", "iast": "ā"},
+      "sense": {"dict": "mw", "headword": "ā", "gloss": "near, near to, towards"},
+      "meaning": {"en": "over", "hi": "पूरी तरह"}
+     },
+     {
+      "sa": "अवरीवः",
+      "iast": "avarīvaḥ",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "वृ", "iast": "vṛ", "gana": 5, "gloss": {"en": "to cover", "hi": "ढकना"}},
+      "formation": "doubled (intensive) stem of √vṛ, past tense, Vedic form",
+      "sense": {"dict": "mw", "headword": "vṛ", "gloss": "to cover, screen, veil, conceal, hide, surround"},
+      "meaning": {"en": "covered", "hi": "ढका"}
+     }
+    ],
+    "meaning": {"en": "what covered (it all) over?", "hi": "क्या (सब कुछ को) ढक रहा था?"},
+    "notes": {
+     "en": "The word-by-word recitation splits it kim · ā · avarīvaḥ. The verb is a Vedic doubled form of vṛ 'to cover', which gives the sense 'covered thoroughly, again and again'.",
+     "hi": "पद-पाठ इसे किम् · आ · अवरीवः में बाँटता है। क्रिया वृ 'ढकना' का वैदिक दोहराया हुआ रूप है, जिससे अर्थ बनता है 'पूरी तरह, बार-बार ढका'।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "what was there to be covered (by any covering)?", "hi": "ढके जाने को क्या था?"},
+      "note": "wikisource-rv-10-129-sayana first takes kim as the thing to be covered (किम् आवरणीयं तत्त्वम्), then offers kim as the subject, 'what covering principle could cover?' (यद्वा। किमिति प्रथमैव). griffith-rv-10-129: 'What covered in'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-kim", "mw-a", "mw-vr", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-1", "griffith-rv-10-129"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "कुह", "iast": "kuha"}],
+    "components": [
+     {
+      "sa": "कुह",
+      "iast": "kuha",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "किम्", "iast": "kim"},
+      "sense": {"dict": "mw", "headword": "kuha", "gloss": "where?"},
+      "meaning": {"en": "where", "hi": "कहाँ"}
+     }
+    ],
+    "meaning": {"en": "where?", "hi": "कहाँ?"},
+    "confidence": "high",
+    "sources": ["mw-kuha", "wikisource-rv-10-129-sayana", "griffith-rv-10-129"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "कस्य", "iast": "kasya"}],
+    "components": [
+     {
+      "sa": "कस्य",
+      "iast": "kasya",
+      "pos": "pronoun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "किम्", "iast": "kim"},
+      "sense": {"dict": "mw", "headword": "ka", "gloss": "who? which? what?"},
+      "meaning": {"en": "whose", "hi": "किसकी"}
+     }
+    ],
+    "meaning": {"en": "whose? (of which living being)", "hi": "किसकी? (किस जीव की)"},
+    "confidence": "medium",
+    "sources": ["mw-ka", "mw-kim", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-1"]
+   },
+   "w11": {
+    "padaccheda": [{"sa": "शर्मन्", "iast": "śarman"}, {"sa": "अम्भः", "iast": "ambhaḥ"}],
+    "sandhi": [
+     {
+      "name": "ṅamuṭ",
+      "rule": "n + vowel → nn + vowel",
+      "explanation": {
+       "en": "A final n after a short vowel is doubled before a vowel: śarman + ambhaḥ → śarmannambhaḥ.",
+       "hi": "ह्रस्व स्वर के बाद का अन्तिम 'न्' आगे स्वर होने पर दुहरा हो जाता है: शर्मन् + अम्भः → शर्मन्नम्भः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "शर्मन्",
+      "iast": "śarman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "शर्मन्", "iast": "śarman"},
+      "sense": {"dict": "mw", "headword": "śarman", "gloss": "shelter, protection, refuge, safety"},
+      "meaning": {"en": "shelter", "hi": "शरण"}
+     },
+     {
+      "sa": "अम्भस्",
+      "iast": "ambhas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अम्भस्", "iast": "ambhas"},
+      "sense": {"dict": "mw", "headword": "ambhas", "gloss": "water"},
+      "meaning": {"en": "water", "hi": "जल"}
+     }
+    ],
+    "meaning": {"en": "in (whose) shelter? … water", "hi": "(किसकी) शरण में? … जल"},
+    "notes": {
+     "en": "Two words across the middle of the line: śarman closes the third question and ambhaḥ opens the fourth. śarman means 'in the shelter' with its ending dropped, an old Vedic habit (śarman for śarmaṇi).",
+     "hi": "पंक्ति के बीच की सीमा पर दो शब्द: शर्मन् तीसरा प्रश्न पूरा करता है और अम्भः चौथा शुरू करता है। शर्मन् का अर्थ 'शरण में' है, बिना अन्त-प्रत्यय के, जो वैदिक भाषा की पुरानी आदत है (शर्मणि की जगह शर्मन्)।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "for whose enjoyment?", "hi": "किसके भोग के लिए?"},
+      "note": "MW's later sense of śarman is joy, comfort; wikisource-rv-10-129-sayana reads कस्य शर्मन् as the experience (भोग) of a living being, and Wilson (wisdomlib-rv-10-129-1) 'Of what (could there be) felicity?'. griffith-rv-10-129: 'what gave shelter?'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sharman", "mw-ambhas", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-1", "griffith-rv-10-129"]
+   },
+   "w12": {
+    "padaccheda": [{"sa": "किम्", "iast": "kim"}, {"sa": "आसीत्", "iast": "āsīt"}, {"sa": "गहनम्", "iast": "gahanam"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + g → d + g",
+      "explanation": {"en": "Final t becomes d before the g of gahanam: āsīt + gahanam → āsīdgahanam.", "hi": "आगे के 'ग' (गहनम्) से पहले अन्तिम 'त्' 'द्' बन जाता है: आसीत् + गहनम् → आसीद्गहनम्।"}
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m is written as anusvāra (ṃ) before the g of gabhīram (next word): gahanam → gahanaṃ.", "hi": "अगले शब्द (गभीरम्) के 'ग' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: गहनम् → गहनं।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "किम्",
+      "iast": "kim",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "किम्", "iast": "kim"},
+      "sense": {"dict": "mw", "headword": "kim", "gloss": "a particle of interrogation"},
+      "meaning": {"en": "whether", "hi": "क्या"}
+     },
+     {
+      "sa": "आसीत्",
+      "iast": "āsīt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+      "meaning": {"en": "was", "hi": "था"}
+     },
+     {
+      "sa": "गहन",
+      "iast": "gahana",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "गहन", "iast": "gahana"},
+      "sense": {"dict": "mw", "headword": "gahana", "gloss": "deep, dense, thick, impervious, impenetrable"},
+      "meaning": {"en": "impenetrable", "hi": "दुर्गम"}
+     }
+    ],
+    "meaning": {"en": "was (the water) there, impenetrable?", "hi": "क्या (वह जल) था, दुर्गम?"},
+    "confidence": "high",
+    "sources": ["mw-kim", "mw-as", "mw-gahana", "wikisource-rv-10-129-sayana", "griffith-rv-10-129"]
+   },
+   "w13": {
+    "padaccheda": [{"sa": "गभीरम्", "iast": "gabhīram"}],
+    "components": [
+     {
+      "sa": "गभीर",
+      "iast": "gabhīra",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "गभीर", "iast": "gabhīra"},
+      "sense": {"dict": "mw", "headword": "gabhīra", "gloss": "deep"},
+      "meaning": {"en": "deep", "hi": "गहरा"}
+     }
+    ],
+    "meaning": {"en": "deep, fathomless (said of the water)", "hi": "अथाह, गहरा (जल)"},
+    "confidence": "high",
+    "sources": ["mw-gabhira", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-1", "griffith-rv-10-129"]
+   }
+  }
+ }
+}

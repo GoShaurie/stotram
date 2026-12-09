@@ -84,7 +84,8 @@ def token_coverage(ctx, doc, verse):
 
 
 # U+0310 (m̐) is the candrabindu, e.g. śrīmām̐l lokatraya (-n before l- becomes a nasalised l); IAST has no other spelling.
-IAST_OK = set("abcdeghijklmnoprstuvy āīūṛṝḷṃḥṅñṭḍṇśṣ'-\u0310")
+# Vedic texts also need ḻ (ळ, the Ṛgvedic ḍ between vowels: gūḻham) and the pluta mark 3 (āsī3t, a vowel held three beats).
+IAST_OK = set("abcdeghijklmnoprstuvy āīūṛṝḷḻṃḥṅñṭḍṇśṣ'-3\u0310")
 ISO_FORMS = {"ṁ": "ṃ", "r̥": "ṛ", "ē": "e", "ō": "o", "̥": "ṛ (combining ring)"}
 
 

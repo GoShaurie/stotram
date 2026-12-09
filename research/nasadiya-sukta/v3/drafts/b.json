@@ -1,0 +1,647 @@
+{
+ "_new_concepts": {
+  "tapas": {
+   "name": {"en": "Tapas: the heat that makes", "hi": "तप: रचने वाला ताप"},
+   "description": {
+    "en": "Tapas first means heat or warmth; later it names the hard inner effort of a sage. In this hymn it is the heat by whose might the first One comes to be.",
+    "hi": "तप का पहला अर्थ है ताप या गरमी; आगे चलकर यह ऋषि की कठोर साधना का नाम बना। इस सूक्त में यह वह ताप है जिसकी महिमा से पहला 'एक' उत्पन्न होता है।"
+   }
+  },
+  "primal-waters": {
+   "name": {"en": "The first waters", "hi": "आदि जल"},
+   "description": {
+    "en": "Before the world took shape, everything is pictured as one shoreless flood, with nothing yet marked off from anything else.",
+    "hi": "संसार के आकार लेने से पहले सब कुछ एक किनारे-रहित बाढ़ के रूप में दिखाया गया है, जिसमें अभी कुछ भी किसी और से अलग नहीं।"
+   }
+  }
+ },
+ "id": "v3",
+ "number": 3,
+ "kind": "verse",
+ "meter": "trishtubh",
+ "concepts": ["before-creation", "primal-waters", "tapas"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "तम", "iast": "tama"},
+    {"id": "w2", "text": "आसीत्", "iast": "āsīt"},
+    {"id": "w3", "text": "तमसा", "iast": "tamasā"},
+    {"id": "w4", "text": "गूळ्हमग्रेऽप्रकेतं", "iast": "gūḻhamagre'praketaṃ"},
+    {"id": "w5", "text": "सलिलं", "iast": "salilaṃ"},
+    {"id": "w6", "text": "सर्वमा", "iast": "sarvamā"},
+    {"id": "w7", "text": "इदम्", "iast": "idam"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w8", "text": "तुच्छ्येनाभ्वपिहितं", "iast": "tucchyenābhvapihitaṃ"},
+    {"id": "w9", "text": "यदासीत्", "iast": "yadāsīt"},
+    {"id": "w10", "text": "तपसस्", "iast": "tapasas"},
+    {"id": "w11", "text": "तन्", "iast": "tan"},
+    {"id": "w12", "text": "महिनाजायतैकम्", "iast": "mahinājāyataikam"}
+   ],
+   "end": "॥ ३ ॥",
+   "pada_count": 2,
+   "meter_irregular": "Pāda c (tucchyenābhv apihitaṃ yad āsīt) has 10 written syllables in every witness; it scans as 11 when ābhv is sounded ābhu, as the padapāṭha gives it."
+  }
+ ],
+ "compounds": {},
+ "padas": [
+  {
+   "id": "p1", "words": ["w1"], "sa": "तमः", "iast": "tamaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "तमस्", "iast": "tamas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "p2"
+  },
+  {
+   "id": "p2", "words": ["w2"], "sa": "आसीत्", "iast": "āsīt",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null
+  },
+  {
+   "id": "p3", "words": ["w3"], "sa": "तमसा", "iast": "tamasā",
+   "morph": {"type": "subanta", "stem": {"sa": "तमस्", "iast": "tamas"}, "gender": "neuter", "case": "instrumental", "number": "singular"},
+   "role": "karaṇa", "head": "p4"
+  },
+  {
+   "id": "p4", "words": ["w4"], "sa": "गूळ्हम्", "iast": "gūḻham",
+   "morph": {"type": "subanta", "stem": {"sa": "गूळ्ह", "iast": "gūḻha"}, "gender": "neuter", "case": "nominative", "number": "singular", "krt": {"dhatu": {"sa": "गुह्", "iast": "guh", "gana": 1}, "prefixes": [], "suffix": "kta"}},
+   "role": "viśeṣaṇa", "head": "p1",
+   "irregular": {"note": "Ṛgvedic spelling: the Ṛgveda writes ळ्ह (ḷh) where later Sanskrit has ढ (ḍh), so this is gūḍham. Every Ṛgveda witness spells it गूळ्हम्; the Taittirīya Brāhmaṇa has गूढम्. The generator builds only gūḍha."}
+  },
+  {
+   "id": "p5", "words": ["w4"], "sa": "अग्रे", "iast": "agre",
+   "morph": {"type": "avyaya"},
+   "role": "kriyā-viśeṣaṇa", "head": "p2"
+  },
+  {
+   "id": "p6", "words": ["w4"], "sa": "अप्रकेतम्", "iast": "apraketam",
+   "morph": {"type": "subanta", "stem": {"sa": "अप्रकेत", "iast": "apraketa"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa", "head": "p7"
+  },
+  {
+   "id": "p7", "words": ["w5"], "sa": "सलिलम्", "iast": "salilam",
+   "morph": {"type": "subanta", "stem": {"sa": "सलिल", "iast": "salila"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa", "head": "p10"
+  },
+  {
+   "id": "p8", "words": ["w6"], "sa": "सर्वम्", "iast": "sarvam",
+   "morph": {"type": "subanta", "stem": {"sa": "सर्व", "iast": "sarva"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa", "head": "p10"
+  },
+  {
+   "id": "p9", "words": ["w6"], "sa": "आः", "iast": "āḥ",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null,
+   "irregular": {"note": "Vedic past form of as without the -ī- (ās + t, the t dropped: āḥ for āsīt). The padapāṭha reads आः and the traditional commentary glosses it 'आः आसीत्', explaining it by 'बहुलं छन्दसि' and 'तिप्यनस्तेः' (Pāṇini 8.2.73). The generator builds only āsīt."}
+  },
+  {
+   "id": "p10", "words": ["w7"], "sa": "इदम्", "iast": "idam",
+   "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "p9"
+  },
+  {
+   "id": "p11", "words": ["w8"], "sa": "तुच्छ्येन", "iast": "tucchyena",
+   "morph": {"type": "subanta", "stem": {"sa": "तुच्छ्य", "iast": "tucchya"}, "gender": "neuter", "case": "instrumental", "number": "singular"},
+   "role": "karaṇa", "head": "p13"
+  },
+  {
+   "id": "p12", "words": ["w8"], "sa": "आभु", "iast": "ābhu",
+   "morph": {"type": "subanta", "stem": {"sa": "आभु", "iast": "ābhu"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa", "head": "p14"
+  },
+  {
+   "id": "p13", "words": ["w8"], "sa": "अपिहितम्", "iast": "apihitam",
+   "morph": {"type": "subanta", "stem": {"sa": "अपिहित", "iast": "apihita"}, "gender": "neuter", "case": "nominative", "number": "singular", "krt": {"dhatu": {"sa": "धा", "iast": "dhā", "gana": 3}, "prefixes": ["api"], "suffix": "kta"}},
+   "role": "viśeṣaṇa", "head": "p14"
+  },
+  {
+   "id": "p14", "words": ["w9"], "sa": "यत्", "iast": "yat",
+   "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "p15"
+  },
+  {
+   "id": "p15", "words": ["w9"], "sa": "आसीत्", "iast": "āsīt",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null
+  },
+  {
+   "id": "p16", "words": ["w10"], "sa": "तपसः", "iast": "tapasaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "तपस्", "iast": "tapas"}, "gender": "neuter", "case": "genitive", "number": "singular"},
+   "role": "sambandha", "head": "p18"
+  },
+  {
+   "id": "p17", "words": ["w11"], "sa": "तत्", "iast": "tat",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "p19"
+  },
+  {
+   "id": "p18", "words": ["w12"], "sa": "महिना", "iast": "mahinā",
+   "morph": {"type": "subanta", "stem": {"sa": "महिमन्", "iast": "mahiman"}, "gender": "masculine", "case": "instrumental", "number": "singular"},
+   "role": "karaṇa", "head": "p19",
+   "irregular": {"note": "Vedic instrumental of mahiman with the m dropped: mahinā for later mahimnā. The dictionary records mahinā as a Ṛgvedic form, and the traditional commentary glosses it 'महिना माहात्म्येन'. The generator builds only mahimnā."}
+  },
+  {
+   "id": "p19", "words": ["w12"], "sa": "अजायत", "iast": "ajāyata",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "जन्", "iast": "jan", "gana": 4}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "ātmanepada"},
+   "role": "kriyā", "head": null
+  },
+  {
+   "id": "p20", "words": ["w12"], "sa": "एकम्", "iast": "ekam",
+   "morph": {"type": "subanta", "stem": {"sa": "एक", "iast": "eka"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa", "head": "p17"
+  }
+ ],
+ "adhyahara": [],
+ "anvaya": ["p5", "p1", "p3", "p4", "p2", "p10", "p8", "p6", "p7", "p9", "p14", "p12", "p11", "p13", "p15", "p17", "p20", "p16", "p18", "p19"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "Darkness"},
+     {"refs": ["w2"], "text": "there was,"},
+     {"refs": ["w4"], "text": "hidden"},
+     {"refs": ["w3"], "text": "by darkness,"},
+     {"refs": ["w4"], "text": "in the beginning;"},
+     {"refs": ["w6"], "text": "all"},
+     {"refs": ["w7"], "text": "this"},
+     {"refs": ["w6"], "text": "was"},
+     {"refs": ["w4"], "text": "unmarked"},
+     {"refs": ["w5"], "text": "water."}
+    ],
+    [
+     {"refs": ["w9"], "text": "What was there,"},
+     {"refs": ["w8"], "text": "empty, covered over by the void,"},
+     {"refs": ["w11"], "text": "that"},
+     {"refs": ["w12"], "text": "One was born by the might"},
+     {"refs": ["w10"], "text": "of heat."}
+    ]
+   ],
+   "bhavartha": "In the beginning there was only darkness, and that darkness was wrapped in more darkness. All this was one water, with nothing marked off from anything else. What was there was empty, covered over by the void. Then, by the might of heat, that One was born."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "अन्धकार"},
+     {"refs": ["w2"], "text": "था,"},
+     {"refs": ["w3"], "text": "अन्धकार से"},
+     {"refs": ["w4"], "text": "ढका हुआ, आरम्भ में;"},
+     {"refs": ["w7"], "text": "यह"},
+     {"refs": ["w6"], "text": "सब"},
+     {"refs": ["w4"], "text": "बिना पहचान का"},
+     {"refs": ["w5"], "text": "जल"},
+     {"refs": ["w6"], "text": "था।"}
+    ],
+    [
+     {"refs": ["w9"], "text": "जो"},
+     {"refs": ["w8"], "text": "रिक्त, शून्य से ढका हुआ"},
+     {"refs": ["w9"], "text": "था,"},
+     {"refs": ["w11"], "text": "वह"},
+     {"refs": ["w12"], "text": "एक"},
+     {"refs": ["w10"], "text": "तप की"},
+     {"refs": ["w12"], "text": "महिमा से जन्मा।"}
+    ]
+   ],
+   "bhavartha": "आरम्भ में केवल अन्धकार था, और वह अन्धकार भी अन्धकार में लिपटा हुआ था। यह सब एक ही जल था, जिसमें कुछ भी किसी और से अलग पहचाना नहीं जाता था। जो था, वह रिक्त था, शून्य से ढका हुआ। तब तप की महिमा से वह एक जन्मा।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3", "w4"],
+   "kind": "theology",
+   "body": {
+    "en": "Darkness hidden in darkness: not a dark room a lamp could light, but dark folded inside dark, with nothing to see. In the Vedānta reading this darkness is more than missing light. It is the veil that hides the true Self, the power later called *māyā*. The Manusmṛti begins its own story of creation the same way: 'This was made of darkness, unknown, without a mark.'",
+    "hi": "अन्धकार में छिपा अन्धकार: कोई अँधेरा कमरा नहीं जिसे दीया जलाकर देखा जा सके, बल्कि अँधेरे के भीतर तह किया हुआ अँधेरा, जिसमें कुछ भी दिखता नहीं। वेदान्त की दृष्टि में यह अन्धकार केवल प्रकाश का न होना नहीं है। यह वह परदा है जो आत्मा के सच्चे स्वरूप को ढकता है, जिसे आगे चलकर *माया* कहा गया। मनुस्मृति भी सृष्टि की कथा ऐसे ही शुरू करती है: 'यह सब अन्धकारमय था, अज्ञात, बिना किसी लक्षण के।'"
+   },
+   "citations": [
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.3, Sāyaṇa bhāṣya", "quote": "आत्मतत्त्वस्यावरकत्वान्मायापरसंज्ञं भावरूपाज्ञानमत्र तम इत्युच्यते"},
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.3, Sāyaṇa bhāṣya (quoting Manu 1.5)", "quote": "आसीदिदं तमोभूतमप्रज्ञातमलक्षणम्"},
+    {"source": "wisdomlib-rv-10-129-3", "locator": "RV 10.129.3, English translation", "quote": "There was darkness covered by darkness in the beginning"},
+    {"source": "mw-tamas", "locator": "MW tamas, p. 438,1", "quote": "darkness, gloom"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w5", "w6", "w7"],
+   "kind": "context",
+   "body": {
+    "en": "[The first verse](#v1-a3) doubted even deep water. Now water returns, as a picture: all this was *salila*, a surging flood with no shore and no mark. Tradition also reads it as 'like water': as water stirred into milk can no longer be told apart, so the whole world lay merged in its cause, nothing yet separate from anything else.",
+    "hi": "[पहले श्लोक](#v1-a3) ने गहरे जल पर भी सन्देह किया था। अब जल लौटता है, एक चित्र बनकर: यह सब *सलिल* था, बिना किनारे और बिना पहचान की उमड़ती बाढ़। परम्परा इसे 'जल-जैसा' भी पढ़ती है: जैसे दूध में मिला पानी फिर अलग नहीं पहचाना जा सकता, वैसे ही सारा संसार अपने कारण में घुला हुआ था, अभी कुछ भी किसी और से अलग नहीं।"
+   },
+   "citations": [
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.3, Sāyaṇa bhāṣya", "quote": "कारणेन संगतमविभागापन्नम्"},
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.3, Sāyaṇa bhāṣya", "quote": "यथा क्षीरेणाविभागापन्नं नीरं दुर्विज्ञानं"},
+    {"source": "mw-salila", "locator": "MW salila, p. 1189,3", "quote": "flood, surge, waves"},
+    {"source": "mw-apraketa", "locator": "MW a-praketa, p. 57,2", "quote": "indiscriminate, unrecognizable"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a3",
+   "refs": ["w10", "w11", "w12"],
+   "kind": "theology",
+   "body": {
+    "en": "Out of all this stillness, something stirs. *Tapas* first means heat, warmth; later it came to mean the hard inner effort of a sage. Here it is the heat by whose might [That One](#verse-2) is born. Tradition reads this heat as thought: the Maker pondering what is to be made, as the Muṇḍaka Upaniṣad says of the all-knowing one, 'whose *tapas* is made of knowledge'.",
+    "hi": "इस सारी निश्चलता में कुछ हलचल होती है। *तप* का पहला अर्थ है ताप, गरमी; आगे चलकर इसका अर्थ हुआ ऋषि की कठोर साधना। यहाँ यह वह ताप है जिसकी महिमा से [वह एक](#verse-2) जन्म लेता है। परम्परा इस ताप को चिन्तन मानती है: रचने वाले का यह विचार कि क्या रचना है, जैसा मुण्डक उपनिषद् सर्वज्ञ के बारे में कहता है: 'जिसका तप ज्ञानमय है'।"
+   },
+   "citations": [
+    {"source": "mw-tapas", "locator": "MW tapas, p. 437,1", "quote": "warmth, heat"},
+    {"source": "mw-tapas", "locator": "MW tapas, p. 437,1", "quote": "religious austerity, bodily mortification, penance, severe meditation"},
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.3, Sāyaṇa bhāṣya", "quote": "स्रष्टव्यपर्यालोचनरूपस्य"},
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.3, Sāyaṇa bhāṣya (quoting Muṇḍaka Upaniṣad 1.1.9)", "quote": "यः सर्वज्ञः सर्वविद्यस्य ज्ञानमयं तपः"},
+    {"source": "griffith-rv-10-129", "locator": "Book 10, Hymn 129, verse 3", "quote": "by the great power of Warmth was born that Unit."}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "तमः", "iast": "tamaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga-lopa",
+     "rule": "aḥ + vowel (not a) → a",
+     "explanation": {
+      "en": "After a, the final ḥ drops before a vowel other than a, and the two words stay apart: tamaḥ + āsīt → tama āsīt.",
+      "hi": "'अ' के बाद का विसर्ग 'अ' से भिन्न स्वर से पहले लुप्त हो जाता है, और दोनों शब्द अलग रहते हैं: तमः + आसीत् → तम आसीत्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "तमस्", "iast": "tamas", "pos": "noun", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "तमस्", "iast": "tamas"},
+     "sense": {"dict": "mw", "headword": "tamas", "gloss": "darkness, gloom"},
+     "meaning": {"en": "darkness", "hi": "अन्धकार"}
+    }
+   ],
+   "meaning": {"en": "darkness", "hi": "अन्धकार"},
+   "confidence": "high",
+   "sources": ["mw-tamas", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-3", "griffith-rv-10-129"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "आसीत्", "iast": "āsīt"}],
+   "components": [
+    {
+     "sa": "आसीत्", "iast": "āsīt", "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+     "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+     "meaning": {"en": "was", "hi": "था"}
+    }
+   ],
+   "meaning": {"en": "there was", "hi": "था"},
+   "confidence": "high",
+   "sources": ["mw-as", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-3"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "तमसा", "iast": "tamasā"}],
+   "components": [
+    {
+     "sa": "तमस्", "iast": "tamas", "pos": "noun", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "तमस्", "iast": "tamas"},
+     "sense": {"dict": "mw", "headword": "tamas", "gloss": "darkness, gloom"},
+     "meaning": {"en": "darkness", "hi": "अन्धकार"}
+    }
+   ],
+   "meaning": {"en": "by darkness", "hi": "अन्धकार से"},
+   "notes": {
+    "en": "The same word as the first one, now with the ending -ā, 'by': the darkness is hidden by darkness.",
+    "hi": "पहले शब्द वाला ही शब्द, अब '-आ' अन्त के साथ, जिसका अर्थ है 'से': अन्धकार अन्धकार से ढका है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-tamas", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-3"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "गूळ्हम्", "iast": "gūḻham"}, {"sa": "अग्रे", "iast": "agre"}, {"sa": "अप्रकेतम्", "iast": "apraketam"}],
+   "sandhi": [
+    {
+     "name": "pūrvarūpa",
+     "rule": "e + a → e (')",
+     "explanation": {
+      "en": "The a at the start of apraketam is swallowed by the e of agre, and the sign ऽ marks the gap: agre + apraketam → agre'praketam.",
+      "hi": "अप्रकेतम् का आरम्भिक 'अ' अग्रे के 'ए' में समा जाता है, और ऽ चिह्न उस लोप को दिखाता है: अग्रे + अप्रकेतम् → अग्रेऽप्रकेतम्।"
+     }
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m is written as ṃ before the s of salilam (next word): apraketam → apraketaṃ.",
+      "hi": "अगले शब्द (सलिलम्) के 'स' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: अप्रकेतम् → अप्रकेतं।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "गूळ्ह", "iast": "gūḻha", "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "गुह्", "iast": "guh", "gana": 1, "gloss": {"en": "to cover, to hide", "hi": "ढकना, छिपाना"}},
+     "formation": "√guh + kta (done-to form: 'hidden')",
+     "sense": {"dict": "mw", "headword": "gūḍha", "gloss": "covered, hidden, concealed"},
+     "meaning": {"en": "hidden", "hi": "ढका हुआ"}
+    },
+    {
+     "sa": "अग्रे", "iast": "agre", "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "अग्र", "iast": "agra"},
+     "sense": {"dict": "mw", "headword": "agre", "gloss": "in front, ahead of, in the beginning, first"},
+     "meaning": {"en": "in the beginning", "hi": "आरम्भ में"}
+    },
+    {
+     "sa": "अप्रकेत", "iast": "apraketa", "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "अप्रकेत", "iast": "apraketa"},
+     "formation": "a 'not' + praketa 'sign, mark'",
+     "sense": {"dict": "mw", "headword": "a-praketa", "gloss": "indiscriminate, unrecognizable"},
+     "meaning": {"en": "unmarked", "hi": "पहचान-रहित"}
+    }
+   ],
+   "meaning": {"en": "hidden (by darkness), in the beginning; unmarked (water)", "hi": "(अन्धकार से) ढका हुआ, आरम्भ में; बिना पहचान का (जल)"},
+   "notes": {
+    "en": "Three words run together across the half-line: gūḷham closes the first quarter with agre, and apraketam opens the second, describing the water. gūḻham is the old Ṛgveda spelling of gūḍham, 'hidden'.",
+    "hi": "तीन शब्द एक साथ जुड़े हैं: गूळ्हम् और अग्रे पहले चरण को पूरा करते हैं, और अप्रकेतम् दूसरे चरण को शुरू करके जल का वर्णन करता है। गूळ्हम् 'ढका हुआ' के लिए ऋग्वेद की पुरानी वर्तनी है, बाद में गूढम्।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "in the beginning all this, hidden by darkness, was unmarked water", "hi": "आरम्भ में अन्धकार से ढका यह सब बिना पहचान का जल था"},
+     "note": "Sāyaṇa (wikisource-rv-10-129-sayana) and Griffith take gūḷham with idam, the world: 'सर्वं जगत् तमसा ग्रूळ्हम्'. Wilson (wisdomlib-rv-10-129-3) takes it with tamaḥ: 'darkness covered by darkness'."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-gudha", "mw-guh", "mw-agre", "mw-apraketa", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-3", "griffith-rv-10-129"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "सलिलम्", "iast": "salilam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m is written as ṃ before the s of sarvam (next word): salilam → salilaṃ.",
+      "hi": "अगले शब्द (सर्वम्) के 'स' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: सलिलम् → सलिलं।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "सलिल", "iast": "salila", "pos": "noun", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "सलिल", "iast": "salila"},
+     "sense": {"dict": "mw", "headword": "salila", "gloss": "flood, surge, waves"},
+     "meaning": {"en": "water", "hi": "जल"}
+    }
+   ],
+   "meaning": {"en": "water, a surging flood", "hi": "जल, उमड़ती बाढ़"},
+   "confidence": "medium",
+   "sources": ["mw-salila", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-3"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "सर्वम्", "iast": "sarvam"}, {"sa": "आः", "iast": "āḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga-lopa",
+     "rule": "āḥ + vowel → ā",
+     "explanation": {
+      "en": "After ā, the final ḥ drops before a vowel, and the two words stay apart: āḥ + idam → ā idam.",
+      "hi": "'आ' के बाद का विसर्ग स्वर से पहले लुप्त हो जाता है, और दोनों शब्द अलग रहते हैं: आः + इदम् → आ इदम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "सर्व", "iast": "sarva", "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+     "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+     "meaning": {"en": "all", "hi": "सब"}
+    },
+    {
+     "sa": "आः", "iast": "āḥ", "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+     "formation": "old short form of āsīt",
+     "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+     "meaning": {"en": "was", "hi": "था"}
+    }
+   ],
+   "meaning": {"en": "all (this) was", "hi": "(यह) सब था"},
+   "aside": {
+    "en": "*Āḥ* is a rare, very old form of 'was', the same word as *āsīt*. It only looks like the little prefix *ā*.",
+    "hi": "*आः* 'था' का एक दुर्लभ, बहुत पुराना रूप है, *आसीत्* वाला ही शब्द। यह केवल देखने में छोटे उपसर्ग *आ* जैसा लगता है।"
+   },
+   "confidence": "medium",
+   "sources": ["mw-sarva", "mw-as", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-3"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "इदम्", "iast": "idam"}],
+   "components": [
+    {
+     "sa": "इदम्", "iast": "idam", "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+     "sense": {"dict": "mw", "headword": "idam", "gloss": "this, this here, referring to something near the speaker"},
+     "meaning": {"en": "this", "hi": "यह"}
+    }
+   ],
+   "meaning": {"en": "this (whole world we see)", "hi": "यह (सारा दिखने वाला संसार)"},
+   "confidence": "high",
+   "sources": ["mw-idam", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-3"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "तुच्छ्येन", "iast": "tucchyena"}, {"sa": "आभु", "iast": "ābhu"}, {"sa": "अपिहितम्", "iast": "apihitam"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + ā → ā",
+     "explanation": {
+      "en": "The a of tucchyena and the ā of ābhu merge into one long ā: tucchyena + ābhu → tucchyenābhu.",
+      "hi": "तुच्छ्येन का 'अ' और आभु का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: तुच्छ्येन + आभु → तुच्छ्येनाभु।"
+     }
+    },
+    {
+     "name": "yaṇ",
+     "rule": "u + a → va",
+     "explanation": {
+      "en": "The u of ābhu becomes v before the a of apihitam: ābhu + apihitam → ābhvapihitam.",
+      "hi": "आभु का 'उ' अपिहितम् के 'अ' से पहले 'व्' बन जाता है: आभु + अपिहितम् → आभ्वपिहितम्।"
+     }
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m is written as ṃ before the y of yat (next word): apihitam → apihitaṃ.",
+      "hi": "अगले शब्द (यत्) के 'य' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: अपिहितम् → अपिहितं।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "तुच्छ्य", "iast": "tucchya", "pos": "noun", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "तुच्छ्य", "iast": "tucchya"},
+     "sense": {"dict": "mw", "headword": "tucchya", "gloss": "emptiness"},
+     "meaning": {"en": "void", "hi": "शून्य"}
+    },
+    {
+     "sa": "आभु", "iast": "ābhu", "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "आभु", "iast": "ābhu"},
+     "sense": {"dict": "mw", "headword": "ābhu", "gloss": "empty, void"},
+     "meaning": {"en": "empty", "hi": "रिक्त"}
+    },
+    {
+     "sa": "अपिहित", "iast": "apihita", "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "prefixes": ["api"], "gloss": {"en": "to put, to place", "hi": "रखना"}},
+     "formation": "api + √dhā + kta (done-to form: 'put over, covered')",
+     "sense": {"dict": "mw", "headword": "api-hita", "gloss": "shut, covered, concealed"},
+     "meaning": {"en": "covered", "hi": "ढका हुआ"}
+    }
+   ],
+   "meaning": {"en": "(that which was) empty, covered over by the void", "hi": "(जो था, वह) रिक्त, शून्य से ढका हुआ"},
+   "aside": {
+    "en": "Two words for nothing side by side: *ābhu*, 'empty', and *tucchya*, 'void'. What was there was empty, and covered by emptiness.",
+    "hi": "शून्य के लिए दो शब्द साथ-साथ: *आभु*, 'रिक्त', और *तुच्छ्य*, 'शून्य'। जो था, वह रिक्त था, और रिक्तता से ही ढका था।"
+   },
+   "notes": {
+    "en": "The word-by-word recitation splits this as tucchyena ābhu apihitam. ābhu is sounded as two syllables, ābhu, in the meter, which is why the line counts one syllable short as written.",
+    "hi": "पद-पाठ इसे तुच्छ्येन । आभु । अपिहितम् में बाँटता है। छन्द में आभु दो अक्षरों में बोला जाता है; इसीलिए लिखे रूप में चरण एक अक्षर छोटा पड़ता है।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "that which spreads everywhere, covered by a mere nothing", "hi": "जो चारों ओर फैला था, तुच्छ से ढका हुआ"},
+     "note": "Sāyaṇa (wikisource-rv-10-129-sayana) takes ābhu as 'pervading': 'आ समन्ताद्भवतीति आभुः', and the void as a covering that is neither being nor non-being; MW records 'pervading, reaching' as Sāyaṇa's sense."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-tucchya", "mw-abhu", "mw-apihita", "mw-dha", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-3", "griffith-rv-10-129"]
+  },
+  "w9": {
+   "padaccheda": [{"sa": "यत्", "iast": "yat"}, {"sa": "आसीत्", "iast": "āsīt"}],
+   "sandhi": [
+    {
+     "name": "jaśtva",
+     "rule": "t + vowel → d",
+     "explanation": {
+      "en": "Final t becomes d before the vowel of āsīt: yat + āsīt → yadāsīt.",
+      "hi": "आसीत् के स्वर से पहले अन्तिम 'त्' 'द्' बन जाता है: यत् + आसीत् → यदासीत्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "यद्", "iast": "yad", "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+     "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what, whichever, whatever, that"},
+     "meaning": {"en": "what", "hi": "जो"}
+    },
+    {
+     "sa": "आसीत्", "iast": "āsīt", "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+     "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+     "meaning": {"en": "was", "hi": "था"}
+    }
+   ],
+   "meaning": {"en": "what was there (the One-to-be)", "hi": "जो था (होने वाला वह एक)"},
+   "confidence": "high",
+   "sources": ["mw-yad", "mw-as", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-3"]
+  },
+  "w10": {
+   "padaccheda": [{"sa": "तपसः", "iast": "tapasaḥ"}],
+   "sandhi": [
+    {
+     "name": "satva",
+     "rule": "ḥ + t → s + t",
+     "explanation": {
+      "en": "Final ḥ becomes s before the t of tat (next word): tapasaḥ + tat → tapasas tat.",
+      "hi": "अगले शब्द (तत्) के 'त' से पहले विसर्ग 'स्' बन जाता है: तपसः + तत् → तपसस् तत्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "तपस्", "iast": "tapas", "pos": "noun", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "तपस्", "iast": "tapas"},
+     "sense": {"dict": "mw", "headword": "tapas", "gloss": "warmth, heat"},
+     "meaning": {"en": "heat", "hi": "तप"}
+    }
+   ],
+   "meaning": {"en": "of heat (tapas)", "hi": "तप (ताप) की"},
+   "alternatives": [
+    {
+     "reading": {"en": "from darkness", "hi": "अन्धकार से"},
+     "note": "The Taittirīya Brāhmaṇa text on file (wikisource-tb-2-8-9) reads तमसस्; every Ṛgveda witness and Sāyaṇa read तपसः. Possibly a keying error; not adopted."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-tapas", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-3", "griffith-rv-10-129"]
+  },
+  "w11": {
+   "padaccheda": [{"sa": "तत्", "iast": "tat"}],
+   "sandhi": [
+    {
+     "name": "anunāsika",
+     "rule": "t + m → n + m",
+     "explanation": {
+      "en": "Final t becomes n before the m of mahinā (next word): tat + mahinā → tan mahinā.",
+      "hi": "अगले शब्द (महिना) के 'म' से पहले अन्तिम 'त्' 'न्' बन जाता है: तत् + महिना → तन्महिना।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "तद्", "iast": "tad", "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+     "sense": {"dict": "mw", "headword": "tad", "gloss": "it, that, this"},
+     "meaning": {"en": "that", "hi": "वह"}
+    }
+   ],
+   "meaning": {"en": "that (which was covered, i.e. the One)", "hi": "वह (जो ढका था, अर्थात् वह एक)"},
+   "confidence": "high",
+   "sources": ["mw-tad", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-3"]
+  },
+  "w12": {
+   "padaccheda": [{"sa": "महिना", "iast": "mahinā"}, {"sa": "अजायत", "iast": "ajāyata"}, {"sa": "एकम्", "iast": "ekam"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "ā + a → ā",
+     "explanation": {
+      "en": "The ā of mahinā and the a of ajāyata merge into one long ā: mahinā + ajāyata → mahinājāyata.",
+      "hi": "महिना का 'आ' और अजायत का 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: महिना + अजायत → महिनाजायत।"
+     }
+    },
+    {
+     "name": "vṛddhi",
+     "rule": "a + e → ai",
+     "explanation": {
+      "en": "The a of ajāyata and the e of ekam merge into ai: ajāyata + ekam → ajāyataikam.",
+      "hi": "अजायत का 'अ' और एकम् का 'ए' मिलकर 'ऐ' बनते हैं: अजायत + एकम् → अजायतैकम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "महिमन्", "iast": "mahiman", "pos": "noun", "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "महिमन्", "iast": "mahiman"},
+     "sense": {"dict": "mw", "headword": "mahiman", "gloss": "greatness, might, power, majesty, glory"},
+     "meaning": {"en": "might", "hi": "महिमा"}
+    },
+    {
+     "sa": "अजायत", "iast": "ajāyata", "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "जन्म लेना"}},
+     "sense": {"dict": "mw", "headword": "jan", "gloss": "to be born or produced, come into existence"},
+     "meaning": {"en": "was born", "hi": "जन्मा"}
+    },
+    {
+     "sa": "एक", "iast": "eka", "pos": "numeral",
+     "root": {"kind": "pratipadika", "sa": "एक", "iast": "eka"},
+     "sense": {"dict": "mw", "headword": "eka", "gloss": "alone, solitary, single"},
+     "meaning": {"en": "One", "hi": "एक"}
+    }
+   ],
+   "meaning": {"en": "by the might (of heat) the One was born", "hi": "(तप की) महिमा से वह एक जन्मा"},
+   "notes": {
+    "en": "mahinā is the old Ṛgveda form of mahimnā, 'by the might'. ekam, 'the One', picks up the name the hymn gave in verse 2, tad ekam, 'That One'.",
+    "hi": "महिना ऋग्वेद का पुराना रूप है, बाद में महिम्ना, 'महिमा से'। एकम्, 'वह एक', दूसरे श्लोक के नाम 'तद् एकम्' को फिर उठाता है।"
+   },
+   "confidence": "medium",
+   "sources": ["mw-mahiman", "mw-jan", "mw-eka", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-3", "griffith-rv-10-129"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-09", "by": "ai", "action": "Drafted from evidence pack."}]}
+}

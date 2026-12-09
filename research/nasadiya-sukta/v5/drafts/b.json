@@ -1,0 +1,776 @@
+{
+  "id": "v5",
+  "number": 5,
+  "kind": "verse",
+  "meter": "trishtubh",
+  "concepts": ["first-division", "before-creation"],
+  "_new_concepts": {
+    "first-division": {
+      "name": {"en": "The first division", "hi": "पहला बँटवारा"},
+      "description": {
+        "en": "The moment the undivided first falls into parts: a below and an above, givers of seed and great powers. In the Nāsadīya hymn it comes as a cord stretched across, and even then as a question.",
+        "hi": "वह क्षण जब अविभाजित पहली बार हिस्सों में बँटता है: नीचे और ऊपर, बीज रखने वाले और महान शक्तियाँ। नासदीय सूक्त में यह एक आड़ी तनी डोरी के रूप में आता है, और तब भी एक प्रश्न बनकर।"
+      }
+    }
+  },
+  "lines": [
+    {
+      "words": [
+        {"id": "w1", "text": "तिरश्चीनो", "iast": "tiraścīno"},
+        {"id": "w2", "text": "विततो", "iast": "vitato"},
+        {"id": "w3", "text": "रश्मिरेषामधः", "iast": "raśmireṣāmadhaḥ"},
+        {"id": "w4", "text": "स्विदासी३दुपरि", "iast": "svidāsī3dupari"},
+        {"id": "w5", "text": "स्विदासी३त्", "iast": "svidāsī3t"}
+      ],
+      "end": "।",
+      "pada_count": 2
+    },
+    {
+      "words": [
+        {"id": "w6", "text": "रेतोधा", "iast": "retodhā"},
+        {"id": "w7", "text": "आसन्", "iast": "āsan"},
+        {"id": "w8", "text": "महिमान", "iast": "mahimāna"},
+        {"id": "w9", "text": "आसन्त्", "iast": "āsant"},
+        {"id": "w10", "text": "स्वधा", "iast": "svadhā"},
+        {"id": "w11", "text": "अवस्तात्", "iast": "avastāt"},
+        {"id": "w12", "text": "प्रयतिः", "iast": "prayatiḥ"},
+        {"id": "w13", "text": "परस्तात्", "iast": "parastāt"}
+      ],
+      "end": "॥ ५ ॥",
+      "pada_count": 2
+    }
+  ],
+  "compounds": {},
+  "padas": [
+    {
+      "id": "p1",
+      "words": ["w1"],
+      "sa": "तिरश्चीनः",
+      "iast": "tiraścīnaḥ",
+      "morph": {"type": "subanta", "stem": {"sa": "तिरश्चीन", "iast": "tiraścīna"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+      "role": "viśeṣaṇa",
+      "head": "p3"
+    },
+    {
+      "id": "p2",
+      "words": ["w2"],
+      "sa": "विततः",
+      "iast": "vitataḥ",
+      "morph": {
+        "type": "subanta",
+        "stem": {"sa": "वितत", "iast": "vitata"},
+        "gender": "masculine",
+        "case": "nominative",
+        "number": "singular",
+        "krt": {"dhatu": {"sa": "तन्", "iast": "tan", "gana": 8}, "prefixes": ["vi"], "suffix": "kta"}
+      },
+      "role": "viśeṣaṇa",
+      "head": "p3"
+    },
+    {
+      "id": "p3",
+      "words": ["w3"],
+      "sa": "रश्मिः",
+      "iast": "raśmiḥ",
+      "morph": {"type": "subanta", "stem": {"sa": "रश्मि", "iast": "raśmi"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+      "role": "kartā",
+      "head": "x1"
+    },
+    {
+      "id": "p4",
+      "words": ["w3"],
+      "sa": "एषाम्",
+      "iast": "eṣām",
+      "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+      "role": "sambandha",
+      "head": "p3"
+    },
+    {
+      "id": "p5",
+      "words": ["w3"],
+      "sa": "अधः",
+      "iast": "adhaḥ",
+      "morph": {"type": "avyaya"},
+      "role": "kriyā-viśeṣaṇa",
+      "head": "p7"
+    },
+    {
+      "id": "p6",
+      "words": ["w4"],
+      "sa": "स्वित्",
+      "iast": "svit",
+      "morph": {"type": "avyaya"},
+      "role": "nipāta",
+      "head": null
+    },
+    {
+      "id": "p7",
+      "words": ["w4"],
+      "sa": "आसी३त्",
+      "iast": "āsī3t",
+      "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+      "role": "kriyā",
+      "head": null,
+      "irregular": {
+        "note": "āsīt with its ī prolonged to three beats (pluta, written ३) for a question weighing alternatives; the traditional commentary cites 'विचार्यमाणानाम्' (Pā. 8.2.97). The generator builds only plain āsīt."
+      }
+    },
+    {
+      "id": "p8",
+      "words": ["w4"],
+      "sa": "उपरि",
+      "iast": "upari",
+      "morph": {"type": "avyaya"},
+      "role": "kriyā-viśeṣaṇa",
+      "head": "p10"
+    },
+    {
+      "id": "p9",
+      "words": ["w5"],
+      "sa": "स्वित्",
+      "iast": "svit",
+      "morph": {"type": "avyaya"},
+      "role": "nipāta",
+      "head": null
+    },
+    {
+      "id": "p10",
+      "words": ["w5"],
+      "sa": "आसी३त्",
+      "iast": "āsī3t",
+      "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+      "role": "kriyā",
+      "head": null,
+      "irregular": {
+        "note": "āsīt with its ī prolonged to three beats (pluta, written ३) for a question weighing alternatives; the traditional commentary cites 'विचार्यमाणानाम्' (Pā. 8.2.97) and 'उपरि स्विदासीदिति च' (Pā. 8.2.102). The generator builds only plain āsīt."
+      }
+    },
+    {
+      "id": "p11",
+      "words": ["w6"],
+      "sa": "रेतोधाः",
+      "iast": "retodhāḥ",
+      "morph": {"type": "subanta", "stem": {"sa": "रेतोधा", "iast": "retodhā"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+      "role": "kartā",
+      "head": "p12"
+    },
+    {
+      "id": "p12",
+      "words": ["w7"],
+      "sa": "आसन्",
+      "iast": "āsan",
+      "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"},
+      "role": "kriyā",
+      "head": null
+    },
+    {
+      "id": "p13",
+      "words": ["w8"],
+      "sa": "महिमानः",
+      "iast": "mahimānaḥ",
+      "morph": {"type": "subanta", "stem": {"sa": "महिमन्", "iast": "mahiman"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+      "role": "kartā",
+      "head": "p14"
+    },
+    {
+      "id": "p14",
+      "words": ["w9"],
+      "sa": "आसन्",
+      "iast": "āsan",
+      "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"},
+      "role": "kriyā",
+      "head": null
+    },
+    {
+      "id": "p15",
+      "words": ["w10"],
+      "sa": "स्वधा",
+      "iast": "svadhā",
+      "morph": {"type": "subanta", "stem": {"sa": "स्वधा", "iast": "svadhā"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+      "role": "kartā",
+      "head": "x2"
+    },
+    {
+      "id": "p16",
+      "words": ["w11"],
+      "sa": "अवस्तात्",
+      "iast": "avastāt",
+      "morph": {"type": "avyaya"},
+      "role": "kriyā-viśeṣaṇa",
+      "head": "x2"
+    },
+    {
+      "id": "p17",
+      "words": ["w12"],
+      "sa": "प्रयतिः",
+      "iast": "prayatiḥ",
+      "morph": {
+        "type": "subanta",
+        "stem": {"sa": "प्रयति", "iast": "prayati"},
+        "gender": "feminine",
+        "case": "nominative",
+        "number": "singular",
+        "krt": {"dhatu": {"sa": "यम्", "iast": "yam", "gana": 1}, "prefixes": ["pra"], "suffix": "ktin"}
+      },
+      "role": "kartā",
+      "head": "x3"
+    },
+    {
+      "id": "p18",
+      "words": ["w13"],
+      "sa": "परस्तात्",
+      "iast": "parastāt",
+      "morph": {"type": "avyaya"},
+      "role": "kriyā-viśeṣaṇa",
+      "head": "x3"
+    }
+  ],
+  "adhyahara": [
+    {
+      "id": "x1",
+      "sa": "आसीत्",
+      "iast": "āsīt",
+      "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+      "role": "kriyā",
+      "head": null,
+      "meaning": {"en": "was (the cord was stretched)", "hi": "थी (डोरी तनी थी)"}
+    },
+    {
+      "id": "x2",
+      "sa": "आसीत्",
+      "iast": "āsīt",
+      "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+      "role": "kriyā",
+      "head": null,
+      "meaning": {"en": "was (own-power was below)", "hi": "थी (अपनी शक्ति नीचे थी)"}
+    },
+    {
+      "id": "x3",
+      "sa": "आसीत्",
+      "iast": "āsīt",
+      "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+      "role": "kriyā",
+      "head": null,
+      "meaning": {"en": "was (the giving-forth was above)", "hi": "था (देने का वेग ऊपर था)"}
+    }
+  ],
+  "anvaya": ["p4", "p3", "p1", "p2", "x1", "p5", "p6", "p7", "p8", "p9", "p10", "p11", "p12", "p13", "p14", "p15", "p16", "x2", "p17", "p18", "x3"],
+  "translations": {
+    "en": {
+      "lines": [
+        [
+          {"refs": ["w3"], "text": "Their cord"},
+          {"refs": ["x1"], "text": "was"},
+          {"refs": ["w2"], "text": "stretched"},
+          {"refs": ["w1"], "text": "across."},
+          {"refs": ["w3"], "text": "Below,"},
+          {"refs": ["w4"], "text": "was there anything?"},
+          {"refs": ["w4"], "text": "Above,"},
+          {"refs": ["w5"], "text": "was there anything?"}
+        ],
+        [
+          {"refs": ["w7"], "text": "There were"},
+          {"refs": ["w6"], "text": "placers of seed,"},
+          {"refs": ["w9"], "text": "there were"},
+          {"refs": ["w8"], "text": "great powers;"},
+          {"refs": ["w10"], "text": "own-power"},
+          {"refs": ["x2"], "text": "was"},
+          {"refs": ["w11"], "text": "below,"},
+          {"refs": ["w12"], "text": "the giving-forth"},
+          {"refs": ["x3"], "text": "was"},
+          {"refs": ["w13"], "text": "above."}
+        ]
+      ],
+      "bhavartha": "Their cord was stretched across. But was there anything below it? Anything above? Even here, at the very start, nothing is certain. Still, something had begun: there were those who place the seed, and there were great powers. What rests in its own power lay below; what gives itself forth stood above."
+    },
+    "hi": {
+      "lines": [
+        [
+          {"refs": ["w3"], "text": "इनकी डोरी"},
+          {"refs": ["w1"], "text": "आड़ी"},
+          {"refs": ["w2"], "text": "तनी"},
+          {"refs": ["x1"], "text": "थी।"},
+          {"refs": ["w3"], "text": "नीचे"},
+          {"refs": ["w4"], "text": "कुछ था क्या?"},
+          {"refs": ["w4"], "text": "ऊपर"},
+          {"refs": ["w5"], "text": "कुछ था क्या?"}
+        ],
+        [
+          {"refs": ["w6"], "text": "बीज रखने वाले"},
+          {"refs": ["w7"], "text": "थे,"},
+          {"refs": ["w8"], "text": "महान शक्तियाँ"},
+          {"refs": ["w9"], "text": "थीं;"},
+          {"refs": ["w10"], "text": "अपनी शक्ति"},
+          {"refs": ["w11"], "text": "नीचे"},
+          {"refs": ["x2"], "text": "थी,"},
+          {"refs": ["w12"], "text": "देने का वेग"},
+          {"refs": ["w13"], "text": "ऊपर"},
+          {"refs": ["x3"], "text": "था।"}
+        ]
+      ],
+      "bhavartha": "इनकी डोरी आड़ी तनी थी। पर क्या उसके नीचे कुछ था? क्या ऊपर कुछ था? इस आरम्भ में भी कुछ निश्चित नहीं है। फिर भी कुछ शुरू हो चुका था: बीज रखने वाले थे, और महान शक्तियाँ थीं। जो अपनी ही शक्ति में टिका है, वह नीचे था; जो स्वयं को आगे देता है, वह ऊपर।"
+    }
+  },
+  "annotations": [
+    {
+      "id": "a1",
+      "refs": ["w1", "w2", "w3"],
+      "kind": "theology",
+      "body": {
+        "en": "A cord, or a ray? *Raśmi* means both: a rope or rein, and a beam of light. Read as a cord, it is a line pulled tight across the dark, the first mark that could split a below from an above. Tradition reads it as a ray: creation spread the way sunlight fills the whole world the instant the sun rises, so fast that no one could say whether the middle, the lower or the upper part came first.",
+        "hi": "डोरी या किरण? *रश्मि* के दोनों अर्थ हैं: रस्सी या लगाम, और प्रकाश की किरण। डोरी मानें तो यह अँधेरे के आर-पार खिंची एक रेखा है, वह पहला निशान जो नीचे को ऊपर से अलग कर सके। परम्परा इसे किरण मानती है: सृष्टि वैसे ही फैली जैसे सूरज उगते ही उसकी धूप पल भर में सारे जगत् में भर जाती है, इतनी तेज़ी से कि कोई न कह सके कि बीच का भाग पहले बना, नीचे का या ऊपर का।"
+      },
+      "citations": [
+        {"source": "mw-rashmi", "locator": "MW raśmi, p. 869,2", "quote": "a string, rope, cord, trace, rein"},
+        {"source": "mw-rashmi", "locator": "MW raśmi, p. 869,2", "quote": "a ray of light, beam, splendour"},
+        {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.5, Sāyaṇa bhāṣya", "quote": "यथा सूर्यरश्मिः"},
+        {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.5, Sāyaṇa bhāṣya", "quote": "निमेषमात्रेण युगपत् सर्वं जगत् व्याप्नोति"},
+        {"source": "wisdomlib-rv-10-129-5", "locator": "RV 10.129.5, Sāyaṇa commentary (English summary)", "quote": "like the flash of the sun's ray"}
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "a2",
+      "refs": ["w4", "w5"],
+      "kind": "context",
+      "body": {
+        "en": "Listen to the question. In *āsī3t*, 'was there?', the figure 3 tells the reciter to hold the *ī* for three beats instead of one. This long, drawn-out vowel is the old way of voicing a question that weighs two answers. Add *svit*, 'perhaps, do you think?', and the line does not state anything: it wonders aloud, twice. An old index of the hymns files this line under doubt.",
+        "hi": "प्रश्न को सुनिए। *आसी३त्*, 'क्या था?', में ३ का अंक बताता है कि पाठ करने वाला *ई* को एक की जगह तीन मात्रा तक खींचे। यह लम्बा खिंचा स्वर उस प्रश्न को बोलने का पुराना ढंग है जो दो उत्तरों को तौलता है। साथ में *स्वित्*, 'शायद, क्या सोचते हो?', और पंक्ति कुछ कहती नहीं: दो बार ज़ोर से सोचती है। सूक्तों की एक पुरानी सूची इस पंक्ति को संशय में गिनती है।"
+      },
+      "citations": [
+        {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.5, Sāyaṇa bhāṣya", "quote": "इति प्लुतः"},
+        {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.5, Sāyaṇa bhāṣya", "quote": "स्वित् इति वितर्के"},
+        {"source": "wikisource-rv-10-129-sayana", "locator": "page note quoting Bṛhaddevatā 1.51", "quote": "संशयोऽधः स्विदासीच्च"},
+        {"source": "mw-svid", "locator": "MW 1. svid, p. 1284,3", "quote": "a particle of interrogation or inquiry or doubt"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "a3",
+      "refs": ["w6", "w7", "w8", "w9", "w10", "w11", "w12", "w13"],
+      "kind": "theology",
+      "body": {
+        "en": "The first pairs. *Svadhā* is 'own-power', what holds itself up by its own nature; *prayati* is a reaching out, an offering, a push of will. One rests below, the other presses from above. Tradition reads both pairs as the split between those who taste and what is tasted: the seed-placers are living beings, the great powers are the elements; *svadhā* is food, lower, and *prayati* the one who eats, higher.",
+        "hi": "पहले जोड़े। *स्वधा* है 'अपनी शक्ति', जो अपने ही स्वभाव से टिकी है; *प्रयति* है आगे बढ़ना, अर्पण, इच्छा का ज़ोर। एक नीचे टिकी है, दूसरा ऊपर से दबाव देता है। परम्परा दोनों जोड़ों को भोगने वाले और भोगी जाने वाली वस्तु का बँटवारा मानती है: बीज रखने वाले जीव हैं, महान शक्तियाँ आकाश आदि तत्त्व हैं; *स्वधा* अन्न है, नीचे, और *प्रयति* खाने वाला, ऊपर।"
+      },
+      "citations": [
+        {"source": "mw-svadha", "locator": "MW sva-dhā, p. 1278,1", "quote": "self-position, self-power, inherent power"},
+        {"source": "mw-prayati", "locator": "MW pra-yati, p. 687,3", "quote": "intention, will, effort, exertion"},
+        {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.5, Sāyaṇa bhāṣya", "quote": "भोक्तारश्च जीवाः"},
+        {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.5, Sāyaṇa bhāṣya", "quote": "महान्तो वियदादयो भोग्याः"},
+        {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.5, Sāyaṇa bhāṣya", "quote": "अन्ननामैतत्"},
+        {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.5, Sāyaṇa bhāṣya", "quote": "प्रयतिता भोक्ता"}
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "words": {
+    "w1": {
+      "padaccheda": [{"sa": "तिरश्चीनः", "iast": "tiraścīnaḥ"}],
+      "sandhi": [
+        {
+          "name": "utva",
+          "rule": "aḥ + voiced consonant → o",
+          "explanation": {
+            "en": "Final -aḥ becomes -o before the v of vitato (next word): tiraścīnaḥ + vitataḥ → tiraścīno vitataḥ.",
+            "hi": "अगले शब्द (विततो) के 'व' से पहले अन्त का '-अः' '-ओ' बन जाता है: तिरश्चीनः + विततः → तिरश्चीनो विततः।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "तिरश्चीन",
+          "iast": "tiraścīna",
+          "pos": "adjective",
+          "root": {"kind": "pratipadika", "sa": "तिरश्चीन", "iast": "tiraścīna"},
+          "sense": {"dict": "mw", "headword": "tiraścīna", "gloss": "transverse, horizontal, across"},
+          "meaning": {"en": "across", "hi": "आड़ा"}
+        }
+      ],
+      "meaning": {"en": "across, crosswise (the cord)", "hi": "आड़ी, आर-पार (डोरी)"},
+      "aside": {
+        "en": "Tradition also reads it as 'in the middle': the cord lay across the middle space, between what might be below and what might be above.",
+        "hi": "परम्परा इसे 'बीच में' भी पढ़ती है: डोरी बीच के भाग में आड़ी पड़ी थी, जो नीचे हो सकता है और जो ऊपर, उन दोनों के बीच।"
+      },
+      "confidence": "high",
+      "sources": ["mw-tirashcina", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-5", "griffith-rv-10-129"]
+    },
+    "w2": {
+      "padaccheda": [{"sa": "विततः", "iast": "vitataḥ"}],
+      "sandhi": [
+        {
+          "name": "utva",
+          "rule": "aḥ + voiced consonant → o",
+          "explanation": {
+            "en": "Final -aḥ becomes -o before the r of raśmir (next word): vitataḥ + raśmiḥ → vitato raśmiḥ.",
+            "hi": "अगले शब्द (रश्मिर्) के 'र' से पहले अन्त का '-अः' '-ओ' बन जाता है: विततः + रश्मिः → विततो रश्मिः।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "वितत",
+          "iast": "vitata",
+          "pos": "participle",
+          "root": {"kind": "dhatu", "sa": "तन्", "iast": "tan", "gana": 8, "prefixes": ["vi"], "gloss": {"en": "to stretch (a cord)", "hi": "तानना, फैलाना"}},
+          "formation": "vi + √tan + kta",
+          "sense": {"dict": "mw", "headword": "vi-tata", "gloss": "spread out, extended"},
+          "meaning": {"en": "stretched", "hi": "तना हुआ"}
+        }
+      ],
+      "meaning": {"en": "stretched out (the cord)", "hi": "तनी हुई (डोरी)"},
+      "confidence": "high",
+      "sources": ["mw-vitata", "mw-tan", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-5"]
+    },
+    "w3": {
+      "padaccheda": [{"sa": "रश्मिः", "iast": "raśmiḥ"}, {"sa": "एषाम्", "iast": "eṣām"}, {"sa": "अधः", "iast": "adhaḥ"}],
+      "sandhi": [
+        {
+          "name": "rutva",
+          "rule": "iḥ + vowel → ir",
+          "explanation": {
+            "en": "After i, the final ḥ becomes r before the vowel of eṣām: raśmiḥ + eṣām → raśmireṣām.",
+            "hi": "'इ' के बाद अन्त का विसर्ग एषाम् के स्वर से पहले 'र्' बन जाता है: रश्मिः + एषाम् → रश्मिरेषाम्।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "रश्मि",
+          "iast": "raśmi",
+          "pos": "noun",
+          "gender": "masculine",
+          "root": {"kind": "pratipadika", "sa": "रश्मि", "iast": "raśmi"},
+          "sense": {"dict": "mw", "headword": "raśmi", "gloss": "a string, rope, cord"},
+          "meaning": {"en": "cord", "hi": "डोरी"}
+        },
+        {
+          "sa": "एषाम्",
+          "iast": "eṣām",
+          "pos": "pronoun",
+          "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+          "sense": {"dict": "mw", "headword": "idam", "gloss": "this, this here"},
+          "meaning": {"en": "of these", "hi": "इनकी"}
+        },
+        {
+          "sa": "अधः",
+          "iast": "adhaḥ",
+          "pos": "indeclinable",
+          "root": {"kind": "pratipadika", "sa": "अधस्", "iast": "adhas"},
+          "sense": {"dict": "mw", "headword": "adhas", "gloss": "below, down"},
+          "meaning": {"en": "below", "hi": "नीचे"}
+        }
+      ],
+      "meaning": {"en": "their cord (the cord of these first powers) … below", "hi": "इनकी (इन पहली शक्तियों की) डोरी … नीचे"},
+      "notes": {
+        "en": "eṣām 'of these' points back to what came before; tradition takes 'these' as ignorance, desire and action, the causes of the world named in the earlier verses. adhaḥ opens the first question of the next word: 'below, was there?'.",
+        "hi": "एषाम् 'इनकी' पीछे कही गई बातों की ओर संकेत करता है; परम्परा 'इन' को अविद्या, काम और कर्म मानती है, पिछले मन्त्रों में कहे गए संसार के कारण। अधः अगले शब्द के पहले प्रश्न को खोलता है: 'नीचे, क्या था?'।"
+      },
+      "confidence": "medium",
+      "sources": ["mw-rashmi", "mw-idam", "mw-adhas", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-5", "griffith-rv-10-129"]
+    },
+    "w4": {
+      "padaccheda": [{"sa": "स्वित्", "iast": "svit"}, {"sa": "आसी३त्", "iast": "āsī3t"}, {"sa": "उपरि", "iast": "upari"}],
+      "sandhi": [
+        {
+          "name": "jaśtva",
+          "rule": "t + vowel → d",
+          "explanation": {
+            "en": "Final t becomes d before the vowel of āsī3t: svit + āsī3t → svidāsī3t.",
+            "hi": "आसी३त् के स्वर से पहले अन्तिम 'त्' 'द्' बन जाता है: स्वित् + आसी३त् → स्विदासी३त्।"
+          }
+        },
+        {
+          "name": "jaśtva",
+          "rule": "t + vowel → d",
+          "explanation": {
+            "en": "Final t becomes d before the vowel of upari: āsī3t + upari → āsī3dupari.",
+            "hi": "उपरि के स्वर से पहले अन्तिम 'त्' 'द्' बन जाता है: आसी३त् + उपरि → आसी३दुपरि।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "स्वित्",
+          "iast": "svit",
+          "pos": "indeclinable",
+          "root": {"kind": "pratipadika", "sa": "स्वित्", "iast": "svit"},
+          "sense": {"dict": "mw", "headword": "svid", "gloss": "a particle of interrogation or inquiry or doubt"},
+          "meaning": {"en": "perhaps", "hi": "क्या"}
+        },
+        {
+          "sa": "आसी३त्",
+          "iast": "āsī3t",
+          "pos": "verb",
+          "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+          "formation": "past tense of √as, its ī held for three beats to voice a doubtful question",
+          "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+          "meaning": {"en": "was there?", "hi": "था?"}
+        },
+        {
+          "sa": "उपरि",
+          "iast": "upari",
+          "pos": "indeclinable",
+          "root": {"kind": "pratipadika", "sa": "उपरि", "iast": "upari"},
+          "sense": {"dict": "mw", "headword": "upari", "gloss": "above, upon, on, upwards"},
+          "meaning": {"en": "above", "hi": "ऊपर"}
+        }
+      ],
+      "meaning": {"en": "was there (anything), perhaps? … above", "hi": "क्या (कुछ) था? … ऊपर"},
+      "notes": {
+        "en": "The first svid āsī3t closes the question 'below, was there?'; upari opens the second, which the next word finishes. The figure 3 marks the long-held ī of a question in doubt.",
+        "hi": "पहला स्विद् आसी३त् 'नीचे, क्या था?' का प्रश्न पूरा करता है; उपरि दूसरा प्रश्न खोलता है, जिसे अगला शब्द पूरा करता है। ३ का अंक संशय भरे प्रश्न में खींचे गए 'ई' को दिखाता है।"
+      },
+      "confidence": "high",
+      "sources": ["mw-svid", "mw-as", "mw-upari", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-5"]
+    },
+    "w5": {
+      "padaccheda": [{"sa": "स्वित्", "iast": "svit"}, {"sa": "आसी३त्", "iast": "āsī3t"}],
+      "sandhi": [
+        {
+          "name": "jaśtva",
+          "rule": "t + vowel → d",
+          "explanation": {
+            "en": "Final t becomes d before the vowel of āsī3t: svit + āsī3t → svidāsī3t.",
+            "hi": "आसी३त् के स्वर से पहले अन्तिम 'त्' 'द्' बन जाता है: स्वित् + आसी३त् → स्विदासी३त्।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "स्वित्",
+          "iast": "svit",
+          "pos": "indeclinable",
+          "root": {"kind": "pratipadika", "sa": "स्वित्", "iast": "svit"},
+          "sense": {"dict": "mw", "headword": "svid", "gloss": "a particle of interrogation or inquiry or doubt"},
+          "meaning": {"en": "perhaps", "hi": "क्या"}
+        },
+        {
+          "sa": "आसी३त्",
+          "iast": "āsī3t",
+          "pos": "verb",
+          "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+          "formation": "past tense of √as, its ī held for three beats to voice a doubtful question",
+          "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+          "meaning": {"en": "was there?", "hi": "था?"}
+        }
+      ],
+      "meaning": {"en": "was there (anything), perhaps? (above)", "hi": "क्या (कुछ) था? (ऊपर)"},
+      "confidence": "high",
+      "sources": ["mw-svid", "mw-as", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-5"]
+    },
+    "w6": {
+      "padaccheda": [{"sa": "रेतोधाः", "iast": "retodhāḥ"}],
+      "sandhi": [
+        {
+          "name": "utva",
+          "rule": "aḥ + voiced consonant → o",
+          "explanation": {
+            "en": "Inside the word, retaḥ 'seed' becomes reto before the dh of dhāḥ: retaḥ + dhāḥ → retodhāḥ.",
+            "hi": "शब्द के भीतर रेतः 'बीज' धाः के 'ध' से पहले रेतो बन जाता है: रेतः + धाः → रेतोधाः।"
+          }
+        },
+        {
+          "name": "visarga-lopa",
+          "rule": "āḥ + vowel → ā",
+          "explanation": {
+            "en": "After ā, the final ḥ drops before the vowel of āsan (next word), and the two vowels stay apart: retodhāḥ + āsan → retodhā āsan.",
+            "hi": "'आ' के बाद अन्त का विसर्ग अगले शब्द (आसन्) के स्वर से पहले लुप्त हो जाता है, और दोनों स्वर अलग रहते हैं: रेतोधाः + आसन् → रेतोधा आसन्।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "रेतस्",
+          "iast": "retas",
+          "pos": "noun",
+          "gender": "neuter",
+          "root": {"kind": "pratipadika", "sa": "रेतस्", "iast": "retas"},
+          "sense": {"dict": "mw", "headword": "retas", "gloss": "seed"},
+          "meaning": {"en": "seed", "hi": "बीज"}
+        },
+        {
+          "sa": "धा",
+          "iast": "dhā",
+          "pos": "noun",
+          "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "gloss": {"en": "to put, place", "hi": "रखना"}},
+          "sense": {"dict": "mw", "headword": "dhā", "gloss": "placer, bestower, holder, supporter"},
+          "meaning": {"en": "placer", "hi": "रखने वाला"}
+        }
+      ],
+      "meaning": {"en": "placers of seed, those who set down the seed", "hi": "बीज रखने वाले"},
+      "notes": {
+        "en": "The word-by-word recitation splits it retaḥ-dhāḥ, 'seed-placers'. Tradition takes them as living beings, the ones who will carry their own deeds forward like seed.",
+        "hi": "पद-पाठ इसे रेतः-धाः, 'बीज रखने वाले', करके तोड़ता है। परम्परा इन्हें जीव मानती है, जो अपने कर्मों को बीज की तरह आगे ले जाते हैं।"
+      },
+      "confidence": "medium",
+      "sources": ["mw-retodha", "mw-retas", "mw-dha", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-5", "griffith-rv-10-129"]
+    },
+    "w7": {
+      "padaccheda": [{"sa": "आसन्", "iast": "āsan"}],
+      "components": [
+        {
+          "sa": "आसन्",
+          "iast": "āsan",
+          "pos": "verb",
+          "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+          "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+          "meaning": {"en": "there were", "hi": "थे"}
+        }
+      ],
+      "meaning": {"en": "there were (placers of seed)", "hi": "थे (बीज रखने वाले)"},
+      "confidence": "high",
+      "sources": ["mw-as", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-5"]
+    },
+    "w8": {
+      "padaccheda": [{"sa": "महिमानः", "iast": "mahimānaḥ"}],
+      "sandhi": [
+        {
+          "name": "visarga-lopa",
+          "rule": "aḥ + vowel other than a → a",
+          "explanation": {
+            "en": "The final ḥ drops before the vowel of āsant (next word), and the vowels stay apart: mahimānaḥ + āsan → mahimāna āsan.",
+            "hi": "अगले शब्द (आसन्त्) के स्वर से पहले अन्त का विसर्ग लुप्त हो जाता है, और स्वर अलग रहते हैं: महिमानः + आसन् → महिमान आसन्।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "महिमन्",
+          "iast": "mahiman",
+          "pos": "noun",
+          "gender": "masculine",
+          "root": {"kind": "pratipadika", "sa": "महिमन्", "iast": "mahiman"},
+          "sense": {"dict": "mw", "headword": "mahiman", "gloss": "greatness, might, power, majesty, glory"},
+          "meaning": {"en": "great power", "hi": "महिमा"}
+        }
+      ],
+      "meaning": {"en": "great powers", "hi": "महान शक्तियाँ"},
+      "literal": {"en": "greatnesses", "hi": "महिमाएँ"},
+      "notes": {
+        "en": "Literally 'greatnesses', used here for things that are great. Tradition takes them as the great elements, sky and the rest, which living beings will enjoy.",
+        "hi": "शब्दशः 'महिमाएँ', यहाँ महान वस्तुओं के लिए। परम्परा इन्हें आकाश आदि महाभूत मानती है, जिन्हें जीव भोगेंगे।"
+      },
+      "confidence": "medium",
+      "sources": ["mw-mahiman", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-5", "griffith-rv-10-129"]
+    },
+    "w9": {
+      "padaccheda": [{"sa": "आसन्", "iast": "āsan"}],
+      "sandhi": [
+        {
+          "name": "dhuṭ-āgama",
+          "rule": "n + s → nt + s",
+          "explanation": {
+            "en": "A t slips in between the final n and the s of svadhā (next word): āsan + svadhā → āsant svadhā.",
+            "hi": "अन्तिम 'न्' और अगले शब्द (स्वधा) के 'स' के बीच एक 'त्' आ जाता है: आसन् + स्वधा → आसन्त् स्वधा।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "आसन्",
+          "iast": "āsan",
+          "pos": "verb",
+          "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+          "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+          "meaning": {"en": "there were", "hi": "थीं"}
+        }
+      ],
+      "meaning": {"en": "there were (great powers)", "hi": "थीं (महान शक्तियाँ)"},
+      "confidence": "high",
+      "sources": ["mw-as", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-5"]
+    },
+    "w10": {
+      "padaccheda": [{"sa": "स्वधा", "iast": "svadhā"}],
+      "sandhi": [
+        {
+          "name": "prakṛtibhāva",
+          "rule": "ā + a → ā a (no joining)",
+          "explanation": {
+            "en": "The final ā does not merge with the a of avastāt (next word); the two vowels are kept apart: svadhā + avastāt → svadhā avastāt.",
+            "hi": "अन्त का 'आ' अगले शब्द (अवस्तात्) के 'अ' से नहीं मिलता; दोनों स्वर अलग रहते हैं: स्वधा + अवस्तात् → स्वधा अवस्तात्।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "स्व",
+          "iast": "sva",
+          "pos": "pronoun",
+          "root": {"kind": "pratipadika", "sa": "स्व", "iast": "sva"},
+          "meaning": {"en": "own", "hi": "अपनी"}
+        },
+        {
+          "sa": "धा",
+          "iast": "dhā",
+          "pos": "noun",
+          "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "gloss": {"en": "to hold, support", "hi": "धारण करना"}},
+          "meaning": {"en": "holding", "hi": "धारण"}
+        }
+      ],
+      "meaning": {"en": "own-power, what holds itself up by its own nature", "hi": "अपनी शक्ति, जो अपने ही स्वभाव से टिकी है"},
+      "aside": {
+        "en": "Later *svadhā* became the word called out when food is offered to the ancestors. Tradition reads it here too as food: what is eaten, set below.",
+        "hi": "आगे चलकर *स्वधा* पितरों को अन्न अर्पित करते समय बोला जाने वाला शब्द बना। परम्परा यहाँ भी इसे अन्न पढ़ती है: जो खाया जाता है, नीचे रखा।"
+      },
+      "confidence": "medium",
+      "sources": ["mw-svadha", "mw-dha", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-5", "griffith-rv-10-129"]
+    },
+    "w11": {
+      "padaccheda": [{"sa": "अवस्तात्", "iast": "avastāt"}],
+      "components": [
+        {
+          "sa": "अवस्तात्",
+          "iast": "avastāt",
+          "pos": "indeclinable",
+          "root": {"kind": "pratipadika", "sa": "अवर", "iast": "avara"},
+          "formation": "avara 'lower' + -stāt, the lower word shortened to avas-",
+          "sense": {"dict": "mw", "headword": "avastāt", "gloss": "below"},
+          "meaning": {"en": "below", "hi": "नीचे"}
+        }
+      ],
+      "meaning": {"en": "below", "hi": "नीचे"},
+      "confidence": "high",
+      "sources": ["mw-avastat", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-5"]
+    },
+    "w12": {
+      "padaccheda": [{"sa": "प्रयतिः", "iast": "prayatiḥ"}],
+      "components": [
+        {
+          "sa": "प्रयति",
+          "iast": "prayati",
+          "pos": "noun",
+          "gender": "feminine",
+          "root": {"kind": "dhatu", "sa": "यम्", "iast": "yam", "gana": 1, "prefixes": ["pra"], "gloss": {"en": "to hold out, offer", "hi": "आगे बढ़ाना, देना"}},
+          "formation": "pra + √yam + ktin (action noun)",
+          "sense": {"dict": "mw", "headword": "prayati", "gloss": "offering, gift, donation"},
+          "meaning": {"en": "giving-forth", "hi": "देने का वेग"}
+        }
+      ],
+      "meaning": {"en": "the giving-forth, a reaching out of will", "hi": "देने का वेग, इच्छा का आगे बढ़ना"},
+      "confidence": "medium",
+      "sources": ["mw-prayati", "mw-yam", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-5", "griffith-rv-10-129"]
+    },
+    "w13": {
+      "padaccheda": [{"sa": "परस्तात्", "iast": "parastāt"}],
+      "components": [
+        {
+          "sa": "परस्तात्",
+          "iast": "parastāt",
+          "pos": "indeclinable",
+          "root": {"kind": "pratipadika", "sa": "पर", "iast": "para"},
+          "formation": "para 'higher' + -stāt",
+          "sense": {"dict": "mw", "headword": "parastāt", "gloss": "beyond, above"},
+          "meaning": {"en": "above", "hi": "ऊपर"}
+        }
+      ],
+      "meaning": {"en": "above", "hi": "ऊपर"},
+      "confidence": "high",
+      "sources": ["mw-parastat", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-5"]
+    }
+  },
+  "review": {
+    "status": "ai_draft",
+    "history": [{"date": "2026-12-09", "by": "ai", "action": "Drafted from evidence pack."}]
+  }
+}

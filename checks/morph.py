@@ -483,7 +483,8 @@ def nesting(ctx, doc, verse):
 
 
 def _nasal(s):
-    return re.sub(r"[ṅñṇnm](?=[kgcjṭḍtdpbṅñṇnm])", "ṃ", s)
+    # m before a semivowel, sibilant or h is also written ṃ (8.3.23): sam + vṛt → "saṃvṛt".
+    return re.sub(r"m(?=[yrlvśṣsh])", "ṃ", re.sub(r"[ṅñṇnm](?=[kgcjṭḍtdpbṅñṇnm])", "ṃ", s))
 
 
 @check("T2.10", "Analyser agreement", tier=2, method="TOOL", severity="major")

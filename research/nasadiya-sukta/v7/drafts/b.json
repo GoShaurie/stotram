@@ -1,0 +1,682 @@
+{
+ "id": "v7",
+ "number": 7,
+ "kind": "verse",
+ "meter": "trishtubh",
+ "concepts": ["who-knows"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "इयं", "iast": "iyaṃ"},
+    {"id": "w2", "text": "विसृष्टिर्यत", "iast": "visṛṣṭiryata"},
+    {"id": "w3", "text": "आबभूव", "iast": "ābabhūva"},
+    {"id": "w4", "text": "यदि", "iast": "yadi"},
+    {"id": "w5", "text": "वा", "iast": "vā"},
+    {"id": "w6", "text": "दधे", "iast": "dadhe"},
+    {"id": "w7", "text": "यदि", "iast": "yadi"},
+    {"id": "w8", "text": "वा", "iast": "vā"},
+    {"id": "w9", "text": "न", "iast": "na"}
+   ],
+   "end": "।",
+   "pada_count": 2,
+   "meter_irregular": "Pāda b (yadi vā dadhe yadi vā na) has only 9 syllables in every witness; the hymn's last verse leaves it short."
+  },
+  {
+   "words": [
+    {"id": "w10", "text": "यो", "iast": "yo"},
+    {"id": "w11", "text": "अस्याध्यक्षः", "iast": "asyādhyakṣaḥ"},
+    {"id": "w12", "text": "परमे", "iast": "parame"},
+    {"id": "w13", "text": "व्योमन्त्", "iast": "vyomant"},
+    {"id": "w14", "text": "सो", "iast": "so"},
+    {"id": "w15", "text": "अङ्ग", "iast": "aṅga"},
+    {"id": "w16", "text": "वेद", "iast": "veda"},
+    {"id": "w17", "text": "यदि", "iast": "yadi"},
+    {"id": "w18", "text": "वा", "iast": "vā"},
+    {"id": "w19", "text": "न", "iast": "na"},
+    {"id": "w20", "text": "वेद", "iast": "veda"}
+   ],
+   "end": "॥ ७ ॥",
+   "pada_count": 2,
+   "meter_irregular": "Pāda c (yo asyādhyakṣaḥ parame vyoman) has 10 written syllables; it scans as 11 when vyoman is sounded vi-oman, as Vedic recitation allows."
+  }
+ ],
+ "compounds": {},
+ "padas": [
+  {
+   "id": "p1", "words": ["w1"], "sa": "इयम्", "iast": "iyam",
+   "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa", "head": "p2"
+  },
+  {
+   "id": "p2", "words": ["w2"], "sa": "विसृष्टिः", "iast": "visṛṣṭiḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "विसृष्टि", "iast": "visṛṣṭi"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "p4"
+  },
+  {
+   "id": "p3", "words": ["w2"], "sa": "यतः", "iast": "yataḥ",
+   "morph": {"type": "avyaya"},
+   "role": "kriyā-viśeṣaṇa", "head": "p4"
+  },
+  {
+   "id": "p4", "words": ["w3"], "sa": "आबभूव", "iast": "ābabhūva",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": ["ā"], "lakara": "liṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null
+  },
+  {"id": "p5", "words": ["w4"], "sa": "यदि", "iast": "yadi", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p6", "words": ["w5"], "sa": "वा", "iast": "vā", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p7", "words": ["w6"], "sa": "दधे", "iast": "dadhe",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "धा", "iast": "dhā", "gana": 3}, "prefixes": [], "lakara": "liṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "ātmanepada"},
+   "role": "kriyā", "head": null
+  },
+  {"id": "p8", "words": ["w7"], "sa": "यदि", "iast": "yadi", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p9", "words": ["w8"], "sa": "वा", "iast": "vā", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p10", "words": ["w9"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p11", "words": ["w10"], "sa": "यः", "iast": "yaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "x3"
+  },
+  {
+   "id": "p12", "words": ["w11"], "sa": "अस्य", "iast": "asya",
+   "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "neuter", "case": "genitive", "number": "singular"},
+   "role": "sambandha", "head": "p13"
+  },
+  {
+   "id": "p13", "words": ["w11"], "sa": "अध्यक्षः", "iast": "adhyakṣaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "अध्यक्ष", "iast": "adhyakṣa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa", "head": "p11"
+  },
+  {
+   "id": "p14", "words": ["w12"], "sa": "परमे", "iast": "parame",
+   "morph": {"type": "subanta", "stem": {"sa": "परम", "iast": "parama"}, "gender": "neuter", "case": "locative", "number": "singular"},
+   "role": "viśeṣaṇa", "head": "p15"
+  },
+  {
+   "id": "p15", "words": ["w13"], "sa": "व्योमन्", "iast": "vyoman",
+   "morph": {"type": "subanta", "stem": {"sa": "व्योमन्", "iast": "vyoman"}, "gender": "neuter", "case": "locative", "number": "singular"},
+   "role": "adhikaraṇa", "head": "x3",
+   "irregular": {"note": "Vedic locative with the ending dropped (vyoman for vyomani or vyomni); the padapāṭha reads विऽओमन् and the traditional commentary says 'सप्तम्या लुक्। न ङिसंबुद्ध्योः इति नलोपप्रतिषेधः'."}
+  },
+  {
+   "id": "p16", "words": ["w14"], "sa": "सः", "iast": "saḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "p18"
+  },
+  {"id": "p17", "words": ["w15"], "sa": "अङ्ग", "iast": "aṅga", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p18", "words": ["w16"], "sa": "वेद", "iast": "veda",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "विद्", "iast": "vid", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null
+  },
+  {"id": "p19", "words": ["w17"], "sa": "यदि", "iast": "yadi", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p20", "words": ["w18"], "sa": "वा", "iast": "vā", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p21", "words": ["w19"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p22", "words": ["w20"], "sa": "वेद", "iast": "veda",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "विद्", "iast": "vid", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1", "sa": "एषः", "iast": "eṣaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "एतद्", "iast": "etad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "p7",
+   "meaning": {"en": "he, i.e. the one from whom this creation came", "hi": "वह, अर्थात् जिससे यह सृष्टि निकली"}
+  },
+  {
+   "id": "x2", "sa": "ताम्", "iast": "tām",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "feminine", "case": "accusative", "number": "singular"},
+   "role": "karma", "head": "p7",
+   "meaning": {"en": "it, i.e. this creation", "hi": "इसे, अर्थात् इस सृष्टि को"}
+  },
+  {
+   "id": "x3", "sa": "अस्ति", "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null,
+   "meaning": {"en": "is", "hi": "है"}
+  }
+ ],
+ "anvaya": ["p1", "p2", "p3", "p4", "p5", "p6", "x1", "x2", "p7", "p8", "p9", "p10", "p11", "p12", "p13", "p14", "p15", "x3", "p16", "p17", "p18", "p19", "p20", "p21", "p22"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "From where"},
+     {"refs": ["w1"], "text": "this"},
+     {"refs": ["w2"], "text": "creation"},
+     {"refs": ["w3"], "text": "came into being,"},
+     {"refs": ["w4", "w5"], "text": "whether"},
+     {"refs": ["x1"], "text": "he"},
+     {"refs": ["w6"], "text": "made"},
+     {"refs": ["x2"], "text": "it"},
+     {"refs": ["w7", "w8"], "text": "or"},
+     {"refs": ["w9"], "text": "not:"}
+    ],
+    [
+     {"refs": ["w10"], "text": "he who"},
+     {"refs": ["x3"], "text": "is"},
+     {"refs": ["w11"], "text": "its overseer"},
+     {"refs": ["w12"], "text": "in the highest"},
+     {"refs": ["w13"], "text": "heaven,"},
+     {"refs": ["w14"], "text": "he"},
+     {"refs": ["w15"], "text": "surely"},
+     {"refs": ["w16"], "text": "knows,"},
+     {"refs": ["w17", "w18"], "text": "or perhaps"},
+     {"refs": ["w14"], "text": "he"},
+     {"refs": ["w19", "w20"], "text": "does not know."}
+    ]
+   ],
+   "bhavartha": "Where did this creation come from? Was it made, or not? The one who watches over it from the highest heaven surely knows. Or perhaps even he does not know."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "यह"},
+     {"refs": ["w2"], "text": "सृष्टि"},
+     {"refs": ["w2"], "text": "जहाँ से"},
+     {"refs": ["w3"], "text": "प्रकट हुई,"},
+     {"refs": ["w4", "w5"], "text": "चाहे"},
+     {"refs": ["x1"], "text": "उसने"},
+     {"refs": ["x2"], "text": "इसे"},
+     {"refs": ["w6"], "text": "रचा"},
+     {"refs": ["w7", "w8"], "text": "या"},
+     {"refs": ["w9"], "text": "नहीं,"}
+    ],
+    [
+     {"refs": ["w10"], "text": "जो"},
+     {"refs": ["w12"], "text": "परम"},
+     {"refs": ["w13"], "text": "आकाश में"},
+     {"refs": ["w11"], "text": "इसका अध्यक्ष"},
+     {"refs": ["x3"], "text": "है,"},
+     {"refs": ["w14"], "text": "वह"},
+     {"refs": ["w15"], "text": "निश्चय ही"},
+     {"refs": ["w16"], "text": "जानता है,"},
+     {"refs": ["w17", "w18"], "text": "या शायद"},
+     {"refs": ["w19", "w20"], "text": "नहीं जानता।"}
+    ]
+   ],
+   "bhavartha": "यह सृष्टि कहाँ से आई? क्या इसे रचा गया, या नहीं? जो परम आकाश से इस पर दृष्टि रखता है, वह निश्चय ही जानता है। या शायद वह भी नहीं जानता।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w4", "w5", "w6", "w7", "w8", "w9"],
+   "kind": "theology",
+   "body": {
+    "en": "*Dadhe* is a verb of placing, and here it can carry two senses. It can mean 'made': whether he set this world in place, or did not. Or it can mean 'holds': whether he keeps it up, or does not. Tradition reads it both ways. In the first, the doubt is only a way of speaking, for he surely made it. In the second, the one the world came from is also the one who holds it, and no one else could.",
+    "hi": "*दधे* रखने की क्रिया है, और यहाँ इसके दो अर्थ बनते हैं। एक, 'रचा': उसने इस जगत् को स्थापित किया या नहीं। दूसरा, 'धारण करता है': वह इसे थामे रखता है या नहीं। परम्परा दोनों अर्थ लेती है। पहले में यह संदेह केवल कहने का ढंग है, क्योंकि रचा तो उसी ने है। दूसरे में जिससे जगत् निकला, वही उसे थामे भी है, और कोई दूसरा थाम नहीं सकता।"
+   },
+   "citations": [
+    {"source": "mw-dha", "locator": "MW dhā, p. 513,2", "quote": "to make, produce, generate, create"},
+    {"source": "mw-dha", "locator": "MW dhā, p. 513,2", "quote": "to seize, take hold of, hold, bear, support"},
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.7, Sāyaṇa bhāṣya", "quote": "यदि धारयेदीश्वर एव धारयेन्नान्य इत्यर्थः"},
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.7, Sāyaṇa bhāṣya", "quote": "विदधे इदं जगत् ससर्ज यदि वा न ससर्ज । असंदिग्धे संदिग्धवचनमेतच्छास्त्राणि"},
+    {"source": "wisdomlib-rv-10-129-7", "locator": "RV 10.129.7, English translation", "quote": "he may uphold it, or he may not (no one else can)"},
+    {"source": "griffith-rv-10-129", "locator": "Book 10, Hymn 129, verse 7", "quote": "whether he formed it all or did not form it"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w10", "w11", "w12", "w13"],
+   "kind": "theology",
+   "body": {
+    "en": "Who is this overseer? The verse gives no name. *Adhy-akṣa* is the one whose eye is over something, and he watches from *parame vyoman*, the highest, farthest heaven. Tradition hears more in that heaven: clear as open space and lit by its own light. And the overseer rests in nothing but himself, as the Chāndogya Upaniṣad puts it: 'in his own greatness'.",
+    "hi": "यह अध्यक्ष कौन है? श्लोक कोई नाम नहीं देता। *अधि-अक्ष* वह है जिसकी आँख किसी के ऊपर रहती है, और वह *परमे व्योमन्*, सबसे ऊँचे, सबसे दूर के आकाश से देखता है। परम्परा उस आकाश में और भी अर्थ सुनती है: वह खुले आकाश-सा निर्मल है और अपने ही प्रकाश से चमकता है। और वह अध्यक्ष किसी और पर नहीं, अपने आप में टिका है, जैसा छान्दोग्य उपनिषद् कहता है: 'अपनी ही महिमा में'।"
+   },
+   "citations": [
+    {"source": "mw-adhyaksha", "locator": "MW adhyakṣa, p. 23,1", "quote": "an inspector, superintendent"},
+    {"source": "mw-aksha", "locator": "MW akṣa, p. 3,2", "quote": "an organ of sense"},
+    {"source": "mw-parama", "locator": "MW parama, p. 588,1", "quote": "most distant, remotest, extreme"},
+    {"source": "mw-vyoman", "locator": "MW vyoman, p. 1041,2", "quote": "heaven, sky, atmosphere, air"},
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.7, Sāyaṇa bhāṣya", "quote": "आकाशवन्निर्मले स्वप्रकाशे"},
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.7, Sāyaṇa bhāṣya", "quote": "स भगवः कस्मिन् प्रतिष्ठित इति स्वे महिम्नि"},
+    {"source": "griffith-rv-10-129", "locator": "Book 10, Hymn 129, verse 7", "quote": "Whose eye controls this world in highest heaven"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a3",
+   "refs": ["w14", "w15", "w16", "w17", "w18", "w19", "w20"],
+   "kind": "theology",
+   "body": {
+    "en": "The hymn ends on a doubt. 'He surely knows', and then: 'or perhaps he does not know.' [The questions began in the first verse](#v1-a2), and even the one watching from the highest heaven is not promised the answer. Tradition reads it more gently: if even he might not know, who else could? Only the all-knowing Lord knows how the world came to be. The words themselves leave the question open.",
+    "hi": "सूक्त एक संदेह पर समाप्त होता है। 'वह निश्चय ही जानता है', और फिर: 'या शायद नहीं जानता।' [प्रश्न पहले ही मन्त्र से शुरू हुए थे](#v1-a2), और परम आकाश से देखने वाले के बारे में भी यह पक्का नहीं कहा जाता कि वह उत्तर जानता है। परम्परा इसे नरमी से पढ़ती है: यदि वह भी न जाने, तो और कौन जानेगा? सृष्टि कैसे हुई, यह केवल सर्वज्ञ ईश्वर जानता है। पर शब्द स्वयं प्रश्न खुला छोड़ देते हैं।"
+   },
+   "citations": [
+    {"source": "mw-anga", "locator": "MW aṅga, p. 7,2", "quote": "indeed, true"},
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.7, Sāyaṇa bhāṣya", "quote": "को नाम अन्यो जानीयात् । सर्वज्ञ ईश्वर एव तां सृष्टिं जानीयात् नान्य इत्यर्थः"},
+    {"source": "wisdomlib-rv-10-129-7", "locator": "RV 10.129.7, English translation", "quote": "he assuredly knows, or if he knows not (no one else does)"},
+    {"source": "griffith-rv-10-129", "locator": "Book 10, Hymn 129, verse 7", "quote": "he verily knows it, or perhaps he knows not"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "इयम्", "iast": "iyam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m is written as anusvāra (ṃ) before the v of visṛṣṭiḥ (next word): iyam → iyaṃ.",
+      "hi": "अगले शब्द (विसृष्टिः) के 'व' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: इयम् → इयं।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "इदम्",
+     "iast": "idam",
+     "pos": "pronoun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+     "sense": {"dict": "mw", "headword": "idam", "gloss": "this, this here, referring to something near the speaker"},
+     "meaning": {"en": "this", "hi": "यह"}
+    }
+   ],
+   "meaning": {"en": "this (creation)", "hi": "यह (सृष्टि)"},
+   "confidence": "high",
+   "sources": ["mw-idam", "mw-iyam", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-7"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "विसृष्टिः", "iast": "visṛṣṭiḥ"}, {"sa": "यतः", "iast": "yataḥ"}],
+   "sandhi": [
+    {
+     "name": "rutva",
+     "rule": "iḥ + voiced consonant → ir",
+     "explanation": {
+      "en": "The final ḥ after i becomes r before the y of yataḥ: visṛṣṭiḥ + yataḥ → visṛṣṭiryataḥ.",
+      "hi": "'इ' के बाद का अन्तिम विसर्ग आगे के 'य' (यतः) से पहले 'र्' बन जाता है: विसृष्टिः + यतः → विसृष्टिर्यतः।"
+     }
+    },
+    {
+     "name": "visarga-lopa",
+     "rule": "aḥ + vowel other than a → a (gap kept)",
+     "explanation": {
+      "en": "The final ḥ of yataḥ drops before the ā of ābabhūva (next word), and the two vowels stay apart: yataḥ + ābabhūva → yata ābabhūva.",
+      "hi": "यतः का अन्तिम विसर्ग आगे के 'आ' (आबभूव) से पहले लुप्त हो जाता है, और दोनों स्वर अलग ही रहते हैं: यतः + आबभूव → यत आबभूव।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "विसृष्टि",
+     "iast": "visṛṣṭi",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "dhatu", "sa": "सृज्", "iast": "sṛj", "gana": 6, "prefixes": ["vi"], "gloss": {"en": "to let go, to send forth", "hi": "छोड़ना, बहा देना"}},
+     "formation": "vi + √sṛj + ktin (action noun)",
+     "sense": {"dict": "mw", "headword": "visṛṣṭi", "gloss": "letting go, allowing to flow, discharge; creation, production"},
+     "meaning": {"en": "creation", "hi": "सृष्टि"}
+    },
+    {
+     "sa": "यतस्",
+     "iast": "yatas",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+     "formation": "yad + tasil ('from which')",
+     "sense": {"dict": "mw", "headword": "yatas", "gloss": "from which or what, whence"},
+     "meaning": {"en": "from where", "hi": "जहाँ से"}
+    }
+   ],
+   "meaning": {"en": "creation … from where", "hi": "सृष्टि … जहाँ से"},
+   "aside": {
+    "en": "*Vi-sṛṣṭi* comes from *sṛj*, 'to let go, set flowing'. The world is pictured as something let loose and poured out in many forms, not put together piece by piece.",
+    "hi": "*वि-सृष्टि* *सृज्* से बना है, 'छोड़ना, बहा देना'। जगत् को ऐसी चीज़ की तरह देखा गया है जो छोड़ी गई और अनेक रूपों में बह निकली, टुकड़ा-टुकड़ा जोड़ी नहीं गई।"
+   },
+   "notes": {
+    "en": "Two words joined in the text: visṛṣṭiḥ 'creation' and yataḥ 'from where'. visṛṣṭi is the 'letting go' of the world; the traditional commentary takes it as creation in many forms, mountains, rivers and seas. yataḥ is 'from which', the source the world came out of.",
+    "hi": "पाठ में दो शब्द जुड़े हैं: विसृष्टिः 'सृष्टि' और यतः 'जहाँ से'। विसृष्टि जगत् का 'छोड़ा जाना' है; परम्परागत भाष्य इसे पर्वत, नदी, समुद्र आदि अनेक रूपों वाली सृष्टि मानता है। यतः 'जिससे', वह स्रोत जिससे जगत् निकला।"
+   },
+   "confidence": "high",
+   "sources": ["mw-visrshti", "mw-yatas", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-7", "griffith-rv-10-129"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "आबभूव", "iast": "ābabhūva"}],
+   "components": [
+    {
+     "sa": "आबभूव",
+     "iast": "ābabhūva",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to come into being", "hi": "उत्पन्न होना"}},
+     "sense": {"dict": "mw", "headword": "ābhū", "gloss": "to originate, be produced, begin to exist"},
+     "meaning": {"en": "came into being", "hi": "उत्पन्न हुई"}
+    }
+   ],
+   "meaning": {"en": "came into being", "hi": "प्रकट हुई, उत्पन्न हुई"},
+   "notes": {
+    "en": "ā + bhū, 'to come to be', in the form used for something that happened long ago, before anyone could see it.",
+    "hi": "आ + भू, 'उत्पन्न होना', उस रूप में जो बहुत पहले घटी, बिना देखी बात के लिए आता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-aabhuu", "mw-bhu", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-7"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "यदि", "iast": "yadi"}],
+   "components": [
+    {
+     "sa": "यदि",
+     "iast": "yadi",
+     "pos": "indeclinable",
+     "sense": {"dict": "mw", "headword": "yadi", "gloss": "if, in case that; yadi vā — na vā, whether — or not"},
+     "meaning": {"en": "whether", "hi": "चाहे"}
+    }
+   ],
+   "meaning": {"en": "whether", "hi": "चाहे"},
+   "literal": {"en": "if", "hi": "यदि"},
+   "notes": {
+    "en": "yadi vā … yadi vā na: 'whether … or not'. The pair frames the question of whether he made the world.",
+    "hi": "यदि वा … यदि वा न: 'चाहे … या नहीं'। यह जोड़ा इस प्रश्न को बाँधता है कि उसने जगत् रचा या नहीं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-yadi", "mw-va", "griffith-rv-10-129"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "वा", "iast": "vā"}],
+   "components": [{"sa": "वा", "iast": "vā", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "vā", "gloss": "or"}, "meaning": {"en": "or", "hi": "अथवा"}}],
+   "meaning": {"en": "or (with yadi: 'whether')", "hi": "अथवा (यदि के साथ: 'चाहे')"},
+   "confidence": "high",
+   "sources": ["mw-va", "mw-yadi", "griffith-rv-10-129"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "दधे", "iast": "dadhe"}],
+   "components": [
+    {
+     "sa": "दधे",
+     "iast": "dadhe",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "धा", "iast": "dhā", "gana": 3, "gloss": {"en": "to place, to make", "hi": "रखना, रचना"}},
+     "sense": {"dict": "mw", "headword": "dhā", "gloss": "to put, place, set; to make, produce, create; to hold, support"},
+     "meaning": {"en": "made", "hi": "रचा"}
+    }
+   ],
+   "meaning": {"en": "(he) made (it), set (it) in place, i.e. this creation", "hi": "(उसने) (इसे) रचा, स्थापित किया, अर्थात् इस सृष्टि को"},
+   "notes": {
+    "en": "dhā 'to place' in the past form. Its subject and object are not spoken: he (the one from whom the world came) and it (this creation). The same form can also be read 'holds, upholds'.",
+    "hi": "धा 'रखना' का भूतकाल रूप। इसके कर्ता और कर्म कहे नहीं गए: वह (जिससे जगत् निकला) और इसे (इस सृष्टि को)। यही रूप 'धारण करता है' भी पढ़ा जा सकता है।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "upholds (it)", "hi": "(इसे) धारण करता है"},
+     "note": "wikisource-rv-10-129-sayana first glosses दधे as धारयति (upholds), then as विदधे … ससर्ज (made); wisdomlib-rv-10-129-7 (Wilson): 'he may uphold it'; griffith-rv-10-129: 'whether he formed it all'."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-dha", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-7", "griffith-rv-10-129"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "यदि", "iast": "yadi"}],
+   "components": [
+    {
+     "sa": "यदि",
+     "iast": "yadi",
+     "pos": "indeclinable",
+     "sense": {"dict": "mw", "headword": "yadi", "gloss": "if, in case that; yadi vā — na vā, whether — or not"},
+     "meaning": {"en": "if", "hi": "यदि"}
+    }
+   ],
+   "meaning": {"en": "if (with vā: 'or')", "hi": "यदि (वा के साथ: 'या')"},
+   "confidence": "high",
+   "sources": ["mw-yadi", "mw-va", "griffith-rv-10-129"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "वा", "iast": "vā"}],
+   "components": [{"sa": "वा", "iast": "vā", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "vā", "gloss": "or"}, "meaning": {"en": "or", "hi": "अथवा"}}],
+   "meaning": {"en": "or", "hi": "या"},
+   "confidence": "high",
+   "sources": ["mw-va", "mw-yadi", "griffith-rv-10-129"]
+  },
+  "w9": {
+   "padaccheda": [{"sa": "न", "iast": "na"}],
+   "components": [{"sa": "न", "iast": "na", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"}, "meaning": {"en": "not", "hi": "नहीं"}}],
+   "meaning": {"en": "not (did not make it)", "hi": "नहीं (नहीं रचा)"},
+   "notes": {
+    "en": "The verb is not repeated: 'or not' means 'or did not make it'.",
+    "hi": "क्रिया दोहराई नहीं गई: 'या नहीं' का अर्थ है 'या नहीं रचा'।"
+   },
+   "confidence": "high",
+   "sources": ["mw-na", "mw-yadi", "griffith-rv-10-129"]
+  },
+  "w10": {
+   "padaccheda": [{"sa": "यः", "iast": "yaḥ"}],
+   "sandhi": [
+    {
+     "name": "utva",
+     "rule": "aḥ + a → o a",
+     "explanation": {
+      "en": "The ending aḥ becomes o before the a of asya (next word), and in Vedic recitation that a is kept, not swallowed: yaḥ + asya → yo asya.",
+      "hi": "'अः' आगे के 'अ' (अस्य) से पहले 'ओ' बन जाता है, और वैदिक पाठ में वह 'अ' बना रहता है, लुप्त नहीं होता: यः + अस्य → यो अस्य।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "यद्",
+     "iast": "yad",
+     "pos": "pronoun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+     "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what, whichever, whatever"},
+     "meaning": {"en": "who", "hi": "जो"}
+    }
+   ],
+   "meaning": {"en": "he who, i.e. the overseer", "hi": "जो, अर्थात् वह अध्यक्ष"},
+   "confidence": "high",
+   "sources": ["mw-yad", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-7"]
+  },
+  "w11": {
+   "padaccheda": [{"sa": "अस्य", "iast": "asya"}, {"sa": "अध्यक्षः", "iast": "adhyakṣaḥ"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + a → ā",
+     "explanation": {
+      "en": "The final a of asya and the first a of adhyakṣaḥ merge into one long ā: asya + adhyakṣaḥ → asyādhyakṣaḥ.",
+      "hi": "अस्य का अन्तिम 'अ' और अध्यक्षः का पहला 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: अस्य + अध्यक्षः → अस्याध्यक्षः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "इदम्",
+     "iast": "idam",
+     "pos": "pronoun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+     "sense": {"dict": "mw", "headword": "idam", "gloss": "this, this here"},
+     "meaning": {"en": "its", "hi": "इसका"}
+    },
+    {
+     "sa": "अध्यक्ष",
+     "iast": "adhyakṣa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "अध्यक्ष", "iast": "adhyakṣa"},
+     "formation": "adhi ('over') + akṣa ('organ of sense, eye')",
+     "sense": {"dict": "mw", "headword": "adhyakṣa", "gloss": "an eye-witness; an inspector, superintendent"},
+     "meaning": {"en": "overseer", "hi": "अध्यक्ष"}
+    }
+   ],
+   "meaning": {"en": "its overseer, the one who watches over this world", "hi": "इसका अध्यक्ष, इस जगत् पर दृष्टि रखने वाला"},
+   "notes": {
+    "en": "asya 'of this' points to the world that came forth; adhyakṣa is the one who keeps watch over it (the padapāṭha splits it adhi-akṣaḥ). The verse does not name him.",
+    "hi": "अस्य 'इसका' उस जगत् की ओर संकेत है जो प्रकट हुआ; अध्यक्ष वह है जो उस पर दृष्टि रखता है (पदपाठ इसे अधि-अक्षः तोड़ता है)। श्लोक उसका नाम नहीं लेता।"
+   },
+   "confidence": "high",
+   "sources": ["mw-adhyaksha", "mw-idam", "mw-aksha", "mw-adhi", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-7", "griffith-rv-10-129"]
+  },
+  "w12": {
+   "padaccheda": [{"sa": "परमे", "iast": "parame"}],
+   "components": [
+    {
+     "sa": "परम",
+     "iast": "parama",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "परम", "iast": "parama"},
+     "sense": {"dict": "mw", "headword": "parama", "gloss": "most distant, remotest; chief, highest"},
+     "meaning": {"en": "highest", "hi": "परम"}
+    }
+   ],
+   "meaning": {"en": "in the highest, farthest (heaven)", "hi": "परम, सबसे ऊँचे (आकाश में)"},
+   "confidence": "high",
+   "sources": ["mw-parama", "mw-parame", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-7", "griffith-rv-10-129"]
+  },
+  "w13": {
+   "padaccheda": [{"sa": "व्योमन्", "iast": "vyoman"}],
+   "sandhi": [
+    {
+     "name": "dhuṭ",
+     "rule": "n + s → nt s",
+     "explanation": {
+      "en": "Before the s of so (saḥ, next word), a t may be slipped in after a final n: vyoman + so → vyomant so. Some witnesses write vyoman so without it.",
+      "hi": "आगे के 'स' (सो, यानी सः) से पहले अन्तिम 'न्' के बाद 'त्' जुड़ सकता है: व्योमन् + सो → व्योमन्त्सो। कुछ प्रतियों में यह 'त्' नहीं है: व्योमन् सो।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "व्योमन्",
+     "iast": "vyoman",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "व्योमन्", "iast": "vyoman"},
+     "sense": {"dict": "mw", "headword": "vyoman", "gloss": "heaven, sky, atmosphere, air"},
+     "meaning": {"en": "heaven", "hi": "आकाश"}
+    }
+   ],
+   "meaning": {"en": "in heaven, in the sky", "hi": "आकाश में"},
+   "notes": {
+    "en": "vyoman means 'in heaven' without its usual ending, an old Vedic habit (vyoman for vyomani), as with śarman in the first verse. For the meter it is sounded in three syllables, vi-oman, as the padapāṭha writes it.",
+    "hi": "व्योमन् का अर्थ 'आकाश में' है, सामान्य अन्त-प्रत्यय के बिना, जो वैदिक भाषा की पुरानी आदत है (व्योमनि की जगह व्योमन्), जैसे पहले मन्त्र में शर्मन्। छन्द के लिए इसे तीन अक्षरों में वि-ओमन् बोला जाता है, जैसा पदपाठ लिखता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-vyoman", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-7", "lrc-rv-metrically-restored", "gretil-rv-aufrecht"]
+  },
+  "w14": {
+   "padaccheda": [{"sa": "सः", "iast": "saḥ"}],
+   "sandhi": [
+    {
+     "name": "utva",
+     "rule": "aḥ + a → o a",
+     "explanation": {
+      "en": "saḥ becomes so before the a of aṅga (next word), and in Vedic recitation that a is kept, not swallowed: saḥ + aṅga → so aṅga.",
+      "hi": "सः आगे के 'अ' (अङ्ग) से पहले 'सो' बन जाता है, और वैदिक पाठ में वह 'अ' बना रहता है: सः + अङ्ग → सो अङ्ग।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "तद्",
+     "iast": "tad",
+     "pos": "pronoun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+     "sense": {"dict": "mw", "headword": "tad", "gloss": "he, she, it, that, this"},
+     "meaning": {"en": "he", "hi": "वह"}
+    }
+   ],
+   "meaning": {"en": "he, i.e. that overseer", "hi": "वह, अर्थात् वही अध्यक्ष"},
+   "confidence": "high",
+   "sources": ["mw-tad", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-7", "griffith-rv-10-129"]
+  },
+  "w15": {
+   "padaccheda": [{"sa": "अङ्ग", "iast": "aṅga"}],
+   "components": [
+    {
+     "sa": "अङ्ग",
+     "iast": "aṅga",
+     "pos": "indeclinable",
+     "sense": {"dict": "mw", "headword": "aṅga", "gloss": "a particle implying attention or assent; indeed, true"},
+     "meaning": {"en": "surely", "hi": "निश्चय ही"}
+    }
+   ],
+   "meaning": {"en": "surely, indeed", "hi": "निश्चय ही, अवश्य"},
+   "notes": {
+    "en": "A small word of emphasis, not the noun aṅga 'limb'. The traditional commentary glosses it as 'as is well known'.",
+    "hi": "ज़ोर देने वाला छोटा शब्द, 'अंग' (शरीर का भाग) वाला संज्ञा-शब्द नहीं। परम्परागत भाष्य इसका अर्थ 'प्रसिद्ध है' देता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-anga", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-7", "griffith-rv-10-129"]
+  },
+  "w16": {
+   "padaccheda": [{"sa": "वेद", "iast": "veda"}],
+   "components": [
+    {
+     "sa": "वेद",
+     "iast": "veda",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 2, "gloss": {"en": "to know", "hi": "जानना"}},
+     "sense": {"dict": "mw", "headword": "vid", "gloss": "to know, understand, perceive"},
+     "meaning": {"en": "knows", "hi": "जानता है"}
+    }
+   ],
+   "meaning": {"en": "knows", "hi": "जानता है"},
+   "notes": {
+    "en": "veda is an old form of vid 'to know' that means 'knows' now, though it is shaped like a past form. Not the noun Veda.",
+    "hi": "वेद 'विद्' (जानना) का पुराना रूप है, जिसका अर्थ वर्तमान में 'जानता है' है, भले ही यह भूतकाल जैसा दिखता है। यहाँ यह 'वेद' ग्रन्थ नहीं है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-vid", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-7", "griffith-rv-10-129"]
+  },
+  "w17": {
+   "padaccheda": [{"sa": "यदि", "iast": "yadi"}],
+   "components": [
+    {
+     "sa": "यदि",
+     "iast": "yadi",
+     "pos": "indeclinable",
+     "sense": {"dict": "mw", "headword": "yadi", "gloss": "if, in case that; yadi vā — na vā, whether — or not"},
+     "meaning": {"en": "if", "hi": "यदि"}
+    }
+   ],
+   "meaning": {"en": "if (with vā: 'or perhaps')", "hi": "यदि (वा के साथ: 'या शायद')"},
+   "confidence": "high",
+   "sources": ["mw-yadi", "mw-va", "griffith-rv-10-129"]
+  },
+  "w18": {
+   "padaccheda": [{"sa": "वा", "iast": "vā"}],
+   "components": [{"sa": "वा", "iast": "vā", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "vā", "gloss": "or"}, "meaning": {"en": "or", "hi": "अथवा"}}],
+   "meaning": {"en": "or", "hi": "या"},
+   "confidence": "high",
+   "sources": ["mw-va", "mw-yadi", "griffith-rv-10-129"]
+  },
+  "w19": {
+   "padaccheda": [{"sa": "न", "iast": "na"}],
+   "components": [{"sa": "न", "iast": "na", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"}, "meaning": {"en": "not", "hi": "नहीं"}}],
+   "meaning": {"en": "not", "hi": "नहीं"},
+   "confidence": "high",
+   "sources": ["mw-na", "wisdomlib-rv-10-129-7", "griffith-rv-10-129"]
+  },
+  "w20": {
+   "padaccheda": [{"sa": "वेद", "iast": "veda"}],
+   "components": [
+    {
+     "sa": "वेद",
+     "iast": "veda",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 2, "gloss": {"en": "to know", "hi": "जानना"}},
+     "sense": {"dict": "mw", "headword": "vid", "gloss": "to know, understand, perceive"},
+     "meaning": {"en": "knows", "hi": "जानता"}
+    }
+   ],
+   "meaning": {"en": "(does not) know, i.e. that overseer", "hi": "(नहीं) जानता, अर्थात् वह अध्यक्ष"},
+   "confidence": "high",
+   "sources": ["mw-vid", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-7", "griffith-rv-10-129"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-09", "by": "ai", "action": "Drafted from evidence pack."}]},
+ "_new_concepts": {
+  "who-knows": {
+   "name": {"en": "Who knows?", "hi": "कौन जानता है?"},
+   "description": {
+    "en": "The hymn's last question: where did the world come from, and can anyone know? It closes without an answer: even the one who watches from the highest heaven surely knows, or perhaps does not.",
+    "hi": "सूक्त का अन्तिम प्रश्न: जगत् कहाँ से आया, और क्या कोई इसे जान सकता है? सूक्त उत्तर दिए बिना समाप्त होता है: परम आकाश से देखने वाला निश्चय ही जानता है, या शायद वह भी नहीं जानता।"
+   }
+  }
+ }
+}

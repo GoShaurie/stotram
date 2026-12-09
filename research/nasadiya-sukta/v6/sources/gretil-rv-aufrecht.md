@@ -1,0 +1,12 @@
+source: gretil-rv-aufrecht
+name: GRETIL, Ṛgveda-Saṃhitā (sa_Rgveda-edAufrecht; accented romanized text, HTML transformation of the TEI file)
+url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm#RV_10.129.06
+kind: text
+locator: RV 10.129.6 (p id RV_10.129.06)
+retrieved: 2026-12-09
+---
+ko a̱ddhā ve̍da̱ ka i̱ha pra vo̍ca̱t kuta̱ ājā̍tā̱ kuta̍ i̱yaṁ visṛ̍ṣṭiḥ |
+a̱rvāg de̱vā a̱sya vi̱sarja̍ne̱nāthā̱ ko ve̍da̱ yata̍ āba̱bhūva̍ ||
+RV_10,129.06
+
+(Romanized with Vedic accent marks: combining macron below = anudātta, combining vertical line above = svarita; the RV_ label follows its verse. No translation or notes on this page.)

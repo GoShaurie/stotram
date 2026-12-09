@@ -1,0 +1,657 @@
+{
+ "id": "v2",
+ "number": 2,
+ "kind": "verse",
+ "meter": "trishtubh",
+ "concepts": ["before-creation", "that-one"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "न", "iast": "na"},
+    {"id": "w2", "text": "मृत्युरासीदमृतं", "iast": "mṛtyurāsīdamṛtaṃ"},
+    {"id": "w3", "text": "न", "iast": "na"},
+    {"id": "w4", "text": "तर्हि", "iast": "tarhi"},
+    {"id": "w5", "text": "न", "iast": "na"},
+    {"id": "w6", "text": "रात्र्या", "iast": "rātryā"},
+    {"id": "w7", "text": "अह्न", "iast": "ahna"},
+    {"id": "w8", "text": "आसीत्", "iast": "āsīt"},
+    {"id": "w9", "text": "प्रकेतः", "iast": "praketaḥ"}
+   ],
+   "end": "।",
+   "pada_count": 2,
+   "meter_irregular": "Pāda b (na rātryā ahna āsīt praketaḥ) has 10 written syllables; it scans as 11 when rātryā is sounded rā-tri-yā, as Vedic recitation allows."
+  },
+  {
+   "words": [
+    {"id": "w10", "text": "आनीदवातं", "iast": "ānīdavātaṃ"},
+    {"id": "w11", "text": "स्वधया", "iast": "svadhayā"},
+    {"id": "w12", "text": "तदेकं", "iast": "tadekaṃ"},
+    {"id": "w13", "text": "तस्माद्", "iast": "tasmād"},
+    {"id": "w14", "text": "धान्यन्", "iast": "dhānyan"},
+    {"id": "w15", "text": "न", "iast": "na"},
+    {"id": "w16", "text": "परः", "iast": "paraḥ"},
+    {"id": "w17", "text": "किं", "iast": "kiṃ"},
+    {"id": "w18", "text": "चनास", "iast": "canāsa"}
+   ],
+   "end": "॥ २ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {},
+ "padas": [
+  {"id": "p1", "words": ["w1"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p2", "words": ["w2"], "sa": "मृत्युः", "iast": "mṛtyuḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "मृत्यु", "iast": "mṛtyu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "p3"
+  },
+  {
+   "id": "p3", "words": ["w2"], "sa": "आसीत्", "iast": "āsīt",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null
+  },
+  {
+   "id": "p4", "words": ["w2"], "sa": "अमृतम्", "iast": "amṛtam",
+   "morph": {"type": "subanta", "stem": {"sa": "अमृत", "iast": "amṛta"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "p3"
+  },
+  {"id": "p5", "words": ["w3"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p6", "words": ["w4"], "sa": "तर्हि", "iast": "tarhi", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p3"},
+  {"id": "p7", "words": ["w5"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p8", "words": ["w6"], "sa": "रात्र्याः", "iast": "rātryāḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "रात्रि", "iast": "rātri"}, "gender": "feminine", "case": "genitive", "number": "singular"},
+   "role": "sambandha", "head": "p11"
+  },
+  {
+   "id": "p9", "words": ["w7"], "sa": "अह्नः", "iast": "ahnaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "अहन्", "iast": "ahan"}, "gender": "neuter", "case": "genitive", "number": "singular"},
+   "role": "sambandha", "head": "p11"
+  },
+  {
+   "id": "p10", "words": ["w8"], "sa": "आसीत्", "iast": "āsīt",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null
+  },
+  {
+   "id": "p11", "words": ["w9"], "sa": "प्रकेतः", "iast": "praketaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "प्रकेत", "iast": "praketa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "p10"
+  },
+  {
+   "id": "p12", "words": ["w10"], "sa": "आनीत्", "iast": "ānīt",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अन्", "iast": "an", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null
+  },
+  {
+   "id": "p13", "words": ["w10"], "sa": "अवातम्", "iast": "avātam",
+   "morph": {"type": "subanta", "stem": {"sa": "अवात", "iast": "avāta"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa", "head": "p16"
+  },
+  {
+   "id": "p14", "words": ["w11"], "sa": "स्वधया", "iast": "svadhayā",
+   "morph": {"type": "subanta", "stem": {"sa": "स्वधा", "iast": "svadhā"}, "gender": "feminine", "case": "instrumental", "number": "singular"},
+   "role": "karaṇa", "head": "p12"
+  },
+  {
+   "id": "p15", "words": ["w12"], "sa": "तत्", "iast": "tat",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa", "head": "p16"
+  },
+  {
+   "id": "p16", "words": ["w12"], "sa": "एकम्", "iast": "ekam",
+   "morph": {"type": "subanta", "stem": {"sa": "एक", "iast": "eka"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "p12"
+  },
+  {
+   "id": "p17", "words": ["w13"], "sa": "तस्मात्", "iast": "tasmāt",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "neuter", "case": "ablative", "number": "singular"},
+   "role": "apādāna", "head": "p19"
+  },
+  {"id": "p18", "words": ["w14"], "sa": "ह", "iast": "ha", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p19", "words": ["w14"], "sa": "अन्यत्", "iast": "anyat",
+   "morph": {"type": "subanta", "stem": {"sa": "अन्य", "iast": "anya"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa", "head": "p22"
+  },
+  {"id": "p20", "words": ["w15"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p21", "words": ["w16"], "sa": "परः", "iast": "paraḥ", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p24"},
+  {
+   "id": "p22", "words": ["w17"], "sa": "किम्", "iast": "kim",
+   "morph": {"type": "subanta", "stem": {"sa": "किम्", "iast": "kim"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "p24"
+  },
+  {"id": "p23", "words": ["w18"], "sa": "चन", "iast": "cana", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p24", "words": ["w18"], "sa": "आस", "iast": "āsa",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "liṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null,
+   "irregular": {
+    "note": "Vedic perfect of as without the usual change to bhū (classical babhūva); the traditional commentary explains it: 'छन्दस्युभयथा (पा. सू. ३.४.११७) इति लिटः सार्वधातुकत्वादस्तेर्भूभावाभावः'. The generator only builds babhūva."
+   }
+  }
+ ],
+ "adhyahara": [],
+ "anvaya": ["p1", "p2", "p3", "p5", "p4", "p6", "p7", "p8", "p9", "p11", "p10", "p15", "p16", "p13", "p14", "p12", "p17", "p18", "p19", "p21", "p22", "p23", "p20", "p24"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "No"},
+     {"refs": ["w2"], "text": "death was there,"},
+     {"refs": ["w3"], "text": "nor"},
+     {"refs": ["w2"], "text": "deathlessness"},
+     {"refs": ["w4"], "text": "then;"},
+     {"refs": ["w5"], "text": "no"},
+     {"refs": ["w9"], "text": "sign"},
+     {"refs": ["w6", "w7"], "text": "of night or day"},
+     {"refs": ["w8"], "text": "was there."}
+    ],
+    [
+     {"refs": ["w12"], "text": "That One"},
+     {"refs": ["w10"], "text": "breathed without wind"},
+     {"refs": ["w11"], "text": "by its own power;"},
+     {"refs": ["w14"], "text": "truly, other"},
+     {"refs": ["w13"], "text": "than That"},
+     {"refs": ["w18"], "text": "there was"},
+     {"refs": ["w15"], "text": "not"},
+     {"refs": ["w17"], "text": "anything"},
+     {"refs": ["w18"], "text": "at all"},
+     {"refs": ["w16"], "text": "beyond."}
+    ]
+   ],
+   "bhavartha": "Then there was no death, and no deathlessness either. There was no night and no day, nothing to mark the passing of time. Without any wind or air, That One alone breathed, by its own power. Apart from That, there was nothing at all. Before everything, one living reality was already there."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "न"},
+     {"refs": ["w2"], "text": "मृत्यु थी,"},
+     {"refs": ["w3"], "text": "न"},
+     {"refs": ["w4"], "text": "तब"},
+     {"refs": ["w2"], "text": "अमरता;"},
+     {"refs": ["w6", "w7"], "text": "रात और दिन का"},
+     {"refs": ["w9"], "text": "कोई चिह्न"},
+     {"refs": ["w5"], "text": "नहीं"},
+     {"refs": ["w8"], "text": "था।"}
+    ],
+    [
+     {"refs": ["w12"], "text": "वह एक"},
+     {"refs": ["w10"], "text": "बिना वायु के"},
+     {"refs": ["w11"], "text": "अपनी ही शक्ति से"},
+     {"refs": ["w10"], "text": "साँस ले रहा था;"},
+     {"refs": ["w13"], "text": "उससे"},
+     {"refs": ["w14"], "text": "सचमुच भिन्न,"},
+     {"refs": ["w16"], "text": "उसके परे"},
+     {"refs": ["w17"], "text": "कुछ"},
+     {"refs": ["w18"], "text": "भी"},
+     {"refs": ["w15"], "text": "नहीं"},
+     {"refs": ["w18"], "text": "था।"}
+    ]
+   ],
+   "bhavartha": "तब न मृत्यु थी, न अमरता। न रात थी, न दिन; समय को बताने वाला कोई चिह्न नहीं था। बिना किसी हवा के, केवल वह एक अपनी ही शक्ति से साँस ले रहा था। उसके सिवा कुछ भी नहीं था। हर चीज़ से पहले एक जीवित सत्ता पहले से ही थी।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3", "w4", "w5", "w6", "w7", "w8", "w9"],
+   "kind": "context",
+   "body": {
+    "en": "How do you speak of a time before time? By taking things away. No death, and not its opposite either: no creatures living on, undying. No *praketa*, no sign or mark, of night or of day. Tradition explains why: with no sun and no moon there was nothing to divide day from night, and so no months, no seasons, no years. Time itself had not yet begun.",
+    "hi": "समय से पहले के समय की बात कैसे कही जाए? चीज़ों को एक-एक करके हटाकर। न मृत्यु थी, और न उसका उलटा: कोई प्राणी अमर होकर जीता भी नहीं था। न रात का, न दिन का कोई *प्रकेत*, कोई चिह्न था। परम्परा इसका कारण बताती है: न सूर्य था, न चन्द्रमा, इसलिए दिन और रात को बाँटने वाला कुछ नहीं था; न महीने, न ऋतुएँ, न वर्ष। समय अभी शुरू ही नहीं हुआ था।"
+   },
+   "citations": [
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.2, Sāyaṇa's bhāṣya", "quote": "अमरणं प्राणिनामवस्थानं"},
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.2, Sāyaṇa's bhāṣya", "quote": "तद्धेतुभूतयोः सूर्याचन्द्रमसोरभावात्"},
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.2, Sāyaṇa's bhāṣya", "quote": "मासर्तुसंवत्सरप्रभृतिकः सर्वः कालः प्रत्याख्यातः"},
+    {"source": "mw-praketa", "locator": "MW praketa, p. 654", "quote": "appearance, apparition, sight"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a2",
+   "refs": ["w10"],
+   "kind": "context",
+   "body": {
+    "en": "Breath is moving air. Here there is no air at all, no wind, and still That One breathed (*ānīt*, from *an*, 'to breathe'). After a whole verse of 'there was not', this is the first thing that simply was: something alive and stirring, with nothing outside it to draw breath from. In the traditional reading, this is where the hymn first says that the One truly existed.",
+    "hi": "साँस चलती हुई हवा है। यहाँ हवा है ही नहीं, कोई वायु नहीं, फिर भी वह एक साँस ले रहा था (*आनीत्*, *अन्* से, 'साँस लेना')। पूरे एक श्लोक के 'नहीं था' के बाद यह पहली चीज़ है जो बस थी: कुछ जीवित, स्पन्दित, जिसके बाहर साँस लेने को कुछ नहीं था। परम्परागत पाठ में यहीं सूक्त पहली बार कहता है कि वह एक सचमुच था।"
+   },
+   "citations": [
+    {"source": "mw-an", "locator": "MW an, p. 24", "quote": "to breathe, respire, gasp"},
+    {"source": "mw-avata", "locator": "MW avāta, p. 107", "quote": "the windless atmosphere"},
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.2, Sāyaṇa's bhāṣya", "quote": "तदिदानीं दर्शयत्यानीदिति"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a3",
+   "refs": ["w11"],
+   "kind": "theology",
+   "body": {
+    "en": "*Svadhā* is literally 'own placing': one's own power, one's own nature. That One breathed by itself, leaning on nothing else. In the Vedānta reading, *svadhā* here is *māyā*, the power that rests in That One and depends on it, through which the world will later appear. It is not a second thing standing on its own beside the One.",
+    "hi": "*स्वधा* का शाब्दिक अर्थ है 'अपने में रखी हुई': अपनी शक्ति, अपना स्वभाव। वह एक अपने ही बल से साँस ले रहा था, किसी और पर टिका नहीं था। वेदान्त की दृष्टि में यहाँ *स्वधा* *माया* है, वह शक्ति जो उसी एक में रहती है और उसी पर आश्रित है, और जिसके द्वारा आगे जगत् प्रकट होगा। वह उस एक के साथ खड़ी कोई दूसरी स्वतन्त्र वस्तु नहीं है।"
+   },
+   "citations": [
+    {"source": "mw-svadha", "locator": "MW svadhā, p. 1278", "quote": "self-position, self-power, inherent power"},
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.2, Sāyaṇa's bhāṣya", "quote": "स्वस्मिन् धीयते ध्रियत आश्रित्य वर्तत इति स्वधा माया"},
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.2, Sāyaṇa's bhāṣya", "quote": "अत्र प्रकृतिप्रत्ययाभ्यां तस्याः स्वातन्त्र्यं निवार्यते"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a4",
+   "refs": ["w12"],
+   "kind": "theology",
+   "body": {
+    "en": "The hymn gives no god's name here. It says only *tad ekam*, 'That One', with the word for 'it', neither he nor she. Everything else has been denied: death, deathlessness, night, day, even wind. This alone is left, single and alone, and nothing else existed apart from it. In the Vedānta reading, That One is Brahman, the one reality all the Upaniṣads speak of.",
+    "hi": "सूक्त यहाँ किसी देवता का नाम नहीं लेता। वह केवल *तद् एकम्*, 'वह एक' कहता है, और 'वह' के लिए ऐसा शब्द चुनता है जो न पुरुष का है, न स्त्री का। बाकी सब नकारा जा चुका है: मृत्यु, अमरता, रात, दिन, हवा तक। केवल यही बचा है, अकेला और एक, और इसके सिवा कुछ नहीं था। वेदान्त की दृष्टि में यह एक ब्रह्म है, वह एक सत्य जिसकी बात सभी उपनिषद् करते हैं।"
+   },
+   "citations": [
+    {"source": "mw-eka", "locator": "MW eka, p. 227", "quote": "alone, solitary, single"},
+    {"source": "wikisource-rv-10-129-sayana", "locator": "RV 10.129.2, Sāyaṇa's bhāṣya", "quote": "सकलवेदान्तप्रसिद्धं ब्रह्मतत्त्वम्"},
+    {"source": "griffith-rv-10-129", "locator": "Book 10, Hymn 129, verse 2", "quote": "That One Thing, breathless, breathed by its own nature"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "न", "iast": "na"}],
+   "components": [{"sa": "न", "iast": "na", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"}, "meaning": {"en": "not", "hi": "नहीं"}}],
+   "meaning": {"en": "no, not (there was no death)", "hi": "नहीं (मृत्यु नहीं थी)"},
+   "confidence": "high",
+   "sources": ["mw-na", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "मृत्युः", "iast": "mṛtyuḥ"}, {"sa": "आसीत्", "iast": "āsīt"}, {"sa": "अमृतम्", "iast": "amṛtam"}],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "uḥ + vowel → ur",
+     "explanation": {"en": "The final ḥ of mṛtyuḥ becomes r before the ā of āsīt: mṛtyuḥ + āsīt → mṛtyur āsīt.", "hi": "मृत्युः का अन्तिम विसर्ग आगे के 'आ' (आसीत्) से पहले 'र्' बन जाता है: मृत्युः + आसीत् → मृत्युरासीत्।"}
+    },
+    {
+     "name": "jaśtva",
+     "rule": "t + vowel → d",
+     "explanation": {"en": "The final t of āsīt becomes d before the a of amṛtam: āsīt + amṛtam → āsīd amṛtam.", "hi": "आसीत् का अन्तिम 'त्' आगे के 'अ' (अमृतम्) से पहले 'द्' बन जाता है: आसीत् + अमृतम् → आसीदमृतम्।"}
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "Final m becomes ṃ before the n of na (next word): amṛtam → amṛtaṃ.", "hi": "आगे के 'न' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: अमृतम् → अमृतं।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "मृत्युः", "iast": "mṛtyuḥ", "pos": "noun", "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "मृत्यु", "iast": "mṛtyu"},
+     "sense": {"dict": "mw", "headword": "mṛtyu", "gloss": "death, dying"},
+     "meaning": {"en": "death", "hi": "मृत्यु"}
+    },
+    {
+     "sa": "आसीत्", "iast": "āsīt", "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+     "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+     "meaning": {"en": "was", "hi": "थी"}
+    },
+    {
+     "sa": "अमृतम्", "iast": "amṛtam", "pos": "noun", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अमृत", "iast": "amṛta"},
+     "formation": "a- (not) + mṛta (dead)",
+     "sense": {"dict": "mw", "headword": "amṛta", "gloss": "immortal"},
+     "meaning": {"en": "deathlessness", "hi": "अमरता"}
+    }
+   ],
+   "meaning": {"en": "death was (not there), (nor) deathlessness", "hi": "मृत्यु (नहीं) थी, (न) अमरता"},
+   "notes": {
+    "en": "Three words run together: mṛtyuḥ 'death', āsīt 'was', amṛtam 'the deathless'. The first na negates death, the second (w3) negates deathlessness, and the one 'was' serves both.",
+    "hi": "तीन शब्द जुड़े हैं: मृत्युः 'मृत्यु', आसीत् 'थी', अमृतम् 'अमरता'। पहला 'न' मृत्यु का निषेध करता है, दूसरा (w3) अमरता का, और एक ही 'थी' दोनों के लिए है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-mrtyu", "mw-as", "mw-amrta", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2", "griffith-rv-10-129"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "न", "iast": "na"}],
+   "components": [{"sa": "न", "iast": "na", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"}, "meaning": {"en": "nor", "hi": "न"}}],
+   "meaning": {"en": "nor (was there deathlessness)", "hi": "न (अमरता थी)"},
+   "confidence": "high",
+   "sources": ["mw-na", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "तर्हि", "iast": "tarhi"}],
+   "components": [
+    {
+     "sa": "तर्हि", "iast": "tarhi", "pos": "indeclinable",
+     "sense": {"dict": "mw", "headword": "tarhi", "gloss": "at that time, then, at that moment"},
+     "meaning": {"en": "then", "hi": "तब"}
+    }
+   ],
+   "meaning": {"en": "then, at that time (before creation)", "hi": "तब, उस समय (सृष्टि से पहले)"},
+   "confidence": "high",
+   "sources": ["mw-tarhi", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "न", "iast": "na"}],
+   "components": [{"sa": "न", "iast": "na", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"}, "meaning": {"en": "no", "hi": "नहीं"}}],
+   "meaning": {"en": "no (sign was there)", "hi": "नहीं (कोई चिह्न नहीं था)"},
+   "confidence": "high",
+   "sources": ["mw-na", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "रात्र्याः", "iast": "rātryāḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga-lopa",
+     "rule": "āḥ + vowel → ā",
+     "explanation": {"en": "The final ḥ after ā drops before the a of ahnaḥ: rātryāḥ + ahnaḥ → rātryā ahna….", "hi": "'आ' के बाद का अन्तिम विसर्ग आगे के 'अ' (अह्नः) से पहले लुप्त हो जाता है: रात्र्याः + अह्नः → रात्र्या अह्न…।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "रात्र्याः", "iast": "rātryāḥ", "pos": "noun", "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "रात्रि", "iast": "rātri"},
+     "meaning": {"en": "of night", "hi": "रात का"}
+    }
+   ],
+   "meaning": {"en": "of night", "hi": "रात का"},
+   "notes": {
+    "en": "The padapāṭha reads रात्र्याः, 'of night', paired with अह्नः, 'of day'; both say whose sign (praketa) was missing.",
+    "hi": "पदपाठ में रात्र्याः, 'रात का', है, जो अह्नः, 'दिन का', के साथ जुड़ा है; दोनों बताते हैं कि किसका चिह्न (प्रकेत) नहीं था।"
+   },
+   "aside": {
+    "en": "In recitation the word is sounded rā-tri-yā, which gives the line its full eleven syllables.",
+    "hi": "पाठ में यह शब्द रा-त्रि-या बोला जाता है, जिससे पंक्ति के पूरे ग्यारह अक्षर बनते हैं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-ratri", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2", "lrc-rv-metrically-restored"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "अह्नः", "iast": "ahnaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga-lopa",
+     "rule": "aḥ + vowel other than a → a",
+     "explanation": {"en": "The final ḥ after a drops before the ā of āsīt: ahnaḥ + āsīt → ahna āsīt.", "hi": "'अ' के बाद का अन्तिम विसर्ग आगे के 'आ' (आसीत्) से पहले लुप्त हो जाता है: अह्नः + आसीत् → अह्न आसीत्।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "अह्नः", "iast": "ahnaḥ", "pos": "noun", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अहन्", "iast": "ahan"},
+     "sense": {"dict": "mw", "headword": "ahan", "gloss": "the base of the weak and some other cases of a/har"},
+     "meaning": {"en": "of day", "hi": "दिन का"}
+    }
+   ],
+   "meaning": {"en": "of day", "hi": "दिन का"},
+   "confidence": "high",
+   "sources": ["mw-ahan", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "आसीत्", "iast": "āsīt"}],
+   "components": [
+    {
+     "sa": "आसीत्", "iast": "āsīt", "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+     "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+     "meaning": {"en": "was", "hi": "था"}
+    }
+   ],
+   "meaning": {"en": "was (there)", "hi": "था"},
+   "confidence": "high",
+   "sources": ["mw-as", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2"]
+  },
+  "w9": {
+   "padaccheda": [{"sa": "प्रकेतः", "iast": "praketaḥ"}],
+   "components": [
+    {
+     "sa": "प्रकेतः", "iast": "praketaḥ", "pos": "noun", "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "प्रकेत", "iast": "praketa"},
+     "sense": {"dict": "mw", "headword": "praketa", "gloss": "appearance, apparition, sight"},
+     "meaning": {"en": "sign", "hi": "चिह्न"}
+    }
+   ],
+   "meaning": {"en": "sign, mark (that tells night from day)", "hi": "चिह्न, पहचान (जो रात और दिन को अलग बताए)"},
+   "alternatives": [
+    {"reading": {"en": "knowledge, awareness (of night and day)", "hi": "ज्ञान, बोध (रात और दिन का)"}, "note": "wikisource-rv-10-129-sayana glosses प्रकेतः as प्रज्ञानं; mw-praketa also lists 'perception, intelligence, knowledge'."}
+   ],
+   "confidence": "high",
+   "sources": ["mw-praketa", "wikisource-rv-10-129-sayana", "griffith-rv-10-129", "wisdomlib-rv-10-129-2"]
+  },
+  "w10": {
+   "padaccheda": [{"sa": "आनीत्", "iast": "ānīt"}, {"sa": "अवातम्", "iast": "avātam"}],
+   "sandhi": [
+    {
+     "name": "jaśtva",
+     "rule": "t + vowel → d",
+     "explanation": {"en": "The final t of ānīt becomes d before the a of avātam: ānīt + avātam → ānīd avātam.", "hi": "आनीत् का अन्तिम 'त्' आगे के 'अ' (अवातम्) से पहले 'द्' बन जाता है: आनीत् + अवातम् → आनीदवातम्।"}
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "Final m becomes ṃ before the s of svadhayā (next word): avātam → avātaṃ.", "hi": "आगे के 'स' (स्वधया) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: अवातम् → अवातं।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "आनीत्", "iast": "ānīt", "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "अन्", "iast": "an", "gana": 2, "gloss": {"en": "to breathe", "hi": "साँस लेना"}},
+     "sense": {"dict": "mw", "headword": "an", "gloss": "to breathe, respire, gasp"},
+     "meaning": {"en": "breathed", "hi": "साँस ली"}
+    },
+    {
+     "sa": "अवातम्", "iast": "avātam", "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "अवात", "iast": "avāta"},
+     "formation": "a- (not) + vāta (wind)",
+     "sense": {"dict": "mw", "headword": "avāta", "gloss": "windless"},
+     "meaning": {"en": "windless", "hi": "बिना वायु के"}
+    }
+   ],
+   "meaning": {"en": "(That One) breathed, windless", "hi": "(वह एक) बिना वायु के साँस ले रहा था"},
+   "alternatives": [
+    {"reading": {"en": "breathed windlessly, without wind", "hi": "बिना हवा के साँस ली"}, "note": "avātam can also be read as describing the breathing rather than That One; mw-avata lists the noun 'the windless atmosphere' citing this verse."}
+   ],
+   "confidence": "medium",
+   "sources": ["mw-an", "mw-avata", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2", "griffith-rv-10-129"]
+  },
+  "w11": {
+   "padaccheda": [{"sa": "स्वधया", "iast": "svadhayā"}],
+   "components": [
+    {
+     "sa": "स्वधया", "iast": "svadhayā", "pos": "noun", "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "स्वधा", "iast": "svadhā"},
+     "formation": "sva (own) + dhā (placing)",
+     "sense": {"dict": "mw", "headword": "svadhā", "gloss": "self-position, self-power, inherent power"},
+     "meaning": {"en": "by its own power", "hi": "अपनी शक्ति से"}
+    }
+   ],
+   "meaning": {"en": "by its own power, by its own nature (That One's own)", "hi": "अपनी ही शक्ति से, अपने स्वभाव से (उस एक की अपनी)"},
+   "alternatives": [
+    {"reading": {"en": "together with its own power, māyā", "hi": "अपनी शक्ति माया के साथ"}, "note": "wikisource-rv-10-129-sayana reads svadhā as māyā and the form as 'together with'; wisdomlib-rv-10-129-2 summarises: 'breathed alongwith māyā'."}
+   ],
+   "confidence": "high",
+   "sources": ["mw-svadha", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2", "griffith-rv-10-129"]
+  },
+  "w12": {
+   "padaccheda": [{"sa": "तत्", "iast": "tat"}, {"sa": "एकम्", "iast": "ekam"}],
+   "sandhi": [
+    {
+     "name": "jaśtva",
+     "rule": "t + vowel → d",
+     "explanation": {"en": "The final t of tat becomes d before the e of ekam: tat + ekam → tad ekam.", "hi": "तत् का अन्तिम 'त्' आगे के 'ए' (एकम्) से पहले 'द्' बन जाता है: तत् + एकम् → तदेकम्।"}
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "Final m becomes ṃ before the t of tasmāt (next word): ekam → ekaṃ.", "hi": "आगे के 'त' (तस्मात्) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: एकम् → एकं।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "तत्", "iast": "tat", "pos": "pronoun", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+     "sense": {"dict": "mw", "headword": "tad", "gloss": "it, that, this"},
+     "meaning": {"en": "that", "hi": "वह"}
+    },
+    {
+     "sa": "एकम्", "iast": "ekam", "pos": "adjective", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "एक", "iast": "eka"},
+     "sense": {"dict": "mw", "headword": "eka", "gloss": "alone, solitary, single"},
+     "meaning": {"en": "one", "hi": "एक"}
+    }
+   ],
+   "meaning": {"en": "That One (the single reality that alone was)", "hi": "वह एक (वह अकेली सत्ता जो ही थी)"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-tad", "mw-eka", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2", "griffith-rv-10-129"]
+  },
+  "w13": {
+   "padaccheda": [{"sa": "तस्मात्", "iast": "tasmāt"}],
+   "sandhi": [
+    {
+     "name": "jaśtva",
+     "rule": "t + h → d",
+     "explanation": {"en": "The final t of tasmāt becomes d before the h of ha: tasmāt + ha → tasmād dha….", "hi": "तस्मात् का अन्तिम 'त्' आगे के 'ह' से पहले 'द्' बन जाता है: तस्मात् + ह → तस्माद्ध…।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "तस्मात्", "iast": "tasmāt", "pos": "pronoun", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+     "sense": {"dict": "mw", "headword": "tad", "gloss": "it, that, this"},
+     "meaning": {"en": "than that", "hi": "उससे"}
+    }
+   ],
+   "meaning": {"en": "than That, i.e. That One", "hi": "उससे, अर्थात् उस एक से"},
+   "confidence": "high",
+   "sources": ["mw-tad", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2"]
+  },
+  "w14": {
+   "padaccheda": [{"sa": "ह", "iast": "ha"}, {"sa": "अन्यत्", "iast": "anyat"}],
+   "sandhi": [
+    {
+     "name": "pūrvasavarṇa",
+     "rule": "d + h → d + dh",
+     "explanation": {"en": "After the d of tasmād, the h of ha becomes dh: tasmād + ha → tasmād dha.", "hi": "तस्माद् के 'द्' के बाद 'ह' का 'ध' हो जाता है: तस्माद् + ह → तस्माद्ध।"}
+    },
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + a → ā",
+     "explanation": {"en": "The a of ha and the a of anyat merge into ā: ha + anyat → hānyat.", "hi": "ह का 'अ' और अन्यत् का 'अ' मिलकर 'आ' बन जाते हैं: ह + अन्यत् → हान्यत्।"}
+    },
+    {
+     "name": "anunāsika",
+     "rule": "t + n → n + n",
+     "explanation": {"en": "The final t of anyat becomes n before the n of na (next word): anyat + na → anyan na.", "hi": "अन्यत् का अन्तिम 'त्' आगे के 'न' से पहले 'न्' बन जाता है: अन्यत् + न → अन्यन्न।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "ह", "iast": "ha", "pos": "indeclinable",
+     "meaning": {"en": "truly", "hi": "सचमुच"}
+    },
+    {
+     "sa": "अन्यत्", "iast": "anyat", "pos": "pronoun", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अन्य", "iast": "anya"},
+     "sense": {"dict": "mw", "headword": "anya", "gloss": "other than, different from"},
+     "meaning": {"en": "other", "hi": "भिन्न"}
+    }
+   ],
+   "meaning": {"en": "truly, (anything) other", "hi": "सचमुच, (कुछ) भिन्न"},
+   "notes": {
+    "en": "The padapāṭha splits this as ह । अन्यत्: the small particle ha, 'truly, indeed', hides inside dhānyan. The traditional commentary renders it खलु, 'surely'.",
+    "hi": "पदपाठ इसे ह । अन्यत् करके तोड़ता है: छोटा-सा शब्द 'ह', 'सचमुच', धान्यन् के भीतर छिपा है। परम्परागत व्याख्या इसे खलु, 'निश्चय ही', कहती है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-anya", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2"]
+  },
+  "w15": {
+   "padaccheda": [{"sa": "न", "iast": "na"}],
+   "components": [{"sa": "न", "iast": "na", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"}, "meaning": {"en": "not", "hi": "नहीं"}}],
+   "meaning": {"en": "not (there was not anything)", "hi": "नहीं (कुछ भी नहीं था)"},
+   "confidence": "high",
+   "sources": ["mw-na", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2"]
+  },
+  "w16": {
+   "padaccheda": [{"sa": "परः", "iast": "paraḥ"}],
+   "components": [
+    {
+     "sa": "परः", "iast": "paraḥ", "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "परस्", "iast": "paras"},
+     "sense": {"dict": "mw", "headword": "paras", "gloss": "beyond, further, off, away"},
+     "meaning": {"en": "beyond", "hi": "परे"}
+    }
+   ],
+   "meaning": {"en": "beyond", "hi": "परे, उसके आगे"},
+   "alternatives": [
+    {"reading": {"en": "higher, other (anything higher than That)", "hi": "ऊँचा, दूसरा (उससे बढ़कर कुछ)"}, "note": "paraḥ can also be the word para, 'farther, higher', describing the missing 'anything'; wikisource-rv-10-129-sayana glosses परः as परस्तात्, the world that comes after creation."}
+   ],
+   "confidence": "medium",
+   "sources": ["mw-paras", "mw-para", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2"]
+  },
+  "w17": {
+   "padaccheda": [{"sa": "किम्", "iast": "kim"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "Final m becomes ṃ before the c of cana (next word): kim → kiṃ.", "hi": "आगे के 'च' (चन) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: किम् → किं।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "किम्", "iast": "kim", "pos": "pronoun", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "किम्", "iast": "kim"},
+     "sense": {"dict": "mw", "headword": "kim", "gloss": "what?"},
+     "meaning": {"en": "anything", "hi": "कुछ"}
+    }
+   ],
+   "meaning": {"en": "anything (with cana: anything at all)", "hi": "कुछ (चन के साथ: कुछ भी)"},
+   "confidence": "high",
+   "sources": ["mw-kim", "mw-cana", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2"]
+  },
+  "w18": {
+   "padaccheda": [{"sa": "चन", "iast": "cana"}, {"sa": "आस", "iast": "āsa"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + ā → ā",
+     "explanation": {"en": "The a of cana and the ā of āsa merge into ā: cana + āsa → canāsa.", "hi": "चन का 'अ' और आस का 'आ' मिलकर 'आ' बन जाते हैं: चन + आस → चनास।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "चन", "iast": "cana", "pos": "indeclinable",
+     "sense": {"dict": "mw", "headword": "cana", "gloss": "even not, not even"},
+     "meaning": {"en": "at all", "hi": "भी"}
+    },
+    {
+     "sa": "आस", "iast": "āsa", "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+     "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+     "meaning": {"en": "was", "hi": "था"}
+    }
+   ],
+   "meaning": {"en": "at all, there was", "hi": "भी, था"},
+   "notes": {
+    "en": "kiṃ cana means 'anything at all'; with na before it, 'nothing whatever'. āsa is the old form of 'was' used in the Veda, where later Sanskrit says babhūva.",
+    "hi": "किं चन का अर्थ है 'कुछ भी'; आगे 'न' के साथ 'कुछ भी नहीं'। आस वेद का पुराना रूप है 'था' के लिए, जहाँ बाद की संस्कृत बभूव कहती है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-cana", "mw-as", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-2"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-09", "by": "ai", "action": "Drafted from evidence pack."}]
+ },
+ "_new_concepts": {
+  "that-one": {
+   "name": {"en": "That One", "hi": "वह एक"},
+   "description": {
+    "en": "Tad ekam, 'That One': the single reality the hymn finds before creation, when nothing else was. The hymn gives it no name and no form; it only says that it breathed, windless, by its own power.",
+    "hi": "तद् एकम्, 'वह एक': वह अकेली सत्ता जो सूक्त को सृष्टि से पहले मिलती है, जब और कुछ नहीं था। सूक्त उसे कोई नाम या रूप नहीं देता; केवल इतना कहता है कि वह बिना वायु के, अपनी ही शक्ति से साँस ले रहा था।"
+   }
+  }
+ }
+}

@@ -1,0 +1,858 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "nasadiya-sukta",
+  "title": {"sa": "नासदीय सूक्त", "iast": "Nāsadīya Sūkta", "en": "Nasadiya Sukta", "hi": "नासदीय सूक्त"},
+  "sources": [
+   {
+    "id": "gretil-rv-aufrecht",
+    "name": "GRETIL, Ṛgveda-Saṃhitā (sa_Rgveda-edAufrecht; accented romanized text, HTML transformation of the TEI file)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+   },
+   {
+    "id": "griffith-rv-10-129",
+    "name": "English Wikisource, \"The Hymns of the Rigveda/Book 10/Hymn 129\", tr. Ralph T. H. Griffith (1896)",
+    "kind": "translation",
+    "url": "https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_129"
+   },
+   {
+    "id": "lrc-rv-metrically-restored",
+    "name": "The Rigveda: Metrically Restored Text, Book 10 (B. van Nooten and G. Holland, online edition, Linguistics Research Center, University of Texas at Austin)",
+    "kind": "text",
+    "url": "https://lrc.la.utexas.edu/books/rigveda/RV10"
+   },
+   {
+    "id": "wikisource-rv-10-129-sayana",
+    "name": "Sanskrit Wikisource, ऋग्वेदः सूक्तं १०.१२९ (plain saṃhitā text, accented text, accented and plain padapāṭha, Sāyaṇa's Vedārthaprakāśa bhāṣya, editorial notes)",
+    "kind": "commentary",
+    "url": "https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.१२९"
+   },
+   {
+    "id": "wikisource-tb-2-8-9",
+    "name": "Sanskrit Wikisource, तैत्तिरीयब्राह्मणम् (विस्वरपाठः)/काण्डः २/प्रपाठकः ०८, anuvāka 2.8.9 \"काम्यपशूनां याज्यानुवाक्याः\" (unaccented digital text)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/तैत्तिरीयब्राह्मणम्_(विस्वरपाठः)/काण्डः_२/प्रपाठकः_०८"
+   },
+   {
+    "id": "mw-ka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ka' (SLP1 key: ka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ka"
+   },
+   {
+    "id": "mw-kim",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kim' (SLP1 key: kim)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kim"
+   },
+   {
+    "id": "mw-a",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ā' (SLP1 key: A)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=A"
+   },
+   {
+    "id": "mw-idam",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'idam' (SLP1 key: idam)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=idam"
+   },
+   {
+    "id": "mw-jan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jan' (SLP1 key: jan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jan"
+   },
+   {
+    "id": "mw-vid",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vid' (SLP1 key: vid)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vid"
+   },
+   {
+    "id": "wisdomlib-rv-10-129-6",
+    "name": "wisdomlib.org, \"Rig Veda (translation and commentary)\", Rig Veda 10.129.6 (H. H. Wilson's English translation with Sāyaṇa's commentary in English summary; accented/plain text; padapāṭha; ṛṣi/devatā/chandas details)",
+    "kind": "translation",
+    "url": "https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc840084.html"
+   },
+   {
+    "id": "mw-addha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'addhā' (SLP1 key: adDA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=adDA"
+   },
+   {
+    "id": "mw-arvag",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'arvāg' (SLP1 key: arvAg)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=arvAg"
+   },
+   {
+    "id": "mw-deva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'devā' (SLP1 key: devA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=devA"
+   },
+   {
+    "id": "mw-iha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'iha' (SLP1 key: iha)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=iha"
+   },
+   {
+    "id": "mw-iyam",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'iyam' (SLP1 key: iyam)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=iyam"
+   },
+   {
+    "id": "mw-pra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pra' (SLP1 key: pra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pra"
+   },
+   {
+    "id": "mw-veda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'veda' (SLP1 key: veda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=veda"
+   },
+   {
+    "id": "mw-visrshti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'visṛṣṭi' (SLP1 key: visfzwi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=visfzwi"
+   },
+   {
+    "id": "mw-ajata",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ājāta' (SLP1 key: AjAta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=AjAta"
+   },
+   {
+    "id": "mw-arvak",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'arvāk' (SLP1 key: arvAk)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=arvAk"
+   },
+   {
+    "id": "mw-atha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'atha' (SLP1 key: aTa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aTa"
+   },
+   {
+    "id": "mw-bhu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhū' (SLP1 key: BU)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BU"
+   },
+   {
+    "id": "mw-kutas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kutas' (SLP1 key: kutas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kutas"
+   },
+   {
+    "id": "mw-srj",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sṛj' (SLP1 key: sfj)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sfj"
+   },
+   {
+    "id": "mw-vac",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vac' (SLP1 key: vac)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vac"
+   },
+   {
+    "id": "mw-visarjana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'visarjana' (SLP1 key: visarjana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=visarjana"
+   },
+   {
+    "id": "mw-yatas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yatas' (SLP1 key: yatas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yatas"
+   },
+   {
+    "id": "mw-ayam",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ayam' (SLP1 key: ayam)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ayam"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v6",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "को", "iast": "ko"},
+     {"id": "w2", "text": "अद्धा", "iast": "addhā"},
+     {"id": "w3", "text": "वेद", "iast": "veda"},
+     {"id": "w4", "text": "क", "iast": "ka"},
+     {"id": "w5", "text": "इह", "iast": "iha"},
+     {"id": "w6", "text": "प्र", "iast": "pra"},
+     {"id": "w7", "text": "वोचत्", "iast": "vocat"},
+     {"id": "w8", "text": "कुत", "iast": "kuta"},
+     {"id": "w9", "text": "आजाता", "iast": "ājātā"},
+     {"id": "w10", "text": "कुत", "iast": "kuta"},
+     {"id": "w11", "text": "इयं", "iast": "iyaṃ"},
+     {"id": "w12", "text": "विसृष्टिः", "iast": "visṛṣṭiḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2,
+    "meter_irregular": "Pāda b (kuta ājātā kuta iyaṃ visṛṣṭiḥ) has 12 written syllables in every witness, one over the triṣṭubh count; no Vedic restoration removes it."
+   },
+   {
+    "words": [
+     {"id": "w13", "text": "अर्वाग्", "iast": "arvāg"},
+     {"id": "w14", "text": "देवा", "iast": "devā"},
+     {"id": "w15", "text": "अस्य", "iast": "asya"},
+     {"id": "w16", "text": "विसर्जनेनाथा", "iast": "visarjanenāthā"},
+     {"id": "w17", "text": "को", "iast": "ko"},
+     {"id": "w18", "text": "वेद", "iast": "veda"},
+     {"id": "w19", "text": "यत", "iast": "yata"},
+     {"id": "w20", "text": "आबभूव", "iast": "ābabhūva"}
+    ],
+    "end": "॥ ६ ॥",
+    "pada_count": 2,
+    "meter_irregular": "Pāda d (athā ko veda yata ābabhūva) has 10 written syllables: the a- of atha has merged into visarjanena before it; read apart (visarjanena athā) the pāda has its 11."
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "कः", "iast": "kaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + a → o + a",
+      "explanation": {
+       "en": "The final -aḥ of kaḥ becomes -o before the a of addhā (next word). Later Sanskrit would then drop that a (ko 'ddhā); inside a Vedic line it is kept: kaḥ + addhā → ko addhā.",
+       "hi": "कः का अन्तिम '-अः' आगे के 'अ' (अद्धा) से पहले '-ओ' बन जाता है। बाद की संस्कृत में वह 'अ' लुप्त हो जाता (को ऽद्धा); वैदिक पंक्ति के भीतर वह बना रहता है: कः + अद्धा → को अद्धा।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "किम्",
+      "iast": "kim",
+      "pos": "pronoun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "किम्", "iast": "kim"},
+      "sense": {"dict": "mw", "headword": "ka", "gloss": "who? which? what?"},
+      "meaning": {"en": "who", "hi": "कौन"}
+     }
+    ],
+    "meaning": {"en": "who?", "hi": "कौन?"},
+    "confidence": "high",
+    "sources": ["mw-ka", "mw-kim", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-6"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "अद्धा", "iast": "addhā"}],
+    "components": [
+     {
+      "sa": "अद्धा",
+      "iast": "addhā",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "अद्धा", "iast": "addhā"},
+      "sense": {"dict": "mw", "headword": "addhā", "gloss": "certainly, truly"},
+      "meaning": {"en": "truly", "hi": "सचमुच"}
+     }
+    ],
+    "meaning": {"en": "truly, for certain", "hi": "सचमुच, ठीक-ठीक"},
+    "notes": {"en": "The traditional commentary glosses addhā as 'पारमार्थ्येन', 'in its real truth'.", "hi": "परम्परागत व्याख्या अद्धा का अर्थ 'पारमार्थ्येन', यानी 'वास्तविक रूप में', देती है।"},
+    "confidence": "high",
+    "sources": ["mw-addha", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-6"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "वेद", "iast": "veda"}],
+    "components": [
+     {
+      "sa": "वेद",
+      "iast": "veda",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 2, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "old perfect-type form of vid used with present sense, 'knows'",
+      "sense": {"dict": "mw", "headword": "vid", "gloss": "to know, understand, perceive, learn"},
+      "meaning": {"en": "knows", "hi": "जानता है"}
+     }
+    ],
+    "meaning": {"en": "knows (it)", "hi": "जानता है"},
+    "aside": {
+     "en": "Not the name of the scriptures here: *veda* is the plain verb 'knows', from the same root *vid* that gives the word Veda, 'knowledge'.",
+     "hi": "यहाँ यह ग्रन्थ का नाम नहीं: *वेद* सीधी क्रिया है, 'जानता है', उसी *विद्* धातु से जिससे 'वेद' (ज्ञान) शब्द बना है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-vid", "mw-veda", "wikisource-rv-10-129-sayana", "griffith-rv-10-129"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "कः", "iast": "kaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-lopa",
+      "rule": "aḥ + i → a i",
+      "explanation": {
+       "en": "The final ḥ of kaḥ drops before the i of iha (next word), and the two vowels stay apart: kaḥ + iha → ka iha.",
+       "hi": "इह (अगला शब्द) के 'इ' से पहले कः का विसर्ग लुप्त हो जाता है और दोनों स्वर अलग रहते हैं: कः + इह → क इह।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "किम्",
+      "iast": "kim",
+      "pos": "pronoun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "किम्", "iast": "kim"},
+      "sense": {"dict": "mw", "headword": "ka", "gloss": "who? which? what?"},
+      "meaning": {"en": "who", "hi": "कौन"}
+     }
+    ],
+    "meaning": {"en": "who?", "hi": "कौन?"},
+    "confidence": "high",
+    "sources": ["mw-ka", "mw-kim", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-6"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "इह", "iast": "iha"}],
+    "components": [
+     {
+      "sa": "इह",
+      "iast": "iha",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "इह", "iast": "iha"},
+      "sense": {"dict": "mw", "headword": "iha", "gloss": "in this world"},
+      "meaning": {"en": "here", "hi": "यहाँ"}
+     }
+    ],
+    "meaning": {"en": "here, in this world", "hi": "यहाँ, इस संसार में"},
+    "confidence": "high",
+    "sources": ["mw-iha", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-6"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "प्र", "iast": "pra"}],
+    "components": [
+     {
+      "sa": "प्र",
+      "iast": "pra",
+      "pos": "preverb",
+      "root": {"kind": "pratipadika", "sa": "प्र", "iast": "pra"},
+      "sense": {"dict": "mw", "headword": "pra", "gloss": "forward, in front, on, forth"},
+      "meaning": {"en": "forth", "hi": "आगे"}
+     }
+    ],
+    "meaning": {"en": "forth, out (with 'could declare')", "hi": "खोलकर (बता सकने के साथ)"},
+    "aside": {
+     "en": "*Pra* and *vocat* are written apart but belong together: *pra-vac*, 'to speak out, proclaim'. Old Vedic often lets the front part of a verb stand on its own.",
+     "hi": "*प्र* और *वोचत्* अलग लिखे हैं पर साथ चलते हैं: *प्र-वच्*, 'खुलकर कहना, घोषित करना'। पुरानी वैदिक भाषा में क्रिया का अगला भाग अक्सर अलग खड़ा रहता है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-pra", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-6"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "वोचत्", "iast": "vocat"}],
+    "components": [
+     {
+      "sa": "वोचत्",
+      "iast": "vocat",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "वच्", "iast": "vac", "gana": 2, "gloss": {"en": "to speak, to declare", "hi": "कहना, बताना"}},
+      "formation": "Vedic form from the past stem voca- of vac, without the past-marking a-, with the sense 'could, would declare'",
+      "sense": {"dict": "mw", "headword": "vac", "gloss": "to speak, say, tell, utter, announce, declare"},
+      "meaning": {"en": "could declare", "hi": "बता सकता है"}
+     }
+    ],
+    "meaning": {"en": "could declare (it)", "hi": "बता सकता है"},
+    "notes": {
+     "en": "The padapāṭha reads प्र । वोचत् ।. The traditional commentary glosses the pair 'प्रब्रूयात्', 'could declare', and adds that no one could tell it at length (विस्तरेण वक्तुं शक्नुयात्). It can also be read as a future-looking 'who will declare?'.",
+     "hi": "पद-पाठ में प्र । वोचत् । है। परम्परागत व्याख्या इस जोड़ी का अर्थ 'प्रब्रूयात्', यानी 'बता सके', देती है और जोड़ती है कि इसे विस्तार से कोई नहीं कह सकता (विस्तरेण वक्तुं शक्नुयात्)। इसे आगे की ओर देखते 'कौन बताएगा?' के रूप में भी पढ़ा जा सकता है।"
+    },
+    "alternatives": [{"reading": {"en": "who will declare (it)?", "hi": "कौन बताएगा?"}, "note": "Taken as a Vedic subjunctive, 'will declare' (text report padapāṭha note); wisdomlib's Wilson has 'may declare'."}],
+    "confidence": "medium",
+    "sources": ["mw-vac", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-6", "griffith-rv-10-129"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "कुतः", "iast": "kutaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-lopa",
+      "rule": "aḥ + ā → a ā",
+      "explanation": {
+       "en": "The final ḥ of kutaḥ drops before the ā of ājātā (next word), and the two vowels stay apart: kutaḥ + ājātā → kuta ājātā.",
+       "hi": "आजाता (अगला शब्द) के 'आ' से पहले कुतः का विसर्ग लुप्त हो जाता है और दोनों स्वर अलग रहते हैं: कुतः + आजाता → कुत आजाता।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "कुतः",
+      "iast": "kutaḥ",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "कुतस्", "iast": "kutas"},
+      "sense": {"dict": "mw", "headword": "kutas", "gloss": "from where? whence?"},
+      "meaning": {"en": "from where", "hi": "कहाँ से"}
+     }
+    ],
+    "meaning": {"en": "from where?", "hi": "कहाँ से?"},
+    "notes": {
+     "en": "The traditional commentary reads this first kutaḥ as 'from what material', and the second as 'from what cause that made it'.",
+     "hi": "परम्परागत व्याख्या इस पहले कुतः को 'किस सामग्री से' और दूसरे को 'किस बनाने वाले कारण से' पढ़ती है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-kutas", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-6"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "आजाता", "iast": "ājātā"}],
+    "components": [
+     {
+      "sa": "आजात",
+      "iast": "ājāta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "prefixes": ["ā"], "gloss": {"en": "to be born", "hi": "जन्म लेना"}},
+      "formation": "ā + √jan + kta (past participle), feminine ājātā to agree with visṛṣṭiḥ",
+      "sense": {"dict": "mw", "headword": "ājāta", "gloss": "born"},
+      "meaning": {"en": "born", "hi": "उत्पन्न"}
+     }
+    ],
+    "meaning": {"en": "born (this creation)", "hi": "उत्पन्न (यह सृष्टि)"},
+    "notes": {
+     "en": "The padapāṭha splits it आऽजाता (ā + jātā). The traditional commentary glosses 'समन्ताज्जाता प्रादुर्भूता', 'born all round, come forth'.",
+     "hi": "पद-पाठ इसे आऽजाता (आ + जाता) तोड़ता है। परम्परागत व्याख्या: 'समन्ताज्जाता प्रादुर्भूता', यानी 'चारों ओर से जन्मी, प्रकट हुई'।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-ajata", "mw-jan", "mw-a", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-6"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "कुतः", "iast": "kutaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-lopa",
+      "rule": "aḥ + i → a i",
+      "explanation": {
+       "en": "The final ḥ of kutaḥ drops before the i of iyam (next word), and the two vowels stay apart: kutaḥ + iyam → kuta iyam.",
+       "hi": "इयम् (अगला शब्द) के 'इ' से पहले कुतः का विसर्ग लुप्त हो जाता है और दोनों स्वर अलग रहते हैं: कुतः + इयम् → कुत इयम्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "कुतः",
+      "iast": "kutaḥ",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "कुतस्", "iast": "kutas"},
+      "sense": {"dict": "mw", "headword": "kutas", "gloss": "from where? whence?"},
+      "meaning": {"en": "from where", "hi": "कहाँ से"}
+     }
+    ],
+    "meaning": {"en": "from where?", "hi": "कहाँ से?"},
+    "confidence": "high",
+    "sources": ["mw-kutas", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-6"]
+   },
+   "w11": {
+    "padaccheda": [{"sa": "इयम्", "iast": "iyam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of iyam becomes the nasal dot (ṃ) before the v of visṛṣṭiḥ (next word): iyam + visṛṣṭiḥ → iyaṃ visṛṣṭiḥ.",
+       "hi": "इयम् का अन्तिम 'म्' आगे के 'व' (विसृष्टिः) से पहले अनुस्वार बन जाता है: इयम् + विसृष्टिः → इयं विसृष्टिः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "इदम्",
+      "iast": "idam",
+      "pos": "pronoun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+      "sense": {"dict": "mw", "headword": "iyam", "gloss": "f. nom. sg. of the demonstrative pronoun idam"},
+      "meaning": {"en": "this", "hi": "यह"}
+     }
+    ],
+    "meaning": {"en": "this (creation)", "hi": "यह (सृष्टि)"},
+    "notes": {"en": "The traditional commentary glosses 'दृश्यमाना', 'this one we see'.", "hi": "परम्परागत व्याख्या: 'दृश्यमाना', यानी 'यह जो दिखाई देती है'।"},
+    "confidence": "high",
+    "sources": ["mw-iyam", "mw-idam", "wikisource-rv-10-129-sayana"]
+   },
+   "w12": {
+    "padaccheda": [{"sa": "विसृष्टिः", "iast": "visṛṣṭiḥ"}],
+    "components": [
+     {
+      "sa": "विसृष्टि",
+      "iast": "visṛṣṭi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "सृज्", "iast": "sṛj", "gana": 6, "prefixes": ["vi"], "gloss": {"en": "to send forth, to let go", "hi": "छोड़ना, रचना"}},
+      "formation": "vi + √sṛj + ktin (action noun)",
+      "sense": {"dict": "mw", "headword": "visṛṣṭi", "gloss": "creation, production"},
+      "meaning": {"en": "creation", "hi": "सृष्टि"}
+     }
+    ],
+    "meaning": {"en": "creation, the world sent forth", "hi": "सृष्टि, रचना"},
+    "notes": {
+     "en": "The root sṛj means 'to let go, send forth', so visṛṣṭi pictures creation as a sending out in many directions. The traditional commentary: 'विविधा … बहुप्रकारा सृष्टिः', a creation of many kinds.",
+     "hi": "सृज् धातु का अर्थ है 'छोड़ना, आगे भेजना'; इसलिए विसृष्टि रचना को अनेक दिशाओं में बाहर भेजने जैसा दिखाती है। परम्परागत व्याख्या: 'विविधा … बहुप्रकारा सृष्टिः', अनेक प्रकार की रचना।"
+    },
+    "confidence": "high",
+    "sources": ["mw-visrshti", "mw-srj", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-6"]
+   },
+   "w13": {
+    "padaccheda": [{"sa": "अर्वाक्", "iast": "arvāk"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "k + voiced consonant → g",
+      "explanation": {
+       "en": "The final k of arvāk becomes g before the voiced d of devāḥ (next word): arvāk + devāḥ → arvāg devāḥ.",
+       "hi": "अर्वाक् का अन्तिम 'क्' आगे के घोष 'द' (देवाः) से पहले 'ग्' बन जाता है: अर्वाक् + देवाः → अर्वाग्देवाः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "अर्वाक्",
+      "iast": "arvāk",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "अर्वाच्", "iast": "arvāc"},
+      "sense": {"dict": "mw", "headword": "arvāk", "gloss": "on this side, from a certain point, before, after"},
+      "meaning": {"en": "after", "hi": "बाद"}
+     }
+    ],
+    "meaning": {"en": "on this side of, later than", "hi": "इस ओर, बाद के"},
+    "literal": {"en": "on this side", "hi": "इस ओर"},
+    "notes": {
+     "en": "With the -ena word that follows (visarjanena), arvāk means 'after' (the dictionary cites this very verse). The traditional commentary glosses 'अर्वाचीनाः', 'later ones'.",
+     "hi": "आगे के विसर्जनेन के साथ अर्वाक् का अर्थ 'के बाद' है (शब्दकोश यही मन्त्र उदाहरण में देता है)। परम्परागत व्याख्या: 'अर्वाचीनाः', यानी 'बाद वाले'।"
+    },
+    "confidence": "high",
+    "sources": ["mw-arvak", "mw-arvag", "wikisource-rv-10-129-sayana", "griffith-rv-10-129"]
+   },
+   "w14": {
+    "padaccheda": [{"sa": "देवाः", "iast": "devāḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-lopa",
+      "rule": "āḥ + a → ā a",
+      "explanation": {
+       "en": "After ā the final ḥ drops before the a of asya (next word), and the vowels stay apart: devāḥ + asya → devā asya.",
+       "hi": "'आ' के बाद का विसर्ग आगे के 'अ' (अस्य) से पहले लुप्त हो जाता है और स्वर अलग रहते हैं: देवाः + अस्य → देवा अस्य।"
+      }
+     }
+    ],
+    "meaning": {"en": "the gods", "hi": "देवता"},
+    "confidence": "high",
+    "sources": ["mw-deva", "wikisource-rv-10-129-sayana", "griffith-rv-10-129"],
+    "same_as": "vishnu-sahasranama/v155/w3"
+   },
+   "w15": {
+    "padaccheda": [{"sa": "अस्य", "iast": "asya"}],
+    "components": [
+     {
+      "sa": "इदम्",
+      "iast": "idam",
+      "pos": "pronoun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+      "sense": {"dict": "mw", "headword": "idam", "gloss": "this, this here, referring to something near the speaker"},
+      "meaning": {"en": "this", "hi": "यह"}
+     }
+    ],
+    "meaning": {"en": "of this (world)", "hi": "इस (जगत्) की"},
+    "notes": {"en": "The traditional commentary supplies the noun: 'अस्य जगतः', 'of this world'.", "hi": "परम्परागत व्याख्या संज्ञा जोड़ती है: 'अस्य जगतः', 'इस जगत् की'।"},
+    "confidence": "high",
+    "sources": ["mw-idam", "mw-ayam", "wikisource-rv-10-129-sayana", "griffith-rv-10-129"]
+   },
+   "w16": {
+    "padaccheda": [{"sa": "विसर्जनेन", "iast": "visarjanena"}, {"sa": "अथ", "iast": "atha"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "The final a of visarjanena and the first a of atha merge into one long ā: visarjanena + atha → visarjanenātha.",
+       "hi": "विसर्जनेन का अन्तिम 'अ' और अथ का पहला 'अ' मिलकर एक दीर्घ 'आ' बन जाते हैं: विसर्जनेन + अथ → विसर्जनेनाथ।"
+      }
+     },
+     {
+      "name": "vedic lengthening",
+      "rule": "atha → athā",
+      "explanation": {
+       "en": "In the recited Vedic text the last vowel of the little word atha is lengthened (Pāṇini 6.3.136): visarjanenātha → visarjanenāthā. The padapāṭha gives the plain अथ.",
+       "hi": "वैदिक संहिता-पाठ में छोटे शब्द अथ का अन्तिम स्वर दीर्घ हो जाता है (पाणिनि 6.3.136): विसर्जनेनाथ → विसर्जनेनाथा। पद-पाठ सीधा अथ देता है।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "विसर्जन",
+      "iast": "visarjana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "सृज्", "iast": "sṛj", "gana": 6, "prefixes": ["vi"], "gloss": {"en": "to send forth, to let go", "hi": "छोड़ना, रचना"}},
+      "formation": "vi + √sṛj + lyuṭ (action noun)",
+      "sense": {"dict": "mw", "headword": "visarjana", "gloss": "creating"},
+      "meaning": {"en": "creation", "hi": "रचना"}
+     },
+     {
+      "sa": "अथ",
+      "iast": "atha",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "अथ", "iast": "atha"},
+      "sense": {"dict": "mw", "headword": "atha", "gloss": "now; then"},
+      "meaning": {"en": "so", "hi": "तो"}
+     }
+    ],
+    "meaning": {"en": "than the sending forth (of the world); so then", "hi": "(जगत् की) रचना के; तो फिर"},
+    "literal": {"en": "by the sending forth; then", "hi": "विसर्जन से; तब"},
+    "confidence": "high",
+    "sources": ["mw-visarjana", "mw-srj", "mw-atha", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-6"]
+   },
+   "w17": {
+    "padaccheda": [{"sa": "कः", "iast": "kaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "The final -aḥ of kaḥ becomes -o before the voiced v of veda (next word): kaḥ + veda → ko veda.", "hi": "कः का अन्तिम '-अः' आगे के 'व' (वेद) से पहले '-ओ' बन जाता है: कः + वेद → को वेद।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "किम्",
+      "iast": "kim",
+      "pos": "pronoun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "किम्", "iast": "kim"},
+      "sense": {"dict": "mw", "headword": "ka", "gloss": "who? which? what?"},
+      "meaning": {"en": "who", "hi": "कौन"}
+     }
+    ],
+    "meaning": {"en": "who?", "hi": "कौन?"},
+    "confidence": "high",
+    "sources": ["mw-ka", "mw-kim", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-6"]
+   },
+   "w18": {
+    "padaccheda": [{"sa": "वेद", "iast": "veda"}],
+    "components": [
+     {
+      "sa": "वेद",
+      "iast": "veda",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "विद्", "iast": "vid", "gana": 2, "gloss": {"en": "to know", "hi": "जानना"}},
+      "formation": "old perfect-type form of vid used with present sense, 'knows'",
+      "sense": {"dict": "mw", "headword": "vid", "gloss": "to know, understand, perceive, learn"},
+      "meaning": {"en": "knows", "hi": "जानता है"}
+     }
+    ],
+    "meaning": {"en": "knows", "hi": "जानता है"},
+    "confidence": "high",
+    "sources": ["mw-vid", "wikisource-rv-10-129-sayana", "griffith-rv-10-129"]
+   },
+   "w19": {
+    "padaccheda": [{"sa": "यतः", "iast": "yataḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-lopa",
+      "rule": "aḥ + ā → a ā",
+      "explanation": {
+       "en": "The final ḥ of yataḥ drops before the ā of ābabhūva (next word), and the two vowels stay apart: yataḥ + ābabhūva → yata ābabhūva.",
+       "hi": "आबभूव (अगला शब्द) के 'आ' से पहले यतः का विसर्ग लुप्त हो जाता है और दोनों स्वर अलग रहते हैं: यतः + आबभूव → यत आबभूव।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "यतः",
+      "iast": "yataḥ",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "यतस्", "iast": "yatas"},
+      "sense": {"dict": "mw", "headword": "yatas", "gloss": "from which or what, whence"},
+      "meaning": {"en": "from where", "hi": "जहाँ से"}
+     }
+    ],
+    "meaning": {"en": "from where, from what", "hi": "कहाँ से, किससे"},
+    "confidence": "high",
+    "sources": ["mw-yatas", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-6"]
+   },
+   "w20": {
+    "padaccheda": [{"sa": "आबभूव", "iast": "ābabhūva"}],
+    "components": [
+     {
+      "sa": "आबभूव",
+      "iast": "ābabhūva",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to come into being", "hi": "होना, उत्पन्न होना"}},
+      "formation": "ā + √bhū, perfect, 'came to be'",
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "arise, come into being"},
+      "meaning": {"en": "came into being", "hi": "उत्पन्न हुआ"}
+     }
+    ],
+    "meaning": {"en": "(this world) came into being", "hi": "(यह जगत्) उत्पन्न हुआ"},
+    "notes": {
+     "en": "The padapāṭha splits it आऽबभूव (ā + babhūva); the traditional commentary glosses 'अजायत', 'was born', with 'कृत्स्नं जगत्', 'the whole world', as its subject.",
+     "hi": "पद-पाठ इसे आऽबभूव (आ + बभूव) तोड़ता है; परम्परागत व्याख्या इसका अर्थ 'अजायत' (उत्पन्न हुआ) देती है और कर्ता 'कृत्स्नं जगत्' (सारा जगत्) मानती है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-bhu", "mw-a", "wikisource-rv-10-129-sayana", "wisdomlib-rv-10-129-6", "griffith-rv-10-129"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "कः",
+    "iast": "kaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "किम्", "iast": "kim"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p3"
+   },
+   {"id": "p2", "words": ["w2"], "sa": "अद्धा", "iast": "addhā", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p3"},
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "वेद",
+    "iast": "veda",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "विद्", "iast": "vid", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "कः",
+    "iast": "kaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "किम्", "iast": "kim"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p6"
+   },
+   {"id": "p5", "words": ["w5"], "sa": "इह", "iast": "iha", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p6"},
+   {
+    "id": "p6",
+    "words": ["w6", "w7"],
+    "sa": "प्रवोचत्",
+    "iast": "pravocat",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "वच्", "iast": "vac", "gana": 2}, "prefixes": ["pra"], "lakara": "luṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "irregular": {
+     "note": "Vedic past-stem form of vac without the past-marking a- (vocat for avocat), used here for 'could declare'; Pāṇini 6.4.75 'bahulaṃ chandasy amāṅyoge 'pi' lets the Veda drop the a-, and the traditional commentary glosses it 'प्रब्रूयात्'. The preverb pra stands apart from the verb (प्र वोचत्), as the padapāṭha also shows. The generator only builds prāvocat."
+    }
+   },
+   {"id": "p7", "words": ["w8"], "sa": "कुतः", "iast": "kutaḥ", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "x1"},
+   {
+    "id": "p8",
+    "words": ["w9"],
+    "sa": "आजाता",
+    "iast": "ājātā",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "आजात", "iast": "ājāta"},
+     "gender": "feminine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "जन्", "iast": "jan", "gana": 4}, "prefixes": ["ā"], "suffix": "kta"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "p11"
+   },
+   {"id": "p9", "words": ["w10"], "sa": "कुतः", "iast": "kutaḥ", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "x1"},
+   {
+    "id": "p10",
+    "words": ["w11"],
+    "sa": "इयम्",
+    "iast": "iyam",
+    "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p11"
+   },
+   {
+    "id": "p11",
+    "words": ["w12"],
+    "sa": "विसृष्टिः",
+    "iast": "visṛṣṭiḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "विसृष्टि", "iast": "visṛṣṭi"},
+     "gender": "feminine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "सृज्", "iast": "sṛj", "gana": 6}, "prefixes": ["vi"], "suffix": "ktin"}
+    },
+    "role": "kartā",
+    "head": "x1"
+   },
+   {"id": "p12", "words": ["w13"], "sa": "अर्वाक्", "iast": "arvāk", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "x2"},
+   {
+    "id": "p13",
+    "words": ["w14"],
+    "sa": "देवाः",
+    "iast": "devāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "देव", "iast": "deva"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "kartā",
+    "head": "x2"
+   },
+   {
+    "id": "p14",
+    "words": ["w15"],
+    "sa": "अस्य",
+    "iast": "asya",
+    "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "neuter", "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p15"
+   },
+   {
+    "id": "p15",
+    "words": ["w16"],
+    "sa": "विसर्जनेन",
+    "iast": "visarjanena",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "विसर्जन", "iast": "visarjana"},
+     "gender": "neuter",
+     "case": "instrumental",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "सृज्", "iast": "sṛj", "gana": 6}, "prefixes": ["vi"], "suffix": "lyuṭ"}
+    },
+    "role": "karaṇa",
+    "head": "x2"
+   },
+   {"id": "p16", "words": ["w16"], "sa": "अथ", "iast": "atha", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p17",
+    "words": ["w17"],
+    "sa": "कः",
+    "iast": "kaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "किम्", "iast": "kim"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p18"
+   },
+   {
+    "id": "p18",
+    "words": ["w18"],
+    "sa": "वेद",
+    "iast": "veda",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "विद्", "iast": "vid", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {"id": "p19", "words": ["w19"], "sa": "यतः", "iast": "yataḥ", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p20"},
+   {
+    "id": "p20",
+    "words": ["w20"],
+    "sa": "आबभूव",
+    "iast": "ābabhūva",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": ["ā"], "lakara": "liṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   }
+  ],
+  "compounds": {}
+ }
+}
