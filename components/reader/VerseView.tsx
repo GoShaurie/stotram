@@ -19,6 +19,8 @@ type Props = {
   linkBase: string;
   hover: Hover;
   pinnedWordId: string | null;
+  // Phone only: tapped once, so it and its meaning are highlighted; a second tap opens the card.
+  selectedWordId: string | null;
   activeAnnotationId: string | null;
   onHover: (hover: Hover) => void;
   onPin: (wordId: string) => void;
@@ -40,6 +42,7 @@ export function VerseView({
   linkBase,
   hover,
   pinnedWordId,
+  selectedWordId,
   activeAnnotationId,
   onHover,
   onPin,
@@ -50,6 +53,7 @@ export function VerseView({
   const t = UI[lang];
   const lit = new Set(hover?.ids ?? []);
   if (pinnedWordId) lit.add(pinnedWordId);
+  if (selectedWordId) lit.add(selectedWordId);
 
   const annotations = verse.annotations ?? [];
   // Single-word theology notes are read inside the word card; the rail keeps the rest.

@@ -23,6 +23,11 @@ type Props = {
 
 const ANNOTATION_HASH = /^#([\w-]+?)-(a\w+)$/;
 
+// Phones (below Tailwind's md breakpoint, where the columns stack): the first tap on a word only highlights it and
+// its meaning; tapping the highlighted word again opens its card.
+const isPhone = () => window.matchMedia("(width < 48rem)").matches;
+const sameWord = (a: WordRef | null, b: WordRef) => a?.verseId === b.verseId && a.wordId === b.wordId;
+
 export function Reader({ verses, concepts, sources, linkBase = "" }: Props) {
   const [lang, setLang] = usePreference<Lang>("stotram:lang", "en", LANGS);
   const [iast, setIast] = usePreference<"on" | "off">("stotram:iast", "off", ["on", "off"]);
@@ -31,10 +36,13 @@ export function Reader({ verses, concepts, sources, linkBase = "" }: Props) {
   const layout: Layout = "split";
   const [hover, setHover] = useState<Hover>(null);
   const [pinned, setPinned] = useState<WordRef | null>(null);
+  // Phone only: the word tapped once, highlighted but not yet opened.
+  const [selected, setSelected] = useState<WordRef | null>(null);
   const [active, setActive] = useState<AnnotationRef | null>(null);
 
   const close = useCallback(() => {
     setPinned(null);
+    setSelected(null);
     setActive(null);
   }, []);
 
@@ -112,11 +120,20 @@ export function Reader({ verses, concepts, sources, linkBase = "" }: Props) {
             linkBase={linkBase}
             hover={hover?.verseId === verse.id ? hover : null}
             pinnedWordId={pinned?.verseId === verse.id ? pinned.wordId : null}
+            selectedWordId={selected?.verseId === verse.id ? selected.wordId : null}
             activeAnnotationId={active?.verseId === verse.id ? active.id : null}
             onHover={setHover}
             onPin={(wordId) => {
-              const isOpen = pinned?.verseId === verse.id && pinned.wordId === wordId;
-              setPinned(isOpen ? null : { verseId: verse.id, wordId });
+              const ref = { verseId: verse.id, wordId };
+              const isOpen = sameWord(pinned, ref);
+              if (!isOpen && !sameWord(selected, ref) && isPhone()) {
+                setSelected(ref);
+                setPinned(null);
+                setActive(null);
+                return;
+              }
+              setSelected(null);
+              setPinned(isOpen ? null : ref);
               const annotation = verse.annotations?.find((a) => a.refs.includes(wordId));
               setActive(!isOpen && annotation ? { verseId: verse.id, id: annotation.id } : null);
             }}
