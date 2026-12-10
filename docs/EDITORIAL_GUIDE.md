@@ -34,6 +34,10 @@ When the owner gives a new preference, add it here (with the date) in the same c
   toggle off gives the Genius layout (text left, notes rail right, word card in the rail). A reader's choice is
   remembered per browser. *(2026-11-18; split made the default 2026-11-25)*
 
+- **Phones: tap to highlight, tap again to open.** On small screens (the phone app / PWA, below the `md`
+  breakpoint), the first tap on a word, in the Sanskrit or the meaning, only highlights it and its meaning. Tapping
+  the highlighted word again opens the word card. Larger screens open the card on the first click. *(2026-12-09)*
+
 - **Print / PDF sheet** (`/stotram/<id>/print`, linked from the stotram header). Kept deliberately simple: title,
   then every verse with each Sanskrit line on the left and its meaning beside it on the right (under it on phones).
   English or Hindi, Roman script optional. No cards, word notes or meaning-in-flow. One verse never splits across
@@ -78,6 +82,10 @@ When the owner gives a new preference, add it here (with the date) in the same c
   two nearly square), three across: Sanskrit title, English title, verse count and the one-line `tagline`. No
   artwork per stotram and no arched cards. The banner strip fades into the paper on all four sides, evenly left
   and right, so no wash edge or trail line ends hard at either side. *(2026-12-04)*
+- **"Energies", not "deities", plus a Nature section.** The front page's groups are called energies ("Choose an
+  energy"). Beside the six deities there is a seventh, **Nature (प्रकृति)**, for hymns to nature and the cosmos
+  rather than a deity: the Nāsadīya Sūkta now, and other nature sūktas as they're added. Designed on the canvas
+  first, then built. *(2026-12-10)*
 - **Taglines are one crisp line on what the hymn says**, not a description of the text: "Shiva's cosmic Tandava
   dance", "The formless form of Rudra", "Who is Shiva?". Short enough never to wrap on a tile (≤48 characters).
   *(2026-12-04)*
