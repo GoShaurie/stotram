@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getStotram, listStotrams } from "@/lib/stotrams";
-import { faqJsonLd, stotramJsonLd, stotramPath, versePath } from "@/lib/seo";
+import { faqJsonLd, stotramJsonLd, stotramPath } from "@/lib/seo";
 import { PAGE } from "@/lib/labels";
 import { Reader } from "@/components/reader/Reader";
 import { publicSources, publicVerse } from "@/lib/public";
@@ -35,9 +35,6 @@ export default async function StotramPage({ params }: PageProps<"/stotram/[id]">
   const s = getStotram((await params).id);
   if (!s) notFound();
 
-  const annotationCount = s.verses.reduce((n, v) => n + (v.annotations?.length ?? 0), 0);
-  const wordCount = s.verses.reduce((n, v) => n + Object.keys(v.words).length, 0);
-
   return (
     <main>
       <JsonLd data={stotramJsonLd(s)} />
@@ -49,21 +46,11 @@ export default async function StotramPage({ params }: PageProps<"/stotram/[id]">
         title={s.title.en}
         summary={s.summary.en}
         author={s.credits?.find((c) => c.role === "composer")?.value.en}
-        stats={[
-          [String(s.verses.length), s.verses.length === 1 ? "verse" : "verses"],
-          [String(wordCount), "words explained"],
-          [String(annotationCount), "annotations"],
-        ]}
       >
-        <nav aria-label="Jump to" className="mt-8 flex flex-wrap gap-2 text-sm">
+        <nav aria-label="Jump to" className="mt-6 flex flex-wrap gap-2 text-sm">
           {s.about && <HeaderPill href="#about">{PAGE.about}</HeaderPill>}
           {s.faq?.length ? <HeaderPill href="#faq">Q&amp;A</HeaderPill> : null}
           <HeaderPill href={`${stotramPath(s)}/print`}>Print / PDF</HeaderPill>
-          {s.verses.map((v) => (
-            <HeaderPill key={v.id} href={versePath(s, v)}>
-              {v.number}
-            </HeaderPill>
-          ))}
         </nav>
       </StotramHeader>
 

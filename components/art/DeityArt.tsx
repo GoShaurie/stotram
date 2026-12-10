@@ -120,6 +120,30 @@ export function PanelMotif({ deity, pigment }: { deity: DeityId; pigment: string
           </g>
         </>
       );
+    case "nature":
+      // The dark before the first dawn: a few stars, a low sun on a thin horizon of light, layers of earth.
+      return (
+        <>
+          <Wash>
+            <ellipse cx="100" cy="230" rx="86" ry="70" fill="#3E7A3A" opacity={0.5} />
+            <ellipse cx="100" cy="120" rx="70" ry="60" fill="#26306A" opacity={0.45} />
+          </Wash>
+          <g opacity={0.8} style={fl(CORE_SOFT)}>
+            <circle cx="58" cy="96" r="1.4" />
+            <circle cx="122" cy="78" r="1.1" />
+            <circle cx="146" cy="118" r="1.5" />
+            <circle cx="84" cy="132" r="1" />
+            <circle cx="104" cy="104" r="1.2" />
+          </g>
+          <path d="M70,206 a30,30 0 0 1 60,0" fill="#E0A33A" opacity={0.7} filter="url(#glow)" />
+          <path d="M76,206 a24,24 0 0 1 48,0" fill="none" strokeWidth={1.6} strokeLinecap="round" opacity={0.9} filter="url(#soft)" style={s(CORE)} />
+          <path d="M24,206 L176,206" strokeWidth={1.2} strokeLinecap="round" opacity={0.8} filter="url(#soft)" style={s(CORE)} />
+          <g filter="url(#ash)" fill="none" stroke="#9CC46B" strokeLinecap="round" opacity={0.7}>
+            <path d="M26,232 C60,220 96,240 130,228 C150,222 164,226 176,230" strokeWidth={9} />
+            <path d="M30,254 C62,244 100,262 136,250 C154,244 166,248 172,252" strokeWidth={7} />
+          </g>
+        </>
+      );
   }
 }
 
@@ -127,7 +151,7 @@ export function PanelMotif({ deity, pigment }: { deity: DeityId; pigment: string
 export function DeityBanner({ deity, label }: { deity: DeityId; label: string }) {
   return (
     <svg viewBox="0 0 1400 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label={label} className="absolute inset-0 h-full w-full">
-      {deity === "shiva" ? <ShivaBannerArt /> : deity === "vishnu" ? <VishnuBannerArt /> : null}
+      {deity === "shiva" ? <ShivaBannerArt /> : deity === "vishnu" ? <VishnuBannerArt /> : deity === "nature" ? <NatureBannerArt /> : null}
     </svg>
   );
 }
@@ -191,6 +215,33 @@ function VishnuBannerArt() {
   );
 }
 
+const STARS: [number, number, number][] = [
+  [330, 150, 1.8], [470, 110, 1.3], [560, 200, 1.1], [690, 120, 2], [800, 190, 1.2], [910, 100, 1.6], [1040, 170, 1.3], [400, 260, 1], [980, 260, 1.2], [1120, 130, 1.4],
+];
+
+function NatureBannerArt() {
+  return (
+    <>
+      <Wash filter="bleed">
+        <ellipse cx="700" cy="260" rx="580" ry="240" fill="#26306A" opacity={0.55} />
+        <ellipse cx="720" cy="470" rx="520" ry="140" fill="#3E7A3A" opacity={0.5} />
+        <ellipse cx="720" cy="400" rx="260" ry="90" fill="#E0A33A" opacity={0.35} />
+      </Wash>
+      <g opacity={0.75} style={fl(CORE_SOFT)}>
+        {STARS.map(([x, y, r]) => (
+          <circle key={x} cx={x} cy={y} r={r} />
+        ))}
+      </g>
+      <path d="M220,400 L1180,400" strokeWidth={12} opacity={0.18} filter="url(#glow)" style={s(CORE)} />
+      <path d="M220,400 L1180,400" strokeWidth={1.8} strokeLinecap="round" opacity={0.75} filter="url(#soft)" style={s(CORE)} />
+      <g filter="url(#ash)" fill="none" stroke="#9CC46B" strokeLinecap="round" opacity={0.6}>
+        <path d="M260,448 C400,424 540,470 700,444 C840,422 980,460 1160,438" strokeWidth={16} />
+        <path d="M230,494 C380,472 520,512 700,488 C860,468 1000,504 1170,484" strokeWidth={13} />
+      </g>
+    </>
+  );
+}
+
 /** Faint art behind a stotram page header: the image is centred in the right part of the header and fades to
  * nothing before every edge (closest-side mask), so it never ends in a hard line. */
 export function HeaderArt({ deity }: { deity: DeityId }) {
@@ -202,10 +253,26 @@ export function HeaderArt({ deity }: { deity: DeityId }) {
       className="pointer-events-none absolute inset-y-0 right-0 h-full w-[56%] opacity-55 [mask-image:radial-gradient(closest-side,black_40%,transparent)]"
     >
       <Wash filter="bleed">
-        <ellipse cx="1000" cy="160" rx="520" ry="200" fill={deity === "vishnu" ? "#0E6E6E" : "#3A5BA0"} opacity={0.5} />
-        <ellipse cx="1040" cy="130" rx="160" ry="120" fill={deity === "vishnu" ? "#D9962B" : "#D2531B"} opacity={0.3} />
+        <ellipse cx="1000" cy="160" rx="520" ry="200" fill={deity === "vishnu" ? "#0E6E6E" : deity === "nature" ? "#26306A" : "#3A5BA0"} opacity={0.5} />
+        <ellipse cx="1040" cy="130" rx="160" ry="120" fill={deity === "vishnu" ? "#D9962B" : deity === "nature" ? "#3E7A3A" : "#D2531B"} opacity={0.3} />
       </Wash>
-      {deity === "vishnu" ? (
+      {deity === "nature" ? (
+        <>
+          <g opacity={0.75} style={fl(CORE_SOFT)}>
+            <circle cx="900" cy="40" r="1.6" />
+            <circle cx="980" cy="10" r="1.2" />
+            <circle cx="1090" cy="50" r="1.8" />
+            <circle cx="1160" cy="20" r="1.2" />
+            <circle cx="1020" cy="80" r="1" />
+          </g>
+          <ellipse cx="1040" cy="170" rx="90" ry="40" fill="#E0A33A" opacity={0.45} filter="url(#glow)" />
+          <path d="M860,170 L1220,170" strokeWidth={1.6} strokeLinecap="round" opacity={0.7} filter="url(#soft)" style={s(CORE)} />
+          <g filter="url(#ash)" fill="none" stroke="#9CC46B" strokeLinecap="round" opacity={0.6}>
+            <path d="M880,200 C960,188 1040,212 1120,196 C1160,190 1190,194 1210,198" strokeWidth={14} />
+            <path d="M890,234 C970,222 1050,246 1130,230 C1170,224 1196,228 1214,232" strokeWidth={11} />
+          </g>
+        </>
+      ) : deity === "vishnu" ? (
         <>
           <circle cx="1040" cy="140" r="150" fill="none" strokeWidth={14} opacity={0.18} filter="url(#glow)" style={s(FIRE)} />
           <circle cx="1040" cy="140" r="150" fill="none" strokeWidth={2} strokeDasharray="14 10 5 12" strokeLinecap="round" opacity={0.5} filter="url(#soft)" style={s(CORE)} />

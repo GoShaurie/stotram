@@ -86,6 +86,11 @@ When the owner gives a new preference, add it here (with the date) in the same c
   energy"). Beside the six deities there is a seventh, **Nature (प्रकृति)**, for hymns to nature and the cosmos
   rather than a deity: the Nāsadīya Sūkta now, and other nature sūktas as they're added. Designed on the canvas
   first, then built. *(2026-12-10)*
+- **Front-page hero is just the headline, the one-line intro and the lotus.** No Sanskrit line above the headline and
+  no "Choose…" / "Begin with…" buttons; the petals are the way in. *(2026-12-10)*
+- **Stotram page header: no stats, no verse-number buttons.** Under the title, byline and summary only the jump
+  buttons About, Q&A and Print / PDF. The verse count, word count and annotation count, and the 1…N verse buttons,
+  are gone. *(2026-12-10)*
 - **Taglines are one crisp line on what the hymn says**, not a description of the text: "Shiva's cosmic Tandava
   dance", "The formless form of Rudra", "Who is Shiva?". Short enough never to wrap on a tile (≤48 characters).
   *(2026-12-04)*

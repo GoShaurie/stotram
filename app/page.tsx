@@ -8,7 +8,7 @@ import { DeityBanner, PanelMotif } from "@/components/art/DeityArt";
 import type { Stotram } from "@/lib/schema";
 
 // Front page: the watercolour temple mural (EDITORIAL_GUIDE "Visual direction"). A lotus whose petals are the
-// deities, an arcade of arched deity panels on temple pillars, then one section per deity with its stotrams.
+// energies (six deities and Nature), an arcade of arched panels on temple pillars, then one section per energy.
 
 const count = (n: number) => `${n} ${n === 1 ? "stotram" : "stotrams"}`;
 
@@ -18,7 +18,6 @@ export default function Home() {
     ...d,
     stotrams: stotramsOf(d.id, all),
   }));
-  const first = deities.find((d) => d.stotrams.length)?.stotrams[0];
 
   return (
     <main>
@@ -33,9 +32,6 @@ export default function Home() {
 
       <section className="mx-auto grid w-full max-w-6xl items-center gap-10 px-4 pt-2 pb-20 sm:px-6 lg:grid-cols-2">
         <div className="flex flex-col gap-6">
-          <p lang="sa" className="font-sanskrit text-[1.4rem] text-gold-text">
-            निराकारमोङ्कारमूलं तुरीयम्
-          </p>
           <h1 className="font-display text-[clamp(3rem,7vw,6.5rem)] font-normal leading-[1.02]">
             Understand what you chant.
           </h1>
@@ -43,22 +39,6 @@ export default function Home() {
             Sanskrit stotrams opened line by line and word by word, in English
             and हिन्दी. Choose a petal to begin.
           </p>
-          <div className="flex flex-wrap gap-3.5">
-            <a
-              href="#deities"
-              className="inline-flex min-h-12 items-center rounded-full bg-gold-fill px-6 text-[1.05rem] font-bold text-on-gold"
-            >
-              Choose a deity
-            </a>
-            {first && (
-              <Link
-                href={`/stotram/${first.id}`}
-                className="inline-flex min-h-12 items-center rounded-full border border-gold px-6 text-[1.05rem] font-medium"
-              >
-                Begin with the {first.title.en.replace(/ Stotram$/, "")}
-              </Link>
-            )}
-          </div>
         </div>
         <Lotus deities={deities} />
       </section>
@@ -80,7 +60,7 @@ function Lotus({ deities }: { deities: (Deity & { stotrams: Stotram[] })[] }) {
     <svg
       viewBox="0 0 760 760"
       role="group"
-      aria-label="Lotus of deities"
+      aria-label="Lotus of energies"
       className="h-auto w-full max-w-[640px] justify-self-center overflow-visible"
     >
       <g
@@ -114,18 +94,18 @@ function Lotus({ deities }: { deities: (Deity & { stotrams: Stotram[] })[] }) {
         <circle cx="380" cy="380" r="120" fill="#E9B44C" opacity={0.22} />
       </g>
       <g filter="url(#wc)" className="art-blend" aria-hidden="true">
-        {Array.from({ length: 12 }, (_, i) => (
+        {Array.from({ length: deities.length * 2 }, (_, i) => (
           <path
             key={i}
             d="M380,380 C342,318 344,170 380,30 C416,170 418,318 380,380 Z"
-            fill={deities[i % 6].pigment}
+            fill={deities[i % deities.length].pigment}
             opacity={0.28}
-            transform={`rotate(${i * 30 + 15} 380 380)`}
+            transform={`rotate(${Math.round(((i + 0.5) * 180) / deities.length)} 380 380)`}
           />
         ))}
       </g>
       {deities.map((d, i) => {
-        const r = i * 60;
+        const r = Math.round((i * 360) / deities.length);
         const ang = ((r - 90) * Math.PI) / 180;
         const lx = Math.round(380 + Math.cos(ang) * 212),
           ly = Math.round(380 + Math.sin(ang) * 212);
@@ -202,15 +182,15 @@ function Arcade({ deities }: { deities: (Deity & { stotrams: Stotram[] })[] }) {
   const { arch, pillar } = arcade();
   return (
     <section
-      id="deities"
-      aria-labelledby="deities-title"
+      id="energies"
+      aria-labelledby="energies-title"
       className="mx-auto w-full max-w-6xl scroll-mt-4 px-4 pt-6 pb-24 sm:px-6"
     >
       <h2
-        id="deities-title"
+        id="energies-title"
         className="mb-8 font-display text-[2.5rem] font-normal"
       >
-        Choose a deity
+        Choose an energy
       </h2>
       <ul className="grid grid-cols-[repeat(auto-fit,minmax(170px,1fr))] gap-x-1 gap-y-6">
         {deities.map((d) => {
@@ -335,6 +315,8 @@ const BANNER_LABEL: Partial<Record<Deity["id"], string>> = {
     "Abstract night: a ring of fire-light, the Gaṅgā falling as a stream of pale light, three strokes of ash, an ember for the third eye and a thin crescent",
   vishnu:
     "Abstract: the discus as a turning wheel of light over the waves of the cosmic ocean",
+  nature:
+    "Abstract: the dark before the first dawn, a thin line of light on the horizon, stars, and the first layers of earth",
 };
 
 // A deity's section is sized so its banner, header and every tile fit one laptop screen: a low banner strip, a

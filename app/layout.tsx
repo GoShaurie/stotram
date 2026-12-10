@@ -54,14 +54,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               स्तोत्रम्
             </Link>
             <nav aria-label="Main" className="flex flex-wrap gap-6 text-base font-medium">
-              <Link href="/#deities" className="hover:text-gold-text">
-                Deities
+              <Link href="/#energies" className="hover:text-gold-text">
+                Energies
               </Link>
               <Link href="/#shiva" className="hover:text-gold-text">
                 Shiva
               </Link>
               <Link href="/#vishnu" className="hover:text-gold-text">
                 Vishnu
+              </Link>
+              <Link href="/#nature" className="hover:text-gold-text">
+                Nature
               </Link>
             </nav>
           </div>

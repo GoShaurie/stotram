@@ -10,7 +10,6 @@ export function StotramHeader({
   title,
   summary,
   author,
-  stats,
   children,
 }: {
   deity: DeityId;
@@ -18,7 +17,6 @@ export function StotramHeader({
   title: string;
   summary?: string;
   author?: string;
-  stats?: [value: string, label: string][];
   children?: React.ReactNode;
 }) {
   return (
@@ -31,19 +29,6 @@ export function StotramHeader({
         <h1 className="mt-1 text-[clamp(1.65rem,3vw,2.25rem)] font-bold leading-tight text-gold-text">{title}</h1>
         {author && <Byline author={author} />}
         {summary && <p className="mt-3.5 max-w-[36rem] text-[1.06rem] leading-relaxed text-ink-muted">{summary}</p>}
-        {stats && (
-          <dl className="mt-6 flex flex-wrap gap-x-8 gap-y-2">
-            {stats.map(([value, label]) => (
-              <div key={label} className="flex items-baseline gap-2">
-                <dt className="sr-only">{label}</dt>
-                <dd className="text-2xl font-bold">{value}</dd>
-                <span aria-hidden className="text-sm text-ink-faint">
-                  {label}
-                </span>
-              </div>
-            ))}
-          </dl>
-        )}
         {children}
       </div>
     </header>

@@ -1,8 +1,9 @@
 import type { Stotram } from "./schema";
 
-// The deities of the front-page lotus and arcade, in petal order, with their pigment (one per deity, EDITORIAL_GUIDE
+// The energies of the front-page lotus and arcade: the six deities and Nature (hymns to nature and the cosmos
+// rather than a deity, EDITORIAL_GUIDE 2026-12-10), in petal order, with their pigment (one per deity, EDITORIAL_GUIDE
 // "Visual direction"). A deity with no stotram yet still has its petal and panel, marked "being painted".
-export type DeityId = "shiva" | "vishnu" | "devi" | "ganesha" | "hanuman" | "krishna";
+export type DeityId = "shiva" | "vishnu" | "devi" | "ganesha" | "hanuman" | "krishna" | "nature";
 
 export type Deity = {
   id: DeityId;
@@ -22,6 +23,7 @@ export const DEITIES: Deity[] = [
   { id: "ganesha", sa: "गणेश", en: "Gaṇeśa", pigment: "#E0A33A", accent: "#E9C46A", line: "Remover of obstacles, first in every prayer." },
   { id: "hanuman", sa: "हनुमान्", en: "Hanumān", pigment: "#DE6228", accent: "#F2A06B", line: "The leap for the sun, the strength of devotion." },
   { id: "krishna", sa: "कृष्ण", en: "Kṛṣṇa", pigment: "#2F77AA", accent: "#8FB8DA", line: "The flute, the peacock feather, the dance." },
+  { id: "nature", sa: "प्रकृति", en: "Nature", pigment: "#5E9E4A", accent: "#A8CD7E", line: "Earth, water, fire, wind and sky, and the dark before them." },
 ];
 
 /** The stotrams of a deity, in registry order. A hymn to a form of Śiva (Kālabhairava) counts under Śiva. */
