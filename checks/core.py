@@ -195,6 +195,12 @@ class Context:
             # the root as written and cited is rac, kaṭh, gaṇ. Index that form too.
             if gana == "10" and clean.endswith("i") and any(u.rstrip("~").endswith("a") for u in upadeshas):
                 index.setdefault((clean[:-1], 10), index[(clean, 10)])
+                # The derivation strengthens the vowel (cuda~ → "codi"), but the root is cited as taught: cud
+                # (pra-codayāt). Index the upadeśa minus its anubandha too.
+                for u in upadeshas:
+                    base = u.rstrip("\\^").rstrip("~")
+                    if base.endswith("a") and len(base) > 1:
+                        index.setdefault((base[:-1], 10), index[(clean, 10)])
             # kamu~ (1.511) always takes ṇiṅ (3.1.30) in the generator, so it is indexed as "kAmi"; the root as
             # cited is kam (kāma, kānta).
             if any(u.rstrip("\\^").rstrip("~") == "kamu" for u in upadeshas):

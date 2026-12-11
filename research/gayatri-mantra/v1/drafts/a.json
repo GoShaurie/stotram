@@ -1,0 +1,697 @@
+{
+ "id": "v1",
+ "number": 1,
+ "kind": "verse",
+ "meter": "gayatri",
+ "concepts": ["three-worlds", "savitr", "awakened-intellect"],
+ "_new_concepts": {
+  "three-worlds": {
+   "name": {"en": "The three worlds", "hi": "तीन लोक"},
+   "description": {
+    "en": "Earth, the air between, and the bright sky: bhūḥ, bhuvaḥ, svaḥ. Spoken before the Gāyatrī, these three words name everything there is, and the mantra's three feet echo them.",
+    "hi": "पृथ्वी, बीच का आकाश और उजला द्युलोक: भूः, भुवः, स्वः। गायत्री से पहले बोले गए ये तीन शब्द पूरी सृष्टि का नाम लेते हैं, और मन्त्र के तीन चरण इन्हीं की गूँज हैं।"
+   }
+  },
+  "savitr": {
+   "name": {"en": "Savitṛ, the Sun who rouses", "hi": "सविता, जगाने वाले सूर्य"},
+   "description": {
+    "en": "Savitṛ is the sun as the power that wakes and sets all things going. The Gāyatrī is his verse, and its light is his radiance.",
+    "hi": "सविता सूर्य का वह रूप हैं जो सबको जगाता और चलाता है। गायत्री उन्हीं का मन्त्र है, और उसका प्रकाश उन्हीं का तेज है।"
+   }
+  },
+  "awakened-intellect": {
+   "name": {"en": "Minds set moving", "hi": "प्रेरित बुद्धि"},
+   "description": {
+    "en": "The one request of the Gāyatrī: that the god urge our thoughts and understanding forward. Not wealth or safety, but a mind that is woken and moved.",
+    "hi": "गायत्री की एकमात्र माँग: देव हमारे विचार और समझ को आगे बढ़ाएँ। धन या सुरक्षा नहीं, बल्कि जागा हुआ और गतिशील मन।"
+   }
+  }
+ },
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "ॐ", "iast": "oṃ"},
+    {"id": "w2", "text": "भूर्", "iast": "bhūr"},
+    {"id": "w3", "text": "भुवः", "iast": "bhuvaḥ"},
+    {"id": "w4", "text": "स्वः", "iast": "svaḥ"}
+   ],
+   "end": "।"
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "तत्", "iast": "tat"},
+    {"id": "w6", "text": "सवितुर्", "iast": "savitur"},
+    {"id": "w7", "text": "वरेण्यं", "iast": "vareṇyaṃ"}
+   ],
+   "end": ""
+  },
+  {
+   "words": [
+    {"id": "w8", "text": "भर्गो", "iast": "bhargo"},
+    {"id": "w9", "text": "देवस्य", "iast": "devasya"},
+    {"id": "w10", "text": "धीमहि", "iast": "dhīmahi"}
+   ],
+   "end": "।"
+  },
+  {
+   "words": [
+    {"id": "w11", "text": "धियो", "iast": "dhiyo"},
+    {"id": "w12", "text": "यो", "iast": "yo"},
+    {"id": "w13", "text": "नः", "iast": "naḥ"},
+    {"id": "w14", "text": "प्रचोदयात्", "iast": "pracodayāt"}
+   ],
+   "end": "॥"
+  }
+ ],
+ "compounds": {},
+ "padas": [
+  {"id": "p1", "words": ["w1"], "sa": "ओम्", "iast": "om", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p2", "words": ["w2"], "sa": "भूः", "iast": "bhūḥ", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p3", "words": ["w3"], "sa": "भुवः", "iast": "bhuvaḥ", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p4", "words": ["w4"], "sa": "स्वः", "iast": "svaḥ", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p5",
+   "words": ["w5"],
+   "sa": "तत्",
+   "iast": "tat",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p8"
+  },
+  {
+   "id": "p6",
+   "words": ["w6"],
+   "sa": "सवितुः",
+   "iast": "savituḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "सवितृ", "iast": "savitṛ"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p8"
+  },
+  {
+   "id": "p7",
+   "words": ["w7"],
+   "sa": "वरेण्यम्",
+   "iast": "vareṇyam",
+   "morph": {"type": "subanta", "stem": {"sa": "वरेण्य", "iast": "vareṇya"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p8"
+  },
+  {
+   "id": "p8",
+   "words": ["w8"],
+   "sa": "भर्गः",
+   "iast": "bhargaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "भर्गस्", "iast": "bhargas"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p10"
+  },
+  {
+   "id": "p9",
+   "words": ["w9"],
+   "sa": "देवस्य",
+   "iast": "devasya",
+   "morph": {"type": "subanta", "stem": {"sa": "देव", "iast": "deva"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p6"
+  },
+  {
+   "id": "p10",
+   "words": ["w10"],
+   "sa": "धीमहि",
+   "iast": "dhīmahi",
+   "morph": {
+    "type": "tinanta",
+    "dhatu": {"sa": "ध्यै", "iast": "dhyai", "gana": 1},
+    "prefixes": [],
+    "lakara": "vidhiliṅ",
+    "prayoga": "kartari",
+    "person": 1,
+    "number": "plural",
+    "pada": "ātmanepada"
+   },
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p11",
+   "words": ["w11"],
+   "sa": "धियः",
+   "iast": "dhiyaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "धी", "iast": "dhī"}, "gender": "feminine", "case": "accusative", "number": "plural"},
+   "role": "karma",
+   "head": "p14"
+  },
+  {
+   "id": "p12",
+   "words": ["w12"],
+   "sa": "यः",
+   "iast": "yaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p14"
+  },
+  {
+   "id": "p13",
+   "words": ["w13"],
+   "sa": "नः",
+   "iast": "naḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "अस्मद्", "iast": "asmad"}, "case": "genitive", "number": "plural"},
+   "role": "sambandha",
+   "head": "p11"
+  },
+  {
+   "id": "p14",
+   "words": ["w14"],
+   "sa": "प्रचोदयात्",
+   "iast": "pracodayāt",
+   "morph": {
+    "type": "tinanta",
+    "dhatu": {"sa": "चुद्", "iast": "cud", "gana": 10},
+    "prefixes": ["pra"],
+    "lakara": "leṭ",
+    "prayoga": "kartari",
+    "person": 3,
+    "number": "singular",
+    "pada": "parasmaipada"
+   },
+   "role": "kriyā",
+   "head": null
+  }
+ ],
+ "adhyahara": [],
+ "anvaya": ["p1", "p2", "p3", "p4", "p12", "p13", "p11", "p14", "p5", "p9", "p6", "p7", "p8", "p10"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "Om!"},
+     {"refs": ["w2"], "text": "Earth,"},
+     {"refs": ["w3"], "text": "the air between,"},
+     {"refs": ["w4"], "text": "the sky."}
+    ],
+    [
+     {"refs": ["w6"], "text": "Of Savitṛ, the Sun who rouses all,"},
+     {"refs": ["w5"], "text": "that"},
+     {"refs": ["w7"], "text": "most excellent"}
+    ],
+    [
+     {"refs": ["w8"], "text": "radiance"},
+     {"refs": ["w9"], "text": "of the god"},
+     {"refs": ["w10"], "text": "we meditate on."}
+    ],
+    [
+     {"refs": ["w14"], "text": "May"},
+     {"refs": ["w12"], "text": "he"},
+     {"refs": ["w14"], "text": "set"},
+     {"refs": ["w13"], "text": "our"},
+     {"refs": ["w11"], "text": "minds"},
+     {"refs": ["w14"], "text": "in motion."}
+    ]
+   ],
+   "bhavartha": "Om. Earth, the air between, the sky: the opening words name all three worlds. Then we hold in our minds the radiance of Savitṛ, the god who rouses everything to life, the most excellent light there is. And we ask him for one thing only: may he set our minds moving."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "ॐ।"},
+     {"refs": ["w2"], "text": "पृथ्वी,"},
+     {"refs": ["w3"], "text": "अन्तरिक्ष,"},
+     {"refs": ["w4"], "text": "स्वर्ग।"}
+    ],
+    [
+     {"refs": ["w6"], "text": "सबको प्रेरणा देने वाले सविता (सूर्य) के"},
+     {"refs": ["w5"], "text": "उस"},
+     {"refs": ["w7"], "text": "सर्वश्रेष्ठ"}
+    ],
+    [
+     {"refs": ["w9"], "text": "देव के"},
+     {"refs": ["w8"], "text": "तेज का"},
+     {"refs": ["w10"], "text": "हम ध्यान करते हैं।"}
+    ],
+    [
+     {"refs": ["w12"], "text": "वे"},
+     {"refs": ["w13"], "text": "हमारी"},
+     {"refs": ["w11"], "text": "बुद्धियों को"},
+     {"refs": ["w14"], "text": "प्रेरित करें।"}
+    ]
+   ],
+   "bhavartha": "ॐ। पृथ्वी, अन्तरिक्ष और स्वर्ग: आरम्भ के ये शब्द तीनों लोकों का नाम लेते हैं। फिर हम सबको जीवन के लिए जगाने वाले सविता देव के उस सर्वश्रेष्ठ तेज का ध्यान करते हैं। और उनसे हमारी बस एक ही माँग है: वे हमारी बुद्धियों को आगे बढ़ाएँ।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w2", "w3", "w4"],
+   "kind": "context",
+   "body": {
+    "en": "Three words, three worlds. Before the verse itself, the reciter names everything there is: *bhūḥ*, the earth underfoot; *bhuvaḥ*, the open air between; *svaḥ*, the bright sky. In the Śatapatha Brāhmaṇa, Prajāpati, lord of creatures, speaks these very words and the worlds appear: *bhūḥ*, and the earth is born; *bhuvaḥ*, the mid-air; *svaḥ*, the sky. The Taittirīya Upaniṣad hears fire, wind and sun in them too.",
+    "hi": "तीन शब्द, तीन लोक। मन्त्र से पहले जपने वाला पूरी सृष्टि का नाम लेता है: *भूः*, पैरों तले की पृथ्वी; *भुवः*, बीच का खुला आकाश; *स्वः*, ऊपर का उजला आकाश। शतपथ ब्राह्मण में प्रजापति यही शब्द बोलते हैं और लोक प्रकट हो जाते हैं: *भूः* से पृथ्वी, *भुवः* से अन्तरिक्ष, *स्वः* से द्युलोक। तैत्तिरीय उपनिषद् इनमें अग्नि, वायु और सूर्य को भी सुनता है।"
+   },
+   "citations": [
+    {"source": "wikisource-sb-2-1-4", "locator": "Śatapatha Brāhmaṇa 2.1.4.11", "quote": "इमामजनयत भुव इत्यन्तरिक्षं स्वरिति दिवम"},
+    {"source": "wikisource-tu-1-5", "locator": "Taittirīya Upaniṣad 1.5.1", "quote": "भूरिति वा अयं लोकः । भुव इत्यन्तरिक्षम् । सुवरित्यसौ लोकः"},
+    {"source": "wikisource-tu-1-5", "locator": "Taittirīya Upaniṣad 1.5.2", "quote": "भूरिति वा अग्निः । भुव इति वायुः । सुवरित्यादित्यः"},
+    {"source": "mw-bhuvas", "locator": "MW bhuvas, p. 760,3", "quote": "the air, atmosphere"},
+    {"source": "mw-svar", "locator": "MW svar, p. 1281,2", "quote": "bright space or sky, heaven"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a4",
+   "refs": ["w5", "w6", "w7"],
+   "kind": "context",
+   "body": {
+    "en": "This line is the first of the mantra's three feet, and the old texts give each foot a world. The Gopatha Brāhmaṇa joins this first foot to the earth, the second to the mid-air, the third to the sky: the three worlds named at the start return inside the verse. The Bṛhadāraṇyaka Upaniṣad adds a fourth foot, the one you can see: the sun itself, blazing high above all dust.",
+    "hi": "यह पंक्ति मन्त्र के तीन चरणों में पहली है, और प्राचीन ग्रन्थ हर चरण को एक लोक देते हैं। गोपथ ब्राह्मण इस पहले चरण को पृथ्वी से, दूसरे को अन्तरिक्ष से और तीसरे को द्युलोक से जोड़ता है: आरम्भ में लिए गए तीनों लोक मन्त्र के भीतर लौट आते हैं। बृहदारण्यक उपनिषद् एक चौथा चरण भी बताता है, जो दिखाई देता है: स्वयं सूर्य, जो सारी धूल के ऊपर तपता है।"
+   },
+   "citations": [
+    {"source": "wikisource-gopatha-1-1-32-36", "locator": "Gopatha Brāhmaṇa 1.1.34", "quote": "तत् सवितुर् वरेण्यम् इति सावित्र्याः प्रथमः पादः"},
+    {"source": "wikisource-gopatha-1-1-32-36", "locator": "Gopatha Brāhmaṇa 1.1.34", "quote": "पृथिव्य् अर्चं समदधात्"},
+    {"source": "wikisource-gopatha-1-1-32-36", "locator": "Gopatha Brāhmaṇa 1.1.35", "quote": "अन्तरिक्षेण यजुः समदधात्"},
+    {"source": "wikisource-gopatha-1-1-32-36", "locator": "Gopatha Brāhmaṇa 1.1.36", "quote": "दिवा साम समदधात्"},
+    {"source": "wikisource-bu-5-14", "locator": "Bṛhadāraṇyaka Upaniṣad 5.14.3", "quote": "अथास्या एतदेव तुरीयं दर्शतं पदं परोरजा य एष तपति"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a2",
+   "refs": ["w8"],
+   "kind": "theology",
+   "body": {
+    "en": "*Bhargas* is radiance, but tradition hears heat in it too. It traces the word to a root meaning 'to roast, to parch', as grain is parched in a pan. So this is a light that scorches: in the traditional reading it burns away wrongdoing and the whole round of birth and death, and in the Vedānta reading it burns away ignorance itself. The light we meditate on does not only show the way; it clears it.",
+    "hi": "*भर्गः* का अर्थ है तेज, पर परम्परा इसमें ताप भी सुनती है। वह इस शब्द को 'भूनना' अर्थ वाली धातु से जोड़ती है, जैसे कड़ाही में दाना भूना जाता है। यह ऐसा प्रकाश है जो जलाता है: पारम्परिक अर्थ में यह पापों को और जन्म-मृत्यु के पूरे चक्र को भून डालता है, और वेदान्त की दृष्टि में अज्ञान को ही जला देता है। जिस तेज का हम ध्यान करते हैं, वह केवल राह नहीं दिखाता, राह साफ़ भी करता है।"
+   },
+   "citations": [
+    {"source": "mw-bhargas", "locator": "MW bhargas, p. 748,2", "quote": "radiance, lustre, splendour, glory"},
+    {"source": "wikisource-vs-3-35-uvata-mahidhara", "locator": "VS 3.35, Uvaṭa", "quote": "तेन हि पापं भृज्जति दहति"},
+    {"source": "wikisource-vs-3-35-uvata-mahidhara", "locator": "VS 3.35, Mahīdhara", "quote": "सर्वपापानां सर्वसंसारस्य च भर्जनसमर्थं तेजः"},
+    {"source": "wikisource-rv-3-62-sayana", "locator": "RV 3.62.10, Sāyaṇa", "quote": "अविद्यातत्कार्ययोर्भर्जनाद्भर्गः स्वयंज्योतिः परब्रह्मात्मकं तेजः"},
+    {"source": "wikisource-rv-3-62-sayana", "locator": "RV 3.62.10, Sāyaṇa (grammar)", "quote": "‘ भ्रस्ज पाके'"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a3",
+   "refs": ["w11", "w12", "w13", "w14"],
+   "kind": "theology",
+   "body": {
+    "en": "For all its grandeur, the mantra asks for just one thing, and it is not wealth or safety. It asks that our *dhiyaḥ*, our thoughts and understanding, be set moving: *pra-cud* is to drive forward, to urge on. Savitṛ's own name means the one who rouses; here he is asked to do for our minds what he does for the world. And it is 'our' minds, not 'mine'. Tradition also reads *dhiyaḥ* as deeds, so thought and action are both set going.",
+    "hi": "इतना महान मन्त्र, पर माँग केवल एक है, और वह धन या सुरक्षा नहीं। माँग यह है कि हमारी *धियः*, हमारे विचार और समझ, आगे बढ़ें: *प्र-चुद्* का अर्थ है आगे हाँकना, प्रेरित करना। सविता के नाम का ही अर्थ है 'जगाने वाला'; यहाँ उनसे कहा गया है कि जो वे संसार के लिए करते हैं, वही हमारे मन के लिए करें। और बात 'हमारी' बुद्धि की है, केवल 'मेरी' की नहीं। परम्परा *धियः* को कर्म भी मानती है: विचार और कर्म दोनों चल पड़ें।"
+   },
+   "citations": [
+    {"source": "mw-dhi", "locator": "MW dhī, p. 516,3", "quote": "understanding, intelligence, wisdom"},
+    {"source": "mw-pracud", "locator": "MW pra-√cud, p. 657,3", "quote": "to set in motion, drive on, urge, impel"},
+    {"source": "mw-savitr", "locator": "MW savitṛ, p. 1190,2", "quote": "a stimulator, rouser, vivifier"},
+    {"source": "wikisource-vs-3-35-uvata-mahidhara", "locator": "VS 3.35, Uvaṭa", "quote": "धीशब्दो बुद्धिवचनः कर्मवचनो वा वाग्वचनश्च"},
+    {"source": "wikisource-gopatha-1-1-32-36", "locator": "Gopatha Brāhmaṇa 1.1.32", "quote": "कर्माणि धियस् तद् उ ते प्रब्रवीमि"}
+   ],
+   "confidence": "high"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "ओम्", "iast": "om"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + bh → ṃ bh",
+     "explanation": {
+      "en": "The final m of om becomes ṃ before the bh of bhūḥ (next word): om + bhūḥ → oṃ bhūḥ. The sign ॐ writes the whole syllable.",
+      "hi": "ओम् का अन्तिम 'म्' आगे के 'भ' (भूः) से पहले अनुस्वार बन जाता है: ओम् + भूः → ओं भूः। ॐ चिह्न पूरे अक्षर को लिखता है।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "ओम्",
+     "iast": "om",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "ओम्", "iast": "om"},
+     "sense": {"dict": "mw", "headword": "om", "gloss": "a word of solemn affirmation and respectful assent"},
+     "meaning": {"en": "Om", "hi": "ॐ"}
+    }
+   ],
+   "meaning": {"en": "Om, the sacred syllable", "hi": "ॐ, पवित्र अक्षर"},
+   "aside": {
+    "en": "Om opens every Vedic recitation. Manu calls Om, the three world-words and this three-footed verse together 'the mouth of the Veda'.",
+    "hi": "हर वैदिक पाठ ॐ से आरम्भ होता है। मनु ॐ, तीन लोक-शब्दों और इस तीन चरणों वाले मन्त्र को मिलाकर 'वेद का मुख' कहते हैं।"
+   },
+   "notes": {
+    "en": "No saṃhitā places om before the verse; it comes from the recitation rule (TĀ 2.11, Manu 2.81) and the Mahānārāyaṇa form.",
+    "hi": "किसी संहिता में मन्त्र से पहले ॐ नहीं है; यह जप के नियम (तैत्तिरीय आरण्यक 2.11, मनु 2.81) और महानारायण उपनिषद् के रूप से आता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-om", "gretil-manusmrti", "wikisource-ta-2-11", "wikisource-mahanarayana-up-33-35"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "भूः", "iast": "bhūḥ"}],
+   "sandhi": [
+    {
+     "name": "rutva",
+     "rule": "ḥ + bh → r bh",
+     "explanation": {
+      "en": "The final ḥ of bhūḥ becomes r before the bh of bhuvaḥ (next word): bhūḥ + bhuvaḥ → bhūr bhuvaḥ.",
+      "hi": "भूः का विसर्ग आगे के 'भ' (भुवः) से पहले 'र्' बन जाता है: भूः + भुवः → भूर्भुवः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "भूः",
+     "iast": "bhūḥ",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "भूर्", "iast": "bhūr"},
+     "sense": {"dict": "mw", "headword": "bhūr", "gloss": "one of the 3 Vyāhṛtis, the earth"},
+     "meaning": {"en": "earth", "hi": "पृथ्वी"}
+    }
+   ],
+   "meaning": {"en": "earth, this world", "hi": "पृथ्वी, यह लोक"},
+   "notes": {
+    "en": "The first of the three world-words (vyāhṛtis). Originally a noun form of bhū 'earth, being', fixed as an indeclinable word.",
+    "hi": "तीन व्याहृतियों में पहली। मूल रूप से भू 'पृथ्वी, होना' का संज्ञा-रूप, जो अव्यय की तरह स्थिर हो गया।"
+   },
+   "confidence": "high",
+   "sources": ["mw-bhur", "wikisource-sb-2-1-4", "wikisource-tu-1-5", "shlokam-gayatri-mantra"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "भुवः", "iast": "bhuvaḥ"}],
+   "components": [
+    {
+     "sa": "भुवः",
+     "iast": "bhuvaḥ",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "भुवस्", "iast": "bhuvas"},
+     "sense": {"dict": "mw", "headword": "bhuvas", "gloss": "the air, atmosphere"},
+     "meaning": {"en": "mid-air", "hi": "अन्तरिक्ष"}
+    }
+   ],
+   "meaning": {"en": "the mid-air, the space between earth and sky", "hi": "अन्तरिक्ष, पृथ्वी और आकाश के बीच का लोक"},
+   "confidence": "high",
+   "sources": ["mw-bhuvas", "wikisource-sb-2-1-4", "wikisource-tu-1-5", "shlokam-gayatri-mantra"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "स्वः", "iast": "svaḥ"}],
+   "components": [
+    {
+     "sa": "स्वः",
+     "iast": "svaḥ",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "स्वर्", "iast": "svar"},
+     "sense": {"dict": "mw", "headword": "svar", "gloss": "bright space or sky, heaven"},
+     "meaning": {"en": "sky", "hi": "द्युलोक"}
+    }
+   ],
+   "meaning": {"en": "the bright sky, heaven", "hi": "उजला आकाश, स्वर्ग (द्युलोक)"},
+   "notes": {
+    "en": "The Taittirīya texts write suvaḥ, read as two syllables; the Vājasaneyi, Manu and popular recitation have svaḥ.",
+    "hi": "तैत्तिरीय ग्रन्थ इसे सुवः (दो अक्षर) लिखते हैं; वाजसनेयी संहिता, मनु और प्रचलित पाठ में स्वः है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-svar", "wikisource-sb-2-1-4", "wikisource-tu-1-5", "shlokam-gayatri-mantra"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "तत्", "iast": "tat"}],
+   "components": [
+    {
+     "sa": "तत्",
+     "iast": "tat",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+     "sense": {"dict": "mw", "headword": "tad", "gloss": "that, this"},
+     "meaning": {"en": "that", "hi": "वह"}
+    }
+   ],
+   "meaning": {"en": "that (radiance), i.e. Savitṛ's light", "hi": "उस (तेज को), अर्थात् सविता के प्रकाश को"},
+   "notes": {
+    "en": "Taken with bhargaḥ (both neuter): 'that radiance'. The Vājasaneyi commentators instead read tat as 'of that (Savitṛ)', which gives the same sense.",
+    "hi": "भर्गः के साथ लिया गया (दोनों नपुंसक): 'वह तेज'। वाजसनेयी के भाष्यकार तत् को 'उस (सविता) का' भी पढ़ते हैं; अर्थ वही रहता है।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "of that (Savitṛ)", "hi": "उस (सविता) के"},
+     "note": "Uvaṭa: तदिति षष्ठ्या विपरिणम्यते; Mahīdhara: तदिति षष्ठ्यर्थे. Sāyaṇa gives both."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-tad", "wikisource-rv-3-62-sayana", "wikisource-vs-3-35-uvata-mahidhara", "shlokam-gayatri-mantra"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "सवितुः", "iast": "savituḥ"}],
+   "sandhi": [
+    {
+     "name": "rutva",
+     "rule": "ḥ + v → r v",
+     "explanation": {
+      "en": "The final ḥ of savituḥ becomes r before the v of vareṇyam (next word): savituḥ + vareṇyam → savitur vareṇyam.",
+      "hi": "सवितुः का विसर्ग आगे के 'व' (वरेण्यम्) से पहले 'र्' बन जाता है: सवितुः + वरेण्यम् → सवितुर्वरेण्यम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "सवितृ",
+     "iast": "savitṛ",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "सू", "iast": "sū", "gana": 6, "gloss": {"en": "to set going, to rouse", "hi": "प्रेरित करना"}},
+     "formation": "√sū + tṛc (agent noun: the one who rouses)",
+     "sense": {"dict": "mw", "headword": "savitṛ", "gloss": "a stimulator, rouser, vivifier; N. of a sun-deity"},
+     "meaning": {"en": "Savitṛ", "hi": "सविता"}
+    }
+   ],
+   "meaning": {"en": "of Savitṛ, the Sun who rouses all", "hi": "सबको प्रेरणा देने वाले सविता (सूर्य) के"},
+   "epithet": true,
+   "aside": {
+    "en": "Savitṛ's name means 'the rouser': the sun as the power that wakes the world and sets every living thing going.",
+    "hi": "सविता नाम का अर्थ है 'जगाने वाला': सूर्य का वह रूप जो संसार को जगाता और हर प्राणी को चलाता है।"
+   },
+   "notes": {
+    "en": "Sāyaṇa reads Savitṛ first as the Lord who moves all from within, then as the sun; Uvaṭa as the giver of all life. The verse is addressed to Savitṛ (RV 3.62.10–12).",
+    "hi": "सायण सविता को पहले सबके भीतर से प्रेरित करने वाले परमेश्वर, फिर सूर्य मानते हैं; उवट सबको जन्म देने वाला। ऋग्वेद 3.62.10–12 के देवता सविता हैं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-savitr", "wikisource-rv-3-62-sayana", "wikisource-vs-3-35-uvata-mahidhara", "shlokam-gayatri-mantra"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "वरेण्यम्", "iast": "vareṇyam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + bh → ṃ bh",
+     "explanation": {
+      "en": "The final m of vareṇyam becomes ṃ before the bh of bhargaḥ (next word): vareṇyam + bhargaḥ → vareṇyaṃ bhargaḥ.",
+      "hi": "वरेण्यम् का अन्तिम 'म्' आगे के 'भ' (भर्गः) से पहले अनुस्वार बन जाता है: वरेण्यम् + भर्गः → वरेण्यं भर्गः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "वरेण्य",
+     "iast": "vareṇya",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "वरेण्य", "iast": "vareṇya"},
+     "sense": {"dict": "mw", "headword": "vareṇya", "gloss": "to be wished for, desirable, excellent, best among"},
+     "meaning": {"en": "most excellent", "hi": "सर्वश्रेष्ठ"}
+    }
+   ],
+   "meaning": {"en": "most excellent, worth choosing (radiance)", "hi": "सर्वश्रेष्ठ, वरण करने योग्य (तेज)"},
+   "literal": {"en": "to be chosen", "hi": "वरण करने योग्य"},
+   "notes": {
+    "en": "Describes bhargaḥ. Glossed varaṇīya 'to be chosen' (Uvaṭa, Mahīdhara) and 'to be worshipped and known by all' (Sāyaṇa).",
+    "hi": "भर्गः का विशेषण। उवट और महीधर: वरणीय; सायण: सबके द्वारा उपासना और ज्ञान के योग्य।"
+   },
+   "confidence": "high",
+   "sources": ["mw-varenya", "wikisource-rv-3-62-sayana", "wikisource-vs-3-35-uvata-mahidhara", "shlokam-gayatri-mantra"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "भर्गः", "iast": "bhargaḥ"}],
+   "sandhi": [
+    {
+     "name": "utva",
+     "rule": "aḥ + d → o d",
+     "explanation": {
+      "en": "The ending aḥ becomes o before the d of devasya (next word): bhargaḥ + devasya → bhargo devasya.",
+      "hi": "'अः' आगे के 'द' (देवस्य) से पहले 'ओ' बन जाता है: भर्गः + देवस्य → भर्गो देवस्य।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "भर्गस्",
+     "iast": "bhargas",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "भ्रस्ज्", "iast": "bhrasj", "gana": 6, "gloss": {"en": "to roast, to parch", "hi": "भूनना"}},
+     "formation": "√bhrasj + asun (Sāyaṇa)",
+     "sense": {"dict": "mw", "headword": "bhargas", "gloss": "radiance, lustre, splendour, glory"},
+     "meaning": {"en": "radiance", "hi": "तेज"}
+    }
+   ],
+   "meaning": {"en": "radiance, the light that burns away", "hi": "तेज, जला देने वाला प्रकाश"},
+   "alternatives": [
+    {
+     "reading": {"en": "food (as a gift of Savitṛ)", "hi": "अन्न (सविता की देन)"},
+     "note": "Sāyaṇa's third reading, after Gopatha 1.1.32: वेदांश्छन्दांसि सवितुर्वरेण्यं भर्गो देवस्य कवयोऽन्नमाहुः. Uvaṭa also allows 'vigour' (वीर्यं वै भर्गः)."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-bhargas", "wikisource-rv-3-62-sayana", "wikisource-vs-3-35-uvata-mahidhara", "shlokam-gayatri-mantra"]
+  },
+  "w9": {
+   "padaccheda": [{"sa": "देवस्य", "iast": "devasya"}],
+   "components": [
+    {
+     "sa": "देव",
+     "iast": "deva",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "देव", "iast": "deva"},
+     "sense": {"dict": "mw", "headword": "deva", "gloss": "a deity, god"},
+     "meaning": {"en": "god", "hi": "देव"}
+    }
+   ],
+   "meaning": {"en": "of the god, i.e. Savitṛ", "hi": "देव के, अर्थात् सविता के"},
+   "notes": {
+    "en": "In apposition to savituḥ. Sāyaṇa and Mahīdhara gloss it 'shining'.",
+    "hi": "सवितुः का समानाधिकरण। सायण और महीधर इसका अर्थ 'प्रकाशमान' देते हैं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-deva", "wikisource-rv-3-62-sayana", "wikisource-vs-3-35-uvata-mahidhara", "shlokam-gayatri-mantra"]
+  },
+  "w10": {
+   "padaccheda": [{"sa": "धीमहि", "iast": "dhīmahi"}],
+   "components": [
+    {
+     "sa": "धीमहि",
+     "iast": "dhīmahi",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "ध्यै", "iast": "dhyai", "gana": 1, "gloss": {"en": "to meditate on", "hi": "ध्यान करना"}},
+     "sense": {"dict": "mw", "headword": "dhyai", "gloss": "to think of, imagine, contemplate, meditate on"},
+     "meaning": {"en": "we meditate", "hi": "ध्यान करते हैं"}
+    }
+   ],
+   "meaning": {"en": "we meditate on, we hold in mind", "hi": "हम ध्यान करते हैं, मन में धारण करते हैं"},
+   "notes": {
+    "en": "An old Vedic form. Sāyaṇa and Uvaṭa derive it from dhyai 'to meditate' with a shortened stem, glossing ध्यायामः 'we meditate'; Sāyaṇa also offers dhī 'to hold'. The dictionary assigns the form rather to dhā 'to place, hold'.",
+    "hi": "पुराना वैदिक रूप। सायण और उवट इसे ध्यै 'ध्यान करना' से मानते हैं, अर्थ 'ध्यायामः' (हम ध्यान करते हैं); सायण धी 'धारण करना' भी सुझाते हैं। शब्दकोश इसे धा 'रखना, धारण करना' से जोड़ता है।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "may we hold (it) in the mind", "hi": "हम (उसे) मन में धारण करें"},
+     "note": "Sāyaṇa: ध्येयतया मनसा धारयेम; MW dhī: dhīmahi belongs rather to √dhā."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-dhyai", "mw-dhi", "wikisource-rv-3-62-sayana", "wikisource-vs-3-35-uvata-mahidhara", "shlokam-gayatri-mantra"]
+  },
+  "w11": {
+   "padaccheda": [{"sa": "धियः", "iast": "dhiyaḥ"}],
+   "sandhi": [
+    {
+     "name": "utva",
+     "rule": "aḥ + y → o y",
+     "explanation": {
+      "en": "The ending aḥ becomes o before the y of yaḥ (next word): dhiyaḥ + yaḥ → dhiyo yaḥ.",
+      "hi": "'अः' आगे के 'य' (यः) से पहले 'ओ' बन जाता है: धियः + यः → धियो यः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "धी",
+     "iast": "dhī",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "धी", "iast": "dhī"},
+     "sense": {"dict": "mw", "headword": "dhī", "gloss": "understanding, intelligence, wisdom"},
+     "meaning": {"en": "mind", "hi": "बुद्धि"}
+    }
+   ],
+   "meaning": {"en": "minds, thoughts", "hi": "बुद्धियों को, विचारों को"},
+   "alternatives": [
+    {
+     "reading": {"en": "deeds, acts", "hi": "कर्मों को"},
+     "note": "Sāyaṇa and Mahīdhara: बुद्धीः कर्माणि वा; Gopatha 1.1.32: कर्माणि धियः. Uvaṭa adds speech (वाचः)."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-dhi", "wikisource-rv-3-62-sayana", "wikisource-vs-3-35-uvata-mahidhara", "shlokam-gayatri-mantra"]
+  },
+  "w12": {
+   "padaccheda": [{"sa": "यः", "iast": "yaḥ"}],
+   "sandhi": [
+    {
+     "name": "utva",
+     "rule": "aḥ + n → o n",
+     "explanation": {
+      "en": "The ending aḥ becomes o before the n of naḥ (next word): yaḥ + naḥ → yo naḥ.",
+      "hi": "'अः' आगे के 'न' (नः) से पहले 'ओ' बन जाता है: यः + नः → यो नः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "यद्",
+     "iast": "yad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+     "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what, whichever, whatever"},
+     "meaning": {"en": "who", "hi": "जो"}
+    }
+   ],
+   "meaning": {"en": "(he) who, i.e. Savitṛ", "hi": "जो, अर्थात् सविता"},
+   "alternatives": [
+    {
+     "reading": {"en": "which (radiance)", "hi": "जो (तेज)"},
+     "note": "Sāyaṇa, Uvaṭa and Mahīdhara allow a gender switch (लिङ्गव्यत्यय): यद्भर्गो धियः प्रचोदयात्, the radiance itself urges our minds."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-yad", "wikisource-rv-3-62-sayana", "wikisource-vs-3-35-uvata-mahidhara", "shlokam-gayatri-mantra"]
+  },
+  "w13": {
+   "padaccheda": [{"sa": "नः", "iast": "naḥ"}],
+   "components": [
+    {
+     "sa": "नः",
+     "iast": "naḥ",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "अस्मद्", "iast": "asmad"},
+     "sense": {"dict": "mw", "headword": "nas", "gloss": "encl. form for acc. gen. dat. pl. of the 1st pers. pron."},
+     "meaning": {"en": "our", "hi": "हमारी"}
+    }
+   ],
+   "meaning": {"en": "our", "hi": "हमारी"},
+   "notes": {
+    "en": "The short unstressed plural of asmad, with dhiyaḥ: 'our minds'. Sāyaṇa, Uvaṭa and Mahīdhara all gloss अस्माकम्.",
+    "hi": "अस्मद् का छोटा बहुवचन रूप, धियः के साथ: 'हमारी बुद्धियाँ'। सायण, उवट और महीधर तीनों इसे 'अस्माकम्' कहते हैं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-nas", "mw-asmad", "wikisource-rv-3-62-sayana", "wikisource-vs-3-35-uvata-mahidhara", "shlokam-gayatri-mantra"]
+  },
+  "w14": {
+   "padaccheda": [{"sa": "प्रचोदयात्", "iast": "pracodayāt"}],
+   "components": [
+    {
+     "sa": "प्रचोदयात्",
+     "iast": "pracodayāt",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "चुद्", "iast": "cud", "gana": 10, "prefixes": ["pra"], "gloss": {"en": "to urge on, to set in motion", "hi": "प्रेरित करना, आगे बढ़ाना"}},
+     "sense": {"dict": "mw", "headword": "pracud", "gloss": "to set in motion, drive on, urge, impel"},
+     "meaning": {"en": "may stir", "hi": "प्रेरित करें"}
+    }
+   ],
+   "meaning": {"en": "may (he, i.e. Savitṛ) set in motion, urge forward", "hi": "(वे, अर्थात् सविता) प्रेरित करें, आगे बढ़ाएँ"},
+   "notes": {
+    "en": "An old Vedic mood of wish and intent, built on codayati with a long ā (Sāyaṇa: चोदयतेर्लेट्याडागमः). Glossed प्रेरयेत् 'may he urge' (Sāyaṇa) and प्रेरयति 'he urges' (Uvaṭa, Mahīdhara).",
+    "hi": "वैदिक भाषा का इच्छा-सूचक पुराना रूप, चोदयति में दीर्घ 'आ' जोड़कर (सायण: चोदयतेर्लेट्याडागमः)। सायण: प्रेरयेत् 'प्रेरित करें'; उवट और महीधर: प्रेरयति 'प्रेरित करते हैं'।"
+   },
+   "confidence": "high",
+   "sources": ["mw-pracud", "mw-cud", "wikisource-rv-3-62-sayana", "wikisource-vs-3-35-uvata-mahidhara", "shlokam-gayatri-mantra"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-11", "by": "ai", "action": "Drafted from evidence pack."}]
+ }
+}
