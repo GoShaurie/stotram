@@ -287,7 +287,7 @@ export const StotramSchema = z.object({
   summary: Localized,
   // One short line, the hymn's heart in a few words: the front-page tile under the deity (0.3.6).
   tagline: Localized.optional(),
-  // Where the text comes from, with its number, for the page header: "Ṛgveda, book 3, hymn 62, verse 10" (0.3.8).
+  // Where the text comes from, with its number, for the page header: "Ṛgveda, maṇḍala 3, sūkta 62, mantra 10" (0.3.8).
   source_text: Localized.optional(),
   about: Localized.optional(),
   tags: z.array(z.string()).optional(),

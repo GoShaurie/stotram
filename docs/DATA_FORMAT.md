@@ -48,7 +48,7 @@ Enforced by: the Zod schema [`lib/schema.ts`](../lib/schema.ts) (the single sche
   "meter": { "id": "pancacamara", "name": "pañcacāmara", "description": { "en": "…", "hi": "…" } },  // id → data/meters.json
   "summary": { "en": "…", "hi": "…" },        // one or two plain sentences (page header, meta description)
   "tagline": { "en": "Who is Shiva?", "hi": "…" },  // one short line (≤48 chars): what the hymn is about, for the front-page tile
-  "source_text": { "en": "Ṛgveda, book 3, hymn 62, verse 10", "hi": "ऋग्वेद, मण्डल 3, सूक्त 62, मन्त्र 10" },  // optional: the work the text is from and where, shown in the page header; omit for a free-standing hymn
+  "source_text": { "en": "Ṛgveda, maṇḍala 3, sūkta 62, mantra 10", "hi": "ऋग्वेद, मण्डल 3, सूक्त 62, मन्त्र 10" },  // optional: the work the text is from and where, shown in the page header; omit for a free-standing hymn
   "about": { "en": "rich text", "hi": "…" },   // Genius "About": what it is, origin, why it matters; links into annotations
   "tags": ["shiva", "tandava", "mahashivaratri"],
   "credits": [ { "role": "composer", "value": {…}, "note": {…}, "sources": ["…"] } ],
@@ -227,7 +227,7 @@ The validator checks every internal link resolves.
 - Generated JSON Schema / Zod types from one definition
 
 ## Changelog
-- **0.3.8** (2026-12-11): optional `source_text` (en/hi): the scripture or larger work the text is found in, with its book/chapter/verse number where known ("Ṛgveda, book 3, hymn 62, verse 10"; "Rāmarakṣā Stotra, verse 33"). Shown under the byline in the stotram and verse page headers. Leave it out for a free-standing hymn. The validator warns above 80 characters.
+- **0.3.8** (2026-12-11): optional `source_text` (en/hi): the scripture or larger work the text is found in, with its book/chapter/verse number where known ("Ṛgveda, maṇḍala 3, sūkta 62, mantra 10"; "Rāmarakṣā Stotra, śloka 33"), in the work's own divisions, not "book/hymn/verse". Shown under the byline in the stotram and verse page headers. Leave it out for a free-standing hymn. The validator warns above 80 characters.
 - **0.3.7** (2026-12-05): optional `dhatu.nama {sa, iast}`: the noun a verb made from a noun comes from (*namasya* ← *namas*). Such a verb needs no gaṇa (T1.8), and T2.4 generates its forms from the noun. No other shape change.
 - **0.3.6** (2026-12-04): optional `tagline` (en/hi): one short, crisp line saying what the hymn is about ("Shiva's cosmic Tandava dance", "Who is Shiva?"), shown on the front-page tiles instead of the summary. The validator warns when it is missing or over 48 characters.
 - **0.3.5** (2026-11-24): optional `lines[].meter_irregular` (plain string, data only): why a line doesn't scan when every witness has the same reading (e.g. Rudrāṣṭakam 7a, *na yāvad umā°*). T3.1 then flags the line for a human instead of failing it. The validator rejects an empty note.

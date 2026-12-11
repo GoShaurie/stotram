@@ -92,8 +92,9 @@ When the owner gives a new preference, add it here (with the date) in the same c
   buttons About, Q&A and Print / PDF. The verse count, word count and annotation count, and the 1…N verse buttons,
   are gone. *(2026-12-10)*
 - **Name the source in the header.** Wherever the text is part of a larger work and we know where, the stotram and
-  verse page headers say so under the byline, with the number: "from Ṛgveda, book 3, hymn 62, verse 10", "from
-  Rāmarakṣā Stotra, verse 33" (`source_text`). Free-standing hymns (most Śaṅkara stotras, Śiva Tāṇḍava) have none.
+  verse page headers say so under the byline, with the number: "from Ṛgveda, maṇḍala 3, sūkta 62, mantra 10",
+  "from Rāmarakṣā Stotra, śloka 33". Use the work's own divisions (maṇḍala, sūkta, mantra; parva, adhyāya; śloka; dohā),
+  never "book, hymn, verse" (`source_text`). Free-standing hymns (most Śaṅkara stotras, Śiva Tāṇḍava) have none.
   *(2026-12-11)*
 - **Taglines are one crisp line on what the hymn says**, not a description of the text: "Shiva's cosmic Tandava
   dance", "The formless form of Rudra", "Who is Shiva?". Short enough never to wrap on a tile (≤48 characters).
