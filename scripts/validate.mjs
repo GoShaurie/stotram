@@ -66,6 +66,11 @@ function validateFile(path, { publish }) {
     for (const l of ["en", "hi"])
       if ((doc.tagline?.[l] ?? "").length > 48) warn("tagline", `${l} is ${doc.tagline[l].length} chars; keep it to one short line (≤48)`);
   } else warn("tagline", "missing: the front-page tile falls back to the summary");
+  if (doc.source_text !== undefined) {
+    requireLangs(doc.source_text, "source_text");
+    for (const l of ["en", "hi"])
+      if ((doc.source_text?.[l] ?? "").length > 80) warn("source_text", `${l} is ${doc.source_text[l].length} chars; keep it to the work and its number (≤80)`);
+  }
 
   const sourceIds = new Set();
   for (const [i, s] of (doc.sources ?? []).entries()) {

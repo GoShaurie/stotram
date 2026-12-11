@@ -46,6 +46,7 @@ export default async function StotramPage({ params }: PageProps<"/stotram/[id]">
         title={s.title.en}
         summary={s.summary.en}
         author={s.credits?.find((c) => c.role === "composer")?.value.en}
+        source={s.source_text?.en}
       >
         <nav aria-label="Jump to" className="mt-6 flex flex-wrap gap-2 text-sm">
           {s.about && <HeaderPill href="#about">{PAGE.about}</HeaderPill>}

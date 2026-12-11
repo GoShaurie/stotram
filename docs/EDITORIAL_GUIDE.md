@@ -91,6 +91,10 @@ When the owner gives a new preference, add it here (with the date) in the same c
 - **Stotram page header: no stats, no verse-number buttons.** Under the title, byline and summary only the jump
   buttons About, Q&A and Print / PDF. The verse count, word count and annotation count, and the 1…N verse buttons,
   are gone. *(2026-12-10)*
+- **Name the source in the header.** Wherever the text is part of a larger work and we know where, the stotram and
+  verse page headers say so under the byline, with the number: "from Ṛgveda, book 3, hymn 62, verse 10", "from
+  Rāmarakṣā Stotra, verse 33" (`source_text`). Free-standing hymns (most Śaṅkara stotras, Śiva Tāṇḍava) have none.
+  *(2026-12-11)*
 - **Taglines are one crisp line on what the hymn says**, not a description of the text: "Shiva's cosmic Tandava
   dance", "The formless form of Rudra", "Who is Shiva?". Short enough never to wrap on a tile (≤48 characters).
   *(2026-12-04)*

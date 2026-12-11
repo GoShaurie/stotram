@@ -52,7 +52,7 @@ export default async function VersePage({ params }: PageProps<"/stotram/[id]/ver
           [`Verse ${verse.number}`, versePath(s, verse)],
         ])}
       />
-      <StotramHeader deity={primaryDeity(s).id} sa={s.title.sa} title={s.title.en} summary={s.summary.en}>
+      <StotramHeader deity={primaryDeity(s).id} sa={s.title.sa} title={s.title.en} summary={s.summary.en} source={s.source_text?.en}>
         <nav aria-label="Breadcrumb" className="mt-6 flex flex-wrap gap-2 text-sm">
           <HeaderPill href={stotramPath(s)}>← Full stotram</HeaderPill>
         </nav>
