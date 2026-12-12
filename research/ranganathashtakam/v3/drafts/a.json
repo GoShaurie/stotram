@@ -1,0 +1,665 @@
+{
+ "id": "v3",
+ "number": 3,
+ "kind": "verse",
+ "meter": "upajati",
+ "concepts": ["ranganatha", "abodes-of-the-lord"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "लक्ष्मीनिवासे", "iast": "lakṣmīnivāse"},
+    {"id": "w2", "text": "जगतां", "iast": "jagatāṃ"},
+    {"id": "w3", "text": "निवासे", "iast": "nivāse"}
+   ],
+   "end": ""
+  },
+  {
+   "words": [
+    {"id": "w4", "text": "हृत्पद्मवासे", "iast": "hṛtpadmavāse"},
+    {"id": "w5", "text": "रविबिम्बवासे", "iast": "ravibimbavāse"}
+   ],
+   "end": "।"
+  },
+  {
+   "words": [
+    {"id": "w6", "text": "कृपानिवासे", "iast": "kṛpānivāse"},
+    {"id": "w7", "text": "गुणवृन्दवासे", "iast": "guṇavṛndavāse"}
+   ],
+   "end": ""
+  },
+  {
+   "words": [
+    {"id": "w8", "text": "श्रीरङ्गवासे", "iast": "śrīraṅgavāse"},
+    {"id": "w9", "text": "रमतां", "iast": "ramatāṃ"},
+    {"id": "w10", "text": "मनो", "iast": "mano"},
+    {"id": "w11", "text": "मे", "iast": "me"}
+   ],
+   "end": "॥ ३ ॥"
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w1"],
+   "iast": "lakṣmī-nivāsa",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "लक्ष्म्याः निवासः, तस्मिन्",
+   "meaning": {"en": "in the home of Lakṣmī", "hi": "लक्ष्मी के निवास में"}
+  },
+  "c2": {
+   "members": ["w4"],
+   "iast": "hṛt-padma-vāsa",
+   "type": "bahuvrīhi",
+   "structure": "((hṛd-padma)-vāsa)",
+   "vigraha": "हृदः पद्मं हृत्पद्मम्, तत् वासः यस्य सः, तस्मिन्",
+   "meaning": {"en": "in Him whose dwelling is the lotus of the heart", "hi": "उनमें, जिनका निवास हृदय-कमल है"}
+  },
+  "c3": {
+   "members": ["w5"],
+   "iast": "ravi-bimba-vāsa",
+   "type": "bahuvrīhi",
+   "structure": "((ravi-bimba)-vāsa)",
+   "vigraha": "रवेः बिम्बं रविबिम्बम्, तत् वासः यस्य सः, तस्मिन्",
+   "meaning": {"en": "in Him whose dwelling is the disc of the sun", "hi": "उनमें, जिनका निवास सूर्य-मण्डल है"}
+  },
+  "c4": {
+   "members": ["w6"],
+   "iast": "kṛpā-nivāsa",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "कृपायाः निवासः, तस्मिन्",
+   "meaning": {"en": "in the home of compassion", "hi": "करुणा के धाम में"}
+  },
+  "c5": {
+   "members": ["w7"],
+   "iast": "guṇa-vṛnda-vāsa",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "structure": "((guṇa-vṛnda)-vāsa)",
+   "vigraha": "गुणानां वृन्दं गुणवृन्दम्, तस्य वासः, तस्मिन्",
+   "meaning": {"en": "in the home of all good qualities", "hi": "समस्त सद्गुणों के धाम में"}
+  },
+  "c6": {
+   "members": ["w8"],
+   "iast": "śrīraṅga-vāsa",
+   "type": "bahuvrīhi",
+   "vigraha": "श्रीरङ्गे वासः यस्य सः, तस्मिन्",
+   "meaning": {"en": "in Him whose dwelling is at Śrīraṅgam", "hi": "उनमें, जिनका निवास श्रीरंगम में है"}
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "लक्ष्मीनिवासे",
+   "iast": "lakṣmīnivāse",
+   "morph": {"type": "subanta", "stem": {"sa": "लक्ष्मीनिवास", "iast": "lakṣmīnivāsa"}, "gender": "masculine", "case": "locative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "जगताम्",
+   "iast": "jagatām",
+   "morph": {"type": "subanta", "stem": {"sa": "जगत्", "iast": "jagat"}, "gender": "neuter", "case": "genitive", "number": "plural"},
+   "role": "sambandha",
+   "head": "p3"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "निवासे",
+   "iast": "nivāse",
+   "morph": {"type": "subanta", "stem": {"sa": "निवास", "iast": "nivāsa"}, "gender": "masculine", "case": "locative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p4",
+   "words": ["w4"],
+   "sa": "हृत्पद्मवासे",
+   "iast": "hṛtpadmavāse",
+   "morph": {"type": "subanta", "stem": {"sa": "हृत्पद्मवास", "iast": "hṛtpadmavāsa"}, "gender": "masculine", "case": "locative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p5",
+   "words": ["w5"],
+   "sa": "रविबिम्बवासे",
+   "iast": "ravibimbavāse",
+   "morph": {"type": "subanta", "stem": {"sa": "रविबिम्बवास", "iast": "ravibimbavāsa"}, "gender": "masculine", "case": "locative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p6",
+   "words": ["w6"],
+   "sa": "कृपानिवासे",
+   "iast": "kṛpānivāse",
+   "morph": {"type": "subanta", "stem": {"sa": "कृपानिवास", "iast": "kṛpānivāsa"}, "gender": "masculine", "case": "locative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p7",
+   "words": ["w7"],
+   "sa": "गुणवृन्दवासे",
+   "iast": "guṇavṛndavāse",
+   "morph": {"type": "subanta", "stem": {"sa": "गुणवृन्दवास", "iast": "guṇavṛndavāsa"}, "gender": "masculine", "case": "locative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p8",
+   "words": ["w8"],
+   "sa": "श्रीरङ्गवासे",
+   "iast": "śrīraṅgavāse",
+   "morph": {"type": "subanta", "stem": {"sa": "श्रीरङ्गवास", "iast": "śrīraṅgavāsa"}, "gender": "masculine", "case": "locative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p9",
+   "words": ["w9"],
+   "sa": "रमताम्",
+   "iast": "ramatām",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "रम्", "iast": "ram", "gana": 1}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "ātmanepada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p10",
+   "words": ["w10"],
+   "sa": "मनः",
+   "iast": "manaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "मनस्", "iast": "manas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p9"
+  },
+  {
+   "id": "p11",
+   "words": ["w11"],
+   "sa": "मे",
+   "iast": "me",
+   "morph": {"type": "subanta", "stem": {"sa": "अस्मद्", "iast": "asmad"}, "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p10"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "रङ्गनाथे",
+   "iast": "raṅganāthe",
+   "morph": {"type": "subanta", "stem": {"sa": "रङ्गनाथ", "iast": "raṅganātha"}, "gender": "masculine", "case": "locative", "number": "singular"},
+   "role": "adhikaraṇa",
+   "head": "p9",
+   "meaning": {"en": "in Him, i.e. Raṅganātha (the one all the descriptions point to)", "hi": "उन रंगनाथ में (जिनके ये सब विशेषण हैं)"}
+  }
+ ],
+ "anvaya": ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "x1", "p11", "p10", "p9"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "In the home of Lakṣmī,"},
+     {"refs": ["w3"], "text": "the home"},
+     {"refs": ["w2"], "text": "of the worlds,"}
+    ],
+    [
+     {"refs": ["w4"], "text": "who dwells in the lotus of the heart,"},
+     {"refs": ["w5"], "text": "who dwells in the disc of the sun,"}
+    ],
+    [
+     {"refs": ["w6"], "text": "the home of compassion,"},
+     {"refs": ["w7"], "text": "the home of all good qualities,"}
+    ],
+    [
+     {"refs": ["w8"], "text": "who dwells at Śrīraṅgam:"},
+     {"refs": ["x1"], "text": "in Him, Raṅganātha,"},
+     {"refs": ["w9"], "text": "may"},
+     {"refs": ["w11"], "text": "my"},
+     {"refs": ["w10"], "text": "mind"},
+     {"refs": ["w9"], "text": "delight."}
+    ]
+   ],
+   "bhavartha": "He is the home where Lakṣmī lives, and the home of all the worlds. Yet He Himself makes His home in the lotus of the heart and in the shining disc of the sun. Compassion lives in Him, and every good quality with it. In this Raṅganātha, who dwells at Śrīraṅgam, may my mind find its delight."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "लक्ष्मी के निवास,"},
+     {"refs": ["w2"], "text": "लोकों के"},
+     {"refs": ["w3"], "text": "निवास,"}
+    ],
+    [
+     {"refs": ["w4"], "text": "हृदय-कमल में बसने वाले,"},
+     {"refs": ["w5"], "text": "सूर्य-मण्डल में बसने वाले,"}
+    ],
+    [
+     {"refs": ["w6"], "text": "करुणा के धाम,"},
+     {"refs": ["w7"], "text": "समस्त सद्गुणों के धाम,"}
+    ],
+    [
+     {"refs": ["w8"], "text": "श्रीरंगम में बसने वाले"},
+     {"refs": ["x1"], "text": "उन रंगनाथ में"},
+     {"refs": ["w11"], "text": "मेरा"},
+     {"refs": ["w10"], "text": "मन"},
+     {"refs": ["w9"], "text": "रमे।"}
+    ]
+   ],
+   "bhavartha": "वे वह धाम हैं जहाँ लक्ष्मी रहती हैं, और सारे लोकों के भी निवास हैं। फिर भी वे स्वयं हृदय के कमल में और सूर्य के चमकते मण्डल में बसते हैं। करुणा उनमें रहती है, और उसके साथ हर सद्गुण भी। श्रीरंगम में बसने वाले उन्हीं रंगनाथ में मेरा मन रमे।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3", "w4", "w5"],
+   "kind": "wordplay",
+   "body": {
+    "en": "Every word in these two lines means 'home', but the homes face two ways. In the first line others live in Him: He is the home of Lakṣmī and the home of the worlds. In the second line He lives in them: His home is the lotus of the heart and the round, shining disc of the sun. The Lord who holds every world inside Him also fits inside one small heart.",
+    "hi": "इन दो पंक्तियों का हर शब्द 'घर' कहता है, पर ये घर दो ओर खुलते हैं। पहली पंक्ति में दूसरे उनमें रहते हैं: वे लक्ष्मी के निवास हैं और लोकों के भी निवास। दूसरी पंक्ति में वे स्वयं दूसरों में रहते हैं: उनका घर हृदय का कमल है और सूर्य का गोल, चमकता मण्डल। जो प्रभु सारे लोकों को अपने भीतर रखते हैं, वही एक छोटे-से हृदय में भी समा जाते हैं।"
+   },
+   "citations": [
+    {"source": "sanskritdocuments-ranganathashtakam", "locator": "stanza 3", "quote": "लक्ष्मीनिवासे जगतां निवासे हृत्पद्मवासे रविबिम्बवासे"},
+    {"source": "mw-nivasa", "locator": "MW nivāsa, p. 559", "quote": "dwelling-place, abode, house, habitation"},
+    {"source": "mw-vasa", "locator": "MW vāsa, p. 947", "quote": "ifc. = having one's abode in, dwelling or living in"},
+    {"source": "mw-bimba", "locator": "MW bimba, p. 731", "quote": "the disk of the sun or moon"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w6", "w7"],
+   "kind": "variant",
+   "body": {
+    "en": "A sister hymn to Raṅganātha, the Śrīraṅgarāja-stotra, keeps this stanza's other three lines but has a different third line: *kṣīrābdhi-vāse phaṇi-bhoga-vāse*, 'who dwells in the ocean of milk, who dwells on the coils of the hooded serpent'. Those are places you can picture. The line here puts qualities in their place, compassion and every virtue, so His home becomes His goodness. (Some printings spell *vṛnda* as *bṛnda*; it is the same word.)",
+    "hi": "रंगनाथ का एक सहोदर स्तोत्र, श्रीरंगराज-स्तोत्र, इस श्लोक की बाकी तीन पंक्तियाँ रखता है, पर तीसरी पंक्ति अलग है: *क्षीराब्धिवासे फणिभोगवासे*, 'जो क्षीरसागर में बसते हैं, जो फनधारी नाग की कुण्डलियों पर बसते हैं'। वे ऐसे स्थान हैं जिनकी छवि आँखों में उतरती है। यहाँ की पंक्ति उनकी जगह गुण रखती है, करुणा और हर सद्गुण, और इस तरह उनका घर उनकी भलाई बन जाता है। (कुछ पाठों में *वृन्द* को *बृन्द* लिखा है; शब्द वही है।)"
+   },
+   "citations": [
+    {"source": "sanskritdocuments-ranganathashtakam", "locator": "stanza 3", "quote": "कृपानिवासे गुणवृन्दवासे"},
+    {"source": "shlokam-ranganathashtakam", "locator": "stanza 3", "quote": "कृपानिवासे गुणबृन्दवासे"},
+    {"source": "vedadhara-srirangaraja-stotram", "locator": "Śrīraṅgarāja-stotra stanza 3", "quote": "क्षीराब्धिवासे फणिभोगवासे"},
+    {"source": "mw-phanin", "locator": "MW phaṇin, p. 716", "quote": "‘hooded’, a serpent"},
+    {"source": "mw-bhoga", "locator": "MW bhoga, p. 767", "quote": "coil (of a serpent)"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "लक्ष्मी", "iast": "lakṣmī"}, {"sa": "निवासे", "iast": "nivāse"}],
+   "components": [
+    {
+     "sa": "लक्ष्मी",
+     "iast": "lakṣmī",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "लक्ष्मी", "iast": "lakṣmī"},
+     "sense": {"dict": "mw", "headword": "lakṣmī", "gloss": "N. of the goddess of fortune and beauty"},
+     "meaning": {"en": "Lakṣmī", "hi": "लक्ष्मी"}
+    },
+    {
+     "sa": "निवास",
+     "iast": "nivāsa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "वस्", "iast": "vas", "gana": 1, "prefixes": ["ni"], "gloss": {"en": "to dwell", "hi": "रहना, बसना"}},
+     "formation": "ni + √vas + ghañ (noun of place)",
+     "sense": {"dict": "mw", "headword": "nivāsa", "gloss": "dwelling-place, abode, house, habitation"},
+     "meaning": {"en": "home", "hi": "निवास"}
+    }
+   ],
+   "meaning": {"en": "(in Him, i.e. Raṅganātha) the home of Lakṣmī", "hi": "लक्ष्मी के निवास (में), अर्थात् रंगनाथ में"},
+   "aside": {
+    "en": "Lakṣmī, goddess of fortune and beauty, is Viṣṇu's wife; here He is the home she lives in.",
+    "hi": "सौभाग्य और सौन्दर्य की देवी लक्ष्मी विष्णु की पत्नी हैं; यहाँ वे ही वह घर हैं जिसमें लक्ष्मी रहती हैं।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "(in Him) who dwells with Lakṣmī", "hi": "(उनमें) जो लक्ष्मी के साथ निवास करते हैं"},
+     "note": "shlokam-ranganathashtakam and greenmesg-ranganathashtakam paraphrase 'abode of him dwelling with devi Lakshmi (in Vaikuntha)'; their word gloss is 'abode of Lakshmi'."
+    }
+   ],
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-lakshmi", "mw-nivasa", "shlokam-ranganathashtakam", "sanskritdocuments-ranganathashtakam"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "जगताम्", "iast": "jagatām"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m turns into the nasal dot before the n of nivāse (next word): jagatām + nivāse → jagatāṃ nivāse.",
+      "hi": "अन्तिम 'म्' आगे के 'न' (निवासे) से पहले अनुस्वार बन जाता है: जगताम् + निवासे → जगतां निवासे।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "जगत्",
+     "iast": "jagat",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "जगत्", "iast": "jagat"},
+     "sense": {"dict": "mw", "headword": "jagat", "gloss": "the worlds"},
+     "meaning": {"en": "worlds", "hi": "लोक"}
+    }
+   ],
+   "meaning": {"en": "of the worlds", "hi": "लोकों के"},
+   "notes": {
+    "en": "Goes with the next word, nivāse: 'the home of the worlds'. The -ām ending means 'of' and marks many.",
+    "hi": "अगले शब्द निवासे के साथ: 'लोकों का निवास'। '-आम्' अन्त 'के' का अर्थ देता है और बहुतों को बताता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-jagat", "shlokam-ranganathashtakam", "sanskritdocuments-ranganathashtakam"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "निवासे", "iast": "nivāse"}],
+   "components": [
+    {
+     "sa": "निवास",
+     "iast": "nivāsa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "वस्", "iast": "vas", "gana": 1, "prefixes": ["ni"], "gloss": {"en": "to dwell", "hi": "रहना, बसना"}},
+     "formation": "ni + √vas + ghañ (noun of place)",
+     "sense": {"dict": "mw", "headword": "nivāsa", "gloss": "dwelling-place, abode, house, habitation"},
+     "meaning": {"en": "home", "hi": "निवास"}
+    }
+   ],
+   "meaning": {"en": "(in Him, i.e. Raṅganātha) the home (of the worlds)", "hi": "(लोकों के) निवास (में), अर्थात् रंगनाथ में"},
+   "confidence": "high",
+   "sources": ["mw-nivasa", "shlokam-ranganathashtakam", "sanskritdocuments-ranganathashtakam"]
+  },
+  "w4": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "हृद्", "iast": "hṛd"}, {"sa": "पद्म", "iast": "padma"}, {"sa": "वासे", "iast": "vāse"}],
+   "sandhi": [
+    {
+     "name": "cartva",
+     "rule": "d + p → t + p",
+     "explanation": {
+      "en": "Inside the word, the d of hṛd hardens to t before the p of padma: hṛd + padma → hṛtpadma.",
+      "hi": "शब्द के भीतर हृद् का 'द्' आगे के 'प' (पद्म) से पहले 'त्' बन जाता है: हृद् + पद्म → हृत्पद्म।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "हृद्",
+     "iast": "hṛd",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "हृद्", "iast": "hṛd"},
+     "sense": {"dict": "mw", "headword": "hṛd", "gloss": "the heart"},
+     "meaning": {"en": "heart", "hi": "हृदय"}
+    },
+    {
+     "sa": "पद्म",
+     "iast": "padma",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "पद्म", "iast": "padma"},
+     "sense": {"dict": "mw", "headword": "padma", "gloss": "a lotus"},
+     "meaning": {"en": "lotus", "hi": "कमल"}
+    },
+    {
+     "sa": "वास",
+     "iast": "vāsa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "वस्", "iast": "vas", "gana": 1, "gloss": {"en": "to dwell", "hi": "रहना, बसना"}},
+     "formation": "√vas + ghañ",
+     "sense": {"dict": "mw", "headword": "vāsa", "gloss": "dwelling, residence, abode"},
+     "meaning": {"en": "dwelling", "hi": "निवास"}
+    }
+   ],
+   "meaning": {"en": "(in Him, i.e. Raṅganātha) who dwells in the lotus of the heart", "hi": "हृदय-कमल में बसने वाले (में), अर्थात् रंगनाथ में"},
+   "literal": {"en": "whose dwelling is the heart-lotus", "hi": "जिनका निवास हृदय-कमल है"},
+   "confidence": "high",
+   "sources": ["mw-hrd", "mw-padma", "mw-vasa", "shlokam-ranganathashtakam", "sanskritdocuments-ranganathashtakam"]
+  },
+  "w5": {
+   "compound": "c3",
+   "padaccheda": [{"sa": "रवि", "iast": "ravi"}, {"sa": "बिम्ब", "iast": "bimba"}, {"sa": "वासे", "iast": "vāse"}],
+   "components": [
+    {
+     "sa": "रवि",
+     "iast": "ravi",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "रवि", "iast": "ravi"},
+     "sense": {"dict": "mw", "headword": "ravi", "gloss": "the sun"},
+     "meaning": {"en": "sun", "hi": "सूर्य"}
+    },
+    {
+     "sa": "बिम्ब",
+     "iast": "bimba",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "बिम्ब", "iast": "bimba"},
+     "sense": {"dict": "mw", "headword": "bimba", "gloss": "the disk of the sun or moon"},
+     "meaning": {"en": "disc", "hi": "मण्डल"}
+    },
+    {
+     "sa": "वास",
+     "iast": "vāsa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "वस्", "iast": "vas", "gana": 1, "gloss": {"en": "to dwell", "hi": "रहना, बसना"}},
+     "formation": "√vas + ghañ",
+     "sense": {"dict": "mw", "headword": "vāsa", "gloss": "dwelling, residence, abode"},
+     "meaning": {"en": "dwelling", "hi": "निवास"}
+    }
+   ],
+   "meaning": {"en": "(in Him, i.e. Raṅganātha) who dwells in the disc of the sun", "hi": "सूर्य-मण्डल में बसने वाले (में), अर्थात् रंगनाथ में"},
+   "literal": {"en": "whose dwelling is the sun's disc", "hi": "जिनका निवास सूर्य-मण्डल है"},
+   "aside": {
+    "en": "*bimba* is the sun's round, blazing disc, the part you see in the sky. Tradition sees the sun as an image of the divine, so the Lord lives in its light.",
+    "hi": "*बिम्ब* सूर्य का गोल, दहकता मण्डल है, जो आकाश में दिखता है। परम्परा सूर्य को दिव्य की छवि मानती है, इसलिए प्रभु उसके प्रकाश में बसते हैं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-ravi", "mw-bimba", "mw-vasa", "shlokam-ranganathashtakam", "sanskritdocuments-ranganathashtakam"]
+  },
+  "w6": {
+   "compound": "c4",
+   "padaccheda": [{"sa": "कृपा", "iast": "kṛpā"}, {"sa": "निवासे", "iast": "nivāse"}],
+   "components": [
+    {
+     "sa": "कृपा",
+     "iast": "kṛpā",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "कृपा", "iast": "kṛpā"},
+     "sense": {"dict": "mw", "headword": "kṛpā", "gloss": "pity, tenderness, compassion"},
+     "meaning": {"en": "compassion", "hi": "करुणा"}
+    },
+    {
+     "sa": "निवास",
+     "iast": "nivāsa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "वस्", "iast": "vas", "gana": 1, "prefixes": ["ni"], "gloss": {"en": "to dwell", "hi": "रहना, बसना"}},
+     "formation": "ni + √vas + ghañ (noun of place)",
+     "sense": {"dict": "mw", "headword": "nivāsa", "gloss": "dwelling-place, abode, house, habitation"},
+     "meaning": {"en": "home", "hi": "धाम"}
+    }
+   ],
+   "meaning": {"en": "(in Him, i.e. Raṅganātha) the home of compassion", "hi": "करुणा के धाम (में), अर्थात् रंगनाथ में"},
+   "confidence": "high",
+   "sources": ["mw-krpa", "mw-nivasa", "shlokam-ranganathashtakam", "sanskritdocuments-ranganathashtakam"]
+  },
+  "w7": {
+   "compound": "c5",
+   "padaccheda": [{"sa": "गुण", "iast": "guṇa"}, {"sa": "वृन्द", "iast": "vṛnda"}, {"sa": "वासे", "iast": "vāse"}],
+   "components": [
+    {
+     "sa": "गुण",
+     "iast": "guṇa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "गुण", "iast": "guṇa"},
+     "sense": {"dict": "mw", "headword": "guṇa", "gloss": "good quality, virtue, merit, excellence"},
+     "meaning": {"en": "virtue", "hi": "सद्गुण"}
+    },
+    {
+     "sa": "वृन्द",
+     "iast": "vṛnda",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "वृन्द", "iast": "vṛnda"},
+     "sense": {"dict": "mw", "headword": "vṛnda", "gloss": "a heap, multitude, host"},
+     "meaning": {"en": "multitude", "hi": "समूह"}
+    },
+    {
+     "sa": "वास",
+     "iast": "vāsa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "वस्", "iast": "vas", "gana": 1, "gloss": {"en": "to dwell", "hi": "रहना, बसना"}},
+     "formation": "√vas + ghañ",
+     "sense": {"dict": "mw", "headword": "vāsa", "gloss": "abode, habitation"},
+     "meaning": {"en": "home", "hi": "धाम"}
+    }
+   ],
+   "meaning": {"en": "(in Him, i.e. Raṅganātha) the home of all good qualities", "hi": "समस्त सद्गुणों के धाम (में), अर्थात् रंगनाथ में"},
+   "literal": {"en": "the home of the multitude of virtues", "hi": "गुणों के समूह का निवास"},
+   "notes": {
+    "en": "Some printings spell the middle part बृन्द (bṛnda); it is the same word.",
+    "hi": "कुछ पाठों में बीच का भाग बृन्द लिखा है; शब्द वही है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-guna", "mw-vrnda", "mw-vasa", "shlokam-ranganathashtakam", "sanskritdocuments-ranganathashtakam"]
+  },
+  "w8": {
+   "compound": "c6",
+   "padaccheda": [{"sa": "श्रीरङ्ग", "iast": "śrīraṅga"}, {"sa": "वासे", "iast": "vāse"}],
+   "components": [
+    {
+     "sa": "श्रीरङ्ग",
+     "iast": "śrīraṅga",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "श्रीरङ्ग", "iast": "śrīraṅga"},
+     "sense": {"dict": "mw", "headword": "śrīraṅga", "gloss": "N. of a town and a celebrated Vaiṣṇava temple"},
+     "meaning": {"en": "Śrīraṅgam", "hi": "श्रीरंगम"}
+    },
+    {
+     "sa": "वास",
+     "iast": "vāsa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "dhatu", "sa": "वस्", "iast": "vas", "gana": 1, "gloss": {"en": "to dwell", "hi": "रहना, बसना"}},
+     "formation": "√vas + ghañ",
+     "sense": {"dict": "mw", "headword": "vāsa", "gloss": "dwelling, residence, abode"},
+     "meaning": {"en": "dwelling", "hi": "निवास"}
+    }
+   ],
+   "meaning": {"en": "(in Him, i.e. Raṅganātha) who dwells at Śrīraṅgam", "hi": "श्रीरंगम में बसने वाले (में), अर्थात् रंगनाथ में"},
+   "literal": {"en": "whose dwelling is Śrīraṅgam", "hi": "जिनका निवास श्रीरंगम है"},
+   "aside": {
+    "en": "Śrīraṅgam is the temple town of Raṅganātha. After His homes in the heart and in the sun, the list ends at a place you can walk to.",
+    "hi": "श्रीरंगम रंगनाथ का मन्दिर-नगर है। हृदय और सूर्य के घरों के बाद सूची एक ऐसी जगह पर रुकती है जहाँ पैदल पहुँचा जा सकता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-shriranga", "mw-vasa", "shlokam-ranganathashtakam", "sanskritdocuments-ranganathashtakam"]
+  },
+  "w9": {
+   "padaccheda": [{"sa": "रमताम्", "iast": "ramatām"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m turns into the nasal dot before the m of manaḥ (next word): ramatām + mano → ramatāṃ mano.",
+      "hi": "अन्तिम 'म्' आगे के 'म' (मनः) से पहले अनुस्वार बन जाता है: रमताम् + मनो → रमतां मनो।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "रम्",
+     "iast": "ram",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "रम्", "iast": "ram", "gana": 1, "gloss": {"en": "to delight in", "hi": "रमना, आनन्द लेना"}},
+     "formation": "a wish: 'may it…', third person, one",
+     "sense": {"dict": "mw", "headword": "ram", "gloss": "to be glad or pleased, rejoice at, delight in"},
+     "meaning": {"en": "delight", "hi": "रमना"}
+    }
+   ],
+   "meaning": {"en": "may (my mind) delight", "hi": "(मेरा मन) रमे"},
+   "confidence": "high",
+   "sources": ["mw-ram", "shlokam-ranganathashtakam", "sanskritdocuments-ranganathashtakam"]
+  },
+  "w10": {
+   "padaccheda": [{"sa": "मनः", "iast": "manaḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga (utva)",
+     "rule": "aḥ + voiced consonant → o",
+     "explanation": {
+      "en": "Final -aḥ becomes -o before a voiced consonant, here the m of me (next word): manaḥ + me → mano me.",
+      "hi": "घोष व्यंजन से पहले अन्तिम '-अः' '-ओ' बन जाता है, यहाँ अगले शब्द मे के 'म' के कारण: मनः + मे → मनो मे।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "मनस्",
+     "iast": "manas",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "मन्", "iast": "man", "gana": 4, "gloss": {"en": "to think", "hi": "सोचना, मानना"}},
+     "formation": "√man + asun (uṇādi)",
+     "meaning": {"en": "mind", "hi": "मन"}
+    }
+   ],
+   "meaning": {"en": "mind", "hi": "मन"},
+   "confidence": "high",
+   "sources": ["mw-manas", "shlokam-ranganathashtakam", "sanskritdocuments-ranganathashtakam"]
+  },
+  "w11": {
+   "padaccheda": [{"sa": "मे", "iast": "me"}],
+   "components": [
+    {
+     "sa": "अस्मद्",
+     "iast": "asmad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "अस्मद्", "iast": "asmad"},
+     "sense": {"dict": "mw", "headword": "mad", "gloss": "base of the first pers. pron. in the sg. number"},
+     "meaning": {"en": "me", "hi": "मेरा"}
+    }
+   ],
+   "meaning": {"en": "my", "hi": "मेरा"},
+   "literal": {"en": "of me", "hi": "मेरा"},
+   "confidence": "high",
+   "sources": ["mw-mad", "shlokam-ranganathashtakam", "sanskritdocuments-ranganathashtakam"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-12", "by": "ai", "action": "Drafted from evidence pack."}]
+ },
+ "_new_concepts": {
+  "ranganatha": {
+   "name": {"en": "Raṅganātha, Lord of Śrīraṅgam", "hi": "श्रीरंगम के स्वामी रंगनाथ"},
+   "description": {
+    "en": "Viṣṇu as worshipped at the temple town of Śrīraṅgam, the one every refrain of this hymn comes back to.",
+    "hi": "श्रीरंगम के मन्दिर-नगर में पूजित विष्णु, जिनकी ओर इस स्तोत्र की हर टेक लौटती है।"
+   }
+  },
+  "abodes-of-the-lord": {
+   "name": {"en": "The Lord's homes", "hi": "प्रभु के निवास"},
+   "description": {
+    "en": "Where God lives and what lives in God: Lakṣmī and the worlds rest in Him, while He makes His home in the heart, in the sun and in His temple.",
+    "hi": "प्रभु कहाँ बसते हैं और प्रभु में क्या बसता है: लक्ष्मी और सारे लोक उनमें रहते हैं, और वे स्वयं हृदय में, सूर्य में और अपने मन्दिर में बसते हैं।"
+   }
+  }
+ }
+}

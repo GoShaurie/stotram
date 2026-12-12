@@ -1,0 +1,757 @@
+{
+ "id": "v8",
+ "number": 8,
+ "kind": "verse",
+ "meter": "upajati",
+ "concepts": ["ranganatha", "freedom-from-rebirth"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "इदं", "iast": "idaṃ"},
+    {"id": "w2", "text": "हि", "iast": "hi"},
+    {"id": "w3", "text": "रङ्गं", "iast": "raṅgaṃ"},
+    {"id": "w4", "text": "त्यजतामिहाङ्गं", "iast": "tyajatāmihāṅgaṃ"}
+   ],
+   "end": ""
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "पुनर्न", "iast": "punarna"},
+    {"id": "w6", "text": "चाङ्गं", "iast": "cāṅgaṃ"},
+    {"id": "w7", "text": "यदि", "iast": "yadi"},
+    {"id": "w8", "text": "चाङ्गमेति", "iast": "cāṅgameti"}
+   ],
+   "end": "।"
+  },
+  {
+   "words": [
+    {"id": "w9", "text": "पाणौ", "iast": "pāṇau"},
+    {"id": "w10", "text": "रथाङ्गं", "iast": "rathāṅgaṃ"},
+    {"id": "w11", "text": "चरणेऽम्बु", "iast": "caraṇe'mbu"},
+    {"id": "w12", "text": "गाङ्गं", "iast": "gāṅgaṃ"}
+   ],
+   "end": ""
+  },
+  {
+   "words": [
+    {"id": "w13", "text": "याने", "iast": "yāne"},
+    {"id": "w14", "text": "विहङ्गं", "iast": "vihaṅgaṃ"},
+    {"id": "w15", "text": "शयने", "iast": "śayane"},
+    {"id": "w16", "text": "भुजङ्गम्", "iast": "bhujaṅgam"}
+   ],
+   "end": "॥ ८ ॥"
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w10"],
+   "iast": "ratha-aṅga",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "रथस्य अङ्गम्",
+   "meaning": {"en": "the chariot's part, the wheel, i.e. the discus", "hi": "रथ का अंग, पहिया, अर्थात् चक्र"},
+   "note": {
+    "en": "Literally 'part of a chariot'; the wheel, and from its shape the discus, especially Viṣṇu's. It also carries the verse's rhyme word aṅga inside it.",
+    "hi": "शाब्दिक अर्थ 'रथ का अंग'; पहिया, और उसी आकार से चक्र, विशेषकर विष्णु का। इसके भीतर भी श्लोक का तुक-शब्द 'अङ्ग' छिपा है।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1", "words": ["w1"], "sa": "इदम्", "iast": "idam",
+   "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "x1"
+  },
+  {"id": "p2", "words": ["w2"], "sa": "हि", "iast": "hi", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p3", "words": ["w3"], "sa": "रङ्गम्", "iast": "raṅgam",
+   "morph": {"type": "subanta", "stem": {"sa": "रङ्ग", "iast": "raṅga"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa", "head": "p1"
+  },
+  {
+   "id": "p4", "words": ["w4"], "sa": "त्यजताम्", "iast": "tyajatām",
+   "morph": {
+    "type": "subanta", "stem": {"sa": "त्यजत्", "iast": "tyajat"}, "gender": "masculine", "case": "genitive", "number": "plural",
+    "krt": {"dhatu": {"sa": "त्यज्", "iast": "tyaj", "gana": 1}, "prefixes": [], "suffix": "śatṛ"}
+   },
+   "role": "sambandha", "head": "p10"
+  },
+  {"id": "p5", "words": ["w4"], "sa": "इह", "iast": "iha", "morph": {"type": "avyaya"}, "role": "adhikaraṇa", "head": "p4"},
+  {
+   "id": "p6", "words": ["w4"], "sa": "अङ्गम्", "iast": "aṅgam",
+   "morph": {"type": "subanta", "stem": {"sa": "अङ्ग", "iast": "aṅga"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "karma", "head": "p4"
+  },
+  {"id": "p7", "words": ["w5"], "sa": "पुनः", "iast": "punaḥ", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "x2"},
+  {"id": "p8", "words": ["w5"], "sa": "न", "iast": "na", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p9", "words": ["w6"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p10", "words": ["w6"], "sa": "अङ्गम्", "iast": "aṅgam",
+   "morph": {"type": "subanta", "stem": {"sa": "अङ्ग", "iast": "aṅga"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "x2"
+  },
+  {"id": "p11", "words": ["w7"], "sa": "यदि", "iast": "yadi", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p12", "words": ["w8"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p13", "words": ["w8"], "sa": "अङ्गम्", "iast": "aṅgam",
+   "morph": {"type": "subanta", "stem": {"sa": "अङ्ग", "iast": "aṅga"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "karma", "head": "p14"
+  },
+  {
+   "id": "p14", "words": ["w8"], "sa": "एति", "iast": "eti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "इ", "iast": "i", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null
+  },
+  {
+   "id": "p15", "words": ["w9"], "sa": "पाणौ", "iast": "pāṇau",
+   "morph": {"type": "subanta", "stem": {"sa": "पाणि", "iast": "pāṇi"}, "gender": "masculine", "case": "locative", "number": "singular"},
+   "role": "adhikaraṇa", "head": "p14"
+  },
+  {
+   "id": "p16", "words": ["w10"], "sa": "रथाङ्गम्", "iast": "rathāṅgam",
+   "morph": {"type": "subanta", "stem": {"sa": "रथाङ्ग", "iast": "rathāṅga"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "karma", "head": "p14"
+  },
+  {
+   "id": "p17", "words": ["w11"], "sa": "चरणे", "iast": "caraṇe",
+   "morph": {"type": "subanta", "stem": {"sa": "चरण", "iast": "caraṇa"}, "gender": "masculine", "case": "locative", "number": "singular"},
+   "role": "adhikaraṇa", "head": "p14"
+  },
+  {
+   "id": "p18", "words": ["w11"], "sa": "अम्बु", "iast": "ambu",
+   "morph": {"type": "subanta", "stem": {"sa": "अम्बु", "iast": "ambu"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "karma", "head": "p14"
+  },
+  {
+   "id": "p19", "words": ["w12"], "sa": "गाङ्गम्", "iast": "gāṅgam",
+   "morph": {"type": "subanta", "stem": {"sa": "गाङ्ग", "iast": "gāṅga"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "viśeṣaṇa", "head": "p18"
+  },
+  {
+   "id": "p20", "words": ["w13"], "sa": "याने", "iast": "yāne",
+   "morph": {"type": "subanta", "stem": {"sa": "यान", "iast": "yāna"}, "gender": "neuter", "case": "locative", "number": "singular"},
+   "role": "adhikaraṇa", "head": "p14"
+  },
+  {
+   "id": "p21", "words": ["w14"], "sa": "विहङ्गम्", "iast": "vihaṅgam",
+   "morph": {"type": "subanta", "stem": {"sa": "विहङ्ग", "iast": "vihaṅga"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "karma", "head": "p14"
+  },
+  {
+   "id": "p22", "words": ["w15"], "sa": "शयने", "iast": "śayane",
+   "morph": {"type": "subanta", "stem": {"sa": "शयन", "iast": "śayana"}, "gender": "neuter", "case": "locative", "number": "singular"},
+   "role": "adhikaraṇa", "head": "p14"
+  },
+  {
+   "id": "p23", "words": ["w16"], "sa": "भुजङ्गम्", "iast": "bhujaṅgam",
+   "morph": {"type": "subanta", "stem": {"sa": "भुजङ्ग", "iast": "bhujaṅga"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "karma", "head": "p14"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1", "sa": "अस्ति", "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null,
+   "meaning": {"en": "is", "hi": "है"}
+  },
+  {
+   "id": "x2", "sa": "भवति", "iast": "bhavati",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null,
+   "meaning": {"en": "there is, comes to be", "hi": "होता है"}
+  },
+  {
+   "id": "x3", "sa": "सः", "iast": "saḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "p14",
+   "meaning": {"en": "one (who has given up the body here)", "hi": "वह (जिसने यहाँ देह त्यागी)"}
+  }
+ ],
+ "anvaya": ["p1", "p2", "p3", "x1", "p5", "p6", "p4", "p7", "p8", "p9", "p10", "x2", "p11", "p12", "x3", "p13", "p14", "p15", "p16", "p17", "p19", "p18", "p20", "p21", "p22", "p23"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "This"},
+     {"refs": ["x1"], "text": "is"},
+     {"refs": ["w2"], "text": "indeed"},
+     {"refs": ["w3"], "text": "Raṅga, Śrīraṅgam;"},
+     {"refs": ["w4"], "text": "for those who give up the body here"}
+    ],
+    [
+     {"refs": ["x2"], "text": "there is"},
+     {"refs": ["w5"], "text": "no"},
+     {"refs": ["w6"], "text": "body"},
+     {"refs": ["w5"], "text": "again;"},
+     {"refs": ["w8"], "text": "and"},
+     {"refs": ["w7"], "text": "if"},
+     {"refs": ["x3"], "text": "one"},
+     {"refs": ["w8"], "text": "does come into a body,"}
+    ],
+    [
+     {"refs": ["w9"], "text": "in the hand"},
+     {"refs": ["w10"], "text": "the discus,"},
+     {"refs": ["w11"], "text": "at the feet"},
+     {"refs": ["w12"], "text": "the Gaṅgā's"},
+     {"refs": ["w11"], "text": "water,"}
+    ],
+    [
+     {"refs": ["w13"], "text": "for a vehicle"},
+     {"refs": ["w14"], "text": "the bird,"},
+     {"refs": ["w15"], "text": "for a bed"},
+     {"refs": ["w16"], "text": "the serpent."}
+    ]
+   ],
+   "bhavartha": "This is Raṅga, Śrīraṅgam. Whoever lets go of the body here never takes a body again. And if a body does come, it carries the Lord's own marks: the discus in the hand, the Gaṅgā's water at the feet, the bird Garuḍa to ride on, the serpent to lie on. To leave the body here is to be free, or to wear the form of Raṅganātha himself."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "यह"},
+     {"refs": ["w2"], "text": "निश्चय ही"},
+     {"refs": ["w3"], "text": "रङ्ग (श्रीरङ्गम्)"},
+     {"refs": ["x1"], "text": "है;"},
+     {"refs": ["w4"], "text": "यहाँ देह त्यागने वालों की"}
+    ],
+    [
+     {"refs": ["w6"], "text": "देह"},
+     {"refs": ["w5"], "text": "फिर नहीं"},
+     {"refs": ["x2"], "text": "होती;"},
+     {"refs": ["w8"], "text": "और"},
+     {"refs": ["w7"], "text": "यदि"},
+     {"refs": ["x3"], "text": "वह"},
+     {"refs": ["w8"], "text": "देह पाता भी है,"}
+    ],
+    [
+     {"refs": ["w9"], "text": "हाथ में"},
+     {"refs": ["w10"], "text": "चक्र,"},
+     {"refs": ["w11"], "text": "चरणों में"},
+     {"refs": ["w12"], "text": "गंगा का"},
+     {"refs": ["w11"], "text": "जल,"}
+    ],
+    [
+     {"refs": ["w13"], "text": "वाहन के रूप में"},
+     {"refs": ["w14"], "text": "पक्षी (गरुड़),"},
+     {"refs": ["w15"], "text": "शय्या के रूप में"},
+     {"refs": ["w16"], "text": "सर्प।"}
+    ]
+   ],
+   "bhavartha": "यह रङ्ग है, श्रीरङ्गम्। जो यहाँ देह छोड़ता है, उसे फिर कभी देह नहीं मिलती। और यदि देह मिलती भी है, तो उस पर प्रभु के ही चिह्न होते हैं: हाथ में चक्र, चरणों में गंगा का जल, सवारी के लिए पक्षी गरुड़, सोने के लिए सर्प की शय्या। यहाँ देह छूटे तो या तो मुक्ति है, या रङ्गनाथ जैसा ही रूप।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3", "w4"],
+   "kind": "wordplay",
+   "body": {
+    "en": "Say the verse aloud and one sound keeps coming back: *-aṅgam*. *Raṅgam, aṅgam, aṅgam, aṅgam, rathāṅgam, gāṅgam, vihaṅgam, bhujaṅgam*: eight words, two in every line. The game is more than sound. *Aṅga* means 'body', the very thing the verse is about, and it turns up again inside the Lord's own things: *ratha-aṅga*, 'part of a chariot', is the wheel, His discus. The body given up at Raṅga comes back, in rhyme, as His.",
+    "hi": "श्लोक को ज़ोर से पढ़िए, एक ही ध्वनि बार-बार लौटती है: *-अङ्गम्*। *रङ्गं, अङ्गं, अङ्गं, अङ्गं, रथाङ्गं, गाङ्गं, विहङ्गं, भुजङ्गम्*: आठ शब्द, हर पंक्ति में दो। यह खेल केवल ध्वनि का नहीं। *अङ्ग* का अर्थ है 'देह', वही जिसकी यह श्लोक बात करता है, और यह प्रभु की अपनी वस्तुओं में भी लौट आता है: *रथ-अङ्ग*, 'रथ का अंग', यानी पहिया, उनका चक्र। रङ्ग में छोड़ी गई देह तुक में लौटती है, पर उनकी बनकर।"
+   },
+   "citations": [
+    {"source": "mw-anga", "locator": "MW aṅga, p. 7", "quote": "the body"},
+    {"source": "mw-rathanga", "locator": "MW rathāṅga, p. 866", "quote": "a discus (esp. that of Kṛṣṇa or Viṣṇu)"},
+    {"source": "shlokam-ranganathashtakam", "locator": "stanza 8, word meanings", "quote": "रथाङ्गं (rathāṅgaṃ) – discus (ratha:chariot | aṅga:part)"},
+    {"source": "mw-ranga", "locator": "MW raṅga, p. 862", "quote": "theatre, play-house, stage, arena"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a2",
+   "refs": ["w6"],
+   "kind": "variant",
+   "body": {
+    "en": "*Aṅgaṃ* or *aṅkaṃ*? One letter apart: the line is also printed *punar-na-cāṅkaṃ*. *Aṅka* is the curve of the hip where a mother carries her baby, the lap, and it can also mean the body. So that reading too says: no being carried as a newborn again, no rebirth. But *aṅgaṃ*, 'body', answers the body given up just before it and keeps the verse's ring of *-aṅgam* unbroken, so it is the reading followed here.",
+    "hi": "*अङ्गं* या *अङ्कं*? केवल एक अक्षर का अन्तर: यह पंक्ति *पुनर्नचाङ्कं* रूप में भी छपी मिलती है। *अङ्क* कमर का वह मोड़ है जहाँ माँ बच्चे को उठाती है, यानी गोद; इसका अर्थ देह भी होता है। इसलिए वह पाठ भी यही कहता है: फिर गोद में शिशु बनकर नहीं आना, फिर जन्म नहीं। पर *अङ्गं*, 'देह', ठीक पहले छोड़ी गई देह का उत्तर देता है और श्लोक की *-अङ्गम्* की गूँज को टूटने नहीं देता, इसलिए यहाँ यही पाठ लिया गया है।"
+   },
+   "citations": [
+    {"source": "shlokam-ranganathashtakam", "locator": "stanza 8", "quote": "पुनर्न चाङ्गं यदि चाङ्गमेति"},
+    {"source": "greenmesg-ranganathashtakam", "locator": "stanza 8", "quote": "पुनर्न चाङ्गं यदि चाङ्गमेति"},
+    {"source": "templepurohit-ranganathashtakam", "locator": "stanza 8", "quote": "पुनर्न चाङ्गं यदि चाङ्गमेति"},
+    {"source": "sanskritdocuments-ranganathashtakam", "locator": "stanza 8", "quote": "पुनर्नचाङ्कं यदि चाङ्गमेति"},
+    {"source": "bhaktibharat-ranganathashtakam", "locator": "stanza 8", "quote": "पुनर्नचाङ्कं यदि चाङ्गमेति"},
+    {"source": "vedadhara-ranganathashtakam", "locator": "stanza 8, both copies", "quote": "पुनर्नचाङ्गं यदि चाङ्गमेति"},
+    {"source": "mw-anka", "locator": "MW aṅka, p. 7", "quote": "the curve in the human, especially the female, figure above the hip"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a3",
+   "refs": ["w9", "w10", "w11", "w12", "w13", "w14", "w15", "w16"],
+   "kind": "theology",
+   "body": {
+    "en": "Whose hand, whose feet? The verse never says, and that is the point. A discus in the hand, the Gaṅgā's water at the feet, Garuḍa the bird to ride, the serpent for a bed: these are Viṣṇu's own marks, the very picture of the Lord of Raṅga lying on His serpent. So if one who died here does take a body, it is a body like His. Vaiṣṇava tradition calls this kind of freedom *sārūpya*, sharing the Lord's form. Read the other way, the same lines simply praise Raṅganātha.",
+    "hi": "किसका हाथ, किसके चरण? श्लोक यह नहीं कहता, और यही बात है। हाथ में चक्र, चरणों में गंगा का जल, सवारी के लिए पक्षी गरुड़, शय्या के लिए सर्प: ये विष्णु के अपने चिह्न हैं, सर्प पर लेटे रङ्गनाथ का ही चित्र। इसलिए यहाँ देह छोड़ने वाला यदि देह पाता भी है, तो वह उन्हीं जैसी होती है। वैष्णव परम्परा इस मुक्ति को *सारूप्य* कहती है, प्रभु का रूप पाना। दूसरी तरह पढ़ें, तो ये ही पंक्तियाँ सीधे रङ्गनाथ की स्तुति हैं।"
+   },
+   "citations": [
+    {"source": "mw-rathanga", "locator": "MW rathāṅga, p. 866", "quote": "a discus (esp. that of Kṛṣṇa or Viṣṇu)"},
+    {"source": "shlokam-ranganathashtakam", "locator": "stanza 8, translation", "quote": "from whose lotus feet river Ganga originates, who rides on his bird vehicle (Garuda); (and) who sleeps on the bed of serpent"},
+    {"source": "mw-ganga", "locator": "MW gāṅga, p. 353", "quote": "coming from or belonging or relating to the Ganges"},
+    {"source": "mw-yana", "locator": "MW yāna, p. 849", "quote": "a vehicle of any kind"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "इदम्", "iast": "idam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "Final m becomes ṃ before the h of hi (next word): idam + hi → idaṃ hi.", "hi": "अन्तिम 'म्' आगे के 'ह' (हि) के कारण अनुस्वार बन जाता है: इदम् + हि → इदं हि।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "इदम्",
+     "iast": "idam",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+     "sense": {"dict": "mw", "headword": "idam", "gloss": "this, this here, referring to something near the speaker"},
+     "meaning": {"en": "this", "hi": "यह"}
+    }
+   ],
+   "meaning": {"en": "this (place here)", "hi": "यह (यहाँ का स्थान)"},
+   "confidence": "high",
+   "sources": ["mw-idam", "shlokam-ranganathashtakam"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "हि", "iast": "hi"}],
+   "components": [{"sa": "हि", "iast": "hi", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "hi", "gloss": "indeed, assuredly, surely, certainly"}, "meaning": {"en": "indeed", "hi": "निश्चय ही"}}],
+   "meaning": {"en": "indeed", "hi": "निश्चय ही"},
+   "confidence": "high",
+   "sources": ["mw-hi", "shlokam-ranganathashtakam"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "रङ्गम्", "iast": "raṅgam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "Final m becomes ṃ before the t of tyajatām (next word): raṅgam + tyajatām → raṅgaṃ tyajatām.", "hi": "अन्तिम 'म्' आगे के 'त' (त्यजताम्) के कारण अनुस्वार बन जाता है: रङ्गम् + त्यजताम् → रङ्गं त्यजताम्।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "रङ्ग",
+     "iast": "raṅga",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "रङ्ग", "iast": "raṅga"},
+     "sense": {"dict": "mw", "headword": "raṅga", "gloss": "a place for public amusement or for dramatic exhibition, theatre, play-house, stage, arena"},
+     "meaning": {"en": "Raṅga (Śrīraṅgam)", "hi": "रङ्ग (श्रीरङ्गम्)"}
+    }
+   ],
+   "meaning": {"en": "Raṅga, i.e. Śrīraṅgam, the island town of Raṅganātha", "hi": "रङ्ग, अर्थात् श्रीरङ्गम्, रङ्गनाथ का धाम"},
+   "notes": {
+    "en": "Here the name of the holy place, Śrīraṅgam. The common noun raṅga is masculine ('a stage, an arena'); as the place name it is used as a neuter, matching idam.",
+    "hi": "यहाँ यह पवित्र स्थान श्रीरङ्गम् का नाम है। सामान्य शब्द 'रङ्ग' (मंच, रंगभूमि) पुंलिंग है; स्थान-नाम के रूप में यह नपुंसक प्रयुक्त है, 'इदम्' के अनुरूप।"
+   },
+   "aside": {
+    "en": "*Raṅga* is also a stage, a theatre: the town is named as the place where the Lord's play is shown (see [the stage](#v2-a4)).",
+    "hi": "*रङ्ग* का अर्थ मंच या रंगशाला भी है: यह नगर वह स्थान है जहाँ प्रभु की लीला का मंचन होता है ([मंच](#v2-a4) देखें)।"
+   },
+   "confidence": "high",
+   "sources": ["mw-ranga", "shlokam-ranganathashtakam"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "त्यजताम्", "iast": "tyajatām"}, {"sa": "इह", "iast": "iha"}, {"sa": "अङ्गम्", "iast": "aṅgam"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + a → ā",
+     "explanation": {"en": "The final a of iha and the first a of aṅgam merge into one long ā: iha + aṅgam → ihāṅgam.", "hi": "इह का अन्तिम 'अ' और अङ्गम् का पहला 'अ' मिलकर दीर्घ 'आ' बनते हैं: इह + अङ्गम् → इहाङ्गम्।"}
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "Final m becomes ṃ before the p of punar (next word): aṅgam + punar → aṅgaṃ punar. Before the vowel of iha, the m of tyajatām simply joins it: tyajatām + iha → tyajatāmiha.", "hi": "अन्तिम 'म्' आगे के 'प' (पुनर्) के कारण अनुस्वार बनता है: अङ्गम् + पुनर् → अङ्गं पुनर्। 'इह' के स्वर से पहले त्यजताम् का 'म्' उससे जुड़ जाता है: त्यजताम् + इह → त्यजतामिह।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "त्यजत्",
+     "iast": "tyajat",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "त्यज्", "iast": "tyaj", "gana": 1, "gloss": {"en": "to leave, to give up", "hi": "छोड़ना, त्यागना"}},
+     "formation": "śatṛ (present active participle), genitive plural tyajatām",
+     "sense": {"dict": "mw", "headword": "tyaj", "gloss": "to give up, surrender, resign, part from, renounce"},
+     "meaning": {"en": "giving up", "hi": "त्यागने वाले"}
+    },
+    {
+     "sa": "इह",
+     "iast": "iha",
+     "pos": "indeclinable",
+     "sense": {"dict": "mw", "headword": "iha", "gloss": "in this place, here"},
+     "meaning": {"en": "here", "hi": "यहाँ"}
+    },
+    {
+     "sa": "अङ्ग",
+     "iast": "aṅga",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अङ्ग", "iast": "aṅga"},
+     "sense": {"dict": "mw", "headword": "aṅga", "gloss": "the body"},
+     "meaning": {"en": "body", "hi": "देह"}
+    }
+   ],
+   "meaning": {"en": "for those who give up the body here (at Śrīraṅgam)", "hi": "यहाँ (श्रीरङ्गम् में) देह त्यागने वालों की"},
+   "literal": {"en": "of those giving up, here, the body", "hi": "त्यागने वालों की, यहाँ, देह (को)"},
+   "notes": {
+    "en": "Three words written as one. tyajatām 'of those giving up' governs aṅgam 'the body'; giving up the body means dying. The same form tyajatām could be read as a command ('let him give up'), but the line needs 'for those who…' to connect with 'no body again'.",
+    "hi": "तीन शब्द एक साथ लिखे हैं। 'त्यजताम्' (त्यागने वालों की) का कर्म 'अङ्गम्' (देह) है; देह त्यागना यानी मरना। 'त्यजताम्' को आज्ञा ('वह त्यागे') भी पढ़ा जा सकता है, पर 'फिर देह नहीं' से जुड़ने के लिए यहाँ 'त्यागने वालों की' अर्थ चाहिए।"
+   },
+   "confidence": "high",
+   "sources": ["mw-tyaj", "mw-iha", "mw-anga", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "पुनः", "iast": "punaḥ"}, {"sa": "न", "iast": "na"}],
+   "sandhi": [
+    {
+     "name": "rutva",
+     "rule": "ḥ (from r) + voiced sound → r",
+     "explanation": {"en": "punar keeps its r before the n of na: punaḥ + na → punar na.", "hi": "'न' से पहले पुनर् का 'र्' बना रहता है: पुनः + न → पुनर्न।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "पुनर्",
+     "iast": "punar",
+     "pos": "indeclinable",
+     "sense": {"dict": "mw", "headword": "punar", "gloss": "again, once more"},
+     "meaning": {"en": "again", "hi": "फिर"}
+    },
+    {
+     "sa": "न",
+     "iast": "na",
+     "pos": "indeclinable",
+     "sense": {"dict": "mw", "headword": "na", "gloss": "not, no, nor, neither"},
+     "meaning": {"en": "not", "hi": "नहीं"}
+    }
+   ],
+   "meaning": {"en": "not again, never again", "hi": "फिर नहीं"},
+   "confidence": "high",
+   "sources": ["mw-punar", "mw-na", "shlokam-ranganathashtakam"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "च", "iast": "ca"}, {"sa": "अङ्गम्", "iast": "aṅgam"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + a → ā",
+     "explanation": {"en": "The a of ca and the a of aṅgam merge into a long ā: ca + aṅgam → cāṅgam.", "hi": "च का 'अ' और अङ्गम् का 'अ' मिलकर दीर्घ 'आ' बनते हैं: च + अङ्गम् → चाङ्गम्।"}
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "Final m becomes ṃ before the y of yadi (next word): cāṅgam + yadi → cāṅgaṃ yadi.", "hi": "अन्तिम 'म्' आगे के 'य' (यदि) के कारण अनुस्वार बनता है: चाङ्गम् + यदि → चाङ्गं यदि।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "च",
+     "iast": "ca",
+     "pos": "indeclinable",
+     "sense": {"dict": "mw", "headword": "ca", "gloss": "and, both, also, moreover, as well as"},
+     "meaning": {"en": "and", "hi": "और"}
+    },
+    {
+     "sa": "अङ्ग",
+     "iast": "aṅga",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अङ्ग", "iast": "aṅga"},
+     "sense": {"dict": "mw", "headword": "aṅga", "gloss": "the body"},
+     "meaning": {"en": "body", "hi": "देह"}
+    }
+   ],
+   "meaning": {"en": "and (no) body (again for them)", "hi": "और (उनकी फिर) देह (नहीं होती)"},
+   "notes": {
+    "en": "With punar na: 'and there is no body again', i.e. no new birth for those who die here. Nothing in the line says 'there is'; it is understood.",
+    "hi": "'पुनर्न' के साथ: 'और फिर देह नहीं होती', अर्थात् यहाँ मरने वालों का फिर जन्म नहीं। 'होती' शब्द पंक्ति में नहीं है, समझा जाता है।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "(with the reading cāṅkaṃ) and no lap again, i.e. no being carried as a newborn", "hi": "(पाठ 'चाङ्कं' के साथ) और फिर गोद नहीं, अर्थात् फिर शिशु बनकर गोद में नहीं आना"},
+     "note": "sanskritdocuments-ranganathashtakam and bhaktibharat print पुनर्नचाङ्कं; MW aṅka: 'lap', also 'the body'."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-ca", "mw-anga", "mw-anka", "shlokam-ranganathashtakam", "sanskritdocuments-ranganathashtakam"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "यदि", "iast": "yadi"}],
+   "components": [{"sa": "यदि", "iast": "yadi", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "yadi", "gloss": "if, in case that"}, "meaning": {"en": "if", "hi": "यदि"}}],
+   "meaning": {"en": "if", "hi": "यदि"},
+   "confidence": "high",
+   "sources": ["mw-yadi", "shlokam-ranganathashtakam"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "च", "iast": "ca"}, {"sa": "अङ्गम्", "iast": "aṅgam"}, {"sa": "एति", "iast": "eti"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + a → ā",
+     "explanation": {"en": "The a of ca and the a of aṅgam merge into a long ā: ca + aṅgam → cāṅgam. Before the vowel of eti the final m simply joins it: aṅgam + eti → aṅgameti.", "hi": "च का 'अ' और अङ्गम् का 'अ' मिलकर दीर्घ 'आ' बनते हैं: च + अङ्गम् → चाङ्गम्। 'एति' के स्वर से पहले अन्तिम 'म्' उससे जुड़ जाता है: अङ्गम् + एति → अङ्गमेति।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "च",
+     "iast": "ca",
+     "pos": "indeclinable",
+     "sense": {"dict": "mw", "headword": "ca", "gloss": "and, both, also, moreover, as well as"},
+     "meaning": {"en": "and", "hi": "और"}
+    },
+    {
+     "sa": "अङ्ग",
+     "iast": "aṅga",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अङ्ग", "iast": "aṅga"},
+     "sense": {"dict": "mw", "headword": "aṅga", "gloss": "the body"},
+     "meaning": {"en": "body", "hi": "देह"}
+    },
+    {
+     "sa": "एति",
+     "iast": "eti",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "इ", "iast": "i", "gana": 2, "gloss": {"en": "to go, to come", "hi": "जाना, आना"}},
+     "formation": "present, 3rd person singular",
+     "sense": {"dict": "mw", "headword": "i", "gloss": "to go to or towards (with acc.), come"},
+     "meaning": {"en": "comes", "hi": "पाता है"}
+    }
+   ],
+   "meaning": {"en": "and (if one who died here) does come into a body", "hi": "और (यदि यहाँ देह छोड़ने वाला) देह पाता भी है"},
+   "literal": {"en": "and goes to a body", "hi": "और देह को जाता है"},
+   "notes": {
+    "en": "eti 'goes to, comes to' takes aṅgam 'a body' as its object; the one who goes is understood from line 1, a person who gave up the body here. The things named in lines 3 and 4 (discus, water, bird, serpent) have the same object ending as aṅgam, so they too are what this person comes to have.",
+    "hi": "'एति' (जाता है, पाता है) का कर्म 'अङ्गम्' (देह) है; जाने वाला पहली पंक्ति से समझा जाता है, यहाँ देह त्यागने वाला। तीसरी-चौथी पंक्ति की वस्तुएँ (चक्र, जल, पक्षी, सर्प) भी 'अङ्गम्' की तरह कर्म के रूप में हैं, इसलिए वे भी वही हैं जो यह व्यक्ति पाता है।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "and if that body has gone to (taken refuge in) the Lord", "hi": "और यदि वह देह प्रभु की शरण गई हो"},
+     "note": "shlokam-ranganathashtakam / greenmesg-ranganathashtakam translate 'if that body had approached the lord (i.e. taken refuge in the lord)', making lines 3–4 a description of Raṅganātha rather than of the new body."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-i", "mw-ca", "mw-anga", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+  },
+  "w9": {
+   "padaccheda": [{"sa": "पाणौ", "iast": "pāṇau"}],
+   "components": [
+    {
+     "sa": "पाणि",
+     "iast": "pāṇi",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "पाणि", "iast": "pāṇi"},
+     "sense": {"dict": "mw", "headword": "pāṇi", "gloss": "the hand"},
+     "meaning": {"en": "hand", "hi": "हाथ"}
+    }
+   ],
+   "meaning": {"en": "in the hand", "hi": "हाथ में"},
+   "confidence": "high",
+   "sources": ["mw-pani", "shlokam-ranganathashtakam"]
+  },
+  "w10": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "रथ", "iast": "ratha"}, {"sa": "अङ्गम्", "iast": "aṅgam"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + a → ā",
+     "explanation": {"en": "ratha + aṅga → rathāṅga: the two a sounds merge into a long ā.", "hi": "रथ + अङ्ग → रथाङ्ग: दोनों 'अ' मिलकर दीर्घ 'आ' बनते हैं।"}
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "Final m becomes ṃ before the c of caraṇe (next word): rathāṅgam + caraṇe → rathāṅgaṃ caraṇe.", "hi": "अन्तिम 'म्' आगे के 'च' (चरणे) के कारण अनुस्वार बनता है: रथाङ्गम् + चरणे → रथाङ्गं चरणे।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "रथ",
+     "iast": "ratha",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "रथ", "iast": "ratha"},
+     "sense": {"dict": "mw", "headword": "ratha", "gloss": "a chariot, car"},
+     "meaning": {"en": "chariot", "hi": "रथ"}
+    },
+    {
+     "sa": "अङ्ग",
+     "iast": "aṅga",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अङ्ग", "iast": "aṅga"},
+     "sense": {"dict": "mw", "headword": "aṅga", "gloss": "a limb, member"},
+     "meaning": {"en": "part", "hi": "अंग"}
+    }
+   ],
+   "meaning": {"en": "the discus, Viṣṇu's Sudarśana wheel", "hi": "चक्र, विष्णु का सुदर्शन"},
+   "literal": {"en": "the chariot-part, the wheel", "hi": "रथ का अंग, पहिया"},
+   "confidence": "high",
+   "sources": ["mw-rathanga", "mw-ratha", "mw-anga", "shlokam-ranganathashtakam"]
+  },
+  "w11": {
+   "padaccheda": [{"sa": "चरणे", "iast": "caraṇe"}, {"sa": "अम्बु", "iast": "ambu"}],
+   "sandhi": [
+    {
+     "name": "pūrvarūpa",
+     "rule": "e + a → e'",
+     "explanation": {"en": "After the e of caraṇe, the a of ambu drops out, marked by the sign ऽ: caraṇe + ambu → caraṇe'mbu.", "hi": "चरणे के 'ए' के बाद अम्बु का 'अ' लुप्त हो जाता है, जिसे 'ऽ' चिह्न से दिखाते हैं: चरणे + अम्बु → चरणेऽम्बु।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "चरण",
+     "iast": "caraṇa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "चरण", "iast": "caraṇa"},
+     "sense": {"dict": "mw", "headword": "caraṇa", "gloss": "a foot"},
+     "meaning": {"en": "foot", "hi": "चरण"}
+    },
+    {
+     "sa": "अम्बु",
+     "iast": "ambu",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अम्बु", "iast": "ambu"},
+     "sense": {"dict": "mw", "headword": "ambu", "gloss": "water"},
+     "meaning": {"en": "water", "hi": "जल"}
+    }
+   ],
+   "meaning": {"en": "at the feet, water", "hi": "चरणों में जल"},
+   "notes": {
+    "en": "caraṇe is singular ('at the foot'), used for the feet in general.",
+    "hi": "'चरणे' एकवचन है ('चरण में'), सामान्य रूप से चरणों के लिए।"
+   },
+   "confidence": "high",
+   "sources": ["mw-carana", "mw-ambu", "shlokam-ranganathashtakam"]
+  },
+  "w12": {
+   "padaccheda": [{"sa": "गाङ्गम्", "iast": "gāṅgam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "Final m becomes ṃ before the y of yāne (next word): gāṅgam + yāne → gāṅgaṃ yāne.", "hi": "अन्तिम 'म्' आगे के 'य' (याने) के कारण अनुस्वार बनता है: गाङ्गम् + याने → गाङ्गं याने।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "गाङ्ग",
+     "iast": "gāṅga",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "गङ्गा", "iast": "gaṅgā"},
+     "formation": "taddhita aṇ from gaṅgā ('of the Gaṅgā')",
+     "sense": {"dict": "mw", "headword": "gāṅga", "gloss": "coming from or belonging or relating to the Ganges"},
+     "meaning": {"en": "of the Gaṅgā", "hi": "गंगा का"}
+    }
+   ],
+   "meaning": {"en": "of the Gaṅgā (the water)", "hi": "गंगा का (जल)"},
+   "confidence": "high",
+   "sources": ["mw-ganga", "mw-gangaa", "shlokam-ranganathashtakam"]
+  },
+  "w13": {
+   "padaccheda": [{"sa": "याने", "iast": "yāne"}],
+   "components": [
+    {
+     "sa": "यान",
+     "iast": "yāna",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "यान", "iast": "yāna"},
+     "sense": {"dict": "mw", "headword": "yāna", "gloss": "a vehicle of any kind, carriage"},
+     "meaning": {"en": "vehicle", "hi": "वाहन"}
+    }
+   ],
+   "meaning": {"en": "for a vehicle, to ride on", "hi": "वाहन के रूप में"},
+   "literal": {"en": "in the vehicle", "hi": "वाहन में"},
+   "confidence": "high",
+   "sources": ["mw-yana", "shlokam-ranganathashtakam"]
+  },
+  "w14": {
+   "padaccheda": [{"sa": "विहङ्गम्", "iast": "vihaṅgam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "Final m becomes ṃ before the ś of śayane (next word): vihaṅgam + śayane → vihaṅgaṃ śayane.", "hi": "अन्तिम 'म्' आगे के 'श' (शयने) के कारण अनुस्वार बनता है: विहङ्गम् + शयने → विहङ्गं शयने।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "विहङ्ग",
+     "iast": "vihaṅga",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "विहङ्ग", "iast": "vihaṅga"},
+     "sense": {"dict": "mw", "headword": "vihaṃga", "gloss": "a bird"},
+     "meaning": {"en": "bird", "hi": "पक्षी"}
+    }
+   ],
+   "meaning": {"en": "the bird, i.e. Garuḍa, Viṣṇu's mount", "hi": "पक्षी, अर्थात् गरुड़, विष्णु का वाहन"},
+   "aside": {
+    "en": "*Vihaṅga* is 'one who goes through the sky', a bird; here the great bird Garuḍa who carries Viṣṇu.",
+    "hi": "*विहङ्ग* का अर्थ है 'आकाश में चलने वाला', यानी पक्षी; यहाँ विष्णु को ढोने वाले महापक्षी गरुड़।"
+   },
+   "confidence": "high",
+   "sources": ["mw-vihamga", "mw-vihaga", "shlokam-ranganathashtakam"]
+  },
+  "w15": {
+   "padaccheda": [{"sa": "शयने", "iast": "śayane"}],
+   "components": [
+    {
+     "sa": "शयन",
+     "iast": "śayana",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "शी", "iast": "śī", "gana": 2, "gloss": {"en": "to lie down, to rest", "hi": "लेटना, सोना"}},
+     "formation": "lyuṭ (place or act of lying)",
+     "sense": {"dict": "mw", "headword": "śayana", "gloss": "a bed, couch, sleeping-place"},
+     "meaning": {"en": "bed", "hi": "शय्या"}
+    }
+   ],
+   "meaning": {"en": "for a bed, to lie on", "hi": "शय्या के रूप में"},
+   "literal": {"en": "in the bed", "hi": "शय्या में"},
+   "confidence": "high",
+   "sources": ["mw-shayana", "mw-shi", "shlokam-ranganathashtakam"]
+  },
+  "w16": {
+   "padaccheda": [{"sa": "भुजङ्गम्", "iast": "bhujaṅgam"}],
+   "components": [
+    {
+     "sa": "भुजङ्ग",
+     "iast": "bhujaṅga",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "भुजङ्ग", "iast": "bhujaṅga"},
+     "sense": {"dict": "mw", "headword": "bhujaṃga", "gloss": "a serpent, snake"},
+     "meaning": {"en": "serpent", "hi": "सर्प"}
+    }
+   ],
+   "meaning": {"en": "the serpent, i.e. Śeṣa, on whom Raṅganātha reclines", "hi": "सर्प, अर्थात् शेषनाग, जिन पर रङ्गनाथ लेटे हैं"},
+   "aside": {
+    "en": "*Bhujaṅga*, 'one who moves in curves', is a snake. Here it is the coiled serpent the Lord of Raṅga lies on.",
+    "hi": "*भुजङ्ग*, 'टेढ़ा-मेढ़ा चलने वाला', यानी साँप। यहाँ वह कुण्डली मारे सर्प है जिस पर रङ्गनाथ लेटे हैं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-bhujamga", "mw-bhujaga", "shlokam-ranganathashtakam"]
+  }
+ },
+ "_new_concepts": {
+  "freedom-from-rebirth": {
+   "name": {"en": "No body again: freedom from rebirth", "hi": "फिर देह नहीं: पुनर्जन्म से मुक्ति"},
+   "description": {
+    "en": "The promise that one who leaves the body at the Lord's holy place is not born again, and, if a body comes at all, it is one like the Lord's own.",
+    "hi": "यह वचन कि प्रभु के पवित्र धाम में देह छोड़ने वाला फिर जन्म नहीं लेता, और यदि देह मिले भी, तो वह प्रभु जैसी ही होती है।"
+   }
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-12", "by": "ai", "action": "Drafted from evidence pack."}]}
+}

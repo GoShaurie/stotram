@@ -1,0 +1,638 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "ranganathashtakam",
+  "title": {"sa": "श्रीरङ्गनाथाष्टकम्", "iast": "Śrīraṅganāthāṣṭakam", "en": "Ranganathashtakam", "hi": "श्री रंगनाथाष्टकम्"},
+  "attribution": {"en": "Traditionally attributed to Ādi Śaṅkarācārya.", "hi": "परम्परा से आदि शंकराचार्य की रचना मानी जाती है।"},
+  "sources": [
+   {
+    "id": "bhaktibharat-ranganathashtakam",
+    "name": "bhaktibharat.com, रंगनाथ अष्टकम (Ranganatha Ashtakam). Text identical to sanskritdocuments.org incl. colophon; labels the last stanza \"॥ फला श्रुति ॥\". No vote (mirror of S).",
+    "kind": "text",
+    "url": "https://www.bhaktibharat.com/mantra/ranganatha-ashtakam"
+   },
+   {
+    "id": "greenmesg-ranganathashtakam",
+    "name": "greenmesg.org (Green Message), \"Ranganathashtakam - Sanskrit Text with English Translation (Meaning)\", \"Composed by Sri Adi Shankaracharya\". Devanagari identical to shlokam.org character for character.",
+    "kind": "translation",
+    "url": "https://greenmesg.org/stotras/vishnu/ranganathashtakam.php"
+   },
+   {
+    "id": "sanskritdocuments-ranganathashtakam",
+    "name": "sanskritdocuments.org, रङ्गनाथाष्टकम् (ranganAthAShTakam.itx, itxtitle \"raNganAthAShTakam (shaNkarAchAryavirachitam)\", published June 29, 2018). Colophon names Śaṅkarācārya.",
+    "kind": "text",
+    "url": "https://sanskritdocuments.org/doc_vishhnu/ranganAthAShTakam.html"
+   },
+   {
+    "id": "shlokam-ranganathashtakam",
+    "name": "shlokam.org, \"Ranganatha Ashtakam – Sanskrit lyrics with English meaning\" (Devanagari, IAST, translation, word meanings). Translation wording is a light edit of greenmesg.org.",
+    "kind": "translation",
+    "url": "https://shlokam.org/shloka/ranganatha-ashtakam.htm"
+   },
+   {
+    "id": "templepurohit-ranganathashtakam",
+    "name": "templepurohit.com, \"Ranganatha Ashtakam\". Devanagari identical to shlokam.org/greenmesg.org. No vote (same family as F).",
+    "kind": "text",
+    "url": "https://www.templepurohit.com/ranganatha-ashtakam/"
+   },
+   {
+    "id": "vedadhara-ranganathashtakam",
+    "name": "vedadhara.com, \"Ranganatha Ashtakam\" lyrics page. Prints the text twice (run-on and line-by-line); both copies follow sanskritdocuments.org but differ from each other in 8b (पुनर्नचाङ्गं / पुनर्नचाङ्कं). No vote (mirror of S).",
+    "kind": "text",
+    "url": "https://www.vedadhara.com/ranganatha-ashtaka-stotram-lyrics"
+   },
+   {
+    "id": "vedadhara-srirangaraja-stotram",
+    "name": "vedadhara.com, \"Sri Rangaraja Stotram\" (11 stanzas; credits Ramaswamy Sastry and Vighnesh Ghanapaathi for the recording). A longer related hymn sharing the refrain श्रीरङ्ग° रमतां मनो मे and many half-lines with the Raṅganāthāṣṭakam, in a different order and with different readings. Used as a related recension, not a witness of the aṣṭakam.",
+    "kind": "text",
+    "url": "https://www.vedadhara.com/srirangaraja-stotram-lyrics"
+   },
+   {
+    "id": "mw-shriranga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrīraṅga' (SLP1 key: SrIraNga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrIraNga"
+   },
+   {
+    "id": "mw-mad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mad' (SLP1 key: mad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mad"
+   },
+   {
+    "id": "mw-manas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'manas' (SLP1 key: manas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=manas"
+   },
+   {
+    "id": "mw-ram",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ram' (SLP1 key: ram)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ram"
+   },
+   {
+    "id": "mw-kshirabdhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṣīrābdhi' (SLP1 key: kzIrAbDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kzIrAbDi"
+   },
+   {
+    "id": "mw-bhujagendra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhujagendra' (SLP1 key: Bujagendra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Bujagendra"
+   },
+   {
+    "id": "mw-kamala",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kamalā' (SLP1 key: kamalA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kamalA"
+   },
+   {
+    "id": "mw-sacitra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sacitra' (SLP1 key: sacitra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sacitra"
+   },
+   {
+    "id": "mw-anka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aṅka' (SLP1 key: aNka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aNka"
+   },
+   {
+    "id": "mw-citra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'citra' (SLP1 key: citra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=citra"
+   },
+   {
+    "id": "mw-nanda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nanda' (SLP1 key: nanda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nanda"
+   },
+   {
+    "id": "mw-shayin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śāyin' (SLP1 key: SAyin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SAyin"
+   },
+   {
+    "id": "mw-shi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śī' (SLP1 key: SI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SI"
+   },
+   {
+    "id": "mw-vata",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vaṭa' (SLP1 key: vawa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vawa"
+   },
+   {
+    "id": "mw-pattra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pattra' (SLP1 key: pattra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pattra"
+   },
+   {
+    "id": "mw-indra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'indra' (SLP1 key: indra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=indra"
+   },
+   {
+    "id": "mw-bhujaga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhujaga' (SLP1 key: Bujaga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Bujaga"
+   },
+   {
+    "id": "mw-abdhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'abdhi' (SLP1 key: abDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=abDi"
+   },
+   {
+    "id": "mw-kshira",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṣīra' (SLP1 key: kzIra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kzIra"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v7",
+  "lines": [
+   {"words": [{"id": "w1", "text": "सचित्रशायी", "iast": "sacitraśāyī"}, {"id": "w2", "text": "भुजगेन्द्रशायी", "iast": "bhujagendraśāyī"}], "end": ""},
+   {"words": [{"id": "w3", "text": "नन्दाङ्कशायी", "iast": "nandāṅkaśāyī"}, {"id": "w4", "text": "कमलाङ्कशायी", "iast": "kamalāṅkaśāyī"}], "end": "।"},
+   {"words": [{"id": "w5", "text": "क्षीराब्धिशायी", "iast": "kṣīrābdhiśāyī"}, {"id": "w6", "text": "वटपत्रशायी", "iast": "vaṭapatraśāyī"}], "end": ""},
+   {
+    "words": [{"id": "w7", "text": "श्रीरङ्गशायी", "iast": "śrīraṅgaśāyī"}, {"id": "w8", "text": "रमतां", "iast": "ramatāṃ"}, {"id": "w9", "text": "मनो", "iast": "mano"}, {"id": "w10", "text": "मे", "iast": "me"}],
+    "end": "॥ ७ ॥"
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1"],
+    "kind": "variant",
+    "body": {
+     "en": "*Sacitra* or *sa citra*? The letters are the same; only a space differs. As one word, *sa-citra-śāyī* means \"He who lies adorned in many colours\", and it matches the six names after it, each a single word ending in *-śāyī*. The text is also printed as two words: *sa* \"He\", then *citra-śāyī* \"who lies in wondrous ways\", a heading for the whole list. A related, longer hymn to the Lord of Śrīraṅgam has *su-citra-śāyī*, \"lying beautifully adorned\", here.",
+     "hi": "*सचित्र* या *स चित्र*? अक्षर वही हैं, केवल एक खाली जगह का अन्तर है। एक शब्द मानें तो *स-चित्र-शायी* का अर्थ है \"रंग-बिरंगे शृंगार में शयन करने वाले\", और यह आगे के छहों नामों जैसा है, जो सब *-शायी* पर समाप्त होने वाले एक-एक शब्द हैं। पाठ दो शब्दों में भी छपता है: *स* \"वे\", फिर *चित्रशायी* \"अद्भुत ढंग से शयन करने वाले\", मानो पूरी सूची का शीर्षक। श्रीरंगम् के प्रभु का एक सम्बन्धित, लम्बा स्तोत्र यहाँ *सुचित्रशायी*, \"सुन्दर शृंगार में शयन करने वाले\", पढ़ता है।"
+    },
+    "citations": [
+     {"source": "shlokam-ranganathashtakam", "locator": "stanza 7", "quote": "सचित्रशायी भुजगेन्द्रशायी"},
+     {"source": "greenmesg-ranganathashtakam", "locator": "stanza 7", "quote": "सचित्रशायी भुजगेन्द्रशायी"},
+     {"source": "templepurohit-ranganathashtakam", "locator": "stanza 7", "quote": "सचित्रशायी भुजगेन्द्रशायी"},
+     {"source": "sanskritdocuments-ranganathashtakam", "locator": "stanza 7", "quote": "स चित्रशायी भुजगेन्द्रशायी"},
+     {"source": "bhaktibharat-ranganathashtakam", "locator": "stanza 7", "quote": "स चित्रशायी भुजगेन्द्रशायी"},
+     {"source": "vedadhara-srirangaraja-stotram", "locator": "Śrīraṅgarāja-stotra stanza 9", "quote": "सुचित्रशायी जगदेकशायी"},
+     {"source": "mw-sacitra", "locator": "MW sacitra, p. 1131", "quote": "painted, variegated"},
+     {"source": "mw-citra", "locator": "MW citra, p. 396", "quote": "strange, wonderful"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w2", "w3", "w4", "w5", "w6", "w7"],
+    "kind": "context",
+    "body": {
+     "en": "Six beds for one Lord. He lies on the king of snakes, Ādiśeṣa, a great serpent; in the lap of Nanda, Kṛṣṇa's foster-father; in Lakṣmī's lap; on the ocean of milk; on a single banyan leaf; and at Śrīraṅgam. Huge and tiny sit side by side: a whole ocean and one leaf, a great serpent and a cowherd's lap. Every name ends in *-śāyī*, \"lying\", and the last bed is the one close at hand, the temple at Śrīraṅgam.",
+     "hi": "एक प्रभु, छह शय्याएँ। वे नागराज आदिशेष पर लेटे हैं, जो एक महान सर्प हैं; कृष्ण के पालक पिता नन्द की गोद में; लक्ष्मी की गोद में; क्षीरसागर पर; एक अकेले वटपत्र पर; और श्रीरंगम् में। विशाल और नन्हा साथ-साथ हैं: पूरा सागर और एक पत्ता, महान सर्प और एक ग्वाले की गोद। हर नाम *-शायी*, \"शयन करने वाले\", पर समाप्त होता है, और अन्तिम शय्या सबसे पास है: श्रीरंगम् का मन्दिर।"
+    },
+    "citations": [
+     {"source": "mw-bhujagendra", "locator": "MW bhujagendra, p. 759", "quote": "‘serpent-king’, a large serpent"},
+     {"source": "shlokam-ranganathashtakam", "locator": "stanza 7, translation", "quote": "that resting pose over the king of serpents (i.e. Adisesha)"},
+     {"source": "mw-nanda", "locator": "MW nanda, p. 526", "quote": "of the foster-father of Kṛṣṇa"},
+     {"source": "mw-kamala", "locator": "MW kamalā, p. 252", "quote": "N. of Lakṣmi"},
+     {"source": "mw-anka", "locator": "MW aṅka, p. 7", "quote": "hence often = ‘breast’ or ‘lap’"},
+     {"source": "mw-vata", "locator": "MW vaṭa, p. 914", "quote": "the Banyan or Indian fig tree"},
+     {"source": "mw-shayin", "locator": "MW śāyin, p. 1066", "quote": "lying down, reclining, resting, abiding"},
+     {"source": "mw-shriranga", "locator": "MW śrī-raṅga, p. 1100", "quote": "N. of a town and a celebrated Vaiṣṇava temple"}
+    ],
+    "confidence": "high"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [{"refs": ["x1"], "text": "He"}, {"refs": ["x2"], "text": "is"}, {"refs": ["w1"], "text": "the One who lies adorned in many colours,"}, {"refs": ["w2"], "text": "who lies on the king of snakes,"}],
+     [{"refs": ["w3"], "text": "who lies in Nanda's lap,"}, {"refs": ["w4"], "text": "who lies in the lap of Kamalā, Lakṣmī,"}],
+     [{"refs": ["w5"], "text": "who lies on the ocean of milk,"}, {"refs": ["w6"], "text": "who lies on a banyan leaf,"}],
+     [
+      {"refs": ["w7"], "text": "who lies at Śrīraṅgam:"},
+      {"refs": ["x3"], "text": "in Him"},
+      {"refs": ["w8"], "text": "may"},
+      {"refs": ["w10"], "text": "my"},
+      {"refs": ["w9"], "text": "mind"},
+      {"refs": ["w8"], "text": "delight."}
+     ]
+    ],
+    "bhavartha": "Adorned in many colours, He lies on Ādiśeṣa, the king of snakes. As the child Kṛṣṇa He lies in Nanda's lap; He lies in Lakṣmī's lap, on the ocean of milk, on a single banyan leaf, and here at Śrīraṅgam. In Him, the one Lord who rests in all these places, may my mind find its delight."
+   },
+   "hi": {
+    "lines": [
+     [{"refs": ["w1"], "text": "रंग-बिरंगे शृंगार में शयन करने वाले,"}, {"refs": ["w2"], "text": "नागराज (शेष) पर शयन करने वाले,"}],
+     [{"refs": ["w3"], "text": "नन्द की गोद में शयन करने वाले,"}, {"refs": ["w4"], "text": "कमला (लक्ष्मी) की गोद में शयन करने वाले,"}],
+     [{"refs": ["w5"], "text": "क्षीरसागर पर शयन करने वाले,"}, {"refs": ["w6"], "text": "वटपत्र पर शयन करने वाले,"}],
+     [
+      {"refs": ["w7"], "text": "श्रीरंगम् में शयन करने वाले"},
+      {"refs": ["x1"], "text": "जो"},
+      {"refs": ["x2"], "text": "हैं,"},
+      {"refs": ["x3"], "text": "उन्हीं में"},
+      {"refs": ["w10"], "text": "मेरा"},
+      {"refs": ["w9"], "text": "मन"},
+      {"refs": ["w8"], "text": "रमे।"}
+     ]
+    ],
+    "bhavartha": "रंग-बिरंगे शृंगार से सजे प्रभु नागराज शेष पर लेटे हैं। बालक कृष्ण बनकर वे नन्द की गोद में लेटते हैं; लक्ष्मी की गोद में, क्षीरसागर पर, एक ही वटपत्र पर, और यहाँ श्रीरंगम् में भी वही शयन करते हैं। इन सब स्थानों में शयन करने वाले उन्हीं एक प्रभु में मेरा मन रमे।"
+   }
+  },
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "सचित्र", "iast": "sacitra"}, {"sa": "शायी", "iast": "śāyī"}],
+    "components": [
+     {
+      "sa": "सचित्र",
+      "iast": "sacitra",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "चित्र", "iast": "citra"},
+      "formation": "sa- ('with') + citra ('colour, ornament')",
+      "sense": {"dict": "mw", "headword": "sacitra", "gloss": "painted, variegated"},
+      "meaning": {"en": "many-coloured", "hi": "रंग-बिरंगा"}
+     },
+     {
+      "sa": "शायिन्",
+      "iast": "śāyin",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "शी", "iast": "śī", "gana": 2, "gloss": {"en": "to lie, to recline", "hi": "लेटना, शयन करना"}},
+      "formation": "√śī + ṇini ('one who lies')",
+      "sense": {"dict": "mw", "headword": "śāyin", "gloss": "lying down, reclining, resting, abiding"},
+      "meaning": {"en": "lying", "hi": "शयन करने वाला"}
+     }
+    ],
+    "meaning": {"en": "who lies adorned in many colours, i.e. Raṅganātha", "hi": "रंग-बिरंगे शृंगार में शयन करने वाले, अर्थात् रंगनाथ"},
+    "literal": {"en": "lying many-coloured", "hi": "रंग-बिरंगे रूप में लेटे"},
+    "epithet": true,
+    "notes": {
+     "en": "sacitra is 'with colour, with ornament', the Lord lying in His bright clothes and jewels. It names Him directly: this word and the six after it all describe the One the refrain is about (supplied as yaḥ, 'He who').",
+     "hi": "सचित्र यानी 'रंग और शृंगार सहित', अपने चमकीले वस्त्रों और आभूषणों में लेटे प्रभु। यह शब्द और इसके बाद के छहों शब्द उन्हीं का वर्णन करते हैं जिनकी बात टेक में है (यः, 'जो', ऊपर से जोड़ा गया)।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "He, who lies in wondrous ways (read as two words, sa citraśāyī)", "hi": "वे, जो अद्भुत ढंग से शयन करते हैं (दो शब्द, स चित्रशायी)"},
+      "note": "sanskritdocuments-ranganathashtakam and its mirrors print स चित्रशायी; citra 'strange, wonderful' (mw-citra). The shlokam/greenmesg/templepurohit family prints one word, and RR has सुचित्रशायी."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sacitra", "mw-citra", "mw-shayin", "mw-shi", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam", "sanskritdocuments-ranganathashtakam", "vedadhara-srirangaraja-stotram"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "भुजग", "iast": "bhujaga"}, {"sa": "इन्द्र", "iast": "indra"}, {"sa": "शायी", "iast": "śāyī"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + i → e",
+      "explanation": {
+       "en": "Inside the word, the final a of bhujaga and the first i of indra merge into e: bhujaga + indra → bhujagendra.",
+       "hi": "शब्द के भीतर भुजग का अन्तिम 'अ' और इन्द्र का पहला 'इ' मिलकर 'ए' बनते हैं: भुजग + इन्द्र → भुजगेन्द्र।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "भुजग",
+      "iast": "bhujaga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "भुजग", "iast": "bhujaga"},
+      "sense": {"dict": "mw", "headword": "bhujaga", "gloss": "a snake, serpent"},
+      "meaning": {"en": "snake", "hi": "सर्प"}
+     },
+     {
+      "sa": "इन्द्र",
+      "iast": "indra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "इन्द्र", "iast": "indra"},
+      "sense": {"dict": "mw", "headword": "indra", "gloss": "best, excellent, the first, the chief"},
+      "meaning": {"en": "chief", "hi": "राजा"}
+     },
+     {
+      "sa": "शायिन्",
+      "iast": "śāyin",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "शी", "iast": "śī", "gana": 2, "gloss": {"en": "to lie, to recline", "hi": "लेटना, शयन करना"}},
+      "formation": "√śī + ṇini ('one who lies')",
+      "sense": {"dict": "mw", "headword": "śāyin", "gloss": "lying down, reclining, resting, abiding"},
+      "meaning": {"en": "lying", "hi": "शयन करने वाला"}
+     }
+    ],
+    "meaning": {"en": "who lies on the king of snakes, Ādiśeṣa, i.e. Raṅganātha", "hi": "नागराज आदिशेष पर शयन करने वाले, अर्थात् रंगनाथ"},
+    "literal": {"en": "lying on the chief of snakes", "hi": "सर्पों के राजा पर लेटे"},
+    "epithet": true,
+    "notes": {"en": "bhujagendre śete, 'He lies on the king of snakes'. The serpent is Ādiśeṣa, the Lord's bed.", "hi": "भुजगेन्द्रे शेते, 'सर्पराज पर लेटते हैं'। यह सर्प आदिशेष हैं, प्रभु की शय्या।"},
+    "aside": {
+     "en": "*Bhujaga* means 'one that goes in curves', a snake; *indra* at the end of a word means 'the chief'. The chief of snakes is Ādiśeṣa, the Lord's coiled bed.",
+     "hi": "*भुजग* यानी 'टेढ़ा-मेढ़ा चलने वाला', सर्प; शब्द के अन्त में *इन्द्र* का अर्थ है 'प्रमुख'। सर्पों के प्रमुख आदिशेष हैं, प्रभु की कुण्डलित शय्या।"
+    },
+    "confidence": "high",
+    "sources": ["mw-bhujagendra", "mw-bhujaga", "mw-indra", "mw-shayin", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "नन्द", "iast": "nanda"}, {"sa": "अङ्क", "iast": "aṅka"}, {"sa": "शायी", "iast": "śāyī"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the word, the final a of nanda and the first a of aṅka merge into a long ā: nanda + aṅka → nandāṅka.",
+       "hi": "शब्द के भीतर नन्द का अन्तिम 'अ' और अङ्क का पहला 'अ' मिलकर दीर्घ 'आ' बनते हैं: नन्द + अङ्क → नन्दाङ्क।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "नन्द",
+      "iast": "nanda",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "नन्द", "iast": "nanda"},
+      "sense": {"dict": "mw", "headword": "nanda", "gloss": "N. of the foster-father of Kṛṣṇa"},
+      "meaning": {"en": "Nanda", "hi": "नन्द"}
+     },
+     {
+      "sa": "अङ्क",
+      "iast": "aṅka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अङ्क", "iast": "aṅka"},
+      "sense": {"dict": "mw", "headword": "aṅka", "gloss": "breast or lap"},
+      "meaning": {"en": "lap", "hi": "गोद"}
+     },
+     {
+      "sa": "शायिन्",
+      "iast": "śāyin",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "शी", "iast": "śī", "gana": 2, "gloss": {"en": "to lie, to recline", "hi": "लेटना, शयन करना"}},
+      "formation": "√śī + ṇini ('one who lies')",
+      "sense": {"dict": "mw", "headword": "śāyin", "gloss": "lying down, reclining, resting, abiding"},
+      "meaning": {"en": "lying", "hi": "शयन करने वाला"}
+     }
+    ],
+    "meaning": {"en": "who lies in Nanda's lap, i.e. the Lord as the child Kṛṣṇa", "hi": "नन्द की गोद में शयन करने वाले, अर्थात् बालक कृष्ण रूप में प्रभु"},
+    "literal": {"en": "lying in Nanda's lap", "hi": "नन्द की गोद में लेटे"},
+    "epithet": true,
+    "notes": {
+     "en": "nandasya aṅke śete, 'He lies in Nanda's lap'. Nanda is the cowherd chief who raised Kṛṣṇa, so this is the Lord as a small child.",
+     "hi": "नन्दस्य अङ्के शेते, 'नन्द की गोद में लेटते हैं'। नन्द वे ग्वाल-प्रमुख हैं जिन्होंने कृष्ण को पाला, इसलिए यह बालक रूप में प्रभु हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-nanda", "mw-anka", "mw-shayin", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "कमला", "iast": "kamalā"}, {"sa": "अङ्क", "iast": "aṅka"}, {"sa": "शायी", "iast": "śāyī"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "ā + a → ā",
+      "explanation": {
+       "en": "Inside the word, the final ā of kamalā and the first a of aṅka merge into one long ā: kamalā + aṅka → kamalāṅka.",
+       "hi": "शब्द के भीतर कमला का अन्तिम 'आ' और अङ्क का पहला 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: कमला + अङ्क → कमलाङ्क।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "कमला",
+      "iast": "kamalā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "कमला", "iast": "kamalā"},
+      "sense": {"dict": "mw", "headword": "kamalā", "gloss": "N. of Lakṣmi"},
+      "meaning": {"en": "Lakṣmī", "hi": "लक्ष्मी"}
+     },
+     {
+      "sa": "अङ्क",
+      "iast": "aṅka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अङ्क", "iast": "aṅka"},
+      "sense": {"dict": "mw", "headword": "aṅka", "gloss": "breast or lap"},
+      "meaning": {"en": "lap", "hi": "गोद"}
+     },
+     {
+      "sa": "शायिन्",
+      "iast": "śāyin",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "शी", "iast": "śī", "gana": 2, "gloss": {"en": "to lie, to recline", "hi": "लेटना, शयन करना"}},
+      "formation": "√śī + ṇini ('one who lies')",
+      "sense": {"dict": "mw", "headword": "śāyin", "gloss": "lying down, reclining, resting, abiding"},
+      "meaning": {"en": "lying", "hi": "शयन करने वाला"}
+     }
+    ],
+    "meaning": {"en": "who lies in the lap of Kamalā, i.e. Lakṣmī", "hi": "कमला, अर्थात् लक्ष्मी, की गोद में शयन करने वाले"},
+    "literal": {"en": "lying in Kamalā's lap", "hi": "कमला की गोद में लेटे"},
+    "epithet": true,
+    "notes": {"en": "kamalāyāḥ aṅke śete, 'He lies in Kamalā's lap'. Kamalā, 'the lotus one', is a name of Lakṣmī.", "hi": "कमलायाः अङ्के शेते, 'कमला की गोद में लेटते हैं'। कमला लक्ष्मी का नाम है।"},
+    "confidence": "high",
+    "sources": ["mw-kamala", "mw-anka", "mw-shayin", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "क्षीर", "iast": "kṣīra"}, {"sa": "अब्धि", "iast": "abdhi"}, {"sa": "शायी", "iast": "śāyī"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the word, the final a of kṣīra and the first a of abdhi merge into a long ā: kṣīra + abdhi → kṣīrābdhi.",
+       "hi": "शब्द के भीतर क्षीर का अन्तिम 'अ' और अब्धि का पहला 'अ' मिलकर दीर्घ 'आ' बनते हैं: क्षीर + अब्धि → क्षीराब्धि।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "क्षीर",
+      "iast": "kṣīra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "क्षीर", "iast": "kṣīra"},
+      "sense": {"dict": "mw", "headword": "kṣīra", "gloss": "milk, thickened milk"},
+      "meaning": {"en": "milk", "hi": "दूध"}
+     },
+     {
+      "sa": "अब्धि",
+      "iast": "abdhi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अब्धि", "iast": "abdhi"},
+      "sense": {"dict": "mw", "headword": "abdhi", "gloss": "the ocean"},
+      "meaning": {"en": "ocean", "hi": "सागर"}
+     },
+     {
+      "sa": "शायिन्",
+      "iast": "śāyin",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "शी", "iast": "śī", "gana": 2, "gloss": {"en": "to lie, to recline", "hi": "लेटना, शयन करना"}},
+      "formation": "√śī + ṇini ('one who lies')",
+      "sense": {"dict": "mw", "headword": "śāyin", "gloss": "lying down, reclining, resting, abiding"},
+      "meaning": {"en": "lying", "hi": "शयन करने वाला"}
+     }
+    ],
+    "meaning": {"en": "who lies on the ocean of milk, i.e. Raṅganātha", "hi": "क्षीरसागर पर शयन करने वाले, अर्थात् रंगनाथ"},
+    "literal": {"en": "lying on the milk-ocean", "hi": "दूध के सागर पर लेटे"},
+    "epithet": true,
+    "notes": {"en": "kṣīrābdhau śete, 'He lies on the ocean of milk'. kṣīrābdhi is kṣīra 'milk' + abdhi 'ocean'.", "hi": "क्षीराब्धौ शेते, 'क्षीरसागर पर लेटते हैं'।"},
+    "confidence": "high",
+    "sources": ["mw-kshirabdhi", "mw-kshira", "mw-abdhi", "mw-shayin", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "वट", "iast": "vaṭa"}, {"sa": "पत्र", "iast": "patra"}, {"sa": "शायी", "iast": "śāyī"}],
+    "components": [
+     {
+      "sa": "वट",
+      "iast": "vaṭa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वट", "iast": "vaṭa"},
+      "sense": {"dict": "mw", "headword": "vaṭa", "gloss": "the Banyan or Indian fig tree"},
+      "meaning": {"en": "banyan", "hi": "बरगद"}
+     },
+     {
+      "sa": "पत्र",
+      "iast": "patra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "पत्र", "iast": "patra"},
+      "sense": {"dict": "mw", "headword": "pattra", "gloss": "a leaf, petal"},
+      "meaning": {"en": "leaf", "hi": "पत्ता"}
+     },
+     {
+      "sa": "शायिन्",
+      "iast": "śāyin",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "शी", "iast": "śī", "gana": 2, "gloss": {"en": "to lie, to recline", "hi": "लेटना, शयन करना"}},
+      "formation": "√śī + ṇini ('one who lies')",
+      "sense": {"dict": "mw", "headword": "śāyin", "gloss": "lying down, reclining, resting, abiding"},
+      "meaning": {"en": "lying", "hi": "शयन करने वाला"}
+     }
+    ],
+    "meaning": {"en": "who lies on a banyan leaf, i.e. Raṅganātha", "hi": "बरगद के पत्ते पर शयन करने वाले, अर्थात् रंगनाथ"},
+    "literal": {"en": "lying on a banyan leaf", "hi": "वटपत्र पर लेटे"},
+    "epithet": true,
+    "notes": {"en": "vaṭapatre śete, 'He lies on a banyan leaf'. patra is the common spelling of pattra, 'leaf'.", "hi": "वटपत्रे शेते, 'वटपत्र पर लेटते हैं'। पत्र, 'पत्ता', पत्त्र का प्रचलित रूप है।"},
+    "confidence": "high",
+    "sources": ["mw-vata", "mw-pattra", "mw-shayin", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "श्रीरङ्ग", "iast": "śrīraṅga"}, {"sa": "शायी", "iast": "śāyī"}],
+    "components": [
+     {
+      "sa": "श्रीरङ्ग",
+      "iast": "śrīraṅga",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "श्रीरङ्ग", "iast": "śrīraṅga"},
+      "sense": {"dict": "mw", "headword": "śrīraṅga", "gloss": "N. of a town and a celebrated Vaiṣṇava temple"},
+      "meaning": {"en": "Śrīraṅgam", "hi": "श्रीरंगम्"}
+     },
+     {
+      "sa": "शायिन्",
+      "iast": "śāyin",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "शी", "iast": "śī", "gana": 2, "gloss": {"en": "to lie, to recline", "hi": "लेटना, शयन करना"}},
+      "formation": "√śī + ṇini ('one who lies')",
+      "sense": {"dict": "mw", "headword": "śāyin", "gloss": "lying down, reclining, resting, abiding"},
+      "meaning": {"en": "lying", "hi": "शयन करने वाला"}
+     }
+    ],
+    "meaning": {"en": "who lies at Śrīraṅgam, i.e. Raṅganātha", "hi": "श्रीरंगम् में शयन करने वाले, अर्थात् रंगनाथ"},
+    "literal": {"en": "lying at Śrīraṅga", "hi": "श्रीरंग में लेटे"},
+    "epithet": true,
+    "notes": {
+     "en": "śrīraṅge śete, 'He lies at Śrīraṅgam'. In verses 1–6 the refrain's first word ends in -e, 'in…', and tells the mind where to delight. Here it ends in -ī and names the Lord Himself, like the six names before it. The place of delight is therefore supplied: tasmin, 'in Him', picking up the One all seven names describe (yaḥ … tasmin, 'He who … in Him').",
+     "hi": "श्रीरङ्गे शेते, 'श्रीरंगम् में लेटते हैं'। श्लोक १–६ में टेक का पहला शब्द -े पर समाप्त होता है, 'में…', और बताता है कि मन कहाँ रमे। यहाँ वह -ी पर समाप्त होकर स्वयं प्रभु का नाम बनता है, पहले के छह नामों जैसा। इसलिए रमने का स्थान ऊपर से जोड़ा गया है: तस्मिन्, 'उनमें', अर्थात् जिनके ये सातों नाम हैं (यः … तस्मिन्, 'जो … उनमें')।"
+    },
+    "aside": {
+     "en": "Verses 1–6 end with 'in Śrī Raṅga's …', telling the mind where to rest. Here the refrain names Him instead, 'the One who lies at Śrīraṅgam', and the wish follows: in Him may my mind delight.",
+     "hi": "श्लोक १–६ की टेक 'श्रीरंग के … में' कहकर बताती है कि मन कहाँ टिके। यहाँ टेक उनका नाम लेती है, 'श्रीरंगम् में शयन करने वाले', और फिर कामना: उन्हीं में मेरा मन रमे।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "Śrī Raṅga, the One who lies at rest (śrīraṅga as a name of the Lord)", "hi": "श्रीरंग, जो शयन करते हैं (श्रीरङ्ग प्रभु का नाम)"},
+      "note": "mw-shriranga also gives śrīraṅga m. as a name of Viṣṇu; the parallel with the six place-names before it favours the place."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-shriranga", "mw-shayin", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "रमताम्", "iast": "ramatām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m becomes the nasal ṃ before the m of manaḥ (next display word): ramatām + manaḥ → ramatāṃ mano.",
+       "hi": "अगले शब्द मनः के 'म' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: रमताम् + मनः → रमतां मनो।"
+      }
+     }
+    ],
+    "meaning": {"en": "may (my mind) delight (in Him, i.e. Raṅganātha)", "hi": "(मेरा मन उन्हीं में, अर्थात् रंगनाथ में) रमे"},
+    "notes": {
+     "en": "A wish: 'may it delight'. Its subject is manaḥ, 'mind'. Unlike verses 1–6, no word here says where the mind delights, so tasmin, 'in Him', is supplied: the Lord the seven -śāyī names describe.",
+     "hi": "कामना: 'रमे'। इसका कर्ता मनः (मन) है। श्लोक १–६ के विपरीत, यहाँ कोई शब्द नहीं बताता कि मन कहाँ रमे, इसलिए तस्मिन्, 'उनमें', जोड़ा गया है: वही प्रभु जिनके ये सातों -शायी नाम हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-ram", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"],
+    "same_as": "ranganathashtakam/v1/w8"
+   },
+   "w9": {
+    "padaccheda": [{"sa": "मनः", "iast": "manaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga (utva)",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "Final -aḥ becomes -o before a voiced consonant, here the m of me (next display word): manaḥ + me → mano me.",
+       "hi": "घोष व्यंजन से पहले अन्तिम '-अः' '-ओ' बन जाता है, यहाँ अगले शब्द मे के 'म' के कारण: मनः + मे → मनो मे।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "मनस्",
+      "iast": "manas",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "मन्", "iast": "man", "gana": 4, "gloss": {"en": "to think", "hi": "सोचना, मानना"}},
+      "formation": "√man + asun (uṇādi)",
+      "sense": {"dict": "mw", "headword": "manas", "gloss": "mind"},
+      "meaning": {"en": "mind", "hi": "मन"}
+     }
+    ],
+    "meaning": {"en": "mind", "hi": "मन"},
+    "notes": {
+     "en": "The subject of ramatām, 'may it delight'. Vidyut lists vocatives of manu and garbled 'manaū' forms; no one is addressed here, so they are not followed.",
+     "hi": "रमताम् ('रमे') का कर्ता। Vidyut 'मनु' के सम्बोधन और अशुद्ध 'manaū' रूप देता है; यहाँ किसी को पुकारा नहीं गया, इसलिए वे नहीं लिए गए।"
+    },
+    "confidence": "high",
+    "sources": ["mw-manas", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "मे", "iast": "me"}],
+    "meaning": {"en": "my", "hi": "मेरा"},
+    "literal": {"en": "of me", "hi": "मेरा"},
+    "notes": {"en": "Goes with manaḥ: 'my mind'.", "hi": "मनः के साथ: 'मेरा मन'।"},
+    "confidence": "high",
+    "sources": ["mw-mad", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"],
+    "same_as": "ranganathashtakam/v1/w10"
+   }
+  }
+ }
+}

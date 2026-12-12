@@ -1,0 +1,567 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "ranganathashtakam",
+  "title": {"sa": "श्रीरङ्गनाथाष्टकम्", "iast": "Śrīraṅganāthāṣṭakam", "en": "Ranganathashtakam", "hi": "श्री रंगनाथाष्टकम्"},
+  "attribution": {"en": "Traditionally attributed to Ādi Śaṅkarācārya.", "hi": "परम्परा से आदि शंकराचार्य की रचना मानी जाती है।"},
+  "sources": [
+   {
+    "id": "bhaktibharat-ranganathashtakam",
+    "name": "bhaktibharat.com, रंगनाथ अष्टकम (Ranganatha Ashtakam). Text identical to sanskritdocuments.org incl. colophon; labels the last stanza \"॥ फला श्रुति ॥\". No vote (mirror of S).",
+    "kind": "text",
+    "url": "https://www.bhaktibharat.com/mantra/ranganatha-ashtakam"
+   },
+   {
+    "id": "greenmesg-ranganathashtakam",
+    "name": "greenmesg.org (Green Message), \"Ranganathashtakam - Sanskrit Text with English Translation (Meaning)\", \"Composed by Sri Adi Shankaracharya\". Devanagari identical to shlokam.org character for character.",
+    "kind": "translation",
+    "url": "https://greenmesg.org/stotras/vishnu/ranganathashtakam.php"
+   },
+   {
+    "id": "sanskritdocuments-ranganathashtakam",
+    "name": "sanskritdocuments.org, रङ्गनाथाष्टकम् (ranganAthAShTakam.itx, itxtitle \"raNganAthAShTakam (shaNkarAchAryavirachitam)\", published June 29, 2018). Colophon names Śaṅkarācārya.",
+    "kind": "text",
+    "url": "https://sanskritdocuments.org/doc_vishhnu/ranganAthAShTakam.html"
+   },
+   {
+    "id": "shlokam-ranganathashtakam",
+    "name": "shlokam.org, \"Ranganatha Ashtakam – Sanskrit lyrics with English meaning\" (Devanagari, IAST, translation, word meanings). Translation wording is a light edit of greenmesg.org.",
+    "kind": "translation",
+    "url": "https://shlokam.org/shloka/ranganatha-ashtakam.htm"
+   },
+   {
+    "id": "templepurohit-ranganathashtakam",
+    "name": "templepurohit.com, \"Ranganatha Ashtakam\". Devanagari identical to shlokam.org/greenmesg.org. No vote (same family as F).",
+    "kind": "text",
+    "url": "https://www.templepurohit.com/ranganatha-ashtakam/"
+   },
+   {
+    "id": "vedadhara-ranganathashtakam",
+    "name": "vedadhara.com, \"Ranganatha Ashtakam\" lyrics page. Prints the text twice (run-on and line-by-line); both copies follow sanskritdocuments.org but differ from each other in 8b (पुनर्नचाङ्गं / पुनर्नचाङ्कं). No vote (mirror of S).",
+    "kind": "text",
+    "url": "https://www.vedadhara.com/ranganatha-ashtaka-stotram-lyrics"
+   },
+   {
+    "id": "vedadhara-srirangaraja-stotram",
+    "name": "vedadhara.com, \"Sri Rangaraja Stotram\" (11 stanzas; credits Ramaswamy Sastry and Vighnesh Ghanapaathi for the recording). A longer related hymn sharing the refrain श्रीरङ्ग° रमतां मनो मे and many half-lines with the Raṅganāthāṣṭakam, in a different order and with different readings. Used as a related recension, not a witness of the aṣṭakam.",
+    "kind": "text",
+    "url": "https://www.vedadhara.com/srirangaraja-stotram-lyrics"
+   },
+   {
+    "id": "mw-shriranga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrīraṅga' (SLP1 key: SrIraNga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrIraNga"
+   },
+   {
+    "id": "mw-mad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mad' (SLP1 key: mad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mad"
+   },
+   {
+    "id": "mw-manas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'manas' (SLP1 key: manas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=manas"
+   },
+   {
+    "id": "mw-ram",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ram' (SLP1 key: ram)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ram"
+   },
+   {
+    "id": "mw-shri",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrī' (SLP1 key: SrI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrI"
+   },
+   {
+    "id": "mw-jagat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jagat' (SLP1 key: jagat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jagat"
+   },
+   {
+    "id": "mw-eka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'eka' (SLP1 key: eka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=eka"
+   },
+   {
+    "id": "mw-amogha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'amogha' (SLP1 key: amoGa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=amoGa"
+   },
+   {
+    "id": "mw-bhadra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhadra' (SLP1 key: Badra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Badra"
+   },
+   {
+    "id": "mw-nidra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nidrā' (SLP1 key: nidrA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nidrA"
+   },
+   {
+    "id": "mw-paripurna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'paripūrṇa' (SLP1 key: paripUrRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=paripUrRa"
+   },
+   {
+    "id": "mw-yoganidra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yoganidrā' (SLP1 key: yoganidrA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yoganidrA"
+   },
+   {
+    "id": "mw-mudra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mudrā' (SLP1 key: mudrA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mudrA"
+   },
+   {
+    "id": "mw-sa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sa' (SLP1 key: sa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sa"
+   },
+   {
+    "id": "mw-samudra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'samudra' (SLP1 key: samudra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=samudra"
+   },
+   {
+    "id": "mw-shrita",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrita' (SLP1 key: Srita)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Srita"
+   }
+  ],
+  "tradition": {"id": "vaishnava"}
+ },
+ "verse": {
+  "id": "v6",
+  "lines": [
+   {"words": [{"id": "w1", "text": "अमोघमुद्रे", "iast": "amoghamudre"}, {"id": "w2", "text": "परिपूर्णनिद्रे", "iast": "paripūrṇanidre"}], "end": ""},
+   {"words": [{"id": "w3", "text": "श्रीयोगनिद्रे", "iast": "śrīyoganidre"}, {"id": "w4", "text": "ससमुद्रनिद्रे", "iast": "sasamudranidre"}], "end": "।"},
+   {"words": [{"id": "w5", "text": "श्रितैकभद्रे", "iast": "śritaikabhadre"}, {"id": "w6", "text": "जगदेकनिद्रे", "iast": "jagadekanidre"}], "end": ""},
+   {
+    "words": [
+     {"id": "w7", "text": "श्रीरङ्गभद्रे", "iast": "śrīraṅgabhadre"},
+     {"id": "w8", "text": "रमतां", "iast": "ramatāṃ"},
+     {"id": "w9", "text": "मनो", "iast": "mano"},
+     {"id": "w10", "text": "मे", "iast": "me"}
+    ],
+    "end": "॥ ६ ॥"
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w2", "w3"],
+    "kind": "context",
+    "body": {
+     "en": "A sleep that is awake. *Yoga-nidrā* joins two words that seem to pull apart: *yoga*, the deep stillness of meditation, and *nidrā*, sleep. It names a state that is half meditation, half sleep, in which the mind keeps all its powers, and above all Viṣṇu's own sleep when an age comes to its close. So when the verse calls His sleep *paripūrṇa*, full and complete, picture closed eyes on the ocean, with nothing switched off behind them.",
+     "hi": "जागती हुई नींद। *योग-निद्रा* दो ऐसे शब्दों को जोड़ती है जो उलटी दिशाओं में खिंचते लगते हैं: *योग*, ध्यान की गहरी स्थिरता, और *निद्रा*, नींद। यह आधी ध्यान और आधी नींद की वह अवस्था है जिसमें मन की सारी शक्तियाँ जागी रहती हैं, और सबसे बढ़कर युग के अन्त में विष्णु की अपनी नींद। इसलिए जब श्लोक उनकी नींद को *परिपूर्ण* कहता है, तो सागर पर बन्द आँखों की कल्पना कीजिए, जिनके पीछे कुछ भी बुझा नहीं है।"
+    },
+    "citations": [
+     {"source": "mw-yoganidra", "locator": "MW yoga-nidrā, p. 857,1", "quote": "a state of half med˚ half sleep (which admits of the full exercise of the mental powers"},
+     {"source": "mw-yoganidra", "locator": "MW yoga-nidrā, p. 857,1", "quote": "the sleep of Viṣṇu at the end of a Yuga"},
+     {"source": "mw-paripurna", "locator": "MW pari-pūrṇa, p. 597,2", "quote": "accomplished, perfect, whole, complete"},
+     {"source": "mw-nidra", "locator": "MW ni-drā, p. 548,2", "quote": "sleep, slumber, sleepiness, sloth"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w6"],
+    "kind": "theology",
+    "body": {
+     "en": "Who sleeps in whom? *Jagad-eka-nidrā* reads two ways at once. The world (*jagat*, literally 'what moves') has its one (*eka*) sleep in Him: all that is restless and moving comes to rest in this Lord. Or His sleep is one of a kind (*eka*), unlike any other sleep in the world. The verse lets both stand: the Lord sleeps, and the whole world sleeps in Him.",
+     "hi": "कौन किसमें सोता है? *जगद्-एक-निद्रा* एक साथ दो अर्थ देता है। संसार (*जगत्*, शब्दशः 'जो चलता है') की एक (*एक*) नींद उन्हीं में है: जो कुछ चंचल और गतिशील है, वह इन्हीं प्रभु में आकर ठहरता है। या उनकी नींद अनोखी (*एक*) है, संसार की किसी और नींद जैसी नहीं। श्लोक दोनों को रहने देता है: प्रभु सोते हैं, और सारा संसार उनमें सोता है।"
+    },
+    "citations": [
+     {"source": "mw-jagat", "locator": "MW jagat, p. 408,1", "quote": "that which moves or is alive"},
+     {"source": "mw-eka", "locator": "MW eka, p. 227,3", "quote": "single of its kind, unique, singular"},
+     {"source": "mw-nidra", "locator": "MW ni-drā, p. 548,2", "quote": "sleep, slumber"},
+     {"source": "shlokam-ranganathashtakam", "locator": "stanza 6, word meanings", "quote": "absorbing the universe"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [{"refs": ["w1"], "text": "In the One whose sign never fails,"}, {"refs": ["w2"], "text": "whose sleep is full and complete,"}],
+     [{"refs": ["w3"], "text": "whose sleep is the holy sleep of yoga,"}, {"refs": ["w4"], "text": "whose sleep is upon the ocean,"}],
+     [{"refs": ["w5"], "text": "the one good fortune of those who come to Him for refuge,"}, {"refs": ["w6"], "text": "in whom alone the world sleeps,"}],
+     [
+      {"refs": ["w7"], "text": "the good fortune of Śrīraṅgam:"},
+      {"refs": ["x1"], "text": "in Him"},
+      {"refs": ["w8"], "text": "may"},
+      {"refs": ["w10"], "text": "my"},
+      {"refs": ["w9"], "text": "mind"},
+      {"refs": ["w8"], "text": "delight."}
+     ]
+    ],
+    "bhavartha": "Raṅganātha lies asleep upon the ocean, and His sleep is full and complete, the holy sleep of yoga. The sign He gives never fails. He alone is the good fortune of all who come to Him for refuge, and in Him alone the whole world sleeps. Even His sleep lacks nothing. In this good fortune of Śrīraṅgam may my mind find its delight."
+   },
+   "hi": {
+    "lines": [
+     [{"refs": ["w1"], "text": "जिनकी मुद्रा कभी व्यर्थ नहीं जाती,"}, {"refs": ["w2"], "text": "जिनकी निद्रा परिपूर्ण है,"}],
+     [{"refs": ["w3"], "text": "जिनकी निद्रा पावन योगनिद्रा है,"}, {"refs": ["w4"], "text": "जो सागर पर सोते हैं,"}],
+     [{"refs": ["w5"], "text": "जो शरण में आए लोगों का एकमात्र सौभाग्य हैं,"}, {"refs": ["w6"], "text": "जिनमें ही जगत सोता है,"}],
+     [
+      {"refs": ["w7"], "text": "जो श्रीरंगम् का सौभाग्य हैं,"},
+      {"refs": ["x1"], "text": "उन (रंगनाथ) में"},
+      {"refs": ["w10"], "text": "मेरा"},
+      {"refs": ["w9"], "text": "मन"},
+      {"refs": ["w8"], "text": "रमे।"}
+     ]
+    ],
+    "bhavartha": "रंगनाथ सागर पर सोए हैं, और उनकी नींद परिपूर्ण है, पावन योगनिद्रा। उनकी मुद्रा कभी व्यर्थ नहीं जाती। शरण में आए हर व्यक्ति का एकमात्र सौभाग्य वही हैं, और सारा जगत उन्हीं में सोता है। उनकी नींद में भी कोई कमी नहीं। श्रीरंगम् के इस सौभाग्य में मेरा मन रमे।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "अमोघ", "iast": "amogha"}, {"sa": "मुद्रे", "iast": "mudre"}],
+    "components": [
+     {
+      "sa": "अमोघ",
+      "iast": "amogha",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "अमोघ", "iast": "amogha"},
+      "sense": {"dict": "mw", "headword": "amogha", "gloss": "unerring, unfailing, not vain"},
+      "meaning": {"en": "unfailing", "hi": "अचूक"}
+     },
+     {
+      "sa": "मुद्रा",
+      "iast": "mudrā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "मुद्रा", "iast": "mudrā"},
+      "sense": {"dict": "mw", "headword": "mudrā", "gloss": "an image, sign, badge, token"},
+      "meaning": {"en": "sign", "hi": "मुद्रा"}
+     }
+    ],
+    "meaning": {"en": "(in Him, i.e. Raṅganātha) whose sign never fails", "hi": "(उन रंगनाथ में) जिनकी मुद्रा कभी व्यर्थ नहीं जाती"},
+    "aside": {
+     "en": "Mudrā is a seal, a sign, the gesture of a hand. It can also mean the closing of the eyes, a fitting echo in a verse about the Lord's sleep.",
+     "hi": "मुद्रा यानी मुहर, चिह्न, हाथ की मुद्रा। इसका एक अर्थ आँखें मूँदना भी है, जो प्रभु की नींद वाले इस श्लोक में सुन्दर गूँज है।"
+    },
+    "notes": {
+     "en": "a-mogha 'not in vain' + mudrā. Vidyut also offers amogham + udre; that split gives no sense and is not followed.",
+     "hi": "अ-मोघ 'जो व्यर्थ न हो' + मुद्रा। Vidyut 'अमोघम् + उद्रे' विभाजन भी देता है; उसका कोई अर्थ नहीं बनता, इसलिए वह नहीं लिया गया।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "(in Him) whose closed eyes are never in vain, i.e. whose rest never fails", "hi": "(उनमें) जिनका आँखें मूँदना कभी व्यर्थ नहीं"},
+      "note": "MW mudrā also 'shutting, closing (as of the eyes)'; greenmesg/shlokam render the word 'That Posture of Unfailing Rest' / 'of unfailing rest'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-amogha", "mw-mudra", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "परिपूर्ण", "iast": "paripūrṇa"}, {"sa": "निद्रे", "iast": "nidre"}],
+    "components": [
+     {
+      "sa": "परिपूर्ण",
+      "iast": "paripūrṇa",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "परिपूर्ण", "iast": "paripūrṇa"},
+      "sense": {"dict": "mw", "headword": "paripūrṇa", "gloss": "accomplished, perfect, whole, complete"},
+      "meaning": {"en": "complete", "hi": "परिपूर्ण"}
+     },
+     {
+      "sa": "निद्रा",
+      "iast": "nidrā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "निद्रा", "iast": "nidrā"},
+      "sense": {"dict": "mw", "headword": "nidrā", "gloss": "sleep, slumber"},
+      "meaning": {"en": "sleep", "hi": "नींद"}
+     }
+    ],
+    "meaning": {"en": "(in Him, i.e. Raṅganātha) whose sleep is full and complete", "hi": "(उन रंगनाथ में) जिनकी निद्रा परिपूर्ण है"},
+    "confidence": "high",
+    "sources": ["mw-paripurna", "mw-nidra", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "श्री", "iast": "śrī"}, {"sa": "योगनिद्रे", "iast": "yoganidre"}],
+    "components": [
+     {
+      "sa": "श्री",
+      "iast": "śrī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+      "sense": {"dict": "mw", "headword": "śrī", "gloss": "frequently used as an honorific prefix (= 'sacred', 'holy')"},
+      "meaning": {"en": "holy", "hi": "पावन"}
+     },
+     {
+      "sa": "योगनिद्रा",
+      "iast": "yoganidrā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "योगनिद्रा", "iast": "yoganidrā"},
+      "sense": {"dict": "mw", "headword": "yoganidrā", "gloss": "'meditation-sleep', a state of half meditation half sleep"},
+      "meaning": {"en": "sleep of yoga", "hi": "योगनिद्रा"}
+     }
+    ],
+    "meaning": {"en": "(in Him, i.e. Raṅganātha) whose sleep is the holy sleep of yoga", "hi": "(उन रंगनाथ में) जिनकी निद्रा पावन योगनिद्रा है"},
+    "notes": {"en": "yoga-nidrā is 'the sleep that is yoga': a meditative sleep. śrī in front is the honorific 'holy'.", "hi": "योग-निद्रा = 'योग-रूपी नींद': ध्यान जैसी नींद। आगे लगा 'श्री' आदरसूचक है, 'पावन'।"},
+    "confidence": "high",
+    "sources": ["mw-shri", "mw-yoganidra", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w4": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "स", "iast": "sa"}, {"sa": "समुद्र", "iast": "samudra"}, {"sa": "निद्रे", "iast": "nidre"}],
+    "components": [
+     {
+      "sa": "स",
+      "iast": "sa",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "स", "iast": "sa"},
+      "sense": {"dict": "mw", "headword": "sa", "gloss": "may be translated by 'with', 'together or along with'"},
+      "meaning": {"en": "with", "hi": "सहित"}
+     },
+     {
+      "sa": "समुद्र",
+      "iast": "samudra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "समुद्र", "iast": "samudra"},
+      "sense": {"dict": "mw", "headword": "samudra", "gloss": "the sea, ocean"},
+      "meaning": {"en": "ocean", "hi": "सागर"}
+     },
+     {
+      "sa": "निद्रा",
+      "iast": "nidrā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "निद्रा", "iast": "nidrā"},
+      "sense": {"dict": "mw", "headword": "nidrā", "gloss": "sleep, slumber"},
+      "meaning": {"en": "sleep", "hi": "नींद"}
+     }
+    ],
+    "meaning": {"en": "(in Him, i.e. Raṅganātha) whose sleep is upon the ocean", "hi": "(उन रंगनाथ में) जो सागर पर सोते हैं"},
+    "literal": {"en": "whose sleep is with the ocean", "hi": "जिनकी नींद सागर के साथ है"},
+    "aside": {
+     "en": "The small sa- 'with' makes the ocean His companion in sleep: He does not sleep beside it but upon it, borne on the waters.",
+     "hi": "छोटा-सा 'स-' (सहित) सागर को उनकी नींद का साथी बना देता है: वे उसके किनारे नहीं, उसी पर, जल पर टिके सोते हैं।"
+    },
+    "notes": {
+     "en": "sa- 'with' turns samudra-nidrā 'ocean-sleep' into 'sleep together with the ocean'. The related longer hymn has samudranidre without sa-.",
+     "hi": "स- 'सहित' से समुद्र-निद्रा का अर्थ 'सागर के साथ नींद' बनता है। सम्बन्धित बड़े स्तोत्र में 'स' के बिना समुद्रनिद्रे है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-sa", "mw-samudra", "mw-nidra", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam", "vedadhara-srirangaraja-stotram"]
+   },
+   "w5": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "श्रित", "iast": "śrita"}, {"sa": "एक", "iast": "eka"}, {"sa": "भद्रे", "iast": "bhadre"}],
+    "sandhi": [
+     {
+      "name": "vṛddhi",
+      "rule": "a + e → ai",
+      "explanation": {"en": "Inside the word, the final a of śrita and the e of eka merge into ai: śrita + eka → śritaika.", "hi": "शब्द के भीतर श्रित का अन्तिम 'अ' और एक का 'ए' मिलकर 'ऐ' बनते हैं: श्रित + एक → श्रितैक।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "श्रित",
+      "iast": "śrita",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "श्रि", "iast": "śri", "gana": 1, "gloss": {"en": "to resort to for refuge", "hi": "शरण लेना"}},
+      "formation": "√śri + kta",
+      "sense": {"dict": "mw", "headword": "śrita", "gloss": "one who has gone or resorted to"},
+      "meaning": {"en": "refuge-seekers", "hi": "शरणागत"}
+     },
+     {
+      "sa": "एक",
+      "iast": "eka",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "एक", "iast": "eka"},
+      "sense": {"dict": "mw", "headword": "eka", "gloss": "alone, solitary, single"},
+      "meaning": {"en": "only", "hi": "एकमात्र"}
+     },
+     {
+      "sa": "भद्र",
+      "iast": "bhadra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भद्र", "iast": "bhadra"},
+      "sense": {"dict": "mw", "headword": "bhadra", "gloss": "prosperity, happiness, health, welfare, good fortune"},
+      "meaning": {"en": "good fortune", "hi": "सौभाग्य"}
+     }
+    ],
+    "meaning": {"en": "(in Him, i.e. Raṅganātha) the one good fortune of those who come to Him for refuge", "hi": "(उन रंगनाथ में) जो शरण में आए लोगों का एकमात्र सौभाग्य हैं"},
+    "notes": {
+     "en": "śrita 'one who has resorted to (Him)', i.e. a devotee who takes refuge. bhadra can also be an adjective 'gracious', giving 'the one gracious to those who take refuge'.",
+     "hi": "श्रित = 'जिसने (उनका) आश्रय लिया', अर्थात् शरणागत भक्त। भद्र विशेषण 'कृपालु' भी हो सकता है: 'शरणागतों पर एकमात्र कृपालु'।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "(in Him) who alone is gracious to those who take refuge", "hi": "(उनमें) जो शरणागतों पर एकमात्र कृपालु हैं"},
+      "note": "MW bhadra adj. 'good, gracious, friendly, kind'. greenmesg/shlokam: 'the One Source of Auspiciousness'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shrita", "mw-eka", "mw-bhadra", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w6": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "जगत्", "iast": "jagat"}, {"sa": "एक", "iast": "eka"}, {"sa": "निद्रे", "iast": "nidre"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + vowel → d",
+      "explanation": {
+       "en": "Inside the word, the final t of jagat becomes d before the vowel e of eka: jagat + eka → jagadeka.",
+       "hi": "शब्द के भीतर जगत् का अन्तिम 'त्' आगे के स्वर 'ए' (एक) के कारण 'द्' बन जाता है: जगत् + एक → जगदेक।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "जगत्",
+      "iast": "jagat",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "जगत्", "iast": "jagat"},
+      "sense": {"dict": "mw", "headword": "jagat", "gloss": "the world, esp. this world, earth"},
+      "meaning": {"en": "world", "hi": "जगत"}
+     },
+     {
+      "sa": "एक",
+      "iast": "eka",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "एक", "iast": "eka"},
+      "sense": {"dict": "mw", "headword": "eka", "gloss": "alone, solitary, single"},
+      "meaning": {"en": "alone", "hi": "ही"}
+     },
+     {
+      "sa": "निद्रा",
+      "iast": "nidrā",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "निद्रा", "iast": "nidrā"},
+      "sense": {"dict": "mw", "headword": "nidrā", "gloss": "sleep, slumber"},
+      "meaning": {"en": "sleep", "hi": "नींद"}
+     }
+    ],
+    "meaning": {"en": "(in Him, i.e. Raṅganātha) in whom alone the world sleeps", "hi": "(उन रंगनाथ में) जिनमें ही जगत सोता है"},
+    "literal": {"en": "in whom is the world's one sleep", "hi": "जिनमें जगत की एकमात्र नींद है"},
+    "alternatives": [
+     {
+      "reading": {"en": "(in Him) whose sleep is the only one of its kind in the world", "hi": "(उनमें) जिनकी नींद संसार में अनोखी है"},
+      "note": "Taking eka as 'unique' (MW 'single of its kind, unique') and the vigraha jagati ekā nidrā yasya. shlokam glosses the word 'absorbing the universe', which follows the main reading."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-jagat", "mw-eka", "mw-nidra", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w7": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "श्रीरङ्ग", "iast": "śrīraṅga"}, {"sa": "भद्रे", "iast": "bhadre"}],
+    "components": [
+     {
+      "sa": "श्रीरङ्ग",
+      "iast": "śrīraṅga",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "श्रीरङ्ग", "iast": "śrīraṅga"},
+      "sense": {"dict": "mw", "headword": "śrīraṅga", "gloss": "N. of a town and a celebrated Vaiṣṇava temple"},
+      "meaning": {"en": "Śrīraṅgam", "hi": "श्रीरंगम्"}
+     },
+     {
+      "sa": "भद्र",
+      "iast": "bhadra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "भद्र", "iast": "bhadra"},
+      "sense": {"dict": "mw", "headword": "bhadra", "gloss": "prosperity, happiness, health, welfare, good fortune"},
+      "meaning": {"en": "good fortune", "hi": "सौभाग्य"}
+     }
+    ],
+    "meaning": {"en": "(in Him, i.e. Raṅganātha) the good fortune of Śrīraṅgam", "hi": "(उन रंगनाथ में) जो श्रीरंगम् का सौभाग्य हैं"},
+    "epithet": true,
+    "notes": {
+     "en": "The refrain's variable word. bhadra can also be the adjective 'gracious', giving 'the gracious one of Śrīraṅgam'.",
+     "hi": "टेक का बदलने वाला शब्द। भद्र विशेषण 'कृपालु' भी हो सकता है: 'श्रीरंगम् के कृपालु प्रभु'।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "(in Him) the gracious Lord of Śrīraṅgam", "hi": "(उनमें) श्रीरंगम् के कृपालु प्रभु"},
+      "note": "MW bhadra adj. 'good, gracious, friendly, kind'. shlokam glosses bhadre 'sleep' and the word 'auspicious divine sleep', which the form does not support."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shriranga", "mw-bhadra", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "रमताम्", "iast": "ramatām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m becomes the nasal ṃ before the m of manaḥ (next display word): ramatām + manaḥ → ramatāṃ mano.",
+       "hi": "अगले शब्द मनः के 'म' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: रमताम् + मनः → रमतां मनो।"
+      }
+     }
+    ],
+    "meaning": {"en": "may (my mind) delight", "hi": "(मेरा मन) रमे"},
+    "notes": {
+     "en": "A wish: 'may it delight'. Its subject is manaḥ, 'mind'; the place of delight is the one all the -e words describe: 'in Him', Raṅganātha.",
+     "hi": "कामना: 'रमे'। इसका कर्ता मनः (मन) है; आनन्द का स्थान वही है जिसका वर्णन सारे '-ए' वाले शब्द करते हैं: 'उनमें', यानी रंगनाथ में।"
+    },
+    "confidence": "high",
+    "sources": ["mw-ram", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"],
+    "same_as": "ranganathashtakam/v1/w8"
+   },
+   "w9": {
+    "padaccheda": [{"sa": "मनः", "iast": "manaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga (utva)",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "Final -aḥ becomes -o before a voiced consonant, here the m of me (next display word): manaḥ + me → mano me.",
+       "hi": "घोष व्यंजन से पहले अन्तिम '-अः' '-ओ' बन जाता है, यहाँ अगले शब्द मे के 'म' के कारण: मनः + मे → मनो मे।"
+      }
+     }
+    ],
+    "meaning": {"en": "mind", "hi": "मन"},
+    "notes": {
+     "en": "The subject of ramatām, 'may it delight'. Vidyut lists vocatives of manu and garbled 'manaū' forms; no one is addressed here, so they are not followed.",
+     "hi": "रमताम् ('रमे') का कर्ता। Vidyut 'मनु' के सम्बोधन और अशुद्ध 'manaū' रूप देता है; यहाँ किसी को पुकारा नहीं गया, इसलिए वे नहीं लिए गए।"
+    },
+    "confidence": "high",
+    "sources": ["mw-manas", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"],
+    "same_as": "ranganathashtakam/v1/w9"
+   },
+   "w10": {
+    "padaccheda": [{"sa": "मे", "iast": "me"}],
+    "meaning": {"en": "my", "hi": "मेरा"},
+    "literal": {"en": "of me", "hi": "मेरा"},
+    "notes": {"en": "Goes with manaḥ: 'my mind'.", "hi": "मनः के साथ: 'मेरा मन'।"},
+    "confidence": "high",
+    "sources": ["mw-mad", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"],
+    "same_as": "ranganathashtakam/v1/w10"
+   }
+  }
+ }
+}

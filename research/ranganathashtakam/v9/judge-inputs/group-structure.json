@@ -1,0 +1,362 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md"},
+ "stotram": {"id": "ranganathashtakam", "title": {"sa": "श्रीरङ्गनाथाष्टकम्", "iast": "Śrīraṅganāthāṣṭakam", "en": "Ranganathashtakam", "hi": "श्री रंगनाथाष्टकम्"}},
+ "verse": {
+  "id": "v9",
+  "lines": [
+   {"words": [{"id": "w1", "text": "रङ्गनाथाष्टकं", "iast": "raṅganāthāṣṭakaṃ"}, {"id": "w2", "text": "पुण्यं", "iast": "puṇyaṃ"}], "end": ""},
+   {"words": [{"id": "w3", "text": "प्रातरुत्थाय", "iast": "prātarutthāya"}, {"id": "w4", "text": "यः", "iast": "yaḥ"}, {"id": "w5", "text": "पठेत्", "iast": "paṭhet"}], "end": "।"},
+   {"words": [{"id": "w6", "text": "सर्वान्", "iast": "sarvān"}, {"id": "w7", "text": "कामानवाप्नोति", "iast": "kāmānavāpnoti"}], "end": ""},
+   {"words": [{"id": "w8", "text": "रङ्गिसायुज्यमाप्नुयात्", "iast": "raṅgisāyujyamāpnuyāt"}], "end": "॥ ९ ॥"}
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "सः",
+    "iast": "saḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p9",
+    "meaning": {"en": "that person (the one who recites)", "hi": "वह (पाठ करने वाला)"}
+   }
+  ],
+  "anvaya": ["p5", "p3", "p4", "p2", "p1", "p6", "x1", "p7", "p8", "p9", "p10", "p11"],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "raṅganātha-aṣṭaka",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "रङ्गनाथस्य अष्टकम्",
+    "meaning": {"en": "the eight verses on Raṅganātha", "hi": "रङ्गनाथ के आठ श्लोक"},
+    "note": {
+     "en": "raṅganātha 'the Lord of Raṅga' + aṣṭaka 'a set of eight': the eight verses of Raṅganātha, the title of this hymn.",
+     "hi": "रङ्गनाथ 'रङ्ग के स्वामी' + अष्टक 'आठ का समूह': रङ्गनाथ के आठ श्लोक, इस स्तोत्र का नाम।"
+    }
+   },
+   "c2": {
+    "members": ["w8"],
+    "iast": "raṅgi-sāyujya",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "रङ्गिणः सायुज्यम्",
+    "meaning": {"en": "union with Raṅgin, i.e. Raṅganātha", "hi": "रङ्गी, अर्थात् रङ्गनाथ, से सायुज्य (एकता)"},
+    "note": {
+     "en": "raṅgin 'the one of Raṅga' + sāyujya 'union': union with the Lord of Raṅga. In the compound raṅgin drops its final n (raṅgi-).",
+     "hi": "रङ्गिन् 'रङ्ग वाले' + सायुज्य 'एकता': रङ्ग के स्वामी से एकता। समास में रङ्गिन् का अन्तिम 'न्' हट जाता है (रङ्गि-)।"
+    }
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "रङ्गनाथाष्टकम्",
+    "iast": "raṅganāthāṣṭakam",
+    "morph": {"type": "subanta", "stem": {"sa": "रङ्गनाथाष्टक", "iast": "raṅganāthāṣṭaka"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p6"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "पुण्यम्",
+    "iast": "puṇyam",
+    "morph": {"type": "subanta", "stem": {"sa": "पुण्य", "iast": "puṇya"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p1"
+   },
+   {"id": "p3", "words": ["w3"], "sa": "प्रातः", "iast": "prātaḥ", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p4"},
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "उत्थाय",
+    "iast": "utthāya",
+    "morph": {"type": "avyaya", "krt": {"dhatu": {"sa": "स्था", "iast": "sthā", "gana": 1}, "prefixes": ["ud"], "suffix": "lyap"}},
+    "role": "pūrvakāla",
+    "head": "p6"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "यः",
+    "iast": "yaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p6"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "पठेत्",
+    "iast": "paṭhet",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "पठ्", "iast": "paṭh", "gana": 1}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "सर्वान्",
+    "iast": "sarvān",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्व", "iast": "sarva"}, "gender": "masculine", "case": "accusative", "number": "plural"},
+    "role": "viśeṣaṇa",
+    "head": "p8"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "कामान्",
+    "iast": "kāmān",
+    "morph": {"type": "subanta", "stem": {"sa": "काम", "iast": "kāma"}, "gender": "masculine", "case": "accusative", "number": "plural"},
+    "role": "karma",
+    "head": "p9"
+   },
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "अवाप्नोति",
+    "iast": "avāpnoti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "आप्", "iast": "āp", "gana": 5}, "prefixes": ["ava"], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p10",
+    "words": ["w8"],
+    "sa": "रङ्गिसायुज्यम्",
+    "iast": "raṅgisāyujyam",
+    "morph": {"type": "subanta", "stem": {"sa": "रङ्गिसायुज्य", "iast": "raṅgisāyujya"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p11"
+   },
+   {
+    "id": "p11",
+    "words": ["w8"],
+    "sa": "आप्नुयात्",
+    "iast": "āpnuyāt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "आप्", "iast": "āp", "gana": 5}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "रङ्गनाथ", "iast": "raṅganātha"}, {"sa": "अष्टकम्", "iast": "aṣṭakam"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "The final a of raṅganātha and the first a of aṣṭaka merge into one long ā: raṅganātha + aṣṭaka → raṅganāthāṣṭaka.",
+       "hi": "रङ्गनाथ का अन्तिम 'अ' और अष्टक का पहला 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: रङ्गनाथ + अष्टक → रङ्गनाथाष्टक।"
+      }
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m is written as anusvāra before the p of the next word (puṇyam): raṅganāthāṣṭakam → raṅganāthāṣṭakaṃ.",
+       "hi": "अगले शब्द (पुण्यम्) के 'प' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: रङ्गनाथाष्टकम् → रङ्गनाथाष्टकं।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "रङ्गनाथ", "iast": "raṅganātha", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "रङ्गनाथ", "iast": "raṅganātha"}, "meaning": {"en": "Raṅganātha", "hi": "रङ्गनाथ"}},
+     {
+      "sa": "अष्टक",
+      "iast": "aṣṭaka",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अष्टक", "iast": "aṣṭaka"},
+      "sense": {"dict": "mw", "headword": "aṣṭaka", "gloss": "a whole consisting of eight parts"},
+      "meaning": {"en": "set of eight", "hi": "आठ का समूह"}
+     }
+    ],
+    "meaning": {"en": "the Raṅganāthāṣṭakam, the eight verses on Raṅganātha (this hymn)", "hi": "रङ्गनाथाष्टक, रङ्गनाथ के आठ श्लोक (यह स्तोत्र)"},
+    "confidence": "high",
+    "sources": ["mw-ranganathashtaka", "mw-ashtaka", "shlokam-ranganathashtakam", "sanskritdocuments-ranganathashtakam"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "पुण्यम्", "iast": "puṇyam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m is written as anusvāra before the p of the next word (prātar): puṇyam → puṇyaṃ.", "hi": "अगले शब्द (प्रातर्) के 'प' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: पुण्यम् → पुण्यं।"}
+     }
+    ],
+    "meaning": {"en": "holy", "hi": "पवित्र"},
+    "notes": {"en": "Describes raṅganāthāṣṭakam: 'this holy Raṅganāthāṣṭakam'.", "hi": "रङ्गनाथाष्टकम् का विशेषण: 'यह पवित्र रङ्गनाथाष्टक'।"},
+    "confidence": "high",
+    "sources": ["mw-punya", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"],
+    "same_as": "shiva-panchakshara-stotram/v6/w2"
+   },
+   "w3": {
+    "padaccheda": [{"sa": "प्रातः", "iast": "prātaḥ"}, {"sa": "उत्थाय", "iast": "utthāya"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "ḥ (from r) + vowel → r",
+      "explanation": {
+       "en": "prātaḥ really ends in r, which comes back before a vowel: prātaḥ + utthāya → prātarutthāya.",
+       "hi": "प्रातः का अन्त वास्तव में 'र्' है, जो स्वर से पहले लौट आता है: प्रातः + उत्थाय → प्रातरुत्थाय।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "प्रातर्",
+      "iast": "prātar",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "प्रातर्", "iast": "prātar"},
+      "sense": {"dict": "mw", "headword": "prātar", "gloss": "in the early morning, at daybreak, at dawn"},
+      "meaning": {"en": "at dawn", "hi": "भोर में"}
+     },
+     {
+      "sa": "उत्थाय",
+      "iast": "utthāya",
+      "pos": "absolutive",
+      "root": {"kind": "dhatu", "sa": "स्था", "iast": "sthā", "gana": 1, "prefixes": ["ud"], "gloss": {"en": "to stand", "hi": "खड़ा होना"}},
+      "formation": "ud + √sthā + lyap ('having …')",
+      "sense": {"dict": "mw", "headword": "utthāya", "gloss": "having risen"},
+      "meaning": {"en": "rising", "hi": "उठकर"}
+     }
+    ],
+    "meaning": {"en": "rising at dawn", "hi": "प्रातः उठकर"},
+    "literal": {"en": "having got up in the early morning", "hi": "सुबह-सुबह उठकर"},
+    "notes": {
+     "en": "ud 'up' + sthā 'stand' gives ut-thāya, 'having stood up': the s of sthā drops after ud, and d becomes t. The getting up comes first, then the recitation (paṭhet).",
+     "hi": "उद् 'ऊपर' + स्था 'खड़ा होना' से उत्-थाय, 'खड़ा होकर': उद् के बाद स्था का 'स्' हट जाता है और 'द्' 'त्' बन जाता है। पहले उठना, फिर पाठ (पठेत्)।"
+    },
+    "confidence": "high",
+    "sources": ["mw-pratar", "mw-utthaya", "mw-stha", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "यः", "iast": "yaḥ"}],
+    "meaning": {"en": "whoever, i.e. the person who recites", "hi": "जो (कोई), अर्थात् पाठ करने वाला"},
+    "notes": {
+     "en": "'Who' opens a clause that the second half answers: whoever recites, (that person) obtains. The 'that person' (saḥ) is understood, not written.",
+     "hi": "'जो' एक वाक्यांश खोलता है जिसका उत्तर दूसरा आधा देता है: जो पाठ करे, (वह) पाता है। 'वह' (सः) लिखा नहीं, समझा जाता है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-yad", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"],
+    "same_as": "shiva-panchakshara-stotram/v6/w3"
+   },
+   "w5": {
+    "padaccheda": [{"sa": "पठेत्", "iast": "paṭhet"}],
+    "components": [
+     {
+      "sa": "पठेत्",
+      "iast": "paṭhet",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "पठ्", "iast": "paṭh", "gana": 1, "gloss": {"en": "to recite", "hi": "पाठ करना"}},
+      "sense": {"dict": "mw", "headword": "paṭh", "gloss": "to read or repeat aloud, to recite"},
+      "meaning": {"en": "recites", "hi": "पाठ करे"}
+     }
+    ],
+    "meaning": {"en": "(whoever) recites", "hi": "पाठ करे"},
+    "notes": {
+     "en": "The form means 'should he recite', 'whoever would recite': a condition, not a command. The promise that follows hangs on it.",
+     "hi": "यह रूप 'यदि वह पाठ करे', 'जो पाठ करे' का भाव देता है: एक शर्त, आदेश नहीं। आगे का वचन इसी पर टिका है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-path", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "सर्वान्", "iast": "sarvān"}],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सभी"}
+     }
+    ],
+    "meaning": {"en": "all, every", "hi": "सभी"},
+    "notes": {"en": "Describes kāmān: 'all desires'.", "hi": "कामान् का विशेषण: 'सभी कामनाएँ'।"},
+    "confidence": "high",
+    "sources": ["mw-sarva", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "कामान्", "iast": "kāmān"}, {"sa": "अवाप्नोति", "iast": "avāpnoti"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "Inside the verb, the a of ava and the ā of āpnoti merge into one long ā: ava + āpnoti → avāpnoti. kāmān simply runs on into it.",
+       "hi": "क्रिया के भीतर अव का 'अ' और आप्नोति का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: अव + आप्नोति → अवाप्नोति। कामान् बिना बदले उससे जुड़ जाता है।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "काम",
+      "iast": "kāma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "काम", "iast": "kāma"},
+      "sense": {"dict": "mw", "headword": "kāma", "gloss": "wish, desire, longing"},
+      "meaning": {"en": "wishes", "hi": "कामनाएँ"}
+     },
+     {
+      "sa": "अवाप्नोति",
+      "iast": "avāpnoti",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "आप्", "iast": "āp", "gana": 5, "prefixes": ["ava"], "gloss": {"en": "to obtain", "hi": "पाना"}},
+      "sense": {"dict": "mw", "headword": "āp", "gloss": "to obtain, gain, take possession of"},
+      "meaning": {"en": "obtains", "hi": "पाता है"}
+     }
+    ],
+    "meaning": {"en": "obtains (all his) wishes", "hi": "कामनाएँ पाता है"},
+    "confidence": "high",
+    "sources": ["mw-kama", "mw-ap", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w8": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "रङ्गि", "iast": "raṅgi"}, {"sa": "सायुज्यम्", "iast": "sāyujyam"}, {"sa": "आप्नुयात्", "iast": "āpnuyāt"}],
+    "components": [
+     {
+      "sa": "रङ्गिन्",
+      "iast": "raṅgin",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "रङ्गिन्", "iast": "raṅgin"},
+      "formation": "raṅga + in ('the one of'); the dictionary does not list raṅgin as a name, the identification with Raṅganātha comes from the text tradition",
+      "meaning": {"en": "Raṅgin, i.e. Raṅganātha", "hi": "रङ्गी, अर्थात् रङ्गनाथ"}
+     },
+     {
+      "sa": "सायुज्य",
+      "iast": "sāyujya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सायुज्य", "iast": "sāyujya"},
+      "formation": "from sa-yuj 'yoked together'",
+      "sense": {"dict": "mw", "headword": "sāyujya", "gloss": "intimate union, communion with"},
+      "meaning": {"en": "union", "hi": "एकता"}
+     },
+     {
+      "sa": "आप्नुयात्",
+      "iast": "āpnuyāt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "आप्", "iast": "āp", "gana": 5, "gloss": {"en": "to reach", "hi": "पहुँचना, पाना"}},
+      "sense": {"dict": "mw", "headword": "āp", "gloss": "to reach, overtake, meet with"},
+      "meaning": {"en": "would attain", "hi": "पा ले"}
+     }
+    ],
+    "meaning": {"en": "would attain union with Raṅgin, i.e. Raṅganātha", "hi": "रङ्गी, अर्थात् रङ्गनाथ, से सायुज्य (एकता) पा ले"},
+    "notes": {
+     "en": "raṅgisāyujyam + āpnuyāt simply run together; the m stays m before the vowel. Raṅgin is 'the one of the Raṅga', the Lord of Śrīraṅgam. The verb shifts from 'obtains' (avāpnoti) to 'would attain' (āpnuyāt) in every printing.",
+     "hi": "रङ्गिसायुज्यम् + आप्नुयात् बस साथ जुड़ जाते हैं; स्वर से पहले 'म्' 'म्' ही रहता है। रङ्गी यानी 'रङ्ग वाले', श्रीरङ्गम् के प्रभु। हर प्रति में क्रिया 'पाता है' (अवाप्नोति) से 'पा ले' (आप्नुयात्) हो जाती है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-rangin", "mw-sayujya", "mw-ap", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   }
+  }
+ }
+}

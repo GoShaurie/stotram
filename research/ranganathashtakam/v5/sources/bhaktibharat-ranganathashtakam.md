@@ -1,0 +1,9 @@
+source: bhaktibharat-ranganathashtakam
+name: bhaktibharat.com, रंगनाथ अष्टकम (Ranganatha Ashtakam). Text identical to sanskritdocuments.org incl. colophon; labels the last stanza "॥ फला श्रुति ॥". No vote (mirror of S).
+url: https://www.bhaktibharat.com/mantra/ranganatha-ashtakam
+kind: text
+locator: stanza 5
+retrieved: 2026-12-12
+---
+ब्रह्माधिराजे गरुडाधिराजे वैकुण्ठराजे सुरराजराजे ।
+त्रैलोक्यराजेऽखिललोकराजे श्रीरङ्गराजे रमतां मनो मे ॥ ५॥

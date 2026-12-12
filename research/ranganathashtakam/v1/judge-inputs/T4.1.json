@@ -1,0 +1,640 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "ranganathashtakam",
+  "title": {"sa": "श्रीरङ्गनाथाष्टकम्", "iast": "Śrīraṅganāthāṣṭakam", "en": "Ranganathashtakam", "hi": "श्री रंगनाथाष्टकम्"},
+  "sources": [
+   {
+    "id": "bhaktibharat-ranganathashtakam",
+    "name": "bhaktibharat.com, रंगनाथ अष्टकम (Ranganatha Ashtakam). Text identical to sanskritdocuments.org incl. colophon; labels the last stanza \"॥ फला श्रुति ॥\". No vote (mirror of S).",
+    "kind": "text",
+    "url": "https://www.bhaktibharat.com/mantra/ranganatha-ashtakam"
+   },
+   {
+    "id": "greenmesg-ranganathashtakam",
+    "name": "greenmesg.org (Green Message), \"Ranganathashtakam - Sanskrit Text with English Translation (Meaning)\", \"Composed by Sri Adi Shankaracharya\". Devanagari identical to shlokam.org character for character.",
+    "kind": "translation",
+    "url": "https://greenmesg.org/stotras/vishnu/ranganathashtakam.php"
+   },
+   {
+    "id": "sanskritdocuments-ranganathashtakam",
+    "name": "sanskritdocuments.org, रङ्गनाथाष्टकम् (ranganAthAShTakam.itx, itxtitle \"raNganAthAShTakam (shaNkarAchAryavirachitam)\", published June 29, 2018). Colophon names Śaṅkarācārya.",
+    "kind": "text",
+    "url": "https://sanskritdocuments.org/doc_vishhnu/ranganAthAShTakam.html"
+   },
+   {
+    "id": "shlokam-ranganathashtakam",
+    "name": "shlokam.org, \"Ranganatha Ashtakam – Sanskrit lyrics with English meaning\" (Devanagari, IAST, translation, word meanings). Translation wording is a light edit of greenmesg.org.",
+    "kind": "translation",
+    "url": "https://shlokam.org/shloka/ranganatha-ashtakam.htm"
+   },
+   {
+    "id": "templepurohit-ranganathashtakam",
+    "name": "templepurohit.com, \"Ranganatha Ashtakam\". Devanagari identical to shlokam.org/greenmesg.org. No vote (same family as F).",
+    "kind": "text",
+    "url": "https://www.templepurohit.com/ranganatha-ashtakam/"
+   },
+   {
+    "id": "vedadhara-ranganathashtakam",
+    "name": "vedadhara.com, \"Ranganatha Ashtakam\" lyrics page. Prints the text twice (run-on and line-by-line); both copies follow sanskritdocuments.org but differ from each other in 8b (पुनर्नचाङ्गं / पुनर्नचाङ्कं). No vote (mirror of S).",
+    "kind": "text",
+    "url": "https://www.vedadhara.com/ranganatha-ashtaka-stotram-lyrics"
+   },
+   {
+    "id": "vedadhara-srirangaraja-stotram",
+    "name": "vedadhara.com, \"Sri Rangaraja Stotram\" (11 stanzas; credits Ramaswamy Sastry and Vighnesh Ghanapaathi for the recording). A longer related hymn sharing the refrain श्रीरङ्ग° रमतां मनो मे and many half-lines with the Raṅganāthāṣṭakam, in a different order and with different readings. Used as a related recension, not a witness of the aṣṭakam.",
+    "kind": "text",
+    "url": "https://www.vedadhara.com/srirangaraja-stotram-lyrics"
+   },
+   {
+    "id": "mw-anandarupa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ānandarūpa' (SLP1 key: AnandarUpa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=AnandarUpa"
+   },
+   {
+    "id": "mw-brahmasvarupa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'brahmasvarūpa' (SLP1 key: brahmasvarUpa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=brahmasvarUpa"
+   },
+   {
+    "id": "mw-murti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mūrti' (SLP1 key: mUrti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mUrti"
+   },
+   {
+    "id": "mw-ramaniya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ramaṇīya' (SLP1 key: ramaRIya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ramaRIya"
+   },
+   {
+    "id": "mw-rupa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'rūpa' (SLP1 key: rUpa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=rUpa"
+   },
+   {
+    "id": "mw-shashanka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śaśāṅka' (SLP1 key: SaSANka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SaSANka"
+   },
+   {
+    "id": "mw-shriranga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrīraṅga' (SLP1 key: SrIraNga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrIraNga"
+   },
+   {
+    "id": "mw-shruti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śruti' (SLP1 key: Sruti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Sruti"
+   },
+   {
+    "id": "mw-ananda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ānanda' (SLP1 key: Ananda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Ananda"
+   },
+   {
+    "id": "mw-bodha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bodha' (SLP1 key: boDa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=boDa"
+   },
+   {
+    "id": "mw-brahman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'brahman' (SLP1 key: brahman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=brahman"
+   },
+   {
+    "id": "mw-mad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mad' (SLP1 key: mad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mad"
+   },
+   {
+    "id": "mw-manas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'manas' (SLP1 key: manas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=manas"
+   },
+   {
+    "id": "mw-nija",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nija' (SLP1 key: nija)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nija"
+   },
+   {
+    "id": "mw-ram",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ram' (SLP1 key: ram)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ram"
+   },
+   {
+    "id": "mw-svarupa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'svarūpa' (SLP1 key: svarUpa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=svarUpa"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v1",
+  "lines": [
+   {"words": [{"id": "w1", "text": "आनन्दरूपे", "iast": "ānandarūpe"}, {"id": "w2", "text": "निजबोधरूपे", "iast": "nijabodharūpe"}], "end": ""},
+   {"words": [{"id": "w3", "text": "ब्रह्मस्वरूपे", "iast": "brahmasvarūpe"}, {"id": "w4", "text": "श्रुतिमूर्तिरूपे", "iast": "śrutimūrtirūpe"}], "end": "।"},
+   {"words": [{"id": "w5", "text": "शशाङ्करूपे", "iast": "śaśāṅkarūpe"}, {"id": "w6", "text": "रमणीयरूपे", "iast": "ramaṇīyarūpe"}], "end": ""},
+   {
+    "words": [{"id": "w7", "text": "श्रीरङ्गरूपे", "iast": "śrīraṅgarūpe"}, {"id": "w8", "text": "रमतां", "iast": "ramatāṃ"}, {"id": "w9", "text": "मनो", "iast": "mano"}, {"id": "w10", "text": "मे", "iast": "me"}],
+    "end": "॥ १ ॥"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "आनन्द", "iast": "ānanda"}, {"sa": "रूपे", "iast": "rūpe"}],
+    "components": [
+     {
+      "sa": "आनन्द",
+      "iast": "ānanda",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आनन्द", "iast": "ānanda"},
+      "sense": {"dict": "mw", "headword": "ānanda", "gloss": "happiness, joy"},
+      "meaning": {"en": "bliss", "hi": "आनन्द"}
+     },
+     {
+      "sa": "रूप",
+      "iast": "rūpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+      "sense": {"dict": "mw", "headword": "rūpa", "gloss": "form, shape, figure"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     }
+    ],
+    "meaning": {"en": "in the form that is bliss, i.e. Raṅganātha's form", "hi": "आनन्द-स्वरूप में, अर्थात् रंगनाथ के रूप में"},
+    "notes": {
+     "en": "The -e ending means 'in': 'in the form that is bliss'. It describes the same form as śrīraṅgarūpe in the last line. It could also be read as 'in Him whose form is bliss'; the sense is the same.",
+     "hi": "-ए अन्त का अर्थ 'में' है: 'आनन्द-रूप में'। यह अन्तिम पंक्ति के श्रीरङ्गरूपे वाले उसी रूप का वर्णन है। इसे 'उनमें, जिनका रूप आनन्द है' भी पढ़ा जा सकता है; अर्थ वही रहता है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-ananda", "mw-anandarupa", "mw-rupa", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "निज", "iast": "nija"}, {"sa": "बोध", "iast": "bodha"}, {"sa": "रूपे", "iast": "rūpe"}],
+    "components": [
+     {
+      "sa": "निज",
+      "iast": "nija",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "निज", "iast": "nija"},
+      "sense": {"dict": "mw", "headword": "nija", "gloss": "my own, his own, our own"},
+      "meaning": {"en": "own", "hi": "अपना"}
+     },
+     {
+      "sa": "बोध",
+      "iast": "bodha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "बुध्", "iast": "budh", "gana": 1, "gloss": {"en": "to wake, to know", "hi": "जागना, जानना"}},
+      "formation": "√budh + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "bodha", "gloss": "consciousness, knowledge, understanding"},
+      "meaning": {"en": "awareness", "hi": "बोध"}
+     },
+     {
+      "sa": "रूप",
+      "iast": "rūpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+      "sense": {"dict": "mw", "headword": "rūpa", "gloss": "form, shape, figure"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     }
+    ],
+    "meaning": {"en": "in the form that is His own awareness, i.e. Raṅganātha's form", "hi": "अपने ही बोध के रूप में, अर्थात् रंगनाथ के रूप में"},
+    "notes": {
+     "en": "nija is 'one's own', bodha 'awareness, knowing'. The translations give 'self-knowledge' or 'immersed in His own Self'; here: the form is an awareness that is His own.",
+     "hi": "निज = 'अपना', बोध = 'जानना, चेतना'। अनुवाद इसे 'आत्मज्ञान' या 'अपने ही स्वरूप में लीन' कहते हैं; यहाँ: रूप स्वयं उनका अपना बोध है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-nija", "mw-bodha", "mw-rupa", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "ब्रह्म", "iast": "brahma"}, {"sa": "स्वरूपे", "iast": "svarūpe"}],
+    "components": [
+     {
+      "sa": "ब्रह्मन्",
+      "iast": "brahman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "ब्रह्मन्", "iast": "brahman"},
+      "sense": {"dict": "mw", "headword": "brahman", "gloss": "the Absolute, the Eternal"},
+      "meaning": {"en": "Brahman", "hi": "ब्रह्म"}
+     },
+     {
+      "sa": "स्वरूप",
+      "iast": "svarūpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "स्वरूप", "iast": "svarūpa"},
+      "sense": {"dict": "mw", "headword": "svarūpa", "gloss": "own condition, peculiarity, character, nature"},
+      "meaning": {"en": "nature", "hi": "स्वरूप"}
+     }
+    ],
+    "meaning": {"en": "in the form that is Brahman's very nature, i.e. Raṅganātha's form", "hi": "ब्रह्म के स्वरूप में, अर्थात् रंगनाथ के रूप में"},
+    "notes": {
+     "en": "brahman loses its final n at the start of a compound. Brahman here is the boundless Reality, not the god Brahmā. Read also as 'whose nature is Brahman'; the sense is the same.",
+     "hi": "समास के आरम्भ में ब्रह्मन् का अन्तिम न् हट जाता है। यहाँ ब्रह्म असीम सत्य है, देवता ब्रह्मा नहीं। इसे 'जिनका स्वभाव ब्रह्म है' भी पढ़ सकते हैं; अर्थ वही है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-brahman", "mw-svarupa", "mw-brahmasvarupa", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w4": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "श्रुति", "iast": "śruti"}, {"sa": "मूर्ति", "iast": "mūrti"}, {"sa": "रूपे", "iast": "rūpe"}],
+    "components": [
+     {
+      "sa": "श्रुति",
+      "iast": "śruti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "श्रुति", "iast": "śruti"},
+      "sense": {"dict": "mw", "headword": "śruti", "gloss": "the Veda"},
+      "meaning": {"en": "Veda", "hi": "वेद"}
+     },
+     {
+      "sa": "मूर्ति",
+      "iast": "mūrti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "मूर्ति", "iast": "mūrti"},
+      "sense": {"dict": "mw", "headword": "mūrti", "gloss": "embodiment, manifestation"},
+      "meaning": {"en": "embodiment", "hi": "मूर्ति"}
+     },
+     {
+      "sa": "रूप",
+      "iast": "rūpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+      "sense": {"dict": "mw", "headword": "rūpa", "gloss": "form, shape, figure"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     }
+    ],
+    "meaning": {"en": "in the form that is the Veda embodied, i.e. Raṅganātha's form", "hi": "वेदों की साकार मूर्ति के रूप में, अर्थात् रंगनाथ के रूप में"},
+    "notes": {
+     "en": "śruti, 'what is heard', is the Veda; mūrti is a body or embodiment. The Vedas given a body: their whole meaning stands there in one figure.",
+     "hi": "श्रुति, 'जो सुना गया', अर्थात् वेद; मूर्ति = देह, साकार रूप। वेद मानो देह धरकर एक रूप में खड़े हों।"
+    },
+    "confidence": "high",
+    "sources": ["mw-shruti", "mw-murti", "mw-rupa", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w5": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "शशाङ्क", "iast": "śaśāṅka"}, {"sa": "रूपे", "iast": "rūpe"}],
+    "components": [
+     {
+      "sa": "शशाङ्क",
+      "iast": "śaśāṅka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "शशाङ्क", "iast": "śaśāṅka"},
+      "sense": {"dict": "mw", "headword": "śaśāṅka", "gloss": "the moon"},
+      "meaning": {"en": "moon", "hi": "चन्द्रमा"}
+     },
+     {
+      "sa": "रूप",
+      "iast": "rūpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+      "sense": {"dict": "mw", "headword": "rūpa", "gloss": "form, shape, figure"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     }
+    ],
+    "meaning": {"en": "in the form like the moon, i.e. Raṅganātha's form", "hi": "चन्द्रमा-से रूप में, अर्थात् रंगनाथ के रूप में"},
+    "aside": {
+     "en": "Śaśāṅka, 'hare-marked', is a name of the moon, after the hare-shaped mark seen on its face. His form is likened to the moon: cool and lovely to look at.",
+     "hi": "शशाङ्क, 'खरगोश के चिह्न वाला', चन्द्रमा का नाम है, उस पर दिखने वाले खरगोश-से निशान के कारण। उनका रूप चन्द्रमा-सा है: शीतल और देखने में मनोहर।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "in the form that is the moon", "hi": "चन्द्र-रूप में"},
+      "note": "shlokam-ranganathashtakam glosses 'in the form of the moon'; greenmesg-ranganathashtakam translates 'Cool like the Moon', the reading followed here."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-shashanka", "mw-rupa", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w6": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "रमणीय", "iast": "ramaṇīya"}, {"sa": "रूपे", "iast": "rūpe"}],
+    "components": [
+     {
+      "sa": "रमणीय",
+      "iast": "ramaṇīya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "रम्", "iast": "ram", "gana": 1, "gloss": {"en": "to delight in", "hi": "रमना, आनन्द लेना"}},
+      "formation": "√ram + anīya ('fit to be delighted in')",
+      "sense": {"dict": "mw", "headword": "ramaṇīya", "gloss": "pleasant, agreeable, delightful, charming"},
+      "meaning": {"en": "lovely", "hi": "मनोहर"}
+     },
+     {
+      "sa": "रूप",
+      "iast": "rūpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+      "sense": {"dict": "mw", "headword": "rūpa", "gloss": "form, shape, figure"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     }
+    ],
+    "meaning": {"en": "in the lovely form, i.e. Raṅganātha's form", "hi": "मनोहर रूप में, अर्थात् रंगनाथ के रूप में"},
+    "notes": {
+     "en": "ramaṇīya, 'to be delighted in', comes from the same root ram as ramatām, 'may it delight', in the next line.",
+     "hi": "रमणीय, 'जिसमें रमा जाए', उसी धातु रम् से है जिससे अगली पंक्ति का रमताम्, 'रमे', बना है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-ramaniya", "mw-ram", "mw-rupa", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w7": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "श्रीरङ्ग", "iast": "śrīraṅga"}, {"sa": "रूपे", "iast": "rūpe"}],
+    "components": [
+     {
+      "sa": "श्रीरङ्ग",
+      "iast": "śrīraṅga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "श्रीरङ्ग", "iast": "śrīraṅga"},
+      "sense": {"dict": "mw", "headword": "śrīraṅga", "gloss": "N. of Viṣṇu"},
+      "meaning": {"en": "Śrī Raṅga", "hi": "श्रीरंग"}
+     },
+     {
+      "sa": "रूप",
+      "iast": "rūpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "रूप", "iast": "rūpa"},
+      "sense": {"dict": "mw", "headword": "rūpa", "gloss": "form, shape, figure"},
+      "meaning": {"en": "form", "hi": "रूप"}
+     }
+    ],
+    "meaning": {"en": "in the form of Śrī Raṅga, i.e. Raṅganātha (Viṣṇu at Śrīraṅgam)", "hi": "श्रीरंग के रूप में, अर्थात् रंगनाथ (श्रीरंगम के विष्णु) के रूप में"},
+    "epithet": true,
+    "aside": {
+     "en": "Śrī Raṅga is Viṣṇu as worshipped at Śrīraṅgam, the famous temple town near Tiruchirappalli, where He rests on the serpent Ādiśeṣa.",
+     "hi": "श्रीरंग वे विष्णु हैं जो तिरुचिरापल्ली के पास प्रसिद्ध मन्दिर-नगर श्रीरंगम में पूजे जाते हैं, जहाँ वे शेषनाग पर विश्राम करते हैं।"
+    },
+    "notes": {
+     "en": "The last of the seven -rūpe words and the one the others describe: every 'form' above is Śrī Raṅga's form.",
+     "hi": "सात -रूपे शब्दों में अन्तिम, और वही जिसका बाकी सब वर्णन करते हैं: ऊपर का हर 'रूप' श्रीरंग का ही रूप है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-shriranga", "mw-rupa", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "रमताम्", "iast": "ramatām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m becomes the nasal ṃ before the m of manaḥ (next display word): ramatām + manaḥ → ramatāṃ mano.",
+       "hi": "अगले शब्द मनः के 'म' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: रमताम् + मनः → रमतां मनो।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "रमताम्",
+      "iast": "ramatām",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "रम्", "iast": "ram", "gana": 1, "gloss": {"en": "to delight in, to rest", "hi": "रमना, ठहरना"}},
+      "formation": "loṭ, 3rd person singular, ātmanepada (a wish: 'may it…')",
+      "sense": {"dict": "mw", "headword": "ram", "gloss": "to be glad or pleased, rejoice at, delight in"},
+      "meaning": {"en": "may delight", "hi": "रमे"}
+     }
+    ],
+    "meaning": {"en": "may (my mind) delight", "hi": "(मेरा मन) रमे"},
+    "notes": {
+     "en": "A wish: 'may it delight'. Its subject is manaḥ, 'mind'; the place of delight is śrīraṅgarūpe, 'in Śrī Raṅga's form'.",
+     "hi": "कामना: 'रमे'। इसका कर्ता मनः (मन) है; जिसमें रमना है, वह श्रीरङ्गरूपे, 'श्रीरंग के रूप में'।"
+    },
+    "confidence": "high",
+    "sources": ["mw-ram", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "मनः", "iast": "manaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga (utva)",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "Final -aḥ becomes -o before a voiced consonant, here the m of me (next display word): manaḥ + me → mano me.",
+       "hi": "घोष व्यंजन से पहले अन्तिम '-अः' '-ओ' बन जाता है, यहाँ अगले शब्द मे के 'म' के कारण: मनः + मे → मनो मे।"
+      }
+     }
+    ],
+    "meaning": {"en": "mind", "hi": "मन"},
+    "notes": {
+     "en": "The subject of ramatām, 'may it delight'. Vidyut lists vocatives of manu and garbled 'manaū' forms; no one is addressed here, so they are not followed.",
+     "hi": "रमताम् ('रमे') का कर्ता। Vidyut 'मनु' के सम्बोधन और अशुद्ध 'manaū' रूप देता है; यहाँ किसी को पुकारा नहीं गया, इसलिए वे नहीं लिए गए।"
+    },
+    "confidence": "high",
+    "sources": ["mw-manas", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"],
+    "same_as": "shiva-tandava-stotram/v3/w8"
+   },
+   "w10": {
+    "padaccheda": [{"sa": "मे", "iast": "me"}],
+    "meaning": {"en": "my", "hi": "मेरा"},
+    "literal": {"en": "of me", "hi": "मेरा"},
+    "notes": {"en": "Goes with manaḥ: 'my mind'.", "hi": "मनः के साथ: 'मेरा मन'।"},
+    "confidence": "high",
+    "sources": ["mw-mad", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"],
+    "same_as": "vakratunda-mahakaya/v1/w6"
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "आनन्दरूपे",
+    "iast": "ānandarūpe",
+    "morph": {"type": "subanta", "stem": {"sa": "आनन्दरूप", "iast": "ānandarūpa"}, "gender": "neuter", "case": "locative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p7"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "निजबोधरूपे",
+    "iast": "nijabodharūpe",
+    "morph": {"type": "subanta", "stem": {"sa": "निजबोधरूप", "iast": "nijabodharūpa"}, "gender": "neuter", "case": "locative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p7"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "ब्रह्मस्वरूपे",
+    "iast": "brahmasvarūpe",
+    "morph": {"type": "subanta", "stem": {"sa": "ब्रह्मस्वरूप", "iast": "brahmasvarūpa"}, "gender": "neuter", "case": "locative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p7"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "श्रुतिमूर्तिरूपे",
+    "iast": "śrutimūrtirūpe",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रुतिमूर्तिरूप", "iast": "śrutimūrtirūpa"}, "gender": "neuter", "case": "locative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p7"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "शशाङ्करूपे",
+    "iast": "śaśāṅkarūpe",
+    "morph": {"type": "subanta", "stem": {"sa": "शशाङ्करूप", "iast": "śaśāṅkarūpa"}, "gender": "neuter", "case": "locative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p7"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "रमणीयरूपे",
+    "iast": "ramaṇīyarūpe",
+    "morph": {"type": "subanta", "stem": {"sa": "रमणीयरूप", "iast": "ramaṇīyarūpa"}, "gender": "neuter", "case": "locative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p7"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "श्रीरङ्गरूपे",
+    "iast": "śrīraṅgarūpe",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रीरङ्गरूप", "iast": "śrīraṅgarūpa"}, "gender": "neuter", "case": "locative", "number": "singular"},
+    "role": "adhikaraṇa",
+    "head": "p8"
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "रमताम्",
+    "iast": "ramatām",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "रम्", "iast": "ram", "gana": 1}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p9",
+    "words": ["w9"],
+    "sa": "मनः",
+    "iast": "manaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "मनस्", "iast": "manas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p8"
+   },
+   {
+    "id": "p10",
+    "words": ["w10"],
+    "sa": "मे",
+    "iast": "me",
+    "morph": {"type": "subanta", "stem": {"sa": "अस्मद्", "iast": "asmad"}, "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p9"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "ānanda-rūpe",
+    "type": "karmadhāraya",
+    "subtype": "avadhāraṇa-pūrvapada",
+    "vigraha": "आनन्दः एव रूपम्, तस्मिन्",
+    "meaning": {"en": "in the form that is bliss", "hi": "आनन्द-रूप में"},
+    "note": {"en": "The form is bliss itself, not merely blissful: ānanda and rūpa name the same thing.", "hi": "रूप स्वयं आनन्द है, केवल आनन्दमय नहीं: आनन्द और रूप एक ही वस्तु के नाम हैं।"}
+   },
+   "c2": {
+    "members": ["w2"],
+    "iast": "nija-bodha-rūpe",
+    "type": "karmadhāraya",
+    "subtype": "avadhāraṇa-pūrvapada",
+    "structure": "((nija-bodha)-rūpa)",
+    "vigraha": "निजः बोधः निजबोधः, निजबोधः एव रूपम्, तस्मिन्",
+    "meaning": {"en": "in the form that is His own awareness", "hi": "अपने ही बोध के रूप में"},
+    "note": {
+     "en": "Inside: nija-bodha, 'one's own awareness' (nija describing bodha); the whole then says the form is that awareness.",
+     "hi": "भीतर: निज-बोध, 'अपना ही बोध' (निज, बोध का विशेषण); फिर पूरा समास कहता है कि रूप वही बोध है।"
+    }
+   },
+   "c3": {
+    "members": ["w3"],
+    "iast": "brahma-svarūpe",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "ब्रह्मणः स्वरूपम्, तस्मिन्",
+    "meaning": {"en": "in the very nature of Brahman", "hi": "ब्रह्म के स्वरूप में"},
+    "note": {
+     "en": "brahman drops its final n as the first member of a compound (brahma-). svarūpa is 'own form, true nature'.",
+     "hi": "समास के पहले पद के रूप में ब्रह्मन् का अन्तिम न् हट जाता है (ब्रह्म-)। स्वरूप = 'अपना रूप, सच्चा स्वभाव'।"
+    }
+   },
+   "c4": {
+    "members": ["w4"],
+    "iast": "śruti-mūrti-rūpe",
+    "type": "karmadhāraya",
+    "subtype": "avadhāraṇa-pūrvapada",
+    "structure": "((śruti-mūrti)-rūpa)",
+    "vigraha": "श्रुतीनां मूर्तिः श्रुतिमूर्तिः, श्रुतिमूर्तिः एव रूपम्, तस्मिन्",
+    "meaning": {"en": "in the form that is the Veda embodied", "hi": "वेदों की साकार मूर्ति-रूप में"},
+    "note": {
+     "en": "Inside: śruti-mūrti, 'the embodiment of the Vedas' (of the Vedas, an embodiment); the whole says the form is that embodiment.",
+     "hi": "भीतर: श्रुति-मूर्ति, 'वेदों की मूर्ति'; फिर पूरा समास कहता है कि रूप वही मूर्ति है।"
+    }
+   },
+   "c5": {
+    "members": ["w5"],
+    "iast": "śaśāṅka-rūpe",
+    "type": "karmadhāraya",
+    "subtype": "upamāna-pūrvapada",
+    "vigraha": "शशाङ्कः इव रूपम्, तस्मिन्",
+    "meaning": {"en": "in the form like the moon", "hi": "चन्द्रमा-से रूप में"},
+    "note": {
+     "en": "The first member is the thing compared: the form is like the moon. It can also be read 'the form that is the moon'.",
+     "hi": "पहला पद उपमान है: रूप चन्द्रमा जैसा है। इसे 'चन्द्रमा-रूप' भी पढ़ा जा सकता है।"
+    }
+   },
+   "c6": {
+    "members": ["w6"],
+    "iast": "ramaṇīya-rūpe",
+    "type": "karmadhāraya",
+    "subtype": "viśeṣaṇa-pūrvapada",
+    "vigraha": "रमणीयं रूपम्, तस्मिन्",
+    "meaning": {"en": "in the lovely form", "hi": "मनोहर रूप में"},
+    "note": {"en": "ramaṇīya describes rūpa: a form that is lovely.", "hi": "रमणीय, रूप का विशेषण है: मनोहर रूप।"}
+   },
+   "c7": {
+    "members": ["w7"],
+    "iast": "śrīraṅga-rūpe",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "श्रीरङ्गस्य रूपम्, तस्मिन्",
+    "meaning": {"en": "in the form of Śrī Raṅga", "hi": "श्रीरंग के रूप में"},
+    "note": {"en": "The head of the whole string: the six -rūpe words before it all describe this one form.", "hi": "पूरी शृंखला का मुख्य पद: इससे पहले के छहों -रूपे शब्द इसी एक रूप का वर्णन करते हैं।"}
+   }
+  }
+ }
+}

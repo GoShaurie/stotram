@@ -1,0 +1,728 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "ranganathashtakam",
+  "title": {"sa": "श्रीरङ्गनाथाष्टकम्", "iast": "Śrīraṅganāthāṣṭakam", "en": "Ranganathashtakam", "hi": "श्री रंगनाथाष्टकम्"},
+  "sources": [
+   {
+    "id": "bhaktibharat-ranganathashtakam",
+    "name": "bhaktibharat.com, रंगनाथ अष्टकम (Ranganatha Ashtakam). Text identical to sanskritdocuments.org incl. colophon; labels the last stanza \"॥ फला श्रुति ॥\". No vote (mirror of S).",
+    "kind": "text",
+    "url": "https://www.bhaktibharat.com/mantra/ranganatha-ashtakam"
+   },
+   {
+    "id": "greenmesg-ranganathashtakam",
+    "name": "greenmesg.org (Green Message), \"Ranganathashtakam - Sanskrit Text with English Translation (Meaning)\", \"Composed by Sri Adi Shankaracharya\". Devanagari identical to shlokam.org character for character.",
+    "kind": "translation",
+    "url": "https://greenmesg.org/stotras/vishnu/ranganathashtakam.php"
+   },
+   {
+    "id": "sanskritdocuments-ranganathashtakam",
+    "name": "sanskritdocuments.org, रङ्गनाथाष्टकम् (ranganAthAShTakam.itx, itxtitle \"raNganAthAShTakam (shaNkarAchAryavirachitam)\", published June 29, 2018). Colophon names Śaṅkarācārya.",
+    "kind": "text",
+    "url": "https://sanskritdocuments.org/doc_vishhnu/ranganAthAShTakam.html"
+   },
+   {
+    "id": "shlokam-ranganathashtakam",
+    "name": "shlokam.org, \"Ranganatha Ashtakam – Sanskrit lyrics with English meaning\" (Devanagari, IAST, translation, word meanings). Translation wording is a light edit of greenmesg.org.",
+    "kind": "translation",
+    "url": "https://shlokam.org/shloka/ranganatha-ashtakam.htm"
+   },
+   {
+    "id": "templepurohit-ranganathashtakam",
+    "name": "templepurohit.com, \"Ranganatha Ashtakam\". Devanagari identical to shlokam.org/greenmesg.org. No vote (same family as F).",
+    "kind": "text",
+    "url": "https://www.templepurohit.com/ranganatha-ashtakam/"
+   },
+   {
+    "id": "vedadhara-ranganathashtakam",
+    "name": "vedadhara.com, \"Ranganatha Ashtakam\" lyrics page. Prints the text twice (run-on and line-by-line); both copies follow sanskritdocuments.org but differ from each other in 8b (पुनर्नचाङ्गं / पुनर्नचाङ्कं). No vote (mirror of S).",
+    "kind": "text",
+    "url": "https://www.vedadhara.com/ranganatha-ashtaka-stotram-lyrics"
+   },
+   {
+    "id": "mw-shriranga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śrīraṅga' (SLP1 key: SrIraNga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SrIraNga"
+   },
+   {
+    "id": "mw-brahman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'brahman' (SLP1 key: brahman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=brahman"
+   },
+   {
+    "id": "mw-mad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mad' (SLP1 key: mad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mad"
+   },
+   {
+    "id": "mw-manas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'manas' (SLP1 key: manas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=manas"
+   },
+   {
+    "id": "mw-ram",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ram' (SLP1 key: ram)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ram"
+   },
+   {
+    "id": "mw-jagat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jagat' (SLP1 key: jagat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jagat"
+   },
+   {
+    "id": "mw-adi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ādi' (SLP1 key: Adi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Adi"
+   },
+   {
+    "id": "mw-eka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'eka' (SLP1 key: eka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=eka"
+   },
+   {
+    "id": "mw-mukunda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mukunda' (SLP1 key: mukunda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mukunda"
+   },
+   {
+    "id": "mw-sanaka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sanaka' (SLP1 key: sanaka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sanaka"
+   },
+   {
+    "id": "mw-vandya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vandya' (SLP1 key: vandya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vandya"
+   },
+   {
+    "id": "mw-sura",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sura' (SLP1 key: sura)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sura"
+   },
+   {
+    "id": "mw-natha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nātha' (SLP1 key: nATa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nATa"
+   },
+   {
+    "id": "mw-vand",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vand' (SLP1 key: vand)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vand"
+   },
+   {
+    "id": "mw-vyasa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vyāsa' (SLP1 key: vyAsa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vyAsa"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v4",
+  "lines": [
+   {"words": [{"id": "w1", "text": "ब्रह्मादिवन्द्ये", "iast": "brahmādivandye"}, {"id": "w2", "text": "जगदेकवन्द्ये", "iast": "jagadekavandye"}], "end": ""},
+   {"words": [{"id": "w3", "text": "मुकुन्दवन्द्ये", "iast": "mukundavandye"}, {"id": "w4", "text": "सुरनाथवन्द्ये", "iast": "suranāthavandye"}], "end": "।"},
+   {"words": [{"id": "w5", "text": "व्यासादिवन्द्ये", "iast": "vyāsādivandye"}, {"id": "w6", "text": "सनकादिवन्द्ये", "iast": "sanakādivandye"}], "end": ""},
+   {
+    "words": [
+     {"id": "w7", "text": "श्रीरङ्गवन्द्ये", "iast": "śrīraṅgavandye"},
+     {"id": "w8", "text": "रमतां", "iast": "ramatāṃ"},
+     {"id": "w9", "text": "मनो", "iast": "mano"},
+     {"id": "w10", "text": "मे", "iast": "me"}
+    ],
+    "end": "॥ ४ ॥"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "ब्रह्म", "iast": "brahma"}, {"sa": "आदि", "iast": "ādi"}, {"sa": "वन्द्ये", "iast": "vandye"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "The final a of brahma and the first ā of ādi merge into one long ā: brahma + ādi → brahmādi.",
+       "hi": "ब्रह्म का अन्तिम 'अ' और आदि का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: ब्रह्म + आदि → ब्रह्मादि।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "ब्रह्मन्",
+      "iast": "brahman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ब्रह्मन्", "iast": "brahman"},
+      "sense": {"dict": "mw", "headword": "brahman", "gloss": "Brahmā or the one impersonal universal Spirit manifested as a personal Creator"},
+      "meaning": {"en": "Brahmā", "hi": "ब्रह्मा"}
+     },
+     {
+      "sa": "आदि",
+      "iast": "ādi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+      "sense": {"dict": "mw", "headword": "ādi", "gloss": "ifc. beginning with, et caetera, and so on"},
+      "meaning": {"en": "and others", "hi": "आदि"}
+     },
+     {
+      "sa": "वन्द्य",
+      "iast": "vandya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "वन्द्", "iast": "vand", "gana": 1, "gloss": {"en": "to worship, to bow to", "hi": "वन्दना करना, प्रणाम करना"}},
+      "formation": "√vand + ṇyat ('to be …')",
+      "sense": {"dict": "mw", "headword": "vandya", "gloss": "to be saluted reverentially, adorable, very venerable"},
+      "meaning": {"en": "worshipped", "hi": "वन्दित"}
+     }
+    ],
+    "meaning": {"en": "(in Him, i.e. Raṅganātha) worshipped by Brahmā and the others", "hi": "ब्रह्मा आदि से वन्दित (उनमें, अर्थात् रंगनाथ में)"},
+    "literal": {"en": "in (Him) who is to be worshipped by those beginning with Brahmā", "hi": "ब्रह्मा से आरम्भ होने वालों के वन्दनीय (उनमें)"},
+    "notes": {
+     "en": "brahma here is Brahmā the creator (brahman, masculine), not the impersonal Brahman. 'And the others' are the other gods.",
+     "hi": "यहाँ ब्रह्म सृष्टिकर्ता ब्रह्मा (पुंलिंग ब्रह्मन्) हैं, निर्गुण ब्रह्म नहीं। 'आदि' से अन्य देवता अभिप्रेत हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-brahman", "mw-adi", "mw-vandya", "mw-vand", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "जगत्", "iast": "jagat"}, {"sa": "एक", "iast": "eka"}, {"sa": "वन्द्ये", "iast": "vandye"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + vowel → d",
+      "explanation": {"en": "The final t of jagat becomes d before the vowel e of eka: jagat + eka → jagadeka.", "hi": "जगत् का अन्तिम 'त्' आगे के स्वर 'ए' (एक) के कारण 'द्' बन जाता है: जगत् + एक → जगदेक।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "जगत्",
+      "iast": "jagat",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "जगत्", "iast": "jagat"},
+      "sense": {"dict": "mw", "headword": "jagat", "gloss": "the world, esp. this world, earth"},
+      "meaning": {"en": "world", "hi": "जगत्"}
+     },
+     {
+      "sa": "एक",
+      "iast": "eka",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "एक", "iast": "eka"},
+      "sense": {"dict": "mw", "headword": "eka", "gloss": "single of its kind, unique, singular, chief, pre-eminent"},
+      "meaning": {"en": "one", "hi": "एकमात्र"}
+     },
+     {
+      "sa": "वन्द्य",
+      "iast": "vandya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "वन्द्", "iast": "vand", "gana": 1, "gloss": {"en": "to worship, to bow to", "hi": "वन्दना करना, प्रणाम करना"}},
+      "formation": "√vand + ṇyat ('to be …')",
+      "sense": {"dict": "mw", "headword": "vandya", "gloss": "to be saluted reverentially, adorable, very venerable"},
+      "meaning": {"en": "worthy of worship", "hi": "वन्दनीय"}
+     }
+    ],
+    "meaning": {"en": "(in Him, i.e. Raṅganātha) the One the world worships", "hi": "जगत् के एकमात्र वन्दनीय (उनमें, अर्थात् रंगनाथ में)"},
+    "literal": {"en": "in (Him) who is the one to be worshipped by the world", "hi": "जगत् के एक वन्दनीय (उनमें)"},
+    "alternatives": [
+     {
+      "reading": {"en": "worshipped by the whole world as one", "hi": "सारे जगत् द्वारा एक होकर वन्दित"},
+      "note": "eka could go with jagat ('the one world, all of it'); the sense 'sole, pre-eminent' (mw-eka) beside vandya is the more natural reading."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-jagat", "mw-eka", "mw-vandya", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "मुकुन्द", "iast": "mukunda"}, {"sa": "वन्द्ये", "iast": "vandye"}],
+    "components": [
+     {
+      "sa": "मुकुन्द",
+      "iast": "mukunda",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "मुकुन्द", "iast": "mukunda"},
+      "sense": {"dict": "mw", "headword": "mukunda", "gloss": "N. of Viṣṇu"},
+      "meaning": {"en": "Mukunda, a name of Viṣṇu", "hi": "मुकुन्द, विष्णु का एक नाम"}
+     },
+     {
+      "sa": "वन्द्य",
+      "iast": "vandya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "वन्द्", "iast": "vand", "gana": 1, "gloss": {"en": "to worship, to bow to", "hi": "वन्दना करना, प्रणाम करना"}},
+      "formation": "√vand + ṇyat ('to be …')",
+      "sense": {"dict": "mw", "headword": "vandya", "gloss": "to be saluted reverentially, adorable, very venerable"},
+      "meaning": {"en": "worshipped", "hi": "वन्दित"}
+     }
+    ],
+    "meaning": {"en": "(in Him, i.e. Raṅganātha) worshipped by Mukunda (Viṣṇu)", "hi": "मुकुन्द (विष्णु) से वन्दित (उनमें, अर्थात् रंगनाथ में)"},
+    "alternatives": [
+     {
+      "reading": {"en": "Mukunda, the one to be worshipped", "hi": "वन्दनीय मुकुन्द"},
+      "note": "Taking mukunda and vandya as the same person (mukundaś cāsau vandyaś ca) names Raṅganātha as Mukunda; the parallel -vandye words and shlokam/greenmesg favour 'worshipped by Mukunda'."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-mukunda", "mw-vandya", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w4": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "सुर", "iast": "sura"}, {"sa": "नाथ", "iast": "nātha"}, {"sa": "वन्द्ये", "iast": "vandye"}],
+    "components": [
+     {
+      "sa": "सुर",
+      "iast": "sura",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "सुर", "iast": "sura"},
+      "sense": {"dict": "mw", "headword": "sura", "gloss": "a god, divinity, deity"},
+      "meaning": {"en": "gods", "hi": "देवता"}
+     },
+     {
+      "sa": "नाथ",
+      "iast": "nātha",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "नाथ", "iast": "nātha"},
+      "sense": {"dict": "mw", "headword": "nātha", "gloss": "a protector, patron, possessor, owner, lord"},
+      "meaning": {"en": "lord", "hi": "स्वामी"}
+     },
+     {
+      "sa": "वन्द्य",
+      "iast": "vandya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "वन्द्", "iast": "vand", "gana": 1, "gloss": {"en": "to worship, to bow to", "hi": "वन्दना करना, प्रणाम करना"}},
+      "formation": "√vand + ṇyat ('to be …')",
+      "sense": {"dict": "mw", "headword": "vandya", "gloss": "to be saluted reverentially, adorable, very venerable"},
+      "meaning": {"en": "worshipped", "hi": "वन्दित"}
+     }
+    ],
+    "meaning": {"en": "(in Him, i.e. Raṅganātha) worshipped by the lord of the gods, Indra", "hi": "देवताओं के स्वामी इन्द्र से वन्दित (उनमें, अर्थात् रंगनाथ में)"},
+    "literal": {"en": "in (Him) who is to be worshipped by the lord of the gods", "hi": "देवताओं के स्वामी के वन्दनीय (उनमें)"},
+    "aside": {
+     "en": "The lord of the gods is Indra, king of heaven. Even he, to whom the gods look up, bows here.",
+     "hi": "देवताओं के स्वामी इन्द्र हैं, स्वर्ग के राजा। जिनकी ओर देवता देखते हैं, वे भी यहाँ झुकते हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-sura", "mw-natha", "mw-vandya", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w5": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "व्यास", "iast": "vyāsa"}, {"sa": "आदि", "iast": "ādi"}, {"sa": "वन्द्ये", "iast": "vandye"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "The final a of vyāsa and the first ā of ādi merge into one long ā: vyāsa + ādi → vyāsādi.", "hi": "व्यास का अन्तिम 'अ' और आदि का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: व्यास + आदि → व्यासादि।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "व्यास",
+      "iast": "vyāsa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "व्यास", "iast": "vyāsa"},
+      "sense": {"dict": "mw", "headword": "vyāsa", "gloss": "arranger, compiler, N. of a celebrated mythical sage and author"},
+      "meaning": {"en": "Vyāsa", "hi": "व्यास"}
+     },
+     {
+      "sa": "आदि",
+      "iast": "ādi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+      "sense": {"dict": "mw", "headword": "ādi", "gloss": "ifc. beginning with, et caetera, and so on"},
+      "meaning": {"en": "and others", "hi": "आदि"}
+     },
+     {
+      "sa": "वन्द्य",
+      "iast": "vandya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "वन्द्", "iast": "vand", "gana": 1, "gloss": {"en": "to worship, to bow to", "hi": "वन्दना करना, प्रणाम करना"}},
+      "formation": "√vand + ṇyat ('to be …')",
+      "sense": {"dict": "mw", "headword": "vandya", "gloss": "to be saluted reverentially, adorable, very venerable"},
+      "meaning": {"en": "worshipped", "hi": "वन्दित"}
+     }
+    ],
+    "meaning": {"en": "(in Him, i.e. Raṅganātha) worshipped by Vyāsa and the others", "hi": "व्यास आदि से वन्दित (उनमें, अर्थात् रंगनाथ में)"},
+    "notes": {"en": "'The others' are the other sages, after Vyāsa, the arranger of the Veda.", "hi": "'आदि' से वेद के व्यवस्थापक व्यास के बाद के अन्य ऋषि अभिप्रेत हैं।"},
+    "confidence": "high",
+    "sources": ["mw-vyasa", "mw-adi", "mw-vandya", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w6": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "सनक", "iast": "sanaka"}, {"sa": "आदि", "iast": "ādi"}, {"sa": "वन्द्ये", "iast": "vandye"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "The final a of sanaka and the first ā of ādi merge into one long ā: sanaka + ādi → sanakādi.", "hi": "सनक का अन्तिम 'अ' और आदि का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: सनक + आदि → सनकादि।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "सनक",
+      "iast": "sanaka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "सनक", "iast": "sanaka"},
+      "sense": {"dict": "mw", "headword": "sanaka", "gloss": "N. of a Ṛṣi (one of the four mind-born sons of Brahmā)"},
+      "meaning": {"en": "Sanaka", "hi": "सनक"}
+     },
+     {
+      "sa": "आदि",
+      "iast": "ādi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+      "sense": {"dict": "mw", "headword": "ādi", "gloss": "ifc. beginning with, et caetera, and so on"},
+      "meaning": {"en": "and others", "hi": "आदि"}
+     },
+     {
+      "sa": "वन्द्य",
+      "iast": "vandya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "वन्द्", "iast": "vand", "gana": 1, "gloss": {"en": "to worship, to bow to", "hi": "वन्दना करना, प्रणाम करना"}},
+      "formation": "√vand + ṇyat ('to be …')",
+      "sense": {"dict": "mw", "headword": "vandya", "gloss": "to be saluted reverentially, adorable, very venerable"},
+      "meaning": {"en": "worshipped", "hi": "वन्दित"}
+     }
+    ],
+    "meaning": {"en": "(in Him, i.e. Raṅganātha) worshipped by Sanaka and the others", "hi": "सनक आदि से वन्दित (उनमें, अर्थात् रंगनाथ में)"},
+    "notes": {"en": "'The others' are Sanaka's three brothers, Sana, Sanatkumāra and Sanandana.", "hi": "'आदि' से सनक के तीन भाई, सन, सनत्कुमार और सनन्दन अभिप्रेत हैं।"},
+    "confidence": "high",
+    "sources": ["mw-sanaka", "mw-adi", "mw-vandya", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w7": {
+    "compound": "c7",
+    "padaccheda": [{"sa": "श्रीरङ्ग", "iast": "śrīraṅga"}, {"sa": "वन्द्ये", "iast": "vandye"}],
+    "components": [
+     {
+      "sa": "श्रीरङ्ग",
+      "iast": "śrīraṅga",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "श्रीरङ्ग", "iast": "śrīraṅga"},
+      "sense": {"dict": "mw", "headword": "śrīraṅga", "gloss": "N. of a town and a celebrated Vaiṣṇava temple"},
+      "meaning": {"en": "Śrīraṅgam", "hi": "श्रीरंगम"}
+     },
+     {
+      "sa": "वन्द्य",
+      "iast": "vandya",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "वन्द्", "iast": "vand", "gana": 1, "gloss": {"en": "to worship, to bow to", "hi": "वन्दना करना, प्रणाम करना"}},
+      "formation": "√vand + ṇyat ('to be …')",
+      "sense": {"dict": "mw", "headword": "vandya", "gloss": "to be saluted reverentially, adorable, very venerable"},
+      "meaning": {"en": "worshipped", "hi": "वन्दित"}
+     }
+    ],
+    "meaning": {"en": "(in Him, i.e. Raṅganātha) worshipped at Śrīraṅgam", "hi": "श्रीरंगम में वन्दित (उनमें, अर्थात् रंगनाथ में)"},
+    "aside": {
+     "en": "Śrīraṅgam is the temple town near Tiruchirappalli, famous for its great Viṣṇu temple, where Raṅganātha is worshipped.",
+     "hi": "श्रीरंगम तिरुचिरापल्ली के पास का मन्दिर-नगर है, जो अपने विशाल विष्णु मन्दिर के लिए प्रसिद्ध है, जहाँ रंगनाथ पूजे जाते हैं।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "worshipped by Śrī Raṅga; or Śrī Raṅga, the one to be worshipped", "hi": "श्रीरंग से वन्दित; या वन्दनीय श्रीरंग"},
+      "note": "shlokam glosses 'worshipped by Sri Ranga', and greenmesg 'the worship of Sri Ranga'; with śrīraṅga as the town (mw-shriranga, n.) the sense 'worshipped at Śrīraṅgam' closes the list of worshippers with the place."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-shriranga", "mw-vandya", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "रमताम्", "iast": "ramatām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m becomes the nasal ṃ before the m of manaḥ (next display word): ramatām + manaḥ → ramatāṃ mano.",
+       "hi": "अगले शब्द मनः के 'म' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: रमताम् + मनः → रमतां मनो।"
+      }
+     }
+    ],
+    "meaning": {"en": "may (my mind) delight", "hi": "(मेरा मन) रमे"},
+    "notes": {
+     "en": "A wish: 'may it delight'. Its subject is manaḥ, 'mind'; the one it delights in is Raṅganātha, described by the seven -vandye words.",
+     "hi": "कामना: 'रमे'। इसका कर्ता मनः (मन) है; जिनमें रमना है, वे रंगनाथ हैं, जिनका वर्णन सातों -वन्द्ये शब्द करते हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-ram", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"],
+    "same_as": "ranganathashtakam/v1/w8"
+   },
+   "w9": {
+    "padaccheda": [{"sa": "मनः", "iast": "manaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga (utva)",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {
+       "en": "Final -aḥ becomes -o before a voiced consonant, here the m of me (next display word): manaḥ + me → mano me.",
+       "hi": "घोष व्यंजन से पहले अन्तिम '-अः' '-ओ' बन जाता है, यहाँ अगले शब्द मे के 'म' के कारण: मनः + मे → मनो मे।"
+      }
+     }
+    ],
+    "meaning": {"en": "mind", "hi": "मन"},
+    "notes": {
+     "en": "The subject of ramatām, 'may it delight'. Vidyut lists vocatives of manu and garbled 'manaū' forms; no one is addressed here, so they are not followed.",
+     "hi": "रमताम् ('रमे') का कर्ता। Vidyut 'मनु' के सम्बोधन और अशुद्ध 'manaū' रूप देता है; यहाँ किसी को पुकारा नहीं गया, इसलिए वे नहीं लिए गए।"
+    },
+    "confidence": "high",
+    "sources": ["mw-manas", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"],
+    "same_as": "ranganathashtakam/v1/w9"
+   },
+   "w10": {
+    "padaccheda": [{"sa": "मे", "iast": "me"}],
+    "meaning": {"en": "my", "hi": "मेरा"},
+    "literal": {"en": "of me", "hi": "मेरा"},
+    "notes": {"en": "Goes with manaḥ: 'my mind'.", "hi": "मनः के साथ: 'मेरा मन'।"},
+    "confidence": "high",
+    "sources": ["mw-mad", "shlokam-ranganathashtakam", "greenmesg-ranganathashtakam"],
+    "same_as": "ranganathashtakam/v1/w10"
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "ब्रह्मादिवन्द्ये",
+    "iast": "brahmādivandye",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "ब्रह्मादिवन्द्य", "iast": "brahmādivandya"},
+     "gender": "masculine",
+     "case": "locative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "वन्द्", "iast": "vand", "gana": 1}, "prefixes": [], "suffix": "ṇyat"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "जगदेकवन्द्ये",
+    "iast": "jagadekavandye",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "जगदेकवन्द्य", "iast": "jagadekavandya"},
+     "gender": "masculine",
+     "case": "locative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "वन्द्", "iast": "vand", "gana": 1}, "prefixes": [], "suffix": "ṇyat"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "मुकुन्दवन्द्ये",
+    "iast": "mukundavandye",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "मुकुन्दवन्द्य", "iast": "mukundavandya"},
+     "gender": "masculine",
+     "case": "locative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "वन्द्", "iast": "vand", "gana": 1}, "prefixes": [], "suffix": "ṇyat"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "सुरनाथवन्द्ये",
+    "iast": "suranāthavandye",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "सुरनाथवन्द्य", "iast": "suranāthavandya"},
+     "gender": "masculine",
+     "case": "locative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "वन्द्", "iast": "vand", "gana": 1}, "prefixes": [], "suffix": "ṇyat"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "व्यासादिवन्द्ये",
+    "iast": "vyāsādivandye",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "व्यासादिवन्द्य", "iast": "vyāsādivandya"},
+     "gender": "masculine",
+     "case": "locative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "वन्द्", "iast": "vand", "gana": 1}, "prefixes": [], "suffix": "ṇyat"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "सनकादिवन्द्ये",
+    "iast": "sanakādivandye",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "सनकादिवन्द्य", "iast": "sanakādivandya"},
+     "gender": "masculine",
+     "case": "locative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "वन्द्", "iast": "vand", "gana": 1}, "prefixes": [], "suffix": "ṇyat"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "श्रीरङ्गवन्द्ये",
+    "iast": "śrīraṅgavandye",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "श्रीरङ्गवन्द्य", "iast": "śrīraṅgavandya"},
+     "gender": "masculine",
+     "case": "locative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "वन्द्", "iast": "vand", "gana": 1}, "prefixes": [], "suffix": "ṇyat"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "x1"
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "रमताम्",
+    "iast": "ramatām",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "रम्", "iast": "ram", "gana": 1}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p9",
+    "words": ["w9"],
+    "sa": "मनः",
+    "iast": "manaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "मनस्", "iast": "manas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p8"
+   },
+   {
+    "id": "p10",
+    "words": ["w10"],
+    "sa": "मे",
+    "iast": "me",
+    "morph": {"type": "subanta", "stem": {"sa": "अस्मद्", "iast": "asmad"}, "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p9"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "brahma-ādi-vandye",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "structure": "((brahma-ādi)-vandya)",
+    "vigraha": "ब्रह्मा आदिः येषां ते ब्रह्मादयः, तेषां वन्द्यः, तस्मिन्",
+    "meaning": {"en": "in Him who is worshipped by Brahmā and the others", "hi": "उनमें, जो ब्रह्मा आदि से वन्दित हैं"},
+    "note": {
+     "en": "brahma-ādi, 'Brahmā and the rest', names the worshippers; vandya, 'to be worshipped', is what they do to Him. The -e ending means 'in Him'.",
+     "hi": "ब्रह्म-आदि, 'ब्रह्मा आदि', उपासक हैं; वन्द्य, 'वन्दनीय', वे उनके लिए जो करते हैं। अन्त का -ए 'उनमें' का भाव देता है।"
+    }
+   },
+   "c2": {
+    "members": ["w2"],
+    "iast": "jagat-eka-vandye",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "structure": "(jagat-(eka-vandya))",
+    "vigraha": "एकश्चासौ वन्द्यश्च एकवन्द्यः, जगतः एकवन्द्यः, तस्मिन्",
+    "meaning": {"en": "in Him who is the one the world worships", "hi": "उनमें, जो जगत् के एकमात्र वन्दनीय हैं"},
+    "note": {
+     "en": "eka-vandya, 'the one to be worshipped', is joined to jagat, 'the world': for the world He is the one object of worship.",
+     "hi": "एक-वन्द्य, 'एकमात्र वन्दनीय', जगत् से जुड़ा है: जगत् के लिए वही एक पूज्य हैं।"
+    }
+   },
+   "c3": {
+    "members": ["w3"],
+    "iast": "mukunda-vandye",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "vigraha": "मुकुन्दस्य वन्द्यः, तस्मिन्",
+    "meaning": {"en": "in Him who is worshipped by Mukunda", "hi": "उनमें, जो मुकुन्द से वन्दित हैं"},
+    "note": {
+     "en": "Read like the words around it: Mukunda is the worshipper. It can also be read 'Mukunda, the one to be worshipped' (mukundaś cāsau vandyaś ca).",
+     "hi": "आसपास के शब्दों की तरह पढ़ें तो मुकुन्द उपासक हैं। इसे 'वन्दनीय मुकुन्द' (मुकुन्दश्चासौ वन्द्यश्च) भी पढ़ा जा सकता है।"
+    }
+   },
+   "c4": {
+    "members": ["w4"],
+    "iast": "sura-nātha-vandye",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "structure": "((sura-nātha)-vandya)",
+    "vigraha": "सुराणां नाथः सुरनाथः, तस्य वन्द्यः, तस्मिन्",
+    "meaning": {"en": "in Him who is worshipped by the lord of the gods, Indra", "hi": "उनमें, जो देवताओं के स्वामी इन्द्र से वन्दित हैं"},
+    "note": {"en": "sura-nātha, 'lord of the gods', is Indra; he is the one who worships.", "hi": "सुर-नाथ, 'देवताओं के स्वामी', इन्द्र हैं; वही उपासक हैं।"}
+   },
+   "c5": {
+    "members": ["w5"],
+    "iast": "vyāsa-ādi-vandye",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "structure": "((vyāsa-ādi)-vandya)",
+    "vigraha": "व्यासः आदिः येषां ते व्यासादयः, तेषां वन्द्यः, तस्मिन्",
+    "meaning": {"en": "in Him who is worshipped by Vyāsa and the others", "hi": "उनमें, जो व्यास आदि से वन्दित हैं"},
+    "note": {"en": "Built like brahmādivandye: vyāsa-ādi, 'Vyāsa and the rest', are the worshippers.", "hi": "ब्रह्मादिवन्द्ये की तरह बना है: व्यास-आदि, 'व्यास आदि', उपासक हैं।"}
+   },
+   "c6": {
+    "members": ["w6"],
+    "iast": "sanaka-ādi-vandye",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "structure": "((sanaka-ādi)-vandya)",
+    "vigraha": "सनकः आदिः येषां ते सनकादयः, तेषां वन्द्यः, तस्मिन्",
+    "meaning": {"en": "in Him who is worshipped by Sanaka and the others", "hi": "उनमें, जो सनक आदि से वन्दित हैं"},
+    "note": {"en": "sanaka-ādi, 'Sanaka and the rest', are Sanaka and his three brothers, the sages born from Brahmā's mind.", "hi": "सनक-आदि, 'सनक आदि', सनक और उनके तीन भाई हैं, ब्रह्मा के मन से जन्मे ऋषि।"}
+   },
+   "c7": {
+    "members": ["w7"],
+    "iast": "śrīraṅga-vandye",
+    "type": "tatpuruṣa",
+    "subtype": "saptamī",
+    "vigraha": "श्रीरङ्गे वन्द्यः, तस्मिन्",
+    "meaning": {"en": "in Him who is worshipped at Śrīraṅgam", "hi": "उनमें, जो श्रीरंगम में वन्दित हैं"},
+    "note": {
+     "en": "Here śrīraṅga is the place, the temple town: the Lord all these beings worship is the one worshipped at Śrīraṅgam. It can also be read 'Śrī Raṅga, the one to be worshipped'.",
+     "hi": "यहाँ श्रीरङ्ग स्थान है, मन्दिर-नगर: जिन प्रभु को ये सब पूजते हैं, वही श्रीरंगम में पूजे जाते हैं। इसे 'वन्दनीय श्रीरंग' भी पढ़ा जा सकता है।"
+    }
+   }
+  }
+ }
+}
