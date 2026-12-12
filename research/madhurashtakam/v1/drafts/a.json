@@ -1,0 +1,795 @@
+{
+ "id": "v1",
+ "number": 1,
+ "kind": "verse",
+ "concepts": ["madhurya"],
+ "_new_concepts": {
+  "madhurya": {
+   "name": {"en": "Sweetness (mādhurya)", "hi": "माधुर्य"},
+   "description": {
+    "en": "The sweetness of Kṛṣṇa: every part of Him, every act and everything around Him tasted as sweet. The single idea the whole Madhurāṣṭakam is built on, gathered in its refrain.",
+    "hi": "कृष्ण का माधुर्य: उनका हर अंग, हर काम और उनसे जुड़ी हर चीज़ मधुर लगती है। पूरा मधुराष्टकम् इसी एक भाव पर टिका है, जिसे उसकी टेक समेट लेती है।"
+   }
+  },
+  "krishna-lord-of-sweetness": {
+   "name": {"en": "The Lord of sweetness", "hi": "मधुराधिपति"},
+   "description": {
+    "en": "Kṛṣṇa as madhura-adhipati, the one to whom sweetness itself belongs; the name the refrain gives Him in every verse.",
+    "hi": "कृष्ण मधुराधिपति के रूप में, जिनकी स्वयं मधुरता है; हर श्लोक की टेक उन्हें यही नाम देती है।"
+   }
+  }
+ },
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "अधरं", "iast": "adharaṃ"},
+    {"id": "w2", "text": "मधुरं", "iast": "madhuraṃ"},
+    {"id": "w3", "text": "वदनं", "iast": "vadanaṃ"},
+    {"id": "w4", "text": "मधुरं", "iast": "madhuraṃ"}
+   ],
+   "end": ""
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "नयनं", "iast": "nayanaṃ"},
+    {"id": "w6", "text": "मधुरं", "iast": "madhuraṃ"},
+    {"id": "w7", "text": "हसितं", "iast": "hasitaṃ"},
+    {"id": "w8", "text": "मधुरम्", "iast": "madhuram"}
+   ],
+   "end": "।"
+  },
+  {
+   "words": [
+    {"id": "w9", "text": "हृदयं", "iast": "hṛdayaṃ"},
+    {"id": "w10", "text": "मधुरं", "iast": "madhuraṃ"},
+    {"id": "w11", "text": "गमनं", "iast": "gamanaṃ"},
+    {"id": "w12", "text": "मधुरं", "iast": "madhuraṃ"}
+   ],
+   "end": ""
+  },
+  {
+   "words": [
+    {"id": "w13", "text": "मधुराधिपतेरखिलं", "iast": "madhurādhipaterakhilaṃ"},
+    {"id": "w14", "text": "मधुरम्", "iast": "madhuram"}
+   ],
+   "end": "॥ १ ॥"
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w13"],
+   "iast": "madhura-adhipati",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "vigraha": "मधुरस्य अधिपतिः",
+   "meaning": {"en": "the Lord of sweetness, i.e. Kṛṣṇa", "hi": "मधुरता के स्वामी, अर्थात् कृष्ण"},
+   "note": {
+    "en": "madhura here is the noun 'sweetness' and adhipati 'lord, ruler': the lord over sweetness. The compound takes the -eḥ ending 'of', so madhurādhipateḥ = 'of the Lord of sweetness'; it goes with akhilam, 'everything (of Him)'.",
+    "hi": "यहाँ मधुर का अर्थ 'मधुरता' है और अधिपति का 'स्वामी': मधुरता के स्वामी। अन्त का -एः 'का' का अर्थ देता है, अतः मधुराधिपतेः = 'मधुरता के स्वामी का'; यह अखिलम् 'उनका सब कुछ' से जुड़ता है।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "अधरम्",
+   "iast": "adharam",
+   "morph": {"type": "subanta", "stem": {"sa": "अधर", "iast": "adhara"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "मधुरम्",
+   "iast": "madhuram",
+   "morph": {"type": "subanta", "stem": {"sa": "मधुर", "iast": "madhura"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p1"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "वदनम्",
+   "iast": "vadanam",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "वदन", "iast": "vadana"},
+    "gender": "neuter",
+    "case": "nominative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "वद्", "iast": "vad", "gana": 1}, "prefixes": [], "suffix": "lyuṭ"}
+   },
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p4",
+   "words": ["w4"],
+   "sa": "मधुरम्",
+   "iast": "madhuram",
+   "morph": {"type": "subanta", "stem": {"sa": "मधुर", "iast": "madhura"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p3"
+  },
+  {
+   "id": "p5",
+   "words": ["w5"],
+   "sa": "नयनम्",
+   "iast": "nayanam",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "नयन", "iast": "nayana"},
+    "gender": "neuter",
+    "case": "nominative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "नी", "iast": "nī", "gana": 1}, "prefixes": [], "suffix": "lyuṭ"}
+   },
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p6",
+   "words": ["w6"],
+   "sa": "मधुरम्",
+   "iast": "madhuram",
+   "morph": {"type": "subanta", "stem": {"sa": "मधुर", "iast": "madhura"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p5"
+  },
+  {
+   "id": "p7",
+   "words": ["w7"],
+   "sa": "हसितम्",
+   "iast": "hasitam",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "हसित", "iast": "hasita"},
+    "gender": "neuter",
+    "case": "nominative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "हस्", "iast": "has", "gana": 1}, "prefixes": [], "suffix": "kta"}
+   },
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p8",
+   "words": ["w8"],
+   "sa": "मधुरम्",
+   "iast": "madhuram",
+   "morph": {"type": "subanta", "stem": {"sa": "मधुर", "iast": "madhura"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p7"
+  },
+  {
+   "id": "p9",
+   "words": ["w9"],
+   "sa": "हृदयम्",
+   "iast": "hṛdayam",
+   "morph": {"type": "subanta", "stem": {"sa": "हृदय", "iast": "hṛdaya"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p10",
+   "words": ["w10"],
+   "sa": "मधुरम्",
+   "iast": "madhuram",
+   "morph": {"type": "subanta", "stem": {"sa": "मधुर", "iast": "madhura"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p9"
+  },
+  {
+   "id": "p11",
+   "words": ["w11"],
+   "sa": "गमनम्",
+   "iast": "gamanam",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "गमन", "iast": "gamana"},
+    "gender": "neuter",
+    "case": "nominative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "गम्", "iast": "gam", "gana": 1}, "prefixes": [], "suffix": "lyuṭ"}
+   },
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p12",
+   "words": ["w12"],
+   "sa": "मधुरम्",
+   "iast": "madhuram",
+   "morph": {"type": "subanta", "stem": {"sa": "मधुर", "iast": "madhura"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p11"
+  },
+  {
+   "id": "p13",
+   "words": ["w13"],
+   "sa": "मधुराधिपतेः",
+   "iast": "madhurādhipateḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "मधुराधिपति", "iast": "madhurādhipati"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p14"
+  },
+  {
+   "id": "p14",
+   "words": ["w13"],
+   "sa": "अखिलम्",
+   "iast": "akhilam",
+   "morph": {"type": "subanta", "stem": {"sa": "अखिल", "iast": "akhila"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p15",
+   "words": ["w14"],
+   "sa": "मधुरम्",
+   "iast": "madhuram",
+   "morph": {"type": "subanta", "stem": {"sa": "मधुर", "iast": "madhura"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p14"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "अस्ति",
+   "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "is (understood with each pair: 'the lips are sweet', 'the face is sweet' …)", "hi": "है (हर जोड़े के साथ समझा जाता है: 'अधर मधुर हैं', 'मुख मधुर है' …)"}
+  },
+  {
+   "id": "x2",
+   "sa": "तस्य",
+   "iast": "tasya",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p1",
+   "meaning": {"en": "His, i.e. Kṛṣṇa's (understood with each of the six things named)", "hi": "उनके, अर्थात् कृष्ण के (गिनाई गई छहों चीज़ों के साथ)"}
+  }
+ ],
+ "anvaya": ["x2", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "p11", "p12", "p13", "p14", "p15", "x1"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "Sweet"},
+     {"refs": ["x1"], "text": "are"},
+     {"refs": ["x2"], "text": "His"},
+     {"refs": ["w1"], "text": "lips,"},
+     {"refs": ["w4"], "text": "sweet"},
+     {"refs": ["x2"], "text": "His"},
+     {"refs": ["w3"], "text": "face,"}
+    ],
+    [
+     {"refs": ["w6"], "text": "sweet"},
+     {"refs": ["x2"], "text": "His"},
+     {"refs": ["w5"], "text": "eyes,"},
+     {"refs": ["w8"], "text": "sweet"},
+     {"refs": ["x2"], "text": "His"},
+     {"refs": ["w7"], "text": "smile;"}
+    ],
+    [
+     {"refs": ["w10"], "text": "sweet"},
+     {"refs": ["x2"], "text": "His"},
+     {"refs": ["w9"], "text": "heart,"},
+     {"refs": ["w12"], "text": "sweet"},
+     {"refs": ["x2"], "text": "His"},
+     {"refs": ["w11"], "text": "walk:"}
+    ],
+    [
+     {"refs": ["w13"], "text": "all of the Lord of sweetness"},
+     {"refs": ["x1"], "text": "is"},
+     {"refs": ["w14"], "text": "sweet."}
+    ]
+   ],
+   "bhavartha": "Everything about Kṛṣṇa is sweet: His lips and face, His eyes and smile, His heart and the way He walks. Whatever part of Him you name, it is sweet. He is the Lord of sweetness itself, and there is nothing in Him that is not sweet."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["x2"], "text": "उनके"},
+     {"refs": ["w1"], "text": "होंठ"},
+     {"refs": ["w2"], "text": "मधुर"},
+     {"refs": ["x1"], "text": "हैं,"},
+     {"refs": ["w3"], "text": "मुख"},
+     {"refs": ["w4"], "text": "मधुर"},
+     {"refs": ["x1"], "text": "है,"}
+    ],
+    [
+     {"refs": ["w5"], "text": "नयन"},
+     {"refs": ["w6"], "text": "मधुर"},
+     {"refs": ["x1"], "text": "हैं,"},
+     {"refs": ["w7"], "text": "मुस्कान"},
+     {"refs": ["w8"], "text": "मधुर"},
+     {"refs": ["x1"], "text": "है,"}
+    ],
+    [
+     {"refs": ["w9"], "text": "हृदय"},
+     {"refs": ["w10"], "text": "मधुर"},
+     {"refs": ["x1"], "text": "है,"},
+     {"refs": ["w11"], "text": "चाल"},
+     {"refs": ["w12"], "text": "मधुर"},
+     {"refs": ["x1"], "text": "है;"}
+    ],
+    [
+     {"refs": ["w13"], "text": "मधुरता के स्वामी का सब कुछ"},
+     {"refs": ["w14"], "text": "मधुर"},
+     {"refs": ["x1"], "text": "है।"}
+    ]
+   ],
+   "bhavartha": "कृष्ण का सब कुछ मधुर है: होंठ और मुख, आँखें और मुस्कान, हृदय और चलने का ढंग। उनकी कोई भी बात लो, वह मधुर ही है। वे स्वयं मधुरता के स्वामी हैं, उनमें ऐसा कुछ भी नहीं जो मधुर न हो।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3", "w4", "w5", "w6", "w7", "w8", "w9", "w10", "w11", "w12"],
+   "kind": "context",
+   "body": {
+    "en": "Say it aloud: *a-dha-raṃ ma-dhu-raṃ va-da-naṃ ma-dhu-raṃ*. Every word is the same step, short, short, long, the beat of the *toṭaka* metre, so each thing named and each 'sweet' lands on the beat like a dance or a lullaby.\n\nAnd *madhura* is honey-sweet: it grows from *madhu*, honey. Lips, face, eyes, smile, heart and walk are tasted one by one, close up, and the one word never changes.",
+    "hi": "इसे बोलकर देखिए: *अ-ध-रं म-धु-रं व-द-नं म-धु-रं*। हर शब्द एक ही चाल का है, लघु, लघु, गुरु, यही *तोटक* छन्द की थाप है; इसलिए हर नाम और हर 'मधुर' ताल पर ही पड़ता है, जैसे नृत्य या लोरी में।\n\n*मधुर* शहद-सी मिठास है: यह *मधु* यानी शहद से बना है। होंठ, मुख, आँखें, मुस्कान, हृदय और चाल, एक-एक कर पास से चखे जाते हैं, और वह एक शब्द कभी नहीं बदलता।"
+   },
+   "citations": [
+    {"source": "shlokam-madhurashtakam", "locator": "verse 1, transliteration", "quote": "adharaṃ madhuraṃ vadanaṃ madhuraṃ nayanaṃ madhuraṃ hasitaṃ madhuram"},
+    {"source": "mw-madhu", "locator": "MW madhu, p. 779,2", "quote": "anything sweet (esp. if liquid), mead &c."},
+    {"source": "mw-madhura", "locator": "MW madhura, p. 781,1", "quote": "sweet, pleasant, charming, delightful"},
+    {"source": "gitapress-stotraratnavali", "locator": "no. 57, p. 208, verse 1, Hindi translation", "quote": "उनके अधर मधुर हैं, मुख मधुर है, नेत्र मधुर हैं, हास्य मधुर है, हृदय मधुर है"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w13", "w14"],
+   "kind": "theology",
+   "body": {
+    "en": "After six close-ups the last line stops counting. *Akhilam* is literally 'without a gap': whole, every bit. Not only His lips or His smile; all of Him is sweet.\n\nAnd He is more than sweet: He is *madhura-adhipati*, the Lord over sweetness, the one sweetness itself belongs to. Kṛṣṇa devotion calls this *mādhurya*: loving God for His sweetness, near and dear, rather than in awe of His power.",
+    "hi": "छह झलकियों के बाद अन्तिम पंक्ति गिनना छोड़ देती है। *अखिलम्* का शब्दशः अर्थ है 'जिसमें कोई खाली जगह न हो': पूरा, हर अंश। केवल होंठ या मुस्कान नहीं; वे पूरे के पूरे मधुर हैं।\n\nऔर वे केवल मधुर नहीं: वे *मधुर-अधिपति* हैं, मधुरता के स्वामी, जिनकी स्वयं मधुरता है। कृष्ण-भक्ति इसे *माधुर्य* कहती है: भगवान को उनके ऐश्वर्य से डरकर नहीं, उनकी मधुरता के कारण अपना और पास जानकर प्रेम करना।"
+   },
+   "citations": [
+    {"source": "mw-akhila", "locator": "MW akhila, p. 4,2", "quote": "without a gap, complete, whole"},
+    {"source": "mw-adhipati", "locator": "MW adhipati, p. 21,2", "quote": "m. = adhi-pa"},
+    {"source": "mw-adhipa", "locator": "MW adhipa, p. 21,2", "quote": "a ruler, commander, regent, king."},
+    {"source": "shlokam-madhurashtakam", "locator": "verse 1, word-meanings", "quote": "of the Lord of Sweetness (madhura:sweet | adhipateḥ:of the lord)"},
+    {"source": "gitapress-stotraratnavali", "locator": "no. 57, p. 208, verse 1, Hindi translation", "quote": "श्रीमधुराधिपतिका सभी कुछ मधुर है"},
+    {"source": "advaita-l-madhuradhipate", "locator": "verse 1 (refrain)", "quote": "maadhurya paanam"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "अधरम्", "iast": "adharam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + m → ṃ + m",
+     "explanation": {
+      "en": "Final m becomes the nasal ṃ before the m of madhuram (next word): adharam + madhuram → adharaṃ madhuram.",
+      "hi": "अन्तिम 'म्' आगे के 'म' (मधुरम्) से पहले अनुस्वार बन जाता है: अधरम् + मधुरम् → अधरं मधुरम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "अधर",
+     "iast": "adhara",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अधर", "iast": "adhara"},
+     "sense": {"dict": "mw", "headword": "adhara", "gloss": "the lower lip, the lip"},
+     "meaning": {"en": "lip", "hi": "होंठ"}
+    }
+   ],
+   "meaning": {"en": "the lips (of Kṛṣṇa)", "hi": "(कृष्ण के) होंठ"},
+   "notes": {
+    "en": "adhara is literally 'the lower one', hence the lower lip and then the lips. The dictionary gives the lip sense as masculine; here it takes the -am form to match madhuram, as the lips are named in the same pattern as the five other things.",
+    "hi": "अधर का शब्दशः अर्थ 'नीचे वाला' है, इसलिए निचला होंठ और फिर होंठ। शब्दकोश होंठ वाले अर्थ में इसे पुंलिंग देता है; यहाँ यह -अम् रूप में है, मधुरम् से मेल खाता हुआ, बाकी पाँच चीज़ों की तरह।"
+   },
+   "confidence": "high",
+   "sources": ["mw-adhara", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "मधुरम्", "iast": "madhuram"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + v → ṃ + v",
+     "explanation": {
+      "en": "Final m becomes the nasal ṃ before the v of vadanam (next word): madhuram + vadanam → madhuraṃ vadanam.",
+      "hi": "अन्तिम 'म्' आगे के 'व' (वदनम्) से पहले अनुस्वार बन जाता है: मधुरम् + वदनम् → मधुरं वदनम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "मधुर",
+     "iast": "madhura",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "मधुर", "iast": "madhura"},
+     "sense": {"dict": "mw", "headword": "madhura", "gloss": "sweet, pleasant, charming, delightful"},
+     "meaning": {"en": "sweet", "hi": "मधुर"}
+    }
+   ],
+   "meaning": {"en": "sweet (are His lips)", "hi": "मधुर (हैं उनके होंठ)"},
+   "confidence": "high",
+   "sources": ["mw-madhura", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "वदनम्", "iast": "vadanam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + m → ṃ + m",
+     "explanation": {
+      "en": "Final m becomes the nasal ṃ before the m of madhuram (next word): vadanam + madhuram → vadanaṃ madhuram.",
+      "hi": "अन्तिम 'म्' आगे के 'म' (मधुरम्) से पहले अनुस्वार बन जाता है: वदनम् + मधुरम् → वदनं मधुरम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "वदन",
+     "iast": "vadana",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "वद्", "iast": "vad", "gana": 1, "gloss": {"en": "to speak", "hi": "बोलना"}},
+     "formation": "√vad + lyuṭ (the speaking one, the mouth, the face)",
+     "sense": {"dict": "mw", "headword": "vadana", "gloss": "the mouth, face, countenance"},
+     "meaning": {"en": "face", "hi": "मुख"}
+    }
+   ],
+   "meaning": {"en": "the face (of Kṛṣṇa)", "hi": "(कृष्ण का) मुख"},
+   "confidence": "high",
+   "sources": ["mw-vadana", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "मधुरम्", "iast": "madhuram"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + n → ṃ + n",
+     "explanation": {
+      "en": "Final m becomes the nasal ṃ before the n of nayanam (next word): madhuram + nayanam → madhuraṃ nayanam.",
+      "hi": "अन्तिम 'म्' आगे के 'न' (नयनम्) से पहले अनुस्वार बन जाता है: मधुरम् + नयनम् → मधुरं नयनम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "मधुर",
+     "iast": "madhura",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "मधुर", "iast": "madhura"},
+     "sense": {"dict": "mw", "headword": "madhura", "gloss": "sweet, pleasant, charming, delightful"},
+     "meaning": {"en": "sweet", "hi": "मधुर"}
+    }
+   ],
+   "meaning": {"en": "sweet (is His face)", "hi": "मधुर (है उनका मुख)"},
+   "confidence": "high",
+   "sources": ["mw-madhura", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "नयनम्", "iast": "nayanam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + m → ṃ + m",
+     "explanation": {
+      "en": "Final m becomes the nasal ṃ before the m of madhuram (next word): nayanam + madhuram → nayanaṃ madhuram.",
+      "hi": "अन्तिम 'म्' आगे के 'म' (मधुरम्) से पहले अनुस्वार बन जाता है: नयनम् + मधुरम् → नयनं मधुरम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "नयन",
+     "iast": "nayana",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "नी", "iast": "nī", "gana": 1, "gloss": {"en": "to lead", "hi": "ले जाना"}},
+     "formation": "√nī + lyuṭ ('the leading organ', the eye)",
+     "sense": {"dict": "mw", "headword": "nayana", "gloss": "the eye"},
+     "meaning": {"en": "eye", "hi": "नयन"}
+    }
+   ],
+   "meaning": {"en": "the eyes (of Kṛṣṇa)", "hi": "(कृष्ण के) नयन"},
+   "aside": {
+    "en": "*Nayana*, the eye, comes from a verb meaning 'to lead': the eye is the organ that leads the way.",
+    "hi": "*नयन* (आँख) उस धातु से बना है जिसका अर्थ है 'ले जाना': आँख वह अंग है जो राह दिखाता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-nayana", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "मधुरम्", "iast": "madhuram"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + h → ṃ + h",
+     "explanation": {
+      "en": "Final m becomes the nasal ṃ before the h of hasitam (next word): madhuram + hasitam → madhuraṃ hasitam.",
+      "hi": "अन्तिम 'म्' आगे के 'ह' (हसितम्) से पहले अनुस्वार बन जाता है: मधुरम् + हसितम् → मधुरं हसितम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "मधुर",
+     "iast": "madhura",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "मधुर", "iast": "madhura"},
+     "sense": {"dict": "mw", "headword": "madhura", "gloss": "sweet, pleasant, charming, delightful"},
+     "meaning": {"en": "sweet", "hi": "मधुर"}
+    }
+   ],
+   "meaning": {"en": "sweet (are His eyes)", "hi": "मधुर (हैं उनके नयन)"},
+   "confidence": "high",
+   "sources": ["mw-madhura", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "हसितम्", "iast": "hasitam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + m → ṃ + m",
+     "explanation": {
+      "en": "Final m becomes the nasal ṃ before the m of madhuram (next word): hasitam + madhuram → hasitaṃ madhuram.",
+      "hi": "अन्तिम 'म्' आगे के 'म' (मधुरम्) से पहले अनुस्वार बन जाता है: हसितम् + मधुरम् → हसितं मधुरम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "हसित",
+     "iast": "hasita",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "हस्", "iast": "has", "gana": 1, "gloss": {"en": "to laugh, to smile", "hi": "हँसना, मुस्कुराना"}},
+     "formation": "√has + kta, used as a noun: the act of smiling",
+     "sense": {"dict": "mw", "headword": "hasita", "gloss": "laughing, laughter"},
+     "meaning": {"en": "smile", "hi": "मुस्कान"}
+    }
+   ],
+   "meaning": {"en": "the smile (of Kṛṣṇa)", "hi": "(कृष्ण की) मुस्कान"},
+   "notes": {
+    "en": "hasita covers both laughing and smiling; the translations take it as His smile (or laughter).",
+    "hi": "हसित में हँसना और मुस्कुराना दोनों आते हैं; यहाँ इसे उनकी मुस्कान (या हँसी) लिया गया है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-hasita", "mw-has", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "मधुरम्", "iast": "madhuram"}],
+   "components": [
+    {
+     "sa": "मधुर",
+     "iast": "madhura",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "मधुर", "iast": "madhura"},
+     "sense": {"dict": "mw", "headword": "madhura", "gloss": "sweet, pleasant, charming, delightful"},
+     "meaning": {"en": "sweet", "hi": "मधुर"}
+    }
+   ],
+   "meaning": {"en": "sweet (is His smile)", "hi": "मधुर (है उनकी मुस्कान)"},
+   "confidence": "high",
+   "sources": ["mw-madhura", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+  },
+  "w9": {
+   "padaccheda": [{"sa": "हृदयम्", "iast": "hṛdayam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + m → ṃ + m",
+     "explanation": {
+      "en": "Final m becomes the nasal ṃ before the m of madhuram (next word): hṛdayam + madhuram → hṛdayaṃ madhuram.",
+      "hi": "अन्तिम 'म्' आगे के 'म' (मधुरम्) से पहले अनुस्वार बन जाता है: हृदयम् + मधुरम् → हृदयं मधुरम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "हृदय",
+     "iast": "hṛdaya",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "हृदय", "iast": "hṛdaya"},
+     "sense": {"dict": "mw", "headword": "hṛdaya", "gloss": "the heart (or region of the heart as the seat of feelings and sensations)"},
+     "meaning": {"en": "heart", "hi": "हृदय"}
+    }
+   ],
+   "meaning": {"en": "the heart (of Kṛṣṇa)", "hi": "(कृष्ण का) हृदय"},
+   "confidence": "high",
+   "sources": ["mw-hrdaya", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+  },
+  "w10": {
+   "padaccheda": [{"sa": "मधुरम्", "iast": "madhuram"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + g → ṃ + g",
+     "explanation": {
+      "en": "Final m becomes the nasal ṃ before the g of gamanam (next word): madhuram + gamanam → madhuraṃ gamanam.",
+      "hi": "अन्तिम 'म्' आगे के 'ग' (गमनम्) से पहले अनुस्वार बन जाता है: मधुरम् + गमनम् → मधुरं गमनम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "मधुर",
+     "iast": "madhura",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "मधुर", "iast": "madhura"},
+     "sense": {"dict": "mw", "headword": "madhura", "gloss": "sweet, pleasant, charming, delightful"},
+     "meaning": {"en": "sweet", "hi": "मधुर"}
+    }
+   ],
+   "meaning": {"en": "sweet (is His heart)", "hi": "मधुर (है उनका हृदय)"},
+   "confidence": "high",
+   "sources": ["mw-madhura", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+  },
+  "w11": {
+   "padaccheda": [{"sa": "गमनम्", "iast": "gamanam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + m → ṃ + m",
+     "explanation": {
+      "en": "Final m becomes the nasal ṃ before the m of madhuram (next word): gamanam + madhuram → gamanaṃ madhuram.",
+      "hi": "अन्तिम 'म्' आगे के 'म' (मधुरम्) से पहले अनुस्वार बन जाता है: गमनम् + मधुरम् → गमनं मधुरम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "गमन",
+     "iast": "gamana",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "गम्", "iast": "gam", "gana": 1, "gloss": {"en": "to go", "hi": "जाना"}},
+     "formation": "√gam + lyuṭ (the act of going)",
+     "sense": {"dict": "mw", "headword": "gamana", "gloss": "going, moving, manner of going"},
+     "meaning": {"en": "walk", "hi": "चाल"}
+    }
+   ],
+   "meaning": {"en": "the walk, the way He moves (of Kṛṣṇa)", "hi": "(कृष्ण की) चाल"},
+   "confidence": "high",
+   "sources": ["mw-gamana", "mw-gam", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+  },
+  "w12": {
+   "padaccheda": [{"sa": "मधुरम्", "iast": "madhuram"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + m → ṃ + m",
+     "explanation": {
+      "en": "Final m becomes the nasal ṃ before the m of madhurādhipateḥ (next word): madhuram + madhurādhipateḥ → madhuraṃ madhurādhipateḥ.",
+      "hi": "अन्तिम 'म्' आगे के 'म' (मधुराधिपतेः) से पहले अनुस्वार बन जाता है: मधुरम् + मधुराधिपतेः → मधुरं मधुराधिपतेः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "मधुर",
+     "iast": "madhura",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "मधुर", "iast": "madhura"},
+     "sense": {"dict": "mw", "headword": "madhura", "gloss": "sweet, pleasant, charming, delightful"},
+     "meaning": {"en": "sweet", "hi": "मधुर"}
+    }
+   ],
+   "meaning": {"en": "sweet (is His walk)", "hi": "मधुर (है उनकी चाल)"},
+   "confidence": "high",
+   "sources": ["mw-madhura", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+  },
+  "w13": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "मधुराधिपतेः", "iast": "madhurādhipateḥ"}, {"sa": "अखिलम्", "iast": "akhilam"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + a → ā",
+     "explanation": {
+      "en": "The final a of madhura and the first a of adhipati merge into one long ā: madhura + adhipati → madhurādhipati.",
+      "hi": "मधुर का अन्तिम 'अ' और अधिपति का पहला 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: मधुर + अधिपति → मधुराधिपति।"
+     }
+    },
+    {
+     "name": "visarga",
+     "rule": "eḥ + a → er + a",
+     "explanation": {
+      "en": "After e, the final ḥ becomes r before a vowel: madhurādhipateḥ + akhilam → madhurādhipaterakhilam.",
+      "hi": "'ए' के बाद अन्तिम विसर्ग किसी स्वर से पहले 'र्' बन जाता है: मधुराधिपतेः + अखिलम् → मधुराधिपतेरखिलम्।"
+     }
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + m → ṃ + m",
+     "explanation": {
+      "en": "Final m becomes the nasal ṃ before the m of madhuram (next word): akhilam + madhuram → akhilaṃ madhuram.",
+      "hi": "अन्तिम 'म्' आगे के 'म' (मधुरम्) से पहले अनुस्वार बन जाता है: अखिलम् + मधुरम् → अखिलं मधुरम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "मधुर",
+     "iast": "madhura",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "मधुर", "iast": "madhura"},
+     "sense": {"dict": "mw", "headword": "madhura", "gloss": "sweetness"},
+     "meaning": {"en": "sweetness", "hi": "मधुरता"}
+    },
+    {
+     "sa": "अधिपति",
+     "iast": "adhipati",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "अधिपति", "iast": "adhipati"},
+     "formation": "adhi ('over') + pati ('lord')",
+     "sense": {"dict": "mw", "headword": "adhipa", "gloss": "a ruler, commander, regent, king"},
+     "meaning": {"en": "lord", "hi": "स्वामी"}
+    },
+    {
+     "sa": "अखिल",
+     "iast": "akhila",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "अखिल", "iast": "akhila"},
+     "formation": "a ('without') + khila ('gap')",
+     "sense": {"dict": "mw", "headword": "akhila", "gloss": "without a gap, complete, whole"},
+     "meaning": {"en": "everything", "hi": "सब कुछ"}
+    }
+   ],
+   "meaning": {"en": "everything of the Lord of sweetness, i.e. of Kṛṣṇa", "hi": "मधुरता के स्वामी का, अर्थात् कृष्ण का, सब कुछ"},
+   "literal": {"en": "of the Lord of sweetness, the whole", "hi": "मधुरता के स्वामी का पूरा"},
+   "epithet": true,
+   "aside": {
+    "en": "The line is also found as *mathurādhipateḥ*, 'of the lord of Mathurā', Kṛṣṇa's city: one letter apart. The usual text, as here, has 'Lord of sweetness'.",
+    "hi": "यह पंक्ति *मथुराधिपतेः* ('मथुरा के स्वामी का', कृष्ण की नगरी) रूप में भी मिलती है: बस एक अक्षर का अन्तर। प्रचलित पाठ, जैसा यहाँ है, 'मधुरता के स्वामी' है।"
+   },
+   "notes": {
+    "en": "Two words written as one: madhurādhipateḥ 'of the Lord of sweetness' + akhilam 'everything'. The -eḥ ending means 'of'; its ḥ turns to r before the a of akhilam. akhilam stands alone as a noun here: 'the whole (of Him), everything'.",
+    "hi": "दो शब्द एक साथ लिखे गए हैं: मधुराधिपतेः 'मधुरता के स्वामी का' + अखिलम् 'सब कुछ'। -एः अन्त 'का' का अर्थ देता है; उसका विसर्ग अखिलम् के 'अ' से पहले 'र्' बन जाता है। अखिलम् यहाँ अकेला संज्ञा की तरह है: 'उनका पूरा, सब कुछ'।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "everything of the sweet Lord", "hi": "मधुर स्वामी का सब कुछ"},
+     "note": "madhura-adhipati can also be read as 'the sweet Lord' (madhura as an adjective, karmadhāraya); the translations in the pack (shlokam, sanskritdocuments-madhunew, Gita Press) all take 'Lord of sweetness'."
+    },
+    {
+     "reading": {"en": "everything of the lord of Mathurā", "hi": "मथुरा के स्वामी का सब कुछ"},
+     "note": "Reading मथुराधिपतेः reported by advaita-l-madhuradhipate from an unfetched blog; no voting witness (G, M, S, F) has it."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-madhura", "mw-adhipati", "mw-adhipa", "mw-akhila", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali", "advaita-l-madhuradhipate"]
+  },
+  "w14": {
+   "padaccheda": [{"sa": "मधुरम्", "iast": "madhuram"}],
+   "components": [
+    {
+     "sa": "मधुर",
+     "iast": "madhura",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "मधुर", "iast": "madhura"},
+     "sense": {"dict": "mw", "headword": "madhura", "gloss": "sweet, pleasant, charming, delightful"},
+     "meaning": {"en": "sweet", "hi": "मधुर"}
+    }
+   ],
+   "meaning": {"en": "sweet (is all of Him)", "hi": "मधुर (है उनका सब कुछ)"},
+   "confidence": "high",
+   "sources": ["mw-madhura", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-12", "by": "ai", "action": "Drafted from evidence pack."}]
+ }
+}

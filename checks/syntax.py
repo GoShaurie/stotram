@@ -21,6 +21,8 @@ def meter(ctx, doc, verse):
     if not spec:
         return [fail("T3.1", f"meter '{meter_id}' is not defined in data/meters.json", "meter.id")]
     if spec["kind"] == "matra":
+        if spec.get("foot") and doc.get("language") == "sa":
+            return _matra_meter(ctx, verse, spec)
         return [skip("T3.1", "mātrā meters are checked for vernacular texts (T5.5)")]
     out = []
     padas = []  # (label, weights)
@@ -57,6 +59,35 @@ def meter(ctx, doc, verse):
             out.append(flag("T3.1", f"{label}: syllable(s) {bad} break {spec['name']} (got {got}); recorded as irregular: {irregular[label.split(' pāda')[0]]}", f"lines[{label}]"))
         elif bad:
             out.append(fail("T3.1", f"{label}: syllable(s) {bad} break {spec['name']} (got {got}, want {want}); check the text for a typo", f"lines[{label}]"))
+    return out
+
+
+def _matra_meter(ctx, verse, spec):
+    """A Sanskrit mātrā meter (pādākulaka): each pāda has its carana's mātrās, in feet of spec['foot'] mātrās
+    that never split a heavy syllable. A light pāda-final syllable may count as heavy (madhuram), as in vṛttas."""
+    out = []
+    caranas, foot = spec["caranas"], spec["foot"]
+    for li, line in enumerate(verse["lines"]):
+        text = " ".join(ctx.deva_to_slp1(w["text"]) for w in line["words"])
+        weights = [a.weight for a in ctx.chandas.classify(text).aksharas[0]]
+        want = caranas[li % len(caranas)] * line.get("pada_count", 1)
+        got = sum(2 if w == "G" else 1 for w in weights)
+        if weights and weights[-1] == "L" and got + 1 == want:
+            got, weights = want, weights[:-1] + ["G"]
+        run, split = 0, False
+        for w in weights:
+            run += 2 if w == "G" else 1
+            if run % foot == 1 and w == "G":  # a heavy syllable straddles a foot boundary
+                split = True
+        why = (f"{got} mātrās, {spec['name']} has {want}" if got != want
+               else f"a heavy syllable straddles a {foot}-mātrā foot" if split else None)
+        if not why:
+            continue
+        msg = f"line {li + 1}: {why} ({''.join(weights)})"
+        if line.get("meter_irregular"):
+            out.append(flag("T3.1", f"{msg}; recorded as irregular: {line['meter_irregular']}", f"lines[{li}]"))
+        else:
+            out.append(fail("T3.1", f"{msg}; check the text for a typo", f"lines[{li}]"))
     return out
 
 

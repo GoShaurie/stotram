@@ -1,0 +1,664 @@
+{
+  "id": "v2",
+  "number": 2,
+  "kind": "verse",
+  "concepts": ["madhurya", "krishna-lila"],
+  "lines": [
+    {
+      "words": [
+        {"id": "w1", "text": "वचनं", "iast": "vacanaṃ"},
+        {"id": "w2", "text": "मधुरं", "iast": "madhuraṃ"},
+        {"id": "w3", "text": "चरितं", "iast": "caritaṃ"},
+        {"id": "w4", "text": "मधुरं", "iast": "madhuraṃ"}
+      ],
+      "end": ""
+    },
+    {
+      "words": [
+        {"id": "w5", "text": "वसनं", "iast": "vasanaṃ"},
+        {"id": "w6", "text": "मधुरं", "iast": "madhuraṃ"},
+        {"id": "w7", "text": "वलितं", "iast": "valitaṃ"},
+        {"id": "w8", "text": "मधुरम्", "iast": "madhuram"}
+      ],
+      "end": "।"
+    },
+    {
+      "words": [
+        {"id": "w9", "text": "चलितं", "iast": "calitaṃ"},
+        {"id": "w10", "text": "मधुरं", "iast": "madhuraṃ"},
+        {"id": "w11", "text": "भ्रमितं", "iast": "bhramitaṃ"},
+        {"id": "w12", "text": "मधुरं", "iast": "madhuraṃ"}
+      ],
+      "end": ""
+    },
+    {
+      "words": [
+        {"id": "w13", "text": "मधुराधिपतेरखिलं", "iast": "madhurādhipaterakhilaṃ"},
+        {"id": "w14", "text": "मधुरम्", "iast": "madhuram"}
+      ],
+      "end": "॥ २ ॥"
+    }
+  ],
+  "compounds": {
+    "c1": {
+      "members": ["w13"],
+      "iast": "madhura-adhipati",
+      "type": "tatpuruṣa",
+      "subtype": "ṣaṣṭhī",
+      "vigraha": "मधुरस्य अधिपतिः",
+      "meaning": {"en": "the Lord of sweetness", "hi": "मधुरता के स्वामी"},
+      "note": {
+        "en": "madhura 'sweetness' + adhipati 'lord': the lord of sweetness, the one sweetness belongs to. The compound takes its ending only on adhipati (adhipateḥ, 'of the lord').",
+        "hi": "मधुर 'मधुरता' + अधिपति 'स्वामी': मधुरता के स्वामी, जिनकी सारी मिठास है। अन्त केवल अधिपति पर लगता है (अधिपतेः, 'स्वामी का')।"
+      }
+    }
+  },
+  "padas": [
+    {
+      "id": "p1", "words": ["w1"], "sa": "वचनम्", "iast": "vacanam",
+      "morph": {"type": "subanta", "stem": {"sa": "वचन", "iast": "vacana"}, "gender": "neuter", "case": "nominative", "number": "singular",
+        "krt": {"dhatu": {"sa": "वच्", "iast": "vac", "gana": 2}, "prefixes": [], "suffix": "lyuṭ"}},
+      "role": "kartā", "head": "x1"
+    },
+    {
+      "id": "p2", "words": ["w2"], "sa": "मधुरम्", "iast": "madhuram",
+      "morph": {"type": "subanta", "stem": {"sa": "मधुर", "iast": "madhura"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+      "role": "viśeṣaṇa", "head": "p1"
+    },
+    {
+      "id": "p3", "words": ["w3"], "sa": "चरितम्", "iast": "caritam",
+      "morph": {"type": "subanta", "stem": {"sa": "चरित", "iast": "carita"}, "gender": "neuter", "case": "nominative", "number": "singular",
+        "krt": {"dhatu": {"sa": "चर्", "iast": "car", "gana": 1}, "prefixes": [], "suffix": "kta"}},
+      "role": "kartā", "head": "x1"
+    },
+    {
+      "id": "p4", "words": ["w4"], "sa": "मधुरम्", "iast": "madhuram",
+      "morph": {"type": "subanta", "stem": {"sa": "मधुर", "iast": "madhura"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+      "role": "viśeṣaṇa", "head": "p3"
+    },
+    {
+      "id": "p5", "words": ["w5"], "sa": "वसनम्", "iast": "vasanam",
+      "morph": {"type": "subanta", "stem": {"sa": "वसन", "iast": "vasana"}, "gender": "neuter", "case": "nominative", "number": "singular",
+        "krt": {"dhatu": {"sa": "वस्", "iast": "vas", "gana": 2}, "prefixes": [], "suffix": "lyuṭ"}},
+      "role": "kartā", "head": "x1"
+    },
+    {
+      "id": "p6", "words": ["w6"], "sa": "मधुरम्", "iast": "madhuram",
+      "morph": {"type": "subanta", "stem": {"sa": "मधुर", "iast": "madhura"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+      "role": "viśeṣaṇa", "head": "p5"
+    },
+    {
+      "id": "p7", "words": ["w7"], "sa": "वलितम्", "iast": "valitam",
+      "morph": {"type": "subanta", "stem": {"sa": "वलित", "iast": "valita"}, "gender": "neuter", "case": "nominative", "number": "singular",
+        "krt": {"dhatu": {"sa": "वल्", "iast": "val", "gana": 1}, "prefixes": [], "suffix": "kta"}},
+      "role": "kartā", "head": "x1"
+    },
+    {
+      "id": "p8", "words": ["w8"], "sa": "मधुरम्", "iast": "madhuram",
+      "morph": {"type": "subanta", "stem": {"sa": "मधुर", "iast": "madhura"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+      "role": "viśeṣaṇa", "head": "p7"
+    },
+    {
+      "id": "p9", "words": ["w9"], "sa": "चलितम्", "iast": "calitam",
+      "morph": {"type": "subanta", "stem": {"sa": "चलित", "iast": "calita"}, "gender": "neuter", "case": "nominative", "number": "singular",
+        "krt": {"dhatu": {"sa": "चल्", "iast": "cal", "gana": 1}, "prefixes": [], "suffix": "kta"}},
+      "role": "kartā", "head": "x1"
+    },
+    {
+      "id": "p10", "words": ["w10"], "sa": "मधुरम्", "iast": "madhuram",
+      "morph": {"type": "subanta", "stem": {"sa": "मधुर", "iast": "madhura"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+      "role": "viśeṣaṇa", "head": "p9"
+    },
+    {
+      "id": "p11", "words": ["w11"], "sa": "भ्रमितम्", "iast": "bhramitam",
+      "morph": {"type": "subanta", "stem": {"sa": "भ्रमित", "iast": "bhramita"}, "gender": "neuter", "case": "nominative", "number": "singular",
+        "krt": {"dhatu": {"sa": "भ्रम्", "iast": "bhram", "gana": 1}, "prefixes": [], "suffix": "kta"}},
+      "role": "kartā", "head": "x1"
+    },
+    {
+      "id": "p12", "words": ["w12"], "sa": "मधुरम्", "iast": "madhuram",
+      "morph": {"type": "subanta", "stem": {"sa": "मधुर", "iast": "madhura"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+      "role": "viśeṣaṇa", "head": "p11"
+    },
+    {
+      "id": "p13", "words": ["w13"], "sa": "मधुराधिपतेः", "iast": "madhurādhipateḥ",
+      "morph": {"type": "subanta", "stem": {"sa": "मधुराधिपति", "iast": "madhurādhipati"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+      "role": "sambandha", "head": "p14"
+    },
+    {
+      "id": "p14", "words": ["w13"], "sa": "अखिलम्", "iast": "akhilam",
+      "morph": {"type": "subanta", "stem": {"sa": "अखिल", "iast": "akhila"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+      "role": "kartā", "head": "x1"
+    },
+    {
+      "id": "p15", "words": ["w14"], "sa": "मधुरम्", "iast": "madhuram",
+      "morph": {"type": "subanta", "stem": {"sa": "मधुर", "iast": "madhura"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+      "role": "viśeṣaṇa", "head": "p14"
+    }
+  ],
+  "adhyahara": [
+    {
+      "id": "x1", "sa": "अस्ति", "iast": "asti",
+      "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+      "role": "kriyā", "head": null,
+      "meaning": {"en": "is, are", "hi": "है, हैं"}
+    },
+    {
+      "id": "x2", "sa": "तस्य", "iast": "tasya",
+      "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+      "role": "sambandha", "head": "p1",
+      "meaning": {"en": "His, i.e. Kṛṣṇa's (the Lord of sweetness named in the last line)", "hi": "उनका, अर्थात् कृष्ण का (अन्तिम पंक्ति के मधुरता के स्वामी का)"}
+    }
+  ],
+  "anvaya": ["x2", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "p11", "p12", "p13", "p14", "p15", "x1"],
+  "translations": {
+    "en": {
+      "lines": [
+        [
+          {"refs": ["x2"], "text": "His"},
+          {"refs": ["w1"], "text": "words"},
+          {"refs": ["x1"], "text": "are"},
+          {"refs": ["w2"], "text": "sweet,"},
+          {"refs": ["w4"], "text": "sweet"},
+          {"refs": ["x1"], "text": "are"},
+          {"refs": ["x2"], "text": "His"},
+          {"refs": ["w3"], "text": "deeds,"}
+        ],
+        [
+          {"refs": ["x2"], "text": "His"},
+          {"refs": ["w5"], "text": "clothes"},
+          {"refs": ["x1"], "text": "are"},
+          {"refs": ["w6"], "text": "sweet,"},
+          {"refs": ["w8"], "text": "sweet"},
+          {"refs": ["x1"], "text": "is"},
+          {"refs": ["x2"], "text": "His"},
+          {"refs": ["w7"], "text": "curving pose;"}
+        ],
+        [
+          {"refs": ["x2"], "text": "His"},
+          {"refs": ["w9"], "text": "movement"},
+          {"refs": ["x1"], "text": "is"},
+          {"refs": ["w10"], "text": "sweet,"},
+          {"refs": ["w12"], "text": "sweet"},
+          {"refs": ["x1"], "text": "is"},
+          {"refs": ["x2"], "text": "His"},
+          {"refs": ["w11"], "text": "roaming:"}
+        ],
+        [
+          {"refs": ["w13"], "text": "the whole of the Lord of sweetness"},
+          {"refs": ["x1"], "text": "is"},
+          {"refs": ["w14"], "text": "sweet."}
+        ]
+      ],
+      "bhavartha": "What Kṛṣṇa says and what He does, the clothes He wears, all of it is sweet. So is His body in motion: the curve of His pose, the way He moves, the way He roams about. He is the Lord of sweetness, and there is nothing about Him that is not sweet."
+    },
+    "hi": {
+      "lines": [
+        [
+          {"refs": ["x2"], "text": "उनके"},
+          {"refs": ["w1"], "text": "वचन"},
+          {"refs": ["w2"], "text": "मधुर"},
+          {"refs": ["x1"], "text": "हैं,"},
+          {"refs": ["x2"], "text": "उनका"},
+          {"refs": ["w3"], "text": "चरित"},
+          {"refs": ["w4"], "text": "मधुर"},
+          {"refs": ["x1"], "text": "है,"}
+        ],
+        [
+          {"refs": ["x2"], "text": "उनके"},
+          {"refs": ["w5"], "text": "वस्त्र"},
+          {"refs": ["w6"], "text": "मधुर"},
+          {"refs": ["x1"], "text": "हैं,"},
+          {"refs": ["x2"], "text": "उनकी"},
+          {"refs": ["w7"], "text": "अंग-भंगिमा"},
+          {"refs": ["w8"], "text": "मधुर"},
+          {"refs": ["x1"], "text": "है;"}
+        ],
+        [
+          {"refs": ["x2"], "text": "उनकी"},
+          {"refs": ["w9"], "text": "गति"},
+          {"refs": ["w10"], "text": "मधुर"},
+          {"refs": ["x1"], "text": "है,"},
+          {"refs": ["x2"], "text": "उनका"},
+          {"refs": ["w11"], "text": "घूमना-फिरना"},
+          {"refs": ["w12"], "text": "मधुर"},
+          {"refs": ["x1"], "text": "है:"}
+        ],
+        [
+          {"refs": ["w13"], "text": "मधुरता के स्वामी का सब कुछ"},
+          {"refs": ["w14"], "text": "मधुर"},
+          {"refs": ["x1"], "text": "है।"}
+        ]
+      ],
+      "bhavartha": "कृष्ण जो कहते हैं, जो करते हैं, जो वस्त्र पहनते हैं, सब मधुर है। चलते-फिरते उनका रूप भी मधुर है: उनकी अंग-भंगिमा, उनकी गति, उनका इधर-उधर घूमना। वे मधुरता के स्वामी हैं, उनका कुछ भी ऐसा नहीं जो मधुर न हो।"
+    }
+  },
+  "annotations": [
+    {
+      "id": "a1",
+      "refs": ["w7", "w8", "w9", "w10", "w11"],
+      "kind": "context",
+      "body": {
+        "en": "Three words for movement, each a little wider than the last. *Valita* is a bend or a turn: the curve of a body standing still; the same word names a hand position in dance. *Calita* is moving on, walking. *Bhramita* is roaming, going round and round. It is made from a form that means 'made to whirl', so it can also be heard as the way He sets others spinning, leaving them bewildered. A still pose, a step, a wandering, and each one sweet.",
+        "hi": "चलने-फिरने के तीन शब्द, हर एक पिछले से थोड़ा और खुला। *वलित* मोड़ या झुकाव है: ठहरे हुए शरीर की लचक; नृत्य में हाथ की एक मुद्रा का नाम भी यही है। *चलित* है आगे बढ़ना, चलना। *भ्रमित* है घूमना, गोल-गोल फिरना। यह 'घुमाया गया' अर्थ वाले रूप से बना है, इसलिए इसमें यह भाव भी सुनाई देता है कि वे दूसरों को भी घुमा देते हैं, भरमा देते हैं। एक ठहरी मुद्रा, एक कदम, एक विचरण, और हर एक मधुर।"
+      },
+      "citations": [
+        {"source": "mw-valita", "locator": "MW valita, p. 928", "quote": "bent round, turned"},
+        {"source": "mw-valita", "locator": "MW valita, p. 928", "quote": "a partic. position of the hands in dancing"},
+        {"source": "mw-cal", "locator": "MW cal, p. 391", "quote": "to move on or forward, proceed"},
+        {"source": "mw-bhramita", "locator": "MW bhramita, p. 770", "quote": "made to go round, whirled round"},
+        {"source": "mw-bhram", "locator": "MW bhram, p. 769", "quote": "to cause to err, confuse"},
+        {"source": "greenmesg-madhurashtakam", "locator": "verse 2, meaning 2.2", "quote": "Your Creation of Confusion is Sweet and Charming"},
+        {"source": "gitapress-stotraratnavali", "locator": "no. 57, p. 208, verse 2", "quote": "अंगभंगी मधुर है, चाल मधुर है और भ्रमण भी अति मधुर है"}
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "words": {
+    "w1": {
+      "padaccheda": [{"sa": "वचनम्", "iast": "vacanam"}],
+      "sandhi": [
+        {
+          "name": "anusvāra",
+          "rule": "m + m → ṃ + m",
+          "explanation": {
+            "en": "Final m is written as the nasal ṃ before the m of madhuram (next word): vacanam + madhuram → vacanaṃ madhuraṃ.",
+            "hi": "अन्तिम 'म्' आगे के 'म' (मधुरम्) से पहले अनुस्वार लिखा जाता है: वचनम् + मधुरम् → वचनं मधुरं।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "वचन", "iast": "vacana", "pos": "noun", "gender": "neuter",
+          "root": {"kind": "dhatu", "sa": "वच्", "iast": "vac", "gana": 2, "gloss": {"en": "to speak", "hi": "बोलना"}},
+          "formation": "√vac + lyuṭ (-ana)",
+          "sense": {"dict": "mw", "headword": "vacana", "gloss": "speech, sentence, word"},
+          "meaning": {"en": "words", "hi": "वचन"}
+        }
+      ],
+      "meaning": {"en": "words, speech (of Kṛṣṇa)", "hi": "(कृष्ण के) वचन, बोल"},
+      "confidence": "high",
+      "sources": ["mw-vacana", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali", "greenmesg-madhurashtakam"]
+    },
+    "w2": {
+      "padaccheda": [{"sa": "मधुरम्", "iast": "madhuram"}],
+      "sandhi": [
+        {
+          "name": "anusvāra",
+          "rule": "m + c → ṃ + c",
+          "explanation": {
+            "en": "Final m becomes the nasal ṃ before the c of caritam (next word): madhuram + caritam → madhuraṃ caritaṃ.",
+            "hi": "अन्तिम 'म्' आगे के 'च' (चरितम्) से पहले अनुस्वार बन जाता है: मधुरम् + चरितम् → मधुरं चरितं।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "मधुर", "iast": "madhura", "pos": "adjective",
+          "root": {"kind": "pratipadika", "sa": "मधुर", "iast": "madhura"},
+          "sense": {"dict": "mw", "headword": "madhura", "gloss": "sweet, pleasant, charming, delightful"},
+          "meaning": {"en": "sweet", "hi": "मधुर"}
+        }
+      ],
+      "meaning": {"en": "sweet (are His words)", "hi": "मधुर (हैं उनके वचन)"},
+      "confidence": "high",
+      "sources": ["mw-madhura", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+    },
+    "w3": {
+      "padaccheda": [{"sa": "चरितम्", "iast": "caritam"}],
+      "sandhi": [
+        {
+          "name": "anusvāra",
+          "rule": "m + m → ṃ + m",
+          "explanation": {
+            "en": "Final m is written as the nasal ṃ before the m of madhuram (next word): caritam + madhuram → caritaṃ madhuraṃ.",
+            "hi": "अन्तिम 'म्' आगे के 'म' (मधुरम्) से पहले अनुस्वार लिखा जाता है: चरितम् + मधुरम् → चरितं मधुरं।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "चरित", "iast": "carita", "pos": "noun", "gender": "neuter",
+          "root": {"kind": "dhatu", "sa": "चर्", "iast": "car", "gana": 1, "gloss": {"en": "to move, to act", "hi": "चलना, आचरण करना"}},
+          "formation": "√car + kta, used as a noun ('what is done')",
+          "sense": {"dict": "mw", "headword": "carita", "gloss": "acts, deeds, adventures"},
+          "meaning": {"en": "deeds", "hi": "चरित"}
+        }
+      ],
+      "meaning": {"en": "deeds, doings (of Kṛṣṇa)", "hi": "(कृष्ण का) चरित, उनके कर्म"},
+      "aside": {
+        "en": "*Carita* comes from *car*, 'to move, to act': what a person does as they go through life, the deeds that make up their story.",
+        "hi": "*चरित* *चर्* 'चलना, आचरण करना' से बना है: जीवन में चलते हुए जो कुछ किया जाता है, वे कर्म जिनसे किसी की कथा बनती है।"
+      },
+      "alternatives": [
+        {
+          "reading": {"en": "His character, His nature", "hi": "उनका चरित्र, स्वभाव"},
+          "note": "shlokam-madhurashtakam and sanskritdocuments-madhunew gloss caritaṃ as 'character', greenmesg-madhurashtakam has 'Your Nature', and gitapress-stotraratnavali has चरित्र; MW carita gives 'acting, doing, practice, behaviour, acts, deeds'. The draft follows the dictionary's 'deeds'."
+        }
+      ],
+      "confidence": "medium",
+      "sources": ["mw-carita", "mw-car", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali", "greenmesg-madhurashtakam"]
+    },
+    "w4": {
+      "padaccheda": [{"sa": "मधुरम्", "iast": "madhuram"}],
+      "sandhi": [
+        {
+          "name": "anusvāra",
+          "rule": "m + v → ṃ + v",
+          "explanation": {
+            "en": "Final m becomes the nasal ṃ before the v of vasanam (next word): madhuram + vasanam → madhuraṃ vasanaṃ.",
+            "hi": "अन्तिम 'म्' आगे के 'व' (वसनम्) से पहले अनुस्वार बन जाता है: मधुरम् + वसनम् → मधुरं वसनं।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "मधुर", "iast": "madhura", "pos": "adjective",
+          "root": {"kind": "pratipadika", "sa": "मधुर", "iast": "madhura"},
+          "sense": {"dict": "mw", "headword": "madhura", "gloss": "sweet, pleasant, charming, delightful"},
+          "meaning": {"en": "sweet", "hi": "मधुर"}
+        }
+      ],
+      "meaning": {"en": "sweet (are His deeds)", "hi": "मधुर (है उनका चरित)"},
+      "confidence": "high",
+      "sources": ["mw-madhura", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+    },
+    "w5": {
+      "padaccheda": [{"sa": "वसनम्", "iast": "vasanam"}],
+      "sandhi": [
+        {
+          "name": "anusvāra",
+          "rule": "m + m → ṃ + m",
+          "explanation": {
+            "en": "Final m is written as the nasal ṃ before the m of madhuram (next word): vasanam + madhuram → vasanaṃ madhuraṃ.",
+            "hi": "अन्तिम 'म्' आगे के 'म' (मधुरम्) से पहले अनुस्वार लिखा जाता है: वसनम् + मधुरम् → वसनं मधुरं।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "वसन", "iast": "vasana", "pos": "noun", "gender": "neuter",
+          "root": {"kind": "dhatu", "sa": "वस्", "iast": "vas", "gana": 2, "gloss": {"en": "to wear", "hi": "पहनना"}},
+          "formation": "√vas + lyuṭ (-ana)",
+          "sense": {"dict": "mw", "headword": "vasana", "gloss": "cloth, clothes, dress, garment, apparel, attire"},
+          "meaning": {"en": "clothes", "hi": "वस्त्र"}
+        }
+      ],
+      "meaning": {"en": "clothes, dress (of Kṛṣṇa)", "hi": "(कृष्ण के) वस्त्र"},
+      "aside": {
+        "en": "*Vasana* comes from *vas*, 'to wear', a root related to the English word 'wear' itself.",
+        "hi": "*वसन* *वस्* 'पहनना' से बना है; अंग्रेज़ी का 'wear' (पहनना) भी इसी धातु से जुड़ा शब्द है।"
+      },
+      "confidence": "high",
+      "sources": ["mw-vasana", "mw-vas", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali", "greenmesg-madhurashtakam"]
+    },
+    "w6": {
+      "padaccheda": [{"sa": "मधुरम्", "iast": "madhuram"}],
+      "sandhi": [
+        {
+          "name": "anusvāra",
+          "rule": "m + v → ṃ + v",
+          "explanation": {
+            "en": "Final m becomes the nasal ṃ before the v of valitam (next word): madhuram + valitam → madhuraṃ valitaṃ.",
+            "hi": "अन्तिम 'म्' आगे के 'व' (वलितम्) से पहले अनुस्वार बन जाता है: मधुरम् + वलितम् → मधुरं वलितं।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "मधुर", "iast": "madhura", "pos": "adjective",
+          "root": {"kind": "pratipadika", "sa": "मधुर", "iast": "madhura"},
+          "sense": {"dict": "mw", "headword": "madhura", "gloss": "sweet, pleasant, charming, delightful"},
+          "meaning": {"en": "sweet", "hi": "मधुर"}
+        }
+      ],
+      "meaning": {"en": "sweet (are His clothes)", "hi": "मधुर (हैं उनके वस्त्र)"},
+      "confidence": "high",
+      "sources": ["mw-madhura", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+    },
+    "w7": {
+      "padaccheda": [{"sa": "वलितम्", "iast": "valitam"}],
+      "sandhi": [
+        {
+          "name": "anusvāra",
+          "rule": "m + m → ṃ + m",
+          "explanation": {
+            "en": "Final m is written as the nasal ṃ before the m of madhuram (next word): valitam + madhuram → valitaṃ madhuram.",
+            "hi": "अन्तिम 'म्' आगे के 'म' (मधुरम्) से पहले अनुस्वार लिखा जाता है: वलितम् + मधुरम् → वलितं मधुरम्।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "वलित", "iast": "valita", "pos": "noun", "gender": "neuter",
+          "root": {"kind": "dhatu", "sa": "वल्", "iast": "val", "gana": 1, "gloss": {"en": "to turn", "hi": "मुड़ना"}},
+          "formation": "√val + kta, used as a noun ('the bending, the turning')",
+          "sense": {"dict": "mw", "headword": "valita", "gloss": "bent round, turned"},
+          "meaning": {"en": "bend", "hi": "झुकाव"}
+        }
+      ],
+      "meaning": {"en": "the curving pose, the bend of His body (of Kṛṣṇa)", "hi": "(कृष्ण की) अंग-भंगिमा, देह का झुकाव"},
+      "literal": {"en": "the bending, the turning", "hi": "मुड़ना, झुकना"},
+      "alternatives": [
+        {
+          "reading": {"en": "His turning about, His winding movement", "hi": "उनका मुड़ना-घूमना"},
+          "note": "MW valita: 'bent round, turned'; MW val: 'to turn, turn round', 'to move to and fro'. Most translations take it as a pose: shlokam-madhurashtakam 'posture', greenmesg-madhurashtakam 'Bent Posture', sanskritdocuments-madhunew 'body shape/curve', gitapress-stotraratnavali अंगभंगी."
+        }
+      ],
+      "confidence": "medium",
+      "sources": ["mw-valita", "mw-val", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali", "greenmesg-madhurashtakam"]
+    },
+    "w8": {
+      "padaccheda": [{"sa": "मधुरम्", "iast": "madhuram"}],
+      "components": [
+        {
+          "sa": "मधुर", "iast": "madhura", "pos": "adjective",
+          "root": {"kind": "pratipadika", "sa": "मधुर", "iast": "madhura"},
+          "sense": {"dict": "mw", "headword": "madhura", "gloss": "sweet, pleasant, charming, delightful"},
+          "meaning": {"en": "sweet", "hi": "मधुर"}
+        }
+      ],
+      "meaning": {"en": "sweet (is His curving pose)", "hi": "मधुर (है उनकी अंग-भंगिमा)"},
+      "confidence": "high",
+      "sources": ["mw-madhura", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+    },
+    "w9": {
+      "padaccheda": [{"sa": "चलितम्", "iast": "calitam"}],
+      "sandhi": [
+        {
+          "name": "anusvāra",
+          "rule": "m + m → ṃ + m",
+          "explanation": {
+            "en": "Final m is written as the nasal ṃ before the m of madhuram (next word): calitam + madhuram → calitaṃ madhuraṃ.",
+            "hi": "अन्तिम 'म्' आगे के 'म' (मधुरम्) से पहले अनुस्वार लिखा जाता है: चलितम् + मधुरम् → चलितं मधुरं।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "चलित", "iast": "calita", "pos": "noun", "gender": "neuter",
+          "root": {"kind": "dhatu", "sa": "चल्", "iast": "cal", "gana": 1, "gloss": {"en": "to move", "hi": "चलना"}},
+          "formation": "√cal + kta, used as a noun ('the moving')",
+          "sense": {"dict": "mw", "headword": "calita", "gloss": "walked"},
+          "meaning": {"en": "movement", "hi": "गति"}
+        }
+      ],
+      "meaning": {"en": "movement, gait (of Kṛṣṇa)", "hi": "(कृष्ण की) गति, चाल"},
+      "confidence": "high",
+      "sources": ["mw-calita", "mw-cal", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali", "greenmesg-madhurashtakam"]
+    },
+    "w10": {
+      "padaccheda": [{"sa": "मधुरम्", "iast": "madhuram"}],
+      "sandhi": [
+        {
+          "name": "anusvāra",
+          "rule": "m + bh → ṃ + bh",
+          "explanation": {
+            "en": "Final m becomes the nasal ṃ before the bh of bhramitam (next word): madhuram + bhramitam → madhuraṃ bhramitaṃ.",
+            "hi": "अन्तिम 'म्' आगे के 'भ' (भ्रमितम्) से पहले अनुस्वार बन जाता है: मधुरम् + भ्रमितम् → मधुरं भ्रमितं।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "मधुर", "iast": "madhura", "pos": "adjective",
+          "root": {"kind": "pratipadika", "sa": "मधुर", "iast": "madhura"},
+          "sense": {"dict": "mw", "headword": "madhura", "gloss": "sweet, pleasant, charming, delightful"},
+          "meaning": {"en": "sweet", "hi": "मधुर"}
+        }
+      ],
+      "meaning": {"en": "sweet (is His movement)", "hi": "मधुर (है उनकी गति)"},
+      "confidence": "high",
+      "sources": ["mw-madhura", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+    },
+    "w11": {
+      "padaccheda": [{"sa": "भ्रमितम्", "iast": "bhramitam"}],
+      "sandhi": [
+        {
+          "name": "anusvāra",
+          "rule": "m + m → ṃ + m",
+          "explanation": {
+            "en": "Final m is written as the nasal ṃ before the m of madhuram (next word): bhramitam + madhuram → bhramitaṃ madhuraṃ.",
+            "hi": "अन्तिम 'म्' आगे के 'म' (मधुरम्) से पहले अनुस्वार लिखा जाता है: भ्रमितम् + मधुरम् → भ्रमितं मधुरं।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "भ्रमित", "iast": "bhramita", "pos": "noun", "gender": "neuter",
+          "root": {"kind": "dhatu", "sa": "भ्रम्", "iast": "bhram", "gana": 1, "gloss": {"en": "to roam", "hi": "घूमना"}},
+          "formation": "√bhram (in the form 'to make whirl') + kta, used as a noun ('the roaming')",
+          "sense": {"dict": "mw", "headword": "bhramita", "gloss": "made to go round, whirled round"},
+          "meaning": {"en": "roaming", "hi": "घूमना"}
+        }
+      ],
+      "meaning": {"en": "roaming, wandering about (of Kṛṣṇa)", "hi": "(कृष्ण का) घूमना-फिरना, विचरण"},
+      "alternatives": [
+        {
+          "reading": {"en": "His bewildering (of others), the way He sets minds spinning", "hi": "उनका (दूसरों को) भरमाना"},
+          "note": "MW bhramita is 'made to go round, whirled round' (from the causative), and MW bhram's causative includes 'to cause to err, confuse'; greenmesg-madhurashtakam renders it 'Your Creation of Confusion'. shlokam-madhurashtakam ('wandering (roaming)'), sanskritdocuments-madhunew ('roaming') and gitapress-stotraratnavali (भ्रमण) take it as roaming."
+        }
+      ],
+      "confidence": "medium",
+      "sources": ["mw-bhramita", "mw-bhram", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali", "greenmesg-madhurashtakam"]
+    },
+    "w12": {
+      "padaccheda": [{"sa": "मधुरम्", "iast": "madhuram"}],
+      "sandhi": [
+        {
+          "name": "anusvāra",
+          "rule": "m + m → ṃ + m",
+          "explanation": {
+            "en": "Final m is written as the nasal ṃ before the m of madhurādhipateḥ (next word): madhuram + madhurādhipateḥ → madhuraṃ madhurādhipateḥ.",
+            "hi": "अन्तिम 'म्' आगे के 'म' (मधुराधिपतेः) से पहले अनुस्वार लिखा जाता है: मधुरम् + मधुराधिपतेः → मधुरं मधुराधिपतेः।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "मधुर", "iast": "madhura", "pos": "adjective",
+          "root": {"kind": "pratipadika", "sa": "मधुर", "iast": "madhura"},
+          "sense": {"dict": "mw", "headword": "madhura", "gloss": "sweet, pleasant, charming, delightful"},
+          "meaning": {"en": "sweet", "hi": "मधुर"}
+        }
+      ],
+      "meaning": {"en": "sweet (is His roaming)", "hi": "मधुर (है उनका घूमना-फिरना)"},
+      "confidence": "high",
+      "sources": ["mw-madhura", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+    },
+    "w13": {
+      "compound": "c1",
+      "padaccheda": [{"sa": "मधुर", "iast": "madhura"}, {"sa": "अधिपतेः", "iast": "adhipateḥ"}, {"sa": "अखिलम्", "iast": "akhilam"}],
+      "sandhi": [
+        {
+          "name": "savarṇa-dīrgha",
+          "rule": "a + a → ā",
+          "explanation": {
+            "en": "The final a of madhura and the first a of adhipati merge into one long ā: madhura + adhipateḥ → madhurādhipateḥ.",
+            "hi": "मधुर का अन्तिम 'अ' और अधिपति का पहला 'अ' मिलकर दीर्घ 'आ' बन जाते हैं: मधुर + अधिपतेः → मधुराधिपतेः।"
+          }
+        },
+        {
+          "name": "visarga → r",
+          "rule": "eḥ + a → er + a",
+          "explanation": {
+            "en": "The final ḥ of adhipateḥ, after e and before a vowel, becomes r and joins the next word: adhipateḥ + akhilam → adhipaterakhilam.",
+            "hi": "अधिपतेः का अन्तिम 'ः', 'ए' के बाद और स्वर से पहले, 'र्' बनकर अगले शब्द से जुड़ जाता है: अधिपतेः + अखिलम् → अधिपतेरखिलम्।"
+          }
+        },
+        {
+          "name": "anusvāra",
+          "rule": "m + m → ṃ + m",
+          "explanation": {
+            "en": "Final m is written as the nasal ṃ before the m of madhuram (next word): akhilam + madhuram → akhilaṃ madhuram.",
+            "hi": "अन्तिम 'म्' आगे के 'म' (मधुरम्) से पहले अनुस्वार लिखा जाता है: अखिलम् + मधुरम् → अखिलं मधुरम्।"
+          }
+        }
+      ],
+      "components": [
+        {
+          "sa": "मधुर", "iast": "madhura", "pos": "compound-member",
+          "root": {"kind": "pratipadika", "sa": "मधुर", "iast": "madhura"},
+          "sense": {"dict": "mw", "headword": "madhura", "gloss": "sweetness"},
+          "meaning": {"en": "sweetness", "hi": "मधुरता"}
+        },
+        {
+          "sa": "अधिपति", "iast": "adhipati", "pos": "noun", "gender": "masculine",
+          "root": {"kind": "pratipadika", "sa": "अधिपति", "iast": "adhipati"},
+          "sense": {"dict": "mw", "headword": "adhipa", "gloss": "a ruler, commander, regent, king"},
+          "meaning": {"en": "lord", "hi": "स्वामी"}
+        },
+        {
+          "sa": "अखिल", "iast": "akhila", "pos": "adjective",
+          "root": {"kind": "pratipadika", "sa": "अखिल", "iast": "akhila"},
+          "sense": {"dict": "mw", "headword": "akhila", "gloss": "without a gap, complete, whole"},
+          "meaning": {"en": "everything", "hi": "सब कुछ"}
+        }
+      ],
+      "meaning": {"en": "the whole of the Lord of sweetness, i.e. Kṛṣṇa: everything about Him", "hi": "मधुरता के स्वामी, अर्थात् कृष्ण का सब कुछ"},
+      "literal": {"en": "of the lord of sweetness, the whole", "hi": "मधुरता के स्वामी का, पूरा"},
+      "epithet": true,
+      "notes": {
+        "en": "Two words run together: madhurādhipateḥ 'of the lord of sweetness' (madhura + adhipati, with the -eḥ ending meaning 'of') and akhilam 'the whole, everything'. adhipati is listed in the dictionary as equal to adhipa, 'ruler, king'. akhila (a-khila) is an adjective, 'without a gap', used here as a noun: 'all of Him'.",
+        "hi": "दो शब्द जुड़े हैं: मधुराधिपतेः 'मधुरता के स्वामी का' (मधुर + अधिपति, '-एः' अन्त का अर्थ 'का') और अखिलम् 'पूरा, सब कुछ'। शब्दकोश में अधिपति = अधिप, 'शासक, राजा'। अखिल (अ-खिल) 'बिना किसी खाली जगह के' विशेषण है, जो यहाँ संज्ञा की तरह 'उनका सब कुछ' के अर्थ में है।"
+      },
+      "alternatives": [
+        {
+          "reading": {"en": "everything of the Lord of Mathurā", "hi": "मथुरा के स्वामी का सब कुछ"},
+          "note": "A rare reading मथुराधिपतेः ('lord of Mathurā') is reported for the refrain by advaita-l-madhuradhipate; no voting witness has it. In this verse G (gitapress-stotraratnavali), S (sanskritdocuments-madhurst), F (shlokam-madhurashtakam) and M (ku-ms-madhurashtak) read मधुराधिपतेः, and G's Hindi has श्रीमधुराधिपति."
+        }
+      ],
+      "confidence": "medium",
+      "sources": ["mw-madhura", "mw-adhipati", "mw-adhipa", "mw-akhila", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali", "greenmesg-madhurashtakam"]
+    },
+    "w14": {
+      "padaccheda": [{"sa": "मधुरम्", "iast": "madhuram"}],
+      "components": [
+        {
+          "sa": "मधुर", "iast": "madhura", "pos": "adjective",
+          "root": {"kind": "pratipadika", "sa": "मधुर", "iast": "madhura"},
+          "sense": {"dict": "mw", "headword": "madhura", "gloss": "sweet, pleasant, charming, delightful"},
+          "meaning": {"en": "sweet", "hi": "मधुर"}
+        }
+      ],
+      "meaning": {"en": "sweet (is everything about Him)", "hi": "मधुर (है उनका सब कुछ)"},
+      "confidence": "high",
+      "sources": ["mw-madhura", "shlokam-madhurashtakam", "sanskritdocuments-madhunew", "gitapress-stotraratnavali"]
+    }
+  },
+  "review": {
+    "status": "ai_draft",
+    "history": [
+      {"date": "2026-12-12", "by": "ai", "action": "Drafted from evidence pack."}
+    ]
+  },
+  "_new_concepts": {
+    "krishna-lila": {
+      "name": {"en": "Kṛṣṇa's deeds and play (līlā)", "hi": "कृष्ण की लीला"},
+      "description": {
+        "en": "Kṛṣṇa as He lives and moves among His people: what He says and does, how He walks and roams. The hymn finds sweetness not only in how He looks but in everything He does.",
+        "hi": "कृष्ण, जैसे वे अपने लोगों के बीच रहते और विचरते हैं: उनके बोल, उनके कर्म, उनका चलना और घूमना। यह स्तोत्र मिठास केवल उनके रूप में नहीं, उनके हर काम में पाता है।"
+      }
+    }
+  }
+}
