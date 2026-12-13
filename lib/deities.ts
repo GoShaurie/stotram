@@ -31,7 +31,12 @@ export function stotramsOf(deity: DeityId, all: Stotram[]): Stotram[] {
   return all.filter((s) => s.deities.includes(deity));
 }
 
-/** The deity whose art and colours a stotram page uses: the first of its deities that has a petal. */
+/** The deity whose art and colours a stotram page uses: the first of its own deities (in its listed order) that has
+ *  a petal, so the Gāyatrī (nature, devi) keeps Nature's art while also appearing under Devi. */
 export function primaryDeity(s: Stotram): Deity {
-  return DEITIES.find((d) => s.deities.includes(d.id)) ?? DEITIES[0];
+  for (const id of s.deities) {
+    const d = DEITIES.find((x) => x.id === id);
+    if (d) return d;
+  }
+  return DEITIES[0];
 }
