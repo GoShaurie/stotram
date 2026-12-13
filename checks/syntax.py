@@ -142,7 +142,12 @@ def agreement(ctx, doc, verse):
                 number_ok = m["number"] == hm["number"] or (
                     joined > 1 and hm["number"] == ("dual" if joined == 2 else "plural"))
                 if person != hm["person"] or not number_ok:
-                    out.append(fail("T3.3", f"subject {u['iast']} (person {person}, {m['number']}) vs verb {head['iast']} (person {hm['person']}, {hm['number']})", u["id"]))
+                    msg = f"subject {u['iast']} (person {person}, {m['number']}) vs verb {head['iast']} (person {hm['person']}, {hm['number']})"
+                    note = (head.get("irregular") or u.get("irregular") or {}).get("note")
+                    if note:  # ārṣa mismatch the commentators record (e.g. VS 36.17 edhi for astu, puruṣavyatyaya)
+                        out.append(flag("T3.3", f"{msg}; recorded as irregular: {note}", u["id"]))
+                    else:
+                        out.append(fail("T3.3", msg, u["id"]))
     return out
 
 
