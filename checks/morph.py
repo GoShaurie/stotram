@@ -174,7 +174,7 @@ def generation(ctx, doc, verse):
             out.append(flag("T2.4", f"could not generate from the stated analysis: {e}", p["id"]))
             continue
         want = p["iast"].replace("'", "")
-        if want in forms or _nasal_norm(want) in {_nasal_norm(f) for f in forms} or _optional_nasal_ok(want, forms) or _ashis_ok(want, forms, p) or _enclitic_ok(p) \
+        if want in forms or _nasal_norm(want) in {_nasal_norm(f) for f in forms} or _optional_nasal_ok(want, forms) or _ashis_ok(want, forms, p) or _enclitic_ok(p) or _indefinite_ok(want, forms, p) \
                 or _compound_natva_ok(want, forms, p, verse):
             continue
         if p.get("irregular"):
@@ -183,6 +183,19 @@ def generation(ctx, doc, verse):
             out.append(fail("T2.4", f"the analysis generates {sorted(forms) or 'nothing'}, not '{want}'", p["id"],
                             suggested_fix="; ".join(analyses(ctx, p["iast"])[:5]) or None))
     return out
+
+
+def _indefinite_ok(want: str, forms, p) -> bool:
+    """kim + cit / cana makes an indefinite ("anyone"): kaścit = kaḥ + cit, kiñcit = kim + cit, kecana = ke + cana.
+    The generator gives the form of kim; strip the particle and undo the sandhi at the join."""
+    if (p["morph"].get("stem") or {}).get("iast") != "kim":
+        return False
+    m = re.fullmatch(r"(.+?)(cit|cid|cana)", want)
+    if not m:
+        return False
+    base = m.group(1)
+    cands = {base, re.sub(r"ś$", "ḥ", base), re.sub(r"[ñṃ]$", "m", base)}
+    return bool(cands & set(forms))
 
 
 def _nasal_norm(s: str) -> str:

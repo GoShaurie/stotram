@@ -1,0 +1,642 @@
+{
+ "id": "v1",
+ "number": 1,
+ "kind": "verse",
+ "meter": "anushtubh",
+ "concepts": ["welfare-of-all", "seeing-the-good", "threefold-peace", "closing-blessing"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "ॐ", "iast": "oṃ"},
+    {"id": "w2", "text": "सर्वे", "iast": "sarve"},
+    {"id": "w3", "text": "भवन्तु", "iast": "bhavantu"},
+    {"id": "w4", "text": "सुखिनः", "iast": "sukhinaḥ"},
+    {"id": "w5", "text": "सर्वे", "iast": "sarve"},
+    {"id": "w6", "text": "सन्तु", "iast": "santu"},
+    {"id": "w7", "text": "निरामयाः", "iast": "nirāmayāḥ"}
+   ],
+   "end": "।",
+   "pada_count": 2,
+   "meter_irregular": "The opening Oṃ is recited before the verse and stands outside the meter; without it both pādas have 8 syllables (pāda a is a na-vipulā). Every witness of the sung text has it."
+  },
+  {
+   "words": [
+    {"id": "w8", "text": "सर्वे", "iast": "sarve"},
+    {"id": "w9", "text": "भद्राणि", "iast": "bhadrāṇi"},
+    {"id": "w10", "text": "पश्यन्तु", "iast": "paśyantu"},
+    {"id": "w11", "text": "मा", "iast": "mā"},
+    {"id": "w12", "text": "कश्चिद्", "iast": "kaścid"},
+    {"id": "w13", "text": "दुःखभाग्", "iast": "duḥkhabhāg"},
+    {"id": "w14", "text": "भवेत्", "iast": "bhavet"}
+   ],
+   "end": "॥",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w15", "text": "ॐ", "iast": "oṃ"},
+    {"id": "w16", "text": "शान्तिः", "iast": "śāntiḥ"},
+    {"id": "w17", "text": "शान्तिः", "iast": "śāntiḥ"},
+    {"id": "w18", "text": "शान्तिः", "iast": "śāntiḥ"}
+   ],
+   "end": "॥"
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w13"],
+   "iast": "duḥkha-bhāj",
+   "type": "upapada",
+   "vigraha": "दुःखं भजते इति दुःखभाक्",
+   "meaning": {"en": "one who has a share in sorrow", "hi": "दुःख का भागी"},
+   "note": {
+    "en": "bhāj is not a word on its own here: it is the verb 'to share' used as the last part of a compound, 'one who takes a share'. With duḥkha in front it means one whose share is sorrow.",
+    "hi": "भाज् यहाँ अलग शब्द नहीं है: 'बाँटना, भाग लेना' क्रिया समास के अन्त में आकर 'भाग लेने वाला' बनती है। आगे दुःख लगने से अर्थ होता है: जिसके हिस्से में दुःख आए।"
+   }
+  }
+ },
+ "padas": [
+  {"id": "p1", "words": ["w1"], "sa": "ओम्", "iast": "om", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p2", "words": ["w2"], "sa": "सर्वे", "iast": "sarve", "morph": {"type": "subanta", "stem": {"sa": "सर्व", "iast": "sarva"}, "gender": "masculine", "case": "nominative", "number": "plural"}, "role": "kartā", "head": "p3"},
+  {"id": "p3", "words": ["w3"], "sa": "भवन्तु", "iast": "bhavantu", "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"}, "role": "kriyā", "head": null},
+  {"id": "p4", "words": ["w4"], "sa": "सुखिनः", "iast": "sukhinaḥ", "morph": {"type": "subanta", "stem": {"sa": "सुखिन्", "iast": "sukhin"}, "gender": "masculine", "case": "nominative", "number": "plural"}, "role": "viśeṣaṇa", "head": "p2"},
+  {"id": "p5", "words": ["w5"], "sa": "सर्वे", "iast": "sarve", "morph": {"type": "subanta", "stem": {"sa": "सर्व", "iast": "sarva"}, "gender": "masculine", "case": "nominative", "number": "plural"}, "role": "kartā", "head": "p6"},
+  {"id": "p6", "words": ["w6"], "sa": "सन्तु", "iast": "santu", "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"}, "role": "kriyā", "head": null},
+  {"id": "p7", "words": ["w7"], "sa": "निरामयाः", "iast": "nirāmayāḥ", "morph": {"type": "subanta", "stem": {"sa": "निरामय", "iast": "nirāmaya"}, "gender": "masculine", "case": "nominative", "number": "plural"}, "role": "viśeṣaṇa", "head": "p5"},
+  {"id": "p8", "words": ["w8"], "sa": "सर्वे", "iast": "sarve", "morph": {"type": "subanta", "stem": {"sa": "सर्व", "iast": "sarva"}, "gender": "masculine", "case": "nominative", "number": "plural"}, "role": "kartā", "head": "p10"},
+  {"id": "p9", "words": ["w9"], "sa": "भद्राणि", "iast": "bhadrāṇi", "morph": {"type": "subanta", "stem": {"sa": "भद्र", "iast": "bhadra"}, "gender": "neuter", "case": "accusative", "number": "plural"}, "role": "karma", "head": "p10"},
+  {"id": "p10", "words": ["w10"], "sa": "पश्यन्तु", "iast": "paśyantu", "morph": {"type": "tinanta", "dhatu": {"sa": "दृश्", "iast": "dṛś", "gana": 1}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"}, "role": "kriyā", "head": null},
+  {"id": "p11", "words": ["w11"], "sa": "मा", "iast": "mā", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p12", "words": ["w12"], "sa": "कश्चित्", "iast": "kaścit", "morph": {"type": "subanta", "stem": {"sa": "किम्", "iast": "kim"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "kartā", "head": "p14"},
+  {"id": "p13", "words": ["w13"], "sa": "दुःखभाक्", "iast": "duḥkhabhāk", "morph": {"type": "subanta", "stem": {"sa": "दुःखभाज्", "iast": "duḥkhabhāj"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "viśeṣaṇa", "head": "p12"},
+  {"id": "p14", "words": ["w14"], "sa": "भवेत्", "iast": "bhavet", "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"}, "role": "kriyā", "head": null},
+  {"id": "p15", "words": ["w15"], "sa": "ओम्", "iast": "om", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p16", "words": ["w16"], "sa": "शान्तिः", "iast": "śāntiḥ", "morph": {"type": "subanta", "stem": {"sa": "शान्ति", "iast": "śānti"}, "gender": "feminine", "case": "nominative", "number": "singular"}, "role": "kartā", "head": "x1"},
+  {"id": "p17", "words": ["w17"], "sa": "शान्तिः", "iast": "śāntiḥ", "morph": {"type": "subanta", "stem": {"sa": "शान्ति", "iast": "śānti"}, "gender": "feminine", "case": "nominative", "number": "singular"}, "role": "kartā", "head": "x1"},
+  {"id": "p18", "words": ["w18"], "sa": "शान्तिः", "iast": "śāntiḥ", "morph": {"type": "subanta", "stem": {"sa": "शान्ति", "iast": "śānti"}, "gender": "feminine", "case": "nominative", "number": "singular"}, "role": "kartā", "head": "x1"}
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "अस्तु",
+   "iast": "astu",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "may (there) be", "hi": "हो"}
+  }
+ ],
+ "anvaya": ["p1", "p2", "p4", "p3", "p5", "p7", "p6", "p8", "p9", "p10", "p11", "p12", "p13", "p14", "p15", "p16", "p17", "p18", "x1"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "Om."},
+     {"refs": ["w3"], "text": "May"},
+     {"refs": ["w2"], "text": "everyone"},
+     {"refs": ["w3"], "text": "be"},
+     {"refs": ["w4"], "text": "happy;"},
+     {"refs": ["w6"], "text": "may"},
+     {"refs": ["w5"], "text": "everyone"},
+     {"refs": ["w6"], "text": "stay"},
+     {"refs": ["w7"], "text": "free of sickness."}
+    ],
+    [
+     {"refs": ["w10"], "text": "May"},
+     {"refs": ["w8"], "text": "everyone"},
+     {"refs": ["w10"], "text": "look upon"},
+     {"refs": ["w9"], "text": "good things;"},
+     {"refs": ["w14"], "text": "may"},
+     {"refs": ["w11"], "text": "no"},
+     {"refs": ["w12"], "text": "one"},
+     {"refs": ["w14"], "text": "be"},
+     {"refs": ["w13"], "text": "a sharer in sorrow."}
+    ],
+    [
+     {"refs": ["w15"], "text": "Om."},
+     {"refs": ["x1"], "text": "May there be"},
+     {"refs": ["w16"], "text": "peace,"},
+     {"refs": ["w17"], "text": "peace,"},
+     {"refs": ["w18"], "text": "peace."}
+    ]
+   ],
+   "bhavartha": "Om. Let every one be happy, and let every one be free from illness. Let all of them see only what is good, and let not a single one be left with a share of sorrow. The wish leaves no one out. Om, peace, peace, peace."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "ॐ।"},
+     {"refs": ["w2"], "text": "सभी"},
+     {"refs": ["w4"], "text": "सुखी"},
+     {"refs": ["w3"], "text": "हों,"},
+     {"refs": ["w5"], "text": "सभी"},
+     {"refs": ["w7"], "text": "रोग से मुक्त"},
+     {"refs": ["w6"], "text": "रहें।"}
+    ],
+    [
+     {"refs": ["w8"], "text": "सभी"},
+     {"refs": ["w9"], "text": "शुभ बातें"},
+     {"refs": ["w10"], "text": "देखें,"},
+     {"refs": ["w12"], "text": "कोई भी"},
+     {"refs": ["w13"], "text": "दुःख का भागी"},
+     {"refs": ["w11"], "text": "न"},
+     {"refs": ["w14"], "text": "बने।"}
+    ],
+    [
+     {"refs": ["w15"], "text": "ॐ।"},
+     {"refs": ["w16"], "text": "शान्ति,"},
+     {"refs": ["w17"], "text": "शान्ति,"},
+     {"refs": ["w18"], "text": "शान्ति"},
+     {"refs": ["x1"], "text": "हो।"}
+    ]
+   ],
+   "bhavartha": "ॐ। हर कोई सुखी हो, और हर कोई रोग से मुक्त रहे। सबकी आँखों के सामने केवल शुभ ही आए, और एक भी व्यक्ति के हिस्से में दुःख न आए। इस कामना से कोई बाहर नहीं छूटता। ॐ, शान्ति, शान्ति, शान्ति।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w2", "w3", "w4"],
+   "kind": "variant",
+   "body": {
+    "en": "Where does this prayer come from? In some texts of the Garuḍa Purāṇa it is the very last blessing of the book on the departed (Pretakalpa): the sages have heard Sūta out and praised him, and the book ends by wishing the whole world well. There the opening reads *sarveṣāṃ maṅgalaṃ bhūyāt*, 'may there be good fortune for all'; the other three quarters are the same. The sung form opens *sarve bhavantu sukhinaḥ*, 'may all be happy'.",
+    "hi": "यह प्रार्थना कहाँ से आई? गरुड़ पुराण के कुछ पाठों में यह प्रेतकल्प का अन्तिम आशीर्वाद है: ऋषि सूत की कथा सुनकर उनकी प्रशंसा करते हैं, और ग्रन्थ पूरे जगत् की भलाई की कामना के साथ समाप्त होता है। वहाँ पहला चरण है *सर्वेषां मङ्गलं भूयात्*, 'सबका मंगल हो'; बाकी तीन चरण वही हैं। आज गाया जाने वाला रूप *सर्वे भवन्तु सुखिनः*, 'सब सुखी हों', से शुरू होता है।"
+   },
+   "citations": [
+    {"source": "garuda-purana", "locator": "Pretakalpa 35.51"},
+    {"source": "chaukhamba-garuda-purana-pretakalpa-35", "locator": "Pretakalpa 35, after v. 50 (p. ४०८), reading", "quote": "सर्वेषां मङ्गलं भूयात् सर्वे सन्तु निरामयाः ।"},
+    {"source": "chaukhamba-garuda-purana-pretakalpa-35", "locator": "Pretakalpa 35.50 (OCR)", "quote": "प्रशाशंसुस्तयान्योन्यं सूतं सर्वाथदर्डिनम्‌"},
+    {"source": "shlokam-sarve-bhavanthu-sukhinah", "locator": "single page, text", "quote": "ॐ सर्वे भवन्तु सुखिनः"},
+    {"source": "greenmesg-om-sarve-bhavantu-sukhinah", "locator": "single page, text", "quote": "ॐ सर्वे भवन्तु सुखिनः"},
+    {"source": "mantratips-sarve-bhavantu-sukhinah-hi", "locator": "मंत्र", "quote": "सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः ।"},
+    {"source": "bhaktibharat-om-sarve-bhavantu-sukhinaha", "locator": "Hindi page, text", "quote": "ॐ सर्वे भवन्तु सुखिनः ।"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a2",
+   "refs": ["w8", "w9", "w10"],
+   "kind": "context",
+   "body": {
+    "en": "Not only 'may all have good things', but 'may all *see* them'. The verb is seeing: may whatever meets anyone's eyes be *bhadra*, an old word for what is blessed, kind and fair. Of the four quarters, this is the one that never changed: the Garuḍa Purāṇa, the old Buddhist chants and a scribe's blessing of 1407 CE all have *sarve bhadrāṇi paśyantu*, word for word.",
+    "hi": "केवल 'सबको शुभ मिले' नहीं, बल्कि 'सब शुभ *देखें*'। क्रिया देखने की है: जो कुछ भी किसी की आँखों के सामने आए, वह *भद्र* हो, यानी मंगलमय, दयालु और सुन्दर। चारों चरणों में यही एक चरण कभी नहीं बदला: गरुड़ पुराण, पुराने बौद्ध मन्त्र और सन् १४०७ के एक लिपिक का आशीर्वाद, सबमें शब्दशः *सर्वे भद्राणि पश्यन्तु* है।"
+   },
+   "citations": [
+    {"source": "mw-drsh", "locator": "MW dṛś, p. 491", "quote": "to see, behold, look at, regard, consider"},
+    {"source": "mw-bhadra", "locator": "MW bhadra, p. 745", "quote": "good, gracious, friendly, kind"},
+    {"source": "garuda-purana", "locator": "Pretakalpa 35.51"},
+    {"source": "chaukhamba-garuda-purana-pretakalpa-35", "locator": "Pretakalpa 35, after v. 50 (p. ४०८), reading", "quote": "सर्वे भद्राणि पश्यन्तु मा कश्चिद् दुःखभाग्भवेत् ॥"},
+    {"source": "gretil-mahamayuri-vidyarajni", "locator": "Takubo p. 7", "quote": "sarve bhadrāṇi paśyantu mā kaścit pāpam āgamatu"},
+    {"source": "gretil-mahamantranusarini-3-16", "locator": "c.3.16", "quote": "sarve bhadrāṇi paśyantu mā kaścit pāpam āgamat"},
+    {"source": "sarup-nirukta-indices-uvata-colophon", "locator": "Introduction p. 72, colophon of ch. XL, reading", "quote": "सर्वे भद्राणि पश्यन्तु मा कश्चित्कष्टमाप्नुयात्"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a3",
+   "refs": ["w11", "w12", "w13", "w14"],
+   "kind": "context",
+   "body": {
+    "en": "This last quarter has worn other words. An old Buddhist chant against snake-bite first offers friendship to every snake and every creature, then wishes almost this very verse, ending *mā kaścit pāpam āgamat*, 'may no evil come to anyone'. A scribe finishing a manuscript in 1407 CE wrote *mā kaścit kaṣṭam āpnuyāt*, 'may no one meet hardship'. The words change; the wish stays: no one left out.",
+    "hi": "इस अन्तिम चरण के शब्द बदलते रहे हैं। साँप के डसने से रक्षा का एक पुराना बौद्ध मन्त्र पहले हर साँप और हर प्राणी के प्रति मैत्री प्रकट करता है, फिर लगभग यही श्लोक कहता है, पर अन्त में *मा कश्चित् पापम् आगमत्*, 'किसी पर कोई अनिष्ट न आए'। सन् १४०७ में एक पोथी की नकल पूरी करते हुए एक लिपिक ने लिखा *मा कश्चित् कष्टम् आप्नुयात्*, 'किसी को कष्ट न मिले'। शब्द बदले, कामना वही रही: कोई न छूटे।"
+   },
+   "citations": [
+    {"source": "gretil-mahamayuri-vidyarajni", "locator": "Takubo p. 7", "quote": "sarvanāgeṣu me maitrī ye nāgā jalaniśritāḥ"},
+    {"source": "gretil-mahamayuri-vidyarajni", "locator": "Takubo p. 7", "quote": "maitrīcittaṃ samotthāya karomi viṣadūṣaṇaṃ"},
+    {"source": "gretil-mahamantranusarini-3-16", "locator": "c.3.16", "quote": "sarve bhadrāṇi paśyantu mā kaścit pāpam āgamat"},
+    {"source": "gretil-bower-manuscript-vi-4", "locator": "part vi, fol. 4 recto, v. 16", "quote": "sarve satvāḥ sukho bhontu sarve bhontu anāmayā"},
+    {"source": "sarup-nirukta-indices-uvata-colophon", "locator": "Introduction p. 72, colophon of ch. XL, reading", "quote": "सर्वे भद्राणि पश्यन्तु मा कश्चित्कष्टमाप्नुयात्"},
+    {"source": "sarup-nirukta-indices-uvata-colophon", "locator": "Introduction p. 72", "quote": "The MS. is dated Sam. 1464 = 1407 A.D."}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a4",
+   "refs": ["w15", "w16", "w17", "w18"],
+   "kind": "context",
+   "body": {
+    "en": "This closing line, like the opening *Om*, belongs to how the prayer is sung, not to its old sources: the Garuḍa Purāṇa and the Buddhist chants stop after the fourth quarter. Peace is said three times. Tradition takes the three as a wish to turn away three kinds of pain, so a prayer that began with everyone's happiness ends by asking that every kind of trouble be stilled.",
+    "hi": "शुरू के *ॐ* की तरह यह अन्तिम पंक्ति भी प्रार्थना के गाए जाने वाले रूप का हिस्सा है, पुराने स्रोतों का नहीं: गरुड़ पुराण और बौद्ध मन्त्र चौथे चरण पर ही रुक जाते हैं। शान्ति तीन बार कही जाती है। परम्परा इन तीनों को तीन तरह के दुःखों को दूर करने की कामना मानती है; इस तरह सबके सुख से शुरू हुई प्रार्थना हर तरह की पीड़ा के शान्त होने की माँग पर पूरी होती है।"
+   },
+   "citations": [
+    {"source": "mw-shanti", "locator": "MW śānti, p. 1064", "quote": "may the three kinds of pain be averted!"},
+    {"source": "chaukhamba-garuda-purana-pretakalpa-35", "locator": "Pretakalpa 35, after v. 50 (p. ४०८), reading", "quote": "सर्वे भद्राणि पश्यन्तु मा कश्चिद् दुःखभाग्भवेत् ॥"},
+    {"source": "gretil-mahamayuri-vidyarajni", "locator": "Takubo p. 7", "quote": "maitrīcittaṃ samotthāya karomi viṣadūṣaṇaṃ"},
+    {"source": "shlokam-sarve-bhavanthu-sukhinah", "locator": "single page, text", "quote": "ॐ शान्तिः शान्तिः शान्तिः"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "ओम्", "iast": "om"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "The final m of om becomes ṃ before the s of sarve (next word): om + sarve → oṃ sarve.", "hi": "ओम् का अन्तिम 'म्' आगे के 'स' (सर्वे) के कारण अनुस्वार बन जाता है: ओम् + सर्वे → ॐ सर्वे।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "ओम्",
+     "iast": "om",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "ओम्", "iast": "om"},
+     "sense": {"dict": "mw", "headword": "om", "gloss": "a word of solemn affirmation and respectful assent"},
+     "meaning": {"en": "Om", "hi": "ॐ"}
+    }
+   ],
+   "meaning": {"en": "Om, the sacred syllable said before a prayer", "hi": "ॐ, प्रार्थना से पहले बोला जाने वाला पवित्र अक्षर"},
+   "confidence": "high",
+   "sources": ["mw-om", "shlokam-sarve-bhavanthu-sukhinah"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "सर्वे", "iast": "sarve"}],
+   "components": [
+    {
+     "sa": "सर्व",
+     "iast": "sarva",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+     "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+     "meaning": {"en": "all", "hi": "सब"}
+    }
+   ],
+   "meaning": {"en": "all, every one", "hi": "सभी, हर कोई"},
+   "confidence": "high",
+   "sources": ["mw-sarva", "shlokam-sarve-bhavanthu-sukhinah", "mantratips-sarve-bhavantu-sukhinah-hi"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "भवन्तु", "iast": "bhavantu"}],
+   "components": [
+    {
+     "sa": "भवन्तु",
+     "iast": "bhavantu",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to become, to be", "hi": "होना"}},
+     "sense": {"dict": "mw", "headword": "bhū", "gloss": "to become, be"},
+     "meaning": {"en": "may (they) be", "hi": "हों"}
+    }
+   ],
+   "meaning": {"en": "may (they, i.e. all) be", "hi": "(सब) हों"},
+   "confidence": "high",
+   "sources": ["mw-bhu", "shlokam-sarve-bhavanthu-sukhinah", "mantratips-sarve-bhavantu-sukhinah-hi"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "सुखिनः", "iast": "sukhinaḥ"}],
+   "components": [
+    {
+     "sa": "सुखिन्",
+     "iast": "sukhin",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "सुख", "iast": "sukha", "gloss": {"en": "happiness", "hi": "सुख"}},
+     "formation": "sukha + in ('having')",
+     "sense": {"dict": "mw", "headword": "sukhin", "gloss": "possessing or causing happiness or pleasure, happy, joyful"},
+     "meaning": {"en": "happy", "hi": "सुखी"}
+    }
+   ],
+   "meaning": {"en": "happy", "hi": "सुखी"},
+   "confidence": "high",
+   "sources": ["mw-sukhin", "shlokam-sarve-bhavanthu-sukhinah", "mantratips-sarve-bhavantu-sukhinah-hi"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "सर्वे", "iast": "sarve"}],
+   "components": [
+    {
+     "sa": "सर्व",
+     "iast": "sarva",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+     "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+     "meaning": {"en": "all", "hi": "सब"}
+    }
+   ],
+   "meaning": {"en": "all, every one", "hi": "सभी, हर कोई"},
+   "confidence": "high",
+   "sources": ["mw-sarva", "shlokam-sarve-bhavanthu-sukhinah", "mantratips-sarve-bhavantu-sukhinah-hi"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "सन्तु", "iast": "santu"}],
+   "components": [
+    {
+     "sa": "सन्तु",
+     "iast": "santu",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+     "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+     "meaning": {"en": "may (they) be", "hi": "रहें"}
+    }
+   ],
+   "meaning": {"en": "may (they, i.e. all) be", "hi": "(सब) रहें"},
+   "confidence": "high",
+   "sources": ["mw-as", "shlokam-sarve-bhavanthu-sukhinah", "mantratips-sarve-bhavantu-sukhinah-hi"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "निरामयाः", "iast": "nirāmayāḥ"}],
+   "components": [
+    {
+     "sa": "निस्",
+     "iast": "nis",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "निस्", "iast": "nis"},
+     "sense": {"dict": "mw", "headword": "nis", "gloss": "without, destitute of, free from"},
+     "meaning": {"en": "without", "hi": "रहित"}
+    },
+    {
+     "sa": "आमय",
+     "iast": "āmaya",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "आमय", "iast": "āmaya"},
+     "sense": {"dict": "mw", "headword": "āmaya", "gloss": "sickness, disease"},
+     "meaning": {"en": "illness", "hi": "रोग"}
+    }
+   ],
+   "meaning": {"en": "free from illness, healthy", "hi": "रोग से मुक्त, स्वस्थ"},
+   "aside": {
+    "en": "*Āmaya* is illness and *nir-* means 'without', so *nirāmaya* is someone with no illness at all: healthy and well.",
+    "hi": "*आमय* का अर्थ है रोग, और *निर्-* का अर्थ है 'बिना'; इसलिए *निरामय* वह है जिसे कोई रोग न हो: स्वस्थ और भला-चंगा।"
+   },
+   "notes": {
+    "en": "nis becomes nir before the vowel ā of āmaya. The word describes the people who have no illness, so it takes their form: 'all' (sarve) are nirāmayāḥ.",
+    "hi": "आमय के 'आ' से पहले निस् का रूप निर् हो जाता है। यह शब्द उन लोगों का वर्णन करता है जिन्हें रोग नहीं है, इसलिए उन्हीं (सर्वे) के रूप में आता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-niramaya", "mw-amaya", "mw-nis", "shlokam-sarve-bhavanthu-sukhinah", "mantratips-sarve-bhavantu-sukhinah-hi"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "सर्वे", "iast": "sarve"}],
+   "components": [
+    {
+     "sa": "सर्व",
+     "iast": "sarva",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+     "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+     "meaning": {"en": "all", "hi": "सब"}
+    }
+   ],
+   "meaning": {"en": "all, every one", "hi": "सभी, हर कोई"},
+   "confidence": "high",
+   "sources": ["mw-sarva", "shlokam-sarve-bhavanthu-sukhinah", "mantratips-sarve-bhavantu-sukhinah-hi"]
+  },
+  "w9": {
+   "padaccheda": [{"sa": "भद्राणि", "iast": "bhadrāṇi"}],
+   "components": [
+    {
+     "sa": "भद्र",
+     "iast": "bhadra",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "भद्र", "iast": "bhadra"},
+     "sense": {"dict": "mw", "headword": "bhadra", "gloss": "prosperity, happiness, health, welfare, good fortune"},
+     "meaning": {"en": "good", "hi": "शुभ"}
+    }
+   ],
+   "meaning": {"en": "good things, what is auspicious", "hi": "शुभ बातें, मंगल"},
+   "alternatives": [
+    {"reading": {"en": "what is spiritually uplifting", "hi": "आध्यात्मिक रूप से ऊँचा उठाने वाला"}, "note": "bhaktibharat's English line; looser than the word, which means good, blessed things in general (mw-bhadra)."}
+   ],
+   "confidence": "high",
+   "sources": ["mw-bhadra", "shlokam-sarve-bhavanthu-sukhinah", "mantratips-sarve-bhavantu-sukhinah-hi", "greenmesg-om-sarve-bhavantu-sukhinah"]
+  },
+  "w10": {
+   "padaccheda": [{"sa": "पश्यन्तु", "iast": "paśyantu"}],
+   "components": [
+    {
+     "sa": "पश्यन्तु",
+     "iast": "paśyantu",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "दृश्", "iast": "dṛś", "gana": 1, "gloss": {"en": "to see", "hi": "देखना"}},
+     "sense": {"dict": "mw", "headword": "dṛś", "gloss": "to see, behold, look at"},
+     "meaning": {"en": "may (they) see", "hi": "देखें"}
+    }
+   ],
+   "meaning": {"en": "may (they, i.e. all) see", "hi": "(सब) देखें"},
+   "notes": {
+    "en": "The root dṛś 'to see' takes the stem paśya- in the present and in wishes like this one.",
+    "hi": "दृश् (देखना) धातु वर्तमान और ऐसी कामनाओं में 'पश्य-' रूप लेती है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-drsh", "shlokam-sarve-bhavanthu-sukhinah", "mantratips-sarve-bhavantu-sukhinah-hi"]
+  },
+  "w11": {
+   "padaccheda": [{"sa": "मा", "iast": "mā"}],
+   "components": [
+    {
+     "sa": "मा",
+     "iast": "mā",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "मा", "iast": "mā"},
+     "sense": {"dict": "mw", "headword": "mā", "gloss": "not, that not, lest, would that not"},
+     "meaning": {"en": "not", "hi": "न"}
+    }
+   ],
+   "meaning": {"en": "not, may (it) not (be)", "hi": "न, ऐसा न हो"},
+   "notes": {
+    "en": "Here mā is the 'may it not' word that goes with a wish (bhavet), not the short form of 'me'. mā kaścit together means 'may no one'.",
+    "hi": "यहाँ मा 'ऐसा न हो' वाला निषेध है, जो कामना (भवेत्) के साथ आता है; यह 'मुझे' वाला मा नहीं है। मा कश्चित् मिलकर: 'कोई भी न'।"
+   },
+   "confidence": "high",
+   "sources": ["mw-ma", "shlokam-sarve-bhavanthu-sukhinah", "mantratips-sarve-bhavantu-sukhinah-hi"]
+  },
+  "w12": {
+   "padaccheda": [{"sa": "कः", "iast": "kaḥ"}, {"sa": "चित्", "iast": "cit"}],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "ḥ + c → śc",
+     "explanation": {"en": "The ḥ of kaḥ becomes ś before the c of cit: kaḥ + cit → kaścit.", "hi": "कः का विसर्ग आगे के 'च' (चित्) के कारण 'श्' बन जाता है: कः + चित् → कश्चित्।"}
+    },
+    {
+     "name": "jaśtva",
+     "rule": "t + d → d + d",
+     "explanation": {"en": "The final t of kaścit becomes d before the d of duḥkha (next word): kaścit + duḥkha → kaścidduḥkha.", "hi": "कश्चित् का अन्तिम 'त्' आगे के 'द' (दुःख) के कारण 'द्' बन जाता है: कश्चित् + दुःख → कश्चिद्दुःख।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "किम्",
+     "iast": "kim",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "किम्", "iast": "kim"},
+     "sense": {"dict": "mw", "headword": "kim", "gloss": "what?"},
+     "meaning": {"en": "who", "hi": "कौन"}
+    },
+    {
+     "sa": "चित्",
+     "iast": "cit",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "चित्", "iast": "cit"},
+     "sense": {"dict": "mw", "headword": "cid", "gloss": "used after interrogative pronouns and adverbs to render them indefinite"},
+     "meaning": {"en": "any", "hi": "भी"}
+    }
+   ],
+   "meaning": {"en": "anyone, any one person", "hi": "कोई भी"},
+   "notes": {
+    "en": "cit after the question word 'who' turns it into 'anyone'; with mā, 'not anyone', i.e. no one at all.",
+    "hi": "प्रश्नवाचक 'कौन' के बाद चित् लगकर अर्थ 'कोई भी' हो जाता है; मा के साथ 'कोई भी नहीं'।"
+   },
+   "confidence": "high",
+   "sources": ["mw-kim", "mw-cid", "shlokam-sarve-bhavanthu-sukhinah", "mantratips-sarve-bhavantu-sukhinah-hi"]
+  },
+  "w13": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "दुःख", "iast": "duḥkha"}, {"sa": "भाक्", "iast": "bhāk"}],
+   "sandhi": [
+    {
+     "name": "jaśtva",
+     "rule": "k + bh → g + bh",
+     "explanation": {"en": "The final k of duḥkhabhāk becomes g before the bh of bhavet (next word): duḥkhabhāk + bhavet → duḥkhabhāg bhavet.", "hi": "दुःखभाक् का अन्तिम 'क्' आगे के 'भ' (भवेत्) के कारण 'ग्' बन जाता है: दुःखभाक् + भवेत् → दुःखभाग्भवेत्।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "दुःख",
+     "iast": "duḥkha",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "दुःख", "iast": "duḥkha"},
+     "sense": {"dict": "mw", "headword": "duḥkha", "gloss": "uneasiness, pain, sorrow, trouble, difficulty"},
+     "meaning": {"en": "sorrow", "hi": "दुःख"}
+    },
+    {
+     "sa": "भाज्",
+     "iast": "bhāj",
+     "pos": "adjective",
+     "root": {"kind": "dhatu", "sa": "भज्", "iast": "bhaj", "gana": 1, "gloss": {"en": "to share", "hi": "भाग लेना"}},
+     "formation": "√bhaj + ṇvi (one who takes a share)",
+     "sense": {"dict": "mw", "headword": "bhāj", "gloss": "sharing or participating in"},
+     "meaning": {"en": "sharer", "hi": "भागी"}
+    }
+   ],
+   "meaning": {"en": "one who has a share in sorrow", "hi": "दुःख का भागी"},
+   "aside": {
+    "en": "*Bhāj* is one who gets a share. A *duḥkha-bhāj* is someone whose share in life includes sorrow; the prayer asks that no one's share hold any.",
+    "hi": "*भाज्* का अर्थ है हिस्सा पाने वाला। *दुःख-भाज्* वह है जिसके हिस्से में दुःख आया हो; प्रार्थना है कि किसी के हिस्से में दुःख न आए।"
+   },
+   "confidence": "high",
+   "sources": ["mw-duhkha", "mw-bhaj", "shlokam-sarve-bhavanthu-sukhinah", "mantratips-sarve-bhavantu-sukhinah-hi"]
+  },
+  "w14": {
+   "padaccheda": [{"sa": "भवेत्", "iast": "bhavet"}],
+   "components": [
+    {
+     "sa": "भवेत्",
+     "iast": "bhavet",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to become, be", "hi": "होना"}},
+     "sense": {"dict": "mw", "headword": "bhū", "gloss": "to become, be"},
+     "meaning": {"en": "may (he) become", "hi": "बने"}
+    }
+   ],
+   "meaning": {"en": "may (anyone) become", "hi": "(कोई) बने"},
+   "notes": {
+    "en": "A wish form of bhū; with mā in front it becomes 'may no one become'.",
+    "hi": "भू का कामना-रूप; आगे मा लगने से 'कोई न बने'।"
+   },
+   "confidence": "high",
+   "sources": ["mw-bhu", "mw-ma", "shlokam-sarve-bhavanthu-sukhinah", "mantratips-sarve-bhavantu-sukhinah-hi"]
+  },
+  "w15": {
+   "padaccheda": [{"sa": "ओम्", "iast": "om"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {"en": "The final m of om becomes ṃ before the ś of śāntiḥ (next word): om + śāntiḥ → oṃ śāntiḥ.", "hi": "ओम् का अन्तिम 'म्' आगे के 'श' (शान्तिः) के कारण अनुस्वार बन जाता है: ओम् + शान्तिः → ॐ शान्तिः।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "ओम्",
+     "iast": "om",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "ओम्", "iast": "om"},
+     "sense": {"dict": "mw", "headword": "om", "gloss": "a word of solemn affirmation and respectful assent"},
+     "meaning": {"en": "Om", "hi": "ॐ"}
+    }
+   ],
+   "meaning": {"en": "Om, the sacred syllable", "hi": "ॐ, पवित्र अक्षर"},
+   "confidence": "high",
+   "sources": ["mw-om", "shlokam-sarve-bhavanthu-sukhinah"]
+  },
+  "w16": {
+   "padaccheda": [{"sa": "शान्तिः", "iast": "śāntiḥ"}],
+   "components": [
+    {
+     "sa": "शान्ति",
+     "iast": "śānti",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "dhatu", "sa": "शम्", "iast": "śam", "gana": 4, "gloss": {"en": "to be calm", "hi": "शान्त होना"}},
+     "formation": "√śam + ktin (action noun)",
+     "sense": {"dict": "mw", "headword": "śānti", "gloss": "tranquillity, peace, quiet"},
+     "meaning": {"en": "peace", "hi": "शान्ति"}
+    }
+   ],
+   "meaning": {"en": "peace (may there be)", "hi": "शान्ति (हो)"},
+   "confidence": "high",
+   "sources": ["mw-shanti", "shlokam-sarve-bhavanthu-sukhinah", "mantratips-sarve-bhavantu-sukhinah-hi"]
+  },
+  "w17": {
+   "padaccheda": [{"sa": "शान्तिः", "iast": "śāntiḥ"}],
+   "components": [
+    {
+     "sa": "शान्ति",
+     "iast": "śānti",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "dhatu", "sa": "शम्", "iast": "śam", "gana": 4, "gloss": {"en": "to be calm", "hi": "शान्त होना"}},
+     "formation": "√śam + ktin (action noun)",
+     "sense": {"dict": "mw", "headword": "śānti", "gloss": "tranquillity, peace, quiet"},
+     "meaning": {"en": "peace", "hi": "शान्ति"}
+    }
+   ],
+   "meaning": {"en": "peace (may there be)", "hi": "शान्ति (हो)"},
+   "confidence": "high",
+   "sources": ["mw-shanti", "shlokam-sarve-bhavanthu-sukhinah", "mantratips-sarve-bhavantu-sukhinah-hi"]
+  },
+  "w18": {
+   "padaccheda": [{"sa": "शान्तिः", "iast": "śāntiḥ"}],
+   "components": [
+    {
+     "sa": "शान्ति",
+     "iast": "śānti",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "dhatu", "sa": "शम्", "iast": "śam", "gana": 4, "gloss": {"en": "to be calm", "hi": "शान्त होना"}},
+     "formation": "√śam + ktin (action noun)",
+     "sense": {"dict": "mw", "headword": "śānti", "gloss": "tranquillity, peace, quiet"},
+     "meaning": {"en": "peace", "hi": "शान्ति"}
+    }
+   ],
+   "meaning": {"en": "peace (may there be)", "hi": "शान्ति (हो)"},
+   "confidence": "high",
+   "sources": ["mw-shanti", "shlokam-sarve-bhavanthu-sukhinah", "mantratips-sarve-bhavantu-sukhinah-hi"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-13", "by": "ai", "action": "Drafted from evidence pack."}]
+ },
+ "_new_concepts": {
+  "welfare-of-all": {
+   "name": {"en": "Welfare of all", "hi": "सबका कल्याण"},
+   "description": {"en": "The wish that every being, without exception, be happy and well: the heart of this prayer, said four times over with sarve, 'all'.", "hi": "यह कामना कि हर प्राणी, बिना किसी अपवाद के, सुखी और स्वस्थ हो: इस प्रार्थना का मूल, जो 'सर्वे' (सब) शब्द से चार बार दोहराया जाता है।"}
+  },
+  "seeing-the-good": {
+   "name": {"en": "Seeing the good", "hi": "शुभ-दर्शन"},
+   "description": {"en": "The wish that what meets everyone's eyes be bhadra: good, blessed and kind.", "hi": "यह कामना कि सबकी आँखों के सामने जो आए वह भद्र हो: शुभ, मंगलमय और सुन्दर।"}
+  },
+  "threefold-peace": {
+   "name": {"en": "Threefold peace", "hi": "त्रिविध शान्ति"},
+   "description": {"en": "Śānti said three times at the close of a prayer, which tradition takes as turning away three kinds of pain.", "hi": "प्रार्थना के अन्त में तीन बार कही गई शान्ति, जिसे परम्परा तीन तरह के दुःखों को दूर करने वाली मानती है।"}
+  },
+  "closing-blessing": {
+   "name": {"en": "Closing blessing", "hi": "समापन-आशीर्वाद"},
+   "description": {"en": "A blessing for the whole world spoken at the end of a book, a reading or a rite, as this verse closes the Garuḍa Purāṇa's Pretakalpa.", "hi": "किसी ग्रन्थ, पाठ या अनुष्ठान के अन्त में पूरे जगत् के लिए दिया गया आशीर्वाद, जैसे यह श्लोक गरुड़ पुराण के प्रेतकल्प को पूरा करता है।"}
+  }
+ }
+}
