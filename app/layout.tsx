@@ -75,7 +75,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <span lang="sa" className="font-display text-2xl text-gold-text">
               स्तोत्रम्
             </span>
-            <span>Every word, note and translation is marked with its review status and cites its sources.</span>
+            <span>Every word, note and translation cites its sources.</span>
           </div>
         </footer>
         <RegisterServiceWorker />

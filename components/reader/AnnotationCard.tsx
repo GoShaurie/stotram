@@ -85,7 +85,7 @@ export function AnnotationCard({ verse, annotation: a, sources, lang, linkBase, 
             ))}
           </ul>
           <p className="mt-2 text-ink-faint">
-            {t.confidence}: {t.level[a.confidence]} · {t.status[verse.review.status]}
+            {t.confidence}: {t.level[a.confidence]}
           </p>
         </footer>
       )}

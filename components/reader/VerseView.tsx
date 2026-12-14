@@ -202,7 +202,6 @@ export function VerseView({
       <h2 id={`verse-${verse.number}-title`} className="text-sm font-bold uppercase tracking-[0.2em] text-ink-faint">
         {t.verse} {verse.number}
       </h2>
-      <StatusBadge status={verse.review.status} lang={lang} />
     </div>
   );
 
@@ -359,17 +358,4 @@ function phrases<W extends { id: string }>(words: W[], annotationOf: (id: string
     else out.push({ key: w.id, annotationId, words: [w] });
   }
   return out;
-}
-
-function StatusBadge({ status, lang }: { status: Verse["review"]["status"]; lang: Lang }) {
-  const reviewed = status === "reviewed" || status === "scholar_approved";
-  return (
-    <span
-      className={`rounded-full px-3 py-1 text-xs font-medium ${
-        reviewed ? "bg-deity/10 text-deity" : "bg-brand-soft text-brand"
-      } ${lang === "hi" ? "font-hindi" : ""}`}
-    >
-      {UI[lang].status[status]}
-    </span>
-  );
 }
