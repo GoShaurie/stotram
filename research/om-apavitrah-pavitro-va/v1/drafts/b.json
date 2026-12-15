@@ -1,0 +1,639 @@
+{
+ "id": "v1",
+ "number": 1,
+ "kind": "verse",
+ "meter": "anushtubh",
+ "concepts": ["purification-by-remembrance", "lotus-eyed-lord", "inner-outer-purity"],
+ "_new_concepts": {
+  "purification-by-remembrance": {
+   "name": {"en": "Purification by remembrance", "hi": "स्मरण से शुद्धि"},
+   "description": {
+    "en": "Simply calling the Lord to mind makes a person pure, whatever state they are in. It is why this verse is said before worship begins.",
+    "hi": "भगवान को केवल मन में लाने से व्यक्ति पवित्र हो जाता है, वह किसी भी दशा में हो। इसीलिए पूजा आरम्भ होने से पहले यह श्लोक बोला जाता है।"
+   }
+  },
+  "lotus-eyed-lord": {
+   "name": {"en": "The Lotus-eyed Lord", "hi": "कमलनयन भगवान"},
+   "description": {
+    "en": "Puṇḍarīkākṣa, 'the one whose eyes are lotuses', a name of Viṣṇu. Remembering Him by this name is the whole act the verse asks for.",
+    "hi": "पुण्डरीकाक्ष, 'जिनकी आँखें कमल हैं', विष्णु का एक नाम। इसी नाम से उनका स्मरण ही वह पूरा कर्म है जो यह श्लोक माँगता है।"
+   }
+  },
+  "inner-outer-purity": {
+   "name": {"en": "Inner and outer purity", "hi": "भीतरी और बाहरी पवित्रता"},
+   "description": {
+    "en": "Purity of the body and purity of the mind. Water reaches the first; the verse promises both to the one who remembers the Lord.",
+    "hi": "शरीर की पवित्रता और मन की पवित्रता। जल पहली तक पहुँचता है; यह श्लोक भगवान का स्मरण करने वाले को दोनों का वचन देता है।"
+   }
+  }
+ },
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "ॐ", "iast": "oṃ"},
+    {"id": "w2", "text": "अपवित्रः", "iast": "apavitraḥ"},
+    {"id": "w3", "text": "पवित्रो", "iast": "pavitro"},
+    {"id": "w4", "text": "वा", "iast": "vā"},
+    {"id": "w5", "text": "सर्वावस्थां", "iast": "sarvāvasthāṃ"},
+    {"id": "w6", "text": "गतोऽपि", "iast": "gato'pi"},
+    {"id": "w7", "text": "वा", "iast": "vā"}
+   ],
+   "end": "।",
+   "pada_count": 2,
+   "meter_irregular": "The opening Oṃ is recited before the verse and stands outside the meter; without it both pādas have 8 syllables. No scriptural witness has it; ritual manuals and recitation do."
+  },
+  {
+   "words": [
+    {"id": "w8", "text": "यः", "iast": "yaḥ"},
+    {"id": "w9", "text": "स्मरेत्", "iast": "smaret"},
+    {"id": "w10", "text": "पुण्डरीकाक्षं", "iast": "puṇḍarīkākṣaṃ"},
+    {"id": "w11", "text": "स", "iast": "sa"},
+    {"id": "w12", "text": "बाह्याभ्यन्तरः", "iast": "bāhyābhyantaraḥ"},
+    {"id": "w13", "text": "शुचिः", "iast": "śuciḥ"}
+   ],
+   "end": "॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {},
+ "padas": [
+  {"id": "p1", "words": ["w1"], "sa": "ओम्", "iast": "om", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "अपवित्रः",
+   "iast": "apavitraḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "अपवित्र", "iast": "apavitra"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p9"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "पवित्रः",
+   "iast": "pavitraḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "पवित्र", "iast": "pavitra"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p9"
+  },
+  {"id": "p4", "words": ["w4"], "sa": "वा", "iast": "vā", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p5",
+   "words": ["w5"],
+   "sa": "सर्वावस्थाम्",
+   "iast": "sarvāvasthām",
+   "morph": {"type": "subanta", "stem": {"sa": "सर्वावस्था", "iast": "sarvāvasthā"}, "gender": "feminine", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p6"
+  },
+  {
+   "id": "p6",
+   "words": ["w6"],
+   "sa": "गतः",
+   "iast": "gataḥ",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "गत", "iast": "gata"},
+    "gender": "masculine",
+    "case": "nominative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "गम्", "iast": "gam", "gana": 1}, "prefixes": [], "suffix": "kta"}
+   },
+   "role": "viśeṣaṇa",
+   "head": "p9"
+  },
+  {"id": "p7", "words": ["w6"], "sa": "अपि", "iast": "api", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {"id": "p8", "words": ["w7"], "sa": "वा", "iast": "vā", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+  {
+   "id": "p9",
+   "words": ["w8"],
+   "sa": "यः",
+   "iast": "yaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p10"
+  },
+  {
+   "id": "p10",
+   "words": ["w9"],
+   "sa": "स्मरेत्",
+   "iast": "smaret",
+   "morph": {
+    "type": "tinanta",
+    "dhatu": {"sa": "स्मृ", "iast": "smṛ", "gana": 1},
+    "prefixes": [],
+    "lakara": "vidhiliṅ",
+    "prayoga": "kartari",
+    "person": 3,
+    "number": "singular",
+    "pada": "parasmaipada"
+   },
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p11",
+   "words": ["w10"],
+   "sa": "पुण्डरीकाक्षम्",
+   "iast": "puṇḍarīkākṣam",
+   "morph": {"type": "subanta", "stem": {"sa": "पुण्डरीकाक्ष", "iast": "puṇḍarīkākṣa"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p10"
+  },
+  {
+   "id": "p12",
+   "words": ["w11"],
+   "sa": "सः",
+   "iast": "saḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x1"
+  },
+  {
+   "id": "p13",
+   "words": ["w12"],
+   "sa": "बाह्याभ्यन्तरः",
+   "iast": "bāhyābhyantaraḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "बाह्याभ्यन्तर", "iast": "bāhyābhyantara"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p14"
+  },
+  {
+   "id": "p14",
+   "words": ["w13"],
+   "sa": "शुचिः",
+   "iast": "śuciḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "शुचि", "iast": "śuci"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p12"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "भवति",
+   "iast": "bhavati",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "becomes, is", "hi": "हो जाता है"}
+  }
+ ],
+ "anvaya": ["p1", "p9", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p11", "p10", "p12", "p13", "p14", "x1"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "Om."},
+     {"refs": ["w4"], "text": "Whether"},
+     {"refs": ["w2"], "text": "impure"},
+     {"refs": ["w4"], "text": "or"},
+     {"refs": ["w3"], "text": "pure,"},
+     {"refs": ["w7"], "text": "or"},
+     {"refs": ["w6"], "text": "even having passed"},
+     {"refs": ["w5"], "text": "into any state at all,"}
+    ],
+    [
+     {"refs": ["w8"], "text": "whoever"},
+     {"refs": ["w9"], "text": "calls to mind"},
+     {"refs": ["w10"], "text": "the Lotus-eyed Lord, Viṣṇu,"},
+     {"refs": ["w11"], "text": "he"},
+     {"refs": ["x1"], "text": "becomes"},
+     {"refs": ["w13"], "text": "pure,"},
+     {"refs": ["w12"], "text": "outside and inside."}
+    ]
+   ],
+   "bhavartha": "Clean or unclean, in any state at all: whoever calls to mind Viṣṇu, the Lord whose eyes are like lotuses, is made pure, outside and inside alike. Remembering Him is itself the cleansing."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "ॐ।"},
+     {"refs": ["w4"], "text": "चाहे"},
+     {"refs": ["w2"], "text": "अपवित्र"},
+     {"refs": ["w4"], "text": "या"},
+     {"refs": ["w3"], "text": "पवित्र,"},
+     {"refs": ["w7"], "text": "अथवा"},
+     {"refs": ["w5"], "text": "किसी भी अवस्था को"},
+     {"refs": ["w6"], "text": "प्राप्त हुआ भी,"}
+    ],
+    [
+     {"refs": ["w8"], "text": "जो"},
+     {"refs": ["w10"], "text": "कमलनयन भगवान विष्णु का"},
+     {"refs": ["w9"], "text": "स्मरण करे,"},
+     {"refs": ["w11"], "text": "वह"},
+     {"refs": ["w12"], "text": "बाहर और भीतर से"},
+     {"refs": ["w13"], "text": "पवित्र"},
+     {"refs": ["x1"], "text": "हो जाता है।"}
+    ]
+   ],
+   "bhavartha": "शुद्ध हो या अशुद्ध, किसी भी दशा में हो: जो कमल-से नेत्रों वाले भगवान विष्णु का स्मरण करता है, वह बाहर और भीतर, दोनों ओर से पवित्र हो जाता है। उनका स्मरण ही अपने आप में शुद्धि है।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w2", "w3", "w4", "w5", "w6", "w7"],
+   "kind": "context",
+   "body": {
+    "en": "Why 'impure or pure'? In the Padma Purāṇa, Pārvatī asks Śiva how anyone can hold on in the harsh Kali age, caught up in family and money. His answer is the name of Hari, and a few verses before this one he says it plainly: clean or unclean, at any time, remembering the name sets a person free at once. So the verse shuts no one out. Whatever state you are in, the door is already open.",
+    "hi": "'अपवित्र हो या पवित्र' क्यों? पद्म पुराण में पार्वती शिव से पूछती हैं कि कठोर कलियुग में, परिवार और धन में उलझा मनुष्य कैसे टिके। शिव का उत्तर है हरि का नाम, और इस श्लोक से कुछ ही पहले वे साफ़ कहते हैं: शुद्ध हो या अशुद्ध, किसी भी समय, नाम का स्मरण मनुष्य को क्षण भर में मुक्त कर देता है। इसलिए यह श्लोक किसी को बाहर नहीं रखता। आप किसी भी दशा में हों, द्वार पहले से खुला है।"
+   },
+   "citations": [
+    {"source": "wikisource-padma-purana-5-80", "locator": "Pātālakhaṇḍa 80.1", "quote": "घोरे कलियुगे प्राप्ते विषयग्राहसंकुले ।"},
+    {"source": "wikisource-padma-purana-5-80", "locator": "Pātālakhaṇḍa 80.8", "quote": "अशुचिर्वा शुचिर्वापि सर्वकालेषु सर्वदा ।"},
+    {"source": "wikisource-padma-purana-5-80", "locator": "Pātālakhaṇḍa 80.12", "quote": "अपवित्रः पवित्रो वा सर्वावस्थां गतोऽपि वा ।"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a2",
+   "refs": ["w8", "w9", "w10"],
+   "kind": "context",
+   "body": {
+    "en": "This verse is a doorway. In the Garuḍa Purāṇa, Brahmā begins his teaching of the daily twilight prayer (*sandhyā*) with it, before any other mantra. The Brahmavaivarta Purāṇa gives the reason in the very next verse: whoever remembers Viṣṇu at the start, the middle or the end of a rite makes that rite complete. So the worshipper first calls the Lotus-eyed Lord to mind, and only then begins.",
+    "hi": "यह श्लोक एक द्वार है। गरुड पुराण में ब्रह्मा सन्ध्या-उपासना की विधि इसी श्लोक से आरम्भ करते हैं, किसी और मन्त्र से पहले। ब्रह्मवैवर्त पुराण ठीक अगले श्लोक में कारण बताता है: जो कर्म के आरम्भ, बीच या अन्त में विष्णु का स्मरण करता है, उसका कर्म पूरा हो जाता है। इसलिए उपासक पहले कमलनयन भगवान को मन में लाता है, और तभी पूजा शुरू करता है।"
+   },
+   "citations": [
+    {"source": "gretil-garuda-purana-1-217", "locator": "Garuḍa Purāṇa, Ācārakāṇḍa 217.1–2", "quote": "atha sandhyāvidhaṃ vakṣye dvijātīnāṃ samāsataḥ"},
+    {"source": "wikisource-brahmavaivarta-1-17", "locator": "Brahmakhaṇḍa 17.18", "quote": "कर्मारम्भे च मध्ये वा शेषे विष्णुं च यः स्मरेत्"},
+    {"source": "wikisource-brahmavaivarta-1-17", "locator": "Brahmakhaṇḍa 17.18", "quote": "परिपूर्णं तस्य कर्म वैदिकं च भवेद्द्विज"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a3",
+   "refs": ["w12", "w13"],
+   "kind": "theology",
+   "body": {
+    "en": "Water can wash the skin, but what washes the mind? The verse answers both at once: the one who remembers is pure *bāhya-abhyantara*, outside and inside. The Viṣṇudharma sets the same promise right after it: even someone stained by sins, if he keeps Viṣṇu in mind, is pure outside and in. Vaiṣṇava tradition files the verse under the bath of the mind, counted the highest of baths: remembrance reaches where water cannot.",
+    "hi": "पानी त्वचा धो सकता है, पर मन को क्या धोए? यह श्लोक दोनों का उत्तर एक साथ देता है: स्मरण करने वाला *बाह्य-अभ्यन्तर*, बाहर और भीतर, दोनों ओर से पवित्र है। विष्णुधर्म इसके ठीक बाद यही वचन दोहराता है: पापों से मैला व्यक्ति भी, यदि विष्णु का स्मरण करता रहे, तो बाहर-भीतर से शुद्ध है। वैष्णव परम्परा इस श्लोक को मानस-स्नान के अन्तर्गत रखती है, जिसे सब स्नानों में श्रेष्ठ माना गया है: स्मरण वहाँ पहुँचता है जहाँ पानी नहीं।"
+   },
+   "citations": [
+    {"source": "gretil-visnudharma-105", "locator": "Viṣṇudharma 105.70", "quote": "yaḥ smaret puṇḍarīkākṣaṃ__vdha_105.070 sa bāhyābhyantaraḥ śuciḥ"},
+    {"source": "gretil-visnudharma-105", "locator": "Viṣṇudharma 105.71", "quote": "tathāpi saṃsmaran viṣṇuṃ__vdha_105.071 sa bāhyābhyantaraḥ śuciḥ"},
+    {"source": "wikisource-haribhaktivilasa-3-47", "locator": "Haribhaktivilāsa 3.46–3.47", "quote": "स्नानानां मानसं स्नानं मन्व्आद्यैः परमं स्मृतम्"},
+    {"source": "mw-bahyabhyantara", "locator": "MW bāhyābhyantara, p. 731", "quote": "external and internal"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "ओम्", "iast": "om"}],
+   "components": [
+    {
+     "sa": "ओम्",
+     "iast": "om",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "ओम्", "iast": "om"},
+     "sense": {"dict": "mw", "headword": "om", "gloss": "a word of solemn affirmation and respectful assent"},
+     "meaning": {"en": "Om", "hi": "ॐ"}
+    }
+   ],
+   "meaning": {"en": "Om, the sacred syllable", "hi": "ॐ, पवित्र अक्षर"},
+   "aside": {
+    "en": "Said before the verse, as before most mantras. It is not counted in the verse's eight-syllable lines.",
+    "hi": "अधिकांश मन्त्रों की तरह यह श्लोक से पहले बोला जाता है। श्लोक के आठ-आठ अक्षरों वाले चरणों में इसकी गिनती नहीं होती।"
+   },
+   "confidence": "high",
+   "sources": ["mw-om", "shlokam-apavitra-pavitro", "greenmesg-om-apavitrah-pavitro-va"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "अपवित्रः", "iast": "apavitraḥ"}],
+   "components": [
+    {
+     "sa": "अ",
+     "iast": "a",
+     "pos": "indeclinable",
+     "meaning": {"en": "not", "hi": "नहीं"}
+    },
+    {
+     "sa": "पवित्र",
+     "iast": "pavitra",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "पवित्र", "iast": "pavitra"},
+     "sense": {"dict": "mw", "headword": "pavitra", "gloss": "purifying, averting evil, pure, holy"},
+     "meaning": {"en": "pure", "hi": "पवित्र"}
+    }
+   ],
+   "meaning": {"en": "impure (a person)", "hi": "अपवित्र (व्यक्ति)"},
+   "notes": {
+    "en": "a- 'not' + pavitra 'pure'. It describes the person the second line calls 'whoever' (yaḥ).",
+    "hi": "अ- 'नहीं' + पवित्र। यह उसी व्यक्ति का वर्णन है जिसे दूसरी पंक्ति 'जो' (यः) कहती है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-apavitra", "shlokam-apavitra-pavitro", "greenmesg-om-apavitrah-pavitro-va"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "पवित्रः", "iast": "pavitraḥ"}],
+   "sandhi": [
+    {
+     "name": "utva",
+     "rule": "aḥ + voiced consonant → o",
+     "explanation": {
+      "en": "The ending -aḥ of pavitraḥ becomes -o before the v of vā (next word): pavitraḥ + vā → pavitro vā.",
+      "hi": "पवित्रः का अन्त '-अः' आगे के 'व' (वा) से पहले '-ओ' बन जाता है: पवित्रः + वा → पवित्रो वा।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "पवित्र",
+     "iast": "pavitra",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "पवित्र", "iast": "pavitra"},
+     "sense": {"dict": "mw", "headword": "pavitra", "gloss": "purifying, averting evil, pure, holy"},
+     "meaning": {"en": "pure", "hi": "पवित्र"}
+    }
+   ],
+   "meaning": {"en": "pure (a person)", "hi": "पवित्र (व्यक्ति)"},
+   "confidence": "high",
+   "sources": ["mw-pavitra", "shlokam-apavitra-pavitro", "greenmesg-om-apavitrah-pavitro-va"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "वा", "iast": "vā"}],
+   "components": [{"sa": "वा", "iast": "vā", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "vā", "gloss": "or"}, "meaning": {"en": "or", "hi": "अथवा"}}],
+   "meaning": {"en": "or (whether … or)", "hi": "या (चाहे … या)"},
+   "notes": {
+    "en": "With the second vā at the end of the line it gives 'whether impure or pure, or …'.",
+    "hi": "पंक्ति के अन्त वाले दूसरे 'वा' के साथ मिलकर अर्थ बनता है: 'चाहे अपवित्र हो या पवित्र, या …'।"
+   },
+   "confidence": "high",
+   "sources": ["mw-va", "shlokam-apavitra-pavitro"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "अवस्थाम्", "iast": "avasthām"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + a → ā",
+     "explanation": {
+      "en": "Inside the word, the final a of sarva and the first a of avasthā merge into ā: sarva + avasthā → sarvāvasthā.",
+      "hi": "शब्द के भीतर सर्व का अन्तिम 'अ' और अवस्था का 'अ' मिलकर 'आ' बन जाते हैं: सर्व + अवस्था → सर्वावस्था।"
+     }
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m becomes ṃ before the g of gataḥ (next word): sarvāvasthām → sarvāvasthāṃ.",
+      "hi": "आगे के 'ग' (गतः) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: सर्वावस्थाम् → सर्वावस्थां।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "सर्व",
+     "iast": "sarva",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+     "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+     "meaning": {"en": "every", "hi": "हर"}
+    },
+    {
+     "sa": "अवस्था",
+     "iast": "avasthā",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "अवस्था", "iast": "avasthā"},
+     "sense": {"dict": "mw", "headword": "avasthā", "gloss": "state, condition, situation"},
+     "meaning": {"en": "state", "hi": "अवस्था"}
+    }
+   ],
+   "meaning": {"en": "(into) any state at all", "hi": "किसी भी अवस्था को"},
+   "literal": {"en": "every condition", "hi": "हर अवस्था"},
+   "notes": {
+    "en": "sarva 'every' + avasthā 'state'; the -ām ending marks the state one has passed into (with gataḥ). The Viṣṇudharma has the joined form sarvāvasthagataḥ, 'gone into every state', with the same sense.",
+    "hi": "सर्व 'हर' + अवस्था; '-आम्' अन्त बताता है कि व्यक्ति किस दशा में पहुँचा है (गतः के साथ)। विष्णुधर्म में जुड़ा रूप 'सर्वावस्थगतः' है, 'हर अवस्था को प्राप्त', अर्थ वही।"
+   },
+   "confidence": "high",
+   "sources": ["mw-sarvavastha", "mw-avastha", "mw-sarva", "shlokam-apavitra-pavitro", "gretil-visnudharma-105"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "गतः", "iast": "gataḥ"}, {"sa": "अपि", "iast": "api"}],
+   "sandhi": [
+    {
+     "name": "utva",
+     "rule": "aḥ + a → o + a",
+     "explanation": {
+      "en": "The ending -aḥ of gataḥ becomes -o before the a of api: gataḥ + api → gato api.",
+      "hi": "गतः का अन्त '-अः' आगे के 'अ' (अपि) से पहले '-ओ' बन जाता है: गतः + अपि → गतो अपि।"
+     }
+    },
+    {
+     "name": "pūrvarūpa",
+     "rule": "o + a → o'",
+     "explanation": {
+      "en": "The a of api then merges into the o before it, marked by the sign ऽ: gato + api → gato'pi.",
+      "hi": "फिर अपि का 'अ' पहले के 'ओ' में मिल जाता है, जिसे ऽ चिह्न दिखाता है: गतो + अपि → गतोऽपि।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "गत",
+     "iast": "gata",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "गम्", "iast": "gam", "gana": 1, "gloss": {"en": "to go", "hi": "जाना"}},
+     "formation": "√gam + kta (past participle)",
+     "sense": {"dict": "mw", "headword": "gata", "gloss": "gone to any state or condition, fallen into"},
+     "meaning": {"en": "come into", "hi": "प्राप्त"}
+    },
+    {
+     "sa": "अपि",
+     "iast": "api",
+     "pos": "indeclinable",
+     "sense": {"dict": "mw", "headword": "api", "gloss": "even, also, very"},
+     "meaning": {"en": "even", "hi": "भी"}
+    }
+   ],
+   "meaning": {"en": "even having passed (into)", "hi": "प्राप्त हुआ भी"},
+   "notes": {
+    "en": "gataḥ 'gone, come into' describes the same person as 'whoever' (yaḥ); api adds 'even': whatever state he has come to.",
+    "hi": "गतः 'गया हुआ, प्राप्त' उसी व्यक्ति का वर्णन है जिसे 'जो' (यः) कहा गया; अपि 'भी' जोड़ता है: वह किसी भी दशा को क्यों न पहुँचा हो।"
+   },
+   "confidence": "high",
+   "sources": ["mw-gata", "mw-gam", "mw-api", "shlokam-apavitra-pavitro"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "वा", "iast": "vā"}],
+   "components": [{"sa": "वा", "iast": "vā", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "vā", "gloss": "or"}, "meaning": {"en": "or", "hi": "अथवा"}}],
+   "meaning": {"en": "or", "hi": "अथवा"},
+   "confidence": "high",
+   "sources": ["mw-va", "shlokam-apavitra-pavitro"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "यः", "iast": "yaḥ"}],
+   "components": [
+    {
+     "sa": "यद्",
+     "iast": "yad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+     "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what, whichever, whatever"},
+     "meaning": {"en": "who", "hi": "जो"}
+    }
+   ],
+   "meaning": {"en": "whoever, i.e. any person at all", "hi": "जो (कोई भी), अर्थात् कोई भी व्यक्ति"},
+   "notes": {
+    "en": "'Whoever' opens a clause that 'he' (sa) answers: whoever remembers, he is pure.",
+    "hi": "'जो' एक वाक्यांश खोलता है जिसका उत्तर 'वह' (स) देता है: जो स्मरण करे, वह पवित्र है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-yas", "shlokam-apavitra-pavitro", "greenmesg-om-apavitrah-pavitro-va"]
+  },
+  "w9": {
+   "padaccheda": [{"sa": "स्मरेत्", "iast": "smaret"}],
+   "components": [
+    {
+     "sa": "स्मृ",
+     "iast": "smṛ",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "स्मृ", "iast": "smṛ", "gana": 1, "gloss": {"en": "to remember", "hi": "स्मरण करना"}},
+     "sense": {"dict": "mw", "headword": "smṛ", "gloss": "to remember, recollect, bear in mind, call to mind"},
+     "meaning": {"en": "remember", "hi": "स्मरण करना"}
+    }
+   ],
+   "meaning": {"en": "should call to mind, remembers", "hi": "स्मरण करे"},
+   "notes": {
+    "en": "The form says 'should / were to remember': any person who does it, at any time.",
+    "hi": "यह रूप 'स्मरण करे' का भाव देता है: कोई भी, कभी भी ऐसा करे।"
+   },
+   "confidence": "high",
+   "sources": ["mw-smr", "shlokam-apavitra-pavitro", "greenmesg-om-apavitrah-pavitro-va"]
+  },
+  "w10": {
+   "padaccheda": [{"sa": "पुण्डरीक", "iast": "puṇḍarīka"}, {"sa": "अक्षम्", "iast": "akṣam"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + a → ā",
+     "explanation": {
+      "en": "Inside the word, the final a of puṇḍarīka and the first a of akṣa merge into ā: puṇḍarīka + akṣa → puṇḍarīkākṣa.",
+      "hi": "शब्द के भीतर पुण्डरीक का अन्तिम 'अ' और अक्ष का 'अ' मिलकर 'आ' बन जाते हैं: पुण्डरीक + अक्ष → पुण्डरीकाक्ष।"
+     }
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m becomes ṃ before the s of sa (next word): puṇḍarīkākṣam → puṇḍarīkākṣaṃ.",
+      "hi": "आगे के 'स' (स) से पहले अन्तिम 'म्' अनुस्वार बन जाता है: पुण्डरीकाक्षम् → पुण्डरीकाक्षं।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "पुण्डरीक",
+     "iast": "puṇḍarīka",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "पुण्डरीक", "iast": "puṇḍarīka"},
+     "sense": {"dict": "mw", "headword": "puṇḍarīka", "gloss": "a lotus-flower (esp. a white lotus)"},
+     "meaning": {"en": "lotus", "hi": "कमल"}
+    },
+    {
+     "sa": "अक्ष",
+     "iast": "akṣa",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अक्ष", "iast": "akṣa"},
+     "sense": {"dict": "mw", "headword": "akṣa", "gloss": "[only ifc.] for akṣi, the eye"},
+     "meaning": {"en": "eye", "hi": "आँख"}
+    }
+   ],
+   "meaning": {"en": "the Lotus-eyed Lord, i.e. Viṣṇu", "hi": "कमलनयन भगवान को, अर्थात् विष्णु को"},
+   "literal": {"en": "(Him) whose eyes are lotuses", "hi": "(उनको) जिनकी आँखें कमल हैं"},
+   "epithet": true,
+   "aside": {
+    "en": "In many homes the verse is followed by puṇḍarīkākṣaḥ punātu, 'may the Lotus-eyed Lord purify (me)', while a little water is sprinkled over the body.",
+    "hi": "बहुत से घरों में इस श्लोक के बाद 'पुण्डरीकाक्षः पुनातु', 'कमलनयन भगवान (मुझे) पवित्र करें', कहकर शरीर पर थोड़ा जल छिड़का जाता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-pundarikaksha", "shlokam-apavitra-pavitro", "greenmesg-om-apavitrah-pavitro-va", "awgp-gayatri-upasana-pavitrikarana", "karmkandvidhi-pavitrikaran"]
+  },
+  "w11": {
+   "padaccheda": [{"sa": "सः", "iast": "saḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga-lopa",
+     "rule": "saḥ + consonant → sa",
+     "explanation": {
+      "en": "The word saḥ drops its final ḥ before a consonant (here the b of bāhya-): saḥ → sa.",
+      "hi": "सः का अन्तिम विसर्ग व्यंजन (यहाँ बाह्य का 'ब') से पहले लुप्त हो जाता है: सः → स।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "तद्",
+     "iast": "tad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+     "sense": {"dict": "mw", "headword": "tad", "gloss": "he, she, it, that (correlative of ya)"},
+     "meaning": {"en": "he", "hi": "वह"}
+    }
+   ],
+   "meaning": {"en": "he, i.e. the one who remembers", "hi": "वह, अर्थात् स्मरण करने वाला"},
+   "confidence": "high",
+   "sources": ["mw-tad", "shlokam-apavitra-pavitro", "greenmesg-om-apavitrah-pavitro-va"]
+  },
+  "w12": {
+   "padaccheda": [{"sa": "बाह्य", "iast": "bāhya"}, {"sa": "अभ्यन्तरः", "iast": "abhyantaraḥ"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + a → ā",
+     "explanation": {
+      "en": "Inside the word, the final a of bāhya and the first a of abhyantara merge into ā: bāhya + abhyantara → bāhyābhyantara.",
+      "hi": "शब्द के भीतर बाह्य का अन्तिम 'अ' और अभ्यन्तर का 'अ' मिलकर 'आ' बन जाते हैं: बाह्य + अभ्यन्तर → बाह्याभ्यन्तर।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "बाह्य",
+     "iast": "bāhya",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "बाह्य", "iast": "bāhya"},
+     "sense": {"dict": "mw", "headword": "bāhya", "gloss": "outer, exterior"},
+     "meaning": {"en": "outside", "hi": "बाहर"}
+    },
+    {
+     "sa": "अभ्यन्तर",
+     "iast": "abhyantara",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "अभ्यन्तर", "iast": "abhyantara"},
+     "sense": {"dict": "mw", "headword": "abhyantara", "gloss": "interior, being inside of"},
+     "meaning": {"en": "inside", "hi": "भीतर"}
+    }
+   ],
+   "meaning": {"en": "outside and inside (he, i.e. the one who remembers)", "hi": "बाहर और भीतर से (वह, अर्थात् स्मरण करने वाला)"},
+   "literal": {"en": "outer and inner", "hi": "बाहरी और भीतरी"},
+   "notes": {
+    "en": "Two words joined as a pair, 'outer and inner', describing the person: pure in body and in mind alike.",
+    "hi": "दो शब्द जोड़े के रूप में जुड़े हैं, 'बाहरी और भीतरी', जो व्यक्ति का वर्णन करते हैं: शरीर और मन, दोनों से पवित्र।"
+   },
+   "confidence": "high",
+   "sources": ["mw-bahyabhyantara", "mw-bahya", "mw-abhyantara", "shlokam-apavitra-pavitro", "greenmesg-om-apavitrah-pavitro-va"]
+  },
+  "w13": {
+   "padaccheda": [{"sa": "शुचिः", "iast": "śuciḥ"}],
+   "components": [
+    {
+     "sa": "शुचि",
+     "iast": "śuci",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "शुचि", "iast": "śuci"},
+     "sense": {"dict": "mw", "headword": "śuci", "gloss": "clear, clean, pure (lit. and fig.)"},
+     "meaning": {"en": "pure", "hi": "पवित्र"}
+    }
+   ],
+   "meaning": {"en": "pure (he, i.e. the one who remembers)", "hi": "पवित्र (वह, अर्थात् स्मरण करने वाला)"},
+   "confidence": "high",
+   "sources": ["mw-shuci", "shlokam-apavitra-pavitro", "greenmesg-om-apavitrah-pavitro-va"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-15", "by": "ai", "action": "Drafted from evidence pack."}]}
+}
