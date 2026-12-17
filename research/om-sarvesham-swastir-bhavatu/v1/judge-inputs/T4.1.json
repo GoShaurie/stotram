@@ -1,0 +1,642 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "om-sarvesham-swastir-bhavatu",
+  "title": {"sa": "ॐ सर्वेषां स्वस्तिर्भवतु", "iast": "Oṃ Sarveṣāṃ Svastir Bhavatu", "en": "Om Sarvesham Swastir Bhavatu", "hi": "ॐ सर्वेषां स्वस्तिर्भवतु"},
+  "sources": [
+   {
+    "id": "advaita-l-svasti-vs-svastih",
+    "name": "Advaita-L mailing list, thread \"[Advaita-l] svasti vs. svastiH\", 4 Nov 2021 (R. K. Dwivedula; Praveen R. Bhat; V. Subrahmanian)",
+    "kind": "commentary",
+    "url": "https://lists.advaita-vedanta.org/archives/advaita-l/2021-November/057759.html (opening post); replies 057760.html, 057761.html, 057763.html in the same folder"
+   },
+   {
+    "id": "bhaktibharat-om-sarvesham-svastir-bhavatu",
+    "name": "BhaktiBharat.com, \"ॐ सर्वेशां स्वस्तिर्भवतु मंत्र (Om Sarvesham Svastir Bhavatu)\", Hindi and English pages",
+    "kind": "translation",
+    "url": "https://www.bhaktibharat.com/mantra/om-sarvesham-svastir-bhavatu (Hindi); https://www.bhaktibharat.com/en/mantra/om-sarvesham-svastir-bhavatu (English)"
+   },
+   {
+    "id": "chaukhamba-garuda-purana-pretakalpa-35",
+    "name": "Garuḍapurāṇa, ed. Paṇḍit Rāmatej Pāṇḍey (Chaukhamba Vidyābhavan, Varanasi), archive.org item \"garudapurana\" (OCR text)",
+    "kind": "text",
+    "url": "https://archive.org/details/garudapurana/page/n435"
+   },
+   {
+    "id": "fpj-sarveshaam-swastir-bhavatu",
+    "name": "Free Press Journal, \"The Shanti Mantra 'Sarveshaam Swastir Bhavatu': NJ Reddy, YPV Sadhana\" (published 16 Apr 2021)",
+    "kind": "commentary",
+    "url": "https://www.freepressjournal.in/spirituality/the-shanti-mantra-sarveshaam-swastir-bhavatu-nj-reddy-ypv-sadhana"
+   },
+   {
+    "id": "greenmesg-om-sarvesham-swastirbhavatu",
+    "name": "Green Message (greenmesg.org), \"Om Sarveshaam Svastirbhavatu\" (Stotras › Vedas, Shanti Mantras)",
+    "kind": "translation",
+    "url": "https://greenmesg.org/stotras/vedas/om_sarvesham_swastirbhavatu.php"
+   },
+   {
+    "id": "gretil-brhadaranyaka-svasti-absent",
+    "name": "Bṛhadāraṇyaka Upaniṣad (Kāṇva recension) with Śaṅkara's bhāṣya, GRETIL e-text",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bRhadAraNyakopaniSadkANva-recension-comm.txt"
+   },
+   {
+    "id": "path2yoga-sivananda-closing-prayers",
+    "name": "Path2Yoga, \"Sivananda Yoga Opening and Closing Prayers\" (2014)",
+    "kind": "translation",
+    "url": "https://www.path2yoga.net/2014/06/sivananda-yoga-opening-and-closing-prayers.html"
+   },
+   {
+    "id": "sanskritdocuments-shaantipaatha",
+    "name": "sanskritdocuments.org, \"शान्तिपाठः\" (Shantipatha: the Vedic/Upaniṣadic śānti-pāṭhas, sasvara and plain)",
+    "kind": "text",
+    "url": "https://sanskritdocuments.org/doc_veda/shaantipaatha.html"
+   },
+   {
+    "id": "shlokam-sarvesham-svasthirbhavathu",
+    "name": "Shlokam.org, \"Sarvesham Svasthirbhavathu – Sanskrit lyrics with English meaning\" (Shlokas › Shanti)",
+    "kind": "translation",
+    "url": "https://shlokam.org/shloka/sarvesham-svasthirbhavathu.htm"
+   },
+   {
+    "id": "wikipedia-shanti-mantras-puranas",
+    "name": "Wikipedia (English), \"Shanti Mantras\", section \"Puranas\" (raw wikitext)",
+    "kind": "translation",
+    "url": "https://en.wikipedia.org/w/index.php?title=Shanti_Mantras&action=raw"
+   },
+   {
+    "id": "mw-mangala",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'maṅgala' (SLP1 key: maNgala)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=maNgala"
+   },
+   {
+    "id": "mw-purna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pūrṇa' (SLP1 key: pUrRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pUrRa"
+   },
+   {
+    "id": "mw-shanti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śānti' (SLP1 key: SAnti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SAnti"
+   },
+   {
+    "id": "mw-svasti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'svasti' (SLP1 key: svasti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=svasti"
+   },
+   {
+    "id": "mw-bhu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhū' (SLP1 key: BU)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BU"
+   },
+   {
+    "id": "mw-om",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'om' (SLP1 key: om)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=om"
+   },
+   {
+    "id": "mw-sarva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sarva' (SLP1 key: sarva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sarva"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v1",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "ॐ", "iast": "oṃ"}, {"id": "w2", "text": "सर्वेषां", "iast": "sarveṣāṃ"}, {"id": "w3", "text": "स्वस्तिर्", "iast": "svastir"}, {"id": "w4", "text": "भवतु", "iast": "bhavatu"}],
+    "end": "।"
+   },
+   {"words": [{"id": "w5", "text": "सर्वेषां", "iast": "sarveṣāṃ"}, {"id": "w6", "text": "शान्तिर्", "iast": "śāntir"}, {"id": "w7", "text": "भवतु", "iast": "bhavatu"}], "end": "।"},
+   {"words": [{"id": "w8", "text": "सर्वेषां", "iast": "sarveṣāṃ"}, {"id": "w9", "text": "पूर्णं", "iast": "pūrṇaṃ"}, {"id": "w10", "text": "भवतु", "iast": "bhavatu"}], "end": "।"},
+   {"words": [{"id": "w11", "text": "सर्वेषां", "iast": "sarveṣāṃ"}, {"id": "w12", "text": "मङ्गलं", "iast": "maṅgalaṃ"}, {"id": "w13", "text": "भवतु", "iast": "bhavatu"}], "end": "।"},
+   {
+    "words": [{"id": "w14", "text": "ॐ", "iast": "oṃ"}, {"id": "w15", "text": "शान्तिः", "iast": "śāntiḥ"}, {"id": "w16", "text": "शान्तिः", "iast": "śāntiḥ"}, {"id": "w17", "text": "शान्तिः", "iast": "śāntiḥ"}],
+    "end": "॥"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "ओम्", "iast": "om"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + s → ṃ + s",
+      "explanation": {
+       "en": "The final m of om is said as ṃ before the s of sarveṣām (next word): om + sarveṣām → oṃ sarveṣāṃ.",
+       "hi": "ओम् का अन्तिम 'म्' आगे के 'स' (सर्वेषाम्) से पहले अनुस्वार बन जाता है: ओम् + सर्वेषाम् → ॐ सर्वेषां।"
+      }
+     }
+    ],
+    "meaning": {"en": "Om, the sacred syllable said before the prayer", "hi": "ॐ, प्रार्थना से पहले बोला जाने वाला पवित्र अक्षर"},
+    "confidence": "high",
+    "sources": ["mw-om", "shlokam-sarvesham-svasthirbhavathu", "fpj-sarveshaam-swastir-bhavatu"],
+    "same_as": "gayatri-mantra/v1/w1"
+   },
+   "w2": {
+    "padaccheda": [{"sa": "सर्वेषाम्", "iast": "sarveṣām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + s → ṃ + s",
+      "explanation": {
+       "en": "The final m of sarveṣām becomes ṃ before the s of svastiḥ (next word): sarveṣām + svastiḥ → sarveṣāṃ svastir.",
+       "hi": "सर्वेषाम् का अन्तिम 'म्' आगे के 'स' (स्वस्तिः) से पहले अनुस्वार बन जाता है: सर्वेषाम् + स्वस्तिः → सर्वेषां स्वस्तिर्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     }
+    ],
+    "meaning": {"en": "for all, of everyone", "hi": "सबका, सबके लिए"},
+    "aside": {
+     "en": "Said four times, *sarveṣām* leaves no one out. The *-eṣām* ending means 'of all' or 'for all': every being, without exception.",
+     "hi": "चार बार दोहराया गया *सर्वेषाम्* किसी को बाहर नहीं छोड़ता। *-एषाम्* अन्त का अर्थ है 'सबका' या 'सबके लिए': हर प्राणी, बिना किसी अपवाद के।"
+    },
+    "confidence": "high",
+    "sources": ["mw-sarva", "shlokam-sarvesham-svasthirbhavathu", "fpj-sarveshaam-swastir-bhavatu"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "स्वस्तिः", "iast": "svastiḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "iḥ + bh → ir + bh",
+      "explanation": {
+       "en": "The final ḥ of svastiḥ becomes r before the voiced bh of bhavatu (next word): svastiḥ + bhavatu → svastir bhavatu.",
+       "hi": "स्वस्तिः का विसर्ग आगे के घोष 'भ' (भवतु) से पहले 'र्' बन जाता है: स्वस्तिः + भवतु → स्वस्तिर्भवतु।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "स्वस्ति",
+      "iast": "svasti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "स्वस्ति", "iast": "svasti"},
+      "sense": {"dict": "mw", "headword": "svasti", "gloss": "well-being, fortune, luck, success, prosperity"},
+      "meaning": {"en": "well-being", "hi": "कल्याण"}
+     }
+    ],
+    "meaning": {"en": "well-being", "hi": "कल्याण, भलाई"},
+    "notes": {
+     "en": "svasti also exists as an undeclined word ('well! hail!'), which would give svasti bhavatu. The prayer has the declined noun svastiḥ, which is why the r appears; the Vedic svastir mānuṣebhyaḥ uses the same form.",
+     "hi": "स्वस्ति एक अव्यय भी है ('भला हो!'), जिससे 'स्वस्ति भवतु' बनता। प्रार्थना में संज्ञा स्वस्तिः है, इसी से 'र्' आता है; वैदिक 'स्वस्तिर्मानुषेभ्यः' में भी यही रूप है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-svasti", "advaita-l-svasti-vs-svastih", "shlokam-sarvesham-svasthirbhavathu", "sanskritdocuments-shaantipaatha"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "भवतु", "iast": "bhavatu"}],
+    "components": [
+     {
+      "sa": "भवतु",
+      "iast": "bhavatu",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}},
+      "formation": "loṭ, 3rd person singular (a wish: 'may it be')",
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "to become, be"},
+      "meaning": {"en": "may (it) be", "hi": "हो"}
+     }
+    ],
+    "meaning": {"en": "may (well-being) be", "hi": "(कल्याण) हो"},
+    "confidence": "high",
+    "sources": ["mw-bhu", "shlokam-sarvesham-svasthirbhavathu", "fpj-sarveshaam-swastir-bhavatu"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "सर्वेषाम्", "iast": "sarveṣām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + ś → ṃ + ś",
+      "explanation": {
+       "en": "The final m of sarveṣām becomes ṃ before the ś of śāntiḥ (next word): sarveṣām + śāntiḥ → sarveṣāṃ śāntir.",
+       "hi": "सर्वेषाम् का अन्तिम 'म्' आगे के 'श' (शान्तिः) से पहले अनुस्वार बन जाता है: सर्वेषाम् + शान्तिः → सर्वेषां शान्तिर्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     }
+    ],
+    "meaning": {"en": "for all, of everyone", "hi": "सबको, सबके लिए"},
+    "confidence": "high",
+    "sources": ["mw-sarva", "shlokam-sarvesham-svasthirbhavathu", "fpj-sarveshaam-swastir-bhavatu"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "शान्तिः", "iast": "śāntiḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga",
+      "rule": "iḥ + bh → ir + bh",
+      "explanation": {
+       "en": "The final ḥ of śāntiḥ becomes r before the voiced bh of bhavatu (next word): śāntiḥ + bhavatu → śāntir bhavatu.",
+       "hi": "शान्तिः का विसर्ग आगे के घोष 'भ' (भवतु) से पहले 'र्' बन जाता है: शान्तिः + भवतु → शान्तिर्भवतु।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "शान्ति",
+      "iast": "śānti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "dhatu", "sa": "शम्", "iast": "śam", "gana": 4, "gloss": {"en": "to be calm", "hi": "शान्त होना"}},
+      "formation": "√śam + ktin (action noun)",
+      "sense": {"dict": "mw", "headword": "śānti", "gloss": "tranquillity, peace, quiet"},
+      "meaning": {"en": "peace", "hi": "शान्ति"}
+     }
+    ],
+    "meaning": {"en": "peace", "hi": "शान्ति"},
+    "confidence": "high",
+    "sources": ["mw-shanti", "shlokam-sarvesham-svasthirbhavathu", "fpj-sarveshaam-swastir-bhavatu"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "भवतु", "iast": "bhavatu"}],
+    "components": [
+     {
+      "sa": "भवतु",
+      "iast": "bhavatu",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}},
+      "formation": "loṭ, 3rd person singular (a wish: 'may it be')",
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "to become, be"},
+      "meaning": {"en": "may (it) be", "hi": "हो"}
+     }
+    ],
+    "meaning": {"en": "may (peace) be", "hi": "(शान्ति) मिले, हो"},
+    "confidence": "high",
+    "sources": ["mw-bhu", "shlokam-sarvesham-svasthirbhavathu", "fpj-sarveshaam-swastir-bhavatu"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "सर्वेषाम्", "iast": "sarveṣām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + p → ṃ + p",
+      "explanation": {
+       "en": "The final m of sarveṣām becomes ṃ before the p of pūrṇam (next word): sarveṣām + pūrṇam → sarveṣāṃ pūrṇaṃ.",
+       "hi": "सर्वेषाम् का अन्तिम 'म्' आगे के 'प' (पूर्णम्) से पहले अनुस्वार बन जाता है: सर्वेषाम् + पूर्णम् → सर्वेषां पूर्णं।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     }
+    ],
+    "meaning": {"en": "for all, of everyone", "hi": "सबको, सबके लिए"},
+    "confidence": "high",
+    "sources": ["mw-sarva", "shlokam-sarvesham-svasthirbhavathu", "fpj-sarveshaam-swastir-bhavatu"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "पूर्णम्", "iast": "pūrṇam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + bh → ṃ + bh",
+      "explanation": {
+       "en": "The final m of pūrṇam becomes ṃ before the bh of bhavatu (next word): pūrṇam + bhavatu → pūrṇaṃ bhavatu.",
+       "hi": "पूर्णम् का अन्तिम 'म्' आगे के 'भ' (भवतु) से पहले अनुस्वार बन जाता है: पूर्णम् + भवतु → पूर्णं भवतु।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पूर्ण",
+      "iast": "pūrṇa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "पूर्ण", "iast": "pūrṇa"},
+      "sense": {"dict": "mw", "headword": "pūrṇa", "gloss": "fulness, plenty, abundance"},
+      "meaning": {"en": "fullness", "hi": "पूर्णता"}
+     }
+    ],
+    "meaning": {"en": "fullness, being whole and lacking nothing", "hi": "पूर्णता, भरा-पूरा होना"},
+    "confidence": "high",
+    "sources": ["mw-purna", "shlokam-sarvesham-svasthirbhavathu", "fpj-sarveshaam-swastir-bhavatu", "path2yoga-sivananda-closing-prayers"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "भवतु", "iast": "bhavatu"}],
+    "components": [
+     {
+      "sa": "भवतु",
+      "iast": "bhavatu",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}},
+      "formation": "loṭ, 3rd person singular (a wish: 'may it be')",
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "to become, be"},
+      "meaning": {"en": "may (it) be", "hi": "हो"}
+     }
+    ],
+    "meaning": {"en": "may (fullness) be", "hi": "(पूर्णता) प्राप्त हो"},
+    "confidence": "high",
+    "sources": ["mw-bhu", "shlokam-sarvesham-svasthirbhavathu", "fpj-sarveshaam-swastir-bhavatu"]
+   },
+   "w11": {
+    "padaccheda": [{"sa": "सर्वेषाम्", "iast": "sarveṣām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + m → ṃ + m",
+      "explanation": {
+       "en": "The final m of sarveṣām is written ṃ before the m of maṅgalam (next word): sarveṣām + maṅgalam → sarveṣāṃ maṅgalaṃ.",
+       "hi": "सर्वेषाम् का अन्तिम 'म्' आगे के 'म' (मङ्गलम्) से पहले अनुस्वार लिखा जाता है: सर्वेषाम् + मङ्गलम् → सर्वेषां मङ्गलं।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     }
+    ],
+    "meaning": {"en": "for all, of everyone", "hi": "सबका, सबके लिए"},
+    "confidence": "high",
+    "sources": ["mw-sarva", "shlokam-sarvesham-svasthirbhavathu", "fpj-sarveshaam-swastir-bhavatu"]
+   },
+   "w12": {
+    "padaccheda": [{"sa": "मङ्गलम्", "iast": "maṅgalam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + bh → ṃ + bh",
+      "explanation": {
+       "en": "The final m of maṅgalam becomes ṃ before the bh of bhavatu (next word): maṅgalam + bhavatu → maṅgalaṃ bhavatu.",
+       "hi": "मङ्गलम् का अन्तिम 'म्' आगे के 'भ' (भवतु) से पहले अनुस्वार बन जाता है: मङ्गलम् + भवतु → मङ्गलं भवतु।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "मङ्गल",
+      "iast": "maṅgala",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "मङ्गल", "iast": "maṅgala"},
+      "sense": {"dict": "mw", "headword": "maṅgala", "gloss": "happiness, felicity, welfare, bliss"},
+      "meaning": {"en": "good fortune", "hi": "मंगल"}
+     }
+    ],
+    "meaning": {"en": "good fortune, all that is lucky and good", "hi": "मंगल, सब कुछ शुभ"},
+    "confidence": "high",
+    "sources": ["mw-mangala", "shlokam-sarvesham-svasthirbhavathu", "fpj-sarveshaam-swastir-bhavatu", "chaukhamba-garuda-purana-pretakalpa-35"]
+   },
+   "w13": {
+    "padaccheda": [{"sa": "भवतु", "iast": "bhavatu"}],
+    "components": [
+     {
+      "sa": "भवतु",
+      "iast": "bhavatu",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}},
+      "formation": "loṭ, 3rd person singular (a wish: 'may it be')",
+      "sense": {"dict": "mw", "headword": "bhū", "gloss": "to become, be"},
+      "meaning": {"en": "may (it) be", "hi": "हो"}
+     }
+    ],
+    "meaning": {"en": "may (good fortune) be", "hi": "(मंगल) हो"},
+    "confidence": "high",
+    "sources": ["mw-bhu", "shlokam-sarvesham-svasthirbhavathu", "fpj-sarveshaam-swastir-bhavatu"]
+   },
+   "w14": {
+    "padaccheda": [{"sa": "ओम्", "iast": "om"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + ś → ṃ + ś",
+      "explanation": {
+       "en": "The final m of om is said as ṃ before the ś of śāntiḥ (next word): om + śāntiḥ → oṃ śāntiḥ.",
+       "hi": "ओम् का अन्तिम 'म्' आगे के 'श' (शान्तिः) से पहले अनुस्वार बन जाता है: ओम् + शान्तिः → ॐ शान्तिः।"
+      }
+     }
+    ],
+    "meaning": {"en": "Om, the sacred syllable that opens the closing words of peace", "hi": "ॐ, पवित्र अक्षर, जिससे शान्ति के समापन-वचन आरम्भ होते हैं"},
+    "confidence": "high",
+    "sources": ["mw-om", "shlokam-sarvesham-svasthirbhavathu", "sanskritdocuments-shaantipaatha"],
+    "same_as": "gayatri-mantra/v1/w1"
+   },
+   "w15": {
+    "padaccheda": [{"sa": "शान्तिः", "iast": "śāntiḥ"}],
+    "meaning": {"en": "peace (may there be)", "hi": "शान्ति (हो)"},
+    "confidence": "high",
+    "sources": ["mw-shanti", "shlokam-sarvesham-svasthirbhavathu", "sanskritdocuments-shaantipaatha"],
+    "same_as": "om-dyauh-shanti/v1/w4"
+   },
+   "w16": {
+    "padaccheda": [{"sa": "शान्तिः", "iast": "śāntiḥ"}],
+    "meaning": {"en": "peace (may there be), said a second time", "hi": "शान्ति (हो), दूसरी बार"},
+    "confidence": "high",
+    "sources": ["mw-shanti", "shlokam-sarvesham-svasthirbhavathu", "sanskritdocuments-shaantipaatha"],
+    "same_as": "om-dyauh-shanti/v1/w4"
+   },
+   "w17": {
+    "padaccheda": [{"sa": "शान्तिः", "iast": "śāntiḥ"}],
+    "meaning": {"en": "peace (may there be), said a third time", "hi": "शान्ति (हो), तीसरी बार"},
+    "confidence": "high",
+    "sources": ["mw-shanti", "shlokam-sarvesham-svasthirbhavathu", "sanskritdocuments-shaantipaatha"],
+    "same_as": "om-dyauh-shanti/v1/w4"
+   }
+  },
+  "padas": [
+   {"id": "p1", "words": ["w1"], "sa": "ओम्", "iast": "om", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "सर्वेषाम्",
+    "iast": "sarveṣām",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्व", "iast": "sarva"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+    "role": "sambandha",
+    "head": "p3"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "स्वस्तिः",
+    "iast": "svastiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "स्वस्ति", "iast": "svasti"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p4"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "भवतु",
+    "iast": "bhavatu",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "सर्वेषाम्",
+    "iast": "sarveṣām",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्व", "iast": "sarva"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+    "role": "sambandha",
+    "head": "p6"
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "शान्तिः",
+    "iast": "śāntiḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "शान्ति", "iast": "śānti"},
+     "gender": "feminine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "शम्", "iast": "śam", "gana": 4}, "prefixes": [], "suffix": "ktin"}
+    },
+    "role": "kartā",
+    "head": "p7"
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "भवतु",
+    "iast": "bhavatu",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "सर्वेषाम्",
+    "iast": "sarveṣām",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्व", "iast": "sarva"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+    "role": "sambandha",
+    "head": "p9"
+   },
+   {
+    "id": "p9",
+    "words": ["w9"],
+    "sa": "पूर्णम्",
+    "iast": "pūrṇam",
+    "morph": {"type": "subanta", "stem": {"sa": "पूर्ण", "iast": "pūrṇa"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p10"
+   },
+   {
+    "id": "p10",
+    "words": ["w10"],
+    "sa": "भवतु",
+    "iast": "bhavatu",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p11",
+    "words": ["w11"],
+    "sa": "सर्वेषाम्",
+    "iast": "sarveṣām",
+    "morph": {"type": "subanta", "stem": {"sa": "सर्व", "iast": "sarva"}, "gender": "masculine", "case": "genitive", "number": "plural"},
+    "role": "sambandha",
+    "head": "p12"
+   },
+   {
+    "id": "p12",
+    "words": ["w12"],
+    "sa": "मङ्गलम्",
+    "iast": "maṅgalam",
+    "morph": {"type": "subanta", "stem": {"sa": "मङ्गल", "iast": "maṅgala"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p13"
+   },
+   {
+    "id": "p13",
+    "words": ["w13"],
+    "sa": "भवतु",
+    "iast": "bhavatu",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {"id": "p14", "words": ["w14"], "sa": "ओम्", "iast": "om", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p15",
+    "words": ["w15"],
+    "sa": "शान्तिः",
+    "iast": "śāntiḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "शान्ति", "iast": "śānti"},
+     "gender": "feminine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "शम्", "iast": "śam", "gana": 4}, "prefixes": [], "suffix": "ktin"}
+    },
+    "role": "kartā",
+    "head": "x1"
+   },
+   {
+    "id": "p16",
+    "words": ["w16"],
+    "sa": "शान्तिः",
+    "iast": "śāntiḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "शान्ति", "iast": "śānti"},
+     "gender": "feminine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "शम्", "iast": "śam", "gana": 4}, "prefixes": [], "suffix": "ktin"}
+    },
+    "role": "kartā",
+    "head": "x1"
+   },
+   {
+    "id": "p17",
+    "words": ["w17"],
+    "sa": "शान्तिः",
+    "iast": "śāntiḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "शान्ति", "iast": "śānti"},
+     "gender": "feminine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "शम्", "iast": "śam", "gana": 4}, "prefixes": [], "suffix": "ktin"}
+    },
+    "role": "kartā",
+    "head": "x1"
+   }
+  ],
+  "compounds": {}
+ }
+}
