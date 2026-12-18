@@ -95,7 +95,8 @@ def main() -> int:
     for stem, gender, case, want in (("mālā", "feminine", "instrumental", "mālayā"), ("śrī", "feminine", "dative", "śriyai"), ("śrī", "feminine", "dative", "śriye"), ("śrī", "feminine", "accusative", "śriyam"), ("bhū", "feminine", "instrumental", "bhuvā"),
                                      ("bhū", "feminine", "locative", "bhuvi"), ("śiva", "masculine", "nominative", "śivaḥ"),
                                      ("cakṣus", "neuter", "locative", "cakṣuṣi"), ("havis", "neuter", "instrumental", "haviṣā"),
-                                     ("paraśrī", "feminine", "genitive", "paraśriyaḥ"), ("nadī", "feminine", "genitive", "nadyāḥ")):
+                                     ("paraśrī", "feminine", "genitive", "paraśriyaḥ"), ("nadī", "feminine", "genitive", "nadyāḥ"),
+                                     ("jaganmātṛ", "feminine", "vocative", "jaganmātaḥ"), ("jaganmātṛ", "feminine", "accusative", "jaganmātaram")):
         got = generate(ctx, {"type": "subanta", "stem": {"sa": "", "iast": stem}, "gender": gender, "case": case, "number": "singular"})
         ok = want in got
         failures += not ok

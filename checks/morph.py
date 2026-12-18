@@ -248,6 +248,9 @@ MAHAT_STRONG = {("nominative", "singular"): "ān", ("vocative", "singular"): "an
 
 # The -tṛ nouns 6.4.11 names besides agent nouns: their strong forms lengthen (naptāram, svasāram).
 APNRC_NOUNS = ("naptṛ", "svasṛ", "tvaṣṭṛ", "kṣattṛ", "hotṛ", "potṛ", "praśāstṛ")
+# Kinship -ṛ nouns that are not agent nouns: no feminine -ī (ṅīp), so mātṛ declines mātā, mātaram, mātaḥ. Vidyut 0.4
+# knows this for the bare stem but treats a compound ending in one as an agent noun (jagan-mātṛ → *jaganmātrī, *jaganmātri).
+KINSHIP_RC_NOUNS = ("mātṛ", "duhitṛ", "pitṛ", "bhrātṛ", "jāmātṛ", "nanāndṛ")
 
 
 def generate(ctx, morph: dict) -> set[str]:
@@ -257,7 +260,7 @@ def generate(ctx, morph: dict) -> set[str]:
         # 6.4.11 lengthens naptṛ, svasṛ… (naptāram) also as the last member of a compound, but Vidyut 0.4 applies it
         # only to the bare stem (vasiṣṭha-naptṛ → *vasiṣṭhanaptaram). Generate from the bare member and prefix the rest.
         stem_iast = morph["stem"]["iast"]
-        for noun in APNRC_NOUNS:
+        for noun in (*APNRC_NOUNS, *KINSHIP_RC_NOUNS):
             if stem_iast.endswith(noun) and len(stem_iast) > len(noun):
                 head = stem_iast[: -len(noun)]
                 return {head + f for f in generate(ctx, {**morph, "stem": {**morph["stem"], "iast": noun}})}

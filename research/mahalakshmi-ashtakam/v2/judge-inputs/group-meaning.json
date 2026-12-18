@@ -1,0 +1,407 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "mahalakshmi-ashtakam",
+  "title": {"sa": "महालक्ष्म्यष्टकम्", "iast": "Mahālakṣmyaṣṭakam", "en": "Mahalakshmi Ashtakam", "hi": "महालक्ष्मी अष्टकम्"},
+  "deities": ["devi"],
+  "tradition": {
+   "id": "shakta",
+   "note": {
+    "en": "Indra's hymn of praise to Mahālakṣmī, traditionally placed in the Padma Purāṇa and sung in Lakṣmī worship, on Fridays and at Dīpāvalī.",
+    "hi": "महालक्ष्मी की इन्द्र द्वारा की गई स्तुति, जो परम्परा से पद्मपुराण की मानी जाती है और लक्ष्मी-पूजा में, शुक्रवार को और दीपावली पर गाई जाती है।"
+   }
+  }
+ },
+ "verse": {
+  "id": "v2",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "नमस्ते", "iast": "namaste"}, {"id": "w2", "text": "गरुडारूढे", "iast": "garuḍārūḍhe"}, {"id": "w3", "text": "कोलासुरभयङ्करि", "iast": "kolāsurabhayaṅkari"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "सर्वपापहरे", "iast": "sarvapāpahare"},
+     {"id": "w5", "text": "देवि", "iast": "devi"},
+     {"id": "w6", "text": "महालक्ष्मि", "iast": "mahālakṣmi"},
+     {"id": "w7", "text": "नमोऽस्तु", "iast": "namo'stu"},
+     {"id": "w8", "text": "ते", "iast": "te"}
+    ],
+    "end": "॥ २ ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w2"],
+    "iast": "garuḍa-ārūḍhā",
+    "type": "tatpuruṣa",
+    "subtype": "saptamī",
+    "vigraha": "गरुडे आरूढा गरुडारूढा, तत्सम्बुद्धौ",
+    "meaning": {"en": "riding on Garuḍa", "hi": "गरुड़ पर सवार"},
+    "note": {"en": "garuḍa 'Garuḍa, the king of birds' + ārūḍhā 'mounted, riding': she who rides on Garuḍa.", "hi": "गरुड 'पक्षिराज गरुड़' + आरूढा 'चढ़ी हुई, सवार': जो गरुड़ पर सवार हैं।"}
+   },
+   "c2": {
+    "members": ["w3"],
+    "iast": "kola-asura-bhayaṃ-karī",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "structure": "((kola-asura)-(bhayaṃ-karī))",
+    "vigraha": "कोलश्चासौ असुरश्च कोलासुरः, तस्य भयङ्करी कोलासुरभयङ्करी, तत्सम्बुद्धौ",
+    "meaning": {"en": "she who strikes fear into the demon Kola", "hi": "कोल नामक असुर को भय देने वाली"},
+    "note": {
+     "en": "kola-asura 'the demon Kola' + bhayaṅkarī 'one who causes fear': she who is the terror of the demon Kola.",
+     "hi": "कोल-असुर 'कोल नाम का असुर' + भयङ्करी 'भय देने वाली': जो कोलासुर के लिए भय का कारण हैं।"
+    }
+   },
+   "c3": {
+    "members": ["w4"],
+    "iast": "sarva-pāpa-harā",
+    "type": "upapada",
+    "structure": "((sarva-pāpa)-harā)",
+    "vigraha": "सर्वाणि पापानि हरतीति सर्वपापहरा, तत्सम्बुद्धौ",
+    "meaning": {"en": "she who takes away all sins", "hi": "सब पापों को हरने वाली"},
+    "note": {"en": "sarva 'all' + pāpa 'sin' + harā 'she who takes away': she who removes every sin.", "hi": "सर्व 'सब' + पाप 'पाप' + हरा 'हरने वाली': जो हर पाप को दूर कर देती हैं।"}
+   },
+   "c4": {
+    "members": ["w6"],
+    "iast": "mahā-lakṣmī",
+    "type": "karmadhāraya",
+    "subtype": "viśeṣaṇa-pūrvapada",
+    "vigraha": "महती चासौ लक्ष्मीः महालक्ष्मीः, तत्सम्बुद्धौ",
+    "meaning": {"en": "the great Lakṣmī", "hi": "महान लक्ष्मी"},
+    "note": {"en": "mahā 'great' + lakṣmī 'fortune; the goddess Lakṣmī'.", "hi": "महा 'महान' + लक्ष्मी 'सौभाग्य; देवी लक्ष्मी'।"}
+   }
+  },
+  "padas": [
+   {"id": "p1", "words": ["w1"], "sa": "नमः", "iast": "namaḥ", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "ते",
+    "iast": "te",
+    "morph": {"type": "subanta", "stem": {"sa": "युष्मद्", "iast": "yuṣmad"}, "case": "dative", "number": "singular"},
+    "role": "sampradāna",
+    "head": "p1"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "गरुडारूढे",
+    "iast": "garuḍārūḍhe",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "गरुडारूढा", "iast": "garuḍārūḍhā"},
+     "gender": "feminine",
+     "case": "vocative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "रुह्", "iast": "ruh", "gana": 1}, "prefixes": ["ā"], "suffix": "kta"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "p6"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "कोलासुरभयङ्करि",
+    "iast": "kolāsurabhayaṅkari",
+    "morph": {"type": "subanta", "stem": {"sa": "कोलासुरभयङ्करी", "iast": "kolāsurabhayaṅkarī"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p6"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "सर्वपापहरे",
+    "iast": "sarvapāpahare",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "सर्वपापहरा", "iast": "sarvapāpaharā"},
+     "gender": "feminine",
+     "case": "vocative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "हृ", "iast": "hṛ", "gana": 1}, "prefixes": [], "suffix": "ac"}
+    },
+    "role": "viśeṣaṇa",
+    "head": "p6"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "देवि",
+    "iast": "devi",
+    "morph": {"type": "subanta", "stem": {"sa": "देवी", "iast": "devī"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+    "role": "sambodhana",
+    "head": null
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "महालक्ष्मि",
+    "iast": "mahālakṣmi",
+    "morph": {"type": "subanta", "stem": {"sa": "महालक्ष्मी", "iast": "mahālakṣmī"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+    "role": "sambodhana",
+    "head": null
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "नमः",
+    "iast": "namaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "नमस्", "iast": "namas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p9"
+   },
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "अस्तु",
+    "iast": "astu",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p10",
+    "words": ["w8"],
+    "sa": "ते",
+    "iast": "te",
+    "morph": {"type": "subanta", "stem": {"sa": "युष्मद्", "iast": "yuṣmad"}, "case": "dative", "number": "singular"},
+    "role": "sampradāna",
+    "head": "p8"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "नमः", "iast": "namaḥ"}, {"sa": "ते", "iast": "te"}],
+    "sandhi": [
+     {
+      "name": "visarga-satva",
+      "rule": "ḥ + t → s + t",
+      "explanation": {"en": "The final ḥ of namaḥ becomes s before the t of te: namaḥ + te → namaste.", "hi": "नमः का अन्तिम 'ः' आगे के 'त' (ते) के कारण 'स्' बन जाता है: नमः + ते → नमस्ते।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "नमस्",
+      "iast": "namas",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "नमस्", "iast": "namas"},
+      "sense": {"dict": "mw", "headword": "namas", "gloss": "bow, obeisance, reverential salutation, adoration"},
+      "meaning": {"en": "salutation", "hi": "नमस्कार"}
+     },
+     {
+      "sa": "ते",
+      "iast": "te",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "युष्मद्", "iast": "yuṣmad"},
+      "sense": {"dict": "mw", "headword": "yuṣmad", "gloss": "the base of the 2nd pers. pron."},
+      "meaning": {"en": "to You", "hi": "आपको"}
+     }
+    ],
+    "meaning": {"en": "salutations to You, i.e. Mahālakṣmī", "hi": "आपको, अर्थात् महालक्ष्मी को, नमस्कार हो"},
+    "notes": {
+     "en": "namaḥ te: 'a bow to You'. Used on its own like this, namaḥ works as a word of greeting that needs no verb; the one honoured takes the 'to' form, here te, the short form of 'to You'.",
+     "hi": "नमः ते: 'आपको नमस्कार'। ऐसे अकेले प्रयोग में नमः प्रणाम का शब्द है, जिसे क्रिया की ज़रूरत नहीं; जिसे प्रणाम किया जाता है वह 'को' वाले रूप में आता है, यहाँ ते, यानी 'आपको' का छोटा रूप।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-namas", "mw-yushmad", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam", "greenmesg-mahalakshmi-ashtakam"]
+   },
+   "w2": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "गरुड", "iast": "garuḍa"}, {"sa": "आरूढे", "iast": "ārūḍhe"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "The final a of garuḍa and the first ā of ārūḍhe merge into one long ā: garuḍa + ārūḍhe → garuḍārūḍhe.",
+       "hi": "गरुड का अन्तिम 'अ' और आरूढे का 'आ' मिलकर एक दीर्घ 'आ' बन जाते हैं: गरुड + आरूढे → गरुडारूढे।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "गरुड",
+      "iast": "garuḍa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "गरुड", "iast": "garuḍa"},
+      "sense": {"dict": "mw", "headword": "garuḍa", "gloss": "N. of a mythical bird (chief of the feathered race, vehicle of Viṣṇu)"},
+      "meaning": {"en": "Garuḍa", "hi": "गरुड़"}
+     },
+     {
+      "sa": "आरूढा",
+      "iast": "ārūḍhā",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "रुह्", "iast": "ruh", "gana": 1, "prefixes": ["ā"], "gloss": {"en": "to mount, to climb", "hi": "चढ़ना"}},
+      "formation": "ā + √ruh + kta (past passive participle), feminine",
+      "sense": {"dict": "mw", "headword": "ārūḍha", "gloss": "mounted, ascended, bestridden"},
+      "meaning": {"en": "riding", "hi": "सवार"}
+     }
+    ],
+    "meaning": {"en": "(O You who are) riding on Garuḍa, i.e. Mahālakṣmī", "hi": "गरुड़ पर सवार (हे देवी), अर्थात् महालक्ष्मी"},
+    "literal": {"en": "(O You who are) mounted on Garuḍa", "hi": "गरुड़ पर आरूढ़ (हे देवी)"},
+    "notes": {
+     "en": "Calling out to her: the -e ending is the form used to address a goddess whose name ends in -ā (garuḍārūḍhā → garuḍārūḍhe).",
+     "hi": "सम्बोधन: -आ पर समाप्त होने वाले देवी-नाम को पुकारते समय अन्त में -ए आता है (गरुडारूढा → गरुडारूढे)।"
+    },
+    "confidence": "high",
+    "sources": ["mw-garuda", "mw-arudha", "mw-ruh", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam", "greenmesg-mahalakshmi-ashtakam", "hindupedia-ramachander-mahalakshmi-ashtakam"]
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "कोल", "iast": "kola"}, {"sa": "असुर", "iast": "asura"}, {"sa": "भयङ्करि", "iast": "bhayaṅkari"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {"en": "The final a of kola and the first a of asura merge into one long ā: kola + asura → kolāsura.", "hi": "कोल का अन्तिम 'अ' और असुर का 'अ' मिलकर एक दीर्घ 'आ' बन जाते हैं: कोल + असुर → कोलासुर।"}
+     },
+     {
+      "name": "parasavarṇa",
+      "rule": "ṃ + k → ṅ + k",
+      "explanation": {
+       "en": "In bhayaṃ-karī an m joins 'fear' to 'maker'; before the k it is said as ṅ, the nasal of the k-sound: bhayaṃ + karī → bhayaṅkarī.",
+       "hi": "भयं-करी में 'भय' और 'करी' के बीच 'म्' आता है; 'क' से पहले वह 'ङ्' बोला जाता है, जो 'क' वर्ग का अनुनासिक है: भयं + करी → भयङ्करी।"
+      }
+     }
+    ],
+    "components": [
+     {"sa": "कोल", "iast": "kola", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "कोल", "iast": "kola"}, "meaning": {"en": "Kola", "hi": "कोल"}},
+     {
+      "sa": "असुर",
+      "iast": "asura",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "असुर", "iast": "asura"},
+      "sense": {"dict": "mw", "headword": "asura", "gloss": "an evil spirit, demon, ghost, opponent of the gods"},
+      "meaning": {"en": "demon", "hi": "असुर"}
+     },
+     {
+      "sa": "भयङ्करी",
+      "iast": "bhayaṅkarī",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make, to cause", "hi": "करना"}},
+      "formation": "bhaya 'fear' + √kṛ + khac (one who causes), feminine in -ī",
+      "sense": {"dict": "mw", "headword": "bhayaṃkara", "gloss": "terrible"},
+      "meaning": {"en": "terror", "hi": "भय देने वाली"}
+     }
+    ],
+    "meaning": {"en": "(O You who are) the terror of the demon Kola, i.e. Mahālakṣmī", "hi": "कोल असुर को भय देने वाली (हे देवी), अर्थात् महालक्ष्मी"},
+    "literal": {"en": "(O You who are) fear-causing to the demon Kola", "hi": "कोलासुर के लिए भयंकर (हे देवी)"},
+    "notes": {
+     "en": "Calling out to her: bhayaṅkarī, 'she who causes fear', shortens its final ī when she is addressed (bhayaṅkarī → bhayaṅkari). kola has several meanings, among them the planet Saturn; joined to asura 'demon' it is the demon's name.",
+     "hi": "सम्बोधन: भयङ्करी, 'भय देने वाली', पुकारते समय अन्तिम 'ई' ह्रस्व कर देती है (भयङ्करी → भयङ्करि)। कोल के कई अर्थ हैं, उनमें शनि ग्रह भी; पर असुर (दैत्य) के साथ जुड़कर यह उस असुर का नाम है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "cause of fear for Saturn", "hi": "शनि को भय देने वाली"},
+      "note": "sanskritdocuments-mahalakshmyashtakam renders 'cause of fear for Lord Saturn' (MW kola: 'the planet Saturn'). Rejected: kola is joined to asura 'demon', and gitapress, shlokam, greenmesg and hindupedia all read the demon Kolāsura."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "mw-kola",
+     "mw-asura",
+     "mw-bhayamkara",
+     "mw-bhaya",
+     "mw-kara",
+     "mw-mahalakshmi",
+     "gitapress-devi-stotra-ratnakar",
+     "shlokam-mahalakshmi-ashtakam",
+     "greenmesg-mahalakshmi-ashtakam",
+     "hindupedia-ramachander-mahalakshmi-ashtakam"
+    ]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "सर्व", "iast": "sarva"}, {"sa": "पाप", "iast": "pāpa"}, {"sa": "हरे", "iast": "hare"}],
+    "components": [
+     {
+      "sa": "सर्व",
+      "iast": "sarva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+      "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+      "meaning": {"en": "all", "hi": "सब"}
+     },
+     {
+      "sa": "पाप",
+      "iast": "pāpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "पाप", "iast": "pāpa"},
+      "sense": {"dict": "mw", "headword": "pāpa", "gloss": "sin, vice, crime, guilt"},
+      "meaning": {"en": "sins", "hi": "पाप"}
+     },
+     {
+      "sa": "हरा",
+      "iast": "harā",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "हृ", "iast": "hṛ", "gana": 1, "gloss": {"en": "to take away", "hi": "हरना"}},
+      "formation": "√hṛ + ac (one who does), feminine",
+      "sense": {"dict": "mw", "headword": "hara", "gloss": "taking away, carrying off, removing, destroying"},
+      "meaning": {"en": "remover", "hi": "हरने वाली"}
+     }
+    ],
+    "meaning": {"en": "(O You who) take away all sins, i.e. Mahālakṣmī", "hi": "सब पापों को हरने वाली (हे देवी), अर्थात् महालक्ष्मी"},
+    "notes": {"en": "Calling out to her: harā 'she who takes away' becomes hare when she is addressed.", "hi": "सम्बोधन: हरा 'हरने वाली' पुकारते समय हरे बन जाता है।"},
+    "confidence": "high",
+    "sources": ["mw-sarvapapahara", "mw-sarva", "mw-papa", "mw-hara", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam", "greenmesg-mahalakshmi-ashtakam"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "देवि", "iast": "devi"}],
+    "meaning": {"en": "O Goddess, i.e. Mahālakṣmī", "hi": "हे देवी, अर्थात् महालक्ष्मी"},
+    "notes": {"en": "The long ī of devī becomes short when she is called: devī → devi.", "hi": "पुकारते समय देवी का दीर्घ 'ई' ह्रस्व हो जाता है: देवी → देवि।"},
+    "confidence": "medium",
+    "sources": ["mw-devi", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam", "greenmesg-mahalakshmi-ashtakam"],
+    "same_as": "mahalakshmi-ashtakam/v3/w5"
+   },
+   "w6": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "लक्ष्मि", "iast": "lakṣmi"}],
+    "meaning": {"en": "O Mahālakṣmī", "hi": "हे महालक्ष्मी"},
+    "literal": {"en": "O great Lakṣmī", "hi": "हे महान लक्ष्मी"},
+    "epithet": true,
+    "notes": {
+     "en": "The long ī of lakṣmī becomes short when she is called: mahālakṣmī → mahālakṣmi. This half-line, mahālakṣmi namo'stu te, closes every one of the eight verses.",
+     "hi": "पुकारते समय लक्ष्मी का दीर्घ 'ई' ह्रस्व हो जाता है: महालक्ष्मी → महालक्ष्मि। यह आधी पंक्ति, महालक्ष्मि नमोऽस्तु ते, आठों श्लोकों के अन्त में आती है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-maha", "mw-lakshmii", "mw-mahalakshmi", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam"],
+    "same_as": "mahalakshmi-ashtakam/v1/w6"
+   },
+   "w7": {
+    "padaccheda": [{"sa": "नमः", "iast": "namaḥ"}, {"sa": "अस्तु", "iast": "astu"}],
+    "sandhi": [
+     {
+      "name": "visarga + pūrvarūpa",
+      "rule": "aḥ + a → o '",
+      "explanation": {
+       "en": "The -aḥ of namaḥ becomes -o before the a of astu, and that a merges into the o, shown by the mark ऽ: namaḥ + astu → namo 'stu.",
+       "hi": "नमः का '-अः' आगे के 'अ' (अस्तु) के कारण 'ओ' बनता है, और वह 'अ' 'ओ' में समा जाता है, जिसे ऽ चिह्न दिखाता है: नमः + अस्तु → नमोऽस्तु।"
+      }
+     }
+    ],
+    "meaning": {"en": "salutations", "hi": "नमस्कार हो"},
+    "confidence": "high",
+    "sources": ["mw-namas", "mw-astu", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam"],
+    "same_as": "mahalakshmi-ashtakam/v1/w7"
+   },
+   "w8": {
+    "padaccheda": [{"sa": "ते", "iast": "te"}],
+    "meaning": {"en": "to You, i.e. Mahālakṣmī", "hi": "आपको, अर्थात् महालक्ष्मी को"},
+    "notes": {
+     "en": "The short form of 'to you'. Some printings join it to the word before: namo'stute; the words and sense are the same.",
+     "hi": "'तुम्हें / आपको' का छोटा रूप। कुछ छपे पाठ इसे पिछले शब्द से जोड़कर नमोऽस्तुते लिखते हैं; शब्द और अर्थ वही हैं।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-yushmad", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam"],
+    "same_as": "mahalakshmi-ashtakam/v1/w8"
+   }
+  }
+ }
+}

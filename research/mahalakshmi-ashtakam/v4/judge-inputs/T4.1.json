@@ -1,0 +1,484 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "mahalakshmi-ashtakam",
+  "title": {"sa": "महालक्ष्म्यष्टकम्", "iast": "Mahālakṣmyaṣṭakam", "en": "Mahalakshmi Ashtakam", "hi": "महालक्ष्मी अष्टकम्"},
+  "sources": [
+   {
+    "id": "sanskritdocuments-mahalakshmyashtakam",
+    "name": "sanskritdocuments.org, mahaalakshmyashhTakaM.itx (Wayback copy, 2025-12-20), with English translation",
+    "kind": "translation",
+    "url": "http://web.archive.org/web/20251220230355/https://sanskritdocuments.org/doc_devii/mahaalakshmyashhTakaM.itx"
+   },
+   {"id": "nirnayasagar-brihat-stotra-ratnakar", "name": "Bṛhatstotraratnākara, Nirṇaya Sāgara Press (1932, p.172 no.75; checked against 1899 p.168)", "kind": "text"},
+   {"id": "khemraj-brihat-stotra-ratnakar", "name": "Bṛhatstotraratnākara, Khemraj Śrīkṛṣṇadāsa, devīstotrāṇi no.3 (undated)", "kind": "text"},
+   {"id": "gitapress-devi-stotra-ratnakar", "name": "Devīstotraratnākara, Gita Press, no.31, pp.142–144, with Hindi translation", "kind": "translation"},
+   {"id": "stotranidhi-mahalakshmi-ashtakam", "name": "stotranidhi.com, Mahalakshmi Ashtakam (Sanskrit)", "kind": "text", "url": "https://stotranidhi.com/hi/mahalakshmi-ashtakam-in-sanskrit/"},
+   {
+    "id": "greenmesg-mahalakshmi-ashtakam",
+    "name": "greenmesg.org, Mahalakshmi Ashtakam, with line-by-line English",
+    "kind": "translation",
+    "url": "https://greenmesg.org/stotras/lakshmi/mahalakshmi_ashtakam.php"
+   },
+   {"id": "shlokam-mahalakshmi-ashtakam", "name": "shlokam.org, Mahalakshmi Ashtakam, with word meanings", "kind": "translation", "url": "https://shlokam.org/shloka/mahalakshmi-ashtakam.htm"},
+   {"id": "vignanam-mahalakshmi-ashtakam", "name": "vignanam.org, Maha Lakshmi Ashtakam", "kind": "text", "url": "https://vignanam.org/samskritam/maha-lakshmi-ashtakam.html"},
+   {
+    "id": "stotrasamhita-mahalakshmyashtakam",
+    "name": "Stotra Samhita, mahalakshmyashtakam (colophon names the Padma Purāṇa)",
+    "kind": "text",
+    "url": "https://stotrasamhita.github.io/stotra/lakshmi/mahalakshmyashtakam/"
+   },
+   {
+    "id": "hindupedia-ramachander-mahalakshmi-ashtakam",
+    "name": "Hindupedia, Mahalakshmi ashtakam, English translation (vv.1–9)",
+    "kind": "translation",
+    "url": "https://www.hindupedia.com/en/Mahalakshmi_ashtakam"
+   },
+   {
+    "id": "mw-astu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'astu' (SLP1 key: astu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=astu"
+   },
+   {
+    "id": "mw-maha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahā' (SLP1 key: mahA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahA"
+   },
+   {
+    "id": "mw-lakshmii",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'lakṣmī' (SLP1 key: lakzmI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=lakzmI"
+   },
+   {
+    "id": "mw-mahalakshmi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahālakṣmī' (SLP1 key: mahAlakzmI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahAlakzmI"
+   },
+   {
+    "id": "mw-yushmad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yuṣmad' (SLP1 key: yuzmad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yuzmad"
+   },
+   {
+    "id": "mw-bhukti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhukti' (SLP1 key: Bukti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Bukti"
+   },
+   {
+    "id": "mw-buddhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'buddhi' (SLP1 key: budDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=budDi"
+   },
+   {
+    "id": "mw-mukti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mukti' (SLP1 key: mukti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mukti"
+   },
+   {
+    "id": "mw-prada",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prada' (SLP1 key: prada)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=prada"
+   },
+   {
+    "id": "mw-pradayin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pradāyin' (SLP1 key: pradAyin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pradAyin"
+   },
+   {
+    "id": "mw-sada",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sadā' (SLP1 key: sadA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sadA"
+   },
+   {
+    "id": "mw-siddhi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'siddhi' (SLP1 key: sidDi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sidDi"
+   },
+   {
+    "id": "mw-mantra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mantra' (SLP1 key: mantra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mantra"
+   },
+   {
+    "id": "mw-murti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mūrti' (SLP1 key: mUrti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mUrti"
+   },
+   {
+    "id": "mw-devi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'devī' (SLP1 key: devI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=devI"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v4",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "सिद्धिबुद्धिप्रदे", "iast": "siddhibuddhiprade"}, {"id": "w2", "text": "देवि", "iast": "devi"}, {"id": "w3", "text": "भुक्तिमुक्तिप्रदायिनि", "iast": "bhuktimuktipradāyini"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "मन्त्रमूर्ते", "iast": "mantramūrte"},
+     {"id": "w5", "text": "सदा", "iast": "sadā"},
+     {"id": "w6", "text": "देवि", "iast": "devi"},
+     {"id": "w7", "text": "महालक्ष्मि", "iast": "mahālakṣmi"},
+     {"id": "w8", "text": "नमोऽस्तु", "iast": "namo'stu"},
+     {"id": "w9", "text": "ते", "iast": "te"}
+    ],
+    "end": "॥ ४ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "सिद्धि", "iast": "siddhi"}, {"sa": "बुद्धि", "iast": "buddhi"}, {"sa": "प्रदे", "iast": "prade"}],
+    "components": [
+     {
+      "sa": "सिद्धि",
+      "iast": "siddhi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "सिद्धि", "iast": "siddhi"},
+      "sense": {"dict": "mw", "headword": "siddhi", "gloss": "accomplishment, performance, fulfilment, complete attainment (of any object), success"},
+      "meaning": {"en": "success", "hi": "सिद्धि"}
+     },
+     {
+      "sa": "बुद्धि",
+      "iast": "buddhi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "बुद्धि", "iast": "buddhi"},
+      "sense": {"dict": "mw", "headword": "buddhi", "gloss": "intelligence, reason, intellect, mind, discernment, judgement"},
+      "meaning": {"en": "wisdom", "hi": "बुद्धि"}
+     },
+     {
+      "sa": "प्रद",
+      "iast": "prada",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "दा", "iast": "dā", "gana": 3, "prefixes": ["pra"], "gloss": {"en": "to give", "hi": "देना"}},
+      "formation": "pra + √dā + ka (one who gives); feminine pradā, called on as prade",
+      "sense": {"dict": "mw", "headword": "prada", "gloss": "giving, yielding, offering, granting, bestowing"},
+      "meaning": {"en": "giver", "hi": "देने वाली"}
+     }
+    ],
+    "meaning": {"en": "O giver of success and wisdom, i.e. Mahālakṣmī", "hi": "हे सिद्धि और बुद्धि देने वाली, अर्थात् महालक्ष्मी"},
+    "aside": {
+     "en": "*Siddhi* is success in any aim. The same word also names the yogic powers, such as becoming tiny as an atom or vast at will.",
+     "hi": "*सिद्धि* किसी भी लक्ष्य में सफलता है। यही शब्द योग की शक्तियों का भी नाम है, जैसे इच्छा से अणु-सा छोटा या विशाल हो जाना।"
+    },
+    "confidence": "high",
+    "sources": ["mw-siddhi", "mw-buddhi", "mw-prada", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar", "sanskritdocuments-mahalakshmyashtakam"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "देवि", "iast": "devi"}],
+    "components": [
+     {
+      "sa": "देवी",
+      "iast": "devī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "देवी", "iast": "devī"},
+      "sense": {"dict": "mw", "headword": "devī", "gloss": "a female deity, goddess"},
+      "meaning": {"en": "goddess", "hi": "देवी"}
+     }
+    ],
+    "meaning": {"en": "O Goddess, i.e. Mahālakṣmī", "hi": "हे देवी, अर्थात् महालक्ष्मी"},
+    "notes": {"en": "The long ī of devī becomes short when she is called: devī → devi.", "hi": "पुकारते समय देवी का दीर्घ 'ई' ह्रस्व हो जाता है: देवी → देवि।"},
+    "confidence": "high",
+    "sources": ["mw-devi", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"]
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "भुक्ति", "iast": "bhukti"}, {"sa": "मुक्ति", "iast": "mukti"}, {"sa": "प्रदायिनि", "iast": "pradāyini"}],
+    "components": [
+     {
+      "sa": "भुक्ति",
+      "iast": "bhukti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "भुक्ति", "iast": "bhukti"},
+      "sense": {"dict": "mw", "headword": "bhukti", "gloss": "enjoyment, eating, consuming"},
+      "meaning": {"en": "enjoyment", "hi": "भोग"}
+     },
+     {
+      "sa": "मुक्ति",
+      "iast": "mukti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "मुक्ति", "iast": "mukti"},
+      "sense": {"dict": "mw", "headword": "mukti", "gloss": "final liberation or emancipation, final beatitude (= mokṣa)"},
+      "meaning": {"en": "liberation", "hi": "मोक्ष"}
+     },
+     {
+      "sa": "प्रदायिन्",
+      "iast": "pradāyin",
+      "pos": "adjective",
+      "root": {"kind": "dhatu", "sa": "दा", "iast": "dā", "gana": 3, "prefixes": ["pra"], "gloss": {"en": "to give", "hi": "देना"}},
+      "formation": "pra + √dā + ṇini (one who gives by nature); feminine pradāyinī, called on as pradāyini",
+      "sense": {"dict": "mw", "headword": "pradāyin", "gloss": "id. (giving, granting, bestowing)"},
+      "meaning": {"en": "granter", "hi": "देने वाली"}
+     }
+    ],
+    "meaning": {"en": "O granter of worldly joys and liberation, i.e. Mahālakṣmī", "hi": "हे भोग और मोक्ष देने वाली, अर्थात् महालक्ष्मी"},
+    "notes": {
+     "en": "bhukti (enjoyment) is not bhakti (devotion); every witness reads bhukti, and it pairs naturally with mukti.",
+     "hi": "भुक्ति (भोग) भक्ति नहीं है; सभी पाठों में भुक्ति है, और वह स्वाभाविक रूप से मुक्ति के साथ जोड़ी बनाती है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-bhukti", "mw-mukti", "mw-pradayin", "mw-prada", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam", "sanskritdocuments-mahalakshmyashtakam"]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "मन्त्र", "iast": "mantra"}, {"sa": "मूर्ते", "iast": "mūrte"}],
+    "components": [
+     {
+      "sa": "मन्त्र",
+      "iast": "mantra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "मन्त्र", "iast": "mantra"},
+      "sense": {"dict": "mw", "headword": "mantra", "gloss": "sacred text or speech, a prayer or song of praise"},
+      "meaning": {"en": "mantra", "hi": "मन्त्र"}
+     },
+     {
+      "sa": "मूर्ति",
+      "iast": "mūrti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "मूर्ति", "iast": "mūrti"},
+      "sense": {"dict": "mw", "headword": "mūrti", "gloss": "embodiment, manifestation, incarnation, personification"},
+      "meaning": {"en": "form", "hi": "स्वरूप"}
+     }
+    ],
+    "meaning": {"en": "O you whose form is mantra, i.e. Mahālakṣmī", "hi": "हे मन्त्र-स्वरूपा, अर्थात् महालक्ष्मी"},
+    "literal": {"en": "O mantra-bodied one", "hi": "हे मन्त्र-मूर्ति"},
+    "alternatives": [
+     {
+      "reading": {"en": "O you made holy by mantra (text read as mantrapūte)", "hi": "हे मन्त्र से पवित्र (पाठ मन्त्रपूते)"},
+      "note": "Minority reading मन्त्रपूते (gitapress-devi-stotra-ratnakar; noted as a variant in sanskritdocuments-mahalakshmyashtakam). Not chosen: 6 independent witnesses to 1 read मन्त्रमूर्ते."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-mantra", "mw-murti", "shlokam-mahalakshmi-ashtakam", "sanskritdocuments-mahalakshmyashtakam", "nirnayasagar-brihat-stotra-ratnakar", "stotranidhi-mahalakshmi-ashtakam"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "सदा", "iast": "sadā"}],
+    "meaning": {"en": "always", "hi": "सदा, हमेशा"},
+    "notes": {
+     "en": "Taken here with the bow: 'I bow to you always'. It can also go with the first word of the line: 'ever the embodiment of mantra'.",
+     "hi": "यहाँ नमस्कार से जोड़ा गया है: 'आपको सदा नमस्कार'। इसे पंक्ति के पहले शब्द से भी जोड़ा जा सकता है: 'सदा मन्त्र-स्वरूपा'।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "always (the embodiment of mantra)", "hi": "सदा (मन्त्र-स्वरूपा)"},
+      "note": "shlokam-mahalakshmi-ashtakam ('always an embodiment of all mantras') and greenmesg-mahalakshmi-ashtakam ('Always Abide as the Subtle Form of Mantra') join sadā to mantramūrte; gitapress-devi-stotra-ratnakar joins it to the bow ('तुम्हें सदा प्रणाम है'), followed here."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-sada", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam", "greenmesg-mahalakshmi-ashtakam"],
+    "same_as": "rudrashtakam/v6/w2"
+   },
+   "w6": {
+    "padaccheda": [{"sa": "देवि", "iast": "devi"}],
+    "components": [
+     {
+      "sa": "देवी",
+      "iast": "devī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "देवी", "iast": "devī"},
+      "sense": {"dict": "mw", "headword": "devī", "gloss": "a female deity, goddess"},
+      "meaning": {"en": "goddess", "hi": "देवी"}
+     }
+    ],
+    "meaning": {"en": "O Goddess, i.e. Mahālakṣmī", "hi": "हे देवी, अर्थात् महालक्ष्मी"},
+    "confidence": "high",
+    "sources": ["mw-devi", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "लक्ष्मि", "iast": "lakṣmi"}],
+    "meaning": {"en": "O Mahālakṣmī", "hi": "हे महालक्ष्मी"},
+    "literal": {"en": "O great Lakṣmī", "hi": "हे महान लक्ष्मी"},
+    "epithet": true,
+    "notes": {
+     "en": "The long ī of lakṣmī becomes short when she is called: mahālakṣmī → mahālakṣmi. This half-line, mahālakṣmi namo'stu te, closes every one of the eight verses.",
+     "hi": "पुकारते समय लक्ष्मी का दीर्घ 'ई' ह्रस्व हो जाता है: महालक्ष्मी → महालक्ष्मि। यह आधी पंक्ति, महालक्ष्मि नमोऽस्तु ते, आठों श्लोकों के अन्त में आती है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-maha", "mw-lakshmii", "mw-mahalakshmi", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"],
+    "same_as": "mahalakshmi-ashtakam/v1/w6"
+   },
+   "w8": {
+    "padaccheda": [{"sa": "नमः", "iast": "namaḥ"}, {"sa": "अस्तु", "iast": "astu"}],
+    "sandhi": [
+     {
+      "name": "visarga + pūrvarūpa",
+      "rule": "aḥ + a → o '",
+      "explanation": {
+       "en": "The -aḥ of namaḥ becomes -o before the a of astu, and that a merges into the o, shown by the mark ऽ: namaḥ + astu → namo 'stu.",
+       "hi": "नमः का '-अः' आगे के 'अ' (अस्तु) के कारण 'ओ' बनता है, और वह 'अ' 'ओ' में समा जाता है, जिसे ऽ चिह्न दिखाता है: नमः + अस्तु → नमोऽस्तु।"
+      }
+     }
+    ],
+    "meaning": {"en": "salutations", "hi": "नमस्कार हो"},
+    "confidence": "high",
+    "sources": ["mw-astu", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"],
+    "same_as": "mahalakshmi-ashtakam/v1/w7"
+   },
+   "w9": {
+    "padaccheda": [{"sa": "ते", "iast": "te"}],
+    "components": [
+     {
+      "sa": "ते",
+      "iast": "te",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "युष्मद्", "iast": "yuṣmad"},
+      "sense": {"dict": "mw", "headword": "yuṣmad", "gloss": "the base of the 2nd pers. pron."},
+      "meaning": {"en": "to you", "hi": "आपको"}
+     }
+    ],
+    "meaning": {"en": "to You, i.e. Mahālakṣmī", "hi": "आपको, अर्थात् महालक्ष्मी को"},
+    "confidence": "high",
+    "sources": ["mw-yushmad", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "सिद्धिबुद्धिप्रदे",
+    "iast": "siddhibuddhiprade",
+    "morph": {"type": "subanta", "stem": {"sa": "सिद्धिबुद्धिप्रदा", "iast": "siddhibuddhipradā"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p2"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "देवि",
+    "iast": "devi",
+    "morph": {"type": "subanta", "stem": {"sa": "देवी", "iast": "devī"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+    "role": "sambodhana",
+    "head": null
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "भुक्तिमुक्तिप्रदायिनि",
+    "iast": "bhuktimuktipradāyini",
+    "morph": {"type": "subanta", "stem": {"sa": "भुक्तिमुक्तिप्रदायिनी", "iast": "bhuktimuktipradāyinī"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p2"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "मन्त्रमूर्ते",
+    "iast": "mantramūrte",
+    "morph": {"type": "subanta", "stem": {"sa": "मन्त्रमूर्ति", "iast": "mantramūrti"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p6"
+   },
+   {"id": "p5", "words": ["w5"], "sa": "सदा", "iast": "sadā", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p9"},
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "देवि",
+    "iast": "devi",
+    "morph": {"type": "subanta", "stem": {"sa": "देवी", "iast": "devī"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+    "role": "sambodhana",
+    "head": null
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "महालक्ष्मि",
+    "iast": "mahālakṣmi",
+    "morph": {"type": "subanta", "stem": {"sa": "महालक्ष्मी", "iast": "mahālakṣmī"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+    "role": "sambodhana",
+    "head": null
+   },
+   {
+    "id": "p8",
+    "words": ["w8"],
+    "sa": "नमः",
+    "iast": "namaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "नमस्", "iast": "namas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p9"
+   },
+   {
+    "id": "p9",
+    "words": ["w8"],
+    "sa": "अस्तु",
+    "iast": "astu",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p10",
+    "words": ["w9"],
+    "sa": "ते",
+    "iast": "te",
+    "morph": {"type": "subanta", "stem": {"sa": "युष्मद्", "iast": "yuṣmad"}, "case": "dative", "number": "singular"},
+    "role": "sampradāna",
+    "head": "p9"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "siddhi-buddhi-pradā",
+    "type": "upapada",
+    "structure": "((siddhi-buddhi)-pradā)",
+    "vigraha": "सिद्धिः च बुद्धिः च सिद्धिबुद्धी; ते प्रददाति या सा सिद्धिबुद्धिप्रदा, तस्याः सम्बोधनम्",
+    "meaning": {"en": "O giver of success and wisdom", "hi": "हे सिद्धि और बुद्धि देने वाली"},
+    "note": {
+     "en": "The first two words are a pair, success and wisdom; the last part, -prada, means 'giving', so the whole names her as the one who gives that pair.",
+     "hi": "पहले दो शब्द एक जोड़ी हैं, सिद्धि और बुद्धि; अन्तिम भाग -प्रद का अर्थ है 'देने वाला', सो पूरा शब्द उन्हें इस जोड़ी को देने वाली कहता है।"
+    }
+   },
+   "c2": {
+    "members": ["w3"],
+    "iast": "bhukti-mukti-pradāyinī",
+    "type": "upapada",
+    "structure": "((bhukti-mukti)-pradāyinī)",
+    "vigraha": "भुक्तिः च मुक्तिः च भुक्तिमुक्ती; ते प्रददाति इत्येवंशीला भुक्तिमुक्तिप्रदायिनी, तस्याः सम्बोधनम्",
+    "meaning": {"en": "O granter of enjoyment and liberation", "hi": "हे भोग और मोक्ष देने वाली"},
+    "note": {
+     "en": "Again a pair, enjoyment and liberation, followed by -pradāyinī, 'she who gives'. The ending -inī marks a giver by habit or nature.",
+     "hi": "फिर एक जोड़ी, भोग और मोक्ष, और उसके बाद -प्रदायिनी, 'देने वाली'। -इनी अन्त स्वभाव से देने वाली को बताता है।"
+    }
+   },
+   "c3": {
+    "members": ["w4"],
+    "iast": "mantra-mūrti",
+    "type": "bahuvrīhi",
+    "vigraha": "मन्त्रः मूर्तिः यस्याः सा मन्त्रमूर्तिः, तस्याः सम्बोधनम्",
+    "meaning": {"en": "O you whose form is mantra", "hi": "हे मन्त्र-स्वरूपा"},
+    "note": {"en": "Describes the Goddess: she whose very form (mūrti) is mantra.", "hi": "देवी का वर्णन: वह जिनका स्वरूप (मूर्ति) ही मन्त्र है।"}
+   }
+  }
+ }
+}

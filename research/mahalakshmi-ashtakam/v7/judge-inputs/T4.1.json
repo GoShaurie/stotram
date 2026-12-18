@@ -1,0 +1,521 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "mahalakshmi-ashtakam",
+  "title": {"sa": "महालक्ष्म्यष्टकम्", "iast": "Mahālakṣmyaṣṭakam", "en": "Mahalakshmi Ashtakam", "hi": "महालक्ष्मी अष्टकम्"},
+  "sources": [
+   {
+    "id": "sanskritdocuments-mahalakshmyashtakam",
+    "name": "sanskritdocuments.org, mahaalakshmyashhTakaM.itx (Wayback copy, 2025-12-20), with English translation",
+    "kind": "translation",
+    "url": "http://web.archive.org/web/20251220230355/https://sanskritdocuments.org/doc_devii/mahaalakshmyashhTakaM.itx"
+   },
+   {"id": "nirnayasagar-brihat-stotra-ratnakar", "name": "Bṛhatstotraratnākara, Nirṇaya Sāgara Press (1932, p.172 no.75; checked against 1899 p.168)", "kind": "text"},
+   {"id": "khemraj-brihat-stotra-ratnakar", "name": "Bṛhatstotraratnākara, Khemraj Śrīkṛṣṇadāsa, devīstotrāṇi no.3 (undated)", "kind": "text"},
+   {"id": "gitapress-devi-stotra-ratnakar", "name": "Devīstotraratnākara, Gita Press, no.31, pp.142–144, with Hindi translation", "kind": "translation"},
+   {"id": "stotranidhi-mahalakshmi-ashtakam", "name": "stotranidhi.com, Mahalakshmi Ashtakam (Sanskrit)", "kind": "text", "url": "https://stotranidhi.com/hi/mahalakshmi-ashtakam-in-sanskrit/"},
+   {
+    "id": "greenmesg-mahalakshmi-ashtakam",
+    "name": "greenmesg.org, Mahalakshmi Ashtakam, with line-by-line English",
+    "kind": "translation",
+    "url": "https://greenmesg.org/stotras/lakshmi/mahalakshmi_ashtakam.php"
+   },
+   {"id": "shlokam-mahalakshmi-ashtakam", "name": "shlokam.org, Mahalakshmi Ashtakam, with word meanings", "kind": "translation", "url": "https://shlokam.org/shloka/mahalakshmi-ashtakam.htm"},
+   {"id": "vignanam-mahalakshmi-ashtakam", "name": "vignanam.org, Maha Lakshmi Ashtakam", "kind": "text", "url": "https://vignanam.org/samskritam/maha-lakshmi-ashtakam.html"},
+   {
+    "id": "stotrasamhita-mahalakshmyashtakam",
+    "name": "Stotra Samhita, mahalakshmyashtakam (colophon names the Padma Purāṇa)",
+    "kind": "text",
+    "url": "https://stotrasamhita.github.io/stotra/lakshmi/mahalakshmyashtakam/"
+   },
+   {
+    "id": "hindupedia-ramachander-mahalakshmi-ashtakam",
+    "name": "Hindupedia, Mahalakshmi ashtakam, English translation (vv.1–9)",
+    "kind": "translation",
+    "url": "https://www.hindupedia.com/en/Mahalakshmi_ashtakam"
+   },
+   {
+    "id": "mw-astu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'astu' (SLP1 key: astu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=astu"
+   },
+   {
+    "id": "mw-maha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahā' (SLP1 key: mahA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahA"
+   },
+   {
+    "id": "mw-namas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'namas' (SLP1 key: namas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=namas"
+   },
+   {
+    "id": "mw-lakshmii",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'lakṣmī' (SLP1 key: lakzmI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=lakzmI"
+   },
+   {
+    "id": "mw-mahalakshmi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahālakṣmī' (SLP1 key: mahAlakzmI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahAlakzmI"
+   },
+   {
+    "id": "mw-yushmad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yuṣmad' (SLP1 key: yuzmad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yuzmad"
+   },
+   {
+    "id": "mw-devi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'devī' (SLP1 key: devI)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=devI"
+   },
+   {
+    "id": "mw-padmasana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'padmāsana' (SLP1 key: padmAsana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=padmAsana"
+   },
+   {
+    "id": "mw-para",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'para' (SLP1 key: para)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=para"
+   },
+   {
+    "id": "mw-sthita",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sthita' (SLP1 key: sTita)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sTita"
+   },
+   {
+    "id": "mw-jagat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jagat' (SLP1 key: jagat)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jagat"
+   },
+   {
+    "id": "mw-asana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'āsana' (SLP1 key: Asana)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Asana"
+   },
+   {
+    "id": "mw-brahman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'brahman' (SLP1 key: brahman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=brahman"
+   },
+   {
+    "id": "mw-isha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'īśa' (SLP1 key: ISa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ISa"
+   },
+   {
+    "id": "mw-matr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mātṛ' (SLP1 key: mAtf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mAtf"
+   },
+   {
+    "id": "mw-padma",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'padma' (SLP1 key: padma)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=padma"
+   },
+   {
+    "id": "mw-parama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'parama' (SLP1 key: parama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=parama"
+   },
+   {
+    "id": "mw-svarupa",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'svarūpa' (SLP1 key: svarUpa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=svarUpa"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v7",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "पद्मासनस्थिते", "iast": "padmāsanasthite"}, {"id": "w2", "text": "देवि", "iast": "devi"}, {"id": "w3", "text": "परब्रह्मस्वरूपिणि", "iast": "parabrahmasvarūpiṇi"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "परमेशि", "iast": "parameśi"},
+     {"id": "w5", "text": "जगन्मातर्", "iast": "jaganmātar"},
+     {"id": "w6", "text": "महालक्ष्मि", "iast": "mahālakṣmi"},
+     {"id": "w7", "text": "नमोऽस्तु", "iast": "namo'stu"},
+     {"id": "w8", "text": "ते", "iast": "te"}
+    ],
+    "end": "॥ ७ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "पद्म", "iast": "padma"}, {"sa": "आसन", "iast": "āsana"}, {"sa": "स्थिते", "iast": "sthite"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {
+       "en": "The final a of padma and the long ā of āsana merge into one long ā: padma + āsana → padmāsana.",
+       "hi": "पद्म का अन्तिम 'अ' और आसन का दीर्घ 'आ' मिलकर एक दीर्घ 'आ' बन जाते हैं: पद्म + आसन → पद्मासन।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पद्म",
+      "iast": "padma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पद्म", "iast": "padma"},
+      "sense": {"dict": "mw", "headword": "padma", "gloss": "a lotus"},
+      "meaning": {"en": "lotus", "hi": "कमल"}
+     },
+     {
+      "sa": "आसन",
+      "iast": "āsana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "आस्", "iast": "ās", "gana": 2, "gloss": {"en": "to sit", "hi": "बैठना"}},
+      "formation": "√ās + lyuṭ (noun of place or action)",
+      "sense": {"dict": "mw", "headword": "āsana", "gloss": "seat, place, stool"},
+      "meaning": {"en": "seat", "hi": "आसन"}
+     },
+     {
+      "sa": "स्थिता",
+      "iast": "sthitā",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "स्था", "iast": "sthā", "gana": 1, "gloss": {"en": "to stand, to stay", "hi": "ठहरना, स्थित होना"}},
+      "formation": "kta (past participle)",
+      "sense": {"dict": "mw", "headword": "sthita", "gloss": "standing, staying, situated, resting or abiding"},
+      "meaning": {"en": "seated", "hi": "विराजमान"}
+     }
+    ],
+    "meaning": {"en": "(O You) seated on a lotus, i.e. Mahālakṣmī", "hi": "कमल के आसन पर विराजमान (हे देवी), अर्थात् महालक्ष्मी"},
+    "literal": {"en": "(O You) seated on the lotus-seat", "hi": "कमल-रूपी आसन पर स्थित"},
+    "notes": {
+     "en": "The calling form of padmāsana-sthitā, 'she who is seated on a lotus seat'. padmāsana can also name the cross-legged lotus pose.",
+     "hi": "पद्मासन-स्थिता ('कमल के आसन पर बैठी') का सम्बोधन रूप। पद्मासन पालथी वाली ध्यान-मुद्रा का नाम भी है।"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "(O You) seated in the lotus pose", "hi": "पद्मासन की मुद्रा में बैठी हुई"},
+      "note": "shlokam-mahalakshmi-ashtakam renders 'seated in the yogic lotus posture'; MW padmāsana records both the lotus seat and the meditation posture."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-padmasana", "mw-padma", "mw-asana", "mw-sthita", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar", "greenmesg-mahalakshmi-ashtakam"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "देवि", "iast": "devi"}],
+    "meaning": {"en": "O Goddess, i.e. Mahālakṣmī", "hi": "हे देवी, अर्थात् महालक्ष्मी"},
+    "epithet": true,
+    "notes": {"en": "The long ī of devī becomes short when she is called: devī → devi.", "hi": "पुकारते समय देवी का दीर्घ 'ई' ह्रस्व हो जाता है: देवी → देवि।"},
+    "confidence": "high",
+    "sources": ["mw-devi", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"],
+    "same_as": "mahalakshmi-ashtakam/v2/w5"
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "पर", "iast": "para"}, {"sa": "ब्रह्म", "iast": "brahma"}, {"sa": "स्वरूपिणि", "iast": "svarūpiṇi"}],
+    "components": [
+     {
+      "sa": "पर",
+      "iast": "para",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "पर", "iast": "para"},
+      "sense": {"dict": "mw", "headword": "para", "gloss": "highest, supreme"},
+      "meaning": {"en": "supreme", "hi": "परम"}
+     },
+     {
+      "sa": "ब्रह्मन्",
+      "iast": "brahman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "ब्रह्मन्", "iast": "brahman"},
+      "sense": {"dict": "mw", "headword": "brahman", "gloss": "the one universal Soul, the Absolute"},
+      "meaning": {"en": "Brahman", "hi": "ब्रह्म"}
+     },
+     {
+      "sa": "स्वरूपिणी",
+      "iast": "svarūpiṇī",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "स्वरूप", "iast": "svarūpa"},
+      "formation": "svarūpa + ini (having), feminine in -ī",
+      "sense": {"dict": "mw", "headword": "svarūpa", "gloss": "own form or shape; own condition, character, nature"},
+      "meaning": {"en": "whose form is", "hi": "जिनका स्वरूप"}
+     }
+    ],
+    "meaning": {"en": "(O You) whose very form is the supreme Brahman, i.e. Mahālakṣmī", "hi": "परब्रह्म ही जिनका स्वरूप है (हे देवी), अर्थात् महालक्ष्मी"},
+    "notes": {
+     "en": "brahman drops its final n when it joins a compound: brahman → brahma-. The ending -iṇi is the calling form of -iṇī, 'she who has'.",
+     "hi": "समास में जुड़ते समय ब्रह्मन् का अन्तिम 'न्' हट जाता है: ब्रह्मन् → ब्रह्म-। अन्त का '-इणि' '-इणी' ('वह जिसका … है') का सम्बोधन रूप है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-para", "mw-brahman", "mw-svarupa", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar", "greenmesg-mahalakshmi-ashtakam"]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "परम", "iast": "parama"}, {"sa": "ईशि", "iast": "īśi"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + ī → e",
+      "explanation": {"en": "The final a of parama and the ī of īśī merge into e: parama + īśi → parameśi.", "hi": "परम का अन्तिम 'अ' और ईशी का 'ई' मिलकर 'ए' बन जाते हैं: परम + ईशि → परमेशि।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "परम",
+      "iast": "parama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "परम", "iast": "parama"},
+      "sense": {"dict": "mw", "headword": "parama", "gloss": "chief, highest, primary"},
+      "meaning": {"en": "supreme", "hi": "परम"}
+     },
+     {
+      "sa": "ईशी",
+      "iast": "īśī",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "ईश", "iast": "īśa"},
+      "formation": "feminine of īśa",
+      "sense": {"dict": "mw", "headword": "īśa", "gloss": "a ruler, master, lord"},
+      "meaning": {"en": "ruler", "hi": "स्वामिनी"}
+     }
+    ],
+    "meaning": {"en": "O supreme Ruler, i.e. Mahālakṣmī", "hi": "हे परमेश्वरी, अर्थात् महालक्ष्मी"},
+    "epithet": true,
+    "notes": {"en": "The calling form of parameśī, 'the highest ruler', the feminine of īśa, 'lord, master'.", "hi": "परमेशी ('सबसे ऊँची स्वामिनी') का सम्बोधन रूप; ईशी, ईश ('स्वामी') का स्त्रीलिंग है।"},
+    "confidence": "high",
+    "sources": ["mw-parama", "mw-isha", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar", "greenmesg-mahalakshmi-ashtakam"]
+   },
+   "w5": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "जगत्", "iast": "jagat"}, {"sa": "मातः", "iast": "mātaḥ"}],
+    "sandhi": [
+     {
+      "name": "anunāsika",
+      "rule": "t + m → n + m",
+      "explanation": {"en": "The final t of jagat becomes n before the m of mātṛ: jagat + mātar → jaganmātar.", "hi": "जगत् का अन्तिम 'त्' आगे के 'म' (मातृ) के कारण 'न्' बन जाता है: जगत् + मातर् → जगन्मातर्।"}
+     },
+     {
+      "name": "r before a voiced sound",
+      "rule": "ḥ (from r) + m → r m",
+      "explanation": {
+       "en": "mātar, 'O Mother', ends in r, which turns to ḥ only at a pause. Before the m of mahālakṣmi (next display word) the r stays: jaganmātaḥ → jaganmātar mahālakṣmi.",
+       "hi": "मातर् ('हे माता') का अन्त 'र्' में है, जो रुकने पर ही विसर्ग बनता है। आगे के 'म' (महालक्ष्मि) से पहले 'र्' बना रहता है: जगन्मातः → जगन्मातर् महालक्ष्मि।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "जगत्",
+      "iast": "jagat",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "जगत्", "iast": "jagat"},
+      "sense": {"dict": "mw", "headword": "jagat", "gloss": "the world, esp. this world, earth"},
+      "meaning": {"en": "world", "hi": "जगत"}
+     },
+     {
+      "sa": "मातृ",
+      "iast": "mātṛ",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "मातृ", "iast": "mātṛ"},
+      "sense": {"dict": "mw", "headword": "mātṛ", "gloss": "a mother"},
+      "meaning": {"en": "mother", "hi": "माता"}
+     }
+    ],
+    "meaning": {"en": "O Mother of the world, i.e. Mahālakṣmī", "hi": "हे जगन्माता, अर्थात् महालक्ष्मी"},
+    "literal": {"en": "O Mother of the world", "hi": "हे जगत की माता"},
+    "epithet": true,
+    "aside": {
+     "en": "*Jagat* first means 'that which moves': the world as something alive and moving. The supreme Ruler of the word before is also its Mother.",
+     "hi": "*जगत्* का पहला अर्थ है 'जो चलता है': जीता-जागता, चलता संसार। पिछले शब्द की परम स्वामिनी ही उसकी माता भी हैं।"
+    },
+    "notes": {
+     "en": "mātar is the calling form of mātṛ, 'mother'. Some printings write it without joining: jaganmātaḥ mahālakṣmi; the words are the same.",
+     "hi": "मातर्, मातृ ('माता') का सम्बोधन रूप है। कुछ पाठ इसे बिना जोड़े लिखते हैं: जगन्मातः महालक्ष्मि; शब्द वही हैं।"
+    },
+    "confidence": "high",
+    "sources": ["mw-jagat", "mw-matr", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar", "greenmesg-mahalakshmi-ashtakam", "vignanam-mahalakshmi-ashtakam"]
+   },
+   "w6": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "लक्ष्मि", "iast": "lakṣmi"}],
+    "meaning": {"en": "O Mahālakṣmī", "hi": "हे महालक्ष्मी"},
+    "literal": {"en": "O great Lakṣmī", "hi": "हे महान लक्ष्मी"},
+    "epithet": true,
+    "notes": {
+     "en": "The long ī of lakṣmī becomes short when she is called: mahālakṣmī → mahālakṣmi. This half-line, mahālakṣmi namo'stu te, closes every one of the eight verses.",
+     "hi": "पुकारते समय लक्ष्मी का दीर्घ 'ई' ह्रस्व हो जाता है: महालक्ष्मी → महालक्ष्मि। यह आधी पंक्ति, महालक्ष्मि नमोऽस्तु ते, आठों श्लोकों के अन्त में आती है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-maha", "mw-lakshmii", "mw-mahalakshmi", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"],
+    "same_as": "mahalakshmi-ashtakam/v1/w6"
+   },
+   "w7": {
+    "padaccheda": [{"sa": "नमः", "iast": "namaḥ"}, {"sa": "अस्तु", "iast": "astu"}],
+    "sandhi": [
+     {
+      "name": "visarga + pūrvarūpa",
+      "rule": "aḥ + a → o '",
+      "explanation": {
+       "en": "The -aḥ of namaḥ becomes -o before the a of astu, and that a merges into the o, shown by the mark ऽ: namaḥ + astu → namo 'stu.",
+       "hi": "नमः का '-अः' आगे के 'अ' (अस्तु) के कारण 'ओ' बनता है, और वह 'अ' 'ओ' में समा जाता है, जिसे ऽ चिह्न दिखाता है: नमः + अस्तु → नमोऽस्तु।"
+      }
+     }
+    ],
+    "meaning": {"en": "salutations", "hi": "नमस्कार हो"},
+    "confidence": "high",
+    "sources": ["mw-namas", "mw-astu", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"],
+    "same_as": "mahalakshmi-ashtakam/v1/w7"
+   },
+   "w8": {
+    "padaccheda": [{"sa": "ते", "iast": "te"}],
+    "meaning": {"en": "to You, i.e. Mahālakṣmī", "hi": "आपको, अर्थात् महालक्ष्मी को"},
+    "notes": {
+     "en": "The short form of 'to you'. Some printings join it to the word before: namo'stute; the words and sense are the same.",
+     "hi": "'तुम्हें / आपको' का छोटा रूप। कुछ छपे पाठ इसे पिछले शब्द से जोड़कर नमोऽस्तुते लिखते हैं; शब्द और अर्थ वही हैं।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-yushmad", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"],
+    "same_as": "mahalakshmi-ashtakam/v1/w8"
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "पद्मासनस्थिते",
+    "iast": "padmāsanasthite",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "पद्मासनस्थिता", "iast": "padmāsanasthitā"},
+     "gender": "feminine",
+     "case": "vocative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "स्था", "iast": "sthā", "gana": 1}, "prefixes": [], "suffix": "kta"}
+    },
+    "role": "sambodhana",
+    "head": null
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "देवि",
+    "iast": "devi",
+    "morph": {"type": "subanta", "stem": {"sa": "देवी", "iast": "devī"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+    "role": "sambodhana",
+    "head": null
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "परब्रह्मस्वरूपिणि",
+    "iast": "parabrahmasvarūpiṇi",
+    "morph": {"type": "subanta", "stem": {"sa": "परब्रह्मस्वरूपिणी", "iast": "parabrahmasvarūpiṇī"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+    "role": "sambodhana",
+    "head": null
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "परमेशि",
+    "iast": "parameśi",
+    "morph": {"type": "subanta", "stem": {"sa": "परमेशी", "iast": "parameśī"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+    "role": "sambodhana",
+    "head": null
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "जगन्मातः",
+    "iast": "jaganmātaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "जगन्मातृ", "iast": "jaganmātṛ"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+    "role": "sambodhana",
+    "head": null
+   },
+   {
+    "id": "p6",
+    "words": ["w6"],
+    "sa": "महालक्ष्मि",
+    "iast": "mahālakṣmi",
+    "morph": {"type": "subanta", "stem": {"sa": "महालक्ष्मी", "iast": "mahālakṣmī"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+    "role": "sambodhana",
+    "head": null
+   },
+   {
+    "id": "p7",
+    "words": ["w7"],
+    "sa": "नमः",
+    "iast": "namaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "नमस्", "iast": "namas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p8"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "अस्तु",
+    "iast": "astu",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p9",
+    "words": ["w8"],
+    "sa": "ते",
+    "iast": "te",
+    "morph": {"type": "subanta", "stem": {"sa": "युष्मद्", "iast": "yuṣmad"}, "gender": "feminine", "case": "dative", "number": "singular"},
+    "role": "sampradāna",
+    "head": "p8"
+   }
+  ],
+  "compounds": {
+   "c1": {
+    "members": ["w1"],
+    "iast": "padma-āsana-sthitā",
+    "type": "tatpuruṣa",
+    "subtype": "saptamī",
+    "structure": "((padma-āsana)-sthita)",
+    "vigraha": "पद्मम् एव आसनम् पद्मासनम्, तस्मिन् स्थिता पद्मासनस्थिता, तत्सम्बुद्धौ",
+    "meaning": {"en": "seated on a lotus as her seat", "hi": "कमल के आसन पर विराजमान"},
+    "note": {"en": "padma-āsana is 'a lotus that is a seat'; the whole says 'seated on that lotus seat'.", "hi": "पद्म-आसन यानी 'कमल जो आसन है'; पूरा शब्द कहता है 'उस कमल-आसन पर बैठी हुई'।"}
+   },
+   "c2": {
+    "members": ["w3"],
+    "iast": "para-brahma-svarūpiṇī",
+    "type": "bahuvrīhi",
+    "structure": "((para-brahman)-svarūpin)",
+    "vigraha": "परं ब्रह्म एव स्वरूपं यस्याः सा परब्रह्मस्वरूपिणी, तत्सम्बुद्धौ",
+    "meaning": {"en": "she whose very form is the supreme Brahman", "hi": "परब्रह्म ही जिनका स्वरूप है"},
+    "note": {"en": "para-brahman is 'the supreme Brahman'; svarūpiṇī adds 'she who has (that) as her own form'.", "hi": "पर-ब्रह्म यानी 'परम ब्रह्म'; स्वरूपिणी जोड़ता है 'वह, जिसका अपना स्वरूप (वही) है'।"}
+   },
+   "c3": {"members": ["w4"], "iast": "parama-īśī", "type": "karmadhāraya", "vigraha": "परमा चासौ ईशी च परमेशी, तत्सम्बुद्धौ", "meaning": {"en": "the supreme Ruler", "hi": "परम स्वामिनी, परमेश्वरी"}},
+   "c4": {"members": ["w5"], "iast": "jagat-mātṛ", "type": "tatpuruṣa", "subtype": "ṣaṣṭhī", "vigraha": "जगतः माता जगन्माता, तत्सम्बुद्धौ", "meaning": {"en": "the Mother of the world", "hi": "जगत की माता"}},
+   "c5": {"members": ["w6"], "iast": "mahā-lakṣmī", "type": "karmadhāraya", "vigraha": "महती चासौ लक्ष्मीः च महालक्ष्मीः, तत्सम्बुद्धौ", "meaning": {"en": "the great Lakṣmī", "hi": "महान लक्ष्मी"}}
+  }
+ }
+}

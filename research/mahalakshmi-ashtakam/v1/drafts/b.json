@@ -1,0 +1,592 @@
+{
+ "id": "v1",
+ "number": 1,
+ "kind": "verse",
+ "meter": "anushtubh",
+ "concepts": ["mahamaya", "lakshmi-holds-vishnus-emblems"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "नमस्तेऽस्तु", "iast": "namaste'stu"},
+    {"id": "w2", "text": "महामाये", "iast": "mahāmāye"},
+    {"id": "w3", "text": "श्रीपीठे", "iast": "śrīpīṭhe"},
+    {"id": "w4", "text": "सुरपूजिते", "iast": "surapūjite"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "शङ्खचक्रगदाहस्ते", "iast": "śaṅkhacakragadāhaste"},
+    {"id": "w6", "text": "महालक्ष्मि", "iast": "mahālakṣmi"},
+    {"id": "w7", "text": "नमोऽस्तु", "iast": "namo'stu"},
+    {"id": "w8", "text": "ते", "iast": "te"}
+   ],
+   "end": "॥ १ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w2"],
+   "iast": "mahā-māye",
+   "type": "karmadhāraya",
+   "vigraha": "महती माया महामाया, तत्सम्बुद्धौ हे महामाये",
+   "meaning": {"en": "O great Māyā, great wondrous power", "hi": "हे महान माया, महान अद्भुत शक्ति"}
+  },
+  "c2": {
+   "members": ["w3"],
+   "iast": "śrī-pīṭhe",
+   "type": "bahuvrīhi",
+   "vigraha": "श्रियः पीठम् आसनं यस्याः सा श्रीपीठा, तत्सम्बुद्धौ हे श्रीपीठे",
+   "meaning": {"en": "O You whose seat is the holy Śrī-pīṭha", "hi": "हे श्रीपीठ पर विराजने वाली"},
+   "note": {
+    "en": "Describes the Goddess addressed in this line. The ending can also be read as 'on the Śrī-pīṭha' (seated there), with the same sense.",
+    "hi": "इस पंक्ति में पुकारी गई देवी का वर्णन। अन्त को 'श्रीपीठ पर' (वहाँ स्थित) भी पढ़ा जा सकता है; अर्थ वही रहता है।"
+   }
+  },
+  "c3": {
+   "members": ["w4"],
+   "iast": "sura-pūjite",
+   "type": "tatpuruṣa",
+   "subtype": "tṛtīyā",
+   "vigraha": "सुरैः पूजिता सुरपूजिता, तत्सम्बुद्धौ हे सुरपूजिते",
+   "meaning": {"en": "O You who are worshipped by the gods", "hi": "हे देवताओं से पूजित"}
+  },
+  "c4": {
+   "members": ["w5"],
+   "iast": "śaṅkha-cakra-gadā-haste",
+   "type": "bahuvrīhi",
+   "structure": "((śaṅkha-cakra-gadā)-hasta)",
+   "vigraha": "शङ्खश्च चक्रं च गदा च शङ्खचक्रगदाः, ताः हस्ते यस्याः सा शङ्खचक्रगदाहस्ता, तत्सम्बुद्धौ हे शङ्खचक्रगदाहस्ते",
+   "meaning": {"en": "O You who hold the conch, the discus and the mace in Your hands", "hi": "हे हाथों में शंख, चक्र और गदा धारण करने वाली"},
+   "note": {
+    "en": "The three emblems are listed side by side, then hasta 'hand' turns the list into a description of the one who holds them: Mahālakṣmī.",
+    "hi": "तीनों आयुध साथ-साथ गिनाए गए हैं, फिर 'हस्त' (हाथ) इस सूची को धारण करने वाली का वर्णन बना देता है: महालक्ष्मी।"
+   }
+  },
+  "c5": {
+   "members": ["w6"],
+   "iast": "mahā-lakṣmi",
+   "type": "karmadhāraya",
+   "vigraha": "महती लक्ष्मीः महालक्ष्मीः, तत्सम्बुद्धौ हे महालक्ष्मि",
+   "meaning": {"en": "O great Lakṣmī, Mahālakṣmī", "hi": "हे महान लक्ष्मी, महालक्ष्मी"}
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "नमः",
+   "iast": "namaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "नमस्", "iast": "namas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p3"
+  },
+  {
+   "id": "p2",
+   "words": ["w1"],
+   "sa": "ते",
+   "iast": "te",
+   "morph": {"type": "subanta", "stem": {"sa": "युष्मद्", "iast": "yuṣmad"}, "gender": "feminine", "case": "dative", "number": "singular"},
+   "role": "sampradāna",
+   "head": "p1"
+  },
+  {
+   "id": "p3",
+   "words": ["w1"],
+   "sa": "अस्तु",
+   "iast": "astu",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p4",
+   "words": ["w2"],
+   "sa": "महामाये",
+   "iast": "mahāmāye",
+   "morph": {"type": "subanta", "stem": {"sa": "महामाया", "iast": "mahāmāyā"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+   "role": "sambodhana",
+   "head": null
+  },
+  {
+   "id": "p5",
+   "words": ["w3"],
+   "sa": "श्रीपीठे",
+   "iast": "śrīpīṭhe",
+   "morph": {"type": "subanta", "stem": {"sa": "श्रीपीठा", "iast": "śrīpīṭhā"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p4"
+  },
+  {
+   "id": "p6",
+   "words": ["w4"],
+   "sa": "सुरपूजिते",
+   "iast": "surapūjite",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "सुरपूजिता", "iast": "surapūjitā"},
+    "gender": "feminine",
+    "case": "vocative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "पूज्", "iast": "pūj", "gana": 10}, "prefixes": [], "suffix": "kta"}
+   },
+   "role": "viśeṣaṇa",
+   "head": "p4"
+  },
+  {
+   "id": "p7",
+   "words": ["w5"],
+   "sa": "शङ्खचक्रगदाहस्ते",
+   "iast": "śaṅkhacakragadāhaste",
+   "morph": {"type": "subanta", "stem": {"sa": "शङ्खचक्रगदाहस्ता", "iast": "śaṅkhacakragadāhastā"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p8"
+  },
+  {
+   "id": "p8",
+   "words": ["w6"],
+   "sa": "महालक्ष्मि",
+   "iast": "mahālakṣmi",
+   "morph": {"type": "subanta", "stem": {"sa": "महालक्ष्मी", "iast": "mahālakṣmī"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+   "role": "sambodhana",
+   "head": null
+  },
+  {
+   "id": "p9",
+   "words": ["w7"],
+   "sa": "नमः",
+   "iast": "namaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "नमस्", "iast": "namas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p10"
+  },
+  {
+   "id": "p10",
+   "words": ["w7"],
+   "sa": "अस्तु",
+   "iast": "astu",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "loṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p11",
+   "words": ["w8"],
+   "sa": "ते",
+   "iast": "te",
+   "morph": {"type": "subanta", "stem": {"sa": "युष्मद्", "iast": "yuṣmad"}, "gender": "feminine", "case": "dative", "number": "singular"},
+   "role": "sampradāna",
+   "head": "p9"
+  }
+ ],
+ "adhyahara": [],
+ "anvaya": ["p5", "p6", "p4", "p2", "p1", "p3", "p7", "p8", "p11", "p9", "p10"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "Let there be a bow to You,"},
+     {"refs": ["w2"], "text": "O Mahāmāyā, great wondrous power,"},
+     {"refs": ["w3"], "text": "whose seat is the holy Śrī-pīṭha,"},
+     {"refs": ["w4"], "text": "worshipped by the gods!"}
+    ],
+    [
+     {"refs": ["w5"], "text": "O You who hold the conch, the discus and the mace in Your hands,"},
+     {"refs": ["w6"], "text": "O Mahālakṣmī,"},
+     {"refs": ["w8"], "text": "to You"},
+     {"refs": ["w7"], "text": "let there be a bow."}
+    ]
+   ],
+   "bhavartha": "Indra bows to the Goddess. He greets her as Mahāmāyā, the great wondrous power, who sits on the holy seat of fortune and whom the gods worship. In her hands she holds the conch, the discus and the mace. To this Mahālakṣmī he bows, and bows again."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w3"], "text": "श्रीपीठ पर विराजमान,"},
+     {"refs": ["w4"], "text": "देवताओं से पूजित"},
+     {"refs": ["w2"], "text": "हे महामाया (महान अद्भुत शक्ति)!"},
+     {"refs": ["w1"], "text": "आपको नमस्कार हो।"}
+    ],
+    [
+     {"refs": ["w5"], "text": "हाथों में शंख, चक्र और गदा धारण करने वाली"},
+     {"refs": ["w6"], "text": "हे महालक्ष्मी!"},
+     {"refs": ["w8"], "text": "आपको"},
+     {"refs": ["w7"], "text": "नमस्कार हो।"}
+    ]
+   ],
+   "bhavartha": "इन्द्र देवी को प्रणाम करते हैं। वे उन्हें महामाया कहकर पुकारते हैं, वह महान अद्भुत शक्ति जो पवित्र श्रीपीठ पर विराजती हैं और जिनकी देवता पूजा करते हैं। उनके हाथों में शंख, चक्र और गदा हैं। ऐसी महालक्ष्मी को इन्द्र नमस्कार करते हैं, और फिर नमस्कार करते हैं।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w2"],
+   "kind": "theology",
+   "body": {
+    "en": "Today *māyā* usually means 'illusion', but its older sense is wondrous, more-than-natural power. *Mahā-māyā* is that power at its greatest; in philosophy, māyā is the source of the whole visible world. The name links goddesses: Māyā is a name of Lakṣmī, and Māyā in person is sometimes taken to be Durgā, as Mahālakṣmī herself sometimes is. Indra greets her first as this power, and only at the close of the verse as Mahālakṣmī.",
+    "hi": "आज *माया* का अर्थ प्रायः 'भ्रम' समझा जाता है, पर इसका पुराना अर्थ है अद्भुत, अलौकिक शक्ति। *महा-माया* वही शक्ति अपने सबसे बड़े रूप में है; दर्शन में माया ही दिखाई देने वाले पूरे जगत् का स्रोत है। यह नाम देवियों को जोड़ता है: माया लक्ष्मी का भी नाम है, और मूर्त रूप में माया को कभी-कभी दुर्गा माना जाता है, जैसे स्वयं महालक्ष्मी को भी। इन्द्र पहले उन्हें इसी शक्ति के रूप में पुकारते हैं, और श्लोक के अन्त में ही महालक्ष्मी कहते हैं।"
+   },
+   "citations": [
+    {"source": "mw-maya", "locator": "MW māyā, p. 811", "quote": "art, wisdom, extraordinary or supernatural power (only in the earlier language)"},
+    {"source": "mw-maya", "locator": "MW māyā, p. 811", "quote": "regarded as the source of the visible universe"},
+    {"source": "mw-maya", "locator": "MW māyā, p. 811", "quote": "of Lakṣmī, W."},
+    {"source": "mw-maya", "locator": "MW māyā, p. 811", "quote": "Illusion personified (sometimes identified with Durgā"},
+    {"source": "mw-mahalakshmi", "locator": "MW mahālakṣmī, p. 800", "quote": "sometimes identified with Durgā or with Sarasvatī"},
+    {"source": "greenmesg-mahalakshmi-ashtakam", "locator": "verse 1, meaning", "quote": "O Mahamaya (the Primordial Cause of Creation)"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w3"],
+   "kind": "context",
+   "body": {
+    "en": "A *pīṭha* is a seat: a stool, a royal throne, the stand an image rests on, and also a holy site, one of the temples raised on the spots where Pārvatī's limbs fell to earth. *Śrī* is splendour and fortune, and also Lakṣmī's own name. So *śrī-pīṭhā* holds several pictures at once: she sits on a throne of splendour, on her own holy seat, and she herself is the seat from which all fortune comes.",
+    "hi": "*पीठ* का अर्थ है आसन: चौकी, राजसिंहासन, वह आधार जिस पर मूर्ति रखी जाती है, और एक पवित्र स्थान भी, उन मन्दिरों में से एक जो वहाँ बने जहाँ पार्वती के अंग पृथ्वी पर गिरे। *श्री* का अर्थ है शोभा और सौभाग्य, और यह लक्ष्मी का अपना नाम भी है। इसलिए *श्री-पीठा* में कई चित्र एक साथ हैं: वे शोभा के सिंहासन पर बैठी हैं, अपने पवित्र पीठ पर विराजती हैं, और स्वयं वह आधार हैं जिससे सारा सौभाग्य आता है।"
+   },
+   "citations": [
+    {"source": "mw-pitha", "locator": "MW pīṭha, p. 629", "quote": "royal seat, throne"},
+    {"source": "mw-pitha", "locator": "MW pīṭha, p. 629", "quote": "erected on the 51 spots where the limbs of Pārvatī fell"},
+    {"source": "mw-shri", "locator": "MW śrī, p. 1098", "quote": "N. of Lakṣmī"},
+    {"source": "gitapress-devi-stotra-ratnakar", "locator": "verse 1, Hindi translation", "quote": "श्रीपीठपर स्थित"},
+    {"source": "sanskritdocuments-mahalakshmyashtakam", "locator": "verse 1, English rendering", "quote": "the basis for all wealth"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a3",
+   "refs": ["w4"],
+   "kind": "context",
+   "body": {
+    "en": "*Sura-pūjitā*, worshipped by the gods, and the one praising her here is their king. The printed texts open the hymn with the heading 'Indra said', so these verses are Indra's own words. The king of heaven stands among the worshippers he names, and in this one verse he bows to her twice: 'a bow to You' opens the first line and closes the second, a greeting that comes back at the end of every verse.",
+    "hi": "*सुर-पूजिता*, देवताओं से पूजित, और यहाँ उनकी स्तुति करने वाला स्वयं देवताओं का राजा है। छपे हुए पाठ इस स्तोत्र को 'इन्द्र उवाच' (इन्द्र बोले) शीर्षक से आरम्भ करते हैं, इसलिए ये श्लोक इन्द्र के अपने वचन हैं। स्वर्ग के राजा उन्हीं पूजकों के बीच खड़े हैं जिनका वे नाम लेते हैं, और इसी एक श्लोक में दो बार प्रणाम करते हैं: 'आपको नमस्कार हो' पहली पंक्ति खोलता है और दूसरी को पूरा करता है, और यही नमस्कार हर श्लोक के अन्त में लौटता है।"
+   },
+   "citations": [
+    {"source": "gitapress-devi-stotra-ratnakar", "locator": "verse 1, heading and Hindi translation", "quote": "इन्द्र बोले"},
+    {"source": "stotranidhi-mahalakshmi-ashtakam", "locator": "verse 1, heading", "quote": "इन्द्र उवाच ।"},
+    {"source": "khemraj-brihat-stotra-ratnakar", "locator": "verse 1, heading", "quote": "इन्द्र उवाच"},
+    {"source": "nirnayasagar-brihat-stotra-ratnakar", "locator": "1932 p. 172, verse 1, heading", "quote": "इंद्र उवाच"},
+    {"source": "stotrasamhita-mahalakshmyashtakam", "locator": "verse 1, heading", "quote": "इन्द्र उवाच"},
+    {"source": "mw-pujita", "locator": "MW pūjita, p. 641", "quote": "honoured, received or treated respectfully, worshipped, adored"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a4",
+   "refs": ["w5"],
+   "kind": "theology",
+   "body": {
+    "en": "Conch, discus and mace are the emblems Viṣṇu holds, and the discus above all is his weapon. Here they rest in Lakṣmī's hands. Tradition holds Mahālakṣmī to be Viṣṇu's own power, his *śakti*, so she carries what he carries. The picture is not gentle only: the conch is the horn heroes blow in battle, the mace is a war-club. The giver of fortune is armed.",
+    "hi": "शंख, चक्र और गदा विष्णु के आयुध हैं, और चक्र तो विशेष रूप से उन्हीं का अस्त्र है। यहाँ ये लक्ष्मी के हाथों में हैं। परम्परा महालक्ष्मी को विष्णु की अपनी शक्ति मानती है, इसलिए जो वे धारण करते हैं, वही वे भी धारण करती हैं। यह चित्र केवल कोमल नहीं: शंख वह है जिसे वीर युद्ध में फूँकते हैं, गदा युद्ध का भारी डण्डा है। सौभाग्य देने वाली देवी शस्त्रधारी भी हैं।"
+   },
+   "citations": [
+    {"source": "mw-cakra", "locator": "MW cakra, p. 380", "quote": "a discus or sharp circular missile weapon (esp. that of Viṣṇu)"},
+    {"source": "mw-mahalakshmi", "locator": "MW mahālakṣmī, p. 800", "quote": "properly the Śakti of Nārāyaṇa or Viṣṇu"},
+    {"source": "mw-shankha", "locator": "MW śaṅkha, p. 1047", "quote": "a conch-shell perforated at one end is also used as a wind instrument or horn"},
+    {"source": "mw-gada", "locator": "MW gadā, p. 344", "quote": "a mace, club, bludgeon"},
+    {"source": "gitapress-devi-stotra-ratnakar", "locator": "verse 1, Hindi translation", "quote": "हाथमें शंख, चक्र और गदा धारण करनेवाली"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "नमः", "iast": "namaḥ"}, {"sa": "ते", "iast": "te"}, {"sa": "अस्तु", "iast": "astu"}],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "ḥ + t → s + t",
+     "explanation": {
+      "en": "The final -ḥ of namaḥ becomes s before the t of te: namaḥ + te → namas te.",
+      "hi": "नमः का अन्तिम 'ः' आगे के 'त' (ते) के कारण 'स्' बन जाता है: नमः + ते → नमस्ते।"
+     }
+    },
+    {
+     "name": "pūrvarūpa",
+     "rule": "e + a → e '",
+     "explanation": {
+      "en": "The a of astu merges into the e of te, shown by the mark ऽ: te + astu → te 'stu.",
+      "hi": "अस्तु का 'अ' ते के 'ए' में समा जाता है, जिसे ऽ चिह्न दिखाता है: ते + अस्तु → तेऽस्तु।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "नमस्",
+     "iast": "namas",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "नम्", "iast": "nam", "gana": 1, "gloss": {"en": "to bow", "hi": "झुकना"}},
+     "sense": {"dict": "mw", "headword": "namas", "gloss": "bow, obeisance, reverential salutation, adoration"},
+     "meaning": {"en": "bow", "hi": "नमस्कार"}
+    },
+    {
+     "sa": "ते",
+     "iast": "te",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "युष्मद्", "iast": "yuṣmad"},
+     "sense": {"dict": "mw", "headword": "yuṣmad", "gloss": "the base of the 2nd pers. pron."},
+     "meaning": {"en": "to You", "hi": "आपको"}
+    },
+    {
+     "sa": "अस्तु",
+     "iast": "astu",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+     "sense": {"dict": "mw", "headword": "astu", "gloss": "let it be, be it so"},
+     "meaning": {"en": "let (it) be", "hi": "हो"}
+    }
+   ],
+   "meaning": {"en": "let there be a bow to You, i.e. Mahāmāyā", "hi": "आपको, अर्थात् महामाया को, नमस्कार हो"},
+   "confidence": "high",
+   "sources": ["mw-namas", "mw-yushmad", "mw-astu", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"]
+  },
+  "w2": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "माये", "iast": "māye"}],
+   "components": [
+    {
+     "sa": "महत्",
+     "iast": "mahat",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+     "sense": {"dict": "mw", "headword": "mahā", "gloss": "in comp. for mahat"},
+     "meaning": {"en": "great", "hi": "महान"}
+    },
+    {
+     "sa": "माया",
+     "iast": "māyā",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "माया", "iast": "māyā"},
+     "sense": {"dict": "mw", "headword": "māyā", "gloss": "art, wisdom, extraordinary or supernatural power"},
+     "meaning": {"en": "power", "hi": "शक्ति"}
+    }
+   ],
+   "meaning": {"en": "O Mahāmāyā, great wondrous power", "hi": "हे महामाया, महान अद्भुत शक्ति"},
+   "literal": {"en": "O great Māyā", "hi": "हे महान माया"},
+   "epithet": true,
+   "alternatives": [
+    {"reading": {"en": "O great enchantress", "hi": "हे महान मोहिनी"}, "note": "hindupedia-ramachander renders 'the great enchantress'; sanskritdocuments 'the illusory power of the universe'."}
+   ],
+   "confidence": "high",
+   "sources": ["mw-maha", "mw-maya", "mw-mahamaya", "gitapress-devi-stotra-ratnakar", "greenmesg-mahalakshmi-ashtakam", "shlokam-mahalakshmi-ashtakam"]
+  },
+  "w3": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "श्री", "iast": "śrī"}, {"sa": "पीठे", "iast": "pīṭhe"}],
+   "components": [
+    {
+     "sa": "श्री",
+     "iast": "śrī",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "श्री", "iast": "śrī"},
+     "sense": {"dict": "mw", "headword": "śrī", "gloss": "light, lustre, radiance, splendour, glory, beauty"},
+     "meaning": {"en": "splendour", "hi": "शोभा"}
+    },
+    {
+     "sa": "पीठ",
+     "iast": "pīṭha",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "पीठ", "iast": "pīṭha"},
+     "sense": {"dict": "mw", "headword": "pīṭha", "gloss": "a stool, seat, chair, bench"},
+     "meaning": {"en": "seat", "hi": "आसन"}
+    }
+   ],
+   "meaning": {"en": "O You whose seat is the holy Śrī-pīṭha, i.e. Mahāmāyā", "hi": "हे पवित्र श्रीपीठ पर विराजने वाली, अर्थात् महामाया"},
+   "literal": {"en": "O You whose seat is the seat of splendour", "hi": "हे शोभा के आसन वाली"},
+   "notes": {
+    "en": "Read as a description of the Goddess addressed, like the words around it. The same form can also mean 'on the Śrī-pīṭha', i.e. seated there.",
+    "hi": "आसपास के शब्दों की तरह, पुकारी गई देवी का वर्णन। यही रूप 'श्रीपीठ पर', अर्थात् वहाँ विराजमान, भी हो सकता है।"
+   },
+   "alternatives": [
+    {"reading": {"en": "who are the basis of all wealth", "hi": "जो सारी सम्पदा का आधार हैं"}, "note": "sanskritdocuments: 'the basis for all wealth'; hindupedia: 'Who lives in riches'."},
+    {"reading": {"en": "who reside in the Śrī Cakra", "hi": "जो श्रीचक्र में निवास करती हैं"}, "note": "shlokam: 'in Sri Chakra'."}
+   ],
+   "confidence": "medium",
+   "sources": ["mw-shri", "mw-pitha", "gitapress-devi-stotra-ratnakar", "greenmesg-mahalakshmi-ashtakam", "shlokam-mahalakshmi-ashtakam", "sanskritdocuments-mahalakshmyashtakam"]
+  },
+  "w4": {
+   "compound": "c3",
+   "padaccheda": [{"sa": "सुर", "iast": "sura"}, {"sa": "पूजिते", "iast": "pūjite"}],
+   "components": [
+    {
+     "sa": "सुर",
+     "iast": "sura",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "सुर", "iast": "sura"},
+     "sense": {"dict": "mw", "headword": "sura", "gloss": "a god, divinity, deity"},
+     "meaning": {"en": "gods", "hi": "देवता"}
+    },
+    {
+     "sa": "पूजित",
+     "iast": "pūjita",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "पूज्", "iast": "pūj", "gana": 10, "gloss": {"en": "to worship", "hi": "पूजना"}},
+     "formation": "kta (past passive participle)",
+     "sense": {"dict": "mw", "headword": "pūjita", "gloss": "honoured, received or treated respectfully, worshipped, adored"},
+     "meaning": {"en": "worshipped", "hi": "पूजित"}
+    }
+   ],
+   "meaning": {"en": "O You who are worshipped by the gods, i.e. Mahāmāyā", "hi": "हे देवताओं से पूजित, अर्थात् महामाया"},
+   "confidence": "high",
+   "sources": ["mw-sura", "mw-pujita", "gitapress-devi-stotra-ratnakar", "greenmesg-mahalakshmi-ashtakam", "shlokam-mahalakshmi-ashtakam"]
+  },
+  "w5": {
+   "compound": "c4",
+   "padaccheda": [{"sa": "शङ्ख", "iast": "śaṅkha"}, {"sa": "चक्र", "iast": "cakra"}, {"sa": "गदा", "iast": "gadā"}, {"sa": "हस्ते", "iast": "haste"}],
+   "components": [
+    {
+     "sa": "शङ्ख",
+     "iast": "śaṅkha",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "शङ्ख", "iast": "śaṅkha"},
+     "sense": {"dict": "mw", "headword": "śaṅkha", "gloss": "a shell, (esp.) the conch-shell"},
+     "meaning": {"en": "conch", "hi": "शंख"}
+    },
+    {
+     "sa": "चक्र",
+     "iast": "cakra",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "चक्र", "iast": "cakra"},
+     "sense": {"dict": "mw", "headword": "cakra", "gloss": "a discus or sharp circular missile weapon (esp. that of Viṣṇu)"},
+     "meaning": {"en": "discus", "hi": "चक्र"}
+    },
+    {
+     "sa": "गदा",
+     "iast": "gadā",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "गदा", "iast": "gadā"},
+     "sense": {"dict": "mw", "headword": "gadā", "gloss": "a mace, club, bludgeon"},
+     "meaning": {"en": "mace", "hi": "गदा"}
+    },
+    {
+     "sa": "हस्त",
+     "iast": "hasta",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "हस्त", "iast": "hasta"},
+     "sense": {"dict": "mw", "headword": "hasta", "gloss": "the hand"},
+     "meaning": {"en": "hand", "hi": "हाथ"}
+    }
+   ],
+   "meaning": {"en": "O You who hold the conch, the discus and the mace in Your hands, i.e. Mahālakṣmī", "hi": "हे हाथों में शंख, चक्र और गदा धारण करने वाली, अर्थात् महालक्ष्मी"},
+   "confidence": "high",
+   "sources": ["mw-shankha", "mw-cakra", "mw-gada", "mw-hasta", "mw-shankhacakra", "mw-gadahasta", "gitapress-devi-stotra-ratnakar", "greenmesg-mahalakshmi-ashtakam", "shlokam-mahalakshmi-ashtakam"]
+  },
+  "w6": {
+   "compound": "c5",
+   "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "लक्ष्मि", "iast": "lakṣmi"}],
+   "components": [
+    {
+     "sa": "महत्",
+     "iast": "mahat",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+     "sense": {"dict": "mw", "headword": "mahā", "gloss": "in comp. for mahat"},
+     "meaning": {"en": "great", "hi": "महान"}
+    },
+    {
+     "sa": "लक्ष्मी",
+     "iast": "lakṣmī",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "लक्ष्मी", "iast": "lakṣmī"},
+     "sense": {"dict": "mw", "headword": "lakṣmī", "gloss": "N. of the goddess of fortune and beauty"},
+     "meaning": {"en": "Lakṣmī", "hi": "लक्ष्मी"}
+    }
+   ],
+   "meaning": {"en": "O Mahālakṣmī, great Lakṣmī", "hi": "हे महालक्ष्मी, महान लक्ष्मी"},
+   "epithet": true,
+   "aside": {
+    "en": "Lakṣmī first meant a mark or sign, then a good sign: good fortune. The goddess is fortune itself, and 'great' sets her above every lesser luck.",
+    "hi": "लक्ष्मी का पहला अर्थ था चिह्न, फिर शुभ चिह्न: सौभाग्य। देवी स्वयं सौभाग्य हैं, और 'महा' उन्हें हर छोटे सौभाग्य से ऊपर रखता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-mahalakshmi", "mw-lakshmii", "mw-maha", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "नमः", "iast": "namaḥ"}, {"sa": "अस्तु", "iast": "astu"}],
+   "sandhi": [
+    {
+     "name": "visarga + pūrvarūpa",
+     "rule": "aḥ + a → o '",
+     "explanation": {
+      "en": "The -aḥ of namaḥ becomes -o before the a of astu, and that a merges into the o, shown by the mark ऽ: namaḥ + astu → namo 'stu.",
+      "hi": "नमः का '-अः' आगे के 'अ' (अस्तु) के कारण 'ओ' बनता है, और वह 'अ' 'ओ' में समा जाता है, जिसे ऽ चिह्न दिखाता है: नमः + अस्तु → नमोऽस्तु।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "नमस्",
+     "iast": "namas",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "नम्", "iast": "nam", "gana": 1, "gloss": {"en": "to bow", "hi": "झुकना"}},
+     "sense": {"dict": "mw", "headword": "namas", "gloss": "bow, obeisance, reverential salutation, adoration"},
+     "meaning": {"en": "bow", "hi": "नमस्कार"}
+    },
+    {
+     "sa": "अस्तु",
+     "iast": "astu",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+     "sense": {"dict": "mw", "headword": "astu", "gloss": "let it be, be it so"},
+     "meaning": {"en": "let (it) be", "hi": "हो"}
+    }
+   ],
+   "meaning": {"en": "let there be a bow (to You, i.e. Mahālakṣmī)", "hi": "नमस्कार हो (आपको, अर्थात् महालक्ष्मी को)"},
+   "confidence": "high",
+   "sources": ["mw-namas", "mw-astu", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "ते", "iast": "te"}],
+   "components": [
+    {
+     "sa": "ते",
+     "iast": "te",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "युष्मद्", "iast": "yuṣmad"},
+     "sense": {"dict": "mw", "headword": "yuṣmad", "gloss": "the base of the 2nd pers. pron."},
+     "meaning": {"en": "to You", "hi": "आपको"}
+    }
+   ],
+   "meaning": {"en": "to You, i.e. Mahālakṣmī", "hi": "आपको, अर्थात् महालक्ष्मी को"},
+   "notes": {
+    "en": "Here te is the short form of 'you' meaning 'to you', not the plural 'they'. Some printings join it to the verb as namo'stute; the words are the same.",
+    "hi": "यहाँ 'ते' का अर्थ 'आपको' है, बहुवचन 'वे' नहीं। कुछ छपे पाठ इसे क्रिया से जोड़कर 'नमोऽस्तुते' लिखते हैं; शब्द वही हैं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-yushmad", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar", "greenmesg-mahalakshmi-ashtakam"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-17", "by": "ai", "action": "Drafted from evidence pack."}]
+ },
+ "_new_concepts": {
+  "mahamaya": {
+   "name": {"en": "Mahāmāyā, the great power", "hi": "महामाया, महान शक्ति"},
+   "description": {
+    "en": "Mahālakṣmī greeted not only as the giver of fortune but as Mahāmāyā, the great wondrous power behind the visible world, a name she shares with Durgā.",
+    "hi": "महालक्ष्मी को केवल सौभाग्य देने वाली नहीं, बल्कि महामाया के रूप में प्रणाम, वह महान अद्भुत शक्ति जिससे दिखाई देने वाला जगत् बनता है; यह नाम दुर्गा से भी जुड़ा है।"
+   }
+  },
+  "lakshmi-holds-vishnus-emblems": {
+   "name": {"en": "Lakṣmī with Viṣṇu's emblems", "hi": "विष्णु के आयुध धारण करती लक्ष्मी"},
+   "description": {
+    "en": "Mahālakṣmī holds the conch, discus and mace that are Viṣṇu's own: as his power she carries his weapons, and the giver of fortune is also a protector.",
+    "hi": "महालक्ष्मी विष्णु के अपने शंख, चक्र और गदा धारण करती हैं: उनकी शक्ति होने के नाते वे उनके आयुध रखती हैं, और सौभाग्य देने वाली रक्षक भी हैं।"
+   }
+  }
+ }
+}

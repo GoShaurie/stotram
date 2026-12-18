@@ -1,0 +1,585 @@
+{
+ "id": "v5",
+ "number": 5,
+ "kind": "verse",
+ "meter": "anushtubh",
+ "concepts": ["adi-shakti"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "आद्यन्तरहिते", "iast": "ādyantarahite"},
+    {"id": "w2", "text": "देवि", "iast": "devi"},
+    {"id": "w3", "text": "आद्यशक्तिमहेश्वरि", "iast": "ādyaśaktimaheśvari"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w4", "text": "योगजे", "iast": "yogaje"},
+    {"id": "w5", "text": "योगसम्भूते", "iast": "yogasambhūte"},
+    {"id": "w6", "text": "महालक्ष्मि", "iast": "mahālakṣmi"},
+    {"id": "w7", "text": "नमोऽस्तु", "iast": "namo'stu"},
+    {"id": "w8", "text": "ते", "iast": "te"}
+   ],
+   "end": "॥ ५ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w1"],
+   "iast": "ādy-anta-rahite",
+   "type": "tatpuruṣa",
+   "subtype": "tṛtīyā",
+   "structure": "((ādi-anta)-rahita)",
+   "vigraha": "आदिश्च अन्तश्च आद्यन्तौ, ताभ्यां रहिता आद्यन्तरहिता, तत्सम्बुद्धौ",
+   "meaning": {"en": "O You who are free of beginning and end", "hi": "हे आदि और अन्त से रहित (देवी)"},
+   "note": {
+    "en": "ādi 'beginning' and anta 'end' first join as a pair, 'beginning and end'; then rahita 'free of' governs the pair: free of beginning and end.",
+    "hi": "पहले आदि 'आरम्भ' और अन्त 'समाप्ति' जोड़ी बनाते हैं, 'आदि और अन्त'; फिर रहित 'से मुक्त' इस जोड़ी से जुड़ता है: आदि और अन्त से रहित।"
+   }
+  },
+  "c2": {
+   "members": ["w3"],
+   "iast": "ādya-śakti-maheśvari",
+   "type": "karmadhāraya",
+   "structure": "((ādya-śakti)-(mahā-īśvarī))",
+   "vigraha": "आद्या चासौ शक्तिश्च आद्यशक्तिः; महती चासौ ईश्वरी च महेश्वरी; आद्यशक्तिश्चासौ महेश्वरी च आद्यशक्तिमहेश्वरी, तत्सम्बुद्धौ",
+   "meaning": {"en": "O You who are the first Power and the great Ruler", "hi": "हे आदिशक्ति और महान ईश्वरी"},
+   "note": {
+    "en": "Two names for one person run together: ādya-śakti 'the first Power' and maheśvarī 'the great Ruler'. Only the last member carries the calling ending, so the whole is written as one word.",
+    "hi": "एक ही देवी के दो नाम एक साथ जुड़े हैं: आद्य-शक्ति 'पहली शक्ति' और महेश्वरी 'महान ईश्वरी'। पुकार का अन्त केवल अन्तिम भाग पर है, इसलिए पूरा एक शब्द के रूप में लिखा गया है।"
+   }
+  },
+  "c3": {
+   "members": ["w4"],
+   "iast": "yoga-je",
+   "type": "upapada",
+   "vigraha": "योगाज्जाता योगजा, तत्सम्बुद्धौ",
+   "meaning": {"en": "O You who were born of yoga", "hi": "हे योग से जन्मी"}
+  },
+  "c4": {
+   "members": ["w5"],
+   "iast": "yoga-sambhūte",
+   "type": "tatpuruṣa",
+   "subtype": "pañcamī",
+   "vigraha": "योगात् सम्भूता योगसम्भूता, तत्सम्बुद्धौ",
+   "meaning": {"en": "O You who arose from yoga", "hi": "हे योग से प्रकट हुई"}
+  },
+  "c5": {
+   "members": ["w6"],
+   "iast": "mahā-lakṣmi",
+   "type": "karmadhāraya",
+   "vigraha": "महती चासौ लक्ष्मीश्च महालक्ष्मीः, तत्सम्बुद्धौ",
+   "meaning": {"en": "O great Lakṣmī", "hi": "हे महान लक्ष्मी"}
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "आद्यन्तरहिते",
+   "iast": "ādyantarahite",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "आद्यन्तरहिता", "iast": "ādyantarahitā"},
+    "gender": "feminine",
+    "case": "vocative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "रह्", "iast": "rah", "gana": 1}, "prefixes": [], "suffix": "kta"}
+   },
+   "role": "viśeṣaṇa",
+   "head": "p2"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "देवि",
+   "iast": "devi",
+   "morph": {"type": "subanta", "stem": {"sa": "देवी", "iast": "devī"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+   "role": "sambodhana",
+   "head": null
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "आद्यशक्तिमहेश्वरि",
+   "iast": "ādyaśaktimaheśvari",
+   "morph": {"type": "subanta", "stem": {"sa": "आद्यशक्तिमहेश्वरी", "iast": "ādyaśaktimaheśvarī"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p2"
+  },
+  {
+   "id": "p4",
+   "words": ["w4"],
+   "sa": "योगजे",
+   "iast": "yogaje",
+   "morph": {"type": "subanta", "stem": {"sa": "योगजा", "iast": "yogajā"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p6"
+  },
+  {
+   "id": "p5",
+   "words": ["w5"],
+   "sa": "योगसम्भूते",
+   "iast": "yogasambhūte",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "योगसम्भूता", "iast": "yogasambhūtā"},
+    "gender": "feminine",
+    "case": "vocative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": ["sam"], "suffix": "kta"}
+   },
+   "role": "viśeṣaṇa",
+   "head": "p6"
+  },
+  {
+   "id": "p6",
+   "words": ["w6"],
+   "sa": "महालक्ष्मि",
+   "iast": "mahālakṣmi",
+   "morph": {"type": "subanta", "stem": {"sa": "महालक्ष्मी", "iast": "mahālakṣmī"}, "gender": "feminine", "case": "vocative", "number": "singular"},
+   "role": "sambodhana",
+   "head": null
+  },
+  {
+   "id": "p7",
+   "words": ["w7"],
+   "sa": "नमः",
+   "iast": "namaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "नमस्", "iast": "namas"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p8"
+  },
+  {
+   "id": "p8",
+   "words": ["w7"],
+   "sa": "अस्तु",
+   "iast": "astu",
+   "morph": {
+    "type": "tinanta",
+    "dhatu": {"sa": "अस्", "iast": "as", "gana": 2},
+    "prefixes": [],
+    "lakara": "loṭ",
+    "prayoga": "kartari",
+    "person": 3,
+    "number": "singular",
+    "pada": "parasmaipada"
+   },
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p9",
+   "words": ["w8"],
+   "sa": "ते",
+   "iast": "te",
+   "morph": {"type": "subanta", "stem": {"sa": "युष्मद्", "iast": "yuṣmad"}, "case": "dative", "number": "singular"},
+   "role": "sampradāna",
+   "head": "p7"
+  }
+ ],
+ "adhyahara": [],
+ "anvaya": ["p2", "p1", "p3", "p4", "p5", "p6", "p9", "p7", "p8"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "O Goddess,"},
+     {"refs": ["w1"], "text": "free of beginning and end,"},
+     {"refs": ["w3"], "text": "first Power and great Ruler;"}
+    ],
+    [
+     {"refs": ["w4"], "text": "born of yoga,"},
+     {"refs": ["w5"], "text": "arisen from yoga,"},
+     {"refs": ["w6"], "text": "O Mahālakṣmī,"},
+     {"refs": ["w7"], "text": "let there be a bow"},
+     {"refs": ["w8"], "text": "to You."}
+    ]
+   ],
+   "bhavartha": "Indra bows to the Goddess: You have no beginning and no end, and yet You are the first Power, the great Ruler. You were born of yoga and arose from yoga. O Mahālakṣmī, I bow to You."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "आदि और अन्त से रहित"},
+     {"refs": ["w2"], "text": "हे देवी,"},
+     {"refs": ["w3"], "text": "हे आदिशक्ति, हे महान ईश्वरी,"}
+    ],
+    [
+     {"refs": ["w4"], "text": "योग से जन्मी,"},
+     {"refs": ["w5"], "text": "योग से प्रकट हुई"},
+     {"refs": ["w6"], "text": "हे महालक्ष्मी,"},
+     {"refs": ["w8"], "text": "आपको"},
+     {"refs": ["w7"], "text": "नमस्कार हो।"}
+    ]
+   ],
+   "bhavartha": "इन्द्र देवी को प्रणाम करते हैं: हे देवी, आपका न आदि है न अन्त, फिर भी आप ही पहली शक्ति हैं, महान ईश्वरी हैं। आप योग से जन्मी हैं, योग से ही प्रकट हुई हैं। हे महालक्ष्मी, मैं आपको प्रणाम करता हूँ।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3"],
+   "kind": "context",
+   "body": {
+    "en": "First, yet never begun. The line uses one word twice. *Ādi* means 'beginning', and she is *ādy-anta-rahitā*, 'free of beginning and end'. A breath later she is *ādyā śakti*, the 'first Power', and *ādya*, 'first', grows from that same word. So the Goddess has no beginning, and yet she is the beginning: she stands at the start, though nothing ever started her.",
+    "hi": "पहली, फिर भी कभी शुरू न हुई। यह पंक्ति एक ही शब्द को दो बार बरतती है। *आदि* का अर्थ है 'आरम्भ', और देवी *आद्यन्त-रहिता* हैं, 'आरम्भ और अन्त से रहित'। अगले ही क्षण वे *आद्या शक्ति*, 'पहली शक्ति' हैं, और *आद्य* ('पहला') उसी शब्द से बना है। तो देवी का कोई आरम्भ नहीं, फिर भी वे स्वयं आरम्भ हैं: सबसे पहले वही हैं, पर उन्हें किसी ने शुरू नहीं किया।"
+   },
+   "citations": [
+    {"source": "mw-adi", "locator": "MW ādi, p. 136", "quote": "beginning, commencement"},
+    {"source": "mw-adyanta", "locator": "MW ādy-anta, p. 137", "quote": "beginning and end"},
+    {"source": "mw-rahita", "locator": "MW rahita, p. 871", "quote": "separated or free from"},
+    {"source": "mw-adya", "locator": "MW ādya, p. 137", "quote": "being at the beginning, first, primitive"},
+    {"source": "gitapress-devi-stotra-ratnakar", "locator": "verse 5, हिन्दी अनुवाद", "quote": "हे आदि-अन्तरहित आदिशक्ते!"},
+    {"source": "shlokam-mahalakshmi-ashtakam", "locator": "verse 5, word meanings", "quote": "ādya:primordial"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w4"],
+   "kind": "variant",
+   "body": {
+    "en": "One small mark changes this name. Most printings read *yogajā*, 'born of yoga', from *ja*, 'born'; that is the text here. The name is also found as *yogajñā*, 'knower of yoga', from *jña*, 'knowing'. The meter accepts both. 'Born of yoga' pairs with the very next name, *yoga-sambhūtā*, 'arisen from yoga'; 'knower of yoga' would praise her instead as the one who knows the way of yoga.",
+    "hi": "एक छोटा-सा अक्षर इस नाम का अर्थ बदल देता है। अधिकतर छपे पाठ *योगजा* पढ़ते हैं, 'योग से जन्मी' (*ज* = जन्मा); यहाँ यही पाठ है। यह नाम *योगज्ञा* रूप में भी मिलता है, 'योग को जानने वाली' (*ज्ञ* = जानने वाला)। छन्द दोनों को स्वीकार करता है। 'योग से जन्मी' ठीक अगले नाम *योग-सम्भूता*, 'योग से प्रकट हुई', से जोड़ी बनाता है; 'योग को जानने वाली' उन्हें योग का मार्ग जानने वाली के रूप में सराहता है।"
+   },
+   "citations": [
+    {"source": "nirnayasagar-brihat-stotra-ratnakar", "locator": "no. 75, verse 5 (1932 p. 172)", "quote": "योगजे योगसंभूते"},
+    {"source": "khemraj-brihat-stotra-ratnakar", "locator": "देवीस्तोत्राणि no. 3, verse 5", "quote": "योगजे योगसंभूते"},
+    {"source": "gitapress-devi-stotra-ratnakar", "locator": "no. 31, verse 5", "quote": "योगजे योगसम्भूते"},
+    {"source": "sanskritdocuments-mahalakshmyashtakam", "locator": "verse 5", "quote": "yogaje yogasambhUte"},
+    {"source": "stotrasamhita-mahalakshmyashtakam", "locator": "verse 5", "quote": "योगजे योगसम्भूते"},
+    {"source": "greenmesg-mahalakshmi-ashtakam", "locator": "verse 5", "quote": "योगजे योगसम्भूते"},
+    {"source": "vignanam-mahalakshmi-ashtakam", "locator": "verse 5", "quote": "योगज्ञे योग सम्भूते"},
+    {"source": "stotranidhi-mahalakshmi-ashtakam", "locator": "verse 5, bracketed note", "quote": "[योगज्ञे]"},
+    {"source": "mw-ja", "locator": "MW ja, p. 407", "quote": "born or descended from"},
+    {"source": "mw-jna", "locator": "MW jña, p. 425", "quote": "knowing, familiar with"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a3",
+   "refs": ["w5"],
+   "kind": "theology",
+   "body": {
+    "en": "Why say 'born of yoga' twice? Because the second name can be heard two ways. *Sambhūta* means 'arisen from', and also 'come together, united with'. *Yoga* itself is first 'joining', and then the still, gathered mind of meditation. So *yoga-sambhūtā* is she who arose from yoga, and also she who is one with yoga. The first name tells where she comes from; the second can also tell what she is.",
+    "hi": "'योग से जन्मी' दो बार क्यों? क्योंकि दूसरा नाम दो तरह से सुना जा सकता है। *सम्भूत* का अर्थ है 'से प्रकट हुआ', और 'साथ आया, जुड़ा हुआ' भी। *योग* का पहला अर्थ है 'जोड़ना', और फिर ध्यान में एकाग्र, शान्त मन। तो *योग-सम्भूता* वह हैं जो योग से प्रकट हुईं, और वह भी जो योग से एक हैं। पहला नाम बताता है कि वे कहाँ से आईं; दूसरा यह भी बता सकता है कि वे क्या हैं।"
+   },
+   "citations": [
+    {"source": "mw-sambhuta", "locator": "MW sam-bhūta, p. 1179", "quote": "born, produced or arisen or proceeding from"},
+    {"source": "mw-sambhuta", "locator": "MW sam-bhūta, p. 1179", "quote": "being or come together, united or combined with"},
+    {"source": "mw-yoga", "locator": "MW yoga, p. 856", "quote": "the act of yoking, joining"},
+    {"source": "mw-yoga", "locator": "MW yoga, p. 856", "quote": "abstract contemplation, meditation"},
+    {"source": "greenmesg-mahalakshmi-ashtakam", "locator": "verse 5, Meaning 5.2", "quote": "Who is always United with Yoga"},
+    {"source": "sanskritdocuments-mahalakshmyashtakam", "locator": "verse 5, English rendering", "quote": "she who is yoga and is born of yoga"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "आदि", "iast": "ādi"}, {"sa": "अन्त", "iast": "anta"}, {"sa": "रहिते", "iast": "rahite"}],
+   "sandhi": [
+    {
+     "name": "yaṇ",
+     "rule": "i + a → ya",
+     "explanation": {
+      "en": "The i of ādi becomes y before the a of anta: ādi + anta → ādyanta.",
+      "hi": "आदि का 'इ' आगे के 'अ' (अन्त) के कारण 'य्' बन जाता है: आदि + अन्त → आद्यन्त।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "आदि",
+     "iast": "ādi",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "आदि", "iast": "ādi"},
+     "sense": {"dict": "mw", "headword": "ādi", "gloss": "beginning, commencement"},
+     "meaning": {"en": "beginning", "hi": "आरम्भ"}
+    },
+    {
+     "sa": "अन्त",
+     "iast": "anta",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "अन्त", "iast": "anta"},
+     "sense": {"dict": "mw", "headword": "anta", "gloss": "end, limit, boundary, term"},
+     "meaning": {"en": "end", "hi": "अन्त"}
+    },
+    {
+     "sa": "रहिता",
+     "iast": "rahitā",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "रह्", "iast": "rah", "gana": 1, "gloss": {"en": "to leave, to part", "hi": "छोड़ना, अलग होना"}},
+     "formation": "√rah + kta (past passive participle)",
+     "sense": {"dict": "mw", "headword": "rahita", "gloss": "separated or free from"},
+     "meaning": {"en": "free of", "hi": "रहित"}
+    }
+   ],
+   "meaning": {"en": "(O You, i.e. Mahālakṣmī,) free of beginning and end", "hi": "आदि और अन्त से रहित (हे देवी, अर्थात् महालक्ष्मी)"},
+   "literal": {"en": "O (You who are) left without beginning and end", "hi": "हे आदि और अन्त से छूटी हुई"},
+   "notes": {
+    "en": "The -e ending is the form used to call out to her (rahitā → rahite), matching devi beside it.",
+    "hi": "'-ए' अन्त उन्हें पुकारने का रूप है (रहिता → रहिते), जो पास के 'देवि' से मेल खाता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-adyanta", "mw-adi", "mw-anta", "mw-rahita", "mw-rah", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam", "greenmesg-mahalakshmi-ashtakam"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "देवि", "iast": "devi"}],
+   "components": [
+    {
+     "sa": "देवी",
+     "iast": "devī",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "देवी", "iast": "devī"},
+     "sense": {"dict": "mw", "headword": "devī", "gloss": "a female deity, goddess"},
+     "meaning": {"en": "goddess", "hi": "देवी"}
+    }
+   ],
+   "meaning": {"en": "O Goddess, i.e. Mahālakṣmī", "hi": "हे देवी, अर्थात् महालक्ष्मी"},
+   "notes": {
+    "en": "The long ī of devī becomes short when she is called: devī → devi. Before the ā of the next word the two vowels would usually run together (devyādya-); the hymn keeps them apart after the name called out, as hymns often do.",
+    "hi": "पुकारते समय देवी का दीर्घ 'ई' ह्रस्व हो जाता है: देवी → देवि। आगे के शब्द के 'आ' से मिलकर सामान्यतः 'देव्याद्य-' बनता; पुकारे गए नाम के बाद स्तोत्र दोनों को अलग रखता है, जैसा स्तोत्रों में प्रायः होता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-devi", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam"]
+  },
+  "w3": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "आद्य", "iast": "ādya"}, {"sa": "शक्ति", "iast": "śakti"}, {"sa": "महा", "iast": "mahā"}, {"sa": "ईश्वरि", "iast": "īśvari"}],
+   "sandhi": [
+    {
+     "name": "guṇa",
+     "rule": "ā + ī → e",
+     "explanation": {
+      "en": "The ā of mahā and the ī of īśvarī merge into e: mahā + īśvarī → maheśvarī.",
+      "hi": "महा का 'आ' और ईश्वरी का 'ई' मिलकर 'ए' बनते हैं: महा + ईश्वरी → महेश्वरी।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "आद्य",
+     "iast": "ādya",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "आद्य", "iast": "ādya"},
+     "sense": {"dict": "mw", "headword": "ādya", "gloss": "being at the beginning, first, primitive"},
+     "meaning": {"en": "first", "hi": "पहली"}
+    },
+    {
+     "sa": "शक्ति",
+     "iast": "śakti",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "शक्ति", "iast": "śakti"},
+     "sense": {"dict": "mw", "headword": "śakti", "gloss": "power, ability, strength, might, effort, energy"},
+     "meaning": {"en": "Power", "hi": "शक्ति"}
+    },
+    {
+     "sa": "महत्",
+     "iast": "mahat",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+     "sense": {"dict": "mw", "headword": "mahā", "gloss": "in comp. for mahat"},
+     "meaning": {"en": "great", "hi": "महान"}
+    },
+    {
+     "sa": "ईश्वरी",
+     "iast": "īśvarī",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "ईश्वर", "iast": "īśvara"},
+     "sense": {"dict": "mw", "headword": "īśvara", "gloss": "master, lord, prince, king, mistress, queen"},
+     "meaning": {"en": "ruler", "hi": "ईश्वरी"}
+    }
+   ],
+   "meaning": {"en": "O first Power and great Ruler, i.e. Mahālakṣmī", "hi": "हे आदिशक्ति और महान ईश्वरी, अर्थात् महालक्ष्मी"},
+   "literal": {"en": "O (You who are) the first Power, the great Ruler", "hi": "हे पहली शक्ति, महान ईश्वरी"},
+   "epithet": true,
+   "notes": {
+    "en": "Some printings leave a space, ādyaśakti maheśvari, but ādyaśakti alone would not be the calling form (that would be ādyaśakte), so the two names are read as one word. ādyā 'first' takes the short form ādya inside the word.",
+    "hi": "कुछ छपे पाठ बीच में जगह छोड़ते हैं, आद्यशक्ति महेश्वरि, पर अकेला 'आद्यशक्ति' पुकार का रूप नहीं है (वह 'आद्यशक्ते' होता), इसलिए दोनों नाम एक शब्द के रूप में पढ़े जाते हैं। शब्द के भीतर 'आद्या' (पहली) छोटा रूप 'आद्य' लेता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-adya", "mw-shakti", "mw-maha", "mw-ishvara", "mw-maheshvari", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam", "greenmesg-mahalakshmi-ashtakam"]
+  },
+  "w4": {
+   "compound": "c3",
+   "padaccheda": [{"sa": "योग", "iast": "yoga"}, {"sa": "जे", "iast": "je"}],
+   "components": [
+    {
+     "sa": "योग",
+     "iast": "yoga",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "योग", "iast": "yoga"},
+     "sense": {"dict": "mw", "headword": "yoga", "gloss": "abstract contemplation, meditation"},
+     "meaning": {"en": "yoga", "hi": "योग"}
+    },
+    {
+     "sa": "जा",
+     "iast": "jā",
+     "pos": "adjective",
+     "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "जन्म लेना"}},
+     "formation": "√jan + ḍa (one born of)",
+     "sense": {"dict": "mw", "headword": "ja", "gloss": "born or descended from, produced or caused by"},
+     "meaning": {"en": "born", "hi": "जन्मी"}
+    }
+   ],
+   "meaning": {"en": "(O You, i.e. Mahālakṣmī,) born of yoga", "hi": "योग से जन्मी (हे देवी, अर्थात् महालक्ष्मी)"},
+   "notes": {
+    "en": "The text is also found as yogajñe, 'knower of yoga' (jña, 'knowing'); see the card on this word.",
+    "hi": "यह पाठ 'योगज्ञे' रूप में भी मिलता है, 'योग को जानने वाली' (ज्ञ = जानने वाला); इस शब्द का कार्ड देखें।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "knower of yoga (reading yogajñe)", "hi": "योग को जानने वाली (पाठ योगज्ञे)"},
+     "note": "Minority reading in vignanam-mahalakshmi-ashtakam and in stotranidhi's bracketed note; not chosen."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-yogaja", "mw-yoga", "mw-ja", "mw-jan", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar", "greenmesg-mahalakshmi-ashtakam", "sanskritdocuments-mahalakshmyashtakam"]
+  },
+  "w5": {
+   "compound": "c4",
+   "padaccheda": [{"sa": "योग", "iast": "yoga"}, {"sa": "सम्भूते", "iast": "sambhūte"}],
+   "components": [
+    {
+     "sa": "योग",
+     "iast": "yoga",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "योग", "iast": "yoga"},
+     "sense": {"dict": "mw", "headword": "yoga", "gloss": "abstract contemplation, meditation"},
+     "meaning": {"en": "yoga", "hi": "योग"}
+    },
+    {
+     "sa": "सम्भूता",
+     "iast": "sambhūtā",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "prefixes": ["sam"], "gloss": {"en": "to come into being", "hi": "उत्पन्न होना"}},
+     "formation": "sam + √bhū + kta (past passive participle)",
+     "sense": {"dict": "mw", "headword": "sambhūta", "gloss": "born, produced or arisen or proceeding from"},
+     "meaning": {"en": "arisen", "hi": "प्रकट हुई"}
+    }
+   ],
+   "meaning": {"en": "(O You, i.e. Mahālakṣmī,) arisen from yoga", "hi": "योग से प्रकट हुई (हे देवी, अर्थात् महालक्ष्मी)"},
+   "alternatives": [
+    {
+     "reading": {"en": "united with yoga", "hi": "योग से जुड़ी हुई"},
+     "note": "MW sambhūta also has 'being or come together, united or combined with'; greenmesg renders 'always United with Yoga'."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-sambhuta", "mw-bhu", "mw-yoga", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar", "greenmesg-mahalakshmi-ashtakam", "sanskritdocuments-mahalakshmyashtakam"]
+  },
+  "w6": {
+   "compound": "c5",
+   "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "लक्ष्मि", "iast": "lakṣmi"}],
+   "components": [
+    {
+     "sa": "महत्",
+     "iast": "mahat",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+     "sense": {"dict": "mw", "headword": "mahā", "gloss": "in comp. for mahat"},
+     "meaning": {"en": "great", "hi": "महान"}
+    },
+    {
+     "sa": "लक्ष्मी",
+     "iast": "lakṣmī",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "लक्ष्मी", "iast": "lakṣmī"},
+     "sense": {"dict": "mw", "headword": "lakṣmī", "gloss": "N. of the goddess of fortune and beauty"},
+     "meaning": {"en": "Lakṣmī", "hi": "लक्ष्मी"}
+    }
+   ],
+   "meaning": {"en": "O Mahālakṣmī", "hi": "हे महालक्ष्मी"},
+   "literal": {"en": "O great Lakṣmī", "hi": "हे महान लक्ष्मी"},
+   "epithet": true,
+   "notes": {
+    "en": "The long ī of lakṣmī becomes short when she is called: mahālakṣmī → mahālakṣmi. This half-line, mahālakṣmi namo'stu te, closes every one of the eight verses.",
+    "hi": "पुकारते समय लक्ष्मी का दीर्घ 'ई' ह्रस्व हो जाता है: महालक्ष्मी → महालक्ष्मि। यह आधी पंक्ति, महालक्ष्मि नमोऽस्तु ते, आठों श्लोकों के अन्त में आती है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-mahalakshmi", "mw-maha", "mw-lakshmii", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "नमः", "iast": "namaḥ"}, {"sa": "अस्तु", "iast": "astu"}],
+   "sandhi": [
+    {
+     "name": "visarga + pūrvarūpa",
+     "rule": "aḥ + a → o '",
+     "explanation": {
+      "en": "The -aḥ of namaḥ becomes -o before the a of astu, and that a merges into the o, shown by the mark ऽ: namaḥ + astu → namo 'stu.",
+      "hi": "नमः का '-अः' आगे के 'अ' (अस्तु) के कारण 'ओ' बनता है, और वह 'अ' 'ओ' में समा जाता है, जिसे ऽ चिह्न दिखाता है: नमः + अस्तु → नमोऽस्तु।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "नमस्",
+     "iast": "namas",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "नम्", "iast": "nam", "gana": 1, "gloss": {"en": "to bow", "hi": "झुकना"}},
+     "sense": {"dict": "mw", "headword": "namas", "gloss": "bow, obeisance, reverential salutation, adoration"},
+     "meaning": {"en": "bow", "hi": "नमस्कार"}
+    },
+    {
+     "sa": "अस्तु",
+     "iast": "astu",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+     "sense": {"dict": "mw", "headword": "astu", "gloss": "let it be, be it so"},
+     "meaning": {"en": "let (it) be", "hi": "हो"}
+    }
+   ],
+   "meaning": {"en": "let there be a bow", "hi": "नमस्कार हो"},
+   "confidence": "high",
+   "sources": ["mw-namas", "mw-astu", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "ते", "iast": "te"}],
+   "components": [
+    {
+     "sa": "ते",
+     "iast": "te",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "युष्मद्", "iast": "yuṣmad"},
+     "sense": {"dict": "mw", "headword": "yuṣmad", "gloss": "the base of the 2nd pers. pron."},
+     "meaning": {"en": "to You", "hi": "आपको"}
+    }
+   ],
+   "meaning": {"en": "to You, i.e. Mahālakṣmī", "hi": "आपको, अर्थात् महालक्ष्मी को"},
+   "notes": {
+    "en": "The short form of 'to you'. Some printings join it to the word before: namo'stute; the words and sense are the same.",
+    "hi": "'तुम्हें / आपको' का छोटा रूप। कुछ छपे पाठ इसे पिछले शब्द से जोड़कर नमोऽस्तुते लिखते हैं; शब्द और अर्थ वही हैं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-yushmad", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-17", "by": "ai", "action": "Drafted from evidence pack."}]
+ },
+ "_new_concepts": {
+  "adi-shakti": {
+   "name": {"en": "Ādiśakti, the first Power", "hi": "आदिशक्ति, पहली शक्ति"},
+   "description": {
+    "en": "The Goddess as the first Power: the energy that was there before anything began, and from which the world takes its start. Here Mahālakṣmī is hailed as this Power, without beginning or end.",
+    "hi": "देवी पहली शक्ति के रूप में: वह शक्ति जो किसी भी चीज़ के आरम्भ से पहले थी, और जिससे संसार का आरम्भ होता है। यहाँ महालक्ष्मी को इसी शक्ति के रूप में, आदि और अन्त से रहित, पुकारा गया है।"
+   }
+  }
+ }
+}

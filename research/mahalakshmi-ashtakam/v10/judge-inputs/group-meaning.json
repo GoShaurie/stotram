@@ -1,0 +1,388 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "mahalakshmi-ashtakam",
+  "title": {"sa": "महालक्ष्म्यष्टकम्", "iast": "Mahālakṣmyaṣṭakam", "en": "Mahalakshmi Ashtakam", "hi": "महालक्ष्मी अष्टकम्"},
+  "deities": ["devi"],
+  "tradition": {
+   "id": "shakta",
+   "note": {
+    "en": "Indra's hymn of praise to Mahālakṣmī, traditionally placed in the Padma Purāṇa and sung in Lakṣmī worship, on Fridays and at Dīpāvalī.",
+    "hi": "महालक्ष्मी की इन्द्र द्वारा की गई स्तुति, जो परम्परा से पद्मपुराण की मानी जाती है और लक्ष्मी-पूजा में, शुक्रवार को और दीपावली पर गाई जाती है।"
+   }
+  }
+ },
+ "verse": {
+  "id": "v10",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "एककाले", "iast": "ekakāle"}, {"id": "w2", "text": "पठेन्नित्यं", "iast": "paṭhennityaṃ"}, {"id": "w3", "text": "महापापविनाशनम्", "iast": "mahāpāpavināśanam"}],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w4", "text": "द्विकालं", "iast": "dvikālaṃ"},
+     {"id": "w5", "text": "यः", "iast": "yaḥ"},
+     {"id": "w6", "text": "पठेन्नित्यं", "iast": "paṭhennityaṃ"},
+     {"id": "w7", "text": "धनधान्यसमन्वितः", "iast": "dhanadhānyasamanvitaḥ"}
+    ],
+    "end": "॥ १० ॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": {
+   "c1": {"members": ["w1"], "iast": "eka-kāla", "type": "karmadhāraya", "vigraha": "एकः कालः = एककालः, तस्मिन्", "meaning": {"en": "at one time (of the day)", "hi": "एक समय में"}},
+   "c2": {
+    "members": ["w3"],
+    "iast": "mahā-pāpa-vināśana",
+    "type": "tatpuruṣa",
+    "subtype": "ṣaṣṭhī",
+    "structure": "((mahā-pāpa)-vināśana)",
+    "vigraha": "महान्ति पापानि = महापापानि (कर्मधारय); महापापानां विनाशनम्",
+    "meaning": {"en": "the destruction of great sins", "hi": "बड़े पापों का विनाश"}
+   },
+   "c3": {"members": ["w4"], "iast": "dvi-kāla", "type": "dvigu", "subtype": "samāhāra", "vigraha": "द्वयोः कालयोः समाहारः = द्विकालम्", "meaning": {"en": "at two times (of the day)", "hi": "दो समय"}},
+   "c4": {
+    "members": ["w7"],
+    "iast": "dhana-dhānya-samanvita",
+    "type": "tatpuruṣa",
+    "subtype": "tṛtīyā",
+    "structure": "((dhana-dhānya)-samanvita)",
+    "vigraha": "धनं च धान्यं च = धनधान्यम् (समाहार द्वन्द्व); धनधान्येन समन्वितः",
+    "meaning": {"en": "well supplied with wealth and grain", "hi": "धन-धान्य से भरपूर"}
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "एककाले",
+    "iast": "ekakāle",
+    "morph": {"type": "subanta", "stem": {"sa": "एककाल", "iast": "ekakāla"}, "gender": "masculine", "case": "locative", "number": "singular"},
+    "role": "adhikaraṇa",
+    "head": "p2"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "पठेत्",
+    "iast": "paṭhet",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "पठ्", "iast": "paṭh", "gana": 1}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {"id": "p3", "words": ["w2"], "sa": "नित्यम्", "iast": "nityam", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p2"},
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "महापापविनाशनम्",
+    "iast": "mahāpāpavināśanam",
+    "morph": {"type": "subanta", "stem": {"sa": "महापापविनाशन", "iast": "mahāpāpavināśana"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x3"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "द्विकालम्",
+    "iast": "dvikālam",
+    "morph": {"type": "subanta", "stem": {"sa": "द्विकाल", "iast": "dvikāla"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+    "role": "kriyā-viśeṣaṇa",
+    "head": "p7"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "यः",
+    "iast": "yaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p7"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "पठेत्",
+    "iast": "paṭhet",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "पठ्", "iast": "paṭh", "gana": 1}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {"id": "p8", "words": ["w6"], "sa": "नित्यम्", "iast": "nityam", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p7"},
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "धनधान्यसमन्वितः",
+    "iast": "dhanadhānyasamanvitaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "धनधान्यसमन्वित", "iast": "dhanadhānyasamanvita"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "इ", "iast": "i", "gana": 2}, "prefixes": ["sam", "anu"], "suffix": "kta"}
+    },
+    "role": "samānādhikaraṇa",
+    "head": "x4"
+   }
+  ],
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "एककाले", "iast": "ekakāle"}],
+    "components": [
+     {
+      "sa": "एक",
+      "iast": "eka",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "एक", "iast": "eka"},
+      "sense": {"dict": "mw", "headword": "eka", "gloss": "one"},
+      "meaning": {"en": "one", "hi": "एक"}
+     },
+     {
+      "sa": "काल",
+      "iast": "kāla",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "काल", "iast": "kāla"},
+      "sense": {"dict": "mw", "headword": "kāla", "gloss": "a fixed or right point of time"},
+      "meaning": {"en": "time", "hi": "समय"}
+     }
+    ],
+    "meaning": {"en": "at one time (of the day), i.e. once a day", "hi": "एक समय, अर्थात् दिन में एक बार"},
+    "literal": {"en": "at one time", "hi": "एक समय में"},
+    "notes": {
+     "en": "The -e ending means 'at': at one time. Some printings read ekakālaṃ, 'for one time', matching dvikālaṃ in the next line; the sense is the same. The dictionary's separate entry ekakāla, 'simultaneous', is a different use and does not fit here.",
+     "hi": "-ए अन्त का अर्थ है 'में/पर': एक समय में। कुछ छपे पाठों में एककालं है, जो अगली पंक्ति के द्विकालं जैसा है; अर्थ वही है। शब्दकोश का अलग शब्द एककाल, 'एक साथ होने वाला', यहाँ का अर्थ नहीं है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-eka", "mw-kala", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam", "nirnayasagar-brihat-stotra-ratnakar"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "पठेत्", "iast": "paṭhet"}, {"sa": "नित्यम्", "iast": "nityam"}],
+    "sandhi": [
+     {
+      "name": "anunāsika",
+      "rule": "t + n → n + n",
+      "explanation": {
+       "en": "The final t of paṭhet becomes n before the n of nityam: paṭhet + nityam → paṭhennityam.",
+       "hi": "पठेत् का अन्तिम 'त्' आगे के 'न' (नित्यम्) के कारण 'न्' बन जाता है: पठेत् + नित्यम् → पठेन्नित्यम्।"
+      }
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m of nityam becomes ṃ before the m of mahāpāpa (next word): nityam + mahāpāpa → nityaṃ mahāpāpa.",
+       "hi": "नित्यम् का अन्तिम 'म्' आगे के व्यंजन 'म' (महापाप) से पहले अनुस्वार बन जाता है: नित्यम् + महापाप → नित्यं महापाप।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पठेत्",
+      "iast": "paṭhet",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "पठ्", "iast": "paṭh", "gana": 1, "gloss": {"en": "to recite", "hi": "पढ़ना, पाठ करना"}},
+      "formation": "vidhiliṅ, 3rd person singular, parasmaipada",
+      "sense": {"dict": "mw", "headword": "paṭh", "gloss": "to read or repeat aloud, to recite"},
+      "meaning": {"en": "recites", "hi": "पाठ करे"}
+     },
+     {
+      "sa": "नित्यम्",
+      "iast": "nityam",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "नित्य", "iast": "nitya"},
+      "sense": {"dict": "mw", "headword": "nityam", "gloss": "always, constantly, regularly"},
+      "meaning": {"en": "daily", "hi": "रोज़"}
+     }
+    ],
+    "meaning": {"en": "(whoever) recites regularly, every day", "hi": "(जो) रोज़ नियम से पाठ करे"},
+    "notes": {
+     "en": "paṭhet is a 'should' form used for a general case: whoever recites, anyone who recites. The verb carries its own subject, so no separate word for 'whoever' is needed in this line.",
+     "hi": "पठेत् 'करे' वाला रूप है, जो सामान्य बात कहता है: जो भी पाठ करे। कर्ता क्रिया में ही समाया है, इसलिए इस पंक्ति में 'जो' के लिए अलग शब्द नहीं है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-path", "mw-nityam", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar", "sanskritdocuments-mahalakshmyashtakam"]
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "महत्", "iast": "mahat"}, {"sa": "पाप", "iast": "pāpa"}, {"sa": "विनाशनम्", "iast": "vināśanam"}],
+    "components": [
+     {
+      "sa": "महत्",
+      "iast": "mahat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+      "formation": "mahat takes the form mahā- at the start of a compound",
+      "sense": {"dict": "mw", "headword": "mahāpāpa", "gloss": "a great crime"},
+      "meaning": {"en": "great", "hi": "बड़ा"}
+     },
+     {
+      "sa": "पाप",
+      "iast": "pāpa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "पाप", "iast": "pāpa"},
+      "sense": {"dict": "mw", "headword": "pāpa", "gloss": "sin, vice, crime, guilt"},
+      "meaning": {"en": "sin", "hi": "पाप"}
+     },
+     {
+      "sa": "विनाशन",
+      "iast": "vināśana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "नश्", "iast": "naś", "gana": 4, "prefixes": ["vi"], "gloss": {"en": "to perish", "hi": "नष्ट होना"}},
+      "formation": "vi + √naś + ṇic + lyuṭ (action noun: making perish)",
+      "sense": {"dict": "mw", "headword": "vināśana", "gloss": "causing to disappear, removal, destruction, annihilation"},
+      "meaning": {"en": "destruction", "hi": "विनाश"}
+     }
+    ],
+    "meaning": {"en": "the destruction of great sins (for the one who recites)", "hi": "(पाठ करने वाले के) बड़े पापों का विनाश"},
+    "notes": {
+     "en": "A naming phrase with no verb: 'destruction of great sins'. The reader supplies 'for him there is' (tasya bhavati), so the line reads as the result of daily recitation.",
+     "hi": "बिना क्रिया का वाक्यांश: 'बड़े पापों का विनाश'। पाठक 'उसके … होता है' (तस्य भवति) जोड़ता है, जिससे पंक्ति रोज़ के पाठ का फल बताती है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-mahapapa", "mw-papa", "mw-vinashana", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"]
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "द्विकालम्", "iast": "dvikālam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m of dvikālam becomes ṃ before the y of yaḥ (next word): dvikālam + yaḥ → dvikālaṃ yaḥ.",
+       "hi": "द्विकालम् का अन्तिम 'म्' आगे के व्यंजन 'य' (यः) से पहले अनुस्वार बन जाता है: द्विकालम् + यः → द्विकालं यः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "द्वि",
+      "iast": "dvi",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "द्वि", "iast": "dvi"},
+      "sense": {"dict": "mw", "headword": "dvi", "gloss": "two"},
+      "meaning": {"en": "two", "hi": "दो"}
+     },
+     {
+      "sa": "काल",
+      "iast": "kāla",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "काल", "iast": "kāla"},
+      "sense": {"dict": "mw", "headword": "kāla", "gloss": "a fixed or right point of time"},
+      "meaning": {"en": "time", "hi": "समय"}
+     }
+    ],
+    "meaning": {"en": "at two times (of the day), i.e. twice a day", "hi": "दो समय, अर्थात् दिन में दो बार"},
+    "literal": {"en": "at two times", "hi": "दो समयों में"},
+    "notes": {
+     "en": "Used as an adverb, 'at two times'; the dictionary lists dvikālam as an indeclinable with this sense.",
+     "hi": "क्रिया-विशेषण की तरह प्रयुक्त, 'दो समय'; शब्दकोश में द्विकालम् इसी अर्थ के अव्यय के रूप में दर्ज है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-dvikalam", "mw-dvi", "mw-kala", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "यः", "iast": "yaḥ"}],
+    "meaning": {"en": "whoever, i.e. the person who recites", "hi": "जो (कोई भी), अर्थात् पाठ करने वाला"},
+    "notes": {
+     "en": "'Whoever' opens the clause that the understood 'he' (saḥ) answers: whoever recites, he is well supplied.",
+     "hi": "'जो' वाक्यांश खोलता है, जिसका उत्तर समझा गया 'वह' (सः) देता है: जो पाठ करे, वह भरपूर रहता है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-yad", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"],
+    "same_as": "om-apavitrah-pavitro-va/v1/w8"
+   },
+   "w6": {
+    "padaccheda": [{"sa": "पठेत्", "iast": "paṭhet"}, {"sa": "नित्यम्", "iast": "nityam"}],
+    "sandhi": [
+     {
+      "name": "anunāsika",
+      "rule": "t + n → n + n",
+      "explanation": {
+       "en": "The final t of paṭhet becomes n before the n of nityam: paṭhet + nityam → paṭhennityam.",
+       "hi": "पठेत् का अन्तिम 'त्' आगे के 'न' (नित्यम्) के कारण 'न्' बन जाता है: पठेत् + नित्यम् → पठेन्नित्यम्।"
+      }
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "Final m of nityam becomes ṃ before the dh of dhana (next word): nityam + dhana → nityaṃ dhana.",
+       "hi": "नित्यम् का अन्तिम 'म्' आगे के व्यंजन 'ध' (धन) से पहले अनुस्वार बन जाता है: नित्यम् + धन → नित्यं धन।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पठेत्",
+      "iast": "paṭhet",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "पठ्", "iast": "paṭh", "gana": 1, "gloss": {"en": "to recite", "hi": "पढ़ना, पाठ करना"}},
+      "formation": "vidhiliṅ, 3rd person singular, parasmaipada",
+      "sense": {"dict": "mw", "headword": "paṭh", "gloss": "to read or repeat aloud, to recite"},
+      "meaning": {"en": "recites", "hi": "पाठ करे"}
+     },
+     {
+      "sa": "नित्यम्",
+      "iast": "nityam",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "नित्य", "iast": "nitya"},
+      "sense": {"dict": "mw", "headword": "nityam", "gloss": "always, constantly, regularly"},
+      "meaning": {"en": "daily", "hi": "रोज़"}
+     }
+    ],
+    "meaning": {"en": "recites (it) regularly, every day", "hi": "रोज़ नियम से पाठ करे"},
+    "confidence": "high",
+    "sources": ["mw-path", "mw-nityam", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar", "sanskritdocuments-mahalakshmyashtakam"]
+   },
+   "w7": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "धन", "iast": "dhana"}, {"sa": "धान्य", "iast": "dhānya"}, {"sa": "समन्वितः", "iast": "samanvitaḥ"}],
+    "components": [
+     {
+      "sa": "धन",
+      "iast": "dhana",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "धन", "iast": "dhana"},
+      "sense": {"dict": "mw", "headword": "dhana", "gloss": "wealth, riches, (movable) property, money, treasure"},
+      "meaning": {"en": "wealth", "hi": "धन"}
+     },
+     {
+      "sa": "धान्य",
+      "iast": "dhānya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "धान्य", "iast": "dhānya"},
+      "sense": {"dict": "mw", "headword": "dhānya", "gloss": "corn, grain"},
+      "meaning": {"en": "grain", "hi": "अन्न"}
+     },
+     {
+      "sa": "समन्वित",
+      "iast": "samanvita",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "इ", "iast": "i", "gana": 2, "prefixes": ["sam", "anu"], "gloss": {"en": "to go", "hi": "जाना"}},
+      "formation": "sam + anu + √i + kta",
+      "sense": {"dict": "mw", "headword": "samanvita", "gloss": "completely possessed of, fully endowed with"},
+      "meaning": {"en": "supplied", "hi": "भरपूर"}
+     }
+    ],
+    "meaning": {"en": "well supplied with wealth and grain, i.e. the one who recites", "hi": "धन-धान्य से भरपूर, अर्थात् पाठ करने वाला"},
+    "aside": {
+     "en": "Dhana is money and treasure; dhānya is grain, the harvest that feeds a household. Together they make the old picture of a home that lacks nothing.",
+     "hi": "धन यानी पैसा और खज़ाना; धान्य यानी अन्न, वह फसल जो घर को खिलाती है। दोनों मिलकर ऐसे घर का पुराना चित्र बनाते हैं जिसमें कोई कमी नहीं।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-dhanadhanya", "mw-dhana", "mw-dhanya", "mw-samanvita", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"]
+   }
+  }
+ }
+}

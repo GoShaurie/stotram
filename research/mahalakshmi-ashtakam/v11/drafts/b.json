@@ -1,0 +1,576 @@
+{
+ "id": "v11",
+ "number": 11,
+ "kind": "phalashruti",
+ "meter": "anushtubh",
+ "concepts": ["trikala-recitation"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "त्रिकालं", "iast": "trikālaṃ"},
+    {"id": "w2", "text": "यः", "iast": "yaḥ"},
+    {"id": "w3", "text": "पठेन्नित्यं", "iast": "paṭhennityaṃ"},
+    {"id": "w4", "text": "महाशत्रुविनाशनम्", "iast": "mahāśatruvināśanam"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "महालक्ष्मीर्", "iast": "mahālakṣmīr"},
+    {"id": "w6", "text": "भवेन्नित्यं", "iast": "bhavennityaṃ"},
+    {"id": "w7", "text": "प्रसन्ना", "iast": "prasannā"},
+    {"id": "w8", "text": "वरदा", "iast": "varadā"},
+    {"id": "w9", "text": "शुभा", "iast": "śubhā"}
+   ],
+   "end": "॥ ११ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w4"],
+   "iast": "mahā-śatru-vināśana",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "structure": "((mahā-śatru)-vināśana)",
+   "vigraha": "महान्तः शत्रवः महाशत्रवः, तेषां विनाशनम्",
+   "meaning": {"en": "the destruction of great enemies", "hi": "बड़े शत्रुओं का नाश"},
+   "note": {
+    "en": "Inside: mahā-śatru, 'great enemy' (mahā describing śatru), then vināśana, 'destruction', of those great enemies.",
+    "hi": "भीतर: महा-शत्रु, 'बड़ा शत्रु' (महा शत्रु का विशेषण), फिर विनाशन, 'नाश', उन बड़े शत्रुओं का।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "त्रिकालम्",
+   "iast": "trikālam",
+   "morph": {"type": "avyaya"},
+   "role": "kriyā-viśeṣaṇa",
+   "head": "p3"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "यः",
+   "iast": "yaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p3"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "पठेत्",
+   "iast": "paṭhet",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "पठ्", "iast": "paṭh", "gana": 1}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p4",
+   "words": ["w3"],
+   "sa": "नित्यम्",
+   "iast": "nityam",
+   "morph": {"type": "avyaya"},
+   "role": "kriyā-viśeṣaṇa",
+   "head": "p3"
+  },
+  {
+   "id": "p5",
+   "words": ["w4"],
+   "sa": "महाशत्रुविनाशनम्",
+   "iast": "mahāśatruvināśanam",
+   "morph": {"type": "subanta", "stem": {"sa": "महाशत्रुविनाशन", "iast": "mahāśatruvināśana"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "x3"
+  },
+  {
+   "id": "p6",
+   "words": ["w5"],
+   "sa": "महालक्ष्मीः",
+   "iast": "mahālakṣmīḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "महालक्ष्मी", "iast": "mahālakṣmī"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p7"
+  },
+  {
+   "id": "p7",
+   "words": ["w6"],
+   "sa": "भवेत्",
+   "iast": "bhavet",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p8",
+   "words": ["w6"],
+   "sa": "नित्यम्",
+   "iast": "nityam",
+   "morph": {"type": "avyaya"},
+   "role": "kriyā-viśeṣaṇa",
+   "head": "p7"
+  },
+  {
+   "id": "p9",
+   "words": ["w7"],
+   "sa": "प्रसन्ना",
+   "iast": "prasannā",
+   "morph": {
+    "type": "subanta",
+    "stem": {"sa": "प्रसन्न", "iast": "prasanna"},
+    "gender": "feminine",
+    "case": "nominative",
+    "number": "singular",
+    "krt": {"dhatu": {"sa": "सद्", "iast": "sad", "gana": 1}, "prefixes": ["pra"], "suffix": "kta"}
+   },
+   "role": "viśeṣaṇa",
+   "head": "p6"
+  },
+  {
+   "id": "p10",
+   "words": ["w8"],
+   "sa": "वरदा",
+   "iast": "varadā",
+   "morph": {"type": "subanta", "stem": {"sa": "वरद", "iast": "varada"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p6"
+  },
+  {
+   "id": "p11",
+   "words": ["w9"],
+   "sa": "शुभा",
+   "iast": "śubhā",
+   "morph": {"type": "subanta", "stem": {"sa": "शुभ", "iast": "śubha"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p6"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "इदम्",
+   "iast": "idam",
+   "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p3",
+   "meaning": {"en": "this (hymn)", "hi": "इस (स्तोत्र) का"}
+  },
+  {
+   "id": "x2",
+   "sa": "तस्य",
+   "iast": "tasya",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p5",
+   "meaning": {"en": "for him, i.e. the one who recites", "hi": "उसके, अर्थात् पाठ करने वाले के"}
+  },
+  {
+   "id": "x3",
+   "sa": "भवति",
+   "iast": "bhavati",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null,
+   "meaning": {"en": "there is, comes about", "hi": "होता है"}
+  },
+  {
+   "id": "x4",
+   "sa": "तस्मिन्",
+   "iast": "tasmin",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "locative", "number": "singular"},
+   "role": "adhikaraṇa",
+   "head": "p9",
+   "meaning": {"en": "with him, i.e. the one who recites", "hi": "उस पर, अर्थात् पाठ करने वाले पर"}
+  }
+ ],
+ "anvaya": ["p2", "p1", "p4", "x1", "p3", "x2", "p5", "x3", "p6", "p10", "p11", "p8", "x4", "p9", "p7"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "Whoever"},
+     {"refs": ["w3"], "text": "recites"},
+     {"refs": ["x1"], "text": "this hymn"},
+     {"refs": ["w1"], "text": "three times a day"},
+     {"refs": ["w3"], "text": "every day,"},
+     {"refs": ["x3"], "text": "there comes"},
+     {"refs": ["w4"], "text": "the destruction of great enemies"},
+     {"refs": ["x2"], "text": "for him;"}
+    ],
+    [
+     {"refs": ["w5"], "text": "Mahālakṣmī"},
+     {"refs": ["w6"], "text": "is"},
+     {"refs": ["w6"], "text": "always"},
+     {"refs": ["w7"], "text": "pleased"},
+     {"refs": ["x4"], "text": "with him,"},
+     {"refs": ["w8"], "text": "giving boons,"},
+     {"refs": ["w9"], "text": "bringing good."}
+    ]
+   ],
+   "bhavartha": "Whoever recites this hymn every day, three times a day, sees even great enemies destroyed. And Mahālakṣmī, the goddess of good fortune who gives boons, stays pleased with that person always."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w2"], "text": "जो"},
+     {"refs": ["w1"], "text": "तीनों समय"},
+     {"refs": ["w3"], "text": "प्रतिदिन"},
+     {"refs": ["x1"], "text": "इस स्तोत्र का"},
+     {"refs": ["w3"], "text": "पाठ करे,"},
+     {"refs": ["x2"], "text": "उसके"},
+     {"refs": ["w4"], "text": "बड़े शत्रुओं का नाश"},
+     {"refs": ["x3"], "text": "होता है;"}
+    ],
+    [
+     {"refs": ["w8"], "text": "वर देने वाली,"},
+     {"refs": ["w9"], "text": "मंगलमयी"},
+     {"refs": ["w5"], "text": "महालक्ष्मी"},
+     {"refs": ["x4"], "text": "उस पर"},
+     {"refs": ["w6"], "text": "सदा"},
+     {"refs": ["w7"], "text": "प्रसन्न"},
+     {"refs": ["w6"], "text": "रहती हैं।"}
+    ]
+   ],
+   "bhavartha": "जो इस स्तोत्र का प्रतिदिन तीनों समय पाठ करता है, उसके बड़े-से-बड़े शत्रु नष्ट हो जाते हैं। और वर देने वाली, मंगलमयी महालक्ष्मी उस पर सदा प्रसन्न रहती हैं।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w4"],
+   "kind": "theology",
+   "body": {
+    "en": "Which enemies? *Śatru* is a foe or rival, even a hostile neighbouring king. The very same compound, *śatru-vināśana*, 'destroyer of enemies', is a name of Śiva in the Mahābhārata; here it is what the hymn itself gives. In a devotional reading the great enemies are also the ones within: strong, subtle foes inside the seeker that are the last thing standing in the way of freedom.",
+    "hi": "कौन-से शत्रु? *शत्रु* का अर्थ है वैरी या प्रतिद्वन्द्वी, यहाँ तक कि पड़ोस का शत्रु राजा। यही समास, *शत्रु-विनाशन*, 'शत्रुओं का नाश करने वाला', महाभारत में शिव का एक नाम है; यहाँ यह स्वयं इस स्तोत्र का फल है। भक्ति की दृष्टि से बड़े शत्रु भीतर के भी हैं: साधक के मन के वे प्रबल, सूक्ष्म वैरी जो मुक्ति की राह में अन्तिम बाधा बनकर खड़े रहते हैं।"
+   },
+   "citations": [
+    {"source": "mw-shatru", "locator": "MW śatru, p. 1051", "quote": "an enemy, foe, rival, a hostile king"},
+    {"source": "mw-shatruvinashana", "locator": "MW śatru-vināśana, p. 1051", "quote": "N. of Śiva, MBh."},
+    {"source": "greenmesg-mahalakshmi-ashtakam", "locator": "verse 11, 11.1", "quote": "including our powerful subtle Inner Enemies which form the final hindrance from progressing towards Liberation"},
+    {"source": "gitapress-devi-stotra-ratnakar", "locator": "no. 31, verse 11, हिन्दी अनुवाद", "quote": "उसके महान् शत्रुओंका नाश हो जाता है"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w7"],
+   "kind": "context",
+   "body": {
+    "en": "*Prasanna* is more than 'happy'. Built from *sad*, 'to sit, to sink down', with *pra* in front, it first means clear and bright, then calm and still, then pleased, and at last gracious, kindly turned toward someone. So when Mahālakṣmī becomes *prasannā*, she is settled, clear and turned in favour toward the one who recites.",
+    "hi": "*प्रसन्न* केवल 'खुश' नहीं है। यह *सद्* ('बैठना, नीचे बैठ जाना') से, आगे *प्र* लगाकर बना है। इसका पहला अर्थ है निर्मल और उजला, फिर शान्त और स्थिर, फिर प्रसन्न, और अन्त में कृपालु, किसी की ओर स्नेह से मुड़ा हुआ। इसलिए जब महालक्ष्मी *प्रसन्ना* होती हैं, तो वे शान्त, निर्मल और पाठ करने वाले पर कृपा से भरी होती हैं।"
+   },
+   "citations": [
+    {"source": "mw-prasanna", "locator": "MW pra-sanna, p. 696", "quote": "clear, bright, pure (lit. and fig.)"},
+    {"source": "mw-prasanna", "locator": "MW pra-sanna, p. 696", "quote": "gracious, kind, kindly disposed towards"},
+    {"source": "mw-sad", "locator": "MW sad, p. 1138", "quote": "to sit down (esp. at a sacrifice)"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "त्रिकालम्", "iast": "trikālam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m → ṃ before a consonant",
+     "explanation": {
+      "en": "The final m of trikālam becomes ṃ before the y of yaḥ (next word): trikālam + yaḥ → trikālaṃ yaḥ.",
+      "hi": "त्रिकालम् का अन्तिम 'म्' आगे के 'य' (यः) के कारण अनुस्वार बन जाता है: त्रिकालम् + यः → त्रिकालं यः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "त्रि",
+     "iast": "tri",
+     "pos": "numeral",
+     "root": {"kind": "pratipadika", "sa": "त्रि", "iast": "tri"},
+     "sense": {"dict": "mw", "headword": "tri", "gloss": "3"},
+     "meaning": {"en": "three", "hi": "तीन"}
+    },
+    {
+     "sa": "काल",
+     "iast": "kāla",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "काल", "iast": "kāla"},
+     "sense": {"dict": "mw", "headword": "kāla", "gloss": "a fixed or right point of time, a space of time, time"},
+     "meaning": {"en": "time", "hi": "समय"}
+    }
+   ],
+   "meaning": {"en": "three times a day (morning, noon and evening)", "hi": "तीनों समय (सुबह, दोपहर और शाम)"},
+   "literal": {"en": "at the three times", "hi": "तीनों कालों में"},
+   "aside": {
+    "en": "The three times of the day are morning, noon and evening. This is the last of the three promises: once a day, twice, and now three times.",
+    "hi": "दिन के तीन समय हैं सुबह, दोपहर और शाम। यह तीन वचनों में अन्तिम है: दिन में एक बार, दो बार, और अब तीन बार।"
+   },
+   "confidence": "high",
+   "sources": ["mw-trikalam", "mw-tri", "mw-kala", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "यः", "iast": "yaḥ"}],
+   "components": [
+    {
+     "sa": "यद्",
+     "iast": "yad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+     "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what, whichever, whatever"},
+     "meaning": {"en": "who", "hi": "जो"}
+    }
+   ],
+   "meaning": {"en": "whoever, i.e. any person who recites", "hi": "जो (कोई भी), अर्थात् पाठ करने वाला कोई भी व्यक्ति"},
+   "notes": {
+    "en": "'Whoever' opens the promise; the one it points to is understood in what follows: for him the enemies are destroyed, with him the goddess is pleased.",
+    "hi": "'जो' से वचन शुरू होता है; आगे उसी व्यक्ति की बात समझी जाती है: उसी के शत्रु नष्ट होते हैं, उसी पर देवी प्रसन्न होती हैं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-yad", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "पठेत्", "iast": "paṭhet"}, {"sa": "नित्यम्", "iast": "nityam"}],
+   "sandhi": [
+    {
+     "name": "anunāsika",
+     "rule": "t + n → n + n",
+     "explanation": {
+      "en": "The final t of paṭhet becomes n before the n of nityam: paṭhet + nityam → paṭhennityam.",
+      "hi": "पठेत् का अन्तिम 'त्' आगे के 'न' (नित्यम्) के कारण 'न्' बन जाता है: पठेत् + नित्यम् → पठेन्नित्यम्।"
+     }
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m → ṃ before a consonant",
+     "explanation": {
+      "en": "The final m of nityam becomes ṃ before the m of mahāśatruvināśanam (next word): nityam + mahā… → nityaṃ mahā….",
+      "hi": "नित्यम् का अन्तिम 'म्' आगे के 'म' (महाशत्रुविनाशनम्) के कारण अनुस्वार बन जाता है: नित्यम् + महा… → नित्यं महा…।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "पठेत्",
+     "iast": "paṭhet",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "पठ्", "iast": "paṭh", "gana": 1, "gloss": {"en": "to recite aloud", "hi": "पाठ करना"}},
+     "sense": {"dict": "mw", "headword": "paṭh", "gloss": "to read or repeat aloud, to recite, rehearse"},
+     "meaning": {"en": "would recite", "hi": "पाठ करे"}
+    },
+    {
+     "sa": "नित्यम्",
+     "iast": "nityam",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "नित्य", "iast": "nitya"},
+     "sense": {"dict": "mw", "headword": "nityam", "gloss": "always, constantly, regularly"},
+     "meaning": {"en": "every day", "hi": "प्रतिदिन"}
+    }
+   ],
+   "meaning": {"en": "recites every day", "hi": "प्रतिदिन पाठ करे"},
+   "literal": {"en": "would recite always", "hi": "सदा पाठ करे"},
+   "confidence": "high",
+   "sources": ["mw-path", "mw-nityam", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam"]
+  },
+  "w4": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "महा", "iast": "mahā"}, {"sa": "शत्रु", "iast": "śatru"}, {"sa": "विनाशनम्", "iast": "vināśanam"}],
+   "components": [
+    {
+     "sa": "महा",
+     "iast": "mahā",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+     "sense": {"dict": "mw", "headword": "mahā", "gloss": "in comp. for mahat"},
+     "meaning": {"en": "great", "hi": "बड़ा"}
+    },
+    {
+     "sa": "शत्रु",
+     "iast": "śatru",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "शत्रु", "iast": "śatru"},
+     "sense": {"dict": "mw", "headword": "śatru", "gloss": "an enemy, foe, rival"},
+     "meaning": {"en": "enemy", "hi": "शत्रु"}
+    },
+    {
+     "sa": "विनाशन",
+     "iast": "vināśana",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "नश्", "iast": "naś", "gana": 4, "prefixes": ["vi"], "gloss": {"en": "to perish; (causing to) destroy", "hi": "नष्ट होना; नष्ट करना"}},
+     "formation": "vi + √naś (causative) + lyuṭ (action noun)",
+     "sense": {"dict": "mw", "headword": "vināśana", "gloss": "causing to disappear, removal, destruction, annihilation"},
+     "meaning": {"en": "destruction", "hi": "नाश"}
+    }
+   ],
+   "meaning": {"en": "the destruction of great enemies (for the one who recites)", "hi": "(पाठ करने वाले के) बड़े शत्रुओं का नाश"},
+   "notes": {
+    "en": "A naming phrase with no verb of its own: 'there is' and 'for him' are understood, as the Hindi rendering also supplies them (उसके … नाश हो जाता है).",
+    "hi": "इस वाक्यांश की अपनी कोई क्रिया नहीं है: 'होता है' और 'उसके' समझे जाते हैं (उसके … नाश हो जाता है)।"
+   },
+   "alternatives": [
+    {
+     "reading": {"en": "(this hymn,) the destroyer of great enemies", "hi": "(यह स्तोत्र,) बड़े शत्रुओं का नाश करने वाला"},
+     "note": "vināśana is also an adjective, 'destroying' (MW mfn.); read so, the compound describes the hymn that is recited. The translations consulted (Gita Press, shlokam) take it as the result: destruction of great enemies."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-maha", "mw-shatru", "mw-vinashana", "mw-shatruvinashana", "mw-nash", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "महालक्ष्मीः", "iast": "mahālakṣmīḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga",
+     "rule": "īḥ + voiced consonant → īr",
+     "explanation": {
+      "en": "The final ḥ of mahālakṣmīḥ becomes r before the bh of bhavet (next word): mahālakṣmīḥ + bhavet → mahālakṣmīr bhavet.",
+      "hi": "महालक्ष्मीः का अन्तिम विसर्ग आगे के 'भ' (भवेत्) के कारण 'र्' बन जाता है: महालक्ष्मीः + भवेत् → महालक्ष्मीर्भवेत्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "महा",
+     "iast": "mahā",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+     "sense": {"dict": "mw", "headword": "mahā", "gloss": "in comp. for mahat"},
+     "meaning": {"en": "great", "hi": "महान्"}
+    },
+    {
+     "sa": "लक्ष्मी",
+     "iast": "lakṣmī",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "लक्ष्मी", "iast": "lakṣmī"},
+     "sense": {"dict": "mw", "headword": "lakṣmī", "gloss": "N. of the goddess of fortune and beauty"},
+     "meaning": {"en": "Lakṣmī", "hi": "लक्ष्मी"}
+    }
+   ],
+   "meaning": {"en": "Mahālakṣmī, the great goddess of good fortune", "hi": "महालक्ष्मी, सौभाग्य की महान् देवी"},
+   "literal": {"en": "the great Lakṣmī", "hi": "महान् लक्ष्मी"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-mahalakshmi", "mw-lakshmii", "mw-maha", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "भवेत्", "iast": "bhavet"}, {"sa": "नित्यम्", "iast": "nityam"}],
+   "sandhi": [
+    {
+     "name": "anunāsika",
+     "rule": "t + n → n + n",
+     "explanation": {
+      "en": "The final t of bhavet becomes n before the n of nityam: bhavet + nityam → bhavennityam.",
+      "hi": "भवेत् का अन्तिम 'त्' आगे के 'न' (नित्यम्) के कारण 'न्' बन जाता है: भवेत् + नित्यम् → भवेन्नित्यम्।"
+     }
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m → ṃ before a consonant",
+     "explanation": {
+      "en": "The final m of nityam becomes ṃ before the p of prasannā (next word): nityam + prasannā → nityaṃ prasannā.",
+      "hi": "नित्यम् का अन्तिम 'म्' आगे के 'प' (प्रसन्ना) के कारण अनुस्वार बन जाता है: नित्यम् + प्रसन्ना → नित्यं प्रसन्ना।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "भवेत्",
+     "iast": "bhavet",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}},
+     "sense": {"dict": "mw", "headword": "bhū", "gloss": "to become, be"},
+     "meaning": {"en": "would be", "hi": "हो"}
+    },
+    {
+     "sa": "नित्यम्",
+     "iast": "nityam",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "नित्य", "iast": "nitya"},
+     "sense": {"dict": "mw", "headword": "nityam", "gloss": "always, constantly"},
+     "meaning": {"en": "always", "hi": "सदा"}
+    }
+   ],
+   "meaning": {"en": "is always, i.e. (Mahālakṣmī) stays for good", "hi": "सदा रहती हैं, अर्थात् (महालक्ष्मी) सदा बनी रहती हैं"},
+   "literal": {"en": "would be always", "hi": "सदा हो"},
+   "confidence": "high",
+   "sources": ["mw-bhu", "mw-nityam", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "प्रसन्ना", "iast": "prasannā"}],
+   "components": [
+    {
+     "sa": "प्रसन्न",
+     "iast": "prasanna",
+     "pos": "participle",
+     "root": {"kind": "dhatu", "sa": "सद्", "iast": "sad", "gana": 1, "prefixes": ["pra"], "gloss": {"en": "to sit, to settle", "hi": "बैठना"}},
+     "formation": "pra + √sad + kta",
+     "sense": {"dict": "mw", "headword": "prasanna", "gloss": "soothed, pleased; gracious, kind"},
+     "meaning": {"en": "pleased", "hi": "प्रसन्न"}
+    }
+   ],
+   "meaning": {"en": "pleased, gracious (towards the one who recites)", "hi": "(पाठ करने वाले पर) प्रसन्न, कृपालु"},
+   "confidence": "high",
+   "sources": ["mw-prasanna", "mw-sad", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "वरदा", "iast": "varadā"}],
+   "components": [
+    {
+     "sa": "वर",
+     "iast": "vara",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "वर", "iast": "vara"},
+     "sense": {"dict": "mw", "headword": "varada", "gloss": "granting wishes, conferring a boon"},
+     "meaning": {"en": "boon", "hi": "वर"}
+    },
+    {
+     "sa": "दा",
+     "iast": "dā",
+     "pos": "noun",
+     "root": {"kind": "dhatu", "sa": "दा", "iast": "dā", "gana": 3, "gloss": {"en": "to give", "hi": "देना"}},
+     "meaning": {"en": "giver", "hi": "देने वाली"}
+    }
+   ],
+   "meaning": {"en": "the giver of boons, i.e. Mahālakṣmī", "hi": "वर देने वाली, अर्थात् महालक्ष्मी"},
+   "confidence": "high",
+   "sources": ["mw-varada", "mw-vara", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam"]
+  },
+  "w9": {
+   "padaccheda": [{"sa": "शुभा", "iast": "śubhā"}],
+   "components": [
+    {
+     "sa": "शुभ",
+     "iast": "śubha",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "शुभ", "iast": "śubha"},
+     "sense": {"dict": "mw", "headword": "śubha", "gloss": "auspicious, fortunate, prosperous"},
+     "meaning": {"en": "auspicious", "hi": "मंगलमय"}
+    }
+   ],
+   "meaning": {"en": "auspicious, bringing good, i.e. Mahālakṣmī", "hi": "मंगलमयी, कल्याण करने वाली, अर्थात् महालक्ष्मी"},
+   "confidence": "high",
+   "sources": ["mw-shubha", "gitapress-devi-stotra-ratnakar", "shlokam-mahalakshmi-ashtakam"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-17", "by": "ai", "action": "Drafted from evidence pack."}]
+ },
+ "_new_concepts": {
+  "trikala-recitation": {
+   "name": {"en": "Reciting at the three times of day", "hi": "त्रिकाल पाठ"},
+   "description": {
+    "en": "Reciting a hymn at morning, noon and evening, the fullest of the daily rhythms a phalaśruti promises. In this hymn the closing verses rise from once a day to twice to three times.",
+    "hi": "सुबह, दोपहर और शाम, तीनों समय स्तोत्र का पाठ, फलश्रुति में बताए गए दैनिक क्रम का सबसे पूरा रूप। इस स्तोत्र के अन्तिम श्लोक दिन में एक बार से दो बार और फिर तीन बार तक बढ़ते हैं।"
+   }
+  }
+ }
+}

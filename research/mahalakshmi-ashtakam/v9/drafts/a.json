@@ -1,0 +1,526 @@
+{
+ "id": "v9",
+ "number": 9,
+ "kind": "phalashruti",
+ "meter": "anushtubh",
+ "concepts": ["bhukti-and-mukti"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "महालक्ष्म्यष्टकं", "iast": "mahālakṣmyaṣṭakaṃ"},
+    {"id": "w2", "text": "स्तोत्रं", "iast": "stotraṃ"},
+    {"id": "w3", "text": "यः", "iast": "yaḥ"},
+    {"id": "w4", "text": "पठेद्भक्तिमान्नरः", "iast": "paṭhedbhaktimānnaraḥ"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "सर्वसिद्धिमवाप्नोति", "iast": "sarvasiddhimavāpnoti"},
+    {"id": "w6", "text": "राज्यं", "iast": "rājyaṃ"},
+    {"id": "w7", "text": "प्राप्नोति", "iast": "prāpnoti"},
+    {"id": "w8", "text": "सर्वदा", "iast": "sarvadā"}
+   ],
+   "end": "॥ ९ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w1"],
+   "iast": "mahā-lakṣmī-aṣṭaka",
+   "type": "tatpuruṣa",
+   "subtype": "ṣaṣṭhī",
+   "structure": "((mahā-lakṣmī)-aṣṭaka)",
+   "vigraha": "महालक्ष्म्याः अष्टकम्",
+   "meaning": {"en": "the eight verses on Mahālakṣmī", "hi": "महालक्ष्मी के आठ श्लोक"},
+   "note": {
+    "en": "mahālakṣmī 'the great Lakṣmī' + aṣṭaka 'a set of eight': the eight verses on Mahālakṣmī, the title of this hymn. Inside it, mahā 'great' describes lakṣmī.",
+    "hi": "महालक्ष्मी 'महान लक्ष्मी' + अष्टक 'आठ का समूह': महालक्ष्मी के आठ श्लोक, इस स्तोत्र का नाम। भीतर, महा 'महान' लक्ष्मी का विशेषण है।"
+   }
+  },
+  "c2": {
+   "members": ["w5"],
+   "iast": "sarva-siddhi",
+   "type": "karmadhāraya",
+   "vigraha": "सर्वा सिद्धिः",
+   "meaning": {"en": "every success", "hi": "सारी सिद्धि"},
+   "note": {
+    "en": "sarva 'all, every' + siddhi 'success, fulfilment': success of every kind.",
+    "hi": "सर्व 'सब, हर' + सिद्धि 'सफलता, पूर्णता': हर प्रकार की सिद्धि।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "महालक्ष्म्यष्टकम्",
+   "iast": "mahālakṣmyaṣṭakam",
+   "morph": {"type": "subanta", "stem": {"sa": "महालक्ष्म्यष्टक", "iast": "mahālakṣmyaṣṭaka"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "samānādhikaraṇa",
+   "head": "p2"
+  },
+  {
+   "id": "p2",
+   "words": ["w2"],
+   "sa": "स्तोत्रम्",
+   "iast": "stotram",
+   "morph": {"type": "subanta", "stem": {"sa": "स्तोत्र", "iast": "stotra"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p4"
+  },
+  {
+   "id": "p3",
+   "words": ["w3"],
+   "sa": "यः",
+   "iast": "yaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p6"
+  },
+  {
+   "id": "p4",
+   "words": ["w4"],
+   "sa": "पठेत्",
+   "iast": "paṭhet",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "पठ्", "iast": "paṭh", "gana": 1}, "prefixes": [], "lakara": "vidhiliṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p5",
+   "words": ["w4"],
+   "sa": "भक्तिमान्",
+   "iast": "bhaktimān",
+   "morph": {"type": "subanta", "stem": {"sa": "भक्तिमत्", "iast": "bhaktimat"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p6"
+  },
+  {
+   "id": "p6",
+   "words": ["w4"],
+   "sa": "नरः",
+   "iast": "naraḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "नर", "iast": "nara"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p4"
+  },
+  {
+   "id": "p7",
+   "words": ["w5"],
+   "sa": "सर्वसिद्धिम्",
+   "iast": "sarvasiddhim",
+   "morph": {"type": "subanta", "stem": {"sa": "सर्वसिद्धि", "iast": "sarvasiddhi"}, "gender": "feminine", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p8"
+  },
+  {
+   "id": "p8",
+   "words": ["w5"],
+   "sa": "अवाप्नोति",
+   "iast": "avāpnoti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "आप्", "iast": "āp", "gana": 5}, "prefixes": ["ava"], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p9",
+   "words": ["w6"],
+   "sa": "राज्यम्",
+   "iast": "rājyam",
+   "morph": {"type": "subanta", "stem": {"sa": "राज्य", "iast": "rājya"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "karma",
+   "head": "p10"
+  },
+  {
+   "id": "p10",
+   "words": ["w7"],
+   "sa": "प्राप्नोति",
+   "iast": "prāpnoti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "आप्", "iast": "āp", "gana": 5}, "prefixes": ["pra"], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p11",
+   "words": ["w8"],
+   "sa": "सर्वदा",
+   "iast": "sarvadā",
+   "morph": {"type": "avyaya"},
+   "role": "kriyā-viśeṣaṇa",
+   "head": "p10"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "सः",
+   "iast": "saḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p8",
+   "meaning": {"en": "that person (the one who recites)", "hi": "वह (पाठ करने वाला)"}
+  }
+ ],
+ "anvaya": ["p3", "p5", "p6", "p1", "p2", "p4", "x1", "p7", "p8", "p11", "p9", "p10"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w3"], "text": "Whoever,"},
+     {"refs": ["w4"], "text": "a person full of devotion, recites"},
+     {"refs": ["w1"], "text": "the Mahālakṣmī Aṣṭakam,"},
+     {"refs": ["w2"], "text": "the hymn of praise:"}
+    ],
+    [
+     {"refs": ["x1"], "text": "that person"},
+     {"refs": ["w5"], "text": "gains every success"},
+     {"refs": ["w7"], "text": "(and) wins"},
+     {"refs": ["w6"], "text": "a kingdom,"},
+     {"refs": ["w8"], "text": "always."}
+    ]
+   ],
+   "bhavartha": "Whoever recites this hymn, the eight verses to Mahālakṣmī, with a heart full of devotion gains success in everything, and wins a kingdom too, at all times."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w3"], "text": "जो"},
+     {"refs": ["w4"], "text": "भक्ति से भरा मनुष्य"},
+     {"refs": ["w1"], "text": "महालक्ष्मी-अष्टक"},
+     {"refs": ["w2"], "text": "स्तोत्र का"},
+     {"refs": ["w4"], "text": "पाठ करता है,"}
+    ],
+    [
+     {"refs": ["x1"], "text": "वह"},
+     {"refs": ["w5"], "text": "सारी सिद्धियाँ पाता है,"},
+     {"refs": ["w6"], "text": "राज्य भी"},
+     {"refs": ["w8"], "text": "सदा"},
+     {"refs": ["w7"], "text": "पाता है।"}
+    ]
+   ],
+   "bhavartha": "जो कोई भक्ति से भरे मन से महालक्ष्मी के इन आठ श्लोकों वाले स्तोत्र का पाठ करता है, उसे हर काम में सिद्धि मिलती है, और वह सदा राज्य भी पाता है।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w4"],
+   "kind": "theology",
+   "body": {
+    "en": "Before the promise comes one condition: the reciter must be *bhaktimān*, 'one who has bhakti'. In the oldest texts *bhakti* means a share, a portion. Later the same word comes to mean attachment, love, faith and worship. So the reciter is someone who holds the goddess dear, not one who only says the words, and *paṭhet*, 'should he recite', hangs the whole promise on that.",
+    "hi": "वचन से पहले एक शर्त आती है: पाठ करने वाला *भक्तिमान्* हो, 'जिसमें भक्ति हो'। सबसे पुराने ग्रन्थों में *भक्ति* का अर्थ है हिस्सा, भाग। बाद में यही शब्द लगाव, प्रेम, श्रद्धा और उपासना का अर्थ लेता है। तो पाठ करने वाला वह है जिसे देवी प्रिय हैं, केवल शब्द बोलने वाला नहीं, और *पठेत्*, 'यदि वह पाठ करे', पूरा वचन इसी पर टिका देता है।"
+   },
+   "citations": [
+    {"source": "mw-bhaktimat", "locator": "MW bhaktimat, p. 743,2", "quote": "accompanied by devotion or loyalty"},
+    {"source": "mw-bhakti", "locator": "MW bhakti, p. 743,1", "quote": "distribution, partition, separation, RV."},
+    {"source": "mw-bhakti", "locator": "MW bhakti, p. 743,1", "quote": "a division, portion, share"},
+    {"source": "mw-bhakti", "locator": "MW bhakti, p. 743,2", "quote": "attachment, devotion, fondness for"},
+    {"source": "mw-path", "locator": "MW paṭh, p. 580,1", "quote": "to read or repeat aloud, to recite"},
+    {"source": "shlokam-mahalakshmi-ashtakam", "locator": "verse 9, word meanings", "quote": "भक्तिमान् (bhaktimān) – devoted"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w5", "w6", "w7"],
+   "kind": "theology",
+   "body": {
+    "en": "Two gifts, and both belong to fortune. *Siddhi* is success, a thing carried through to its end; the same word names the eight wondrous powers, *aṇimā*, *mahimā* and the rest, so *sarva-siddhi*, 'every siddhi', can hold both. *Rājya* is kingship, rule over a land. That suits Lakṣmī: her name is also the word for a king's good fortune, his royal power. She was hailed as giver of worldly joys and of freedom ([see](#v4-a1)); here the worldly side is spelled out.",
+    "hi": "दो फल, और दोनों भाग्य के हैं। *सिद्धि* है सफलता, किसी काम का पूरा हो जाना; यही शब्द आठ अद्भुत शक्तियों का भी नाम है, *अणिमा*, *महिमा* आदि, इसलिए *सर्व-सिद्धि*, 'हर सिद्धि', दोनों को समेट सकता है। *राज्य* है राजपद, किसी देश पर शासन। यह लक्ष्मी के अनुरूप है: उनका नाम राजा के सौभाग्य, उसकी राजशक्ति का भी शब्द है। उन्हें सांसारिक सुख और मुक्ति, दोनों की दाता कहा गया था ([देखें](#v4-a1)); यहाँ सांसारिक पक्ष खुलकर कहा गया है।"
+   },
+   "citations": [
+    {"source": "mw-siddhi", "locator": "MW siddhi, p. 1216,2", "quote": "accomplishment, performance, fulfilment, complete attainment"},
+    {"source": "mw-siddhi", "locator": "MW siddhi, p. 1216,2", "quote": "aṇimā laghimā prāptiḥ prākāmyam mahimā tathā"},
+    {"source": "mw-sarvasiddhi", "locator": "MW sarvasiddhi, p. 1187,3", "quote": "accomplishment of ev˚ object, universal success"},
+    {"source": "mw-rajya", "locator": "MW rājya, p. 875,1", "quote": "royalty, kingship, sovereignty, empire"},
+    {"source": "mw-lakshmii", "locator": "MW lakṣmī, p. 892,3", "quote": "the Good Genius or Fortune of a king personified"},
+    {"source": "mw-lakshmii", "locator": "MW lakṣmī, p. 892,3", "quote": "royal power, dominion, majesty"},
+    {"source": "gitapress-devi-stotra-ratnakar", "locator": "verse 9, हिन्दी अनुवाद", "quote": "वह सारी सिद्धियों और राज्यवैभवको प्राप्त कर सकता है"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "महालक्ष्मी", "iast": "mahālakṣmī"}, {"sa": "अष्टकम्", "iast": "aṣṭakam"}],
+   "sandhi": [
+    {
+     "name": "yaṇ",
+     "rule": "ī + a → ya",
+     "explanation": {
+      "en": "The long ī at the end of mahālakṣmī becomes y before the a of aṣṭaka: mahālakṣmī + aṣṭaka → mahālakṣmyaṣṭaka.",
+      "hi": "महालक्ष्मी का अन्तिम 'ई' आगे के 'अ' (अष्टक) से पहले 'य्' बन जाता है: महालक्ष्मी + अष्टक → महालक्ष्म्यष्टक।"
+     }
+    },
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m is written as ṃ before the s of the next word (stotram): mahālakṣmyaṣṭakam → mahālakṣmyaṣṭakaṃ.",
+      "hi": "अगले शब्द (स्तोत्रम्) के 'स' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: महालक्ष्म्यष्टकम् → महालक्ष्म्यष्टकं।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "महत्",
+     "iast": "mahat",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat"},
+     "sense": {"dict": "mw", "headword": "mahat", "gloss": "great"},
+     "meaning": {"en": "great", "hi": "महान"}
+    },
+    {
+     "sa": "लक्ष्मी",
+     "iast": "lakṣmī",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "लक्ष्मी", "iast": "lakṣmī"},
+     "sense": {"dict": "mw", "headword": "lakṣmī", "gloss": "N. of the goddess of fortune and beauty"},
+     "meaning": {"en": "Lakṣmī", "hi": "लक्ष्मी"}
+    },
+    {
+     "sa": "अष्टक",
+     "iast": "aṣṭaka",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अष्टक", "iast": "aṣṭaka"},
+     "sense": {"dict": "mw", "headword": "aṣṭaka", "gloss": "a whole consisting of eight parts"},
+     "meaning": {"en": "set of eight", "hi": "आठ का समूह"}
+    }
+   ],
+   "meaning": {"en": "the Mahālakṣmī Aṣṭakam, the eight verses on Mahālakṣmī (this hymn)", "hi": "महालक्ष्मी-अष्टक, महालक्ष्मी के आठ श्लोक (यही स्तोत्र)"},
+   "aside": {
+    "en": "The name counts eight verses of praise. This verse and the two after it are the closing promise, added after the eight.",
+    "hi": "नाम स्तुति के आठ श्लोक गिनता है। यह श्लोक और इसके बाद के दो, आठ के बाद जुड़ा समापन-वचन हैं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-mahalakshmyashtaka", "mw-mahalakshmi", "mw-lakshmii", "mw-ashtaka", "mw-mahat", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar", "sanskritdocuments-mahalakshmyashtakam"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "स्तोत्रम्", "iast": "stotram"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m is written as ṃ before the y of the next word (yaḥ): stotram → stotraṃ.",
+      "hi": "अगले शब्द (यः) के 'य' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: स्तोत्रम् → स्तोत्रं।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "स्तोत्र",
+     "iast": "stotra",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "dhatu", "sa": "स्तु", "iast": "stu", "gana": 2, "gloss": {"en": "to praise", "hi": "स्तुति करना"}},
+     "formation": "√stu + ṣṭran (means of praising)",
+     "sense": {"dict": "mw", "headword": "stotra", "gloss": "praise, eulogium, a hymn of praise"},
+     "meaning": {"en": "hymn", "hi": "स्तोत्र"}
+    }
+   ],
+   "meaning": {"en": "the hymn of praise", "hi": "स्तोत्र, स्तुति का गीत"},
+   "confidence": "high",
+   "sources": ["mw-stotra", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "यः", "iast": "yaḥ"}],
+   "components": [
+    {
+     "sa": "यद्",
+     "iast": "yad",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+     "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what, whichever, whatever"},
+     "meaning": {"en": "who", "hi": "जो"}
+    }
+   ],
+   "meaning": {"en": "whoever, i.e. any person who recites", "hi": "जो (कोई भी), अर्थात् पाठ करने वाला कोई भी व्यक्ति"},
+   "notes": {
+    "en": "'Whoever' opens a clause that the second line answers: whoever recites, (that person) gains. The 'that person' (saḥ) is understood, not written.",
+    "hi": "'जो' एक वाक्यांश खोलता है जिसका उत्तर दूसरी पंक्ति देती है: जो पाठ करता है, (वह) पाता है। 'वह' (सः) लिखा नहीं, समझा जाता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-yad", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "पठेत्", "iast": "paṭhet"}, {"sa": "भक्तिमान्", "iast": "bhaktimān"}, {"sa": "नरः", "iast": "naraḥ"}],
+   "sandhi": [
+    {
+     "name": "jaśtva",
+     "rule": "t + voiced consonant → d",
+     "explanation": {
+      "en": "Final t of paṭhet becomes d before the bh of bhaktimān: paṭhet + bhaktimān → paṭhedbhaktimān. bhaktimān and naraḥ then simply run on: bhaktimānnaraḥ.",
+      "hi": "पठेत् का अन्तिम 'त्' भक्तिमान् के 'भ' से पहले 'द्' बन जाता है: पठेत् + भक्तिमान् → पठेद्भक्तिमान्। फिर भक्तिमान् और नरः बिना बदले जुड़ जाते हैं: भक्तिमान्नरः।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "पठेत्",
+     "iast": "paṭhet",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "पठ्", "iast": "paṭh", "gana": 1, "gloss": {"en": "to recite", "hi": "पाठ करना"}},
+     "sense": {"dict": "mw", "headword": "paṭh", "gloss": "to read or repeat aloud, to recite"},
+     "meaning": {"en": "recites", "hi": "पाठ करे"}
+    },
+    {
+     "sa": "भक्तिमत्",
+     "iast": "bhaktimat",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "भक्ति", "iast": "bhakti"},
+     "formation": "bhakti 'devotion' + -mat 'having'",
+     "sense": {"dict": "mw", "headword": "bhaktimat", "gloss": "accompanied by devotion or loyalty"},
+     "meaning": {"en": "devoted", "hi": "भक्तिमान"}
+    },
+    {
+     "sa": "नर",
+     "iast": "nara",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "नर", "iast": "nara"},
+     "sense": {"dict": "mw", "headword": "nara", "gloss": "a man, a male, a person"},
+     "meaning": {"en": "person", "hi": "मनुष्य"}
+    }
+   ],
+   "meaning": {"en": "(whoever) recites (it), a person full of devotion", "hi": "(जो) भक्ति से भरा मनुष्य पाठ करे"},
+   "notes": {
+    "en": "Three words joined in one: paṭhet 'should he recite', bhaktimān 'devoted', naraḥ 'a person'. paṭhet states a condition, 'whoever would recite', and the promise in the next line rests on it.",
+    "hi": "तीन शब्द एक में जुड़े हैं: पठेत् 'यदि वह पाठ करे', भक्तिमान् 'भक्त', नरः 'मनुष्य'। पठेत् एक शर्त बताता है, 'जो पाठ करे', और अगली पंक्ति का वचन उसी पर टिका है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-path", "mw-bhaktimat", "mw-bhakti", "mw-nara", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar", "sanskritdocuments-mahalakshmyashtakam"]
+  },
+  "w5": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "सर्वसिद्धिम्", "iast": "sarvasiddhim"}, {"sa": "अवाप्नोति", "iast": "avāpnoti"}],
+   "sandhi": [
+    {
+     "name": "savarṇa-dīrgha",
+     "rule": "a + ā → ā",
+     "explanation": {
+      "en": "Inside the verb, the a of ava and the ā of āpnoti merge into one long ā: ava + āpnoti → avāpnoti. sarvasiddhim simply runs on into it: sarvasiddhimavāpnoti.",
+      "hi": "क्रिया के भीतर अव का 'अ' और आप्नोति का 'आ' मिलकर एक दीर्घ 'आ' बनते हैं: अव + आप्नोति → अवाप्नोति। सर्वसिद्धिम् बिना बदले उससे जुड़ जाता है: सर्वसिद्धिमवाप्नोति।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "सर्व",
+     "iast": "sarva",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+     "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"},
+     "meaning": {"en": "every", "hi": "सारी"}
+    },
+    {
+     "sa": "सिद्धि",
+     "iast": "siddhi",
+     "pos": "noun",
+     "gender": "feminine",
+     "root": {"kind": "dhatu", "sa": "सिध्", "iast": "sidh", "gana": 4, "gloss": {"en": "to succeed", "hi": "सिद्ध होना"}},
+     "formation": "√sidh + ktin (action noun)",
+     "sense": {"dict": "mw", "headword": "siddhi", "gloss": "accomplishment, performance, fulfilment, complete attainment (of any object), success"},
+     "meaning": {"en": "success", "hi": "सिद्धि"}
+    },
+    {
+     "sa": "अवाप्नोति",
+     "iast": "avāpnoti",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "आप्", "iast": "āp", "gana": 5, "prefixes": ["ava"], "gloss": {"en": "to obtain", "hi": "पाना"}},
+     "sense": {"dict": "mw", "headword": "avāp", "gloss": "to reach, attain, obtain, gain, get"},
+     "meaning": {"en": "gains", "hi": "पाता है"}
+    }
+   ],
+   "meaning": {"en": "(that person) gains every success", "hi": "(वह) सारी सिद्धियाँ पाता है"},
+   "confidence": "high",
+   "sources": ["mw-sarvasiddhi", "mw-sarva", "mw-siddhi", "mw-avap", "mw-ap", "shlokam-mahalakshmi-ashtakam", "gitapress-devi-stotra-ratnakar", "sanskritdocuments-mahalakshmyashtakam"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "राज्यम्", "iast": "rājyam"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "Final m is written as ṃ before the p of the next word (prāpnoti): rājyam → rājyaṃ.",
+      "hi": "अगले शब्द (प्राप्नोति) के 'प' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: राज्यम् → राज्यं।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "राज्य",
+     "iast": "rājya",
+     "pos": "noun",
+     "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "राज्य", "iast": "rājya"},
+     "sense": {"dict": "mw", "headword": "rājya", "gloss": "royalty, kingship, sovereignty, empire; kingdom"},
+     "meaning": {"en": "kingdom", "hi": "राज्य"}
+    }
+   ],
+   "meaning": {"en": "a kingdom, kingship", "hi": "राज्य, राजपद"},
+   "confidence": "high",
+   "sources": ["mw-rajya", "shlokam-mahalakshmi-ashtakam", "sanskritdocuments-mahalakshmyashtakam", "gitapress-devi-stotra-ratnakar"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "प्राप्नोति", "iast": "prāpnoti"}],
+   "components": [
+    {
+     "sa": "प्राप्नोति",
+     "iast": "prāpnoti",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "आप्", "iast": "āp", "gana": 5, "prefixes": ["pra"], "gloss": {"en": "to reach, to obtain", "hi": "पाना, पहुँचना"}},
+     "sense": {"dict": "mw", "headword": "prāp", "gloss": "to obtain, receive"},
+     "meaning": {"en": "wins", "hi": "पाता है"}
+    }
+   ],
+   "meaning": {"en": "(that person) wins, gains", "hi": "(वह) पाता है"},
+   "notes": {
+    "en": "pra 'forward' + āpnoti 'reaches': pra-āpnoti joins to prāpnoti, 'reaches all the way to, gets'.",
+    "hi": "प्र 'आगे' + आप्नोति 'पहुँचता है': प्र-आप्नोति मिलकर प्राप्नोति बनता है, 'पहुँच जाता है, पा लेता है'।"
+   },
+   "confidence": "high",
+   "sources": ["mw-ap", "mw-pra", "shlokam-mahalakshmi-ashtakam", "sanskritdocuments-mahalakshmyashtakam"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "सर्वदा", "iast": "sarvadā"}],
+   "components": [
+    {
+     "sa": "सर्वदा",
+     "iast": "sarvadā",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"},
+     "formation": "sarva 'all' + -dā 'at the time of'",
+     "sense": {"dict": "mw", "headword": "sarvadā", "gloss": "always, at all times"},
+     "meaning": {"en": "always", "hi": "सदा"}
+    }
+   ],
+   "meaning": {"en": "always, at all times", "hi": "सदा, हर समय"},
+   "alternatives": [
+    {
+     "reading": {"en": "(whoever) always recites (it)", "hi": "(जो) सदा पाठ करता है"},
+     "note": "gitapress-devi-stotra-ratnakar joins 'always' to the reciting: 'इस महालक्ष्म्यष्टक स्तोत्रका सदा पाठ करता है'. Word order (sarvadā beside prāpnoti) and shlokam/sanskritdocuments favour 'gains … at all times'."
+    }
+   ],
+   "confidence": "medium",
+   "sources": ["mw-sarvada", "shlokam-mahalakshmi-ashtakam", "sanskritdocuments-mahalakshmyashtakam", "gitapress-devi-stotra-ratnakar"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-17", "by": "ai", "action": "Drafted from evidence pack."}]},
+ "_new_concepts": {
+  "rajya-lakshmi": {
+   "name": {"en": "Lakṣmī as royal fortune", "hi": "राजलक्ष्मी, राजा का सौभाग्य"},
+   "description": {
+    "en": "Lakṣmī's name also means a king's good fortune and royal power. The closing promise of this hymn gives kingship as one of her gifts.",
+    "hi": "लक्ष्मी का नाम राजा के सौभाग्य और राजशक्ति का भी वाचक है। इस स्तोत्र का समापन-वचन राज्य को उनके वरदानों में गिनाता है।"
+   }
+  }
+ }
+}
