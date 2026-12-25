@@ -17,6 +17,7 @@ type Props = {
   verses: Verse[];
   concepts: Stotram["concepts"];
   sources: Stotram["sources"];
+  textLang: Stotram["language"];
   // Prefix for in-page links inside annotation bodies ("" on the stotram page).
   linkBase?: string;
 };
@@ -28,7 +29,7 @@ const ANNOTATION_HASH = /^#([\w-]+?)-(a\w+)$/;
 const isPhone = () => window.matchMedia("(width < 48rem)").matches;
 const sameWord = (a: WordRef | null, b: WordRef) => a?.verseId === b.verseId && a.wordId === b.wordId;
 
-export function Reader({ verses, concepts, sources, linkBase = "" }: Props) {
+export function Reader({ verses, concepts, sources, textLang, linkBase = "" }: Props) {
   const [lang, setLang] = usePreference<Lang>("stotram:lang", "en", LANGS);
   const [iast, setIast] = usePreference<"on" | "off">("stotram:iast", "off", ["on", "off"]);
   // Split view (Sanskrit left, meaning right, word or story card on the right on click) is the only layout in the
@@ -114,6 +115,7 @@ export function Reader({ verses, concepts, sources, linkBase = "" }: Props) {
             verse={verse}
             concepts={concepts}
             sources={sources}
+            textLang={textLang}
             lang={lang}
             showIast={iast === "on"}
             layout={layout}

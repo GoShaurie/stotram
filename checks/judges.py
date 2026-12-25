@@ -9,7 +9,7 @@ import hashlib
 import json
 from pathlib import Path
 
-from .core import REGISTRY, ROOT, Result, judge
+from .core import ALL_LANGS, REGISTRY, ROOT, VERNACULAR, Result, judge
 
 RUBRICS = ROOT / "checks" / "judges"
 
@@ -30,9 +30,21 @@ JUDGES = {
     "T4.8": ("Fluent, natural EN and HI", 4, "major", ["translations", "words", "annotations"], []),
     "T4.9": ("Annotation claims are supported", 4, "blocker", ["annotations"], ["sources"]),
     "T4.10": ("Neutral, attributed, no benefit claims", 4, "major", ["annotations", "translations", "words"], []),
+    "T5.2": ("Word origins are right", 5, "major", ["words"], []),
+    "T5.3": ("Endings and postpositions are read right", 5, "major", ["words", "translations"], []),
+    "T5.4b": ("The poet's signature is read right", 5, "blocker", ["kind", "translations", "words", "annotations"], ["attribution"]),
 }
+SANSKRIT_ONLY = {"T2.8b", "T2.9b", "T3.4", "T3.6"}  # they judge the pada layer
+VERNACULAR_ONLY = {"T5.2", "T5.3", "T5.4b"}
 for cid, (title, tier, severity, *_rest) in JUDGES.items():
-    judge(cid, title, tier=tier, severity=severity)
+    judge(cid, title, tier=tier, severity=severity,
+          languages=("sa",) if cid in SANSKRIT_ONLY else VERNACULAR if cid in VERNACULAR_ONLY else ALL_LANGS)
+
+
+def applies(doc: dict, verse: dict, check_id: str) -> bool:
+    if doc.get("language", "sa") not in REGISTRY[check_id].languages:
+        return False
+    return check_id != "T5.4b" or verse.get("kind") == "bhanita"
 
 
 # Metadata a judge's verdict doesn't depend on: changing these must not re-open judges (T6.2 caps confidence often).
@@ -54,7 +66,8 @@ def cited_sources(doc: dict, verse: dict) -> list[dict]:
         ids |= set(w.get("sources", []))
     for a in verse.get("annotations", []):
         ids |= {c["source"] for c in a.get("citations", [])}
-    return [s for s in doc.get("sources", []) if s["id"] in ids]
+    # `label` is display only, so adding one must not re-open judges either.
+    return [{k: v for k, v in s.items() if k != "label"} for s in doc.get("sources", []) if s["id"] in ids]
 
 
 def _doc_field(doc: dict, verse: dict, key: str):
@@ -76,8 +89,7 @@ def judge_results(ctx, doc, verse) -> list[Result]:
     out = []
     ev = ctx.evidence_dir(doc, verse)
     for cid in JUDGES:
-        c = REGISTRY[cid]
-        if doc.get("language", "sa") not in c.languages:
+        if not applies(doc, verse, cid):
             continue
         f = verdict_path(ev, cid)
         rec = json.loads(f.read_text()) if f.exists() else None
@@ -112,9 +124,15 @@ def judge_input(doc: dict, verse: dict, check_id: str) -> dict:
     return {
         "check": check_id,
         "rubric": f"checks/judges/{check_id}.md",
-        "stotram": {"id": doc["id"], "title": doc["title"], **{k: _doc_field(doc, verse, k) for k in dfields}},
+        "stotram": _stotram_fields(doc, verse, dfields),
         "verse": _verse_fields(doc, verse, vfields),
     }
+
+
+def _stotram_fields(doc: dict, verse: dict, dfields) -> dict:
+    lang = doc.get("language", "sa")
+    return {"id": doc["id"], "title": doc["title"], **({"language": lang} if lang != "sa" else {}),
+            **{k: _doc_field(doc, verse, k) for k in dfields}}
 
 
 def _verse_fields(doc: dict, verse: dict, vfields) -> dict:
@@ -129,9 +147,9 @@ def _verse_fields(doc: dict, verse: dict, vfields) -> dict:
 # Grouped judging (default in /stotram-refine to save tokens): one judge agent applies several rubrics
 # to one bundle and answers {"<check>": [findings], ...}. Verdicts are still recorded and hash-stamped per check.
 GROUPS = {
-    "structure": ["T2.8b", "T2.9b", "T3.4", "T3.6"],
+    "structure": ["T2.8b", "T2.9b", "T3.4", "T3.6", "T5.2", "T5.3"],
     "meaning": ["T4.1", "T4.2", "T4.3", "T4.4"],
-    "translation": ["T3.5", "T4.6", "T4.7", "T4.8"],
+    "translation": ["T3.5", "T4.6", "T4.7", "T4.8", "T5.4b"],
     "annotations": ["T4.5", "T4.9", "T4.10"],
 }
 
@@ -142,7 +160,7 @@ def group_input(doc: dict, verse: dict, group: str, checks: list[str]) -> dict:
     return {
         "group": group,
         "checks": {c: f"checks/judges/{c}.md" for c in checks},
-        "stotram": {"id": doc["id"], "title": doc["title"], **{k: _doc_field(doc, verse, k) for k in dfields}},
+        "stotram": _stotram_fields(doc, verse, dfields),
         "verse": _verse_fields(doc, verse, vfields),
     }
 

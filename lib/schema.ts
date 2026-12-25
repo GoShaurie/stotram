@@ -130,11 +130,28 @@ export type WordComponent = z.infer<typeof Component>;
 
 const Sandhi = z.object({ name: z.string(), rule: z.string(), explanation: Localized });
 
+// Words of a vernacular text (Awadhi, Braj, old Hindi), which has no Pāṇinian pada layer (0.3.9, checks T5.2–T5.3).
+export const ORIGINS = ["tatsama", "ardhatatsama", "tadbhava", "deshaja", "videshi", "unknown"] as const;
+export const VERNACULAR_POS = [
+  "noun", "proper-noun", "pronoun", "adjective", "numeral", "verb", "participle", "absolutive",
+  "adverb", "postposition", "conjunction", "particle", "interjection",
+] as const;
+const Vernacular = z.object({
+  origin: z.enum(ORIGINS),
+  // The word it comes from (jasu ← yaśas): needed for every origin except deshaja and unknown.
+  source_form: z.object({ sa: z.string(), iast: z.string(), lang: z.string().optional() }).optional(),
+  pos: z.enum(VERNACULAR_POS),
+  form: z.string().optional(), // data only: what the ending or postposition does ("-ahu: request to 'you'")
+  hindi: z.string().optional(), // the same word in modern Hindi (बरनउँ → वर्णन करता हूँ)
+  metri_causa: z.string().optional(), // lengthened or shortened for the meter or rhyme, and how
+});
+
 const WordEntry = z.object({
   compound: z.string().optional(),
   padaccheda: z.array(z.object({ sa: z.string(), iast: z.string() })).min(1),
   sandhi: z.array(Sandhi).optional(),
   components: z.array(Component).min(1),
+  vernacular: Vernacular.optional(), // required by T5.2a when the stotram's language isn't Sanskrit
   meaning: Localized, // contextual meaning (lakṣyārtha) in this verse
   literal: Localized.optional(), // vācyārtha, only where it differs (T4.3)
   epithet: z.boolean().optional(), // divine name/epithet: needs a derivation (T4.4)
@@ -202,7 +219,9 @@ export type Annotation = z.infer<typeof Annotation>;
 const Verse = z.object({
   id: z.string(),
   number: z.number().int().positive(),
-  kind: z.enum(["verse", "phalashruti", "dhyana", "refrain"]),
+  // What the tradition calls this verse when it isn't "Verse <number>": "Chaupāī 1", "Closing dohā" (0.3.9).
+  label: Localized.optional(),
+  kind: z.enum(["verse", "phalashruti", "dhyana", "refrain", "bhanita"]), // bhanita: the poet's signature verse
   meter: z.string().optional(), // meter id (data/meters.json) when this verse differs from the stotram's
   concepts: z.array(z.string()).optional(),
   lines: z.array(
@@ -299,6 +318,8 @@ export const StotramSchema = z.object({
     z.object({
       id: z.string(),
       name: z.string(),
+      // Short name shown on the site ("Tulsīdās, Rāmcaritmānas") when `name` carries edition details (0.3.10).
+      label: z.string().optional(),
       kind: z.string(),
       url: z.string().optional(),
       note: z.string().optional(),

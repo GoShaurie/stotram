@@ -19,6 +19,9 @@ VIDYUT_DATA = ROOT / "vendor" / "vidyut-data"
 RESEARCH = ROOT / "research"
 METERS = ROOT / "data" / "meters.json"
 
+ALL_LANGS = ("sa", "awa", "bra", "hi")
+VERNACULAR = ("awa", "bra", "hi")
+
 SEVERITIES = ("blocker", "major", "minor")
 STATUSES = ("pass", "fail", "flag", "skip", "pending")
 
@@ -127,7 +130,8 @@ class Context:
         return lipi
 
     def to_iast(self, deva: str) -> str:
-        return self.lipi.transliterate(deva, self.lipi.Scheme.Devanagari, self.lipi.Scheme.Iast)
+        out = self.lipi.transliterate(deva, self.lipi.Scheme.Devanagari, self.lipi.Scheme.Iast)
+        return out.replace("r\u0324", "ṛ")  # ड़/ढ़ (Awadhi, Hindi): ṛ/ṛh, as usually romanised
 
     def iast_to_slp1(self, iast: str) -> str:
         return self.lipi.transliterate(iast.replace("’", "'"), self.lipi.Scheme.Iast, self.lipi.Scheme.Slp1)

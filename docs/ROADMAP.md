@@ -76,7 +76,7 @@ Positioning (2026-10-19): **Genius for stotrams and bhajans.** Two layers on eve
 
 ## Phase 2: Scale the library
 - Add 10–20 high-search-volume stotrams (Hanuman Chalisa*, Shiv Rudrashtakam, Lingashtakam, Mahamrityunjaya Mantra, Gayatri Mantra, Ganesha Atharvashirsha, Vishnu Sahasranama (huge), Lalita Sahasranama, Kanakadhara, Bhaja Govindam, Nirvana Shatakam, Shiva Panchakshara)
-  - *Hanuman Chalisa is Awadhi, not Sanskrit: the format must allow a non-Sanskrit source language (`language` field, grammar fields optional)
+  - *Hanuman Chalisa is Awadhi, not Sanskrit: supported since format 0.3.9 (2026-12-25), the first vernacular text
 - Deity hub pages with epithet/concept explorer ("how is Śiva described?")
 - Cross-stotram word index: click *śiva* → every occurrence across the library
 - Relationships UI (shares text / same meter / companion hymns), tag pages, deity pages: the Genius "song relationships" and tag pages

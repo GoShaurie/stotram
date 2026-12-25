@@ -63,7 +63,7 @@ Enforced by: the Zod schema [`lib/schema.ts`](../lib/schema.ts) (the single sche
       "meaning": {…}, "source": "shiva-panchakshara", "locator": "verse 1"
     } ]
   } },
-  "sources": [ { "id": "…", "name": "…", "kind": "ai|text|commentary|dictionary|website|scholar", "url": "…", "note": "…", "ancient": true } ],
+  "sources": [ { "id": "…", "name": "…", "label": "…", "kind": "ai|text|commentary|dictionary|website|scholar", "url": "…", "note": "…", "ancient": true } ],
   "verses": [ … ]
 }
 ```
@@ -73,7 +73,8 @@ Enforced by: the Zod schema [`lib/schema.ts`](../lib/schema.ts) (the single sche
 ```jsonc
 {
   "id": "v1", "number": 1,
-  "kind": "verse",                // verse | phalashruti | dhyana | refrain
+  "kind": "verse",                // verse | phalashruti | dhyana | refrain | bhanita (the poet's signature verse)
+  "label": { "en": "Chaupāī 1", "hi": "चौपाई १" },  // optional: shown instead of "Verse <number>"
   "meter": "vasantatilaka",       // optional: meter id when this verse's meter differs from the stotram's
   "concepts": ["damaru", "tandava"],
   "lines": [                      // display lines of the original text (usually = pādas or half-verses)
@@ -156,6 +157,23 @@ A verb made from a noun (nāmadhātu: *namasya* "bow" from *namas*) has no gaṇ
 }
 ```
 
+### Vernacular words (Awadhi, Braj, old Hindi)
+
+When the file's `language` isn't `sa`, verses have no `compounds`, `padas` or `anvaya`, and every word carries `vernacular` instead (T5.2a):
+
+```jsonc
+"vernacular": {
+  "origin": "ardhatatsama",           // tatsama | ardhatatsama | tadbhava | deshaja | videshi | unknown
+  "source_form": { "sa": "यशस्", "iast": "yaśas", "lang": "sa" },  // needed unless deshaja or unknown; lang defaults to sa; pra = Prakrit, fa, ar
+  "pos": "noun",                      // noun | proper-noun | pronoun | adjective | numeral | verb | participle | absolutive | adverb | postposition | conjunction | particle | interjection
+  "form": "-u: plain object",         // optional, data only: what the ending does
+  "hindi": "यश",                      // optional: the word in modern Hindi
+  "metri_causa": "…"                  // optional: lengthened or shortened for the meter or rhyme
+}
+```
+
+The site shows none of these fields (the word card has no grammar). Awadhi is written in Devanagari, so it needs no script support of its own; `iast` follows the letters, with ड़ as ṛ and candrabindu as m̐.
+
 ## Annotation (Genius-style note on a phrase)
 
 ```jsonc
@@ -221,12 +239,13 @@ The validator checks every internal link resolves.
 ## Planned (not yet in the format)
 - `audio`: `{ src, words: { w1: [start, end] } }` for karaoke highlight
 - Per-annotation review state and contributor attribution (Genius-style accepted/verified), once there is a community layer
-- `language` at the top level (`sa`, `awa` for Awadhi, …) with grammar fields optional for non-Sanskrit texts
 - Shared registries: `data/deities.json`, `data/concepts.json` (so concepts are reused across stotrams), `data/sources.json`
 - Per-field source attribution (currently per word)
 - Generated JSON Schema / Zod types from one definition
 
 ## Changelog
+- **0.3.10** (2026-12-25): optional `sources[].label`: the short name the site shows for a source ("Tulsīdās, Rāmcaritmānas") when `name` records the edition, scan or translation it was read from. With a label, the source's `note` isn't shown either. Judges don't see it.
+- **0.3.9** (2026-12-25): Awadhi and other vernacular texts. Optional `words.*.vernacular` (origin, source form, part of speech, ending, modern Hindi), required by the checks when `language` isn't `sa`, where `padas`/`anvaya`/`compounds` are left out. Optional `verses[].label` (en/hi), the verse's traditional name ("Chaupāī 1"), shown instead of "Verse 3"; URLs keep `number`. New verse kind `bhanita`. No change for Sanskrit files.
 - **0.3.8** (2026-12-11): optional `source_text` (en/hi): the scripture or larger work the text is found in, with its book/chapter/verse number where known ("Ṛgveda, maṇḍala 3, sūkta 62, mantra 10"; "Rāmarakṣā Stotra, śloka 33"), in the work's own divisions, not "book/hymn/verse". Shown under the byline in the stotram and verse page headers. Leave it out for a free-standing hymn. The validator warns above 80 characters.
 - **0.3.7** (2026-12-05): optional `dhatu.nama {sa, iast}`: the noun a verb made from a noun comes from (*namasya* ← *namas*). Such a verb needs no gaṇa (T1.8), and T2.4 generates its forms from the noun. No other shape change.
 - **0.3.6** (2026-12-04): optional `tagline` (en/hi): one short, crisp line saying what the hymn is about ("Shiva's cosmic Tandava dance", "Who is Shiva?"), shown on the front-page tiles instead of the summary. The validator warns when it is missing or over 48 characters.

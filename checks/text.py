@@ -5,7 +5,7 @@ from __future__ import annotations
 import re
 import unicodedata
 
-from .core import all_words, check, fail, flag, nfc, skip, strip_marks, text_hash
+from .core import ALL_LANGS, all_words, check, fail, flag, nfc, skip, strip_marks, text_hash
 
 # --- Tier 0 ---------------------------------------------------------------------------------
 
@@ -89,7 +89,7 @@ IAST_OK = set("abcdeghijklmnoprstuvy āīūṛṝḷḻṃḥṅñṭḍṇśṣ
 ISO_FORMS = {"ṁ": "ṃ", "r̥": "ṛ", "ē": "e", "ō": "o", "̥": "ṛ (combining ring)"}
 
 
-@check("T1.4", "IAST charset", tier=1, method="CODE", severity="blocker")
+@check("T1.4", "IAST charset", tier=1, method="CODE", severity="blocker", languages=ALL_LANGS)
 def iast_charset(ctx, doc, verse):
     out = []
     for path, s in _iast_fields(verse):
@@ -125,7 +125,7 @@ def _iast_fields(verse):
                 yield f"{p['id']}.morph.dhatu.iast", d["iast"]
 
 
-@check("T1.5", "Devanagari ↔ IAST round-trip", tier=1, method="TOOL", severity="blocker")
+@check("T1.5", "Devanagari ↔ IAST round-trip", tier=1, method="TOOL", severity="blocker", languages=ALL_LANGS)
 def roundtrip(ctx, doc, verse):
     out = []
     for path, sa, iast in _pairs(verse):
@@ -167,7 +167,7 @@ ASCII_TERMS = re.compile(
 )
 
 
-@check("T1.10", "No ASCII Sanskrit terms in English prose", tier=1, method="CODE", severity="minor")
+@check("T1.10", "No ASCII Sanskrit terms in English prose", tier=1, method="CODE", severity="minor", languages=ALL_LANGS)
 def ascii_terms(ctx, doc, verse):
     out = []
     for path, text in _english_prose(verse):
@@ -195,7 +195,7 @@ def _english_prose(verse):
 ARCHAIC = re.compile(r"\b(thee|thou|thy|thine|hath|doth|ye)\b", re.I)
 
 
-@check("T4.8a", "No archaic English", tier=4, method="CODE", severity="major")
+@check("T4.8a", "No archaic English", tier=4, method="CODE", severity="major", languages=ALL_LANGS)
 def archaic(ctx, doc, verse):
     return [
         fail("T4.8a", f"archaic '{m.group(0)}': write clear modern English", path)
@@ -211,7 +211,7 @@ RED_FLAGS = re.compile(
 )
 
 
-@check("T4.10a", "No benefit or health claims", tier=4, method="CODE", severity="major")
+@check("T4.10a", "No benefit or health claims", tier=4, method="CODE", severity="major", languages=ALL_LANGS)
 def red_flags(ctx, doc, verse):
     return [
         flag("T4.10a", f"'{m.group(0)}': allowed only when quoting the phalaśruti and attributed to it", path)
@@ -224,7 +224,7 @@ def red_flags(ctx, doc, verse):
 HINDI_MISSPELLINGS = [(re.compile("श्रृ"), "शृ", "श्रृ is never correct: शृंगार, शृंखला, शृंग")]
 
 
-@check("T4.8b", "Known Hindi misspellings", tier=4, method="CODE", severity="minor")
+@check("T4.8b", "Known Hindi misspellings", tier=4, method="CODE", severity="minor", languages=ALL_LANGS)
 def hindi_spelling(ctx, doc, verse):
     out = []
     for path, text in _hindi_prose(verse):

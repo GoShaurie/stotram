@@ -373,7 +373,7 @@ function DeitySection({
               >
                 <span className="flex items-baseline justify-between gap-3">
                   <span
-                    lang="sa"
+                    lang={s.language}
                     className="truncate font-sanskrit text-[1.2rem] leading-snug text-gold-text"
                   >
                     {s.title.sa}

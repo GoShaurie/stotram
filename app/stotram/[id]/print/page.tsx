@@ -4,7 +4,8 @@ import { getStotram, listStotrams } from "@/lib/stotrams";
 import { alignToLines } from "@/lib/align";
 import { stotramPath } from "@/lib/seo";
 import { SITE } from "@/lib/site";
-import type { Lang, Verse } from "@/lib/schema";
+import type { Lang, Stotram, Verse } from "@/lib/schema";
+import { LANGUAGE_NAME, verseLabel } from "@/lib/labels";
 import { PrintSheet } from "@/components/print/PrintSheet";
 
 // A calm, printable sheet: each Sanskrit line with its meaning beside it, verse after verse.
@@ -21,7 +22,7 @@ export async function generateMetadata({ params }: PageProps<"/stotram/[id]/prin
   if (!s) return {};
   return {
     title: `${s.title.en}: printable text with meaning`,
-    description: `${s.title.en} (${s.title.sa}): each Sanskrit line with its meaning beside it, ready to print or save as PDF.`,
+    description: `${s.title.en} (${s.title.sa}): each ${LANGUAGE_NAME[s.language]} line with its meaning beside it, ready to print or save as PDF.`,
     alternates: { canonical: `${stotramPath(s)}/print` },
     // Same text as the main page; keep search results pointing there.
     robots: { index: false, follow: true },
@@ -37,7 +38,7 @@ export default async function PrintPage({ params }: PageProps<"/stotram/[id]/pri
       <PrintSheet backHref={stotramPath(s)}>
         <article className="mx-auto w-full max-w-5xl px-4 pt-10 pb-16 sm:px-6 print:max-w-none print:p-0">
           <header className="border-b-2 border-ink pb-5 text-center">
-            <p className="font-sanskrit text-4xl leading-tight print:text-3xl" lang="sa">
+            <p className="font-sanskrit text-4xl leading-tight print:text-3xl" lang={s.language}>
               {s.title.sa}
             </p>
             <h1 className="mt-1 text-2xl font-extrabold tracking-tight print:text-xl">{s.title.en}</h1>
@@ -59,7 +60,7 @@ export default async function PrintPage({ params }: PageProps<"/stotram/[id]/pri
 
           <div className="mt-2">
             {s.verses.map((v) => (
-              <PrintVerse key={v.id} verse={v} />
+              <PrintVerse key={v.id} verse={v} textLang={s.language} />
             ))}
           </div>
 
@@ -73,12 +74,12 @@ export default async function PrintPage({ params }: PageProps<"/stotram/[id]/pri
   );
 }
 
-function PrintVerse({ verse }: { verse: Verse }) {
+function PrintVerse({ verse, textLang }: { verse: Verse; textLang: Stotram["language"] }) {
   const rows = { en: alignToLines(verse, verse.translations.en.lines), hi: alignToLines(verse, verse.translations.hi.lines) };
 
   return (
     <section
-      aria-label={`Verse ${verse.number}`}
+      aria-label={verseLabel(verse)}
       className="grid break-inside-avoid grid-cols-[2.25rem_minmax(0,1fr)] gap-x-4 border-b border-line py-5 sm:grid-cols-[2.25rem_minmax(0,1.15fr)_minmax(0,1fr)] sm:gap-x-6 print:grid-cols-[2.25rem_minmax(0,1.15fr)_minmax(0,1fr)] print:py-3.5"
     >
       <span
@@ -92,12 +93,12 @@ function PrintVerse({ verse }: { verse: Verse }) {
         <div key={li} className="contents">
           {/* Sanskrit line */}
           <div className={`col-start-2 ${li > 0 ? "mt-3 print:mt-2" : ""}`}>
-            <p lang="sa" className="font-sanskrit text-[1.35rem] leading-snug print:text-[13.5pt]">
+            <p lang={textLang} className="font-sanskrit text-[1.35rem] leading-snug print:text-[13.5pt]">
               {line.words.map((w) => w.text).join(" ")}
               {line.end && <span className="text-ink-faint"> {line.end}</span>}
             </p>
             <p
-              lang="sa-Latn"
+              lang={`${textLang}-Latn`}
               className="hidden text-sm italic text-ink-muted group-data-[iast=on]/sheet:block print:text-[9pt]"
             >
               {line.words.map((w) => w.iast).join(" ")}

@@ -7,8 +7,11 @@ words and notes, is `checks/example-verse.json`; match its shape (the full verse
 in the example verse (e.g. everyday English: "golden-brown" not "tawny", "shining" not "resplendent"; word meanings name an implied referent: "…sky-clad Reality, i.e. Śiva"; no grammar labels, no "one commentary says", single-word part meanings, translation lines
 in source order, one-word theology notes get `refs` of that single word).
 
+**Awadhi, Braj or Hindi text** (`language` in the file header isn't `sa`)? Also read `checks/DRAFTING-VERNACULAR.md`: it replaces the
+grammar parts below (no padas, anvaya, compounds or sandhi).
+
 ## Inputs
-- `research/<id>/<verse>/drafts/skeleton.json`: copy `id`, `number`, `kind`, `meter` (if present) and `lines` **exactly**.
+- `research/<id>/<verse>/drafts/skeleton.json`: copy `id`, `number`, `label` (if present), `kind`, `meter` (if present) and `lines` **exactly**.
 - `research/<id>/<verse>/drafts/known-words.json`: words of this verse already analysed elsewhere in the library (refrains,
   common words), with the earlier entry and where it came from. Reuse `padaccheda` and `components` as they are when
   the form and sense are the same (identical analyses aren't re-judged); always redo `sandhi` (it depends on the next word)

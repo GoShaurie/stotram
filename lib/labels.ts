@@ -1,4 +1,4 @@
-import type { Lang } from "./schema";
+import type { Lang, Stotram, Verse } from "./schema";
 
 // UI chrome strings. Content strings come from the source files.
 export const UI = {
@@ -195,6 +195,11 @@ const ROLE_HI: Record<string, string> = {
 export function roleTerm(role: string, lang: Lang): string {
   return lang === "hi" ? ROLE_HI[role] ?? role : `${role} (${ROLE_EN[role] ?? role})`;
 }
+
+/** What a verse is called: its traditional name ("Chaupāī 1") when it has one, else "Verse 3". */
+export const verseLabel = (v: Verse, lang: Lang = "en"): string => v.label?.[lang] ?? `${UI[lang].verse} ${v.number}`;
+
+export const LANGUAGE_NAME: Record<Stotram["language"], string> = { sa: "Sanskrit", awa: "Awadhi", bra: "Braj", hi: "Hindi" };
 
 export function personTerm(person: number, lang: Lang): string {
   return lang === "hi" ? PERSON_SA[person] : PERSON_EN[person];

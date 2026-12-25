@@ -5,6 +5,7 @@ import { getStotram, listStotrams } from "@/lib/stotrams";
 import { breadcrumbs, stotramPath, verseIncipit, versePath } from "@/lib/seo";
 import { Reader } from "@/components/reader/Reader";
 import { publicSources, publicVerse } from "@/lib/public";
+import { verseLabel } from "@/lib/labels";
 import { WordGlossary } from "@/components/WordGlossary";
 import { JsonLd } from "@/components/JsonLd";
 import { HeaderPill, StotramHeader } from "@/components/StotramHeader";
@@ -32,8 +33,8 @@ export async function generateMetadata({ params }: PageProps<"/stotram/[id]/vers
   if (!r) return {};
   const incipit = verseIncipit(r.verse);
   return {
-    title: `${r.s.title.en} Verse ${r.verse.number} Meaning: ${incipit.iast}`,
-    description: `${incipit.sa}: word-by-word meaning of verse ${r.verse.number} of ${r.s.title.en} in English and Hindi. ${r.verse.translations.en.bhavartha ?? ""}`.trim(),
+    title: `${r.s.title.en} ${verseLabel(r.verse)} Meaning: ${incipit.iast}`,
+    description: `${incipit.sa}: word-by-word meaning of ${r.verse.label?.en ?? `verse ${r.verse.number}`} of ${r.s.title.en} in English and Hindi. ${r.verse.translations.en.bhavartha ?? ""}`.trim(),
     alternates: { canonical: versePath(r.s, r.verse) },
   };
 }
@@ -49,35 +50,35 @@ export default async function VersePage({ params }: PageProps<"/stotram/[id]/ver
         data={breadcrumbs([
           ["Home", "/"],
           [s.title.en, stotramPath(s)],
-          [`Verse ${verse.number}`, versePath(s, verse)],
+          [verseLabel(verse), versePath(s, verse)],
         ])}
       />
-      <StotramHeader deity={primaryDeity(s).id} sa={s.title.sa} title={s.title.en} summary={s.summary.en} source={s.source_text?.en}>
+      <StotramHeader deity={primaryDeity(s).id} textLang={s.language} sa={s.title.sa} title={s.title.en} summary={s.summary.en} source={s.source_text?.en}>
         <nav aria-label="Breadcrumb" className="mt-6 flex flex-wrap gap-2 text-sm">
           <HeaderPill href={stotramPath(s)}>← Full stotram</HeaderPill>
         </nav>
       </StotramHeader>
 
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
-        <Reader verses={[publicVerse(verse, s)]} concepts={s.concepts} sources={publicSources(s)} linkBase={stotramPath(s)} />
+        <Reader verses={[publicVerse(verse, s)]} concepts={s.concepts} sources={publicSources(s)} linkBase={stotramPath(s)} textLang={s.language} />
 
         <nav aria-label="Verse navigation" className="mt-16 flex justify-between gap-4 border-t border-line pt-6 font-semibold">
           {prev ? (
             <Link href={versePath(s, prev)} className="text-ink-muted hover:text-brand">
-              ← Verse {prev.number}
+              ← {verseLabel(prev)}
             </Link>
           ) : (
             <span />
           )}
           {next && (
             <Link href={versePath(s, next)} className="text-ink-muted hover:text-brand">
-              Verse {next.number} →
+              {verseLabel(next)} →
             </Link>
           )}
         </nav>
 
         <div className="mt-16">
-          <WordGlossary verses={[verse]} />
+          <WordGlossary verses={[verse]} textLang={s.language} />
         </div>
       </div>
     </main>

@@ -37,3 +37,11 @@ check whose rubric covers it. Answer with ONE JSON object mapping every listed c
 ```json
 { "T4.1": [], "T4.2": [ { "status": "flag", "path": "…", "message": "…" } ], "T4.3": [], "T4.4": [] }
 ```
+
+## Vernacular texts (Awadhi, Braj)
+When the bundle's `stotram.language` is `awa`, `bra` or `hi`, there is no pada layer: `padas`, `anvaya` and `compounds` are null on
+purpose. Never flag them as missing. Read "pada" in a rubric as "word". Each word carries `vernacular` (origin, source form,
+part of speech, what the ending does) instead. Judge spelling, grammar and sense as that language, not as misspelt Sanskrit:
+*jasu*, *guna*, *bimala*, *carana* are correct Awadhi. Supplied words are still declared in `adhyahara` (their role and head are not
+checked). A Sanskrit dictionary entry supports the source form; the Awadhi word may have moved on in meaning, so a Hindi or
+Awadhi dictionary, or two agreeing translations, outranks it.

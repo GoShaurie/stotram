@@ -1,0 +1,131 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "hanuman-chalisa",
+  "title": {"sa": "हनुमान चालीसा", "iast": "Hanumāna Cālīsā", "en": "Hanuman Chalisa", "hi": "हनुमान चालीसा"},
+  "language": "awa",
+  "deities": ["hanuman"],
+  "tradition": {"id": "vaishnava", "note": {"en": "Sung by devotees of Rāma, and by nearly everyone who loves Hanumān.", "hi": "राम के भक्तों का, और हनुमान जी से प्रेम करने वाले लगभग हर व्यक्ति का गीत।"}}
+ },
+ "verse": {
+  "id": "v42",
+  "lines": [
+   {
+    "words": [{"id": "w1", "text": "तुलसीदास", "iast": "tulasīdāsa"}, {"id": "w2", "text": "सदा", "iast": "sadā"}, {"id": "w3", "text": "हरि", "iast": "hari"}, {"id": "w4", "text": "चेरा", "iast": "cerā"}],
+    "end": "।"
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "कीजै", "iast": "kījai"},
+     {"id": "w6", "text": "नाथ", "iast": "nātha"},
+     {"id": "w7", "text": "हृदय", "iast": "hṛdaya"},
+     {"id": "w8", "text": "महँ", "iast": "maham̐"},
+     {"id": "w9", "text": "डेरा", "iast": "ḍerā"}
+    ],
+    "end": "॥"
+   }
+  ],
+  "compounds": null,
+  "padas": null,
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "तुलसी", "iast": "tulasī"}, {"sa": "दास", "iast": "dāsa"}],
+    "components": [{"sa": "तुलसी", "iast": "tulasī", "meaning": {"en": "holy basil", "hi": "तुलसी"}}, {"sa": "दास", "iast": "dāsa", "meaning": {"en": "servant", "hi": "सेवक"}}],
+    "vernacular": {"origin": "tatsama", "source_form": {"sa": "तुलसीदास", "iast": "tulasīdāsa"}, "pos": "proper-noun", "form": "no ending: the poet naming himself, 'I, Tulsīdās'", "hindi": "तुलसीदास"},
+    "meaning": {"en": "(I,) Tulsīdās, the poet", "hi": "(मैं) तुलसीदास, कवि"},
+    "aside": {"en": "The poet signs his name here. It means 'servant of *tulasī*', the holy basil plant.", "hi": "यहाँ कवि अपना नाम लेते हैं। इस नाम का अर्थ है 'तुलसी का सेवक', यानी पवित्र तुलसी के पौधे का।"},
+    "confidence": "high",
+    "sources": ["mw-tulasi", "mw-dasa", "mahaviri-rambhadracharya", "shlokam-org"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "सदा", "iast": "sadā"}],
+    "components": [{"sa": "सदा", "iast": "sadā", "meaning": {"en": "always", "hi": "सदा"}}],
+    "vernacular": {"origin": "tatsama", "source_form": {"sa": "सदा", "iast": "sadā"}, "pos": "adverb", "form": "unchanging word, going with 'am Hari's servant'", "hindi": "सदा"},
+    "meaning": {"en": "always", "hi": "सदा"},
+    "confidence": "high",
+    "sources": ["mw-sada", "shlokam-org", "neem-karoli-ashram-lutgendorf"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "हरि", "iast": "hari"}],
+    "components": [{"sa": "हरि", "iast": "hari", "meaning": {"en": "Hari", "hi": "हरि"}}],
+    "vernacular": {"origin": "tatsama", "source_form": {"sa": "हरि", "iast": "hari"}, "pos": "proper-noun", "form": "no ending: 'of', going with cerā", "hindi": "हरि का"},
+    "meaning": {"en": "Hari's, i.e. Rāma's", "hi": "हरि का, अर्थात् राम का"},
+    "epithet": true,
+    "alternatives": [
+     {
+      "reading": {"en": "of the monkey, i.e. Hanumān", "hi": "वानर का, अर्थात् हनुमान जी का"},
+      "note": "Third reading in mahaviri-rambhadracharya (hari = the best of monkeys). Its word gloss and neem-karoli-ashram-lutgendorf take Hari as Rāma."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-hari", "mahaviri-rambhadracharya", "neem-karoli-ashram-lutgendorf"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "चेरा", "iast": "cerā"}],
+    "components": [{"sa": "चेरा", "iast": "cerā", "meaning": {"en": "servant", "hi": "सेवक"}}],
+    "vernacular": {"origin": "tadbhava", "source_form": {"sa": "चेट", "iast": "ceṭa"}, "pos": "noun", "form": "-ā: one man; says what Tulsīdās is", "hindi": "सेवक"},
+    "meaning": {"en": "the servant (I, Tulsīdās, am)", "hi": "सेवक (मैं, तुलसीदास, हूँ)"},
+    "alternatives": [
+     {
+      "reading": {"en": "(Lord Hanumān, you who are always Hari's) servant", "hi": "(हे नाथ हनुमान जी, आप जो सदा हरि के) सेवक हैं"},
+      "note": "First sense in mahaviri-rambhadracharya, joining sadā hari cerā to nātha. The word order and the other translations join it to Tulsīdās, as does the parallel in Mānas 2.131."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["hindi-shabdasagara", "platts", "turner-cdial", "mw-ceta", "shlokam-org"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "कीजै", "iast": "kījai"}],
+    "components": [{"sa": "कीजै", "iast": "kījai", "meaning": {"en": "make", "hi": "कीजिए"}}],
+    "vernacular": {"origin": "tadbhava", "source_form": {"sa": "कृ", "iast": "kṛ"}, "pos": "verb", "form": "-jai: a respectful request, 'please make'; goes with ḍerā", "hindi": "कीजिए"},
+    "meaning": {"en": "(please) make, said to Hanumān", "hi": "कीजिए (हनुमान जी से प्रार्थना)"},
+    "confidence": "high",
+    "sources": ["hindi-shabdasagara", "mahaviri-rambhadracharya", "shlokam-org"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "नाथ", "iast": "nātha"}],
+    "components": [{"sa": "नाथ", "iast": "nātha", "meaning": {"en": "lord", "hi": "स्वामी"}}],
+    "vernacular": {"origin": "tatsama", "source_form": {"sa": "नाथ", "iast": "nātha"}, "pos": "noun", "form": "no ending: direct address", "hindi": "नाथ"},
+    "meaning": {"en": "O Lord, i.e. Hanumān", "hi": "हे नाथ, अर्थात् हनुमान जी"},
+    "epithet": true,
+    "aside": {
+     "en": "The line is also found with *dāsa*, servant, in place of *nātha*: 'make a home in your servant's heart'.",
+     "hi": "यह पंक्ति *नाथ* की जगह *दास* के साथ भी मिलती है: 'अपने दास के हृदय में निवास कीजिए'।"
+    },
+    "confidence": "high",
+    "sources": ["mw-natha", "hindi-shabdasagara", "platts", "mahaviri-rambhadracharya", "khemraj-venkateshwar", "satik-surat-1939"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "हृदय", "iast": "hṛdaya"}],
+    "components": [{"sa": "हृदय", "iast": "hṛdaya", "meaning": {"en": "heart", "hi": "हृदय"}}],
+    "vernacular": {"origin": "tatsama", "source_form": {"sa": "हृदय", "iast": "hṛdaya"}, "pos": "noun", "form": "no ending: goes with maham̐, 'in the heart'", "hindi": "हृदय"},
+    "meaning": {"en": "(my, i.e. Tulsīdās's) heart", "hi": "(मेरे, अर्थात् तुलसीदास के) हृदय"},
+    "confidence": "high",
+    "sources": ["mw-hrdaya", "mahaviri-rambhadracharya", "shlokam-org"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "महँ", "iast": "maham̐"}],
+    "components": [{"sa": "महँ", "iast": "maham̐", "meaning": {"en": "in", "hi": "में"}}],
+    "vernacular": {"origin": "tadbhava", "source_form": {"sa": "मध्य", "iast": "madhya"}, "pos": "postposition", "form": "'in', going with hṛdaya", "hindi": "में"},
+    "meaning": {"en": "in (the heart)", "hi": "(हृदय) में"},
+    "confidence": "high",
+    "sources": ["hindi-shabdasagara", "platts", "mw-madhya", "shlokam-org"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "डेरा", "iast": "ḍerā"}],
+    "components": [{"sa": "डेरा", "iast": "ḍerā", "meaning": {"en": "home", "hi": "निवास"}}],
+    "vernacular": {
+     "origin": "unknown",
+     "pos": "noun",
+     "form": "plain object of kījai. Origin not settled: hindi-shabdasagara derives it from ṭhairnā 'to stop' or dara 'place', turner-cdial from an unrecorded word *ḍēra 'resting-place'",
+     "hindi": "डेरा"
+    },
+    "meaning": {"en": "a home, a place to stay (for you, i.e. Hanumān)", "hi": "निवास, रहने का स्थान (आपका, अर्थात् हनुमान जी का)"},
+    "aside": {"en": "*Ḍerā* is also a traveller's word: a tent, a camp, the place where one stops to stay.", "hi": "*डेरा* यात्रियों का भी शब्द है: तम्बू, पड़ाव, वह जगह जहाँ कोई रुककर ठहरे।"},
+    "confidence": "medium",
+    "sources": ["platts", "hindi-shabdasagara", "turner-cdial", "mahaviri-rambhadracharya", "shlokam-org"]
+   }
+  }
+ }
+}

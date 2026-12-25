@@ -11,6 +11,10 @@ only one who writes `data/stotrams/*.json`**, always through the CLI and one com
 
 Editorial rules for drafts and repairs: `docs/EDITORIAL_GUIDE.md` (drafters get them via `checks/DRAFTING.md`).
 
+**Vernacular texts** (`language` `awa`, `bra`, `hi`): same loop, but tell the drafters to read `checks/DRAFTING-VERNACULAR.md` too;
+`prepare` skips Vidyut and the Monier-Williams guesses, Tier 5 replaces the pada checks, and the `structure` judge group is
+T5.2 + T5.3. Use `--meter doha|chaupai|soratha` and `--kind bhanita` for the poet's signature verse.
+
 Keep chat updates to one or two lines per verse. The user prefers token-lean, sequential runs (never a big fan-out).
 
 ## Once per stotram

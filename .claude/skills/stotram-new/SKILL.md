@@ -53,6 +53,7 @@ The short version, so nothing is missed:
    `id`, `language`, `tradition`, `type`, `title` (sa/iast/en/hi), `deities`, `meter`, `attribution`, `summary`
    (en/hi, plain language), `tagline` (en/hi, one crisp line ≤48 chars on what the hymn is about, e.g. "Who is Shiva?"), `sources` (the hymn itself and other scripture with `ancient: true`; dictionaries,
    editions and websites without it), `concepts: {}`. Copy the shape from `data/stotrams/shiva-tandava-stotram.json`.
+   A non-Sanskrit text sets `language` (`awa`, `bra`, `hi`); verses the tradition numbers differently get a `label`.
 2. Add the import to `lib/stotrams.ts` (`SOURCES` array). Verses without a translation are hidden, so registering
    early is safe.
 3. `node scripts/validate.mjs F` (errors about having no verses are expected until Phase 3 starts).

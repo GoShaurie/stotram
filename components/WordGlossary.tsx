@@ -1,11 +1,12 @@
 import { Fragment } from "react";
-import type { Verse } from "@/lib/schema";
+import type { Stotram, Verse } from "@/lib/schema";
+import { verseLabel } from "@/lib/labels";
 import { isWordNote } from "@/lib/annotations";
 import { RichText } from "@/lib/markdown";
 
 // Server-rendered word-by-word table: crawlable, works without JavaScript, and
 // answers "<word> meaning" searches. The interactive reader shows the same data.
-export function WordGlossary({ verses }: { verses: Verse[] }) {
+export function WordGlossary({ verses, textLang }: { verses: Verse[]; textLang: Stotram["language"] }) {
   return (
     <section aria-labelledby="glossary-title" className="border-t border-line py-14">
       <h2 id="glossary-title" className="mb-2 text-3xl font-extrabold tracking-tight">
@@ -14,7 +15,7 @@ export function WordGlossary({ verses }: { verses: Verse[] }) {
       <p className="mb-8 text-ink-muted">Every word with its split, English and Hindi meaning.</p>
       {verses.map((verse) => (
         <details key={verse.id} className="mb-3 rounded-2xl bg-bg-raised">
-          <summary className="cursor-pointer px-5 py-4 font-semibold">Verse {verse.number}</summary>
+          <summary className="cursor-pointer px-5 py-4 font-semibold">{verseLabel(verse)}</summary>
           <div className="overflow-x-auto px-5 pb-5">
             <table className="w-full min-w-[560px] text-left text-sm">
               <thead className="text-xs uppercase tracking-wider text-ink-faint">
@@ -37,11 +38,11 @@ export function WordGlossary({ verses }: { verses: Verse[] }) {
                       <Fragment key={w.id}>
                       <tr className="border-t border-line align-top">
                         <td className="py-2 pr-4">
-                          <span className="font-sanskrit text-lg" lang="sa">{w.text}</span>
+                          <span className="font-sanskrit text-lg" lang={textLang}>{w.text}</span>
                           <br />
                           <span className="italic text-ink-muted">{w.iast}</span>
                         </td>
-                        <td className="py-2 pr-4 font-sanskrit text-base" lang="sa">
+                        <td className="py-2 pr-4 font-sanskrit text-base" lang={textLang}>
                           {entry.padaccheda.map((p) => p.sa).join(" + ")}
                         </td>
                         <td className="py-2 pr-4">{entry.meaning.en}</td>

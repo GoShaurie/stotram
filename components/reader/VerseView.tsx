@@ -2,7 +2,7 @@
 
 import { Fragment } from "react";
 import type { Lang, Stotram, Verse } from "@/lib/schema";
-import { UI } from "@/lib/labels";
+import { UI, verseLabel } from "@/lib/labels";
 import type { Hover, Layout } from "./Reader";
 import { AnnotationCard } from "./AnnotationCard";
 import { WordPanel } from "./WordPanel";
@@ -13,6 +13,7 @@ type Props = {
   verse: Verse;
   concepts: Stotram["concepts"];
   sources: Stotram["sources"];
+  textLang: Stotram["language"];
   lang: Lang;
   showIast: boolean;
   layout: Layout;
@@ -36,6 +37,7 @@ export function VerseView({
   verse,
   concepts,
   sources,
+  textLang,
   lang,
   showIast,
   layout,
@@ -92,7 +94,7 @@ export function VerseView({
   const sanskritLine = (li: number) => {
     const line = verse.lines[li];
     return (
-      <p lang="sa" className={`flex flex-wrap items-end ${compact ? "gap-x-1 gap-y-1" : "gap-x-2 gap-y-2"}`}>
+      <p lang={textLang} className={`flex flex-wrap items-end ${compact ? "gap-x-1 gap-y-1" : "gap-x-2 gap-y-2"}`}>
         {phrases(line.words, (id) => annotationOf(id)?.id).map(({ key, annotationId, words }) => {
           const phraseState = !annotationId
             ? ""
@@ -133,7 +135,7 @@ export function VerseView({
                       {w.text}
                     </span>
                     {showIast && (
-                      <span className={`italic text-ink-muted ${compact ? "text-xs" : "text-sm"}`} lang="sa-Latn">
+                      <span className={`italic text-ink-muted ${compact ? "text-xs" : "text-sm"}`} lang={`${textLang}-Latn`}>
                         {w.iast}
                       </span>
                     )}
@@ -200,7 +202,7 @@ export function VerseView({
   const heading = (
     <div className={`flex items-baseline justify-between gap-4 ${compact ? "mb-3" : "mb-8"}`}>
       <h2 id={`verse-${verse.number}-title`} className="text-sm font-bold uppercase tracking-[0.2em] text-ink-faint">
-        {t.verse} {verse.number}
+        {verseLabel(verse, lang)}
       </h2>
     </div>
   );
@@ -266,6 +268,7 @@ export function VerseView({
           {pinnedWordId ? (
             <WordPanel
               verse={verse}
+              textLang={textLang}
               wordId={pinnedWordId}
               lang={lang}
               linkBase={linkBase}
@@ -276,6 +279,7 @@ export function VerseView({
             <div className="lg:sticky lg:top-20">
               <AnnotationCard
                 verse={verse}
+                textLang={textLang}
                 annotation={openNote}
                 sources={sources}
                 lang={lang}
@@ -319,6 +323,7 @@ export function VerseView({
         {pinnedWordId ? (
           <WordPanel
             verse={verse}
+            textLang={textLang}
             wordId={pinnedWordId}
             lang={lang}
             linkBase={linkBase}
@@ -332,6 +337,7 @@ export function VerseView({
               <AnnotationCard
                 key={a.id}
                 verse={verse}
+                textLang={textLang}
                 annotation={a}
                 sources={sources}
                 lang={lang}

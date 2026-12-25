@@ -14,8 +14,8 @@ import re
 from .core import ROOT
 
 DONE = {"ai_verified": 1, "reviewed": 2, "scholar_approved": 3}  # verified statuses, ranked
-CARRY = ("padaccheda", "sandhi", "components", "meaning", "literal", "epithet", "notes", "alternatives")
-SAME = ("padaccheda", "components")  # the context-free part of an analysis (sandhi depends on the next word)
+CARRY = ("padaccheda", "sandhi", "components", "vernacular", "meaning", "literal", "epithet", "notes", "alternatives")
+SAME = ("padaccheda", "components", "vernacular")  # the context-free part of an analysis (sandhi depends on the next word)
 
 
 def norm(iast: str) -> str:
@@ -23,13 +23,16 @@ def norm(iast: str) -> str:
     return re.sub(r"ṃ$", "m", iast.strip().lower())
 
 
-def library(stotram_id: str, verse_id: str, drafts_from_same: bool = True) -> dict[str, list[tuple]]:
+def library(stotram_id: str, verse_id: str, drafts_from_same: bool = True, language: str = "sa") -> dict[str, list[tuple]]:
     """norm(iast) → [(rank, ref, status, entry)], best first. Verified verses from every stotram; with drafts_from_same,
-    also unverified verses of this stotram (refrains while earlier verses are still being judged). Skips this verse."""
+    also unverified verses of this stotram (refrains while earlier verses are still being judged). Skips this verse.
+    Only stotrams in the same language: an Awadhi word's analysis is no use for its Sanskrit lookalike, or the reverse."""
     out: dict[str, list[tuple]] = {}
     for f in sorted((ROOT / "data" / "stotrams").glob("*.json")):
         doc = json.loads(f.read_text(encoding="utf-8"))
         same = doc["id"] == stotram_id
+        if doc.get("language", "sa") != language:
+            continue
         for v in doc.get("verses", []):
             status = (v.get("review") or {}).get("status", "")
             if (same and v["id"] == verse_id) or (status not in DONE and not (same and drafts_from_same)):
@@ -48,7 +51,7 @@ def library(stotram_id: str, verse_id: str, drafts_from_same: bool = True) -> di
 
 def known_words(doc: dict, verse: dict) -> dict:
     """For the drafter: this verse's words that were analysed before, with the best earlier analysis."""
-    lib = library(doc["id"], verse["id"])
+    lib = library(doc["id"], verse["id"], language=doc.get("language", "sa"))
     out = {}
     for line in verse["lines"]:
         for w in line["words"]:
@@ -73,13 +76,13 @@ def strip_verified(doc: dict, verse: dict, words: dict | None) -> dict | None:
     """For judge bundles: replace components of words identical to a verified earlier entry with `same_as`."""
     if not words:
         return words
-    lib = library(doc["id"], verse["id"], drafts_from_same=False)
+    lib = library(doc["id"], verse["id"], drafts_from_same=False, language=doc.get("language", "sa"))
     iast = {w["id"]: w["iast"] for line in verse["lines"] for w in line["words"]}
     out = {}
     for wid, e in words.items():
         hit = next((h for h in lib.get(norm(iast.get(wid, "")), []) if _same(h[3], e)), None)
         if hit:
-            e = {k: v for k, v in e.items() if k != "components"}
+            e = {k: v for k, v in e.items() if k not in ("components", "vernacular")}
             e["same_as"] = hit[1]
         out[wid] = e
     return out

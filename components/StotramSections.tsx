@@ -72,7 +72,7 @@ export function Themes({ s }: Props) {
   const concepts = Object.entries(s.concepts ?? {});
   if (!concepts.length) return null;
   // Only ancient texts are cited on the site; a story citation or echo from anything else stays in the data.
-  const ancient = new Map(s.sources.filter((src) => src.ancient).map((src) => [src.id, src.name]));
+  const ancient = new Map(s.sources.filter((src) => src.ancient).map((src) => [src.id, src.label ?? src.name]));
   return (
     <Block id="themes" title={PAGE.themes}>
       <nav aria-label={PAGE.themes} className="-mt-2 mb-10 flex flex-wrap gap-2">
@@ -219,13 +219,13 @@ export function Sources({ s }: Props) {
           <li key={src.id} id={`source-${src.id}`} className="scroll-mt-24">
             {src.url ? (
               <a href={src.url} target="_blank" rel="noopener noreferrer" className="font-semibold hover:text-brand">
-                {src.name}
+                {src.label ?? src.name}
               </a>
             ) : (
-              <span className="font-semibold">{src.name}</span>
+              <span className="font-semibold">{src.label ?? src.name}</span>
             )}
             <span className="ml-2 text-xs uppercase tracking-wider text-ink-faint">{src.kind}</span>
-            {src.note && <p className="text-ink-faint">{src.note}</p>}
+            {src.note && !src.label && <p className="text-ink-faint">{src.note}</p>}
           </li>
         ))}
       </ol>

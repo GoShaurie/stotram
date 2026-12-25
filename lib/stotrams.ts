@@ -22,8 +22,9 @@ import sarveBhavantuSukhinah from "@/data/stotrams/sarve-bhavantu-sukhinah.json"
 import omApavitrahPavitroVa from "@/data/stotrams/om-apavitrah-pavitro-va.json";
 import omSarveshamSwastirBhavatu from "@/data/stotrams/om-sarvesham-swastir-bhavatu.json";
 import mahalakshmiAshtakam from "@/data/stotrams/mahalakshmi-ashtakam.json";
+import hanumanChalisa from "@/data/stotrams/hanuman-chalisa.json";
 
-const SOURCES: unknown[] = [shivaTandava, shivaPanchakshara, vedasaraShivaStava, kalabhairavaAshtakam, rudrashtakam, shriHariStotram, mahamrityunjayaMantra, karacharanaKritamVa, manojavamHanumanShloka, shantakaramVishnuShloka, vishnuSahasranama, nasadiyaSukta, gayatriMantra, madhurashtakam, vakratundaMahakaya, ranganathashtakam, omDyauhShanti, sarveBhavantuSukhinah, omApavitrahPavitroVa, omSarveshamSwastirBhavatu, mahalakshmiAshtakam];
+const SOURCES: unknown[] = [shivaTandava, shivaPanchakshara, vedasaraShivaStava, kalabhairavaAshtakam, rudrashtakam, shriHariStotram, mahamrityunjayaMantra, karacharanaKritamVa, manojavamHanumanShloka, shantakaramVishnuShloka, vishnuSahasranama, nasadiyaSukta, gayatriMantra, madhurashtakam, vakratundaMahakaya, ranganathashtakam, omDyauhShanti, sarveBhavantuSukhinah, omApavitrahPavitroVa, omSarveshamSwastirBhavatu, mahalakshmiAshtakam, hanumanChalisa];
 
 const stotrams: Stotram[] = SOURCES.map((raw) => {
   const parsed = StotramSchema.safeParse(raw);

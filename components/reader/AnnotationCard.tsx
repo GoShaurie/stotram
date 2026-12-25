@@ -6,6 +6,7 @@ import { RichText } from "@/lib/markdown";
 
 type Props = {
   verse: Verse;
+  textLang: Stotram["language"];
   annotation: Annotation;
   sources: Stotram["sources"];
   lang: Lang;
@@ -17,12 +18,13 @@ type Props = {
 
 // One Genius-style note: the quoted fragment, then the body. Collapsed cards stay in the HTML
 // (crawlable) and fade out after a few lines; the active card shows everything plus citations.
-export function AnnotationCard({ verse, annotation: a, sources, lang, linkBase, active, onActivate, onHover }: Props) {
+export function AnnotationCard({ verse, textLang, annotation: a, sources, lang, linkBase, active, onActivate, onHover }: Props) {
   const t = UI[lang];
   const words = verse.lines.flatMap((l) => l.words).filter((w) => a.refs.includes(w.id));
   const textClass = lang === "hi" ? "font-hindi text-[1.05rem]" : "text-[0.95rem]";
   // Only ancient texts are cited on the site; modern references stay in the data.
   const ancient = new Set(sources.filter((s) => s.ancient).map((s) => s.id));
+  const sourceName = new Map(sources.map((s) => [s.id, s.label ?? s.name]));
   const citations = (a.citations ?? []).filter((c) => ancient.has(c.source));
 
   return (
@@ -48,10 +50,10 @@ export function AnnotationCard({ verse, annotation: a, sources, lang, linkBase, 
           }}
           className="text-left focus-visible:outline-2 focus-visible:outline-brand"
         >
-          <span className="block font-sanskrit text-lg leading-snug" lang="sa">
+          <span className="block font-sanskrit text-lg leading-snug" lang={textLang}>
             {words.map((w) => w.text).join(" ")}
           </span>
-          <span className="block text-xs italic text-ink-faint" lang="sa-Latn">
+          <span className="block text-xs italic text-ink-faint" lang={`${textLang}-Latn`}>
             {words.map((w) => w.iast).join(" ")}
           </span>
         </button>
@@ -77,7 +79,7 @@ export function AnnotationCard({ verse, annotation: a, sources, lang, linkBase, 
             {citations.map((c, i) => (
               <li key={i}>
                 <a href={`${linkBase}#source-${c.source}`} className="font-medium text-ink hover:text-brand">
-                  {sources.find((s) => s.id === c.source)?.name ?? c.source}
+                  {sourceName.get(c.source) ?? c.source}
                 </a>
                 {c.locator && <span>, {c.locator}</span>}
                 {c.quote && <span className="italic"> “{c.quote}”</span>}

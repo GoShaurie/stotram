@@ -1,0 +1,151 @@
+{
+ "group": "meaning",
+ "checks": {"T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "hanuman-chalisa",
+  "title": {"sa": "हनुमान चालीसा", "iast": "Hanumāna Cālīsā", "en": "Hanuman Chalisa", "hi": "हनुमान चालीसा"},
+  "language": "awa",
+  "deities": ["hanuman"],
+  "tradition": {"id": "vaishnava", "note": {"en": "Sung by devotees of Rāma, and by nearly everyone who loves Hanumān.", "hi": "राम के भक्तों का, और हनुमान जी से प्रेम करने वाले लगभग हर व्यक्ति का गीत।"}}
+ },
+ "verse": {
+  "id": "v2",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "बुद्धिहीन", "iast": "buddhihīna"},
+     {"id": "w2", "text": "तनु", "iast": "tanu"},
+     {"id": "w3", "text": "जानिके", "iast": "jānike"},
+     {"id": "w4", "text": "सुमिरौं", "iast": "sumirauṃ"},
+     {"id": "w5", "text": "पवनकुमार", "iast": "pavanakumāra"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "बल", "iast": "bala"},
+     {"id": "w7", "text": "बुधि", "iast": "budhi"},
+     {"id": "w8", "text": "बिद्या", "iast": "bidyā"},
+     {"id": "w9", "text": "देहु", "iast": "dehu"},
+     {"id": "w10", "text": "मोहिं", "iast": "mohiṃ"},
+     {"id": "w11", "text": "हरहु", "iast": "harahu"},
+     {"id": "w12", "text": "कलेस", "iast": "kalesa"},
+     {"id": "w13", "text": "बिकार", "iast": "bikāra"}
+    ],
+    "end": "॥",
+    "pada_count": 2
+   }
+  ],
+  "compounds": null,
+  "padas": null,
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "बुद्धि", "iast": "buddhi"}, {"sa": "हीन", "iast": "hīna"}],
+    "components": [{"sa": "बुद्धि", "iast": "buddhi", "meaning": {"en": "understanding", "hi": "बुद्धि"}}, {"sa": "हीन", "iast": "hīna", "meaning": {"en": "without", "hi": "रहित"}}],
+    "vernacular": {"origin": "tatsama", "source_form": {"sa": "बुद्धिहीन", "iast": "buddhihīna"}, "pos": "adjective", "form": "no ending: describes tanu", "hindi": "बुद्धिहीन"},
+    "meaning": {"en": "without understanding", "hi": "बुद्धि से रहित"},
+    "confidence": "high",
+    "sources": ["mw-buddhi", "mw-hina", "mahaviri-rambhadracharya", "shlokam-org"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "तनु", "iast": "tanu"}],
+    "components": [{"sa": "तनु", "iast": "tanu", "meaning": {"en": "body", "hi": "शरीर"}}],
+    "vernacular": {"origin": "tatsama", "source_form": {"sa": "तनु", "iast": "tanu"}, "pos": "noun", "form": "no ending: object of jānike", "hindi": "शरीर"},
+    "meaning": {"en": "(my) body, i.e. myself", "hi": "(अपने) शरीर को, अर्थात् अपने आप को"},
+    "aside": {"en": "*Tanu* is the body. Here it stands for the whole person: 'myself, such as I am'.", "hi": "*तनु* का अर्थ है शरीर। यहाँ इससे पूरा व्यक्ति समझा जाता है: 'मैं, जैसा भी हूँ'।"},
+    "confidence": "high",
+    "sources": ["mw-tanu", "mahaviri-rambhadracharya", "shlokam-org"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "जानिके", "iast": "jānike"}],
+    "components": [{"sa": "जानिके", "iast": "jānike", "meaning": {"en": "knowing", "hi": "जानकर"}}],
+    "vernacular": {"origin": "tadbhava", "source_form": {"sa": "ज्ञा", "iast": "jñā"}, "pos": "absolutive", "form": "-i with -ke: 'having known', done before the remembering", "hindi": "जानकर"},
+    "meaning": {"en": "knowing, having understood", "hi": "जानकर"},
+    "confidence": "high",
+    "sources": ["hindi-shabdasagara", "platts", "turner-cdial", "mahaviri-rambhadracharya"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "सुमिरौं", "iast": "sumirauṃ"}],
+    "components": [{"sa": "सुमिरौं", "iast": "sumirauṃ", "meaning": {"en": "I remember", "hi": "स्मरण करता हूँ"}}],
+    "vernacular": {"origin": "tadbhava", "source_form": {"sa": "स्मृ", "iast": "smṛ"}, "pos": "verb", "form": "-auṃ: 'I do'", "hindi": "स्मरण करता हूँ"},
+    "meaning": {"en": "I call to mind, I remember (in prayer)", "hi": "(मैं) स्मरण करता हूँ"},
+    "confidence": "high",
+    "sources": ["platts", "turner-cdial", "hindi-shabdasagara", "mahaviri-rambhadracharya"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "पवन", "iast": "pavana"}, {"sa": "कुमार", "iast": "kumāra"}],
+    "components": [{"sa": "पवन", "iast": "pavana", "meaning": {"en": "wind", "hi": "पवन"}}, {"sa": "कुमार", "iast": "kumāra", "meaning": {"en": "son", "hi": "पुत्र"}}],
+    "vernacular": {"origin": "tatsama", "source_form": {"sa": "पवनकुमार", "iast": "pavanakumāra"}, "pos": "proper-noun", "form": "no ending: object of sumirauṃ", "hindi": "पवनकुमार"},
+    "meaning": {"en": "the son of the Wind, i.e. Hanumān", "hi": "पवन के पुत्र को, अर्थात् हनुमान जी को"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-pavana", "mw-kumara", "mahaviri-rambhadracharya", "shlokam-org"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "बल", "iast": "bala"}],
+    "components": [{"sa": "बल", "iast": "bala", "meaning": {"en": "strength", "hi": "बल"}}],
+    "vernacular": {"origin": "tatsama", "source_form": {"sa": "बल", "iast": "bala"}, "pos": "noun", "form": "no ending: object of dehu, first of three", "hindi": "बल"},
+    "meaning": {"en": "strength", "hi": "बल"},
+    "confidence": "high",
+    "sources": ["mw-bala", "mahaviri-rambhadracharya", "shlokam-org"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "बुधि", "iast": "budhi"}],
+    "components": [{"sa": "बुधि", "iast": "budhi", "meaning": {"en": "understanding", "hi": "बुद्धि"}}],
+    "vernacular": {"origin": "ardhatatsama", "source_form": {"sa": "बुद्धि", "iast": "buddhi"}, "pos": "noun", "form": "no ending: object of dehu, second of three", "hindi": "बुद्धि"},
+    "meaning": {"en": "understanding, good sense", "hi": "बुद्धि, समझ"},
+    "confidence": "high",
+    "sources": ["hindi-shabdasagara", "turner-cdial", "mw-buddhi", "mahaviri-rambhadracharya"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "बिद्या", "iast": "bidyā"}],
+    "components": [{"sa": "बिद्या", "iast": "bidyā", "meaning": {"en": "knowledge", "hi": "विद्या"}}],
+    "vernacular": {"origin": "ardhatatsama", "source_form": {"sa": "विद्या", "iast": "vidyā"}, "pos": "noun", "form": "no ending: object of dehu, third of three", "hindi": "विद्या"},
+    "meaning": {"en": "(and) knowledge", "hi": "(और) विद्या"},
+    "confidence": "high",
+    "sources": ["mw-vidya", "mahaviri-rambhadracharya", "shlokam-org"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "देहु", "iast": "dehu"}],
+    "components": [{"sa": "देहु", "iast": "dehu", "meaning": {"en": "give", "hi": "दीजिए"}}],
+    "vernacular": {"origin": "tadbhava", "source_form": {"sa": "दा", "iast": "dā"}, "pos": "verb", "form": "-hu: a request to 'you'", "hindi": "दीजिए"},
+    "meaning": {"en": "please give (you, i.e. Hanumān)", "hi": "(आप, अर्थात् हनुमान जी) दीजिए"},
+    "confidence": "high",
+    "sources": ["hindi-shabdasagara", "platts", "turner-cdial", "mahaviri-rambhadracharya"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "मोहिं", "iast": "mohiṃ"}],
+    "components": [{"sa": "मोहिं", "iast": "mohiṃ", "meaning": {"en": "to me", "hi": "मुझे"}}],
+    "vernacular": {"origin": "tadbhava", "source_form": {"sa": "मद्", "iast": "mad"}, "pos": "pronoun", "form": "mo with -hiṃ: 'to me', the one who receives", "hindi": "मुझे"},
+    "meaning": {"en": "to me, i.e. the devotee who is praying", "hi": "मुझे, अर्थात् प्रार्थना करने वाले भक्त को"},
+    "confidence": "high",
+    "sources": ["hindi-shabdasagara", "turner-cdial", "platts", "shlokam-org"]
+   },
+   "w11": {
+    "padaccheda": [{"sa": "हरहु", "iast": "harahu"}],
+    "components": [{"sa": "हरहु", "iast": "harahu", "meaning": {"en": "take away", "hi": "हर लीजिए"}}],
+    "vernacular": {"origin": "tadbhava", "source_form": {"sa": "हृ", "iast": "hṛ"}, "pos": "verb", "form": "-hu: a request to 'you'", "hindi": "हर लीजिए"},
+    "meaning": {"en": "please take away (you, i.e. Hanumān)", "hi": "(आप, अर्थात् हनुमान जी) हर लीजिए, दूर कीजिए"},
+    "confidence": "high",
+    "sources": ["hindi-shabdasagara", "platts", "turner-cdial", "shlokam-org"]
+   },
+   "w12": {
+    "padaccheda": [{"sa": "कलेस", "iast": "kalesa"}],
+    "components": [{"sa": "कलेस", "iast": "kalesa", "meaning": {"en": "troubles", "hi": "कष्ट"}}],
+    "vernacular": {"origin": "ardhatatsama", "source_form": {"sa": "क्लेश", "iast": "kleśa"}, "pos": "noun", "form": "no ending: object of harahu", "hindi": "क्लेश"},
+    "meaning": {"en": "(my) troubles, sufferings", "hi": "(मेरे) कष्ट, दुख"},
+    "confidence": "high",
+    "sources": ["hindi-shabdasagara", "platts", "turner-cdial", "shlokam-org"]
+   },
+   "w13": {
+    "padaccheda": [{"sa": "बिकार", "iast": "bikāra"}],
+    "components": [{"sa": "बिकार", "iast": "bikāra", "meaning": {"en": "faults", "hi": "दोष"}}],
+    "vernacular": {"origin": "ardhatatsama", "source_form": {"sa": "विकार", "iast": "vikāra"}, "pos": "noun", "form": "no ending: object of harahu, side by side with kalesa", "hindi": "विकार"},
+    "meaning": {"en": "(and my) faults, what has gone wrong in me", "hi": "(और मेरे) दोष, मन के विकार"},
+    "confidence": "high",
+    "sources": ["hindi-shabdasagara", "platts", "mahaviri-rambhadracharya", "shlokam-org"]
+   }
+  }
+ }
+}

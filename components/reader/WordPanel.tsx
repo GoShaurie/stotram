@@ -1,13 +1,14 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import type { Lang, Verse } from "@/lib/schema";
+import type { Lang, Stotram, Verse } from "@/lib/schema";
 import { UI } from "@/lib/labels";
 import { RichText } from "@/lib/markdown";
 import { isWordNote } from "@/lib/annotations";
 
 type Props = {
   verse: Verse;
+  textLang: Stotram["language"];
   wordId: string;
   lang: Lang;
   linkBase: string;
@@ -16,7 +17,7 @@ type Props = {
 };
 
 // Word card: word, IAST, meaning, its parts with their meanings, then the story on this phrase. Bottom sheet on mobile; on desktop it sits in the verse's rail, beside the text.
-export function WordPanel({ verse, wordId, lang, linkBase, onClose, onOpenAnnotation }: Props) {
+export function WordPanel({ verse, textLang, wordId, lang, linkBase, onClose, onOpenAnnotation }: Props) {
   const t = UI[lang];
   const word = verse.words[wordId];
   const surface = verse.lines.flatMap((l) => l.words).find((w) => w.id === wordId);
@@ -31,6 +32,8 @@ export function WordPanel({ verse, wordId, lang, linkBase, onClose, onOpenAnnota
   }, [wordId]);
 
   if (!word || !surface) return null;
+  // Most Awadhi words are one piece, so a "split" would only repeat the heading. Sanskrit always shows its stem.
+  const hasSplit = textLang === "sa" || word.components.length > 1;
   const textClass = lang === "hi" ? "font-hindi" : "";
   // Long compounds (मन्दाकिनीसलिलचन्दनचर्चिताय) get a smaller heading and may wrap, so the card never scrolls sideways.
   const headSize = surface.text.length > 16 ? "text-2xl" : surface.text.length > 10 ? "text-3xl" : "text-4xl";
@@ -39,7 +42,7 @@ export function WordPanel({ verse, wordId, lang, linkBase, onClose, onOpenAnnota
     <>
       <div className="mb-4 flex items-start justify-between gap-4">
         <div className="min-w-0">
-          <h2 id="word-panel-title" className={`font-sanskrit ${headSize} [overflow-wrap:anywhere]`} lang="sa">
+          <h2 id="word-panel-title" className={`font-sanskrit ${headSize} [overflow-wrap:anywhere]`} lang={textLang}>
             {surface.text}
           </h2>
           <p className="mt-1 text-base italic text-ink-muted [overflow-wrap:anywhere]">{surface.iast}</p>
@@ -57,20 +60,20 @@ export function WordPanel({ verse, wordId, lang, linkBase, onClose, onOpenAnnota
 
       <p className={`-mt-2 mb-6 text-xl font-semibold leading-snug ${textClass}`}>{word.meaning[lang]}</p>
 
-      <Section title={t.split}>
+      {hasSplit && <Section title={t.split}>
         <ol className="flex flex-wrap items-start gap-x-3 gap-y-4">
           {word.components.map((c, i) => (
             <li key={i} className="flex items-start gap-3">
               {i > 0 && <span className="pt-1 font-sanskrit text-2xl text-ink-faint" aria-hidden>+</span>}
               <span className="flex min-w-0 max-w-[9rem] flex-col">
-                <span className="font-sanskrit text-2xl leading-snug [overflow-wrap:anywhere]" lang="sa">{c.sa}</span>
-                <span className="text-sm italic text-ink-muted [overflow-wrap:anywhere]" lang="sa-Latn">{c.iast}</span>
+                <span className="font-sanskrit text-2xl leading-snug [overflow-wrap:anywhere]" lang={textLang}>{c.sa}</span>
+                <span className="text-sm italic text-ink-muted [overflow-wrap:anywhere]" lang={`${textLang}-Latn`}>{c.iast}</span>
                 <span className={`mt-1 text-sm leading-snug ${textClass}`}>{c.meaning[lang]}</span>
               </span>
             </li>
           ))}
         </ol>
-      </Section>
+      </Section>}
     </>
   );
   const more = (

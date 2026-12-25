@@ -156,6 +156,13 @@ function validateFile(path, { publish }) {
     verseIds.add(verse.id);
     if (verse.number !== vi + 1) warn(V, `number ${verse.number} is not sequential (expected ${vi + 1})`);
 
+    // A prepared skeleton (text locked, nothing drafted) is hidden by lib/stotrams.ts, so it mustn't block a build mid-run.
+    if (!publish && !Object.keys(verse.words ?? {}).length && !verse.translations?.en?.lines?.length && !verse.translations?.hi?.lines?.length) {
+      warn(V, "not drafted yet (hidden on the site)");
+      continue;
+    }
+
+    if (verse.label !== undefined) requireLangs(verse.label, `${V}.label`);
     for (const c of verse.concepts ?? []) if (!conceptIds.has(c)) err(V, `unknown concept '${c}'`);
 
     // layout words
@@ -221,7 +228,7 @@ function validateFile(path, { publish }) {
         if (!syntaxIds.has(id)) err(`${V}.anvaya`, `'${id}' is not a pada or adhyāhāra id`);
       }
       for (const id of syntaxIds) if (!seen.has(id)) err(`${V}.anvaya`, `'${id}' is missing`);
-    } else {
+    } else if (doc.language === "sa") {
       warn(V, "no padas/anvaya yet (schema 0.3 analysis layer)");
     }
 
@@ -326,7 +333,7 @@ function validateFile(path, { publish }) {
     if (!REVIEW_ORDER.includes(status)) err(`${V}.review.status`, `must be one of ${REVIEW_ORDER.join("|")}`);
     else if (publish && !PUBLISHABLE.includes(status)) err(`${V}.review.status`, `'${status}' is not publishable (needs ${PUBLISHABLE.join(" or ")})`);
     if (publish && !verse.lock?.confirmed_by) err(`${V}.lock`, "text lock must be confirmed by a human before publishing");
-    if (publish && !verse.padas) err(V, "publish requires the pada/anvaya analysis");
+    if (publish && doc.language === "sa" && !verse.padas) err(V, "publish requires the pada/anvaya analysis");
   }
 
   // links inside rich text: #<verse>-<annotation>, #verse-<n>, #faq-<id>, concept:<id>, source:<id>, https://…
@@ -362,18 +369,20 @@ const asJson = args.includes("--json");
 let files = args.filter((a) => !a.startsWith("--"));
 if (files.length === 0) files = readdirSync(DATA_DIR).filter((f) => f.endsWith(".json")).map((f) => join(DATA_DIR, f));
 
-let failed = false;
 if (asJson) {
   const results = files.map((file) => ({ file, ...validateFile(file, { publish }) }));
+  // Not process.exit(): it can cut off output still being written to a pipe (seen above 64 KB on macOS).
+  process.exitCode = results.some((r) => r.errors.length) ? 1 : 0;
   console.log(JSON.stringify(results));
-  process.exit(results.some((r) => r.errors.length) ? 1 : 0);
+} else {
+  let failed = false;
+  for (const file of files) {
+    const { errors, warnings } = validateFile(file, { publish });
+    const label = basename(file);
+    if (errors.length) failed = true;
+    console.log(`${errors.length ? "✗" : "✓"} ${label}  (${errors.length} errors, ${warnings.length} warnings)`);
+    for (const e of errors) console.log(`   error  ${e}`);
+    for (const w of warnings) console.log(`   warn   ${w}`);
+  }
+  process.exitCode = failed ? 1 : 0;
 }
-for (const file of files) {
-  const { errors, warnings } = validateFile(file, { publish });
-  const label = basename(file);
-  if (errors.length) failed = true;
-  console.log(`${errors.length ? "✗" : "✓"} ${label}  (${errors.length} errors, ${warnings.length} warnings)`);
-  for (const e of errors) console.log(`   error  ${e}`);
-  for (const w of warnings) console.log(`   warn   ${w}`);
-}
-process.exit(failed ? 1 : 0);

@@ -199,3 +199,11 @@ the file for the checks; the card doesn't show it.
 
 AI never sets `reviewed` / `scholar_approved`. Any editorial pass after `ai_verified` (like the ones above) is logged
 in `review.history`, and the verse should go back through `/stotram-refine` judges before a human signs it off.
+
+## Awadhi texts
+
+- **The library includes Awadhi, starting with the Hanumān Cālīsā.** Same page and same rules as the Sanskrit stotrams. The
+  text keeps its Awadhi spelling (*jasu*, *guna*, *bimala*); it is never corrected towards Sanskrit or modern Hindi.
+  *(2026-12-25)*
+- Working defaults until the owner says otherwise: verses go by their traditional names ("Chaupāī 1", "Closing dohā"), and the
+  word card leaves out "Word split" when the word is a single piece.

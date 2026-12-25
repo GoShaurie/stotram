@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getStotram, listStotrams } from "@/lib/stotrams";
 import { faqJsonLd, stotramJsonLd, stotramPath } from "@/lib/seo";
-import { PAGE } from "@/lib/labels";
+import { LANGUAGE_NAME, PAGE } from "@/lib/labels";
 import { Reader } from "@/components/reader/Reader";
 import { publicSources, publicVerse } from "@/lib/public";
 import { WordGlossary } from "@/components/WordGlossary";
@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: PageProps<"/stotram/[id]">): 
   if (!s) return {};
   return {
     title: `${s.title.en} Lyrics with Meaning (Word by Word)`,
-    description: `${s.title.en} (${s.title.sa}) in Sanskrit with word-by-word meaning in English and Hindi: sandhi split, roots and grammar for every word. ${s.summary.en}`,
+    description: `${s.title.en} (${s.title.sa}) in ${LANGUAGE_NAME[s.language]} with word-by-word meaning in English and Hindi${s.language === "sa" ? ": sandhi split, roots and grammar for every word" : ""}. ${s.summary.en}`,
     alternates: { canonical: stotramPath(s) },
     openGraph: { title: `${s.title.en}: ${s.title.sa}`, description: s.summary.en, type: "article" },
   };
@@ -42,6 +42,7 @@ export default async function StotramPage({ params }: PageProps<"/stotram/[id]">
 
       <StotramHeader
         deity={primaryDeity(s).id}
+        textLang={s.language}
         sa={s.title.sa}
         title={s.title.en}
         summary={s.summary.en}
@@ -56,13 +57,13 @@ export default async function StotramPage({ params }: PageProps<"/stotram/[id]">
       </StotramHeader>
 
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
-        <Reader verses={s.verses.map((v) => publicVerse(v, s))} concepts={s.concepts} sources={publicSources(s)} />
+        <Reader verses={s.verses.map((v) => publicVerse(v, s))} concepts={s.concepts} sources={publicSources(s)} textLang={s.language} />
         <div className="mt-24">
           <About s={s} />
           <Faq s={s} />
           <Credits s={s} />
           <Themes s={s} />
-          <WordGlossary verses={s.verses} />
+          <WordGlossary verses={s.verses} textLang={s.language} />
           <Sources s={s} />
         </div>
       </div>

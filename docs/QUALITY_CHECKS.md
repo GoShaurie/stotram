@@ -88,15 +88,15 @@ The text must be correct before anything is analysed. A wrong akṣara poisons e
 | T4.10 | **Neutrality.** Tradition stated as tradition; no health or benefit claims beyond quoting the phalaśruti (red-flag phrase regex plus judge) | CODE + JUDGE | major | ➕ |
 
 ## Tier 5: Vernacular bhajans (Awadhi, Braj, Old Hindi)
-Active when `language ≠ sa`. Needs the vernacular word schema (**v0.3**); first real use is the Hanuman Chalisa.
+Active when `language ≠ sa`, with the word-level `vernacular` object (format 0.3.9) in place of the pada layer. First used for the Hanuman Chalisa. Tiers 2 and 3 (except T3.5) are Sanskrit only.
 
 | ID | Check | Method | Severity | |
 |---|---|---|---|---|
-| T5.1 | **Language tagging.** Language/dialect per file and per line (Awadhi, Braj, Khaṛī Bolī; Sanskrit ślokas inside a bhajan are tagged `sa` and get Tiers 2–3) | CODE | blocker | ➕ |
+| T5.1 | **Language tagging.** Language/dialect per file (Awadhi, Braj, Khaṛī Bolī), enforced by the schema. Per-line tags for Sanskrit ślokas inside a bhajan: not built until a text needs them | CODE | blocker | ➕ |
 | T5.2 | **Etymon.** Each word records its relation (tatsama · ardhatatsama · tadbhava · deśaja · videśī (Perso-Arabic)) and the source form (*Kanhā* ← *kṛṣṇa*, *bhagati* ← *bhakti*) | JUDGE + dictionary | major | ✏️ deśaja and videśī added |
 | T5.3 | **Oblique forms and postpositions.** Dialect case markers (*kau, ko, sõ, mahi̐/mahu̐, te, pai, ke, kī*) and dialect verb forms parsed | JUDGE | major | ✅ |
 | T5.4 | **Bhaṇitā / chhāp.** The signature line is marked `kind: "bhanita"`; the poet is never made the deity's agent in the prose (poet-name list + judge) | CODE + JUDGE | blocker | ✅ |
-| T5.5 | **Mātrā meter.** Mātrā counts per caraṇa match the declared meter (dohā 13+11, chaupāī 16, …); lengthening or shortening for rhyme or meter flagged on the word (`metri_causa`) | CODE | major | ✏️ deterministic, includes tuk |
+| T5.5 | **Mātrā meter.** The line can be sung with the mātrās of the declared meter (dohā 13+11 with the break between words, chaupāī 16, …). *e* and *o* count 1 or 2; mh, nh, lh don't weigh down the syllable before them; a conjunct counts only inside its word. A line that can't fit fails, or flags with `meter_irregular`; lines that don't rhyme are flagged. Lengthening or shortening for rhyme or meter is recorded on the word (`metri_causa`) | CODE | major | ✏️ deterministic, includes tuk |
 | T5.6 | **Spelling variants.** Manuscript/regional spellings normalised with the original kept (e.g. ष read as kh) | CODE + JUDGE | minor | ➕ |
 
 ## Tier 6: Provenance and process ➕
@@ -145,10 +145,11 @@ Run with `npm run checks -- run data/stotrams/<id>.json --verse v2`; the self-te
 | `checks/text.py` | T0.1, T0.2, T0.3, T1.2, T1.4, T1.5, T1.10, T4.8a (archaic English), T4.10a (benefit claims, flag) |
 | `checks/morph.py` (Vidyut) | T1.3, T1.8, T2.1–T2.10 |
 | `checks/syntax.py` | T1.9, T3.1, T3.3, T3.4a (role ↔ case), T3.5a (adhyāhāra structure, cycles) |
+| `checks/vernacular.py` | T5.2a (fields present), T5.4a (signature verse marked), T5.5 (mātrās and rhyme) |
 | `checks/provenance.py` | T4.9a (quotes verbatim), T6.1–T6.4 |
-| `checks/judges/*.md` + `stotram-judge` agent | T2.8b, T2.9b, T3.4, T3.5, T3.6, T4.1–T4.10 |
+| `checks/judges/*.md` + `stotram-judge` agent | T2.8b, T2.9b, T3.4, T3.5, T3.6, T4.1–T4.10; vernacular: T5.2, T5.3, T5.4b |
 | covered elsewhere | T0.4 = T3.1 run at lock time; T3.2 is enforced by T3.1 (lines are pādas, `pada_count` splits them) |
-| **not yet** | Tier 5 (vernacular): activates with the first Awadhi/Braj file; T6.5 gold regression needs a human-verified gold set (`data/gold/`, currently unverified) |
+| **not yet** | T5.1 per line; T5.6 (spelling variants are recorded by hand in each verse's `text-report.md`); T6.5 gold regression needs a human-verified gold set (`data/gold/`, currently unverified) |
 
 ### What the tools taught us
 - **Vidyut's meter table differs from the classical definitions** (pañcacāmara listed with 12 syllables, not 16), so meters live in our `data/meters.json`; Vidyut only supplies syllable weights.

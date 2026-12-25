@@ -1,11 +1,13 @@
 import Link from "next/link";
 import type { DeityId } from "@/lib/deities";
+import type { Stotram } from "@/lib/schema";
 import { HeaderArt } from "@/components/art/DeityArt";
 
 // The header of stotram and verse pages: the Sanskrit name, the English name and a plain description, with the
 // deity's abstract art faint behind it, fading into the page (no box). EDITORIAL_GUIDE "Visual direction".
 export function StotramHeader({
   deity,
+  textLang,
   sa,
   title,
   summary,
@@ -14,6 +16,7 @@ export function StotramHeader({
   children,
 }: {
   deity: DeityId;
+  textLang: Stotram["language"];
   sa: string;
   title: string;
   summary?: string;
@@ -25,7 +28,7 @@ export function StotramHeader({
     <header className="relative mx-auto w-full max-w-6xl px-4 sm:px-6">
       <HeaderArt deity={deity} />
       <div className="relative max-w-[44rem] pt-6 pb-12">
-        <p lang="sa" className="font-sanskrit text-[clamp(2.25rem,5vw,3.75rem)] leading-tight">
+        <p lang={textLang} className="font-sanskrit text-[clamp(2.25rem,5vw,3.75rem)] leading-tight">
           {sa}
         </p>
         <h1 className="mt-1 text-[clamp(1.65rem,3vw,2.25rem)] font-bold leading-tight text-gold-text">{title}</h1>

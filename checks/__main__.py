@@ -30,7 +30,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from . import judges, morph, provenance, syntax, text  # noqa: F401  (registers checks)
+from . import judges, morph, provenance, syntax, text, vernacular  # noqa: F401  (registers checks)
 from .core import REGISTRY, ROOT, Context, Result, summarize, text_hash, to_json
 
 LOCKED = ("lines", "lock", "id", "number")
@@ -428,6 +428,9 @@ def cmd_prepare(a):
                 n += 1
                 words.append({"id": f"w{n}", "text": tok, "iast": ctx.to_iast(tok)})
         lines.append({"words": words, "end": end})
+    if vernacular.two_caranas_per_line(ctx.meters.get(a.meter or (doc.get("meter") or {}).get("id") or "", {}), len(lines)):
+        for line in lines:  # a dohā printed as two lines of 13 + 11
+            line["pada_count"] = 2
     skeleton = {"id": a.verse, "number": int(a.verse[1:]), "kind": a.kind, **({"meter": a.meter} if a.meter else {}),
                 "lines": lines, "translations": {"en": {"lines": []}, "hi": {"lines": []}}, "words": {},
                 "review": {"status": "ai_draft", "history": []}}
@@ -438,9 +441,14 @@ def cmd_prepare(a):
         cmd_insert(a)
         a.sources, a.confirm = ",".join(text_sources), None
         cmd_lock(a)
-    cmd_evidence(a)
+    sanskrit = doc.get("language", "sa") == "sa"
+    if sanskrit:
+        cmd_evidence(a)
     write_context(load(path), ev)
     write_known_words(load(path), a.verse, ev)
+    if not sanskrit:  # Vidyut and guessed Monier-Williams stems only fit Sanskrit; look up etymons with `dict --stems`
+        print(" ".join(f"{w['id']}={w['iast']}" for l in lines for w in l["words"]))
+        return
     a.auto, a.stems, a.register = True, None, True  # local Monier-Williams entries for the verse's stems
     cmd_dict(a)
     print(" ".join(f"{w['id']}={w['iast']}" for l in lines for w in l["words"]))
@@ -568,13 +576,17 @@ def _word_signature(draft: dict, wid: str) -> dict:
         "stems": [c["iast"] for c in w.get("components", [])],
         "padas": [{k: p["morph"].get(k) for k in ("type", "case", "number", "gender", "lakara", "person")} | {"role": p["role"]} for p in padas],
         "compound": (draft.get("compounds") or {}).get(w.get("compound") or "", {}).get("type"),
+        **({"vernacular": [w["vernacular"].get(k) for k in ("origin", "pos")]} if w.get("vernacular") else {}),
     }
 
 
 # --- judges ---------------------------------------------------------------------------------
 
 
-DICT_CHECKS = {"T4.1", "T4.2", "T4.3", "T4.4"}  # rubrics that read dictionary entries (mw-*.md)
+DICT_CHECKS = {"T4.1", "T4.2", "T4.3", "T4.4", "T5.2", "T5.3"}  # rubrics that read dictionary entries (mw-*.md)
+
+
+VERNACULAR_DICTS = {"hindi-shabdasagara", "platts", "turner-cdial"}  # one file per verse, many headwords
 
 
 def judge_evidence(ev: Path, verse: dict, checks: list[str]):
@@ -584,7 +596,7 @@ def judge_evidence(ev: Path, verse: dict, checks: list[str]):
     if DICT_CHECKS & set(checks):
         return str(folder.relative_to(ROOT))
     cited = {c["source"] for an in verse.get("annotations", []) for c in an.get("citations", [])}
-    return [str(f.relative_to(ROOT)) for f in sorted(folder.glob("*.md")) if not f.stem.startswith("mw-") or f.stem in cited]
+    return [str(f.relative_to(ROOT)) for f in sorted(folder.glob("*.md")) if not (f.stem.startswith("mw-") or f.stem in VERNACULAR_DICTS) or f.stem in cited]
 
 
 def cmd_judge_tasks(a):

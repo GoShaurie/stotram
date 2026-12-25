@@ -9,7 +9,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-from . import judges, morph, provenance, syntax, text  # noqa: F401
+from . import judges, morph, provenance, syntax, text, vernacular  # noqa: F401
 from .core import REGISTRY, ROOT, Context
 
 REFERENCE = ROOT / "data" / "stotrams" / "shiva-tandava-stotram.json"
@@ -56,6 +56,40 @@ def run_one(check_id: str, doc: dict) -> list:
         ctx = Context(path)
         c = REGISTRY[check_id]
         return c.fn(ctx, doc, doc["verses"][0]) or []
+
+
+def vernacular_cases() -> int:
+    """Tier 5 on two Hanuman Chalisa verses (Awadhi): the good text passes, each planted defect is caught."""
+    ctx = Context(REFERENCE)
+
+    def verse(meter, *lines, n=1, kind="verse"):
+        return {"id": "v1", "number": 1, "kind": kind, "meter": meter, "words": {},
+                "lines": [{"words": [{"id": f"w{i}", "text": w, "iast": ""} for i, w in enumerate(l.split())], "end": "।", "pada_count": n} for l in lines]}
+
+    word = {"vernacular": {"origin": "ardhatatsama", "source_form": {"sa": "यशस्", "iast": "yaśas"}, "pos": "noun"}}
+    chaupai = ("जय हनुमान ज्ञान गुन सागर", "जय कपीस तिहुँ लोक उजागर")
+    doha = ("श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि", "बरनउँ रघुबर बिमल जसु जो दायकु फल चारि")
+    cases = [  # (description, check, verse, expected status or None for a pass)
+        ("caupāī of 16 mātrās scans", "T5.5", verse("chaupai", *chaupai), None),
+        ("short e/o and mh are allowed", "T5.5", verse("chaupai", "और मनोरथ जो कोई लावै", "तुम्हरे भजन राम को पावै"), None),
+        ("dohā of 13 + 11 scans", "T5.5", verse("doha", *doha, n=2), None),
+        ("dropped word breaks the caupāī", "T5.5", verse("chaupai", "जय हनुमान गुन सागर", chaupai[1]), "fail"),
+        ("dohā with its break inside a word", "T5.5", verse("doha", "श्रीगुरु चरन सरोजरजनिज मनु मुकुरु सुधारि", doha[1], n=2), "fail"),
+        ("lines that don't rhyme", "T5.5", verse("chaupai", chaupai[0], "राम दूत अतुलित बल धामा"), "flag"),
+        ("poet's name outside a signature verse", "T5.4a", verse("chaupai", "तुलसीदास सदा हरि चेरा"), "fail"),
+        ("marked signature verse", "T5.4a", verse("chaupai", "तुलसीदास सदा हरि चेरा", kind="bhanita"), None),
+        ("word without a vernacular analysis", "T5.2a", {**verse("chaupai", *chaupai), "words": {"w1": {}}}, "fail"),
+        ("complete vernacular analysis", "T5.2a", {**verse("chaupai", *chaupai), "words": {"w1": word}}, None),
+        ("source form whose IAST is wrong", "T5.2a", {**verse("chaupai", *chaupai), "words": {"w1": {"vernacular": {
+            **word["vernacular"], "source_form": {"sa": "यशस्", "iast": "yasas"}}}}}, "fail"),
+    ]
+    failures = 0
+    for desc, check_id, v, want in cases:
+        got = {r.status for r in REGISTRY[check_id].fn(ctx, {"id": "x", "language": "awa"}, v) or []} - {"pass"}
+        ok = got == ({want} if want else set())
+        failures += not ok
+        print(f"{'ok  ' if ok else 'MISS'} {check_id:<6} {desc}" + ("" if ok else f" (got {got or 'pass'})"))
+    return failures
 
 
 def main() -> int:
@@ -107,6 +141,7 @@ def main() -> int:
     ok = "vasan" in got
     failures += not ok
     print(f"{'ok  ' if ok else 'MISS'} T2.4   generates vasan from √vas + śatṛ" + ("" if ok else f" (got {sorted(got)})"))
+    failures += vernacular_cases()
     for check_id in ("T1.4", "T1.5", "T2.2", "T2.3", "T2.4", "T2.5", "T2.6", "T2.7", "T2.8", "T2.9", "T3.1", "T3.3", "T3.4a"):
         bad = [r for r in run_one(check_id, copy.deepcopy(base)) if r.status == "fail"]
         failures += bool(bad)

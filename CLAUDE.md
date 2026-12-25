@@ -8,6 +8,7 @@ Stotram: "Genius for stotrams". Sanskrit stotrams with Genius-style cited phrase
 - Reference quality bar: verse 1 of `data/stotrams/shiva-tandava-stotram.json`.
 - **Editorial preferences:** `docs/EDITORIAL_GUIDE.md` (how text reads and what the site shows: line-by-line meanings, word card, short visual story cards, no grammar jargon, no attributions, only ancient texts cited on the site). Read it before drafting or repairing; add every new owner preference to it.
 - App: Next.js 16 with Cache Components; `ensureStatic = "navigation"` on the root layout keeps every page fully prerendered — don't add request-time data. Read `node_modules/next/dist/docs/` before using Next APIs (see AGENTS.md); `dynamicParams` is unavailable, use `notFound()`.
+- Awadhi and other non-Sanskrit texts (`language` ≠ `sa`): no pada layer; words carry `vernacular`, Tier 5 checks apply (`checks/vernacular.py`), drafters also read `checks/DRAFTING-VERNACULAR.md`.
 - New stotram file → also add its import to `lib/stotrams.ts`.
 - Text must always be server-rendered HTML (SEO). Visual effects (WebGL etc.) load after content.
 - Commands: `npm run dev | build | lint | validate | schema` (re-export JSON Schema after changing `lib/schema.ts`).

@@ -1,0 +1,11 @@
+source: bharatdiscovery
+name: हनुमान चालीसा, Bharatkosh (bharatdiscovery.org), section मूल पाठ
+url: https://bharatdiscovery.org/india/हनुमान_चालीसा
+kind: text
+locator: caupāī 4; मूल पाठ
+retrieved: 2026-12-25
+---
+कंचन बरन विराज सुवेसा ।
+कानन कुण्डल कुंचित केसा ॥
+
+(Researcher's note: Popular web text, uneven spelling.)
