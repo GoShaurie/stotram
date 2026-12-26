@@ -154,3 +154,361 @@ body {
     print-color-adjust: exact;
   }
 }
+
+/* ------------------------------------------------------------------------------------------------------------------
+   Cover (app/page.tsx): the story that descends from space to earth. Every rule below describes the finished
+   picture; the motion is added at the end, only where the browser can drive animations from scroll and the reader
+   hasn't asked for reduced motion. Without either, the page is simply complete and still.
+   ------------------------------------------------------------------------------------------------------------------ */
+.cv-root {
+  --cv-sky: linear-gradient(180deg, #173c84 0%, #2c62b2 26%, #6ca2dc 54%, #b5d4ee 80%, #dceaf3 100%);
+  --cv-sky-end: #dceaf3;
+  --cv-cloud: 1;
+  --cv-sun: 1;
+}
+@media (prefers-color-scheme: dark) {
+  .cv-root {
+    --cv-sky: linear-gradient(180deg, #173c84 0%, #16306a 30%, #14244a 62%, var(--bg) 100%);
+    --cv-sky-end: var(--bg);
+    --cv-cloud: 0.16;
+    --cv-sun: 0.25;
+  }
+}
+
+/* The site header sits over the night sky on this page, in the night's colours */
+body:has(.cv-root) > header {
+  position: absolute;
+  inset: 0 0 auto 0;
+  z-index: 30;
+  color: #f4ecdb;
+}
+@media (min-width: 760px) {
+  body:has(.cv-root) > header {
+    inset-inline: 3.5rem;
+  }
+}
+body:has(.cv-root) > header a[lang="sa"],
+body:has(.cv-root) > header a:hover {
+  color: #e2b95a;
+}
+body:has(.cv-root) > footer {
+  margin-top: 0;
+}
+
+.cv-night {
+  /* black for as long as the opening is pinned, then the blue of the earth's sky seeps in */
+  background: linear-gradient(180deg, #020207 0, #04050e calc(100svh + 1700px), #0c1338 calc(100svh + 2300px), #12205a 100%);
+  color: #f4ecdb;
+}
+/* The opening is one screen, pinned while the reader scrolls through it (the extra height is that scroll). */
+.cv-bang {
+  position: relative;
+  height: 100svh;
+}
+.cv-scene {
+  position: sticky;
+  top: 0;
+  display: flex;
+  height: 100svh;
+  flex-direction: column;
+  overflow: clip;
+}
+.cv-galbox {
+  position: absolute;
+  top: 57%;
+  left: 50%;
+  width: min(700px, 96vw);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.cv-tilt {
+  transform: rotate(-22deg) scaleY(0.5);
+}
+.cv-spin {
+  will-change: transform;
+}
+.cv-point {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  border-radius: 50%;
+  background: #fffbef;
+  box-shadow: 0 0 28px 12px rgb(255 233 184 / 0.55);
+}
+.cv-flash {
+  position: absolute;
+  top: 57%;
+  left: 50%;
+  z-index: 6;
+  width: 200vmax;
+  height: 200vmax;
+  margin: -100vmax 0 0 -100vmax;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff 0%, #fffbea 45%, rgb(255 246 214 / 0.85) 60%, rgb(255 246 214 / 0) 72%);
+  opacity: 0;
+  pointer-events: none;
+}
+.cv-hint {
+  opacity: 0;
+}
+.cv-par1,
+.cv-par2,
+.cv-par3 {
+  transform-origin: 50% 55%;
+}
+.cv-fade-stars {
+  -webkit-mask-image: linear-gradient(180deg, #000 30%, transparent 80%);
+  mask-image: linear-gradient(180deg, #000 30%, transparent 80%);
+}
+.cv-war {
+  opacity: 0.6;
+}
+
+.cv-sky {
+  background: var(--cv-sky);
+}
+.cv-clouds {
+  opacity: var(--cv-cloud);
+}
+.cv-sun {
+  position: absolute;
+  bottom: 70px;
+  left: 50%;
+  width: 150px;
+  height: 150px;
+  margin-left: -75px;
+  border-radius: 50%;
+  background: #fffbea;
+  box-shadow: 0 0 120px 80px rgb(255 246 214 / 0.7);
+  filter: blur(6px);
+  opacity: var(--cv-sun);
+}
+.cv-ground {
+  background: linear-gradient(180deg, var(--cv-sky-end) 0, var(--bg) 760px);
+}
+
+/* The five names stand at the feet of the banyan's five grounded roots (x positions from lib/cover.ts) */
+.cv-names {
+  position: relative;
+  height: 170px;
+}
+.cv-names li {
+  position: absolute;
+  top: 0;
+  display: flex;
+  width: 200px;
+  margin-left: -100px;
+  justify-content: center;
+}
+.cv-root-glow {
+  position: absolute;
+  bottom: calc(100% + 14px);
+  left: 50%;
+  width: 52px;
+  height: 290px;
+  margin-left: -26px;
+  border-radius: 26px;
+  filter: blur(16px);
+  opacity: 0.42;
+  transition: opacity 0.35s ease;
+}
+.cv-names li:hover .cv-root-glow,
+.cv-names li:focus-within .cv-root-glow {
+  opacity: 0.9;
+}
+.cv-mound {
+  width: 116px;
+  height: 14px;
+  border-radius: 50%;
+  filter: blur(3px);
+  opacity: 0.6;
+}
+.cv-leaf {
+  transform-origin: 50% 0;
+}
+@media (max-width: 639px) {
+  .cv-names {
+    display: grid;
+    height: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 28px;
+    margin-top: 32px;
+  }
+  .cv-names li {
+    position: static;
+    width: auto;
+    margin-left: 0;
+  }
+  .cv-root-glow {
+    display: none;
+  }
+}
+
+.cv-btn,
+.cv-tile {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease,
+    background-color 0.25s ease;
+}
+.cv-btn:hover,
+.cv-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px -12px rgb(30 36 64 / 0.45);
+}
+.cv-btn:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Tutorial (components/cover/CoverDemo.tsx) */
+.cv-swap {
+  animation: cv-swap 0.4s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.cv-progress {
+  animation: cv-progress linear both;
+}
+.cv-pulse {
+  animation: cv-pulse 1.6s ease-out infinite;
+}
+.cv-cursor {
+  animation: cv-cursor 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.cv-tap {
+  animation: cv-tap 0.5s ease 0.15s both;
+}
+.cv-rise {
+  animation: cv-up 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s both;
+}
+@keyframes cv-swap {
+  from { opacity: 0; transform: translateY(12px); }
+}
+@keyframes cv-progress {
+  from { transform: scaleX(0); }
+}
+@keyframes cv-pulse {
+  0% { box-shadow: 0 0 0 0 rgb(180 83 26 / 0.5); }
+  100% { box-shadow: 0 0 0 14px rgb(180 83 26 / 0); }
+}
+@keyframes cv-cursor {
+  from { opacity: 0; transform: translate(46px, 34px); }
+}
+@keyframes cv-tap {
+  50% { transform: scale(0.78); }
+}
+@keyframes cv-up {
+  from { opacity: 0; transform: translateY(16px); }
+}
+@keyframes cv-in {
+  from { opacity: 0; }
+}
+@keyframes cv-grow-in {
+  from { opacity: 0; transform: scale(0.03); }
+}
+@keyframes cv-wind {
+  from { transform: rotate(-110deg); }
+}
+@keyframes cv-spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes cv-flash {
+  /* a white disc that grows from the point until it fills the window, holds, then clears */
+  0% { opacity: 0; transform: scale(0.02); }
+  8% { opacity: 1; transform: scale(0.06); }
+  50% { opacity: 1; transform: scale(1.35); }
+  72% { opacity: 1; transform: scale(1.4); }
+  100% { opacity: 0; transform: scale(1.5); }
+}
+@keyframes cv-hint {
+  from { opacity: 1; }
+}
+@keyframes cv-par1 {
+  from { transform: scale(0.95); }
+}
+@keyframes cv-par2 {
+  from { transform: scale(0.88); }
+}
+@keyframes cv-par3 {
+  from { transform: scale(0.8); }
+}
+@keyframes cv-twinkle {
+  50% { opacity: 0.25; }
+}
+@keyframes cv-reveal {
+  from { opacity: 0; transform: translateY(32px); }
+}
+@keyframes cv-dim {
+  from { opacity: 1; }
+}
+@keyframes cv-light {
+  from { opacity: 0.18; transform: translateY(12px); }
+}
+@keyframes cv-rise-in {
+  from { transform: translateY(120px); }
+}
+@keyframes cv-drift {
+  from { transform: translateX(-60px); }
+}
+@keyframes cv-unroll {
+  from { clip-path: inset(0 0 100% 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+@keyframes cv-bloom {
+  from { opacity: 0; transform: translateY(-18px) scale(0.6); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cv-spin { animation: cv-spin 320s linear infinite; }
+  .cv-twinkle { animation: cv-twinkle 6s ease-in-out infinite; }
+
+  @supports (animation-timeline: view()) {
+    /* The opening, in order, as the reader scrolls through the pinned screen: the second line, the question, the
+       answer; then a point of light, the white flash, and the galaxy and stars it leaves behind. */
+    .cv-bang {
+      height: calc(100svh + 1600px);
+      view-timeline-name: --cv-bang;
+      view-timeline-axis: block;
+    }
+    .cv-l2, .cv-h1, .cv-ans, .cv-point, .cv-flash, .cv-gal, .cv-wind, .cv-stars, .cv-par1, .cv-par2, .cv-par3, .cv-hint {
+      animation-timing-function: linear;
+      animation-fill-mode: both;
+      animation-timeline: --cv-bang;
+    }
+    .cv-hint { animation-name: cv-hint; animation-range: contain 0% contain 5%; }
+    .cv-l2 { animation-name: cv-up; animation-range: contain 6% contain 15%; }
+    .cv-h1 { animation-name: cv-up; animation-range: contain 21% contain 31%; }
+    .cv-ans { animation-name: cv-up; animation-range: contain 37% contain 47%; }
+    .cv-point { animation-name: cv-grow-in; animation-range: contain 50% contain 57%; }
+    .cv-flash { animation-name: cv-flash; animation-range: contain 57% contain 90%; }
+    .cv-gal { animation-name: cv-grow-in; animation-range: contain 70% contain 96%; }
+    .cv-wind { animation-name: cv-wind; animation-range: contain 70% contain 100%; }
+    .cv-stars { animation-name: cv-in; animation-range: contain 72% contain 86%; }
+    .cv-par1 { animation-name: cv-par1; animation-range: contain 70% contain 100%; }
+    .cv-par2 { animation-name: cv-par2; animation-range: contain 70% contain 100%; }
+    .cv-par3 { animation-name: cv-par3; animation-range: contain 70% contain 100%; }
+
+    /* Further down, each piece settles as it enters the window */
+    .cv-reveal, .cv-war, .cv-dare, .cv-limb, .cv-sun, .cv-cloud, .cv-grow, .cv-leaf {
+      animation-timing-function: linear;
+      animation-fill-mode: both;
+      animation-timeline: view();
+    }
+    .cv-reveal { animation-name: cv-reveal; animation-range: entry 0% entry 45%; }
+    .cv-war { animation-name: cv-dim; animation-range: cover 32% cover 52%; }
+    .cv-dare { animation-name: cv-light; animation-range: cover 28% cover 48%; }
+    .cv-limb { animation-name: cv-rise-in; animation-range: entry 0% entry 100%; }
+    .cv-sun { animation-name: cv-rise-in; animation-range: entry 0% entry 100%; }
+    .cv-cloud { animation-name: cv-drift; animation-range: entry 0% exit 100%; }
+    .cv-grow { animation-name: cv-unroll; animation-range: entry 0% entry 100%; }
+    .cv-leaf { animation-name: cv-bloom; }
+    .cv-names li:nth-child(1) .cv-leaf { animation-range: entry 0% entry 50%; }
+    .cv-names li:nth-child(2) .cv-leaf { animation-range: entry 12% entry 62%; }
+    .cv-names li:nth-child(3) .cv-leaf { animation-range: entry 24% entry 74%; }
+    .cv-names li:nth-child(4) .cv-leaf { animation-range: entry 36% entry 86%; }
+    .cv-names li:nth-child(5) .cv-leaf { animation-range: entry 48% entry 98%; }
+  }
+}

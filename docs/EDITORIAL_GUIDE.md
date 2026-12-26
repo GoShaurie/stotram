@@ -88,6 +88,39 @@ When the owner gives a new preference, add it here (with the date) in the same c
   first, then built. *(2026-12-10)*
 - **Front-page hero is just the headline, the one-line intro and the lotus.** No Sanskrit line above the headline and
   no "Choose…" / "Begin with…" buttons; the petals are the way in. *(2026-12-10)*
+- **The front page is a story cover; the library has its own page.** `/` tells one story in one continuous centred
+  column (no text side by side), descending from space to earth; the old front page (lotus, arcade, one section per
+  energy) lives at `/library`. This replaces the hero and night-mural front-page rules above for `/`; they still
+  describe the Library page. Designed on the canvas as "v6", then built. *(2026-12-27)*
+  - **Script, in order** (owner's words; keep them when editing): the Big Bang fact, shown first → "But if time and
+    space began at the Big Bang, they didn't exist before it." → "What was there before?" → "The answer is simple:
+    we do not know." → the screen goes white → the wars line → "Rig Vedic sages were wondering: How was the universe
+    created?" → "Sanatana responded: को अद्धा वेद, Who really knows?" → the Nāsadīya statement → the tutorial →
+    "Read the full Nāsadīya Sūkta" and "Read Ṛg Veda shlokas" → the sages paragraph and एकं सद्विप्रा बहुधा वदन्ति
+    over the banyan → "View full library". Buttons are allowed on this page.
+  - **Opening:** pure black with only the fact (no stars); the lines arrive on scroll; then a point of light, a
+    white flash, and what it leaves: a spiral galaxy and stars. The galaxy should look real (stars along frayed
+    arms, dust, a warm core), turn only within its own disc, and sit in one scene with its stars so nothing slides
+    past it. The owner rejected: soft colour blobs and rings, a gold thread or travelling dot between sections, and
+    a "what we know / what we don't know" diagram.
+  - **Descent:** space → the earth's blue curve under the sages' question → sky and clouds → paper → hills.
+  - **Tutorial verse:** Nāsadīya Sūkta verse 6 (the second-last), the verse the page has just quoted. It is read
+    from the stotram file, so it always matches the verse page. The hymn keeps its tagline "The Rig Vedic Big Bang".
+  - **Many names:** a banyan, as realistic as code can draw it (the first wash-and-line version was rejected): one
+    trunk for the One, and five roots that reached the ground, one each for Vishnu, Shiva, Devi, Hanumān and Kṛṣṇa.
+  - A stop-motion paper cut-out version of the same page exists on the canvas ("v5") as an alternative; not built.
+- **The front page explains the site; the library gets its own page (being designed).** The front page says what
+  Stotram is and how to use it, not the list of every stotram. **Show, don't write:** the how-to is a verse that
+  plays itself (a cursor points at a word, the card opens, the story opens) with step labels
+  of two or three words. Three steps only; switching language is not a step (the English/हिन्दी pill just sits on the demo); no paragraphs of instructions, no feature descriptions. No "On every stotram page" feature strip.
+  Instead, a section on how the sages came to see the divine in nature (fire → Agni, storm → Rudra/Shiva, sky →
+  Vishnu, dawn → Uṣā, river → Sarasvatī, earth → Pṛthivī): knowing the deities builds reverence for nature and lets
+  us see the world as the wise did. Kept visual: icon tiles with one line each and one Vedic line
+  (Ṛg Veda 1.164.46), ancient texts only. The energies arcade and the per-energy stotram tiles move to a library
+  page; the lotus petals lead there. Canvas boards: Home, Library, Reader. *(2026-12-25)*
+- **Motion wherever it helps.** Gentle transitions: page content rises in on load, sections rise in on scroll, tiles
+  and arches lift on hover, the word and story cards slide in when they change, meanings cross-fade when the language
+  switches. Everything stops under "reduce motion". *(2026-12-25)*
 - **Stotram page header: no stats, no verse-number buttons.** Under the title, byline and summary only the jump
   buttons About, Q&A and Print / PDF. The verse count, word count and annotation count, and the 1…N verse buttons,
   are gone. *(2026-12-10)*
