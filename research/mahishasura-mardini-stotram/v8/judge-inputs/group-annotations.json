@@ -1,0 +1,965 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "mahishasura-mardini-stotram",
+  "title": {"sa": "महिषासुरमर्दिनीस्तोत्रम्", "iast": "Mahiṣāsuramardinīstotram", "en": "Mahishasura Mardini Stotram", "hi": "महिषासुरमर्दिनी स्तोत्रम्"},
+  "attribution": {
+   "en": "Traditionally attributed to Ādi Śaṅkarācārya. The longer work in which it is handed down, the Bhagavatī-padya-puṣpāñjali, names a poet Rāmakṛṣṇa as its author.",
+   "hi": "परम्परा से आदि शंकराचार्य की रचना मानी जाती है। जिस बड़े ग्रन्थ, भगवतीपद्यपुष्पाञ्जलि, में यह मिलती है, उसमें रचयिता के रूप में रामकृष्ण नाम के कवि का उल्लेख है।"
+  },
+  "sources": [
+   {
+    "id": "greenmesg-mahishasura-mardini",
+    "name": "Green Message (greenmesg.org), Mahishasura Mardini Stotram - Sanskrit Text with English Translation (Meaning), subtitled '- composition attributed to Sri Ramakrishna Kavi as well as Sri Adi Shankaracharya'. Text, a hyphenated transliteration that shows its word division, and a line-by-line English meaning. Translated by greenmesg.org.",
+    "kind": "translation",
+    "url": "https://greenmesg.org/stotras/durga/mahishasura_mardini_stotram.php"
+   },
+   {
+    "id": "gretil-markandeya-purana-dm",
+    "name": "GRETIL, Mārkaṇḍeyapurāṇa adhy. 1-93 (Sansknet input, not proof-read; IAST plain text). Devīmāhātmya = adhy. 81-93, so Devīmāhātmya chapter N is adhyāya 80+N here. Verse numbers are GRETIL's and differ from the 700-verse (Durgāsaptaśatī) numbering used in recitation books.",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mArkaNDeyapurANa1-93.txt"
+   },
+   {
+    "id": "hindupedia-ramachander-mahishasura-mardini",
+    "name": "Hindupedia, Mahishasura Mardini Stotram, 'By Ramakrishna Kavi. Translated by P.R.Ramachander', with a loose Roman transliteration. 20 verses: it omits the सुरललना verse, so its nos. 9-20 are nos. 10-21 here. Translation only; no vote on the text.",
+    "kind": "translation",
+    "url": "https://hindupedia.com/en/Mahishasura_Mardini_Stotram"
+   },
+   {
+    "id": "kashikananda-mahishasuramardini-vyakhya",
+    "name": "महिषासुरमर्दिनी-स्तोत्रं व्याख्यान-सहितम्: Sanskrit commentary and Hindi translation by Mahāmaṇḍaleśvara Svāmī Kāśikānanda Giri (colophon: श्रीजयमङ्गलाचार्य (श्रीमहामण्डलेश्वरकाशिकानन्दयति) स्वामिना विरचिता महिषासुरमर्दिनीस्तोत्रव्याख्या), English translation by Dr. Usha Bhise; Bhāratī-Saṃskṛta-Vidyā-Niketanam, Bombay, preface dated 1 August 1991. Printed text of 21 verses (pp. v-x) and the same verses with commentary (pp. 1-46). Read from the proofread transcription on Ambuda (ambuda.org/proofing/mhissaasurmrdinii-stotr/, page images alongside); the verse pages were checked by eye against the images. In this file: the verse as printed, then [Sanskrit commentary], [Hindi], [English] as the book gives them. Ambuda's <fix> corrections are shown as '[fix: …]' after the printed form.",
+    "kind": "commentary"
+   },
+   {
+    "id": "sa-wikisource-mahishasuramardini",
+    "name": "Sanskrit Wikisource, महिषासुरमर्दिनी स्तोत्रम् (wikitext of the revision of 2026-12-01, revid 420408). 21 verses plus an unnumbered phalaśruti couplet. A user-edited page with several typos; verse 11 is damaged in this revision.",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/महिषासुरमर्दिनी_स्तोत्रम्"
+   },
+   {
+    "id": "sanskritdocuments-bhagavati-padya-pushpanjali",
+    "name": "sanskritdocuments.org, भगवतीपद्यपुष्पाञ्जलिस्तोत्रं अथवा महिषासुरमर्दिनिस्तोत्रम् (mahisha.itx / mahisha.html; header: Author 'raamakRiShNa kavii'; transliterated by A. Hudli and G. Ramkumar; proofread by Sunder Hattangadi and Rajani Arjun Shankar; 'Mahishasuramardini Stotra 21 out of 30 verses'; latest update October 29, 2002, July 4, 2025). The whole 30-verse Bhagavatīpadyapuṣpāñjali, in which the hymn is nos. 7-27 with an inner numbering 1-21. Variant readings are printed in round brackets by the site. The live site returned HTTP 403; read from the Wayback Machine capture of 2026-01-13 (Devanagari page).",
+    "kind": "text",
+    "url": "https://web.archive.org/web/20260113082837/https://sanskritdocuments.org/doc_devii/mahisha.html"
+   },
+   {
+    "id": "sanskritdocuments-mahishasuramardini-meaning",
+    "name": "sanskritdocuments.org, भगवतीपद्यपुष्पाञ्जलीस्तोत्रान्तर्गतं महिषासुरमर्दिनिस्तोत्रम् (mahisha_mean.itx / mahisha_mean.html; 'Mahishasuramardinistotram with meaning'; translated by Preeti Bhandare; latest update July 4, 2025). Same text as the site's mahisha.itx (counts once with it), with an English translation and, in round brackets after some verses, the Durgāsaptaśatī verses the translator refers to. The live site returned HTTP 403; read from the Wayback Machine capture of 2025-12-31.",
+    "kind": "translation",
+    "url": "https://web.archive.org/web/20251231074733/https://sanskritdocuments.org/doc_devii/mahisha_mean.html"
+   },
+   {
+    "id": "shlokam-mahishasuramardini",
+    "name": "Shlokam.org, Mahishasura Mardini Stotram (Aigiri Nandini): Sanskrit text, IAST, readable transliteration, English translation and word meanings for each verse. Its text is a mixed one (it agrees now with sanskritdocuments, now with greenmesg, now with stotranidhi), so it is a weak vote. Kept mainly for the word meanings.",
+    "kind": "translation",
+    "url": "https://shlokam.org/mahishasuramardini/"
+   },
+   {
+    "id": "stotranidhi-mahishasuramardini",
+    "name": "Stotranidhi (stotranidhi.com), श्री महिषासुरमर्दिनि स्तोत्रम्, Devanagari page; the page says the text is the one printed in their book 'प्रभात स्तोत्रनिधि (देवनागरी)'. Its own variant notes are in square brackets. Colophon: इति श्री महिषासुरमर्दिनि स्तोत्रम् ॥",
+    "kind": "text",
+    "url": "https://stotranidhi.com/hi/mahishasuramardini-stotram-in-sanskrit/"
+   },
+   {
+    "id": "stotrasamhita-mahishasuramardini",
+    "name": "StotraSamhita, महिषासुरमर्दिनि-स्तोत्रम् (typeset from stotras/shakti/MahishasuramardiniStotram.tex, dated 2014-07-10; metadata: verse_count 20, composer 'Adi Shankaracharya', chandas 'Shravanabharanam'). 20 verses: it omits the सुरललना verse, so its nos. 9-20 are nos. 10-21 here. Colophon: ॥इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्री-गोविन्द-भगवत्पूज्य-पाद-शिष्यस्य श्रीमच्छङ्करभगवतः कृतौ श्री-महिषासुरमर्दिनि-स्तोत्रं सम्पूर्णम्॥ The site itself did not load; read from the site's source repository on GitHub.",
+    "kind": "text",
+    "url": "https://raw.githubusercontent.com/stotrasamhita/stotrasamhita.github.io/HEAD/hugo/content/stotra/shakti/mahishasuramardini-stotram.md"
+   },
+   {
+    "id": "mw-jaya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jaya' (SLP1 key: jaya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jaya"
+   },
+   {
+    "id": "mw-kapardin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kapardin' (SLP1 key: kapardin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kapardin"
+   },
+   {
+    "id": "mw-mahishasura",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahiṣāsura' (SLP1 key: mahizAsura)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahizAsura"
+   },
+   {
+    "id": "mw-mardin",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mardin' (SLP1 key: mardin)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mardin"
+   },
+   {
+    "id": "mw-ramya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ramya' (SLP1 key: ramya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ramya"
+   },
+   {
+    "id": "mw-shailasuta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śailasutā' (SLP1 key: SElasutA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SElasutA"
+   },
+   {
+    "id": "mw-asura",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'asura' (SLP1 key: asura)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=asura"
+   },
+   {
+    "id": "mw-kaparda",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kaparda' (SLP1 key: kaparda)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kaparda"
+   },
+   {
+    "id": "mw-krta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛta' (SLP1 key: kfta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kfta"
+   },
+   {
+    "id": "mw-mahisha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahiṣa' (SLP1 key: mahiza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahiza"
+   },
+   {
+    "id": "mw-shaila",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śaila' (SLP1 key: SEla)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SEla"
+   },
+   {
+    "id": "mw-suta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sutā' (SLP1 key: sutA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sutA"
+   },
+   {
+    "id": "mw-he",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'he' (SLP1 key: he)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=he"
+   },
+   {
+    "id": "mw-ji",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ji' (SLP1 key: ji)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ji"
+   },
+   {
+    "id": "mw-mrd",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mṛd' (SLP1 key: mfd)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mfd"
+   },
+   {
+    "id": "mw-shrnga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śṛṅga' (SLP1 key: SfNga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SfNga"
+   },
+   {
+    "id": "mw-rana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'raṇa' (SLP1 key: raRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=raRa"
+   },
+   {
+    "id": "mw-bhata",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhaṭa' (SLP1 key: Bawa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Bawa"
+   },
+   {
+    "id": "mw-anga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aṅga' (SLP1 key: aNga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aNga"
+   },
+   {
+    "id": "mw-batuka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'baṭuka' (SLP1 key: bawuka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=bawuka"
+   },
+   {
+    "id": "mw-caturangabala",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'caturaṅgabala' (SLP1 key: caturaNgabala)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=caturaNgabala"
+   },
+   {
+    "id": "mw-kanaka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kanaka' (SLP1 key: kanaka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kanaka"
+   },
+   {
+    "id": "mw-kataka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kaṭaka' (SLP1 key: kawaka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kawaka"
+   },
+   {
+    "id": "mw-kshiti",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṣiti' (SLP1 key: kziti)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kziti"
+   },
+   {
+    "id": "mw-pishanga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'piśaṅga' (SLP1 key: piSaNga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=piSaNga"
+   },
+   {
+    "id": "mw-prshatka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pṛṣatka' (SLP1 key: pfzatka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pfzatka"
+   },
+   {
+    "id": "mw-ranga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'raṅga' (SLP1 key: raNga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=raNga"
+   },
+   {
+    "id": "mw-anushanga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'anuṣaṅga' (SLP1 key: anuzaNga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=anuzaNga"
+   },
+   {
+    "id": "mw-bahu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bahu' (SLP1 key: bahu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=bahu"
+   },
+   {
+    "id": "mw-caturanga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'caturaṅga' (SLP1 key: caturaNga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=caturaNga"
+   },
+   {
+    "id": "mw-dhanus",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dhanus' (SLP1 key: Danus)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Danus"
+   },
+   {
+    "id": "mw-ghat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ghaṭ' (SLP1 key: Gaw)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Gaw"
+   },
+   {
+    "id": "mw-hata",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'hata' (SLP1 key: hata)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=hata"
+   },
+   {
+    "id": "mw-kshana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṣaṇa' (SLP1 key: kzaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kzaRa"
+   },
+   {
+    "id": "mw-nishanga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'niṣaṅga' (SLP1 key: nizaNga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nizaNga"
+   },
+   {
+    "id": "mw-ras",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ras' (SLP1 key: ras)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ras"
+   },
+   {
+    "id": "mw-rat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'raṭ' (SLP1 key: raw)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=raw"
+   },
+   {
+    "id": "mw-sanga",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'saṅga' (SLP1 key: saNga)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=saNga"
+   },
+   {
+    "id": "mw-sphur",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sphur' (SLP1 key: sPur)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sPur"
+   },
+   {
+    "id": "mw-nat",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'naṭ' (SLP1 key: naw)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=naw"
+   },
+   {
+    "id": "mw-avatu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'avaṭu' (SLP1 key: avawu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=avawu"
+   }
+  ],
+  "tradition": {
+   "id": "shakta",
+   "note": {
+    "en": "A hymn of victory to the Goddess as Durgā, slayer of the buffalo-demon Mahiṣa, built on the stories of the Devī Māhātmya and sung above all during Navarātri.",
+    "hi": "महिषासुर का वध करने वाली दुर्गा के रूप में देवी की जय-स्तुति, जो देवीमाहात्म्य की कथाओं पर टिकी है और विशेष रूप से नवरात्रि में गाई जाती है।"
+   }
+  }
+ },
+ "verse": {
+  "id": "v8",
+  "lines": [
+   {"words": [{"id": "w1", "text": "धनुरनुषङ्गरणक्षणसङ्गपरिस्फुरदङ्गनटत्कटके", "iast": "dhanuranuṣaṅgaraṇakṣaṇasaṅgaparisphuradaṅganaṭatkaṭake"}], "end": ""},
+   {"words": [{"id": "w2", "text": "कनकपिशङ्गपृषत्कनिषङ्गरसद्भटशृङ्गहतावटुके", "iast": "kanakapiśaṅgapṛṣatkaniṣaṅgarasadbhaṭaśṛṅgahatāvaṭuke"}], "end": "।"},
+   {"words": [{"id": "w3", "text": "कृतचतुरङ्गबलक्षितिरङ्गघटद्बहुरङ्गरटद्बटुके", "iast": "kṛtacaturaṅgabalakṣitiraṅgaghaṭadbahuraṅgaraṭadbaṭuke"}], "end": ""},
+   {
+    "words": [
+     {"id": "w4", "text": "जय", "iast": "jaya"},
+     {"id": "w5", "text": "जय", "iast": "jaya"},
+     {"id": "w6", "text": "हे", "iast": "he"},
+     {"id": "w7", "text": "महिषासुरमर्दिनि", "iast": "mahiṣāsuramardini"},
+     {"id": "w8", "text": "रम्यकपर्दिनि", "iast": "ramyakapardini"},
+     {"id": "w9", "text": "शैलसुते", "iast": "śailasute"}
+    ],
+    "end": "॥ ८ ॥"
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1"],
+    "kind": "context",
+    "body": {
+     "en": "Battle as a festival. *Kṣaṇa* is a moment, and it is also a festival, a day of celebration. Heard that way, *raṇa-kṣaṇa* is not just 'the moment of battle' but 'the festival that is battle', and *raṇa* itself is a word for battle as something to delight in. The Devīmāhātmya uses the very same picture: the Goddess cuts down Asiloman, one of Mahiṣa's generals, with her sword *raṇotsave*, 'in the festival of battle'. So the bracelets here do not merely shake. They dance.",
+     "hi": "युद्ध एक उत्सव। *क्षण* का अर्थ पल है, और उत्सव या पर्व भी। इस तरह सुनें तो *रण-क्षण* केवल 'युद्ध का पल' नहीं, 'युद्ध-रूपी उत्सव' है; और *रण* शब्द स्वयं युद्ध को आनन्द की वस्तु के रूप में कहता है। देवीमाहात्म्य में भी यही चित्र है: देवी महिषासुर के एक सेनापति असिलोमा को तलवार से *रणोत्सवे*, 'युद्ध के उत्सव में', काट गिराती हैं। इसीलिए यहाँ कंगन केवल हिलते नहीं, नाचते हैं।"
+    },
+    "citations": [
+     {"source": "kashikananda-mahishasuramardini-vyakhya", "locator": "verse 7 of this edition (= verse 8), Sanskrit commentary", "quote": "स एव क्षण उत्सवः"},
+     {"source": "mw-kshana", "locator": "MW kṣaṇa, p. 324,3", "quote": "a festival"},
+     {"source": "mw-rana", "locator": "MW raṇa, p. 863,3", "quote": "battle (as an object of delight)"},
+     {"source": "gretil-markandeya-purana-dm", "locator": "markp_83.20", "quote": "asinaivāsilomānamacchidat sā raṇotsave"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a2",
+    "refs": ["w2"],
+    "kind": "variant",
+    "body": {
+     "en": "The end of this line can be heard in two ways. As *hata-avaṭu-ke* it holds *avaṭu*, the nape of the neck: the soldiers come on with rattling quivers of gold-brown arrows, and she strikes them at the neck. The text is also found as *hatābaṭuke*, with a *b*, and then the word inside is *baṭuka*, a boy or a fool: she kills the foolish, roaring soldiers. *Śṛṅga* is open too: a horn, a peak, or simply 'the foremost'.",
+     "hi": "इस पंक्ति का अन्त दो तरह से सुना जा सकता है। *हत-अवटु-के* में *अवटु* है, गर्दन का पिछला भाग: सुनहरे-पीले बाणों के खड़खड़ाते तरकश लिए सैनिक बढ़ते हैं, और देवी उनकी गर्दन पर प्रहार करती हैं। यही पाठ *हताबटुके* भी मिलता है, 'ब' के साथ; तब भीतर का शब्द *बटुक* है, बालक या मूर्ख: देवी गरजते हुए मूर्ख सैनिकों को मार गिराती हैं। *शृङ्ग* भी खुला है: सींग, शिखर, या बस 'सबसे प्रधान'।"
+    },
+    "citations": [
+     {"source": "kashikananda-mahishasuramardini-vyakhya", "locator": "verse 7 of this edition (= verse 8), text", "quote": "शृङ्ग-हतावटुके"},
+     {"source": "greenmesg-mahishasura-mardini", "locator": "verse 8, text", "quote": "रसद्भटशृङ्ग हताबटुके"},
+     {"source": "shlokam-mahishasuramardini", "locator": "verse 8, text", "quote": "रसद्भटशृङ्ग हतावटुके"},
+     {"source": "kashikananda-mahishasuramardini-vyakhya", "locator": "verse 7 of this edition (= verse 8), Sanskrit commentary", "quote": "शृङ्गेण प्राधान्येन हता"},
+     {"source": "mw-avatu", "locator": "MW avaṭu, p. 98,3", "quote": "the back or nape of the neck"},
+     {"source": "greenmesg-mahishasura-mardini", "locator": "verse 8, transliteration", "quote": "Hataa-Battuke"},
+     {"source": "mw-batuka", "locator": "MW baṭuka, p. 719,2", "quote": "a stupid fellow, blockhead"},
+     {"source": "mw-shrnga", "locator": "MW śṛṅga, p. 1087,2", "quote": "highest point, acme"}
+    ],
+    "confidence": "medium"
+   },
+   {
+    "id": "a3",
+    "refs": ["w3"],
+    "kind": "context",
+    "body": {
+     "en": "What is left when the fighting is over? A full army had four parts: elephants, chariots, horsemen and foot-soldiers. She has brought all four to ruin, and on that same ground her *baṭukas*, young lads, now run about and shout in every kind of voice. The field is so safe that even children play at soldiers on it.\n\n*Baṭuka* is also the name of a form of Śiva, so the lads can be heard as her own boy-attendants, the Baṭuka-Bhairavas.",
+     "hi": "लड़ाई थम जाने पर क्या बचता है? पूरी सेना के चार अंग होते थे: हाथी, रथ, घुड़सवार और पैदल। देवी ने चारों को नष्ट कर दिया, और उसी भूमि पर अब उनके *बटुक*, छोटे बालक, दौड़ते-फिरते और तरह-तरह की आवाज़ों में चिल्लाते हैं। मैदान इतना निर्भय हो गया है कि बच्चे भी वहाँ सैनिक बनकर खेल सकते हैं।\n\n*बटुक* शिव के एक रूप का भी नाम है; इसलिए इन बालकों को देवी के अपने बाल-गण, बटुक-भैरव, भी समझा जा सकता है।"
+    },
+    "citations": [
+     {"source": "mw-caturanga", "locator": "MW caturaṅga, p. 384,1", "quote": "elephants, chariots, cavalry, and infantry"},
+     {"source": "kashikananda-mahishasuramardini-vyakhya", "locator": "verse 7 of this edition (= verse 8), Sanskrit commentary", "quote": "बाला अपि भटानुकरणं कुर्वन्तो रटन्तश्चेष्टन्ते"},
+     {"source": "kashikananda-mahishasuramardini-vyakhya", "locator": "verse 7 of this edition (= verse 8), Hindi", "quote": "वहाँ बच्चे भी निर्भय होकर सैनिकों का अनुकरण करते"},
+     {"source": "kashikananda-mahishasuramardini-vyakhya", "locator": "verse 7 of this edition (= verse 8), Sanskrit commentary", "quote": "बटुकभैरवबटुकविनायकादयो"},
+     {"source": "mw-batuka", "locator": "MW baṭuka, p. 719,2", "quote": "a form of Śiva (among the Śāktas)"}
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [{"refs": ["w1"], "text": "O You who hold the bow close, on whose limbs, quivering at the touch of battle's festive hour, the bracelets dance;"}],
+     [{"refs": ["w2"], "text": "who struck, at the neck above all, the enemy soldiers loud with their quivers of gold-brown arrows;"}],
+     [{"refs": ["w3"], "text": "whose young lads bustle about and shout in many ways on the battlefield where the four-fold army was brought to ruin:"}],
+     [
+      {"refs": ["w4"], "text": "be victorious,"},
+      {"refs": ["w5"], "text": "be victorious,"},
+      {"refs": ["w6"], "text": "O"},
+      {"refs": ["w7"], "text": "You who crushed the buffalo-demon Mahiṣa,"},
+      {"refs": ["w8"], "text": "You of the lovely braided hair,"},
+      {"refs": ["w9"], "text": "the Mountain's own Daughter!"}
+     ]
+    ],
+    "bhavartha": "Mother, battle is a festival to You. With the bow held close, Your limbs quiver and the bracelets on them dance. The enemy soldiers come on, loud with their quivers of gold-brown arrows, and You strike them at the neck. And when their whole four-fold army lies in ruin, Your young lads run about that very field, shouting in every kind of voice. Victory, victory to You, slayer of Mahiṣa, lovely-haired Daughter of the Mountain."
+   },
+   "hi": {
+    "lines": [
+     [{"refs": ["w1"], "text": "हे देवी, धनुष थामे जब आपके अंग रण-रूपी उत्सव के स्पर्श से फड़कते हैं, तो उन पर कंगन नाच उठते हैं;"}],
+     [{"refs": ["w2"], "text": "जिन्होंने सोने-से पीले बाणों के तरकश लिए शोर मचाते शत्रु-सैनिकों पर, मुख्य रूप से उनकी गर्दन पर, प्रहार किया;"}],
+     [{"refs": ["w3"], "text": "जिस रणभूमि में चतुरंगिणी सेना का नाश किया गया, वहाँ जिनके बालक चहल-पहल करते और तरह-तरह से शोर मचाते हैं:"}],
+     [
+      {"refs": ["w6"], "text": "हे"},
+      {"refs": ["w7"], "text": "महिषासुर को कुचलने वाली,"},
+      {"refs": ["w8"], "text": "मनोहर जटा-वेणी वाली,"},
+      {"refs": ["w9"], "text": "पर्वत की पुत्री,"},
+      {"refs": ["w4"], "text": "आपकी जय हो,"},
+      {"refs": ["w5"], "text": "जय हो!"}
+     ]
+    ],
+    "bhavartha": "माँ, युद्ध आपके लिए उत्सव है। धनुष हाथ में सधा है, अंग फड़क रहे हैं और उन पर कंगन नाच रहे हैं। सोने-से पीले बाणों के तरकश लिए शत्रु-सैनिक शोर मचाते हुए बढ़ते हैं, और आप उनकी गर्दन पर प्रहार करती हैं। और जब उनकी पूरी चतुरंगिणी सेना नष्ट हो जाती है, तब उसी मैदान में आपके बालक दौड़ते-फिरते और तरह-तरह से शोर मचाते हैं। महिषासुर को मारने वाली, सुन्दर केशों वाली, पर्वत की पुत्री, आपकी जय हो, जय हो।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [
+     {"sa": "धनुः", "iast": "dhanuḥ"},
+     {"sa": "अनुषङ्ग", "iast": "anuṣaṅga"},
+     {"sa": "रण", "iast": "raṇa"},
+     {"sa": "क्षण", "iast": "kṣaṇa"},
+     {"sa": "सङ्ग", "iast": "saṅga"},
+     {"sa": "परिस्फुरत्", "iast": "parisphurat"},
+     {"sa": "अङ्ग", "iast": "aṅga"},
+     {"sa": "नटत्", "iast": "naṭat"},
+     {"sa": "कटके", "iast": "kaṭake"}
+    ],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "s + a → r + a",
+      "explanation": {
+       "en": "The final s of dhanus becomes r before the vowel of anuṣaṅga: dhanus + anuṣaṅga → dhanuranuṣaṅga.",
+       "hi": "धनुस् का अन्तिम 'स्' आगे के स्वर (अनुषङ्ग) के कारण 'र्' बन जाता है: धनुस् + अनुषङ्ग → धनुरनुषङ्ग।"
+      }
+     },
+     {
+      "name": "jaśtva",
+      "rule": "t + a → d + a",
+      "explanation": {
+       "en": "The final t of parisphurat becomes d before the vowel of aṅga: parisphurat + aṅga → parisphuradaṅga.",
+       "hi": "परिस्फुरत् का अन्तिम 'त्' आगे के स्वर (अङ्ग) के कारण 'द्' बन जाता है: परिस्फुरत् + अङ्ग → परिस्फुरदङ्ग।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "धनुस्",
+      "iast": "dhanus",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "धनुस्", "iast": "dhanus"},
+      "sense": {"dict": "mw", "headword": "dhanus", "gloss": "a bow"},
+      "meaning": {"en": "bow", "hi": "धनुष"}
+     },
+     {
+      "sa": "अनुषङ्ग",
+      "iast": "anuṣaṅga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अनुषङ्ग", "iast": "anuṣaṅga"},
+      "sense": {"dict": "mw", "headword": "anuṣaṅga", "gloss": "close adherence, connection, association"},
+      "meaning": {"en": "close hold", "hi": "निकट संग"}
+     },
+     {
+      "sa": "रण",
+      "iast": "raṇa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "रण", "iast": "raṇa"},
+      "sense": {"dict": "mw", "headword": "raṇa", "gloss": "battle (as an object of delight), war, combat, fight"},
+      "meaning": {"en": "battle", "hi": "युद्ध"}
+     },
+     {
+      "sa": "क्षण",
+      "iast": "kṣaṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "क्षण", "iast": "kṣaṇa"},
+      "sense": {"dict": "mw", "headword": "kṣaṇa", "gloss": "a festival"},
+      "meaning": {"en": "festival", "hi": "उत्सव"}
+     },
+     {
+      "sa": "सङ्ग",
+      "iast": "saṅga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "सङ्ग", "iast": "saṅga"},
+      "sense": {"dict": "mw", "headword": "saṅga", "gloss": "sticking, clinging to, touch, contact with"},
+      "meaning": {"en": "touch", "hi": "स्पर्श"}
+     },
+     {
+      "sa": "परिस्फुरत्",
+      "iast": "parisphurat",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "स्फुर्", "iast": "sphur", "gana": 6, "prefixes": ["pari"], "gloss": {"en": "to tremble, to quiver", "hi": "फड़कना, काँपना"}},
+      "formation": "pari + √sphur + śatṛ",
+      "sense": {"dict": "mw", "headword": "sphur", "gloss": "to tremble, throb, quiver, palpitate, twitch"},
+      "meaning": {"en": "quivering", "hi": "फड़कते"}
+     },
+     {
+      "sa": "अङ्ग",
+      "iast": "aṅga",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अङ्ग", "iast": "aṅga"},
+      "sense": {"dict": "mw", "headword": "aṅga", "gloss": "a limb of the body"},
+      "meaning": {"en": "limb", "hi": "अंग"}
+     },
+     {
+      "sa": "नटत्",
+      "iast": "naṭat",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "नट्", "iast": "naṭ", "gana": 1, "gloss": {"en": "to dance", "hi": "नाचना"}},
+      "formation": "√naṭ + śatṛ",
+      "sense": {"dict": "mw", "headword": "naṭ", "gloss": "to dance"},
+      "meaning": {"en": "dancing", "hi": "नाचते"}
+     },
+     {
+      "sa": "कटक",
+      "iast": "kaṭaka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "कटक", "iast": "kaṭaka"},
+      "sense": {"dict": "mw", "headword": "kaṭaka", "gloss": "a bracelet of gold or shell"},
+      "meaning": {"en": "bracelet", "hi": "कंगन"}
+     }
+    ],
+    "meaning": {
+     "en": "O You (the Goddess) who hold the bow close, on whose limbs, quivering at the touch of battle's festive hour, the bracelets dance",
+     "hi": "हे (देवी), धनुष थामे जब आपके अंग रण-रूपी उत्सव के स्पर्श से फड़कते हैं, तो उन पर कंगन नाच उठते हैं"
+    },
+    "alternatives": [
+     {
+      "reading": {"en": "O You whose bracelets dance on limbs set moving by the joyful occasion of the twanging of the bow", "hi": "हे देवी, धनुष की टंकार के उत्सव के संग से हिलते अंगों पर जिनके कंगन नाचते हैं"},
+      "note": "kashikananda-mahishasuramardini-vyakhya prints धनुरनुसङ्गरण and glosses it धनुषो यदनुसंगरणं टङ्कारकरणं (the twanging of the bow), with kṣaṇa as its festival. With the reading anuṣaṅga chosen here the split is dhanur-anuṣaṅga + raṇa-kṣaṇa; the rest of the analysis (kṣaṇa = utsava, limbs = hands etc., kaṭaka = bracelets) follows that commentary."
+     },
+     {
+      "reading": {
+       "en": "O You whose bracelets dance on shining arms, following the movements of the bow at each instant of the battle",
+       "hi": "हे देवी, युद्ध के हर पल धनुष की गति के साथ चमकती भुजाओं पर जिनके कंगन नाचते हैं"
+      },
+      "note": "greenmesg-mahishasura-mardini and shlokam-mahishasuramardini take kṣaṇa as 'instant, moment'; greenmesg takes parisphurat as 'shining' (mw-sphur also gives 'to flash, glitter')."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "kashikananda-mahishasuramardini-vyakhya",
+     "shlokam-mahishasuramardini",
+     "greenmesg-mahishasura-mardini",
+     "mw-dhanus",
+     "mw-anushanga",
+     "mw-rana",
+     "mw-kshana",
+     "mw-sanga",
+     "mw-sphur",
+     "mw-anga",
+     "mw-nat",
+     "mw-kataka"
+    ]
+   },
+   "w2": {
+    "compound": "c2",
+    "padaccheda": [
+     {"sa": "कनक", "iast": "kanaka"},
+     {"sa": "पिशङ्ग", "iast": "piśaṅga"},
+     {"sa": "पृषत्क", "iast": "pṛṣatka"},
+     {"sa": "निषङ्ग", "iast": "niṣaṅga"},
+     {"sa": "रसत्", "iast": "rasat"},
+     {"sa": "भट", "iast": "bhaṭa"},
+     {"sa": "शृङ्ग", "iast": "śṛṅga"},
+     {"sa": "हत", "iast": "hata"},
+     {"sa": "अवटुके", "iast": "avaṭuke"}
+    ],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + bh → d + bh",
+      "explanation": {"en": "The final t of rasat becomes d before the voiced bh of bhaṭa: rasat + bhaṭa → rasadbhaṭa.", "hi": "रसत् का अन्तिम 'त्' आगे के 'भ' (भट) के कारण 'द्' बन जाता है: रसत् + भट → रसद्भट।"}
+     },
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "The final a of hata and the first a of avaṭuke merge into one long ā: hata + avaṭuke → hatāvaṭuke.",
+       "hi": "हत का अन्तिम 'अ' और अवटुके का पहला 'अ' मिलकर एक दीर्घ 'आ' बन जाते हैं: हत + अवटुके → हतावटुके।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "कनक",
+      "iast": "kanaka",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "कनक", "iast": "kanaka"},
+      "sense": {"dict": "mw", "headword": "kanaka", "gloss": "gold"},
+      "meaning": {"en": "gold", "hi": "सोना"}
+     },
+     {
+      "sa": "पिशङ्ग",
+      "iast": "piśaṅga",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "पिशङ्ग", "iast": "piśaṅga"},
+      "sense": {"dict": "mw", "headword": "piśaṅga", "gloss": "reddish, r˚-brown or -yellow, tawny"},
+      "meaning": {"en": "yellow-brown", "hi": "पीला-भूरा"}
+     },
+     {
+      "sa": "पृषत्क",
+      "iast": "pṛṣatka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पृषत्क", "iast": "pṛṣatka"},
+      "sense": {"dict": "mw", "headword": "pṛṣatka", "gloss": "an arrow"},
+      "meaning": {"en": "arrow", "hi": "बाण"}
+     },
+     {
+      "sa": "निषङ्ग",
+      "iast": "niṣaṅga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "निषङ्ग", "iast": "niṣaṅga"},
+      "sense": {"dict": "mw", "headword": "niṣaṅga", "gloss": "a quiver"},
+      "meaning": {"en": "quiver", "hi": "तरकश"}
+     },
+     {
+      "sa": "रसत्",
+      "iast": "rasat",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "रस्", "iast": "ras", "gana": 1, "gloss": {"en": "to roar, to make a noise", "hi": "गरजना, शोर करना"}},
+      "formation": "√ras + śatṛ",
+      "sense": {"dict": "mw", "headword": "ras", "gloss": "to roar, yell, cry, sound, reverberate"},
+      "meaning": {"en": "noisy", "hi": "शोर करते"}
+     },
+     {
+      "sa": "भट",
+      "iast": "bhaṭa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "भट", "iast": "bhaṭa"},
+      "sense": {"dict": "mw", "headword": "bhaṭa", "gloss": "a mercenary, hired soldier, warrior, combatant"},
+      "meaning": {"en": "soldier", "hi": "सैनिक"}
+     },
+     {
+      "sa": "शृङ्ग",
+      "iast": "śṛṅga",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "शृङ्ग", "iast": "śṛṅga"},
+      "sense": {"dict": "mw", "headword": "śṛṅga", "gloss": "highest point, acme, height or perfection of anything"},
+      "meaning": {"en": "foremost", "hi": "प्रधान"}
+     },
+     {
+      "sa": "हत",
+      "iast": "hata",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "हन्", "iast": "han", "gana": 2, "gloss": {"en": "to strike, to kill", "hi": "मारना, प्रहार करना"}},
+      "formation": "√han + kta",
+      "sense": {"dict": "mw", "headword": "hata", "gloss": "struck, beaten"},
+      "meaning": {"en": "struck", "hi": "मारी गई"}
+     },
+     {
+      "sa": "अवटु",
+      "iast": "avaṭu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अवटु", "iast": "avaṭu"},
+      "formation": "avaṭu + kap (added at the end of the compound), feminine -ā",
+      "sense": {"dict": "mw", "headword": "avaṭu", "gloss": "the back or nape of the neck"},
+      "meaning": {"en": "nape", "hi": "गर्दन"}
+     }
+    ],
+    "meaning": {
+     "en": "O You (the Goddess) who struck, at the neck above all, the enemy soldiers loud with their quivers of gold-brown arrows",
+     "hi": "हे (देवी), जिन्होंने सोने-से पीले बाणों के तरकश लिए शोर मचाते शत्रु-सैनिकों पर, मुख्य रूप से उनकी गर्दन पर, प्रहार किया"
+    },
+    "alternatives": [
+     {
+      "reading": {
+       "en": "O You who slew the foolish soldiers who roared at the top of their voices, You with a quiver of gold-brown arrows",
+       "hi": "हे देवी, सुनहरे-पीले बाणों के तरकश वाली, जिन्होंने ऊँचे स्वर में गरजते मूर्ख सैनिकों को मार गिराया"
+      },
+      "note": "greenmesg-mahishasura-mardini (text हताबटुके, divided Hataa-Battuke) and shlokam-mahishasuramardini (hata + avaṭuka 'wretch') take the last member as baṭuka 'fool' and give the arrows and quiver to the Goddess. The analysis here follows kashikananda-mahishasuramardini-vyakhya (avaṭu = the top of the neck)."
+     },
+     {
+      "reading": {"en": "… struck on the neck with a weapon called śṛṅga; or: struck by the horn of the bull of Māheśvarī", "hi": "… शृङ्ग नामक आयुध से गर्दन पर मारे गए; अथवा: माहेश्वरी के बैल के सींग से मारे गए"},
+      "note": "Both are second choices in kashikananda-mahishasuramardini-vyakhya: शृङ्गमायुधविशेषो वा । माहेश्वर्या वर्णनं वा."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "kashikananda-mahishasuramardini-vyakhya",
+     "shlokam-mahishasuramardini",
+     "greenmesg-mahishasura-mardini",
+     "mw-kanaka",
+     "mw-pishanga",
+     "mw-prshatka",
+     "mw-nishanga",
+     "mw-ras",
+     "mw-bhata",
+     "mw-shrnga",
+     "mw-hata",
+     "mw-avatu"
+    ]
+   },
+   "w3": {
+    "compound": "c3",
+    "padaccheda": [
+     {"sa": "कृत", "iast": "kṛta"},
+     {"sa": "चतुरङ्ग", "iast": "caturaṅga"},
+     {"sa": "बल", "iast": "bala"},
+     {"sa": "क्षिति", "iast": "kṣiti"},
+     {"sa": "रङ्ग", "iast": "raṅga"},
+     {"sa": "घटत्", "iast": "ghaṭat"},
+     {"sa": "बहु", "iast": "bahu"},
+     {"sa": "रङ्ग", "iast": "raṅga"},
+     {"sa": "रटत्", "iast": "raṭat"},
+     {"sa": "बटुके", "iast": "baṭuke"}
+    ],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + b → d + b",
+      "explanation": {
+       "en": "The final t of ghaṭat and of raṭat becomes d before the voiced b that follows: ghaṭat + bahu → ghaṭadbahu; raṭat + baṭuke → raṭadbaṭuke.",
+       "hi": "घटत् और रटत् का अन्तिम 'त्' आगे के 'ब' के कारण 'द्' बन जाता है: घटत् + बहु → घटद्बहु; रटत् + बटुके → रटद्बटुके।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "कृत",
+      "iast": "kṛta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to do, to make", "hi": "करना"}},
+      "formation": "√kṛ + kta",
+      "sense": {"dict": "mw", "headword": "kṛta", "gloss": "done, made, accomplished, performed"},
+      "meaning": {"en": "done", "hi": "किया गया"}
+     },
+     {
+      "sa": "चतुरङ्ग",
+      "iast": "caturaṅga",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "चतुरङ्ग", "iast": "caturaṅga"},
+      "sense": {"dict": "mw", "headword": "caturaṅga", "gloss": "(with bala, an army) comprising (4 parts, viz.) elephants, chariots, cavalry, and infantry"},
+      "meaning": {"en": "four-fold", "hi": "चार अंगों वाली"}
+     },
+     {
+      "sa": "बल",
+      "iast": "bala",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "बल", "iast": "bala"},
+      "sense": {"dict": "mw", "headword": "caturaṅgabala", "gloss": "an entire army (comprising elephants, chariots, cavalry, and infantry)"},
+      "meaning": {"en": "army", "hi": "सेना"}
+     },
+     {
+      "sa": "क्षिति",
+      "iast": "kṣiti",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "क्षिति", "iast": "kṣiti"},
+      "sense": {"dict": "mw", "headword": "kṣiti", "gloss": "wane, perishing, ruin, destruction"},
+      "meaning": {"en": "ruin", "hi": "नाश"}
+     },
+     {
+      "sa": "रङ्ग",
+      "iast": "raṅga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "रङ्ग", "iast": "raṅga"},
+      "sense": {"dict": "mw", "headword": "raṅga", "gloss": "a field of battle"},
+      "meaning": {"en": "battlefield", "hi": "रणभूमि"}
+     },
+     {
+      "sa": "घटत्",
+      "iast": "ghaṭat",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "घट्", "iast": "ghaṭ", "gana": 1, "gloss": {"en": "to be busy, to exert oneself", "hi": "चेष्टा करना, जुटना"}},
+      "formation": "√ghaṭ + śatṛ",
+      "sense": {"dict": "mw", "headword": "ghaṭ", "gloss": "to be intently occupied about, be busy with"},
+      "meaning": {"en": "bustling", "hi": "चहल-पहल करते"}
+     },
+     {
+      "sa": "बहु",
+      "iast": "bahu",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "बहु", "iast": "bahu"},
+      "sense": {"dict": "mw", "headword": "bahu", "gloss": "much, many, frequent, abundant, numerous"},
+      "meaning": {"en": "many", "hi": "अनेक"}
+     },
+     {
+      "sa": "रङ्ग",
+      "iast": "raṅga",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "रङ्ग", "iast": "raṅga"},
+      "sense": {"dict": "mw", "headword": "raṅga", "gloss": "colour, paint, dye, hue"},
+      "meaning": {"en": "colour", "hi": "रंग"}
+     },
+     {
+      "sa": "रटत्",
+      "iast": "raṭat",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "रट्", "iast": "raṭ", "gana": 1, "gloss": {"en": "to shout, to yell", "hi": "चिल्लाना"}},
+      "formation": "√raṭ + śatṛ",
+      "sense": {"dict": "mw", "headword": "raṭ", "gloss": "to howl, shout, roar, yell, cry"},
+      "meaning": {"en": "shouting", "hi": "चिल्लाते"}
+     },
+     {
+      "sa": "बटुक",
+      "iast": "baṭuka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "बटुक", "iast": "baṭuka"},
+      "sense": {"dict": "mw", "headword": "baṭuka", "gloss": "a boy, lad"},
+      "meaning": {"en": "lad", "hi": "बालक"}
+     }
+    ],
+    "meaning": {
+     "en": "O You (the Goddess) whose young lads bustle about and shout in many ways on the battlefield where the four-fold army was brought to ruin",
+     "hi": "हे (देवी), जिस रणभूमि में चतुरंगिणी सेना का नाश किया गया, वहाँ जिनके बालक चहल-पहल करते और तरह-तरह से शोर मचाते हैं"
+    },
+    "alternatives": [
+     {
+      "reading": {
+       "en": "O You whose many-coloured, shouting Baṭukas (Baṭuka-Bhairava, Baṭuka-Vināyaka and the others) gather on the field where the four-fold army was destroyed",
+       "hi": "हे देवी, जिस रणभूमि में चतुरंग सेना नष्ट हुई, वहाँ जिनके रंग-बिरंगे, शोर मचाते बटुक (बटुक-भैरव, बटुक-विनायक आदि) जुटते हैं"
+      },
+      "note": "The second explanation in kashikananda-mahishasuramardini-vyakhya: घटन्तो बहुरङ्गा नानारङ्गा रटन्तश्च बटुका बटुकभैरवबटुकविनायकादयो यस्याः सा."
+     },
+     {
+      "reading": {
+       "en": "O You who turned the battleground of the four-fold army into a stage, crowded with many colours and shouting lads",
+       "hi": "हे देवी, जिन्होंने चतुरंग सेना की रणभूमि को अनेक रंगों और चिल्लाते बालकों से भरा रंगमंच बना दिया"
+      },
+      "note": "shlokam-mahishasuramardini takes kṣiti as 'earth' and raṅga as 'stage' (bala:army | kṣiti:earth | raṅga:stage); hindupedia-ramachander-mahishasura-mardini likewise ('a stage of drama with screaming little soldiers'). greenmesg-mahishasura-mardini takes the shouting baṭukas as the foolish enemy."
+     }
+    ],
+    "confidence": "medium",
+    "sources": [
+     "kashikananda-mahishasuramardini-vyakhya",
+     "shlokam-mahishasuramardini",
+     "hindupedia-ramachander-mahishasura-mardini",
+     "greenmesg-mahishasura-mardini",
+     "mw-krta",
+     "mw-caturanga",
+     "mw-caturangabala",
+     "mw-kshiti",
+     "mw-ranga",
+     "mw-ghat",
+     "mw-bahu",
+     "mw-rat",
+     "mw-batuka"
+    ]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "जय", "iast": "jaya"}],
+    "meaning": {"en": "victory (to You, the Goddess), i.e. may You triumph", "hi": "(आपकी, अर्थात् देवी की) जय हो"},
+    "literal": {"en": "be victorious!", "hi": "विजयी हो!"},
+    "alternatives": [
+     {
+      "reading": {"en": "victory! (the noun jaya used as a cry)", "hi": "जय! (संज्ञा 'जय' उद्घोष के रूप में)"},
+      "note": "jaya can also be read as the noun (mw-jaya) used as an exclamation; the sense is the same. kashikananda-mahishasuramardini-vyakhya takes it as the verb: जय जय सुष्ठूत्कर्षेण वर्तस्व."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-ji", "mw-jaya", "kashikananda-mahishasuramardini-vyakhya", "shlokam-mahishasuramardini", "greenmesg-mahishasura-mardini"],
+    "same_as": "mahishasura-mardini-stotram/v2/w13"
+   },
+   "w5": {
+    "padaccheda": [{"sa": "जय", "iast": "jaya"}],
+    "meaning": {"en": "victory (to You, the Goddess), i.e. may You triumph", "hi": "(आपकी, अर्थात् देवी की) जय हो"},
+    "literal": {"en": "be victorious!", "hi": "विजयी हो!"},
+    "notes": {"en": "The cry is said twice for force and joy, as in any shout of 'jaya, jaya!'.", "hi": "उद्घोष बल और उल्लास के लिए दो बार कहा गया है, जैसे हर 'जय, जय!' की पुकार में।"},
+    "alternatives": [
+     {
+      "reading": {"en": "victory! (the noun jaya used as a cry)", "hi": "जय! (संज्ञा 'जय' उद्घोष के रूप में)"},
+      "note": "jaya can also be read as the noun (mw-jaya) used as an exclamation; the sense is the same. kashikananda-mahishasuramardini-vyakhya takes it as the verb: जय जय सुष्ठूत्कर्षेण वर्तस्व."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-ji", "mw-jaya", "kashikananda-mahishasuramardini-vyakhya", "shlokam-mahishasuramardini", "greenmesg-mahishasura-mardini"],
+    "same_as": "mahishasura-mardini-stotram/v2/w13"
+   },
+   "w6": {
+    "padaccheda": [{"sa": "हे", "iast": "he"}],
+    "meaning": {"en": "O (calling to the Goddess)", "hi": "हे (देवी को पुकार)"},
+    "confidence": "high",
+    "sources": ["mw-he", "shlokam-mahishasuramardini", "greenmesg-mahishasura-mardini"],
+    "same_as": "mahishasura-mardini-stotram/v2/w15"
+   },
+   "w7": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "महिष", "iast": "mahiṣa"}, {"sa": "असुर", "iast": "asura"}, {"sa": "मर्दिनि", "iast": "mardini"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the word, the final a of mahiṣa and the first a of asura merge into one long ā: mahiṣa + asura → mahiṣāsura.",
+       "hi": "शब्द के भीतर महिष का अन्तिम 'अ' और असुर का पहला 'अ' मिलकर एक दीर्घ 'आ' बन जाते हैं: महिष + असुर → महिषासुर।"
+      }
+     }
+    ],
+    "meaning": {"en": "O slayer of the buffalo-demon Mahiṣa, i.e. the Goddess Durgā", "hi": "हे महिषासुर को कुचलने वाली, अर्थात् देवी दुर्गा"},
+    "literal": {"en": "O crusher of the demon Mahiṣa", "hi": "हे महिष असुर को कुचलने वाली"},
+    "epithet": true,
+    "notes": {
+     "en": "Vidyut's other split mahiṣāsuram + ardini is rejected: mardinī 'she who crushes' is the standing last member of this name (the dictionary gives mardin as used at the end of compounds).",
+     "hi": "Vidyut का दूसरा विभाजन महिषासुरम् + अर्दिनि अस्वीकार है: मर्दिनी 'कुचलने वाली' ही इस नाम का स्थायी अन्तिम अंश है (शब्दकोश मर्दिन् को समास के अन्त में प्रयुक्त बताता है)।"
+    },
+    "confidence": "high",
+    "sources": ["mw-mahishasura", "mw-mahisha", "mw-asura", "mw-mardin", "mw-mrd", "kashikananda-mahishasuramardini-vyakhya", "shlokam-mahishasuramardini", "greenmesg-mahishasura-mardini"],
+    "same_as": "mahishasura-mardini-stotram/v2/w16"
+   },
+   "w8": {
+    "compound": "c5",
+    "padaccheda": [{"sa": "रम्य", "iast": "ramya"}, {"sa": "कपर्दिनि", "iast": "kapardini"}],
+    "meaning": {"en": "O You (the Goddess) with lovely braided hair", "hi": "हे मनोहर जटा-वेणी वाली (देवी)"},
+    "epithet": true,
+    "aside": {
+     "en": "*kaparda* is hair braided and coiled up in a knot, the way Śiva wears his; he is called Kapardin. His wife carries the same name here, with the word 'lovely' added.",
+     "hi": "*कपर्द* गूँथकर ऊपर बाँधे गए केश हैं, जैसे शिव धारण करते हैं; वे कपर्दी कहलाते हैं। यहाँ उनकी पत्नी वही नाम धारण करती हैं, 'मनोहर' शब्द के साथ।"
+    },
+    "confidence": "high",
+    "sources": ["mw-ramya", "mw-kapardin", "mw-kaparda", "kashikananda-mahishasuramardini-vyakhya", "shlokam-mahishasuramardini", "greenmesg-mahishasura-mardini"],
+    "same_as": "mahishasura-mardini-stotram/v2/w17"
+   },
+   "w9": {
+    "compound": "c6",
+    "padaccheda": [{"sa": "शैल", "iast": "śaila"}, {"sa": "सुते", "iast": "sute"}],
+    "meaning": {"en": "O Daughter of the Mountain, i.e. Pārvatī, daughter of the Himālaya", "hi": "हे पर्वत की पुत्री, अर्थात् हिमालय की पुत्री पार्वती"},
+    "literal": {"en": "O daughter of the mountain", "hi": "हे पर्वत की पुत्री"},
+    "epithet": true,
+    "notes": {
+     "en": "Vidyut's other splits (śailas + ute, śailasu + te) give no sense. śailasutā is a standing name of Pārvatī.",
+     "hi": "Vidyut के अन्य विभाजन (शैलस् + उते, शैलसु + ते) कोई अर्थ नहीं देते। शैलसुता पार्वती का प्रचलित नाम है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-shailasuta", "mw-shaila", "mw-suta", "kashikananda-mahishasuramardini-vyakhya", "shlokam-mahishasuramardini", "greenmesg-mahishasura-mardini"],
+    "same_as": "mahishasura-mardini-stotram/v2/w18"
+   }
+  }
+ }
+}

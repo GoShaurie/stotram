@@ -55,7 +55,7 @@ def pada_coverage(ctx, doc, verse):
         pos = 0
         for p in (p for p in covering if p["words"] == [wid]):
             # Drop the first letter (avagraha/vowel sandhi) and the sandhi-prone ending (-aḥ → -o, -m → -ṃ, final stops, vowels).
-            core = re.sub(r"(aḥ|āḥ|ḥ|ṃ|m|n|[tdkgpbcṭḍ]|au|ai|[aeiouāīūṛ])$", "", p["iast"][1:])
+            core = re.sub(r"(aḥ|āḥ|ḥ|ṃ|m|n|[tdkgpbcṭḍ]|au|ai|[aeiouāīūṛ])$", "", p["iast"][1:]).replace("'", "a")
             at = surface.find(core, pos)
             if len(core) >= 2 and at < 0:
                 out.append(fail("T1.3", f"pada '{p['iast']}' is not found in word '{w['iast']}'", p["id"]))
@@ -174,7 +174,7 @@ def generation(ctx, doc, verse):
             out.append(flag("T2.4", f"could not generate from the stated analysis: {e}", p["id"]))
             continue
         want = p["iast"].replace("'", "")
-        if want in forms or _nasal_norm(want) in {_nasal_norm(f) for f in forms} or _optional_nasal_ok(want, forms) or _ashis_ok(want, forms, p) or _enclitic_ok(p) or _indefinite_ok(want, forms, p) \
+        if want in forms or _nasal_norm(want) in {_nasal_norm(f) for f in forms} or _optional_nasal_ok(want, forms) or _ashis_ok(want, forms, p) or _enclitic_ok(p) or _indefinite_ok(want, forms, p) or _amba_vocative_ok(want, p) or _bhu_uvan_ok(want, p) \
                 or _compound_natva_ok(want, forms, p, verse):
             continue
         if p.get("irregular"):
@@ -183,6 +183,23 @@ def generation(ctx, doc, verse):
             out.append(fail("T2.4", f"the analysis generates {sorted(forms) or 'nothing'}, not '{want}'", p["id"],
                             suggested_fix="; ".join(analyses(ctx, p["iast"])[:5]) or None))
     return out
+
+
+def _amba_vocative_ok(want: str, p) -> bool:
+    """Words for 'mother' shorten the final ā in the vocative singular (7.3.107 ambārthanadyor hrasvaḥ): ambā → amba,
+    jagadambā → jagadamba. The generator gives only the general -e form (jagadambe)."""
+    m = p["morph"]
+    stem = (m.get("stem") or {}).get("iast", "")
+    return m.get("case") == "vocative" and m.get("number") == "singular" and stem.endswith("ambā") and want == stem[:-1] + "a"
+
+
+def _bhu_uvan_ok(want: str, p) -> bool:
+    """A stem ending in the root-noun bhū (raṅga-bhū, 'stage-ground') takes -uv- before vowel endings (6.4.77 with
+    6.4.85 na bhūsudhiyoḥ): -bhuvam, -bhuvā, -bhuvi. The generator declines it like vadhū (-bhūm)."""
+    stem = ((p["morph"].get("stem") or {}).get("iast", ""))
+    if not stem.endswith("bhū") or not want.startswith(stem[:-1]):
+        return False
+    return re.fullmatch(r"uv(am|ā|e|aḥ|i|au|oḥ|ām)", want[len(stem) - 1:]) is not None
 
 
 def _indefinite_ok(want: str, forms, p) -> bool:
