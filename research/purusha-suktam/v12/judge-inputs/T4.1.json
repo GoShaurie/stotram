@@ -1,0 +1,663 @@
+{
+ "check": "T4.1",
+ "rubric": "checks/judges/T4.1.md",
+ "stotram": {
+  "id": "purusha-suktam",
+  "title": {"sa": "पुरुष सूक्त", "iast": "Puruṣa Sūkta", "en": "Purusha Suktam", "hi": "पुरुष सूक्त"},
+  "sources": [
+   {
+    "id": "gretil-avs-19-6",
+    "name": "GRETIL, Atharvaveda-Saṃhitā, Śaunaka recension (avs___u.htm, romanized)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm",
+    "ancient": true
+   },
+   {
+    "id": "gretil-bhagavadgita",
+    "name": "GRETIL, Bhagavadgītā with commentary (sa_bhagavadgItA-comm, plain text)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhagavadgItA-comm.txt",
+    "ancient": true
+   },
+   {
+    "id": "gretil-bhagavata",
+    "name": "GRETIL, Bhāgavatapurāṇa (sa_bhAgavatapurANa, plain text)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhAgavatapurANa.txt",
+    "ancient": true
+   },
+   {
+    "id": "gretil-rv-aufrecht",
+    "name": "GRETIL, Ṛgveda-Saṃhitā (sa_Rgveda-edAufrecht; accented romanized text, HTML transformation of the TEI file)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm",
+    "ancient": true
+   },
+   {
+    "id": "griffith-rv-10-90",
+    "name": "English Wikisource, \"The Hymns of the Rigveda/Book 10/Hymn 90\", tr. Ralph T. H. Griffith",
+    "kind": "translation",
+    "url": "https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_90"
+   },
+   {
+    "id": "lrc-rv-metrically-restored",
+    "name": "The Rigveda: Metrically Restored Text, Book 10 (B. van Nooten and G. Holland, online edition, Linguistics Research Center, University of Texas at Austin)",
+    "kind": "text",
+    "url": "https://lrc.la.utexas.edu/books/rigveda/RV10"
+   },
+   {
+    "id": "wikisource-av-19-6",
+    "name": "Sanskrit Wikisource, अथर्ववेदः/काण्डं १९/सूक्तम् ०६ (Śaunaka)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/अथर्ववेदः/काण्डं_१९/सूक्तम्_०६",
+    "ancient": true
+   },
+   {
+    "id": "wikisource-rv-10-90-sayana",
+    "name": "Sanskrit Wikisource, ऋग्वेदः सूक्तं १०.९० (plain saṃhitā text, accented text, padapāṭha, Sāyaṇa's Vedārthaprakāśa bhāṣya)",
+    "kind": "commentary",
+    "url": "https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+    "ancient": true
+   },
+   {
+    "id": "wikisource-ta-3-12-accented",
+    "name": "Sanskrit Wikisource, तैत्तिरीय-आरण्यकम् (accented digital text of the whole Āraṇyaka)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/तैत्तिरीय-आरण्यकम्",
+    "ancient": true
+   },
+   {
+    "id": "wikisource-ta-3-12",
+    "name": "Sanskrit Wikisource, तैत्तिरीयारण्यकम्(विस्वर)/प्रपाठकः ३ (unaccented digital text)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/तैत्तिरीयारण्यकम्(विस्वर)/प्रपाठकः_३",
+    "ancient": true
+   },
+   {
+    "id": "wikisource-vs-31-uvata-mahidhara",
+    "name": "Sanskrit Wikisource, शुक्लयजुर्वेदः/अध्यायः ३१ (plain text; accented text with the commentaries of Uvaṭa, \"उ०\", and Mahīdhara, \"म०\")",
+    "kind": "commentary",
+    "url": "https://sa.wikisource.org/wiki/शुक्लयजुर्वेदः/अध्यायः_३१",
+    "ancient": true
+   },
+   {
+    "id": "mw-yad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yad' (SLP1 key: yad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yad"
+   },
+   {
+    "id": "mw-pad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pād' (SLP1 key: pAd)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pAd"
+   },
+   {
+    "id": "mw-tad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tad' (SLP1 key: tad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tad"
+   },
+   {
+    "id": "mw-idam",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'idam' (SLP1 key: idam)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=idam"
+   },
+   {
+    "id": "gretil-manusmriti",
+    "name": "GRETIL, Manusmṛti (sa_manusmRti, plain text)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_manusmRti.txt",
+    "ancient": true
+   },
+   {
+    "id": "mw-jan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'jan' (SLP1 key: jan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=jan"
+   },
+   {
+    "id": "mw-as",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'as' (SLP1 key: as)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=as"
+   },
+   {
+    "id": "mw-mukha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mukha' (SLP1 key: muKa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=muKa"
+   },
+   {
+    "id": "wisdomlib-rv-10-90-12",
+    "name": "wisdomlib.org, \"Rig Veda (translation and commentary)\", Rig Veda 10.90.12 (H. H. Wilson's English translation; Sāyaṇa in English summary; text; padapāṭha; details)",
+    "kind": "translation",
+    "url": "https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc839610.html"
+   },
+   {
+    "id": "mw-krta",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'kṛta' (SLP1 key: kfta)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=kfta"
+   },
+   {
+    "id": "mw-rajanya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'rājanya' (SLP1 key: rAjanya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=rAjanya"
+   },
+   {
+    "id": "mw-vaishya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vaiśya' (SLP1 key: vESya)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vESya"
+   },
+   {
+    "id": "mw-bahu",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bāhu' (SLP1 key: bAhu)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=bAhu"
+   },
+   {
+    "id": "mw-uru",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ūru' (SLP1 key: Uru)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Uru"
+   },
+   {
+    "id": "mw-brahmana",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'brāhmaṇa' (SLP1 key: brAhmaRa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=brAhmaRa"
+   },
+   {
+    "id": "mw-shudra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śūdra' (SLP1 key: SUdra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SUdra"
+   }
+  ]
+ },
+ "verse": {
+  "id": "v12",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "ब्राह्मणोऽस्य", "iast": "brāhmaṇo'sya"},
+     {"id": "w2", "text": "मुखमासीद्", "iast": "mukhamāsīd"},
+     {"id": "w3", "text": "बाहू", "iast": "bāhū"},
+     {"id": "w4", "text": "राजन्यः", "iast": "rājanyaḥ"},
+     {"id": "w5", "text": "कृतः", "iast": "kṛtaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2,
+    "meter_irregular": "Pāda b (bāhū rājanyaḥ kṛtaḥ) has 7 written syllables in every witness; it scans as 8 when rājanyaḥ is sounded rājaniyaḥ, as Vedic recitation allows."
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "ऊरू", "iast": "ūrū"},
+     {"id": "w7", "text": "तदस्य", "iast": "tadasya"},
+     {"id": "w8", "text": "यद्", "iast": "yad"},
+     {"id": "w9", "text": "वैश्यः", "iast": "vaiśyaḥ"},
+     {"id": "w10", "text": "पद्भ्यां", "iast": "padbhyāṃ"},
+     {"id": "w11", "text": "शूद्रो", "iast": "śūdro"},
+     {"id": "w12", "text": "अजायत", "iast": "ajāyata"}
+    ],
+    "end": "॥ १२ ॥",
+    "pada_count": 2
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "ब्राह्मणः", "iast": "brāhmaṇaḥ"}, {"sa": "अस्य", "iast": "asya"}],
+    "sandhi": [
+     {
+      "name": "utva + pūrvarūpa",
+      "rule": "aḥ + a → o'",
+      "explanation": {
+       "en": "The aḥ of brāhmaṇaḥ becomes o, and the first a of asya drops out; the sign ऽ marks where it was: brāhmaṇaḥ + asya → brāhmaṇo'sya.",
+       "hi": "ब्राह्मणः का 'अः' 'ओ' बन जाता है और अस्य का पहला 'अ' लुप्त हो जाता है; 'ऽ' चिह्न उसकी जगह बताता है: ब्राह्मणः + अस्य → ब्राह्मणोऽस्य।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "ब्राह्मणः",
+      "iast": "brāhmaṇaḥ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ब्राह्मण", "iast": "brāhmaṇa"},
+      "sense": {"dict": "mw", "headword": "brāhmaṇa", "gloss": "one who has divine knowledge"},
+      "meaning": {"en": "brāhmaṇa", "hi": "ब्राह्मण"}
+     },
+     {
+      "sa": "अस्य",
+      "iast": "asya",
+      "pos": "pronoun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+      "sense": {"dict": "mw", "headword": "idam", "gloss": "this"},
+      "meaning": {"en": "His", "hi": "उनका"}
+     }
+    ],
+    "meaning": {"en": "the brāhmaṇa (one of the four varṇas) … His, i.e. Puruṣa's", "hi": "ब्राह्मण (चार वर्णों में से एक) … उनका, अर्थात् पुरुष का"},
+    "confidence": "high",
+    "sources": ["mw-brahmana", "mw-idam", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "मुखम्", "iast": "mukham"}, {"sa": "आसीत्", "iast": "āsīt"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + b → d + b",
+      "explanation": {
+       "en": "The final t of āsīt becomes d before the voiced b of bāhū (next display word): āsīt + bāhū → āsīd bāhū.",
+       "hi": "आसीत् का अन्तिम 'त्' आगे के घोष 'ब' (बाहू) के कारण 'द्' बन जाता है: आसीत् + बाहू → आसीद् बाहू।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "मुखम्",
+      "iast": "mukham",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "मुख", "iast": "mukha"},
+      "sense": {"dict": "mw", "headword": "mukha", "gloss": "the mouth, face, countenance"},
+      "meaning": {"en": "mouth", "hi": "मुख"}
+     },
+     {
+      "sa": "आसीत्",
+      "iast": "āsīt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "formation": "laṅ, third person singular, parasmaipada",
+      "sense": {"dict": "mw", "headword": "as", "gloss": "to be"},
+      "meaning": {"en": "was", "hi": "था"}
+     }
+    ],
+    "meaning": {"en": "was the mouth", "hi": "मुख था"},
+    "confidence": "high",
+    "sources": ["mw-mukha", "mw-as", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "बाहू", "iast": "bāhū"}],
+    "components": [
+     {
+      "sa": "बाहू",
+      "iast": "bāhū",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "बाहु", "iast": "bāhu"},
+      "sense": {"dict": "mw", "headword": "bāhu", "gloss": "the arm"},
+      "meaning": {"en": "two arms", "hi": "दो भुजाएँ"}
+     }
+    ],
+    "meaning": {"en": "the two arms (of Puruṣa)", "hi": "(पुरुष की) दोनों भुजाएँ"},
+    "confidence": "high",
+    "sources": ["mw-bahu", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "राजन्यः", "iast": "rājanyaḥ"}],
+    "components": [
+     {
+      "sa": "राजन्यः",
+      "iast": "rājanyaḥ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "राजन्य", "iast": "rājanya"},
+      "sense": {"dict": "mw", "headword": "rājanya", "gloss": "a royal personage, man of the regal or military tribe"},
+      "meaning": {"en": "rājanya", "hi": "राजन्य"}
+     }
+    ],
+    "meaning": {"en": "the rājanya, i.e. the kṣatriya (one of the four varṇas)", "hi": "राजन्य, अर्थात् क्षत्रिय (चार वर्णों में से एक)"},
+    "aside": {
+     "en": "*Rājanya* also means \"kingly, royal\". It is the old name for the group later called the kṣatriya.",
+     "hi": "*राजन्य* का अर्थ \"राजसी\" भी है। जिस वर्ण को बाद में क्षत्रिय कहा गया, यह उसी का पुराना नाम है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-rajanya", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "कृतः", "iast": "kṛtaḥ"}],
+    "components": [
+     {
+      "sa": "कृतः",
+      "iast": "kṛtaḥ",
+      "pos": "participle",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "कृ", "iast": "kṛ", "gana": 8, "gloss": {"en": "to make, to do", "hi": "करना, बनाना"}},
+      "formation": "√kṛ + kta (past participle)",
+      "sense": {"dict": "mw", "headword": "kṛta", "gloss": "done, made, accomplished, performed"},
+      "meaning": {"en": "made", "hi": "बनाया गया"}
+     }
+    ],
+    "meaning": {"en": "was made", "hi": "बनाया गया"},
+    "notes": {
+     "en": "kṛtaḥ is singular and goes with rājanyaḥ, so the words say literally that the rājanya was made (to be) the two arms.",
+     "hi": "कृतः एकवचन है और राजन्यः के साथ जुड़ता है, इसलिए शब्दशः अर्थ है: राजन्य दोनों भुजाओं के रूप में बनाया गया।"
+    },
+    "confidence": "high",
+    "sources": ["mw-krta", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "ऊरू", "iast": "ūrū"}],
+    "components": [
+     {
+      "sa": "ऊरू",
+      "iast": "ūrū",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ऊरु", "iast": "ūru"},
+      "sense": {"dict": "mw", "headword": "ūru", "gloss": "the thigh, shank"},
+      "meaning": {"en": "two thighs", "hi": "दो जाँघें"}
+     }
+    ],
+    "meaning": {"en": "the two thighs (of Puruṣa)", "hi": "(पुरुष की) दोनों जाँघें"},
+    "confidence": "medium",
+    "sources": ["mw-uru", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "तत्", "iast": "tat"}, {"sa": "अस्य", "iast": "asya"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + a → d + a",
+      "explanation": {"en": "The final t of tat becomes d before the vowel a of asya: tat + asya → tadasya.", "hi": "तत् का अन्तिम 'त्' अस्य के स्वर 'अ' से पहले 'द्' बन जाता है: तत् + अस्य → तदस्य।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "तत्",
+      "iast": "tat",
+      "pos": "pronoun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+      "sense": {"dict": "mw", "headword": "tad", "gloss": "it, that, this"},
+      "meaning": {"en": "that", "hi": "वह"}
+     },
+     {
+      "sa": "अस्य",
+      "iast": "asya",
+      "pos": "pronoun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+      "sense": {"dict": "mw", "headword": "idam", "gloss": "this"},
+      "meaning": {"en": "His", "hi": "उनकी"}
+     }
+    ],
+    "meaning": {"en": "that … His, i.e. Puruṣa's", "hi": "वह … उनकी, अर्थात् पुरुष की"},
+    "notes": {
+     "en": "tat … yat ('that … which') is singular here though it points to the two thighs; the old explanation reads yat as 'which two'.",
+     "hi": "तत् … यत् ('वह … जो') यहाँ एकवचन है, यद्यपि संकेत दो जाँघों की ओर है; पुरानी व्याख्या यत् को 'जो दो' के अर्थ में लेती है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-tad", "mw-idam", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "यत्", "iast": "yat"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + v → d + v",
+      "explanation": {
+       "en": "The final t of yat becomes d before the voiced v of vaiśyaḥ (next display word): yat + vaiśyaḥ → yad vaiśyaḥ.",
+       "hi": "यत् का अन्तिम 'त्' आगे के घोष 'व' (वैश्यः) के कारण 'द्' बन जाता है: यत् + वैश्यः → यद् वैश्यः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "यत्",
+      "iast": "yat",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+      "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what, whichever, whatever"},
+      "meaning": {"en": "which", "hi": "जो"}
+     }
+    ],
+    "meaning": {"en": "which (the vaiśya is)", "hi": "जो (वैश्य है)"},
+    "confidence": "high",
+    "sources": ["mw-yad", "wikisource-rv-10-90-sayana"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "वैश्यः", "iast": "vaiśyaḥ"}],
+    "components": [
+     {
+      "sa": "वैश्यः",
+      "iast": "vaiśyaḥ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वैश्य", "iast": "vaiśya"},
+      "sense": {"dict": "mw", "headword": "vaiśya", "gloss": "a man who settles on the soil"},
+      "meaning": {"en": "vaiśya", "hi": "वैश्य"}
+     }
+    ],
+    "meaning": {"en": "the vaiśya (one of the four varṇas)", "hi": "वैश्य (चार वर्णों में से एक)"},
+    "aside": {
+     "en": "*Vaiśya* comes from *viś*; the name first points to someone who settles on the land and works it.",
+     "hi": "*वैश्य* शब्द *विश्* से बना है; यह नाम मूलतः भूमि पर बसने और उस पर काम करने वाले की ओर संकेत करता है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-vaishya", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "पद्भ्याम्", "iast": "padbhyām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {
+       "en": "The final m of padbhyām becomes ṃ before the ś of śūdraḥ (next display word): padbhyām → padbhyāṃ.",
+       "hi": "पद्भ्याम् का अन्तिम 'म्' आगे के 'श' (शूद्रः) से पहले अनुस्वार बन जाता है: पद्भ्याम् → पद्भ्यां।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पद्भ्याम्",
+      "iast": "padbhyām",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पद्", "iast": "pad"},
+      "sense": {"dict": "mw", "headword": "pad", "gloss": "a foot"},
+      "meaning": {"en": "from two feet", "hi": "दो पैरों से"}
+     }
+    ],
+    "meaning": {"en": "from the two feet (of Puruṣa)", "hi": "(पुरुष के) दोनों पैरों से"},
+    "confidence": "high",
+    "sources": ["mw-pad", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w11": {
+    "padaccheda": [{"sa": "शूद्रः", "iast": "śūdraḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + a → o + a",
+      "explanation": {
+       "en": "The final aḥ of śūdraḥ becomes o before ajāyata (next display word). The a of ajāyata would usually drop after this o, but the Veda keeps it here: śūdraḥ + ajāyata → śūdro ajāyata.",
+       "hi": "शूद्रः का अन्तिम 'अः' आगे के अजायत से पहले 'ओ' बन जाता है। इस 'ओ' के बाद अजायत का 'अ' प्रायः लुप्त होता है, पर वेद में यहाँ वह बना रहता है: शूद्रः + अजायत → शूद्रो अजायत।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "शूद्रः",
+      "iast": "śūdraḥ",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "शूद्र", "iast": "śūdra"},
+      "sense": {"dict": "mw", "headword": "śūdra", "gloss": "a Śūdra"},
+      "meaning": {"en": "śūdra", "hi": "शूद्र"}
+     }
+    ],
+    "meaning": {"en": "the śūdra (one of the four varṇas)", "hi": "शूद्र (चार वर्णों में से एक)"},
+    "confidence": "high",
+    "sources": ["mw-shudra", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w12": {
+    "padaccheda": [{"sa": "अजायत", "iast": "ajāyata"}],
+    "components": [
+     {
+      "sa": "अजायत",
+      "iast": "ajāyata",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "उत्पन्न होना"}},
+      "formation": "laṅ (past), 3rd person singular",
+      "sense": {"dict": "mw", "headword": "jan", "gloss": "to be born or produced"},
+      "meaning": {"en": "was born", "hi": "उत्पन्न हुआ"}
+     }
+    ],
+    "meaning": {"en": "was born", "hi": "उत्पन्न हुआ"},
+    "confidence": "high",
+    "sources": ["mw-jan", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "ब्राह्मणः",
+    "iast": "brāhmaṇaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "ब्राह्मण", "iast": "brāhmaṇa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p4"
+   },
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "अस्य",
+    "iast": "asya",
+    "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p3"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "मुखम्",
+    "iast": "mukham",
+    "morph": {"type": "subanta", "stem": {"sa": "मुख", "iast": "mukha"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p1"
+   },
+   {
+    "id": "p4",
+    "words": ["w2"],
+    "sa": "आसीत्",
+    "iast": "āsīt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p5",
+    "words": ["w3"],
+    "sa": "बाहू",
+    "iast": "bāhū",
+    "morph": {"type": "subanta", "stem": {"sa": "बाहु", "iast": "bāhu"}, "gender": "masculine", "case": "nominative", "number": "dual"},
+    "role": "samānādhikaraṇa",
+    "head": "p6"
+   },
+   {
+    "id": "p6",
+    "words": ["w4"],
+    "sa": "राजन्यः",
+    "iast": "rājanyaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "राजन्य", "iast": "rājanya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "karma",
+    "head": "p7"
+   },
+   {
+    "id": "p7",
+    "words": ["w5"],
+    "sa": "कृतः",
+    "iast": "kṛtaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "कृत", "iast": "kṛta"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "कृ", "iast": "kṛ", "gana": 8}, "prefixes": [], "suffix": "kta"}
+    },
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "ऊरू",
+    "iast": "ūrū",
+    "morph": {"type": "subanta", "stem": {"sa": "ऊरु", "iast": "ūru"}, "gender": "masculine", "case": "nominative", "number": "dual"},
+    "role": "kartā",
+    "head": "x1"
+   },
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "तत्",
+    "iast": "tat",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p8"
+   },
+   {
+    "id": "p10",
+    "words": ["w7"],
+    "sa": "अस्य",
+    "iast": "asya",
+    "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p8"
+   },
+   {
+    "id": "p11",
+    "words": ["w8"],
+    "sa": "यत्",
+    "iast": "yat",
+    "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p12"
+   },
+   {
+    "id": "p12",
+    "words": ["w9"],
+    "sa": "वैश्यः",
+    "iast": "vaiśyaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वैश्य", "iast": "vaiśya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2"
+   },
+   {
+    "id": "p13",
+    "words": ["w10"],
+    "sa": "पद्भ्याम्",
+    "iast": "padbhyām",
+    "morph": {"type": "subanta", "stem": {"sa": "पद्", "iast": "pad"}, "gender": "masculine", "case": "ablative", "number": "dual"},
+    "role": "apādāna",
+    "head": "p15"
+   },
+   {
+    "id": "p14",
+    "words": ["w11"],
+    "sa": "शूद्रः",
+    "iast": "śūdraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "शूद्र", "iast": "śūdra"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p15"
+   },
+   {
+    "id": "p15",
+    "words": ["w12"],
+    "sa": "अजायत",
+    "iast": "ajāyata",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "जन्", "iast": "jan", "gana": 4}, "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   }
+  ],
+  "compounds": {}
+ }
+}

@@ -1,0 +1,423 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "purusha-suktam", "title": {"sa": "पुरुष सूक्त", "iast": "Puruṣa Sūkta", "en": "Purusha Suktam", "hi": "पुरुष सूक्त"}},
+ "verse": {
+  "id": "v6",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "यत्", "iast": "yat"},
+     {"id": "w2", "text": "पुरुषेण", "iast": "puruṣeṇa"},
+     {"id": "w3", "text": "हविषा", "iast": "haviṣā"},
+     {"id": "w4", "text": "देवा", "iast": "devā"},
+     {"id": "w5", "text": "यज्ञमतन्वत", "iast": "yajñamatanvata"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "वसन्तो", "iast": "vasanto"},
+     {"id": "w7", "text": "अस्यासीदाज्यं", "iast": "asyāsīdājyaṃ"},
+     {"id": "w8", "text": "ग्रीष्म", "iast": "grīṣma"},
+     {"id": "w9", "text": "इध्मः", "iast": "idhmaḥ"},
+     {"id": "w10", "text": "शरद्धविः", "iast": "śaraddhaviḥ"}
+    ],
+    "end": "॥ ६ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [{"id": "x1", "sa": "तदा", "iast": "tadā", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p9", "meaning": {"en": "then", "hi": "तब"}}],
+  "anvaya": ["p1", "p4", "p2", "p3", "p5", "p6", "x1", "p7", "p8", "p10", "p9", "p11", "p12", "p13", "p14"],
+  "compounds": {},
+  "padas": [
+   {"id": "p1", "words": ["w1"], "sa": "यत्", "iast": "yat", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p6"},
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "पुरुषेण",
+    "iast": "puruṣeṇa",
+    "morph": {"type": "subanta", "stem": {"sa": "पुरुष", "iast": "puruṣa"}, "gender": "masculine", "case": "instrumental", "number": "singular"},
+    "role": "karaṇa",
+    "head": "p6"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "हविषा",
+    "iast": "haviṣā",
+    "morph": {"type": "subanta", "stem": {"sa": "हविस्", "iast": "havis"}, "gender": "neuter", "case": "instrumental", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p2"
+   },
+   {
+    "id": "p4",
+    "words": ["w4"],
+    "sa": "देवाः",
+    "iast": "devāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "देव", "iast": "deva"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "kartā",
+    "head": "p6"
+   },
+   {
+    "id": "p5",
+    "words": ["w5"],
+    "sa": "यज्ञम्",
+    "iast": "yajñam",
+    "morph": {"type": "subanta", "stem": {"sa": "यज्ञ", "iast": "yajña"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p6"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "अतन्वत",
+    "iast": "atanvata",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "तन्", "iast": "tan", "gana": 8}, "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "वसन्तः",
+    "iast": "vasantaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वसन्त", "iast": "vasanta"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p9"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "अस्य",
+    "iast": "asya",
+    "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p10"
+   },
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "आसीत्",
+    "iast": "āsīt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p10",
+    "words": ["w7"],
+    "sa": "आज्यम्",
+    "iast": "ājyam",
+    "morph": {"type": "subanta", "stem": {"sa": "आज्य", "iast": "ājya"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p7"
+   },
+   {
+    "id": "p11",
+    "words": ["w8"],
+    "sa": "ग्रीष्मः",
+    "iast": "grīṣmaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "ग्रीष्म", "iast": "grīṣma"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p9"
+   },
+   {
+    "id": "p12",
+    "words": ["w9"],
+    "sa": "इध्मः",
+    "iast": "idhmaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "इध्म", "iast": "idhma"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p11"
+   },
+   {
+    "id": "p13",
+    "words": ["w10"],
+    "sa": "शरत्",
+    "iast": "śarat",
+    "morph": {"type": "subanta", "stem": {"sa": "शरद्", "iast": "śarad"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p9"
+   },
+   {
+    "id": "p14",
+    "words": ["w10"],
+    "sa": "हविः",
+    "iast": "haviḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "हविस्", "iast": "havis"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p13"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "यत्", "iast": "yat"}],
+    "components": [
+     {
+      "sa": "यद्",
+      "iast": "yad",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"},
+      "sense": {"dict": "mw", "headword": "yad", "gloss": "when"},
+      "meaning": {"en": "when", "hi": "जब"}
+     }
+    ],
+    "meaning": {"en": "when", "hi": "जब"},
+    "confidence": "high",
+    "sources": ["mw-yad", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-6"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "पुरुषेण", "iast": "puruṣeṇa"}],
+    "components": [
+     {
+      "sa": "पुरुष",
+      "iast": "puruṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"},
+      "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "the primaeval man as the soul and original source of the universe"},
+      "meaning": {"en": "Person", "hi": "पुरुष"}
+     }
+    ],
+    "meaning": {"en": "with Puruṣa, the cosmic Person", "hi": "विराट् पुरुष से"},
+    "epithet": true,
+    "confidence": "medium",
+    "sources": ["mw-purusha", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-6"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "हविषा", "iast": "haviṣā"}],
+    "components": [
+     {
+      "sa": "हविस्",
+      "iast": "havis",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "हविस्", "iast": "havis"},
+      "sense": {"dict": "mw", "headword": "havis", "gloss": "an oblation or burnt offering"},
+      "meaning": {"en": "offering", "hi": "हवि"}
+     }
+    ],
+    "meaning": {"en": "as the offering, i.e. Puruṣa Himself", "hi": "हवि के रूप में, अर्थात् स्वयं पुरुष"},
+    "confidence": "medium",
+    "sources": ["mw-havis", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "देवाः", "iast": "devāḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-lopa",
+      "rule": "āḥ + y → ā y",
+      "explanation": {
+       "en": "After ā the final ḥ drops before the y of yajñam (next word): devāḥ + yajñam → devā yajñam.",
+       "hi": "'आ' के बाद का विसर्ग आगे के 'य' (यज्ञम्) से पहले लुप्त हो जाता है: देवाः + यज्ञम् → देवा यज्ञम्।"
+      }
+     }
+    ],
+    "meaning": {"en": "the gods", "hi": "देवताओं ने"},
+    "confidence": "high",
+    "sources": ["mw-deva", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-6"],
+    "same_as": "nasadiya-sukta/v6/w14"
+   },
+   "w5": {
+    "padaccheda": [{"sa": "यज्ञम्", "iast": "yajñam"}, {"sa": "अतन्वत", "iast": "atanvata"}],
+    "components": [
+     {
+      "sa": "यज्ञ",
+      "iast": "yajña",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यज्", "iast": "yaj", "gana": 1, "gloss": {"en": "to worship, to sacrifice", "hi": "पूजा करना, यज्ञ करना"}},
+      "formation": "√yaj + naṅ (action noun)",
+      "sense": {"dict": "mw", "headword": "yajña", "gloss": "act of worship or devotion, offering, oblation, sacrifice"},
+      "meaning": {"en": "sacrifice", "hi": "यज्ञ"}
+     },
+     {
+      "sa": "अतन्वत",
+      "iast": "atanvata",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "तन्", "iast": "tan", "gana": 8, "gloss": {"en": "to stretch, to spread; to perform (a rite)", "hi": "फैलाना, तानना; (यज्ञ) करना"}},
+      "formation": "laṅ, third person plural, ātmanepada",
+      "sense": {"dict": "mw", "headword": "tan", "gloss": "to accomplish, perform (a ceremony)"},
+      "meaning": {"en": "carried out", "hi": "किया"}
+     }
+    ],
+    "meaning": {"en": "carried out the sacrifice", "hi": "यज्ञ किया"},
+    "literal": {"en": "stretched out the sacrifice", "hi": "यज्ञ को फैलाया"},
+    "aside": {
+     "en": "The word for \"carried out\" really means \"stretched out\". The same word is used for stretching a cord and for weaving, so a sacrifice is something you spread out, like cloth on a loom.",
+     "hi": "\"किया\" के लिए आया शब्द असल में \"फैलाया, ताना\" कहता है। डोरी तानने और कपड़ा बुनने के लिए भी यही शब्द है, मानो यज्ञ भी करघे पर ताने की तरह फैलाया जाता हो।"
+    },
+    "confidence": "high",
+    "sources": ["mw-yajna", "mw-tan", "wikisource-rv-10-90-sayana", "wikisource-vs-31-uvata-mahidhara"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "वसन्तः", "iast": "vasantaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-utva",
+      "rule": "aḥ + a → o a",
+      "explanation": {
+       "en": "The final aḥ becomes o before the a of asya (next word). The Ṛgveda keeps that a instead of dropping it, which gives the line its full count: vasantaḥ + asya → vasanto asya.",
+       "hi": "अन्त का 'अः' आगे के 'अ' (अस्य) से पहले 'ओ' बन जाता है। ऋग्वेद में यह 'अ' लुप्त नहीं होता, जिससे चरण के अक्षर पूरे रहते हैं: वसन्तः + अस्य → वसन्तो अस्य।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "वसन्त",
+      "iast": "vasanta",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वसन्त", "iast": "vasanta"},
+      "sense": {"dict": "mw", "headword": "vasanta", "gloss": "spring"},
+      "meaning": {"en": "spring", "hi": "वसन्त"}
+     }
+    ],
+    "meaning": {"en": "spring", "hi": "वसन्त ऋतु"},
+    "confidence": "high",
+    "sources": ["mw-vasanta", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-6"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "अस्य", "iast": "asya"}, {"sa": "आसीत्", "iast": "āsīt"}, {"sa": "आज्यम्", "iast": "ājyam"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + ā → ā",
+      "explanation": {"en": "The final a of asya and the first ā of āsīt merge into one ā: asya + āsīt → asyāsīt.", "hi": "अस्य का अन्तिम 'अ' और आसीत् का पहला 'आ' मिलकर एक 'आ' बनते हैं: अस्य + आसीत् → अस्यासीत्।"}
+     },
+     {
+      "name": "jaśtva",
+      "rule": "t + ā → d + ā",
+      "explanation": {"en": "The final t of āsīt becomes d before the vowel of ājyam: āsīt + ājyam → āsīdājyam.", "hi": "आसीत् का अन्तिम 'त्' आगे के स्वर (आज्यम्) से पहले 'द्' बन जाता है: आसीत् + आज्यम् → आसीदाज्यम्।"}
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + g → ṃ + g",
+      "explanation": {
+       "en": "The final m of ājyam becomes ṃ before the g of grīṣma (next word): ājyam + grīṣma → ājyaṃ grīṣma.",
+       "hi": "आज्यम् का अन्तिम 'म्' आगे के 'ग' (ग्रीष्म) से पहले अनुस्वार बन जाता है: आज्यम् + ग्रीष्म → आज्यं ग्रीष्म।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "इदम्",
+      "iast": "idam",
+      "pos": "pronoun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+      "sense": {"dict": "mw", "headword": "idam", "gloss": "this"},
+      "meaning": {"en": "its", "hi": "उसका"}
+     },
+     {
+      "sa": "आसीत्",
+      "iast": "āsīt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "formation": "laṅ, third person singular, parasmaipada",
+      "sense": {"dict": "mw", "headword": "as", "gloss": "to be"},
+      "meaning": {"en": "was", "hi": "था"}
+     },
+     {
+      "sa": "आज्य",
+      "iast": "ājya",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "आज्य", "iast": "ājya"},
+      "sense": {"dict": "mw", "headword": "ājya", "gloss": "melted or clarified butter"},
+      "meaning": {"en": "ghee", "hi": "घी"}
+     }
+    ],
+    "meaning": {"en": "was its ghee, i.e. the ghee of that sacrifice", "hi": "उसका, अर्थात् उस यज्ञ का, घी था"},
+    "confidence": "high",
+    "sources": ["mw-idam", "mw-as", "mw-ajya", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-6"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "ग्रीष्मः", "iast": "grīṣmaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-lopa",
+      "rule": "aḥ + i → a i",
+      "explanation": {
+       "en": "The final ḥ drops before the i of idhmaḥ (next word), and the two vowels stay apart: grīṣmaḥ + idhmaḥ → grīṣma idhmaḥ.",
+       "hi": "अन्तिम विसर्ग आगे के 'इ' (इध्मः) से पहले लुप्त हो जाता है और दोनों स्वर अलग रहते हैं: ग्रीष्मः + इध्मः → ग्रीष्म इध्मः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "ग्रीष्म",
+      "iast": "grīṣma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "ग्रीष्म", "iast": "grīṣma"},
+      "sense": {"dict": "mw", "headword": "grīṣma", "gloss": "the summer, hot season"},
+      "meaning": {"en": "summer", "hi": "ग्रीष्म"}
+     }
+    ],
+    "meaning": {"en": "summer", "hi": "ग्रीष्म ऋतु"},
+    "confidence": "high",
+    "sources": ["mw-grishma", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "इध्मः", "iast": "idhmaḥ"}],
+    "components": [
+     {
+      "sa": "इध्म",
+      "iast": "idhma",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "इध्म", "iast": "idhma"},
+      "sense": {"dict": "mw", "headword": "idhma", "gloss": "fuel as used for the sacred fire"},
+      "meaning": {"en": "firewood", "hi": "ईंधन"}
+     }
+    ],
+    "meaning": {"en": "the firewood of the sacrifice", "hi": "यज्ञ की आग का ईंधन"},
+    "confidence": "high",
+    "sources": ["mw-idhma", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "शरत्", "iast": "śarat"}, {"sa": "हविः", "iast": "haviḥ"}],
+    "sandhi": [
+     {
+      "name": "jaśtva, pūrvasavarṇa",
+      "rule": "t + h → d + dh",
+      "explanation": {
+       "en": "The final t of śarat becomes d before h, and the h then changes to dh to match it: śarat + haviḥ → śaraddhaviḥ.",
+       "hi": "शरत् का अन्तिम 'त्' आगे के 'ह' से पहले 'द्' बनता है, और उसके मेल से 'ह' भी 'ध' हो जाता है: शरत् + हविः → शरद्धविः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "शरद्",
+      "iast": "śarad",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "शरद्", "iast": "śarad"},
+      "sense": {"dict": "mw", "headword": "śarad", "gloss": "autumn"},
+      "meaning": {"en": "autumn", "hi": "शरद्"}
+     },
+     {
+      "sa": "हविस्",
+      "iast": "havis",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "हविस्", "iast": "havis"},
+      "sense": {"dict": "mw", "headword": "havis", "gloss": "an oblation or burnt offering"},
+      "meaning": {"en": "offering", "hi": "हवि"}
+     }
+    ],
+    "meaning": {"en": "autumn was the offering", "hi": "शरद् ऋतु हवि थी"},
+    "aside": {
+     "en": "Puruṣa is the offering, and so is autumn? Tradition explains it in two steps: first Puruṣa is the offering as a whole, then the seasons become its separate parts: ghee, wood and food.",
+     "hi": "हवि पुरुष हैं, और शरद् भी? परम्परा इसे दो चरणों में समझाती है: पहले पुरुष ही पूरी हवि माने गए, फिर ऋतुएँ उसके अलग-अलग भाग बनीं: घी, ईंधन और अन्न।"
+    },
+    "confidence": "high",
+    "sources": ["mw-sharad", "mw-havis", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-6"]
+   }
+  }
+ }
+}

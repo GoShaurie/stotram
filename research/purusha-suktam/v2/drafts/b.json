@@ -1,0 +1,295 @@
+{
+ "id": "v2",
+ "number": 2,
+ "kind": "verse",
+ "_new_concepts": {
+  "cosmic-person": {"name": {"en": "The cosmic Person", "hi": "विराट् पुरुष"}, "description": {"en": "Puruṣa, the one Person who is everything that exists, has existed and will exist.", "hi": "पुरुष, वे एक जो सब कुछ हैं: जो है, जो हो चुका और जो होने वाला है।"}},
+  "cosmos-as-body": {"name": {"en": "The cosmos as one body", "hi": "जगत् एक शरीर"}, "description": {"en": "The whole world and all its living beings seen as the limbs of one Person.", "hi": "सारा जगत् और सभी प्राणी एक ही पुरुष के अंगों के रूप में।"}}
+ },
+ "concepts": ["cosmic-person", "cosmos-as-body"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "पुरुष", "iast": "puruṣa"},
+    {"id": "w2", "text": "एवेदं", "iast": "evedaṃ"},
+    {"id": "w3", "text": "सर्वं", "iast": "sarvaṃ"},
+    {"id": "w4", "text": "यद्", "iast": "yad"},
+    {"id": "w5", "text": "भूतं", "iast": "bhūtaṃ"},
+    {"id": "w6", "text": "यच्च", "iast": "yacca"},
+    {"id": "w7", "text": "भव्यम्", "iast": "bhavyam"}
+   ],
+   "end": "।",
+   "pada_count": 2,
+   "meter_irregular": "Pāda b (yad bhūtaṃ yac ca bhavyam) has 7 written syllables in every witness; it scans as 8 when bhavyam is sounded bhaviyam, as Vedic recitation allows."
+  },
+  {
+   "words": [
+    {"id": "w8", "text": "उतामृतत्वस्येशानो", "iast": "utāmṛtatvasyeśāno"},
+    {"id": "w9", "text": "यदन्नेनातिरोहति", "iast": "yadannenātirohati"}
+   ],
+   "end": "॥ २ ॥",
+   "pada_count": 2
+  }
+ ],
+ "compounds": {},
+ "padas": [
+  {"id": "p1", "words": ["w1"], "sa": "पुरुषः", "iast": "puruṣaḥ", "morph": {"type": "subanta", "stem": {"sa": "पुरुष", "iast": "puruṣa"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "kartā", "head": "x1"},
+  {"id": "p2", "words": ["w2"], "sa": "एव", "iast": "eva", "morph": {"type": "avyaya"}, "role": "nipāta", "head": "p1"},
+  {"id": "p3", "words": ["w2"], "sa": "इदम्", "iast": "idam", "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "neuter", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "p1"},
+  {"id": "p4", "words": ["w3"], "sa": "सर्वम्", "iast": "sarvam", "morph": {"type": "subanta", "stem": {"sa": "सर्व", "iast": "sarva"}, "gender": "neuter", "case": "nominative", "number": "singular"}, "role": "viśeṣaṇa", "head": "p3"},
+  {"id": "p5", "words": ["w4"], "sa": "यत्", "iast": "yat", "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "neuter", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "p3"},
+  {"id": "p6", "words": ["w5"], "sa": "भूतम्", "iast": "bhūtam", "morph": {"type": "subanta", "stem": {"sa": "भूत", "iast": "bhūta"}, "gender": "neuter", "case": "nominative", "number": "singular", "krt": {"dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": [], "suffix": "kta"}}, "role": "viśeṣaṇa", "head": "p5"},
+  {"id": "p7", "words": ["w6"], "sa": "यत्", "iast": "yat", "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "neuter", "case": "nominative", "number": "singular"}, "role": "samānādhikaraṇa", "head": "p3"},
+  {"id": "p8", "words": ["w6"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": "p7"},
+  {"id": "p9", "words": ["w7"], "sa": "भव्यम्", "iast": "bhavyam", "morph": {"type": "subanta", "stem": {"sa": "भव्य", "iast": "bhavya"}, "gender": "neuter", "case": "nominative", "number": "singular", "krt": {"dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "prefixes": [], "suffix": "yat"}}, "role": "viśeṣaṇa", "head": "p7"},
+  {"id": "p10", "words": ["w8"], "sa": "उत", "iast": "uta", "morph": {"type": "avyaya"}, "role": "nipāta", "head": "x3"},
+  {"id": "p11", "words": ["w8"], "sa": "अमृतत्वस्य", "iast": "amṛtatvasya", "morph": {"type": "subanta", "stem": {"sa": "अमृतत्व", "iast": "amṛtatva"}, "gender": "neuter", "case": "genitive", "number": "singular"}, "role": "sambandha", "head": "p12"},
+  {"id": "p12", "words": ["w8"], "sa": "ईशानः", "iast": "īśānaḥ", "morph": {"type": "subanta", "stem": {"sa": "ईशान", "iast": "īśāna"}, "gender": "masculine", "case": "nominative", "number": "singular", "krt": {"dhatu": {"sa": "ईश्", "iast": "īś", "gana": 2}, "prefixes": [], "suffix": "śānac"}}, "role": "samānādhikaraṇa", "head": "x2"},
+  {"id": "p13", "words": ["w9"], "sa": "यत्", "iast": "yat", "morph": {"type": "avyaya"}, "role": "nipāta", "head": "p15"},
+  {"id": "p14", "words": ["w9"], "sa": "अन्नेन", "iast": "annena", "morph": {"type": "subanta", "stem": {"sa": "अन्न", "iast": "anna"}, "gender": "neuter", "case": "instrumental", "number": "singular"}, "role": "karaṇa", "head": "p15"},
+  {"id": "p15", "words": ["w9"], "sa": "अतिरोहति", "iast": "atirohati", "morph": {"type": "tinanta", "dhatu": {"sa": "रुह्", "iast": "ruh", "gana": 1}, "prefixes": ["ati"], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"}, "role": "kriyā", "head": null}
+ ],
+ "adhyahara": [
+  {"id": "x1", "sa": "अस्ति", "iast": "asti", "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"}, "role": "kriyā", "head": null, "meaning": {"en": "is", "hi": "हैं"}},
+  {"id": "x2", "sa": "सः", "iast": "saḥ", "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"}, "role": "kartā", "head": "x3", "meaning": {"en": "He, i.e. Puruṣa", "hi": "वे, अर्थात् पुरुष"}},
+  {"id": "x3", "sa": "अस्ति", "iast": "asti", "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"}, "role": "kriyā", "head": null, "meaning": {"en": "is", "hi": "हैं"}}
+ ],
+ "anvaya": ["p1", "p2", "p3", "p4", "x1", "p5", "p6", "p7", "p8", "p9", "p10", "x2", "p11", "p12", "x3", "p13", "p14", "p15"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "Puruṣa, the cosmic Person,"},
+     {"refs": ["x1"], "text": "is"},
+     {"refs": ["w2"], "text": "indeed"},
+     {"refs": ["w3"], "text": "all"},
+     {"refs": ["w2"], "text": "this,"},
+     {"refs": ["w4"], "text": "whatever"},
+     {"refs": ["w5"], "text": "has been"},
+     {"refs": ["w6"], "text": "and whatever"},
+     {"refs": ["w7"], "text": "is yet to be;"}
+    ],
+    [
+     {"refs": ["w8"], "text": "and"},
+     {"refs": ["x2"], "text": "He"},
+     {"refs": ["x3"], "text": "is"},
+     {"refs": ["w8"], "text": "the lord of immortality,"},
+     {"refs": ["w9"], "text": "since by food"},
+     {"refs": ["x2"], "text": "He"},
+     {"refs": ["w9"], "text": "rises beyond."}
+    ]
+   ],
+   "bhavartha": "Everything here is Puruṣa, the cosmic Person. All that has already been is Him, and all that is still to come is Him too. Immortality too is His to rule, since by food He rises beyond."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "विराट् पुरुष"},
+     {"refs": ["w2"], "text": "ही यह"},
+     {"refs": ["w3"], "text": "सब कुछ"},
+     {"refs": ["x1"], "text": "हैं,"},
+     {"refs": ["w4"], "text": "जो"},
+     {"refs": ["w5"], "text": "हो चुका है"},
+     {"refs": ["w6"], "text": "और जो"},
+     {"refs": ["w7"], "text": "होने वाला है;"}
+    ],
+    [
+     {"refs": ["w8"], "text": "और"},
+     {"refs": ["x2"], "text": "वे"},
+     {"refs": ["w8"], "text": "अमरता के स्वामी"},
+     {"refs": ["x3"], "text": "हैं,"},
+     {"refs": ["w9"], "text": "क्योंकि अन्न के द्वारा"},
+     {"refs": ["x2"], "text": "वे"},
+     {"refs": ["w9"], "text": "परे उठ जाते हैं।"}
+    ]
+   ],
+   "bhavartha": "यहाँ जो कुछ है, सब विराट् पुरुष ही हैं। जो बीत चुका, वह भी वही हैं, और जो आगे होने वाला है, वह भी वही हैं। वे अमरता के भी स्वामी हैं, क्योंकि अन्न के द्वारा वे परे उठ जाते हैं।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2", "w3"],
+   "kind": "theology",
+   "body": {
+    "en": "Look around: \"all this\" is whatever lies before you, and it is Him. These few words travelled far. The Śvetāśvatara Upaniṣad repeats this whole mantra. The Muṇḍaka Upaniṣad opens a verse the same way, \"Puruṣa alone is all this\", and then brings it close: whoever knows Him, hidden in the cave, scatters the knot of ignorance right here. The One who is everything outside is also the secret within reach.",
+    "hi": "अपने चारों ओर देखिए: \"यह सब\" वही है जो सामने फैला है, और वह सब पुरुष ही हैं। ये थोड़े-से शब्द दूर तक गए। श्वेताश्वतर उपनिषद् इस पूरे मन्त्र को दोहराता है। मुण्डक उपनिषद् का एक मन्त्र भी ऐसे ही खुलता है, \"पुरुष ही यह सब हैं\", और फिर बात को पास ले आता है: जो गुफा में छिपे उन पुरुष को जान लेता है, वह यहीं अज्ञान की गाँठ को बिखेर देता है। जो बाहर सब कुछ हैं, वही पहुँच के भीतर छिपा रहस्य भी हैं।"
+   },
+   "citations": [
+    {"source": "gretil-svetasvatara", "locator": "Śvetāśvatara Upaniṣad 3.15", "quote": "puruṣa evedaṃ sarvaṃ yad bhūtaṃ yac ca bhavyam"},
+    {"source": "wikisource-mundaka", "locator": "Muṇḍaka Upaniṣad 2.1.10", "quote": "पुरुष एवेदं विश्वं कर्म तपो ब्रह्म परामृतम्"},
+    {"source": "wikisource-mundaka", "locator": "Muṇḍaka Upaniṣad 2.1.10", "quote": "सोऽविद्याग्रन्थिं विकिरतीह सोम्य"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "a2",
+   "refs": ["w4", "w5", "w6", "w7"],
+   "kind": "theology",
+   "body": {
+    "en": "Now the Person fills time as well as space. Picture every creature alive today as a limb of one vast body. Tradition holds that it was just so in the ages that are gone, and will be so in the ages to come: the bodies change, but they are always His limbs. Yesterday has not fallen away from Him, and tomorrow is not waiting somewhere outside Him.",
+    "hi": "अब पुरुष केवल स्थान में नहीं, समय में भी व्याप्त हैं। कल्पना कीजिए कि आज जीवित हर प्राणी एक ही विशाल शरीर का अंग है। परम्परा मानती है कि बीते कल्पों में भी ऐसा ही था और आने वाले कल्पों में भी ऐसा ही होगा: शरीर बदलते रहते हैं, पर वे सदा उन्हीं के अंग हैं। बीता हुआ कल उनसे छूट नहीं गया, और आने वाला कल उनसे बाहर कहीं प्रतीक्षा नहीं कर रहा।"
+   },
+   "citations": [
+    {"source": "wikisource-rv-10-90-sayana", "locator": "RV 10.90.2, Sāyaṇa", "quote": "यथास्मिन् कल्पे वर्तमानाः प्राणिदेहाः सर्वेऽपि विराट्पुरुषस्यावयवाः तथैवातीतागामिनोरपि कल्पयोर्द्रष्टव्यमित्यभिप्रायः"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a3",
+   "refs": ["w8"],
+   "kind": "variant",
+   "body": {
+    "en": "This line is also found as *utāmṛtatvasyeśvaro yad anyenābhavat saha*. The first half hardly changes: He is still the lord of immortality. But the ending turns a corner. Instead of rising beyond \"by food\" (*annena*), it speaks of coming to be together \"with another\" (*anyena*). Two small words that sound almost alike, and the picture shifts from food and growth to companionship.",
+    "hi": "यह पंक्ति *उतामृतत्वस्येश्वरो यदन्येनाभवत्सह* रूप में भी मिलती है। पहला भाग लगभग वही रहता है: वे अब भी अमरता के स्वामी हैं। पर अन्त में अर्थ मुड़ जाता है। \"अन्न के द्वारा\" (*अन्नेन*) परे उठने के बदले वहाँ \"किसी दूसरे के साथ\" (*अन्येन*) होने की बात है। दो छोटे शब्द सुनने में लगभग एक-से हैं, पर चित्र अन्न और बढ़ने से हटकर साथ होने का बन जाता है।"
+   },
+   "citations": [
+    {"source": "wikisource-av-19-6", "locator": "AV (Śaunaka) 19.6.4", "quote": "उतामृतत्वस्येश्वरो यदन्येनाभवत्सह"},
+    {"source": "gretil-avs-19-6", "locator": "AVŚ 19.6.4", "quote": "utāmṛtatvasyeśvaro yad anyenābhavat saha"},
+    {"source": "wikisource-rv-10-90-sayana", "locator": "RV 10.90.2, saṃhitā text", "quote": "उतामृतत्वस्येशानो यदन्नेनातिरोहति"},
+    {"source": "gretil-rv-aufrecht", "locator": "RV 10.90.2", "quote": "u̱tāmṛ̍ta̱tvasyeśā̍no̱ yad anne̍nāti̱roha̍ti"},
+    {"source": "wisdomlib-rv-10-90-2", "locator": "Rig Veda 10.90.2, text", "quote": "utāmṛtatvasyeśāno yad annenātirohati"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a4",
+   "refs": ["w9"],
+   "kind": "theology",
+   "body": {
+    "en": "What has food to do with the lord of immortality? Tradition holds that Puruṣa steps out of His own hidden state and becomes the world we see, so that living beings have their food and meet the fruits of their deeds. The world is a form He takes on, not all that He is.\n\nThe Bhāgavata Purāṇa turns the picture round: He is lord of the deathless and fearless because He has passed beyond mortal food.",
+    "hi": "अमरता के स्वामी का अन्न से क्या सम्बन्ध? परम्परा मानती है कि पुरुष अपनी छिपी हुई अवस्था से निकलकर यह दिखाई देने वाला जगत् बन जाते हैं, ताकि प्राणियों को अन्न मिले और वे अपने कर्मों का फल भोगें। जगत् उनका धारण किया हुआ रूप है, उनका पूरा स्वरूप नहीं।\n\nभागवत पुराण इसी चित्र को दूसरी ओर से दिखाता है: वे अमृत और अभय के स्वामी हैं, क्योंकि वे मरणशील अन्न के पार जा चुके हैं।"
+   },
+   "citations": [
+    {"source": "wikisource-rv-10-90-sayana", "locator": "RV 10.90.2, Sāyaṇa", "quote": "स्वकीयां कारणावस्थामतिक्रम्य परिदृश्यमानां जगदवस्थां प्राप्नोति"},
+    {"source": "wikisource-rv-10-90-sayana", "locator": "RV 10.90.2, Sāyaṇa", "quote": "प्राणिनां कर्मफलभोगाय जगदवस्थास्वीकारान्नेदं तस्य वस्तुत्वमित्यर्थः"},
+    {"source": "gretil-bhagavata", "locator": "Bhāgavata Purāṇa 2.6.17", "quote": "so 'mṛtasyābhayasyeśo martyam annaṃ yadatyagāt"}
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "पुरुषः", "iast": "puruṣaḥ"}],
+   "sandhi": [
+    {"name": "visarga-lopa", "rule": "aḥ + e → a e", "explanation": {"en": "The final ḥ of puruṣaḥ drops before the e of eva (next display word): puruṣaḥ + eva → puruṣa eva.", "hi": "पुरुषः का विसर्ग आगे के 'ए' (एव) के कारण लुप्त हो जाता है: पुरुषः + एव → पुरुष एव।"}}
+   ],
+   "components": [
+    {"sa": "पुरुष", "iast": "puruṣa", "pos": "noun", "gender": "masculine", "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"}, "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "the primaeval man as the soul and original source of the universe"}, "meaning": {"en": "Person", "hi": "पुरुष"}}
+   ],
+   "meaning": {"en": "Puruṣa, the cosmic Person", "hi": "विराट् पुरुष"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-purusha", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-2"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "एव", "iast": "eva"}, {"sa": "इदम्", "iast": "idam"}],
+   "sandhi": [
+    {"name": "guṇa", "rule": "a + i → e", "explanation": {"en": "The final a of eva joins the i of idam and becomes e: eva + idam → evedam.", "hi": "एव का अन्तिम 'अ' और इदम् का 'इ' मिलकर 'ए' बनते हैं: एव + इदम् → एवेदम्।"}},
+    {"name": "anusvāra", "rule": "m + s → ṃ s", "explanation": {"en": "The final m of idam becomes ṃ before the s of sarvam (next display word): idam + sarvam → idaṃ sarvam.", "hi": "इदम् का अन्तिम 'म्' आगे के 'स' (सर्वम्) के कारण अनुस्वार बन जाता है: इदम् + सर्वम् → इदं सर्वम्।"}}
+   ],
+   "components": [
+    {"sa": "एव", "iast": "eva", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "एव", "iast": "eva"}, "sense": {"dict": "mw", "headword": "eva", "gloss": "indeed, truly, really"}, "meaning": {"en": "indeed", "hi": "ही"}},
+    {"sa": "इदम्", "iast": "idam", "pos": "pronoun", "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"}, "sense": {"dict": "mw", "headword": "idam", "gloss": "this, this here"}, "meaning": {"en": "this", "hi": "यह"}}
+   ],
+   "meaning": {"en": "indeed this (world before us)", "hi": "ही यह (सामने का जगत्)"},
+   "confidence": "high",
+   "sources": ["mw-eva", "mw-idam", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-2"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "सर्वम्", "iast": "sarvam"}],
+   "sandhi": [
+    {"name": "anusvāra", "rule": "m + y → ṃ y", "explanation": {"en": "The final m of sarvam becomes ṃ before the y of yat (next display word): sarvam + yat → sarvaṃ yat.", "hi": "सर्वम् का अन्तिम 'म्' आगे के 'य' (यत्) के कारण अनुस्वार बन जाता है: सर्वम् + यत् → सर्वं यत्।"}}
+   ],
+   "components": [
+    {"sa": "सर्व", "iast": "sarva", "pos": "adjective", "root": {"kind": "pratipadika", "sa": "सर्व", "iast": "sarva"}, "sense": {"dict": "mw", "headword": "sarva", "gloss": "whole, entire, all, every"}, "meaning": {"en": "all", "hi": "सब"}}
+   ],
+   "meaning": {"en": "all, everything", "hi": "सब कुछ"},
+   "confidence": "high",
+   "sources": ["mw-sarva", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "यत्", "iast": "yat"}],
+   "sandhi": [
+    {"name": "jaśtva", "rule": "t + bh → d bh", "explanation": {"en": "The final t of yat becomes d before the bh of bhūtam (next display word): yat + bhūtam → yad bhūtam.", "hi": "यत् का अन्तिम 'त्' आगे के 'भ' (भूतम्) के कारण 'द्' बन जाता है: यत् + भूतम् → यद् भूतम्।"}}
+   ],
+   "components": [
+    {"sa": "यद्", "iast": "yad", "pos": "pronoun", "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"}, "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what, whichever, whatever, that"}, "meaning": {"en": "whatever", "hi": "जो"}}
+   ],
+   "meaning": {"en": "whatever", "hi": "जो (कुछ)"},
+   "confidence": "high",
+   "sources": ["mw-yad", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-2"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "भूतम्", "iast": "bhūtam"}],
+   "sandhi": [
+    {"name": "anusvāra", "rule": "m + y → ṃ y", "explanation": {"en": "The final m of bhūtam becomes ṃ before the y of yat (next display word): bhūtam + yat → bhūtaṃ yat.", "hi": "भूतम् का अन्तिम 'म्' आगे के 'य' (यत्) के कारण अनुस्वार बन जाता है: भूतम् + यत् → भूतं यत्।"}}
+   ],
+   "components": [
+    {"sa": "भूत", "iast": "bhūta", "pos": "participle", "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}}, "formation": "√bhū + kta", "sense": {"dict": "mw", "headword": "bhūta", "gloss": "become, been, gone, past"}, "meaning": {"en": "been", "hi": "बीता हुआ"}}
+   ],
+   "meaning": {"en": "has been, is past", "hi": "हो चुका है, बीत गया है"},
+   "confidence": "high",
+   "sources": ["mw-bhuta", "mw-bhu", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "यत्", "iast": "yat"}, {"sa": "च", "iast": "ca"}],
+   "sandhi": [
+    {"name": "ścutva", "rule": "t + c → c c", "explanation": {"en": "The final t of yat becomes c before the c of ca: yat + ca → yacca.", "hi": "यत् का अन्तिम 'त्' आगे के 'च' के कारण 'च्' बन जाता है: यत् + च → यच्च।"}}
+   ],
+   "components": [
+    {"sa": "यद्", "iast": "yad", "pos": "pronoun", "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"}, "sense": {"dict": "mw", "headword": "yad", "gloss": "who, which, what, whichever, whatever, that"}, "meaning": {"en": "whatever", "hi": "जो"}},
+    {"sa": "च", "iast": "ca", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "च", "iast": "ca"}, "sense": {"dict": "mw", "headword": "ca", "gloss": "and, both, also"}, "meaning": {"en": "and", "hi": "और"}}
+   ],
+   "meaning": {"en": "and whatever", "hi": "और जो (कुछ)"},
+   "confidence": "high",
+   "sources": ["mw-yad", "mw-ca", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-2"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "भव्यम्", "iast": "bhavyam"}],
+   "components": [
+    {"sa": "भव्य", "iast": "bhavya", "pos": "adjective", "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}}, "formation": "√bhū + yat", "sense": {"dict": "mw", "headword": "bhavya", "gloss": "to be about to be or become, future"}, "meaning": {"en": "future", "hi": "होने वाला"}}
+   ],
+   "meaning": {"en": "is yet to be, is still to come", "hi": "होने वाला है, आगे आएगा"},
+   "aside": {"en": "*bhūta* and *bhavya* grow from one root, *bhū*, \"to be\": what has been and what will be are two forms of the same word.", "hi": "*भूत* और *भव्य* एक ही धातु *भू* (होना) से बने हैं: जो हो चुका और जो होगा, एक ही शब्द के दो रूप हैं।"},
+   "confidence": "high",
+   "sources": ["mw-bhavya", "mw-bhu", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "उत", "iast": "uta"}, {"sa": "अमृतत्वस्य", "iast": "amṛtatvasya"}, {"sa": "ईशानः", "iast": "īśānaḥ"}],
+   "sandhi": [
+    {"name": "savarṇa-dīrgha", "rule": "a + a → ā", "explanation": {"en": "The final a of uta and the first a of amṛtatvasya join into ā: uta + amṛtatvasya → utāmṛtatvasya.", "hi": "उत का अन्तिम 'अ' और अमृतत्वस्य का पहला 'अ' मिलकर 'आ' बनते हैं: उत + अमृतत्वस्य → उतामृतत्वस्य।"}},
+    {"name": "guṇa", "rule": "a + ī → e", "explanation": {"en": "The final a of amṛtatvasya joins the ī of īśānaḥ and becomes e: amṛtatvasya + īśānaḥ → amṛtatvasyeśānaḥ.", "hi": "अमृतत्वस्य का अन्तिम 'अ' और ईशानः का 'ई' मिलकर 'ए' बनते हैं: अमृतत्वस्य + ईशानः → अमृतत्वस्येशानः।"}},
+    {"name": "visarga (utva)", "rule": "aḥ + y → o y", "explanation": {"en": "The final aḥ of īśānaḥ becomes o before the y of yat (next display word): īśānaḥ + yat → īśāno yat.", "hi": "ईशानः का अन्तिम 'अः' आगे के 'य' (यत्) के कारण 'ओ' बन जाता है: ईशानः + यत् → ईशानो यत्।"}}
+   ],
+   "components": [
+    {"sa": "उत", "iast": "uta", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "उत", "iast": "uta"}, "sense": {"dict": "mw", "headword": "uta", "gloss": "and, also, even, or"}, "meaning": {"en": "and", "hi": "और"}},
+    {"sa": "अमृतत्व", "iast": "amṛtatva", "pos": "noun", "gender": "neuter", "root": {"kind": "pratipadika", "sa": "अमृत", "iast": "amṛta", "gloss": {"en": "immortal, not dead", "hi": "अमर, जो मरा नहीं"}}, "formation": "amṛta + tva", "meaning": {"en": "immortality", "hi": "अमरता"}},
+    {"sa": "ईशान", "iast": "īśāna", "pos": "participle", "root": {"kind": "dhatu", "sa": "ईश्", "iast": "īś", "gana": 2, "gloss": {"en": "to rule, to be master of", "hi": "शासन करना, स्वामी होना"}}, "formation": "√īś + śānac", "sense": {"dict": "mw", "headword": "īśāna", "gloss": "owning, possessing, wealthy; reigning"}, "meaning": {"en": "lord", "hi": "स्वामी"}}
+   ],
+   "meaning": {"en": "and (He, i.e. Puruṣa, is) the lord of immortality", "hi": "और (वे, अर्थात् पुरुष) अमरता के स्वामी"},
+   "confidence": "high",
+   "sources": ["mw-uta", "mw-amrta", "mw-amrtatva", "mw-ishana", "mw-ish", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-2"]
+  },
+  "w9": {
+   "padaccheda": [{"sa": "यत्", "iast": "yat"}, {"sa": "अन्नेन", "iast": "annena"}, {"sa": "अतिरोहति", "iast": "atirohati"}],
+   "sandhi": [
+    {"name": "jaśtva", "rule": "t + a → d a", "explanation": {"en": "The final t of yat becomes d before the a of annena: yat + annena → yadannena.", "hi": "यत् का अन्तिम 'त्' आगे के 'अ' (अन्नेन) के कारण 'द्' बन जाता है: यत् + अन्नेन → यदन्नेन।"}},
+    {"name": "savarṇa-dīrgha", "rule": "a + a → ā", "explanation": {"en": "The final a of annena and the first a of atirohati join into ā: annena + atirohati → annenātirohati.", "hi": "अन्नेन का अन्तिम 'अ' और अतिरोहति का पहला 'अ' मिलकर 'आ' बनते हैं: अन्नेन + अतिरोहति → अन्नेनातिरोहति।"}}
+   ],
+   "components": [
+    {"sa": "यत्", "iast": "yat", "pos": "indeclinable", "root": {"kind": "pratipadika", "sa": "यद्", "iast": "yad"}, "meaning": {"en": "since", "hi": "क्योंकि"}},
+    {"sa": "अन्न", "iast": "anna", "pos": "noun", "gender": "neuter", "root": {"kind": "pratipadika", "sa": "अन्न", "iast": "anna"}, "sense": {"dict": "mw", "headword": "anna", "gloss": "food or victuals, especially boiled rice"}, "meaning": {"en": "food", "hi": "अन्न"}},
+    {"sa": "अतिरोहति", "iast": "atirohati", "pos": "verb", "root": {"kind": "dhatu", "sa": "रुह्", "iast": "ruh", "gana": 1, "prefixes": ["ati"], "gloss": {"en": "to rise, to climb, to grow", "hi": "चढ़ना, उठना, बढ़ना"}}, "formation": "ati + √ruh, laṭ", "sense": {"dict": "mw", "headword": "ruh", "gloss": "to rise, spring up, grow, develop, increase"}, "meaning": {"en": "rises beyond", "hi": "परे उठते हैं"}}
+   ],
+   "meaning": {"en": "since by food (He, i.e. Puruṣa) rises beyond", "hi": "क्योंकि (वे, अर्थात् पुरुष) अन्न के द्वारा परे उठ जाते हैं"},
+   "alternatives": [
+    {"reading": {"en": "(and lord of) whatever grows by food", "hi": "(और उसके भी स्वामी) जो अन्न से बढ़ता है"}, "note": "yat taken as 'what': all living beings, which arise and live by food (Mahīdhara's second reading on VS 31.2)."},
+    {"reading": {"en": "which grows still greater by food", "hi": "जो अन्न से और भी बढ़ता है"}, "note": "yat taken as 'which', pointing back to immortality (Griffith)."}
+   ],
+   "confidence": "medium",
+   "sources": ["mw-yad", "mw-anna", "mw-ati", "mw-ruh", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-2", "wikisource-vs-31-uvata-mahidhara", "griffith-rv-10-90"]
+  }
+ },
+ "review": {"status": "ai_draft", "history": [{"date": "2026-12-27", "by": "ai", "action": "Drafted from evidence pack."}]}
+}

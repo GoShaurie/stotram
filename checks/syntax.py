@@ -185,7 +185,10 @@ def adhyahara(ctx, doc, verse):
     out = []
     pada_forms = {p["sa"] for p in verse.get("padas", [])}
     for x in verse.get("adhyahara", []):
-        if x["sa"] in pada_forms:
+        # A finite verb said once and understood again in a parallel clause ("from Him Virāj was born, from Virāj
+        # Puruṣa [was born]") is a real ellipsis, as long as the supplied verb has its own subject.
+        gapped = x.get("role") == "kriyā" and any(p.get("head") == x["id"] and p["role"] in ("kartā", "karma") for p in verse.get("padas", []))
+        if x["sa"] in pada_forms and not gapped:
             out.append(fail("T3.5a", f"supplied word '{x['iast']}' is already in the verse; it can't be adhyāhāra", x["id"]))
         for lang in ("en", "hi"):
             used = any(x["id"] in s["refs"] for segs in verse["translations"][lang]["lines"] for s in segs)

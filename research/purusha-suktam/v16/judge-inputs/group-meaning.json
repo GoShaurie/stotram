@@ -1,0 +1,688 @@
+{
+ "group": "meaning",
+ "checks": {"T4.1": "checks/judges/T4.1.md", "T4.2": "checks/judges/T4.2.md", "T4.3": "checks/judges/T4.3.md", "T4.4": "checks/judges/T4.4.md"},
+ "stotram": {
+  "id": "purusha-suktam",
+  "title": {"sa": "पुरुष सूक्त", "iast": "Puruṣa Sūkta", "en": "Purusha Suktam", "hi": "पुरुष सूक्त"},
+  "deities": ["nature", "vishnu"],
+  "sources": [
+   {
+    "id": "gretil-bhagavadgita",
+    "name": "GRETIL, Bhagavadgītā with commentary (sa_bhagavadgItA-comm, plain text)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhagavadgItA-comm.txt",
+    "ancient": true
+   },
+   {
+    "id": "gretil-bhagavata",
+    "name": "GRETIL, Bhāgavatapurāṇa (sa_bhAgavatapurANa, plain text)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhAgavatapurANa.txt",
+    "ancient": true
+   },
+   {
+    "id": "gretil-rv-aufrecht",
+    "name": "GRETIL, Ṛgveda-Saṃhitā (sa_Rgveda-edAufrecht; accented romanized text, HTML transformation of the TEI file)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm",
+    "ancient": true
+   },
+   {
+    "id": "griffith-rv-10-90",
+    "name": "English Wikisource, \"The Hymns of the Rigveda/Book 10/Hymn 90\", tr. Ralph T. H. Griffith",
+    "kind": "translation",
+    "url": "https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_90"
+   },
+   {
+    "id": "lrc-rv-metrically-restored",
+    "name": "The Rigveda: Metrically Restored Text, Book 10 (B. van Nooten and G. Holland, online edition, Linguistics Research Center, University of Texas at Austin)",
+    "kind": "text",
+    "url": "https://lrc.la.utexas.edu/books/rigveda/RV10"
+   },
+   {
+    "id": "wikisource-rv-10-90-sayana",
+    "name": "Sanskrit Wikisource, ऋग्वेदः सूक्तं १०.९० (plain saṃhitā text, accented text, padapāṭha, Sāyaṇa's Vedārthaprakāśa bhāṣya)",
+    "kind": "commentary",
+    "url": "https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+    "ancient": true
+   },
+   {
+    "id": "wikisource-ta-3-12-accented",
+    "name": "Sanskrit Wikisource, तैत्तिरीय-आरण्यकम् (accented digital text of the whole Āraṇyaka)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/तैत्तिरीय-आरण्यकम्",
+    "ancient": true
+   },
+   {
+    "id": "wikisource-ta-3-12",
+    "name": "Sanskrit Wikisource, तैत्तिरीयारण्यकम्(विस्वर)/प्रपाठकः ३ (unaccented digital text)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/तैत्तिरीयारण्यकम्(विस्वर)/प्रपाठकः_३",
+    "ancient": true
+   },
+   {
+    "id": "wikisource-vs-31-uvata-mahidhara",
+    "name": "Sanskrit Wikisource, शुक्लयजुर्वेदः/अध्यायः ३१ (plain text; accented text with the commentaries of Uvaṭa, \"उ०\", and Mahīdhara, \"म०\")",
+    "kind": "commentary",
+    "url": "https://sa.wikisource.org/wiki/शुक्लयजुर्वेदः/अध्यायः_३१",
+    "ancient": true
+   },
+   {
+    "id": "mw-tad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tad' (SLP1 key: tad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tad"
+   },
+   {
+    "id": "mw-mahiman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'mahiman' (SLP1 key: mahiman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=mahiman"
+   },
+   {
+    "id": "gretil-manusmriti",
+    "name": "GRETIL, Manusmṛti (sa_manusmRti, plain text)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_manusmRti.txt",
+    "ancient": true
+   },
+   {
+    "id": "mw-deva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'devā' (SLP1 key: devA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=devA"
+   },
+   {
+    "id": "mw-yajna",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yajña' (SLP1 key: yajYa)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yajYa"
+   },
+   {
+    "id": "mw-as",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'as' (SLP1 key: as)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=as"
+   },
+   {
+    "id": "wikisource-sb-10-2-2",
+    "name": "Sanskrit Wikisource, शतपथब्राह्मणम्/काण्डम् १०/अध्यायः २/ब्राह्मण २ (Mādhyandina)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१०/अध्यायः_२/ब्राह्मण_२",
+    "ancient": true
+   },
+   {
+    "id": "mw-sadhya",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sādhyā' (SLP1 key: sADyA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sADyA"
+   },
+   {
+    "id": "mw-yaj",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yaj' (SLP1 key: yaj)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yaj"
+   },
+   {
+    "id": "mw-ha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ha' (SLP1 key: ha)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ha"
+   },
+   {
+    "id": "gretil-nirukta",
+    "name": "GRETIL, Yāska, Nirukta (sa_yAska-nirukta, plain text; based on the edition by Lakshman Sarup)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_yAska-nirukta.txt",
+    "ancient": true
+   },
+   {
+    "id": "gretil-rv-1-164-50",
+    "name": "GRETIL, Ṛgveda-Saṃhitā (sa_Rgveda-edAufrecht)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm",
+    "ancient": true
+   },
+   {
+    "id": "wikisource-rv-1-164-50-sayana",
+    "name": "Sanskrit Wikisource, ऋग्वेदः सूक्तं १.१६४ (accented text, padapāṭha, Sāyaṇa)",
+    "kind": "commentary",
+    "url": "https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१.१६४",
+    "ancient": true
+   },
+   {
+    "id": "wisdomlib-rv-10-90-16",
+    "name": "wisdomlib.org, \"Rig Veda (translation and commentary)\", Rig Veda 10.90.16 (H. H. Wilson's English translation; Sāyaṇa in English summary; text; padapāṭha; details)",
+    "kind": "translation",
+    "url": "https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc839614.html"
+   },
+   {
+    "id": "mw-naka",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'nāka' (SLP1 key: nAka)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nAka"
+   },
+   {
+    "id": "mw-purva",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pūrva' (SLP1 key: pUrva)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pUrva"
+   },
+   {
+    "id": "mw-sac",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sac' (SLP1 key: sac)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sac"
+   },
+   {
+    "id": "mw-yatra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'yatra' (SLP1 key: yatra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=yatra"
+   },
+   {
+    "id": "mw-dharman",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'dharman' (SLP1 key: Darman)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=Darman"
+   },
+   {
+    "id": "mw-prathama",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'prathama' (SLP1 key: praTama)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=praTama"
+   }
+  ],
+  "tradition": {
+   "id": "vaidika",
+   "note": {
+    "en": "A hymn of the Ṛgveda (10.90), recited also in the Yajurveda and the Atharvaveda. Vaiṣṇava tradition hears it as a hymn to Nārāyaṇa.",
+    "hi": "ऋग्वेद (10.90) का एक सूक्त, जो यजुर्वेद और अथर्ववेद में भी पढ़ा जाता है। वैष्णव परम्परा इसे नारायण की स्तुति मानती है।"
+   }
+  }
+ },
+ "verse": {
+  "id": "v16",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "यज्ञेन", "iast": "yajñena"},
+     {"id": "w2", "text": "यज्ञमयजन्त", "iast": "yajñamayajanta"},
+     {"id": "w3", "text": "देवास्", "iast": "devās"},
+     {"id": "w4", "text": "तानि", "iast": "tāni"},
+     {"id": "w5", "text": "धर्माणि", "iast": "dharmāṇi"},
+     {"id": "w6", "text": "प्रथमान्यासन्", "iast": "prathamānyāsan"}
+    ],
+    "end": "।",
+    "pada_count": 2,
+    "meter_irregular": "Pāda b (tāni dharmāṇi prathamāny āsan) has 10 written syllables in every witness; it scans as 11 when prathamāny āsan is sounded prathamāni āsan, as Vedic recitation allows."
+   },
+   {
+    "words": [
+     {"id": "w7", "text": "ते", "iast": "te"},
+     {"id": "w8", "text": "ह", "iast": "ha"},
+     {"id": "w9", "text": "नाकं", "iast": "nākaṃ"},
+     {"id": "w10", "text": "महिमानः", "iast": "mahimānaḥ"},
+     {"id": "w11", "text": "सचन्त", "iast": "sacanta"},
+     {"id": "w12", "text": "यत्र", "iast": "yatra"},
+     {"id": "w13", "text": "पूर्वे", "iast": "pūrve"},
+     {"id": "w14", "text": "साध्याः", "iast": "sādhyāḥ"},
+     {"id": "w15", "text": "सन्ति", "iast": "santi"},
+     {"id": "w16", "text": "देवाः", "iast": "devāḥ"}
+    ],
+    "end": "॥ १६ ॥",
+    "pada_count": 2,
+    "meter_irregular": "Pāda d (yatra pūrve sādhyāḥ santi devāḥ) has 10 written syllables in every witness; it scans as 11 when sādhyāḥ is sounded sādhiyāḥ, as Vedic recitation allows."
+   }
+  ],
+  "compounds": {},
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "यज्ञेन",
+    "iast": "yajñena",
+    "morph": {"type": "subanta", "stem": {"sa": "यज्ञ", "iast": "yajña"}, "gender": "masculine", "case": "instrumental", "number": "singular"},
+    "role": "karaṇa",
+    "head": "p3"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "यज्ञम्",
+    "iast": "yajñam",
+    "morph": {"type": "subanta", "stem": {"sa": "यज्ञ", "iast": "yajña"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p3"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "अयजन्त",
+    "iast": "ayajanta",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "यज्", "iast": "yaj", "gana": 1}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "देवाः",
+    "iast": "devāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "देव", "iast": "deva"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "kartā",
+    "head": "p3"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "तानि",
+    "iast": "tāni",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "neuter", "case": "nominative", "number": "plural"},
+    "role": "kartā",
+    "head": "p8"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "धर्माणि",
+    "iast": "dharmāṇi",
+    "morph": {"type": "subanta", "stem": {"sa": "धर्मन्", "iast": "dharman"}, "gender": "neuter", "case": "nominative", "number": "plural"},
+    "role": "samānādhikaraṇa",
+    "head": "p5"
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "प्रथमानि",
+    "iast": "prathamāni",
+    "morph": {"type": "subanta", "stem": {"sa": "प्रथम", "iast": "prathama"}, "gender": "neuter", "case": "nominative", "number": "plural"},
+    "role": "viśeṣaṇa",
+    "head": "p6"
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "आसन्",
+    "iast": "āsan",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "ते",
+    "iast": "te",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "viśeṣaṇa",
+    "head": "p12"
+   },
+   {"id": "p10", "words": ["w8"], "sa": "ह", "iast": "ha", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p11",
+    "words": ["w9"],
+    "sa": "नाकम्",
+    "iast": "nākam",
+    "morph": {"type": "subanta", "stem": {"sa": "नाक", "iast": "nāka"}, "gender": "masculine", "case": "accusative", "number": "singular"},
+    "role": "karma",
+    "head": "p13"
+   },
+   {
+    "id": "p12",
+    "words": ["w10"],
+    "sa": "महिमानः",
+    "iast": "mahimānaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "महिमन्", "iast": "mahiman"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "kartā",
+    "head": "p13"
+   },
+   {
+    "id": "p13",
+    "words": ["w11"],
+    "sa": "सचन्त",
+    "iast": "sacanta",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "सच्", "iast": "sac", "gana": 1}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "ātmanepada"},
+    "irregular": {"note": "Vedic past form without the augment: sacanta for asacanta; the padapāṭha also reads sacanta."},
+    "role": "kriyā",
+    "head": null
+   },
+   {"id": "p14", "words": ["w12"], "sa": "यत्र", "iast": "yatra", "morph": {"type": "avyaya"}, "role": "adhikaraṇa", "head": "p17"},
+   {
+    "id": "p15",
+    "words": ["w13"],
+    "sa": "पूर्वे",
+    "iast": "pūrve",
+    "morph": {"type": "subanta", "stem": {"sa": "पूर्व", "iast": "pūrva"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "viśeṣaṇa",
+    "head": "p16"
+   },
+   {
+    "id": "p16",
+    "words": ["w14"],
+    "sa": "साध्याः",
+    "iast": "sādhyāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "साध्य", "iast": "sādhya"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "kartā",
+    "head": "p17"
+   },
+   {
+    "id": "p17",
+    "words": ["w15"],
+    "sa": "सन्ति",
+    "iast": "santi",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p18",
+    "words": ["w16"],
+    "sa": "देवाः",
+    "iast": "devāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "देव", "iast": "deva"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "samānādhikaraṇa",
+    "head": "p16"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "यज्ञेन", "iast": "yajñena"}],
+    "components": [
+     {
+      "sa": "यज्ञ",
+      "iast": "yajña",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यज्", "iast": "yaj", "gana": 1, "gloss": {"en": "to worship, to sacrifice", "hi": "पूजा करना, यज्ञ करना"}},
+      "formation": "√yaj + naṅ (action noun)",
+      "sense": {"dict": "mw", "headword": "yajña", "gloss": "act of worship or devotion, offering, oblation, sacrifice"},
+      "meaning": {"en": "sacrifice", "hi": "यज्ञ"}
+     }
+    ],
+    "meaning": {"en": "with the sacrifice", "hi": "यज्ञ से"},
+    "confidence": "high",
+    "sources": ["mw-yajna", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-16"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "यज्ञम्", "iast": "yajñam"}, {"sa": "अयजन्त", "iast": "ayajanta"}],
+    "sandhi": [
+     {
+      "name": "saṃyoga",
+      "rule": "m + a → ma",
+      "explanation": {"en": "The final m of yajñam is simply joined to the a that follows: yajñam + ayajanta → yajñamayajanta.", "hi": "यज्ञम् का अन्तिम 'म्' आगे के 'अ' से जुड़ जाता है: यज्ञम् + अयजन्त → यज्ञमयजन्त।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "यज्ञ",
+      "iast": "yajña",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "यज्", "iast": "yaj", "gana": 1, "gloss": {"en": "to worship, to sacrifice", "hi": "पूजा करना, यज्ञ करना"}},
+      "formation": "√yaj + naṅ (action noun)",
+      "sense": {"dict": "mw", "headword": "yajña", "gloss": "act of worship or devotion, offering, oblation, sacrifice"},
+      "meaning": {"en": "sacrifice", "hi": "यज्ञ"}
+     },
+     {
+      "sa": "अयजन्त",
+      "iast": "ayajanta",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "यज्", "iast": "yaj", "gana": 1, "gloss": {"en": "to worship, to sacrifice", "hi": "पूजा करना, यज्ञ करना"}},
+      "formation": "laṅ, 3rd person plural, ātmanepada",
+      "sense": {"dict": "mw", "headword": "yaj", "gloss": "to worship, adore, honour"},
+      "meaning": {"en": "worshipped", "hi": "पूजा की"}
+     }
+    ],
+    "meaning": {"en": "worshipped the sacrifice, i.e. Puruṣa, the cosmic Person", "hi": "यज्ञ की, अर्थात् विराट् पुरुष की, पूजा की"},
+    "confidence": "high",
+    "sources": ["mw-yajna", "mw-yaj", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-16"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "देवाः", "iast": "devāḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → s",
+      "rule": "ḥ + t → s + t",
+      "explanation": {"en": "The final ḥ of devāḥ becomes s before the t of tāni: devāḥ + tāni → devāstāni.", "hi": "देवाः का विसर्ग आगे के 'त' (तानि) के कारण 'स्' बन जाता है: देवाः + तानि → देवास्तानि।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "देव",
+      "iast": "deva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "देव", "iast": "deva"},
+      "sense": {"dict": "mw", "headword": "deva", "gloss": "a deity, god"},
+      "meaning": {"en": "gods", "hi": "देवता"}
+     }
+    ],
+    "meaning": {"en": "the gods", "hi": "देवताओं ने"},
+    "confidence": "high",
+    "sources": ["mw-deva", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "तानि", "iast": "tāni"}],
+    "meaning": {"en": "those, i.e. the gods' acts of worship", "hi": "वे, अर्थात् देवताओं के वे पूजा-कर्म"},
+    "confidence": "high",
+    "sources": ["mw-tad", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-16"],
+    "same_as": "vishnu-sahasranama/v19/w8"
+   },
+   "w5": {
+    "padaccheda": [{"sa": "धर्माणि", "iast": "dharmāṇi"}],
+    "components": [
+     {
+      "sa": "धर्मन्",
+      "iast": "dharman",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "dhatu", "sa": "धृ", "iast": "dhṛ", "gana": 1, "gloss": {"en": "to hold, to support", "hi": "धारण करना, थामना"}},
+      "formation": "√dhṛ + manin",
+      "sense": {"dict": "mw", "headword": "dharman", "gloss": "law, rule, duty"},
+      "meaning": {"en": "laws", "hi": "धर्म"}
+     }
+    ],
+    "meaning": {"en": "laws, the ways that uphold the world", "hi": "धर्म, जगत् को धारण करने वाले नियम"},
+    "notes": {
+     "en": "From dharman, the older Vedic neuter word beside the later masculine dharma; hence dharmāṇi, not dharmāḥ.",
+     "hi": "यह पुराने वैदिक नपुंसकलिंग शब्द धर्मन् से है, बाद के पुंलिंग धर्म से नहीं; इसलिए धर्माणि, न कि धर्माः।"
+    },
+    "confidence": "high",
+    "sources": ["mw-dharman", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "प्रथमानि", "iast": "prathamāni"}, {"sa": "आसन्", "iast": "āsan"}],
+    "sandhi": [
+     {
+      "name": "yaṇ",
+      "rule": "i + ā → yā",
+      "explanation": {
+       "en": "The final i of prathamāni becomes y before the ā of āsan: prathamāni + āsan → prathamānyāsan.",
+       "hi": "प्रथमानि का अन्तिम 'इ' आगे के 'आ' के कारण 'य्' बन जाता है: प्रथमानि + आसन् → प्रथमान्यासन्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "प्रथम",
+      "iast": "prathama",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "प्रथम", "iast": "prathama"},
+      "sense": {"dict": "mw", "headword": "prathama", "gloss": "foremost, first"},
+      "meaning": {"en": "first", "hi": "पहले"}
+     },
+     {
+      "sa": "आसन्",
+      "iast": "āsan",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "formation": "laṅ, 3rd person plural, parasmaipada",
+      "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+      "meaning": {"en": "were", "hi": "थे"}
+     }
+    ],
+    "meaning": {"en": "were the first", "hi": "पहले थे"},
+    "aside": {
+     "en": "*Prathama* is \"first\" in time and also \"foremost\": these laws are the oldest and the highest.",
+     "hi": "*प्रथम* का अर्थ समय में \"पहला\" भी है और \"सबसे मुख्य\" भी: ये धर्म सबसे पुराने भी हैं और सबसे ऊँचे भी।"
+    },
+    "confidence": "high",
+    "sources": ["mw-prathama", "mw-as", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-16"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "ते", "iast": "te"}],
+    "components": [{"sa": "ते", "iast": "te", "pos": "pronoun", "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"}, "meaning": {"en": "those", "hi": "वे"}}],
+    "meaning": {"en": "those (great ones)", "hi": "वे (महिमावान्)"},
+    "confidence": "medium",
+    "sources": ["mw-tad", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-16"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "ह", "iast": "ha"}],
+    "meaning": {"en": "indeed", "hi": "निश्चय ही"},
+    "confidence": "high",
+    "sources": ["mw-ha", "wikisource-vs-31-uvata-mahidhara"],
+    "same_as": "purusha-suktam/v10/w7"
+   },
+   "w9": {
+    "padaccheda": [{"sa": "नाकम्", "iast": "nākam"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + m → ṃ + m",
+      "explanation": {
+       "en": "The final m of nākam becomes ṃ before the m of mahimānaḥ: nākam + mahimānaḥ → nākaṃ mahimānaḥ.",
+       "hi": "नाकम् का अन्तिम 'म्' आगे के 'म' (महिमानः) के कारण अनुस्वार बन जाता है: नाकम् + महिमानः → नाकं महिमानः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "नाक",
+      "iast": "nāka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "नाक", "iast": "nāka"},
+      "sense": {"dict": "mw", "headword": "nāka", "gloss": "vault of heaven, firmament, sky"},
+      "meaning": {"en": "heaven", "hi": "स्वर्ग"}
+     }
+    ],
+    "meaning": {"en": "heaven", "hi": "स्वर्ग को"},
+    "confidence": "high",
+    "sources": ["mw-naka", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "महिमानः", "iast": "mahimānaḥ"}],
+    "components": [
+     {
+      "sa": "महिमन्",
+      "iast": "mahiman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "महत्", "iast": "mahat", "gloss": {"en": "great", "hi": "महान्"}},
+      "formation": "mahat + imanic (abstract noun, 'greatness')",
+      "sense": {"dict": "mw", "headword": "mahiman", "gloss": "greatness, might, power, majesty, glory"},
+      "meaning": {"en": "greatness", "hi": "महिमा"}
+     }
+    ],
+    "meaning": {"en": "the great ones", "hi": "महिमावान्, महान् जन"},
+    "literal": {"en": "greatnesses", "hi": "महिमाएँ"},
+    "aside": {"en": "The word literally says \"greatnesses\", as if these beings had become greatness itself.", "hi": "शब्द का सीधा अर्थ है \"महिमाएँ\", मानो वे स्वयं महिमा ही बन गए हों।"},
+    "confidence": "medium",
+    "sources": ["mw-mahiman", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-16", "griffith-rv-10-90"]
+   },
+   "w11": {
+    "padaccheda": [{"sa": "सचन्त", "iast": "sacanta"}],
+    "components": [
+     {
+      "sa": "सचन्त",
+      "iast": "sacanta",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "सच्", "iast": "sac", "gana": 1, "gloss": {"en": "to be united with, to follow", "hi": "साथ जुड़ना, अनुसरण करना"}},
+      "formation": "laṅ without the augment (Vedic), 3rd person plural, ātmanepada",
+      "sense": {"dict": "mw", "headword": "sac", "gloss": "to be associated or united with"},
+      "meaning": {"en": "reached", "hi": "पहुँचे"}
+     }
+    ],
+    "meaning": {"en": "reached, became one with", "hi": "पहुँचे, जा मिले"},
+    "notes": {"en": "A Vedic past form without the opening a- (later Sanskrit would have asacanta).", "hi": "यह आरम्भ के 'अ' के बिना वैदिक भूतकाल का रूप है (बाद की संस्कृत में असचन्त होता)।"},
+    "aside": {
+     "en": "The text is also found as *sacante*, \"they reach\". Then it is not only something that happened long ago: it still happens.",
+     "hi": "यहाँ *सचन्ते* पाठ भी मिलता है, अर्थात् \"पहुँचते हैं\"। तब यह केवल बहुत पहले की बात नहीं रहती: आज भी होती है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-sac", "wikisource-rv-10-90-sayana", "wikisource-vs-31-uvata-mahidhara", "wikisource-ta-3-12", "griffith-rv-10-90"]
+   },
+   "w12": {
+    "padaccheda": [{"sa": "यत्र", "iast": "yatra"}],
+    "components": [{"sa": "यत्र", "iast": "yatra", "pos": "indeclinable", "sense": {"dict": "mw", "headword": "yatra", "gloss": "in or to which place, where, wherein"}, "meaning": {"en": "where", "hi": "जहाँ"}}],
+    "meaning": {"en": "where, i.e. in heaven", "hi": "जहाँ, अर्थात् स्वर्ग में"},
+    "confidence": "high",
+    "sources": ["mw-yatra", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w13": {
+    "padaccheda": [{"sa": "पूर्वे", "iast": "pūrve"}],
+    "components": [
+     {
+      "sa": "पूर्व",
+      "iast": "pūrva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "पूर्व", "iast": "pūrva"},
+      "sense": {"dict": "mw", "headword": "pūrva", "gloss": "ancient, old, customary, traditional"},
+      "meaning": {"en": "ancient", "hi": "प्राचीन"}
+     }
+    ],
+    "meaning": {"en": "the ancient (Sādhyas)", "hi": "प्राचीन (साध्य देव)"},
+    "confidence": "high",
+    "sources": ["mw-purva", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-16"]
+   },
+   "w14": {
+    "padaccheda": [{"sa": "साध्याः", "iast": "sādhyāḥ"}],
+    "components": [
+     {
+      "sa": "साध्य",
+      "iast": "sādhya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "साध्", "iast": "sādh", "gana": 5, "gloss": {"en": "to accomplish", "hi": "सिद्ध करना"}},
+      "formation": "√sādh + ṇyat, used as a name",
+      "sense": {"dict": "mw", "headword": "sādhya", "gloss": "a class of celestial beings"},
+      "meaning": {"en": "Sādhyas", "hi": "साध्य"}
+     }
+    ],
+    "meaning": {"en": "the Sādhyas, a group of ancient gods", "hi": "साध्य, प्राचीन देवताओं का एक गण"},
+    "epithet": true,
+    "confidence": "high",
+    "sources": ["mw-sadhya", "wikisource-rv-10-90-sayana", "gretil-nirukta", "wisdomlib-rv-10-90-16"]
+   },
+   "w15": {
+    "padaccheda": [{"sa": "सन्ति", "iast": "santi"}],
+    "components": [
+     {
+      "sa": "सन्ति",
+      "iast": "santi",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be", "hi": "होना"}},
+      "formation": "laṭ, 3rd person plural, parasmaipada",
+      "sense": {"dict": "mw", "headword": "as", "gloss": "to abide, dwell, stay"},
+      "meaning": {"en": "dwell", "hi": "रहते हैं"}
+     }
+    ],
+    "meaning": {"en": "dwell, are", "hi": "रहते हैं"},
+    "confidence": "high",
+    "sources": ["mw-as", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w16": {
+    "padaccheda": [{"sa": "देवाः", "iast": "devāḥ"}],
+    "meaning": {"en": "the gods, i.e. the Sādhyas", "hi": "देव, अर्थात् साध्य देव"},
+    "aside": {
+     "en": "This whole mantra is sung twice in the Ṛgveda, word for word: here, and in hymn 164 of the first maṇḍala.",
+     "hi": "यह पूरा मन्त्र ऋग्वेद में दो बार आता है, शब्दशः: यहाँ, और पहले मण्डल के 164वें सूक्त में।"
+    },
+    "confidence": "high",
+    "sources": ["mw-deva", "wikisource-rv-10-90-sayana", "gretil-rv-1-164-50", "wisdomlib-rv-10-90-16"],
+    "same_as": "om-dyauh-shanti/v1/w11"
+   }
+  }
+ }
+}

@@ -1,0 +1,472 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "purusha-suktam", "title": {"sa": "पुरुष सूक्त", "iast": "Puruṣa Sūkta", "en": "Purusha Suktam", "hi": "पुरुष सूक्त"}},
+ "verse": {
+  "id": "v10",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "तस्मादश्वा", "iast": "tasmādaśvā"},
+     {"id": "w2", "text": "अजायन्त", "iast": "ajāyanta"},
+     {"id": "w3", "text": "ये", "iast": "ye"},
+     {"id": "w4", "text": "के", "iast": "ke"},
+     {"id": "w5", "text": "चोभयादतः", "iast": "cobhayādataḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2,
+    "meter_irregular": "Pāda b (ye ke cobhayādataḥ) has 7 written syllables in every witness; it scans as 8 when cobhayādataḥ is read apart as ca ubhayādataḥ, as Vedic recitation allows."
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "गावो", "iast": "gāvo"},
+     {"id": "w7", "text": "ह", "iast": "ha"},
+     {"id": "w8", "text": "जज्ञिरे", "iast": "jajñire"},
+     {"id": "w9", "text": "तस्मात्", "iast": "tasmāt"},
+     {"id": "w10", "text": "तस्माज्", "iast": "tasmāj"},
+     {"id": "w11", "text": "जाता", "iast": "jātā"},
+     {"id": "w12", "text": "अजावयः", "iast": "ajāvayaḥ"}
+    ],
+    "end": "॥ १० ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "सन्ति",
+    "iast": "santi",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "(there) are", "hi": "हैं"}
+   },
+   {
+    "id": "x2",
+    "sa": "ते",
+    "iast": "te",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "kartā",
+    "head": "p3",
+    "meaning": {"en": "those (animals)", "hi": "वे (पशु)"}
+   }
+  ],
+  "anvaya": ["p1", "p2", "p3", "p4", "p5", "p6", "p7", "x1", "x2", "p11", "p8", "p9", "p10", "p12", "p14", "p13"],
+  "compounds": {
+   "c1": {
+    "members": ["w5"],
+    "iast": "ubhayā-dataḥ",
+    "type": "bahuvrīhi",
+    "vigraha": "उभयोः भागयोः दन्ताः येषां ते",
+    "meaning": {"en": "those who have teeth on both sides, above and below", "hi": "जिनके ऊपर और नीचे, दोनों ओर दाँत हैं"},
+    "note": {
+     "en": "ubhaya 'both' + dat 'tooth'. The long ā at the end of ubhayā- is a Vedic lengthening. The word ca before it stands outside the compound.",
+     "hi": "उभय 'दोनों' + दत् 'दाँत'। उभया- के अन्त का दीर्घ 'आ' वैदिक है। इससे पहले का 'च' समास से बाहर है।"
+    }
+   },
+   "c2": {"members": ["w12"], "iast": "aja-avayaḥ", "type": "dvandva", "subtype": "itaretara", "vigraha": "अजाः च अवयः च", "meaning": {"en": "goats and sheep", "hi": "बकरियाँ और भेड़ें"}}
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "तस्मात्",
+    "iast": "tasmāt",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "p3"
+   },
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "अश्वाः",
+    "iast": "aśvāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अश्व", "iast": "aśva"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "kartā",
+    "head": "p3"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "अजायन्त",
+    "iast": "ajāyanta",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "जन्", "iast": "jan", "gana": 4}, "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "ये",
+    "iast": "ye",
+    "morph": {"type": "subanta", "stem": {"sa": "यद्", "iast": "yad"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "kartā",
+    "head": "x1"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "के",
+    "iast": "ke",
+    "morph": {"type": "subanta", "stem": {"sa": "किम्", "iast": "kim"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "viśeṣaṇa",
+    "head": "p4"
+   },
+   {"id": "p6", "words": ["w5"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p7",
+    "words": ["w5"],
+    "sa": "उभयादतः",
+    "iast": "ubhayādataḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "उभयादत्", "iast": "ubhayādat"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "viśeṣaṇa",
+    "head": "p4"
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "गावः",
+    "iast": "gāvaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "गो", "iast": "go"}, "gender": "feminine", "case": "nominative", "number": "plural"},
+    "role": "kartā",
+    "head": "p10"
+   },
+   {"id": "p9", "words": ["w7"], "sa": "ह", "iast": "ha", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p10",
+    "words": ["w8"],
+    "sa": "जज्ञिरे",
+    "iast": "jajñire",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "जन्", "iast": "jan", "gana": 4}, "lakara": "liṭ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p11",
+    "words": ["w9"],
+    "sa": "तस्मात्",
+    "iast": "tasmāt",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "p10"
+   },
+   {
+    "id": "p12",
+    "words": ["w10"],
+    "sa": "तस्मात्",
+    "iast": "tasmāt",
+    "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "p13"
+   },
+   {
+    "id": "p13",
+    "words": ["w11"],
+    "sa": "जाताः",
+    "iast": "jātāḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "जात", "iast": "jāta"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "plural",
+     "krt": {"dhatu": {"sa": "जन्", "iast": "jan", "gana": 4}, "prefixes": [], "suffix": "kta"}
+    },
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p14",
+    "words": ["w12"],
+    "sa": "अजावयः",
+    "iast": "ajāvayaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अजावि", "iast": "ajāvi"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "kartā",
+    "head": "p13"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "तस्मात्", "iast": "tasmāt"}, {"sa": "अश्वाः", "iast": "aśvāḥ"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + a → d + a",
+      "explanation": {
+       "en": "The final t of tasmāt becomes d before the vowel of aśvāḥ: tasmāt + aśvāḥ → tasmād aśvāḥ.",
+       "hi": "तस्मात् का अन्तिम 'त्' आगे के स्वर (अश्वाः) से पहले 'द्' बन जाता है: तस्मात् + अश्वाः → तस्मादश्वाः।"
+      }
+     },
+     {
+      "name": "visarga-lopa",
+      "rule": "āḥ + a → ā + a",
+      "explanation": {
+       "en": "The final ḥ of aśvāḥ drops before the vowel of ajāyanta (next word): aśvāḥ + ajāyanta → aśvā ajāyanta.",
+       "hi": "अश्वाः का विसर्ग आगे के स्वर (अजायन्त) से पहले हट जाता है: अश्वाः + अजायन्त → अश्वा अजायन्त।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "तस्मात्",
+      "iast": "tasmāt",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+      "sense": {"dict": "mw", "headword": "tad", "gloss": "it, that, this"},
+      "meaning": {"en": "from that", "hi": "उससे"}
+     },
+     {
+      "sa": "अश्व",
+      "iast": "aśva",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अश्व", "iast": "aśva"},
+      "sense": {"dict": "mw", "headword": "aśva", "gloss": "a horse, stallion"},
+      "meaning": {"en": "horse", "hi": "घोड़ा"}
+     }
+    ],
+    "meaning": {"en": "from that (sacrifice), horses", "hi": "उस (यज्ञ) से घोड़े"},
+    "aside": {
+     "en": "\"From that\" (*tasmāt*) comes three times in these two lines. Horses, cows, goats and sheep all share one source.",
+     "hi": "इन दो पंक्तियों में \"उससे\" (*तस्मात्*) तीन बार आता है। घोड़े, गायें, बकरियाँ और भेड़ें, सबका स्रोत एक ही है।"
+    },
+    "confidence": "medium",
+    "sources": ["mw-tad", "mw-ashva", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "अजायन्त", "iast": "ajāyanta"}],
+    "components": [
+     {
+      "sa": "अजायन्त",
+      "iast": "ajāyanta",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "उत्पन्न होना"}},
+      "formation": "laṅ, 3rd person plural, ātmanepada",
+      "sense": {"dict": "mw", "headword": "jan", "gloss": "to be born or produced, come into existence"},
+      "meaning": {"en": "were born", "hi": "उत्पन्न हुए"}
+     }
+    ],
+    "meaning": {"en": "were born", "hi": "उत्पन्न हुए"},
+    "confidence": "high",
+    "sources": ["mw-jan", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "ये", "iast": "ye"}],
+    "meaning": {"en": "those (animals) which", "hi": "जो (पशु)"},
+    "confidence": "high",
+    "sources": ["mw-yad", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"],
+    "same_as": "kalabhairava-ashtakam/v9/w3"
+   },
+   "w4": {
+    "padaccheda": [{"sa": "के", "iast": "ke"}],
+    "components": [
+     {
+      "sa": "के",
+      "iast": "ke",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "किम्", "iast": "kim"},
+      "sense": {"dict": "mw", "headword": "ka", "gloss": "who? which? what?"},
+      "meaning": {"en": "whichever", "hi": "कोई भी"}
+     }
+    ],
+    "meaning": {"en": "whichever (animals they are)", "hi": "कोई भी (पशु)"},
+    "notes": {
+     "en": "On its own ke asks 'which ones?'. After the word for 'those which' and beside ca 'and', it no longer asks: the phrase means 'and whichever ones'.",
+     "hi": "अकेला 'के' पूछता है: 'कौन-से?' 'ये' और 'च' के साथ यह प्रश्न नहीं रहता: 'ये के च' यानी 'और जो कोई भी'।"
+    },
+    "confidence": "high",
+    "sources": ["mw-ka", "mw-yad", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w5": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "च", "iast": "ca"}, {"sa": "उभयादतः", "iast": "ubhayādataḥ"}],
+    "sandhi": [
+     {
+      "name": "guṇa",
+      "rule": "a + u → o",
+      "explanation": {"en": "The a of ca and the u of ubhayādataḥ join into o: ca + ubhayādataḥ → cobhayādataḥ.", "hi": "'च' का 'अ' और 'उभयादतः' का 'उ' मिलकर 'ओ' बनते हैं: च + उभयादतः → चोभयादतः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "च",
+      "iast": "ca",
+      "pos": "particle",
+      "root": {"kind": "pratipadika", "sa": "च", "iast": "ca"},
+      "sense": {"dict": "mw", "headword": "ca", "gloss": "and, both, also"},
+      "meaning": {"en": "and", "hi": "और"}
+     },
+     {
+      "sa": "उभय",
+      "iast": "ubhaya",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "उभय", "iast": "ubhaya"},
+      "sense": {"dict": "mw", "headword": "ubhaya", "gloss": "both, of both kinds"},
+      "meaning": {"en": "both", "hi": "दोनों"}
+     },
+     {
+      "sa": "दत्",
+      "iast": "dat",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "दत्", "iast": "dat"},
+      "sense": {"dict": "mw", "headword": "dat", "gloss": "a tooth"},
+      "meaning": {"en": "tooth", "hi": "दाँत"}
+     }
+    ],
+    "meaning": {"en": "and (animals) with teeth both above and below", "hi": "और ऊपर-नीचे, दोनों ओर दाँतों वाले (पशु)"},
+    "literal": {"en": "and those with teeth on both sides", "hi": "और दोनों ओर दाँतों वाले"},
+    "notes": {
+     "en": "The long ā in ubhayā- is Vedic; the later spelling would be ubhaya-. The two sides are the upper and the lower.",
+     "hi": "उभया- का दीर्घ 'आ' वैदिक है; बाद की भाषा में उभय- होता। दो ओर यानी ऊपर और नीचे।"
+    },
+    "confidence": "high",
+    "sources": ["mw-ca", "mw-ubhaya", "mw-dat", "wikisource-rv-10-90-sayana", "wikisource-vs-31-uvata-mahidhara", "griffith-rv-10-90"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "गावः", "iast": "gāvaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + h → o + h",
+      "explanation": {"en": "The final aḥ of gāvaḥ becomes o before the h of ha (next word): gāvaḥ + ha → gāvo ha.", "hi": "गावः का अन्तिम 'अः' आगे के 'ह' से पहले 'ओ' बन जाता है: गावः + ह → गावो ह।"}
+     }
+    ],
+    "meaning": {"en": "cows", "hi": "गायें"},
+    "confidence": "high",
+    "sources": ["mw-go", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"],
+    "same_as": "madhurashtakam/v8/w3"
+   },
+   "w7": {
+    "padaccheda": [{"sa": "ह", "iast": "ha"}],
+    "components": [
+     {
+      "sa": "ह",
+      "iast": "ha",
+      "pos": "particle",
+      "root": {"kind": "pratipadika", "sa": "ह", "iast": "ha"},
+      "sense": {"dict": "mw", "headword": "ha", "gloss": "indeed, assuredly, verily"},
+      "meaning": {"en": "indeed", "hi": "निश्चय ही"}
+     }
+    ],
+    "meaning": {"en": "indeed", "hi": "निश्चय ही"},
+    "confidence": "high",
+    "sources": ["mw-ha", "wikisource-vs-31-uvata-mahidhara"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "जज्ञिरे", "iast": "jajñire"}],
+    "components": [
+     {
+      "sa": "जज्ञिरे",
+      "iast": "jajñire",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "उत्पन्न होना"}},
+      "formation": "liṭ, 3rd person plural, ātmanepada",
+      "sense": {"dict": "mw", "headword": "jan", "gloss": "to be born or produced, come into existence"},
+      "meaning": {"en": "were born", "hi": "उत्पन्न हुईं"}
+     }
+    ],
+    "meaning": {"en": "were born", "hi": "उत्पन्न हुईं"},
+    "confidence": "high",
+    "sources": ["mw-jan", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "तस्मात्", "iast": "tasmāt"}],
+    "components": [
+     {
+      "sa": "तस्मात्",
+      "iast": "tasmāt",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+      "sense": {"dict": "mw", "headword": "tad", "gloss": "it, that, this"},
+      "meaning": {"en": "from that", "hi": "उससे"}
+     }
+    ],
+    "meaning": {"en": "from that (sacrifice)", "hi": "उस (यज्ञ) से"},
+    "confidence": "high",
+    "sources": ["mw-tad", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "तस्मात्", "iast": "tasmāt"}],
+    "sandhi": [
+     {
+      "name": "ścutva",
+      "rule": "t + j → j + j",
+      "explanation": {
+       "en": "The final t of tasmāt becomes j before the j of jātāḥ (next word): tasmāt + jātāḥ → tasmāj jātāḥ.",
+       "hi": "तस्मात् का अन्तिम 'त्' आगे के 'ज' (जाताः) से पहले 'ज्' बन जाता है: तस्मात् + जाताः → तस्माज्जाताः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "तस्मात्",
+      "iast": "tasmāt",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+      "sense": {"dict": "mw", "headword": "tad", "gloss": "it, that, this"},
+      "meaning": {"en": "from that", "hi": "उससे"}
+     }
+    ],
+    "meaning": {"en": "from that (sacrifice)", "hi": "उस (यज्ञ) से"},
+    "confidence": "high",
+    "sources": ["mw-tad", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w11": {
+    "padaccheda": [{"sa": "जाताः", "iast": "jātāḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-lopa",
+      "rule": "āḥ + a → ā + a",
+      "explanation": {
+       "en": "The final ḥ of jātāḥ drops before the vowel of ajāvayaḥ (next word): jātāḥ + ajāvayaḥ → jātā ajāvayaḥ.",
+       "hi": "जाताः का विसर्ग आगे के स्वर (अजावयः) से पहले हट जाता है: जाताः + अजावयः → जाता अजावयः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "जात",
+      "iast": "jāta",
+      "pos": "participle",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "उत्पन्न होना"}},
+      "formation": "√jan + kta",
+      "sense": {"dict": "mw", "headword": "jāta", "gloss": "born, brought into existence"},
+      "meaning": {"en": "born", "hi": "जन्मा हुआ"}
+     }
+    ],
+    "meaning": {"en": "were born", "hi": "जन्मीं"},
+    "literal": {"en": "(are) born", "hi": "जन्मी हुई (हैं)"},
+    "confidence": "medium",
+    "sources": ["mw-jata", "mw-jan", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w12": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "अजावयः", "iast": "ajāvayaḥ"}],
+    "components": [
+     {
+      "sa": "अज",
+      "iast": "aja",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अज", "iast": "aja"},
+      "sense": {"dict": "mw", "headword": "aja", "gloss": "a he-goat, ram"},
+      "meaning": {"en": "goat", "hi": "बकरा"}
+     },
+     {
+      "sa": "अवि",
+      "iast": "avi",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अवि", "iast": "avi"},
+      "sense": {"dict": "mw", "headword": "avi", "gloss": "a sheep"},
+      "meaning": {"en": "sheep", "hi": "भेड़"}
+     }
+    ],
+    "meaning": {"en": "goats and sheep", "hi": "बकरियाँ और भेड़ें"},
+    "confidence": "medium",
+    "sources": ["mw-ajavi", "mw-aja", "mw-avi", "wikisource-vs-31-uvata-mahidhara", "griffith-rv-10-90"]
+   }
+  }
+ }
+}

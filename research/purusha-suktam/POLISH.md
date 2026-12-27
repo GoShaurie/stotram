@@ -1,0 +1,11 @@
+# Polish queue (apply in one pass after v16, then one judge wave)
+- v4 a3 hi: पुरुष ने देवता, मनुष्य और पशु जैसे अनेक रूप लिए और स्वयं यह सब बनकर सबमें फैल गए।
+- v8 a3: cite Muṇḍaka 2.1.2 (names the puruṣa) if in the saved text, else soften to "a single source".
+- v9 a2: "That steady count is a *chandas*, a metre. The famous Gāyatrī is another, with three such parts."
+- v9 w3: add alternative "offered completely" (mw-sarvahut); v9 w7 confidence medium.
+- v10 a1: "Who else was born with the horses? The first line gives no names." / "घोड़ों के साथ और कौन जन्मा? पहली पंक्ति नाम नहीं गिनाती।"
+- v11 bhāvārtha last sentence: "What are His two arms, His two thighs and His two feet said to be?" / "उनकी दोनों भुजाएँ, दोनों जाँघें और दोनों पैर क्या कहे जाते हैं?"
+- v11 a3: "so that how the brāhmaṇa and the others came to be can be told as question and answer" / "ताकि ब्राह्मण आदि की सृष्टि प्रश्न और उत्तर के रूप में कही जा सके"
+- v11 a1: "One old reading of the Yajurveda sees an inner picture too"; "by the power of their resolve" (no "alone") / "यजुर्वेद की एक पुरानी व्याख्या इसमें एक भीतरी चित्र भी देखती है"; drop केवल
+- v8 a3: CONFIRMED, cite wikisource-mundaka 2.1.2 "दिव्यो ह्यमूर्तः पुरुषः"
+- v13 a1: Aitareya 1.2.3 (checked) = a human body is brought, the gods enter it. Drop "out and back"/"homeward"; moon becomes mind and enters the heart of a human being. Cite 1.2.3.

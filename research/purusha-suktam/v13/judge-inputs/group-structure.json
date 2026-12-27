@@ -1,0 +1,435 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "purusha-suktam", "title": {"sa": "पुरुष सूक्त", "iast": "Puruṣa Sūkta", "en": "Purusha Suktam", "hi": "पुरुष सूक्त"}},
+ "verse": {
+  "id": "v13",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "चन्द्रमा", "iast": "candramā"},
+     {"id": "w2", "text": "मनसो", "iast": "manaso"},
+     {"id": "w3", "text": "जातश्चक्षोः", "iast": "jātaścakṣoḥ"},
+     {"id": "w4", "text": "सूर्यो", "iast": "sūryo"},
+     {"id": "w5", "text": "अजायत", "iast": "ajāyata"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [{"id": "w6", "text": "मुखादिन्द्रश्चाग्निश्च", "iast": "mukhādindraścāgniśca"}, {"id": "w7", "text": "प्राणाद्", "iast": "prāṇād"}, {"id": "w8", "text": "वायुरजायत", "iast": "vāyurajāyata"}],
+    "end": "॥ १३ ॥",
+    "pada_count": 2,
+    "meter_irregular": "Pāda c (mukhād indraś cāgniś ca) has 7 written syllables in every witness; it scans as 8 when cāgniś is read apart as ca agniś, as Vedic recitation allows."
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "पुरुषस्य",
+    "iast": "puruṣasya",
+    "morph": {"type": "subanta", "stem": {"sa": "पुरुष", "iast": "puruṣa"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p2",
+    "meaning": {"en": "of Puruṣa (whose mind, eye, mouth and breath these are)", "hi": "पुरुष के (जिनके ये मन, नेत्र, मुख और प्राण हैं)"}
+   },
+   {
+    "id": "x2",
+    "sa": "अजायेताम्",
+    "iast": "ajāyetām",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "जन्", "iast": "jan", "gana": 4}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "dual", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "(the two) were born", "hi": "(दोनों) उत्पन्न हुए"}
+   }
+  ],
+  "anvaya": ["x1", "p2", "p1", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "p11", "x2", "p12", "p13", "p14"],
+  "compounds": {},
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "चन्द्रमाः",
+    "iast": "candramāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "चन्द्रमस्", "iast": "candramas"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p3"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "मनसः",
+    "iast": "manasaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "मनस्", "iast": "manas"}, "gender": "neuter", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "p3"
+   },
+   {
+    "id": "p3",
+    "words": ["w3"],
+    "sa": "जातः",
+    "iast": "jātaḥ",
+    "morph": {
+     "type": "subanta",
+     "stem": {"sa": "जात", "iast": "jāta"},
+     "gender": "masculine",
+     "case": "nominative",
+     "number": "singular",
+     "krt": {"dhatu": {"sa": "जन्", "iast": "jan", "gana": 4}, "prefixes": [], "suffix": "kta"}
+    },
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "चक्षोः",
+    "iast": "cakṣoḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "चक्षु", "iast": "cakṣu"}, "gender": "masculine", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "p6"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "सूर्यः",
+    "iast": "sūryaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "सूर्य", "iast": "sūrya"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p6"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "अजायत",
+    "iast": "ajāyata",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "जन्", "iast": "jan", "gana": 4}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "मुखात्",
+    "iast": "mukhāt",
+    "morph": {"type": "subanta", "stem": {"sa": "मुख", "iast": "mukha"}, "gender": "neuter", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "x2"
+   },
+   {
+    "id": "p8",
+    "words": ["w6"],
+    "sa": "इन्द्रः",
+    "iast": "indraḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "इन्द्र", "iast": "indra"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2"
+   },
+   {"id": "p9", "words": ["w6"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p10",
+    "words": ["w6"],
+    "sa": "अग्निः",
+    "iast": "agniḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "अग्नि", "iast": "agni"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2"
+   },
+   {"id": "p11", "words": ["w6"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p12",
+    "words": ["w7"],
+    "sa": "प्राणात्",
+    "iast": "prāṇāt",
+    "morph": {"type": "subanta", "stem": {"sa": "प्राण", "iast": "prāṇa"}, "gender": "masculine", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "p14"
+   },
+   {
+    "id": "p13",
+    "words": ["w8"],
+    "sa": "वायुः",
+    "iast": "vāyuḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "वायु", "iast": "vāyu"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p14"
+   },
+   {
+    "id": "p14",
+    "words": ["w8"],
+    "sa": "अजायत",
+    "iast": "ajāyata",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "जन्", "iast": "jan", "gana": 4}, "prefixes": [], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "चन्द्रमाः", "iast": "candramāḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-lopa",
+      "rule": "āḥ + voiced consonant → ā",
+      "explanation": {
+       "en": "The final ḥ of candramāḥ drops before the m of manasaḥ (next word): candramāḥ + manasaḥ → candramā manasaḥ.",
+       "hi": "चन्द्रमाः का अन्तिम विसर्ग अगले शब्द (मनसः) के 'म' से पहले लुप्त हो जाता है: चन्द्रमाः + मनसः → चन्द्रमा मनसः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "चन्द्रमस्",
+      "iast": "candramas",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "चन्द्रमस्", "iast": "candramas"},
+      "sense": {"dict": "mw", "headword": "candramas", "gloss": "the moon, deity of the moon"},
+      "meaning": {"en": "moon", "hi": "चन्द्रमा"}
+     }
+    ],
+    "meaning": {"en": "the moon", "hi": "चन्द्रमा"},
+    "confidence": "high",
+    "sources": ["mw-candramas", "wikisource-rv-10-90-sayana", "griffith-rv-10-90", "wisdomlib-rv-10-90-13"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "मनसः", "iast": "manasaḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "The ending aḥ becomes o before the j of jātaḥ (next word): manasaḥ + jātaḥ → manaso jātaḥ.", "hi": "अन्त का 'अः' अगले शब्द (जातः) के 'ज' से पहले 'ओ' बन जाता है: मनसः + जातः → मनसो जातः।"}
+     }
+    ],
+    "meaning": {"en": "from the mind (of Puruṣa)", "hi": "(पुरुष के) मन से"},
+    "confidence": "high",
+    "sources": ["mw-manas", "wikisource-rv-10-90-sayana", "griffith-rv-10-90", "wisdomlib-rv-10-90-13"],
+    "same_as": "nasadiya-sukta/v4/w4"
+   },
+   "w3": {
+    "padaccheda": [{"sa": "जातः", "iast": "jātaḥ"}, {"sa": "चक्षोः", "iast": "cakṣoḥ"}],
+    "sandhi": [
+     {
+      "name": "ścutva",
+      "rule": "ḥ + c → ś + c",
+      "explanation": {"en": "The final ḥ of jātaḥ becomes ś before the c of cakṣoḥ: jātaḥ + cakṣoḥ → jātaś cakṣoḥ.", "hi": "जातः का विसर्ग चक्षोः के 'च' से पहले 'श्' बन जाता है: जातः + चक्षोः → जातश्चक्षोः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "जात",
+      "iast": "jāta",
+      "pos": "participle",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "जन्म लेना, उत्पन्न होना"}},
+      "formation": "√jan + kta (past participle)",
+      "sense": {"dict": "mw", "headword": "jāta", "gloss": "born, brought into existence"},
+      "meaning": {"en": "born", "hi": "उत्पन्न"}
+     },
+     {
+      "sa": "चक्षु",
+      "iast": "cakṣu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "चक्षु", "iast": "cakṣu"},
+      "sense": {"dict": "mw", "headword": "cakṣu", "gloss": "the eye"},
+      "meaning": {"en": "eye", "hi": "नेत्र"}
+     }
+    ],
+    "meaning": {"en": "(the moon) was born; from the eye (of Puruṣa)", "hi": "(चन्द्रमा) उत्पन्न हुआ; (पुरुष के) नेत्र से"},
+    "notes": {
+     "en": "cakṣoḥ comes from cakṣu, a rare Vedic word for the eye. The usual word is cakṣus, which would give cakṣuṣaḥ, 'from the eye'.",
+     "hi": "चक्षोः आँख के लिए विरल वैदिक शब्द 'चक्षु' से बना है। प्रचलित शब्द 'चक्षुस्' है, जिससे 'चक्षुषः' (आँख से) बनता।"
+    },
+    "confidence": "high",
+    "sources": ["mw-jata", "mw-jan", "mw-cakshu", "mw-cakshus", "wikisource-rv-10-90-sayana", "griffith-rv-10-90", "wisdomlib-rv-10-90-13"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "सूर्यः", "iast": "sūryaḥ"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + a → o a",
+      "explanation": {
+       "en": "The ending aḥ becomes o before the a of ajāyata (next word). In this Vedic line that a is kept, not dropped: sūryaḥ + ajāyata → sūryo ajāyata.",
+       "hi": "अन्त का 'अः' अगले शब्द (अजायत) के 'अ' से पहले 'ओ' बन जाता है। इस वैदिक पंक्ति में वह 'अ' लुप्त नहीं होता: सूर्यः + अजायत → सूर्यो अजायत।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "सूर्य",
+      "iast": "sūrya",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "सूर्य", "iast": "sūrya"},
+      "sense": {"dict": "mw", "headword": "sūrya", "gloss": "the sun or its deity"},
+      "meaning": {"en": "sun", "hi": "सूर्य"}
+     }
+    ],
+    "meaning": {"en": "the sun", "hi": "सूर्य"},
+    "confidence": "high",
+    "sources": ["mw-surya", "wikisource-rv-10-90-sayana", "griffith-rv-10-90", "wisdomlib-rv-10-90-13"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "अजायत", "iast": "ajāyata"}],
+    "components": [
+     {
+      "sa": "अजायत",
+      "iast": "ajāyata",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "जन्म लेना, उत्पन्न होना"}},
+      "formation": "laṅ (past), ātmanepada, 3rd person singular",
+      "sense": {"dict": "mw", "headword": "jan", "gloss": "to be born"},
+      "meaning": {"en": "was born", "hi": "उत्पन्न हुआ"}
+     }
+    ],
+    "meaning": {"en": "(the sun) was born", "hi": "(सूर्य) उत्पन्न हुआ"},
+    "confidence": "high",
+    "sources": ["mw-jan", "wikisource-rv-10-90-sayana", "griffith-rv-10-90", "wisdomlib-rv-10-90-13"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "मुखात्", "iast": "mukhāt"}, {"sa": "इन्द्रः", "iast": "indraḥ"}, {"sa": "च", "iast": "ca"}, {"sa": "अग्निः", "iast": "agniḥ"}, {"sa": "च", "iast": "ca"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + i → d + i",
+      "explanation": {
+       "en": "The final t of mukhāt becomes d before the i of indraḥ: mukhāt + indraḥ → mukhād indraḥ.",
+       "hi": "मुखात् का अन्तिम 'त्' इन्द्रः के 'इ' से पहले 'द्' बन जाता है: मुखात् + इन्द्रः → मुखादिन्द्रः।"
+      }
+     },
+     {
+      "name": "ścutva",
+      "rule": "ḥ + c → ś + c",
+      "explanation": {
+       "en": "The final ḥ becomes ś before the c of ca, twice: indraḥ + ca → indraś ca, agniḥ + ca → agniś ca.",
+       "hi": "अन्तिम विसर्ग 'च' से पहले 'श्' बन जाता है, दो बार: इन्द्रः + च → इन्द्रश्च, अग्निः + च → अग्निश्च।"
+      }
+     },
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "The a of ca joins the a of agniḥ into one long ā: ca + agniḥ → cāgniḥ. Reading the two apart (ca agniś ca) gives the quarter its eight syllables.",
+       "hi": "च का 'अ' और अग्निः का 'अ' मिलकर दीर्घ 'आ' बनते हैं: च + अग्निः → चाग्निः। दोनों को अलग पढ़ने पर (च अग्निश्च) चरण के आठ अक्षर पूरे होते हैं।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "मुख",
+      "iast": "mukha",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "मुख", "iast": "mukha"},
+      "sense": {"dict": "mw", "headword": "mukha", "gloss": "the mouth, face, countenance"},
+      "meaning": {"en": "mouth", "hi": "मुख"}
+     },
+     {
+      "sa": "इन्द्र",
+      "iast": "indra",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "इन्द्र", "iast": "indra"},
+      "sense": {"dict": "mw", "headword": "indra", "gloss": "the god of the atmosphere and sky"},
+      "meaning": {"en": "Indra", "hi": "इन्द्र"}
+     },
+     {
+      "sa": "च",
+      "iast": "ca",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "च", "iast": "ca"},
+      "sense": {"dict": "mw", "headword": "ca", "gloss": "and, both, also"},
+      "meaning": {"en": "both", "hi": "और"}
+     },
+     {
+      "sa": "अग्नि",
+      "iast": "agni",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "अग्नि", "iast": "agni"},
+      "sense": {"dict": "mw", "headword": "agni", "gloss": "the god of fire"},
+      "meaning": {"en": "Agni", "hi": "अग्नि"}
+     },
+     {
+      "sa": "च",
+      "iast": "ca",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "च", "iast": "ca"},
+      "sense": {"dict": "mw", "headword": "ca", "gloss": "and, both, also"},
+      "meaning": {"en": "and", "hi": "और"}
+     }
+    ],
+    "meaning": {"en": "from the mouth (of Puruṣa), both Indra and Agni, the god of fire", "hi": "(पुरुष के) मुख से इन्द्र और अग्नि देव, दोनों"},
+    "aside": {
+     "en": "The small word *ca*, \"and\", is said twice, once after each name: Indra *and* Agni, both. The two gods share one birthplace, the mouth of Puruṣa.",
+     "hi": "छोटा-सा शब्द *च* (और) दो बार आता है, हर नाम के बाद एक बार: इन्द्र भी, अग्नि भी। दोनों देवताओं का जन्मस्थान एक ही है, पुरुष का मुख।"
+    },
+    "confidence": "high",
+    "sources": ["mw-mukha", "mw-indra", "mw-ca", "mw-agni", "wikisource-rv-10-90-sayana", "griffith-rv-10-90", "wisdomlib-rv-10-90-13"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "प्राणात्", "iast": "prāṇāt"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + v → d + v",
+      "explanation": {
+       "en": "The final t of prāṇāt becomes d before the v of vāyuḥ (next word): prāṇāt + vāyuḥ → prāṇād vāyuḥ.",
+       "hi": "प्राणात् का अन्तिम 'त्' अगले शब्द (वायुः) के 'व' से पहले 'द्' बन जाता है: प्राणात् + वायुः → प्राणाद्वायुः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "प्राण",
+      "iast": "prāṇa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "dhatu", "sa": "अन्", "iast": "an", "gana": 2, "prefixes": ["pra"], "gloss": {"en": "to breathe", "hi": "साँस लेना"}},
+      "formation": "pra + √an + ghañ (action noun)",
+      "sense": {"dict": "mw", "headword": "prāṇa", "gloss": "the breath of life, breath"},
+      "meaning": {"en": "breath", "hi": "प्राण"}
+     }
+    ],
+    "meaning": {"en": "from the breath (of Puruṣa)", "hi": "(पुरुष के) प्राण से, उनकी साँस से"},
+    "confidence": "high",
+    "sources": ["mw-prana", "wikisource-rv-10-90-sayana", "griffith-rv-10-90", "wisdomlib-rv-10-90-13"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "वायुः", "iast": "vāyuḥ"}, {"sa": "अजायत", "iast": "ajāyata"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "uḥ + a → ur + a",
+      "explanation": {"en": "The final ḥ of vāyuḥ becomes r before the a of ajāyata: vāyuḥ + ajāyata → vāyur ajāyata.", "hi": "वायुः का विसर्ग अजायत के 'अ' से पहले 'र्' बन जाता है: वायुः + अजायत → वायुरजायत।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "वायु",
+      "iast": "vāyu",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "वायु", "iast": "vāyu"},
+      "sense": {"dict": "mw", "headword": "vāyu", "gloss": "the god of the wind"},
+      "meaning": {"en": "wind", "hi": "वायु"}
+     },
+     {
+      "sa": "अजायत",
+      "iast": "ajāyata",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "जन्", "iast": "jan", "gana": 4, "gloss": {"en": "to be born", "hi": "जन्म लेना, उत्पन्न होना"}},
+      "formation": "laṅ (past), ātmanepada, 3rd person singular",
+      "sense": {"dict": "mw", "headword": "jan", "gloss": "to be born"},
+      "meaning": {"en": "was born", "hi": "उत्पन्न हुआ"}
+     }
+    ],
+    "meaning": {"en": "Vāyu, the wind, was born", "hi": "वायु देव, अर्थात् पवन, उत्पन्न हुए"},
+    "confidence": "high",
+    "sources": ["mw-vayu", "mw-jan", "wikisource-rv-10-90-sayana", "griffith-rv-10-90", "wisdomlib-rv-10-90-13"]
+   }
+  }
+ }
+}

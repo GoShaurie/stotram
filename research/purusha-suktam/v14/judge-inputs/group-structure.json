@@ -1,0 +1,458 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "purusha-suktam", "title": {"sa": "पुरुष सूक्त", "iast": "Puruṣa Sūkta", "en": "Purusha Suktam", "hi": "पुरुष सूक्त"}},
+ "verse": {
+  "id": "v14",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "नाभ्या", "iast": "nābhyā"},
+     {"id": "w2", "text": "आसीदन्तरिक्षं", "iast": "āsīdantarikṣaṃ"},
+     {"id": "w3", "text": "शीर्ष्णो", "iast": "śīrṣṇo"},
+     {"id": "w4", "text": "द्यौः", "iast": "dyauḥ"},
+     {"id": "w5", "text": "समवर्तत", "iast": "samavartata"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w6", "text": "पद्भ्यां", "iast": "padbhyāṃ"},
+     {"id": "w7", "text": "भूमिर्दिशः", "iast": "bhūmirdiśaḥ"},
+     {"id": "w8", "text": "श्रोत्रात्", "iast": "śrotrāt"},
+     {"id": "w9", "text": "तथा", "iast": "tathā"},
+     {"id": "w10", "text": "लोकाँ", "iast": "lokām̐"},
+     {"id": "w11", "text": "अकल्पयन्", "iast": "akalpayan"}
+    ],
+    "end": "॥ १४ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "पुरुषस्य",
+    "iast": "puruṣasya",
+    "morph": {"type": "subanta", "stem": {"sa": "पुरुष", "iast": "puruṣa"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p1",
+    "meaning": {"en": "of Puruṣa (whose navel, head, feet and ear these are)", "hi": "पुरुष की (जिनके ये नाभि, सिर, पैर और कान हैं)"}
+   },
+   {
+    "id": "x2",
+    "sa": "समवर्तत",
+    "iast": "samavartata",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "वृत्", "iast": "vṛt", "gana": 1}, "prefixes": ["sam"], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "arose (the earth)", "hi": "(भूमि) उत्पन्न हुई"}
+   },
+   {
+    "id": "x3",
+    "sa": "समवर्तन्त",
+    "iast": "samavartanta",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "वृत्", "iast": "vṛt", "gana": 1}, "prefixes": ["sam"], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "arose (the directions)", "hi": "(दिशाएँ) उत्पन्न हुईं"}
+   },
+   {
+    "id": "x4",
+    "sa": "देवाः",
+    "iast": "devāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "देव", "iast": "deva"}, "gender": "masculine", "case": "nominative", "number": "plural"},
+    "role": "kartā",
+    "head": "p13",
+    "meaning": {"en": "the gods", "hi": "देवताओं ने"}
+   }
+  ],
+  "anvaya": ["x1", "p1", "p3", "p2", "p4", "p5", "p6", "p7", "p8", "x2", "p10", "p9", "x3", "p11", "x4", "p12", "p13"],
+  "compounds": {},
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "नाभ्याः",
+    "iast": "nābhyāḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "नाभि", "iast": "nābhi"}, "gender": "feminine", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "p2"
+   },
+   {
+    "id": "p2",
+    "words": ["w2"],
+    "sa": "आसीत्",
+    "iast": "āsīt",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "अन्तरिक्षम्",
+    "iast": "antarikṣam",
+    "morph": {"type": "subanta", "stem": {"sa": "अन्तरिक्ष", "iast": "antarikṣa"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p2"
+   },
+   {
+    "id": "p4",
+    "words": ["w3"],
+    "sa": "शीर्ष्णः",
+    "iast": "śīrṣṇaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "शीर्षन्", "iast": "śīrṣan"}, "gender": "neuter", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "p6"
+   },
+   {
+    "id": "p5",
+    "words": ["w4"],
+    "sa": "द्यौः",
+    "iast": "dyauḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "दिव्", "iast": "div"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "p6"
+   },
+   {
+    "id": "p6",
+    "words": ["w5"],
+    "sa": "समवर्तत",
+    "iast": "samavartata",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "वृत्", "iast": "vṛt", "gana": 1}, "prefixes": ["sam"], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "ātmanepada"},
+    "role": "kriyā",
+    "head": null
+   },
+   {
+    "id": "p7",
+    "words": ["w6"],
+    "sa": "पद्भ्याम्",
+    "iast": "padbhyām",
+    "morph": {"type": "subanta", "stem": {"sa": "पद्", "iast": "pad"}, "gender": "masculine", "case": "ablative", "number": "dual"},
+    "role": "apādāna",
+    "head": "x2"
+   },
+   {
+    "id": "p8",
+    "words": ["w7"],
+    "sa": "भूमिः",
+    "iast": "bhūmiḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "भूमि", "iast": "bhūmi"}, "gender": "feminine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2"
+   },
+   {
+    "id": "p9",
+    "words": ["w7"],
+    "sa": "दिशः",
+    "iast": "diśaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "दिश्", "iast": "diś"}, "gender": "feminine", "case": "nominative", "number": "plural"},
+    "role": "kartā",
+    "head": "x3"
+   },
+   {
+    "id": "p10",
+    "words": ["w8"],
+    "sa": "श्रोत्रात्",
+    "iast": "śrotrāt",
+    "morph": {"type": "subanta", "stem": {"sa": "श्रोत्र", "iast": "śrotra"}, "gender": "neuter", "case": "ablative", "number": "singular"},
+    "role": "apādāna",
+    "head": "x3"
+   },
+   {"id": "p11", "words": ["w9"], "sa": "तथा", "iast": "tathā", "morph": {"type": "avyaya"}, "role": "kriyā-viśeṣaṇa", "head": "p13"},
+   {
+    "id": "p12",
+    "words": ["w10"],
+    "sa": "लोकान्",
+    "iast": "lokān",
+    "morph": {"type": "subanta", "stem": {"sa": "लोक", "iast": "loka"}, "gender": "masculine", "case": "accusative", "number": "plural"},
+    "role": "karma",
+    "head": "p13"
+   },
+   {
+    "id": "p13",
+    "words": ["w11"],
+    "sa": "अकल्पयन्",
+    "iast": "akalpayan",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "कृप्", "iast": "kṛp", "gana": 1}, "sanadi": "ṇic", "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "नाभ्याः", "iast": "nābhyāḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-lopa",
+      "rule": "āḥ + ā → ā + ā",
+      "explanation": {
+       "en": "The final ḥ of nābhyāḥ drops before the vowel of āsīt (next word): nābhyāḥ + āsīt → nābhyā āsīt.",
+       "hi": "नाभ्याः का विसर्ग आगे के स्वर (आसीत्) से पहले हट जाता है: नाभ्याः + आसीत् → नाभ्या आसीत्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "नाभि",
+      "iast": "nābhi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "नाभि", "iast": "nābhi"},
+      "sense": {"dict": "mw", "headword": "nābhi", "gloss": "the navel"},
+      "meaning": {"en": "navel", "hi": "नाभि"}
+     }
+    ],
+    "meaning": {"en": "from the navel (of Puruṣa)", "hi": "(पुरुष की) नाभि से"},
+    "confidence": "high",
+    "sources": ["mw-nabhi", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "आसीत्", "iast": "āsīt"}, {"sa": "अन्तरिक्षम्", "iast": "antarikṣam"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + a → d + a",
+      "explanation": {
+       "en": "The final t of āsīt becomes d before the vowel of antarikṣam: āsīt + antarikṣam → āsīd antarikṣam.",
+       "hi": "आसीत् का अन्तिम 'त्' आगे के स्वर (अन्तरिक्षम्) से पहले 'द्' बन जाता है: आसीत् + अन्तरिक्षम् → आसीदन्तरिक्षम्।"
+      }
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + ś → ṃ + ś",
+      "explanation": {"en": "The final m of antarikṣam becomes ṃ before the ś of śīrṣṇaḥ (next word).", "hi": "अन्तरिक्षम् का अन्तिम 'म्' आगे के 'श' (शीर्ष्णः) से पहले अनुस्वार बन जाता है।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "आसीत्",
+      "iast": "āsīt",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "अस्", "iast": "as", "gana": 2, "gloss": {"en": "to be, to come to be", "hi": "होना"}},
+      "formation": "laṅ, 3rd person singular",
+      "sense": {"dict": "mw", "headword": "as", "gloss": "to be, live, exist, be present"},
+      "meaning": {"en": "came to be", "hi": "हुआ"}
+     },
+     {
+      "sa": "अन्तरिक्ष",
+      "iast": "antarikṣa",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अन्तरिक्ष", "iast": "antarikṣa"},
+      "sense": {"dict": "mw", "headword": "antarikṣa", "gloss": "the intermediate space between heaven and earth"},
+      "meaning": {"en": "mid-space", "hi": "अन्तरिक्ष"}
+     }
+    ],
+    "meaning": {"en": "the space between earth and sky came to be", "hi": "अन्तरिक्ष (पृथ्वी और द्युलोक के बीच का स्थान) हुआ"},
+    "confidence": "high",
+    "sources": ["mw-as", "mw-antariksha", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "शीर्ष्णः", "iast": "śīrṣṇaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → o",
+      "rule": "aḥ + d → o + d",
+      "explanation": {
+       "en": "The final aḥ of śīrṣṇaḥ becomes o before the d of dyauḥ (next word): śīrṣṇaḥ + dyauḥ → śīrṣṇo dyauḥ.",
+       "hi": "शीर्ष्णः का अन्तिम 'अः' आगे के 'द' (द्यौः) से पहले 'ओ' बन जाता है: शीर्ष्णः + द्यौः → शीर्ष्णो द्यौः।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "शीर्षन्",
+      "iast": "śīrṣan",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "शीर्षन्", "iast": "śīrṣan"},
+      "sense": {"dict": "mw", "headword": "śīrṣan", "gloss": "the head"},
+      "meaning": {"en": "head", "hi": "सिर"}
+     }
+    ],
+    "meaning": {"en": "from the head (of Puruṣa)", "hi": "(पुरुष के) सिर से"},
+    "confidence": "high",
+    "sources": ["mw-shirshan", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "द्यौः", "iast": "dyauḥ"}],
+    "meaning": {"en": "the sky, the bright heaven above", "hi": "द्युलोक, ऊपर का चमकता आकाश"},
+    "confidence": "high",
+    "sources": ["mw-div", "mw-dyu", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"],
+    "same_as": "om-dyauh-shanti/v1/w2"
+   },
+   "w5": {
+    "padaccheda": [{"sa": "सम्", "iast": "sam"}, {"sa": "अवर्तत", "iast": "avartata"}],
+    "components": [
+     {
+      "sa": "सम्",
+      "iast": "sam",
+      "pos": "prefix",
+      "root": {"kind": "pratipadika", "sa": "सम्", "iast": "sam"},
+      "sense": {"dict": "mw", "headword": "sam", "gloss": "together, altogether"},
+      "meaning": {"en": "fully", "hi": "पूरी तरह"}
+     },
+     {
+      "sa": "अवर्तत",
+      "iast": "avartata",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "वृत्", "iast": "vṛt", "gana": 1, "prefixes": ["sam"], "gloss": {"en": "to turn, to take place; with sam, to arise", "hi": "घूमना, होना; सम् के साथ, उत्पन्न होना"}},
+      "formation": "laṅ, 3rd person singular, ātmanepada, of sam + √vṛt",
+      "sense": {"dict": "mw", "headword": "vṛt", "gloss": "take place, occur"},
+      "meaning": {"en": "arose", "hi": "उत्पन्न हुआ"}
+     }
+    ],
+    "meaning": {"en": "arose, came into being", "hi": "उत्पन्न हुआ"},
+    "confidence": "medium",
+    "sources": ["mw-sam", "mw-vrt", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-14"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "पद्भ्याम्", "iast": "padbhyām"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + bh → ṃ + bh",
+      "explanation": {"en": "The final m of padbhyām becomes ṃ before the bh of bhūmiḥ (next word).", "hi": "पद्भ्याम् का अन्तिम 'म्' आगे के 'भ' (भूमिः) से पहले अनुस्वार बन जाता है।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "पद्",
+      "iast": "pad",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पद्", "iast": "pad"},
+      "sense": {"dict": "mw", "headword": "pad", "gloss": "a foot"},
+      "meaning": {"en": "foot", "hi": "पैर"}
+     }
+    ],
+    "meaning": {"en": "from the two feet (of Puruṣa)", "hi": "(पुरुष के) दोनों पैरों से"},
+    "confidence": "high",
+    "sources": ["mw-pad", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "भूमिः", "iast": "bhūmiḥ"}, {"sa": "दिशः", "iast": "diśaḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga → r",
+      "rule": "iḥ + d → ir + d",
+      "explanation": {"en": "The final ḥ of bhūmiḥ becomes r before the d of diśaḥ: bhūmiḥ + diśaḥ → bhūmir diśaḥ.", "hi": "भूमिः का विसर्ग आगे के 'द' (दिशः) से पहले 'र्' बन जाता है: भूमिः + दिशः → भूमिर्दिशः।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "भूमि",
+      "iast": "bhūmi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "भूमि", "iast": "bhūmi"},
+      "sense": {"dict": "mw", "headword": "bhūmi", "gloss": "the earth, soil, ground"},
+      "meaning": {"en": "earth", "hi": "भूमि"}
+     },
+     {
+      "sa": "दिश्",
+      "iast": "diś",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "दिश्", "iast": "diś"},
+      "sense": {"dict": "mw", "headword": "diś", "gloss": "direction, cardinal point"},
+      "meaning": {"en": "direction", "hi": "दिशा"}
+     }
+    ],
+    "meaning": {"en": "the earth (came from the feet); the directions (came from the ear)", "hi": "भूमि (पैरों से); दिशाएँ (कान से)"},
+    "literal": {"en": "the earth, the directions", "hi": "भूमि, दिशाएँ"},
+    "confidence": "high",
+    "sources": ["mw-bhumi", "mw-dish", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "श्रोत्रात्", "iast": "śrotrāt"}],
+    "components": [
+     {
+      "sa": "श्रोत्र",
+      "iast": "śrotra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "श्रोत्र", "iast": "śrotra"},
+      "sense": {"dict": "mw", "headword": "śrotra", "gloss": "the organ of hearing, ear"},
+      "meaning": {"en": "ear", "hi": "कान"}
+     }
+    ],
+    "meaning": {"en": "from the ear (of Puruṣa)", "hi": "(पुरुष के) कान से"},
+    "confidence": "high",
+    "sources": ["mw-shrotra", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "तथा", "iast": "tathā"}],
+    "components": [
+     {
+      "sa": "तथा",
+      "iast": "tathā",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "तथा", "iast": "tathā"},
+      "sense": {"dict": "mw", "headword": "tathā", "gloss": "in that manner, so, thus"},
+      "meaning": {"en": "thus", "hi": "इस प्रकार"}
+     }
+    ],
+    "meaning": {"en": "in this way", "hi": "इस प्रकार"},
+    "alternatives": [
+     {
+      "reading": {"en": "in the same way (as the moon, the sun and the rest were made)", "hi": "उसी प्रकार (जैसे चन्द्रमा, सूर्य आदि रचे गए)"},
+      "note": "Sāyaṇa and Mahīdhara pair tathā with an implied yathā: as the gods made the moon and the rest (mantra 13), so they made these worlds."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-tatha", "griffith-rv-10-90", "wisdomlib-rv-10-90-14", "wikisource-rv-10-90-sayana"]
+   },
+   "w10": {
+    "padaccheda": [{"sa": "लोकान्", "iast": "lokān"}],
+    "sandhi": [
+     {
+      "name": "anunāsika",
+      "rule": "ān + a → ām̐ + a",
+      "explanation": {
+       "en": "In the Ṛgveda the final n of lokān turns into a nasal sound on the ā before a vowel: lokān + akalpayan → lokām̐ akalpayan.",
+       "hi": "ऋग्वेद में स्वर से पहले लोकान् का अन्तिम 'न्' हटकर 'आ' को नासिक्य बना देता है: लोकान् + अकल्पयन् → लोकाँ अकल्पयन्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "लोक",
+      "iast": "loka",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "लोक", "iast": "loka"},
+      "sense": {"dict": "mw", "headword": "loka", "gloss": "the wide space or world"},
+      "meaning": {"en": "world", "hi": "लोक"}
+     }
+    ],
+    "meaning": {"en": "the worlds", "hi": "लोकों को"},
+    "confidence": "high",
+    "sources": ["mw-loka", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w11": {
+    "padaccheda": [{"sa": "अकल्पयन्", "iast": "akalpayan"}],
+    "components": [
+     {
+      "sa": "अकल्पयन्",
+      "iast": "akalpayan",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "कॢप्", "iast": "kḷp", "gana": 1, "gloss": {"en": "to be in order; here, to put in order, to form", "hi": "व्यवस्थित होना; यहाँ, रचना"}},
+      "formation": "laṅ, 3rd person plural of √kḷp + ṇic",
+      "sense": {"dict": "mw", "headword": "kḷp", "gloss": "to set in order, arrange"},
+      "meaning": {"en": "they formed", "hi": "रचा"}
+     }
+    ],
+    "meaning": {"en": "(the gods) formed, set in order", "hi": "(देवताओं ने) रचा"},
+    "aside": {
+     "en": "Mantra 11 asked in how many ways they arranged Puruṣa (*vyakalpayan*). The answer closes on the same verb: *akalpayan*, they formed the worlds.",
+     "hi": "मन्त्र 11 ने पूछा था कि पुरुष को कितने प्रकार से रचा गया (*व्यकल्पयन्*)। उत्तर उसी क्रिया पर पूरा होता है: *अकल्पयन्*, उन्होंने लोकों को रचा।"
+    },
+    "confidence": "high",
+    "sources": ["mw-klp", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   }
+  }
+ }
+}

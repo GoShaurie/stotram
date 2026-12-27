@@ -1,0 +1,491 @@
+{
+ "id": "v1",
+ "number": 1,
+ "kind": "verse",
+ "concepts": ["cosmic-person", "more-than-the-world"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "सहस्रशीर्षा", "iast": "sahasraśīrṣā"},
+    {"id": "w2", "text": "पुरुषः", "iast": "puruṣaḥ"},
+    {"id": "w3", "text": "सहस्राक्षः", "iast": "sahasrākṣaḥ"},
+    {"id": "w4", "text": "सहस्रपात्", "iast": "sahasrapāt"}
+   ],
+   "end": "।",
+   "pada_count": 2
+  },
+  {
+   "words": [
+    {"id": "w5", "text": "स", "iast": "sa"},
+    {"id": "w6", "text": "भूमिं", "iast": "bhūmiṃ"},
+    {"id": "w7", "text": "विश्वतो", "iast": "viśvato"},
+    {"id": "w8", "text": "वृत्वात्यतिष्ठद्", "iast": "vṛtvātyatiṣṭhad"},
+    {"id": "w9", "text": "दशाङ्गुलम्", "iast": "daśāṅgulam"}
+   ],
+   "end": "॥ १ ॥",
+   "pada_count": 2,
+   "meter_irregular": "Pādas c and d are joined (vṛtvāty = vṛtvā aty), so the line has 15 written syllables; read apart, each pāda has its 8."
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w1"],
+   "iast": "sahasra-śīrṣā",
+   "type": "bahuvrīhi",
+   "vigraha": "सहस्रं शीर्षाणि यस्य सः",
+   "meaning": {"en": "He who has a thousand heads", "hi": "जिनके हज़ार सिर हैं"}
+  },
+  "c2": {
+   "members": ["w3"],
+   "iast": "sahasra-akṣaḥ",
+   "type": "bahuvrīhi",
+   "vigraha": "सहस्रम् अक्षीणि यस्य सः",
+   "meaning": {"en": "He who has a thousand eyes", "hi": "जिनकी हज़ार आँखें हैं"}
+  },
+  "c3": {
+   "members": ["w4"],
+   "iast": "sahasra-pāt",
+   "type": "bahuvrīhi",
+   "vigraha": "सहस्रं पादाः यस्य सः",
+   "meaning": {"en": "He who has a thousand feet", "hi": "जिनके हज़ार पैर हैं"}
+  },
+  "c4": {
+   "members": ["w9"],
+   "iast": "daśa-aṅgulam",
+   "type": "dvigu",
+   "vigraha": "दशानाम् अङ्गुलीनां समाहारः",
+   "meaning": {"en": "a length of ten fingers", "hi": "दस अंगुल की लम्बाई"}
+  }
+ },
+ "padas": [
+  {
+   "id": "p1", "words": ["w1"], "sa": "सहस्रशीर्षा", "iast": "sahasraśīrṣā",
+   "morph": {"type": "subanta", "stem": {"sa": "सहस्रशीर्षन्", "iast": "sahasraśīrṣan"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa", "head": "p2"
+  },
+  {
+   "id": "p2", "words": ["w2"], "sa": "पुरुषः", "iast": "puruṣaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "पुरुष", "iast": "puruṣa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "x1"
+  },
+  {
+   "id": "p3", "words": ["w3"], "sa": "सहस्राक्षः", "iast": "sahasrākṣaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "सहस्राक्ष", "iast": "sahasrākṣa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa", "head": "p2"
+  },
+  {
+   "id": "p4", "words": ["w4"], "sa": "सहस्रपात्", "iast": "sahasrapāt",
+   "morph": {"type": "subanta", "stem": {"sa": "सहस्रपाद्", "iast": "sahasrapād"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa", "head": "p2"
+  },
+  {
+   "id": "p5", "words": ["w5"], "sa": "सः", "iast": "saḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā", "head": "p9"
+  },
+  {
+   "id": "p6", "words": ["w6"], "sa": "भूमिम्", "iast": "bhūmim",
+   "morph": {"type": "subanta", "stem": {"sa": "भूमि", "iast": "bhūmi"}, "gender": "feminine", "case": "accusative", "number": "singular"},
+   "role": "karma", "head": "p8"
+  },
+  {
+   "id": "p7", "words": ["w7"], "sa": "विश्वतः", "iast": "viśvataḥ",
+   "morph": {"type": "avyaya"},
+   "role": "kriyā-viśeṣaṇa", "head": "p8"
+  },
+  {
+   "id": "p8", "words": ["w8"], "sa": "वृत्वा", "iast": "vṛtvā",
+   "morph": {"type": "avyaya", "krt": {"dhatu": {"sa": "वृ", "iast": "vṛ", "gana": 5}, "prefixes": [], "suffix": "ktvā"}},
+   "role": "pūrvakāla", "head": "p9"
+  },
+  {
+   "id": "p9", "words": ["w8"], "sa": "अत्यतिष्ठत्", "iast": "atyatiṣṭhat",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "स्था", "iast": "sthā", "gana": 1}, "prefixes": ["ati"], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null
+  },
+  {
+   "id": "p10", "words": ["w9"], "sa": "दशाङ्गुलम्", "iast": "daśāṅgulam",
+   "morph": {"type": "subanta", "stem": {"sa": "दशाङ्गुल", "iast": "daśāṅgula"}, "gender": "neuter", "case": "accusative", "number": "singular"},
+   "role": "kriyā-viśeṣaṇa", "head": "p9"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1", "sa": "अस्ति", "iast": "asti",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā", "head": null,
+   "meaning": {"en": "is", "hi": "हैं"}
+  }
+ ],
+ "anvaya": ["p2", "p1", "p3", "p4", "x1", "p5", "p6", "p7", "p8", "p10", "p9"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "Thousand-headed"},
+     {"refs": ["x1"], "text": "is"},
+     {"refs": ["w2"], "text": "Puruṣa, the cosmic Person,"},
+     {"refs": ["w3"], "text": "thousand-eyed,"},
+     {"refs": ["w4"], "text": "thousand-footed."}
+    ],
+    [
+     {"refs": ["w5"], "text": "He,"},
+     {"refs": ["w8"], "text": "having covered"},
+     {"refs": ["w6"], "text": "the earth"},
+     {"refs": ["w7"], "text": "on every side,"},
+     {"refs": ["w8"], "text": "stood beyond it"},
+     {"refs": ["w9"], "text": "by the breadth of ten fingers."}
+    ]
+   ],
+   "bhavartha": "Puruṣa, the cosmic Person, has a thousand heads, a thousand eyes and a thousand feet. He covers the earth from every side, and still the earth cannot hold all of Him: He stands ten fingers beyond it."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w1"], "text": "हज़ार सिरों वाले"},
+     {"refs": ["w2"], "text": "विराट् पुरुष"},
+     {"refs": ["w3"], "text": "हज़ार आँखों वाले"},
+     {"refs": ["w4"], "text": "और हज़ार पैरों वाले"},
+     {"refs": ["x1"], "text": "हैं।"}
+    ],
+    [
+     {"refs": ["w5"], "text": "वे"},
+     {"refs": ["w6"], "text": "पृथ्वी को"},
+     {"refs": ["w7"], "text": "सब ओर से"},
+     {"refs": ["w8"], "text": "घेरकर"},
+     {"refs": ["w9"], "text": "दस अंगुल"},
+     {"refs": ["w8"], "text": "उससे आगे स्थित हुए।"}
+    ]
+   ],
+   "bhavartha": "विराट् पुरुष के हज़ार सिर, हज़ार आँखें और हज़ार पैर हैं। वे पृथ्वी को सब ओर से घेरे हुए हैं, फिर भी पृथ्वी में पूरे नहीं समाते: वे उससे दस अंगुल आगे तक स्थित हैं।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1"],
+   "kind": "variant",
+   "body": {
+    "en": "Heads or arms? Here the mantra opens with a thousand heads. In the Atharvaveda it is also found with this one word changed: *sahasra-bāhuḥ*, \"thousand-armed\". The eyes, the feet and the covered earth stay the same.\n\nThe Bhāgavata Purāṇa leaves nothing out. Its Puruṣa breaks open the cosmic egg and steps out with thighs, feet, arms, eyes, faces and heads, all in thousands.",
+    "hi": "सिर या भुजाएँ? यहाँ मन्त्र हज़ार सिरों से आरम्भ होता है। अथर्ववेद में यही मन्त्र इस एक शब्द के बदलाव के साथ भी मिलता है: *सहस्रबाहुः*, \"हज़ार भुजाओं वाले\"। आँखें, पैर और घिरी हुई पृथ्वी वैसी ही रहती हैं।\n\nभागवत पुराण कुछ भी नहीं छोड़ता। वहाँ पुरुष ब्रह्माण्ड के अण्डे को भेदकर बाहर आते हैं, और उनकी जाँघें, पैर, भुजाएँ, आँखें, मुख और सिर, सब हज़ारों में हैं।"
+   },
+   "citations": [
+    {"source": "wikisource-rv-10-90-sayana", "locator": "RV 10.90.1, saṃhitā text", "quote": "सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात्"},
+    {"source": "wikisource-ta-3-12", "locator": "TA 3.12, mantra 1", "quote": "सहस्रशीर्षा पुरुषः"},
+    {"source": "wikisource-vs-31-uvata-mahidhara", "locator": "VS 31.1", "quote": "सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात्"},
+    {"source": "wikisource-av-19-6", "locator": "AV (Śaunaka) 19.6.1", "quote": "सहस्रबाहुः पुरुषः सहस्राक्षः सहस्रपात्"},
+    {"source": "gretil-avs-19-6", "locator": "AVŚ 19.6.1", "quote": "sahasrabāhuḥ puruṣaḥ sahasrākṣaḥ sahasrapāt"},
+    {"source": "gretil-bhagavata", "locator": "Bhāgavata Purāṇa 2.5.35", "quote": "sahasrorvaṅghribāhvakṣaḥ sahasrānanaśīrṣavān"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a2",
+   "refs": ["w2", "w3", "w4"],
+   "kind": "theology",
+   "body": {
+    "en": "Whose eyes are these? \"A thousand\" here means more than anyone can count. Tradition holds that the whole universe is Puruṣa's body and every living being is inside it. So every eye that sees and every foot that walks is already His.\n\nThe Gītā paints the Supreme the same way: hands and feet everywhere, eyes, heads and faces everywhere, covering all that is.",
+    "hi": "ये आँखें किसकी हैं? यहाँ \"हज़ार\" का अर्थ है इतने कि कोई गिन न सके। परम्परा मानती है कि सारा ब्रह्माण्ड पुरुष का शरीर है और हर प्राणी उसी के भीतर है। इसलिए देखने वाली हर आँख और चलने वाला हर पैर पहले से उन्हीं का है।\n\nगीता भी परम तत्त्व का ऐसा ही चित्र खींचती है: हर ओर हाथ-पैर, हर ओर आँखें, सिर और मुख, और सब कुछ उसी से घिरा हुआ।"
+   },
+   "citations": [
+    {"source": "wikisource-rv-10-90-sayana", "locator": "RV 10.90.1, bhāṣya", "quote": "यानि सर्वप्राणिनां शिरांसि तानि सर्वाणि तद्देहान्तःपातित्वात्तदीयान्येवेति"},
+    {"source": "wikisource-vs-31-uvata-mahidhara", "locator": "VS 31.1, commentary", "quote": "सहस्रशब्दो बहुत्ववाची"},
+    {"source": "gretil-bhagavadgita", "locator": "Bhagavad Gītā 13.13", "quote": "sarvataḥ pāṇi-pādaṃ tat sarvato 'kṣi-śiro-mukham"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a3",
+   "refs": ["w8", "w9"],
+   "kind": "theology",
+   "body": {
+    "en": "He covers the whole earth, and then goes past it by only ten fingers? Tradition reads this small length as a sign for \"beyond all measure\": He fills the universe and everything outside it too. The Bhāgavata Purāṇa says it with a single hand-span.\n\nAnother traditional reading turns inward. Ten fingers up from the navel lies the heart, and there the same vast Puruṣa lives within us.",
+    "hi": "सारी पृथ्वी को घेर लिया, और उससे आगे केवल दस अंगुल? परम्परा इस छोटी-सी नाप को \"हर नाप से परे\" का संकेत मानती है: वे ब्रह्माण्ड में भी व्याप्त हैं और उसके बाहर भी। भागवत पुराण यही बात एक बित्ते से कहता है।\n\nएक और पारम्परिक अर्थ भीतर की ओर मुड़ता है। नाभि से दस अंगुल ऊपर हृदय है, और वही विराट् पुरुष वहाँ हमारे भीतर बसते हैं।"
+   },
+   "citations": [
+    {"source": "wikisource-rv-10-90-sayana", "locator": "RV 10.90.1, bhāṣya", "quote": "ब्रह्माण्डाद्बहिरपि सर्वतो व्याप्यावस्थित इत्यर्थः"},
+    {"source": "gretil-bhagavata", "locator": "Bhāgavata Purāṇa 2.6.15", "quote": "tenedam āvṛtaṃ viśvaṃ vitastim adhitiṣṭhati"},
+    {"source": "wikisource-vs-31-uvata-mahidhara", "locator": "VS 31.1, commentary", "quote": "यद्वा नाभेः सकाशाद्दशाङ्गुलमतिक्रम्य हृदि स्थितः"}
+   ],
+   "confidence": "high"
+  }
+ ],
+ "words": {
+  "w1": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "सहस्र", "iast": "sahasra"}, {"sa": "शीर्षा", "iast": "śīrṣā"}],
+   "components": [
+    {
+     "sa": "सहस्र", "iast": "sahasra", "pos": "noun", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+     "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+     "meaning": {"en": "thousand", "hi": "हज़ार"}
+    },
+    {
+     "sa": "शीर्षन्", "iast": "śīrṣan", "pos": "noun", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "शीर्षन्", "iast": "śīrṣan"},
+     "formation": "śīrṣan, the Vedic stem beside śiras",
+     "sense": {"dict": "mw", "headword": "śīrṣan", "gloss": "the head"},
+     "meaning": {"en": "head", "hi": "सिर"}
+    }
+   ],
+   "meaning": {"en": "thousand-headed, i.e. Puruṣa", "hi": "हज़ार सिरों वाले, अर्थात् पुरुष"},
+   "confidence": "high",
+   "sources": ["mw-sahasra", "mw-shirshan", "wikisource-rv-10-90-sayana", "wikisource-vs-31-uvata-mahidhara"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "पुरुषः", "iast": "puruṣaḥ"}],
+   "components": [
+    {
+     "sa": "पुरुष", "iast": "puruṣa", "pos": "noun", "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"},
+     "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "the primaeval man as the soul and original source of the universe"},
+     "meaning": {"en": "Person", "hi": "पुरुष"}
+    }
+   ],
+   "meaning": {"en": "Puruṣa, the cosmic Person", "hi": "विराट् पुरुष"},
+   "epithet": true,
+   "aside": {
+    "en": "The Veda explains the name itself: these worlds are a city (*pur*), and He rests (*śete*) in it, so He is called *Puruṣa*.",
+    "hi": "वेद स्वयं इस नाम को समझाता है: ये लोक एक पुर (नगर) हैं, और वे इस पुर में शयन करते हैं, इसलिए *पुरुष* कहलाते हैं।"
+   },
+   "confidence": "high",
+   "sources": ["mw-purusha", "wikisource-rv-10-90-sayana", "wikisource-vs-31-uvata-mahidhara"]
+  },
+  "w3": {
+   "compound": "c2",
+   "padaccheda": [{"sa": "सहस्र", "iast": "sahasra"}, {"sa": "अक्षः", "iast": "akṣaḥ"}],
+   "sandhi": [
+    {
+     "name": "savarṇadīrgha",
+     "rule": "a + a → ā",
+     "explanation": {
+      "en": "Inside the word, the a of sahasra and the a of akṣa merge into one long ā: sahasra + akṣa → sahasrākṣa.",
+      "hi": "शब्द के भीतर सहस्र का 'अ' और अक्ष का 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: सहस्र + अक्ष → सहस्राक्ष।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "सहस्र", "iast": "sahasra", "pos": "noun", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+     "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+     "meaning": {"en": "thousand", "hi": "हज़ार"}
+    },
+    {
+     "sa": "अक्षि", "iast": "akṣi", "pos": "noun", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "अक्षि", "iast": "akṣi"},
+     "formation": "akṣi → akṣa at the end of the compound",
+     "sense": {"dict": "mw", "headword": "akṣi", "gloss": "the eye"},
+     "meaning": {"en": "eye", "hi": "आँख"}
+    }
+   ],
+   "meaning": {"en": "thousand-eyed, i.e. Puruṣa", "hi": "हज़ार आँखों वाले, अर्थात् पुरुष"},
+   "confidence": "high",
+   "sources": ["mw-sahasra", "mw-akshi", "mw-sahasraksha", "wikisource-vs-31-uvata-mahidhara"]
+  },
+  "w4": {
+   "compound": "c3",
+   "padaccheda": [{"sa": "सहस्र", "iast": "sahasra"}, {"sa": "पात्", "iast": "pāt"}],
+   "components": [
+    {
+     "sa": "सहस्र", "iast": "sahasra", "pos": "noun", "gender": "neuter",
+     "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+     "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+     "meaning": {"en": "thousand", "hi": "हज़ार"}
+    },
+    {
+     "sa": "पद्", "iast": "pad", "pos": "noun", "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "पद्", "iast": "pad"},
+     "formation": "pāda → pād at the end of the compound; pād → pāt at the end of the word",
+     "sense": {"dict": "mw", "headword": "pad", "gloss": "a foot"},
+     "meaning": {"en": "foot", "hi": "पैर"}
+    }
+   ],
+   "meaning": {"en": "thousand-footed, i.e. Puruṣa", "hi": "हज़ार पैरों वाले, अर्थात् पुरुष"},
+   "confidence": "high",
+   "sources": ["mw-sahasra", "mw-pad", "wikisource-rv-10-90-sayana", "wikisource-vs-31-uvata-mahidhara"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "सः", "iast": "saḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga-lopa",
+     "rule": "saḥ + consonant → sa",
+     "explanation": {
+      "en": "The word saḥ drops its final ḥ before a consonant (here the bh of bhūmiṃ): saḥ → sa.",
+      "hi": "सः का अन्तिम विसर्ग व्यंजन (यहाँ भूमिं का 'भ') से पहले लुप्त हो जाता है: सः → स।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "तद्", "iast": "tad", "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+     "sense": {"dict": "mw", "headword": "tad", "gloss": "he, she, it, that (correlative of ya)"},
+     "meaning": {"en": "he", "hi": "वह"}
+    }
+   ],
+   "meaning": {"en": "He, i.e. Puruṣa", "hi": "वे, अर्थात् पुरुष"},
+   "confidence": "high",
+   "sources": ["mw-tad", "wikisource-rv-10-90-sayana"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "भूमिम्", "iast": "bhūmim"}],
+   "sandhi": [
+    {
+     "name": "anusvāra",
+     "rule": "m + consonant → ṃ",
+     "explanation": {
+      "en": "The final m of bhūmim becomes ṃ before the v of viśvato: bhūmim → bhūmiṃ.",
+      "hi": "भूमिम् का अन्तिम 'म्' विश्वतो के 'व' से पहले अनुस्वार बन जाता है: भूमिम् → भूमिं।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "भूमि", "iast": "bhūmi", "pos": "noun", "gender": "feminine",
+     "root": {"kind": "pratipadika", "sa": "भूमि", "iast": "bhūmi"},
+     "sense": {"dict": "mw", "headword": "bhūmi", "gloss": "the earth, soil, ground"},
+     "meaning": {"en": "earth", "hi": "पृथ्वी"}
+    }
+   ],
+   "meaning": {"en": "the earth", "hi": "पृथ्वी को"},
+   "aside": {
+    "en": "Tradition takes \"earth\" here in the widest sense: the whole round universe, the cosmic egg, and not only the ground we stand on.",
+    "hi": "परम्परा यहाँ \"पृथ्वी\" को सबसे व्यापक अर्थ में लेती है: केवल पैरों तले की धरती नहीं, पूरा ब्रह्माण्ड।"
+   },
+   "confidence": "high",
+   "sources": ["mw-bhumi", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "विश्वतः", "iast": "viśvataḥ"}],
+   "sandhi": [
+    {
+     "name": "visarga-utva",
+     "rule": "aḥ + voiced consonant → o",
+     "explanation": {
+      "en": "The final aḥ of viśvataḥ becomes o before the v of vṛtvā: viśvataḥ → viśvato.",
+      "hi": "विश्वतः का अन्तिम 'अः' वृत्वा के 'व' से पहले 'ओ' बन जाता है: विश्वतः → विश्वतो।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "विश्वतः", "iast": "viśvataḥ", "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "विश्व", "iast": "viśva"},
+     "formation": "viśva + tas (from, on)",
+     "sense": {"dict": "mw", "headword": "viśvatas", "gloss": "from or on all sides, everywhere, all around"},
+     "meaning": {"en": "on every side", "hi": "सब ओर से"}
+    }
+   ],
+   "meaning": {"en": "on every side", "hi": "सब ओर से"},
+   "aside": {
+    "en": "In the Yajurveda *sarvataḥ spṛtvā* is also found in place of *viśvato vṛtvā*: He \"reached and filled\" the earth on every side, rather than \"covered\" it.",
+    "hi": "यजुर्वेद में यहाँ *विश्वतो वृत्वा* की जगह *सर्वतः स्पृत्वा* भी मिलता है: पृथ्वी को \"घेरकर\" नहीं, उसमें सब ओर \"व्याप्त होकर\"।"
+   },
+   "confidence": "high",
+   "sources": ["mw-vishvatas", "wikisource-rv-10-90-sayana", "griffith-rv-10-90", "wikisource-vs-31-uvata-mahidhara"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "वृत्वा", "iast": "vṛtvā"}, {"sa": "अति", "iast": "ati"}, {"sa": "अतिष्ठत्", "iast": "atiṣṭhat"}],
+   "sandhi": [
+    {
+     "name": "savarṇadīrgha",
+     "rule": "ā + a → ā",
+     "explanation": {
+      "en": "The ā of vṛtvā and the a of ati merge into one long ā: vṛtvā + ati → vṛtvāti.",
+      "hi": "वृत्वा का 'आ' और अति का 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: वृत्वा + अति → वृत्वाति।"
+     }
+    },
+    {
+     "name": "yaṇ",
+     "rule": "i + a → ya",
+     "explanation": {
+      "en": "The i of ati becomes y before the a of atiṣṭhat: ati + atiṣṭhat → atyatiṣṭhat.",
+      "hi": "अति का 'इ' अतिष्ठत् के 'अ' से पहले 'य्' बन जाता है: अति + अतिष्ठत् → अत्यतिष्ठत्।"
+     }
+    },
+    {
+     "name": "jaśtva",
+     "rule": "t + d → d + d",
+     "explanation": {
+      "en": "The final t becomes d before the d of daśāṅgulam: atyatiṣṭhat → atyatiṣṭhad.",
+      "hi": "अन्तिम 'त्' दशाङ्गुलम् के 'द' से पहले 'द्' बन जाता है: अत्यतिष्ठत् → अत्यतिष्ठद्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "वृत्वा", "iast": "vṛtvā", "pos": "indeclinable",
+     "root": {"kind": "dhatu", "sa": "वृ", "iast": "vṛ", "gana": 5, "gloss": {"en": "to cover, to surround", "hi": "ढकना, घेरना"}},
+     "formation": "vṛ + ktvā",
+     "sense": {"dict": "mw", "headword": "vṛ", "gloss": "to cover, screen, veil, conceal, hide, surround, obstruct"},
+     "meaning": {"en": "having covered", "hi": "घेरकर"}
+    },
+    {
+     "sa": "अति", "iast": "ati", "pos": "prefix",
+     "root": {"kind": "pratipadika", "sa": "अति", "iast": "ati"},
+     "sense": {"dict": "mw", "headword": "ati", "gloss": "beyond, over"},
+     "meaning": {"en": "beyond", "hi": "परे"}
+    },
+    {
+     "sa": "अतिष्ठत्", "iast": "atiṣṭhat", "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "स्था", "iast": "sthā", "gana": 1, "gloss": {"en": "to stand", "hi": "खड़ा होना, स्थित होना"}},
+     "formation": "laṅ (past), third person singular",
+     "sense": {"dict": "mw", "headword": "sthā", "gloss": "to stand, stand firmly"},
+     "meaning": {"en": "stood", "hi": "स्थित हुए"}
+    }
+   ],
+   "meaning": {"en": "having covered (the earth), He, i.e. Puruṣa, stood beyond it", "hi": "(पृथ्वी को) घेरकर वे, अर्थात् पुरुष, उससे आगे स्थित हुए"},
+   "confidence": "high",
+   "sources": ["mw-vr", "mw-ati", "mw-stha", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-1"]
+  },
+  "w9": {
+   "compound": "c4",
+   "padaccheda": [{"sa": "दश", "iast": "daśa"}, {"sa": "अङ्गुलम्", "iast": "aṅgulam"}],
+   "sandhi": [
+    {
+     "name": "savarṇadīrgha",
+     "rule": "a + a → ā",
+     "explanation": {
+      "en": "Inside the word, the a of daśa and the a of aṅgula merge into one long ā: daśa + aṅgulam → daśāṅgulam.",
+      "hi": "शब्द के भीतर दश का 'अ' और अङ्गुल का 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: दश + अङ्गुलम् → दशाङ्गुलम्।"
+     }
+    }
+   ],
+   "components": [
+    {
+     "sa": "दशन्", "iast": "daśan", "pos": "numeral",
+     "root": {"kind": "pratipadika", "sa": "दशन्", "iast": "daśan"},
+     "formation": "daśan → daśa inside the compound",
+     "sense": {"dict": "mw", "headword": "daśan", "gloss": "ten"},
+     "meaning": {"en": "ten", "hi": "दस"}
+    },
+    {
+     "sa": "अङ्गुल", "iast": "aṅgula", "pos": "noun", "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "अङ्गुल", "iast": "aṅgula"},
+     "sense": {"dict": "mw", "headword": "aṅgula", "gloss": "a finger's breadth"},
+     "meaning": {"en": "finger's breadth", "hi": "अंगुल"}
+    }
+   ],
+   "meaning": {"en": "by the breadth of ten fingers", "hi": "दस अंगुल"},
+   "confidence": "high",
+   "sources": ["mw-dashan", "mw-angula", "mw-dashangula", "wikisource-rv-10-90-sayana"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-27", "by": "ai", "action": "Drafted from evidence pack."}]
+ },
+ "_new_concepts": {
+  "cosmic-person": {
+   "name": {"en": "The cosmic Person", "hi": "विराट् पुरुष"},
+   "description": {"en": "Puruṣa, the one Person whose body is the whole universe; every head, eye and foot is His.", "hi": "पुरुष, वह एक जिनका शरीर सारा ब्रह्माण्ड है; हर सिर, हर आँख और हर पैर उन्हीं का है।"}
+  },
+  "more-than-the-world": {
+   "name": {"en": "More than the world", "hi": "जगत् से भी परे"},
+   "description": {"en": "Puruṣa fills the world and still reaches beyond it.", "hi": "पुरुष जगत् में व्याप्त हैं और फिर भी उससे आगे तक हैं।"}
+  }
+ }
+}

@@ -65,6 +65,11 @@ def pada_coverage(ctx, doc, verse):
             # ṭh/ḍh are single aspirated consonants (kaṇṭhe = kaṇṭha + e), so ṭ/ḍ before an h-particle is no boundary.
             before = "[^a-zāīūṛṝḷṭḍ]" if particle.startswith("h") else "[^a-zāīūṛṝḷ]"
             if re.search(rf"(^|{before}){particle}[ḥṃ]?$", w["iast"]) and len(w["iast"]) > len(particle) + 1:
+                # The ending belongs to a noun when the noun closes the word and its stem has the same consonants:
+                # viśvā (Vedic neuter plural of viśva) isn't viś + vā, and tasmādaśvā is tasmāt + aśvāḥ (ḥ dropped).
+                if any(p["morph"]["type"] == "subanta" and len(form := p["iast"].removesuffix("ḥ")) > len(particle) + 1
+                       and w["iast"].endswith(form) and p["morph"]["stem"]["iast"].startswith(form[:-1]) for p in covering):
+                    continue
                 if not any(p["iast"] in (particle, particle + "ḥ") for p in covering):
                     out.append(fail("T1.3", f"'{w['iast']}' seems to end in the particle '{particle}', which has no pada of its own", wid))
     return out
@@ -174,7 +179,7 @@ def generation(ctx, doc, verse):
             out.append(flag("T2.4", f"could not generate from the stated analysis: {e}", p["id"]))
             continue
         want = p["iast"].replace("'", "")
-        if want in forms or _nasal_norm(want) in {_nasal_norm(f) for f in forms} or _optional_nasal_ok(want, forms) or _ashis_ok(want, forms, p) or _enclitic_ok(p) or _indefinite_ok(want, forms, p) or _amba_vocative_ok(want, p) or _bhu_uvan_ok(want, p) \
+        if want in forms or _nasal_norm(want) in {_nasal_norm(f) for f in forms} or _optional_nasal_ok(want, forms) or _ashis_ok(want, forms, p) or _enclitic_ok(p) or _indefinite_ok(want, forms, p) or _amba_vocative_ok(want, p) or _bhu_uvan_ok(want, p) or _iyas_ok(want, p) \
                 or _compound_natva_ok(want, forms, p, verse):
             continue
         if p.get("irregular"):
@@ -191,6 +196,19 @@ def _amba_vocative_ok(want: str, p) -> bool:
     m = p["morph"]
     stem = (m.get("stem") or {}).get("iast", "")
     return m.get("case") == "vocative" and m.get("number") == "singular" and stem.endswith("ambā") and want == stem[:-1] + "a"
+
+
+def _iyas_ok(want: str, p) -> bool:
+    """Comparatives in -(ī)yas take a nasal in the masculine strong forms (7.1.70, 6.4.10): jyāyas → jyāyān, jyāyāṃsau.
+    The generator declines them like candramas (jyāyāḥ)."""
+    m = p["morph"]
+    stem = (m.get("stem") or {}).get("iast", "")
+    if m.get("gender") != "masculine" or not re.search(r"(īyas|^(jyāyas|śreyas|preyas|bhūyas))$", stem):
+        return False
+    strong = {("nominative", "singular"): "ān", ("nominative", "dual"): "āṃsau", ("accusative", "dual"): "āṃsau",
+              ("nominative", "plural"): "āṃsaḥ", ("accusative", "singular"): "āṃsam"}
+    end = strong.get((m.get("case"), m.get("number")))
+    return end is not None and want == stem[:-2] + end
 
 
 def _bhu_uvan_ok(want: str, p) -> bool:
@@ -520,6 +538,11 @@ def _nasal(s):
     return re.sub(r"m(?=[yrlvśṣsh])", "ṃ", re.sub(r"[ṅñṇnm](?=[kgcjṭḍtdpbṅñṇnm])", "ṃ", s))
 
 
+# Roots whose s turns to ṣ after a prefix ending in i or u (Pāṇini 8.3.65).
+SHATVA_ROOTS = {"su": "ṣu", "sū": "ṣū", "so": "ṣo", "stu": "ṣṭu", "stubh": "ṣṭubh", "sthā": "ṣṭhā", "sidh": "ṣidh",
+                "sic": "ṣic", "sañj": "ṣañj", "svañj": "ṣvañj"}
+
+
 @check("T2.10", "Analyser agreement", tier=2, method="TOOL", severity="major")
 def analyser(ctx, doc, verse):
     out = []
@@ -550,6 +573,9 @@ def analyser(ctx, doc, verse):
                     pj = pj[:-1] + ("y" if pj[-1] in "iī" else "v")
                 pj += pre
             roots.add(pj + m["dhatu"]["iast"])
+            # After a prefix in i/u the s of these roots becomes ṣ, even across the augment (8.3.63-65): ati + sthā → "√atiṣṭhā".
+            if pj and pj[-1] in "iīuū" and m["dhatu"]["iast"] in SHATVA_ROOTS:
+                roots.add(pj + SHATVA_ROOTS[m["dhatu"]["iast"]])
             if m["dhatu"].get("gana") == 10:
                 # Gaṇa-10 roots taught with a final -a come out of Vidyut as "kīrti", "gaṇi" (see dhatu_index).
                 roots |= {r + "i" for r in roots}

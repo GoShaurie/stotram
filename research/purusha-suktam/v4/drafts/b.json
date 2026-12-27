@@ -1,0 +1,572 @@
+{
+ "id": "v4",
+ "number": 4,
+ "kind": "verse",
+ "concepts": ["cosmic-person", "more-than-the-world"],
+ "lines": [
+  {
+   "words": [
+    {"id": "w1", "text": "त्रिपादूर्ध्व", "iast": "tripādūrdhva"},
+    {"id": "w2", "text": "उदैत्", "iast": "udait"},
+    {"id": "w3", "text": "पुरुषः", "iast": "puruṣaḥ"},
+    {"id": "w4", "text": "पादोऽस्येहाभवत्", "iast": "pādo'syehābhavat"},
+    {"id": "w5", "text": "पुनः", "iast": "punaḥ"}
+   ],
+   "end": "।",
+   "pada_count": 2,
+   "meter_irregular": "Pāda a (tripād ūrdhva ud ait puruṣaḥ) has 9 syllables in every witness, one over the anuṣṭubh count."
+  },
+  {
+   "words": [
+    {"id": "w6", "text": "ततो", "iast": "tato"},
+    {"id": "w7", "text": "विष्वङ्", "iast": "viṣvaṅ"},
+    {"id": "w8", "text": "व्यक्रामत्", "iast": "vyakrāmat"},
+    {"id": "w9", "text": "साशनानशने", "iast": "sāśanānaśane"},
+    {"id": "w10", "text": "अभि", "iast": "abhi"}
+   ],
+   "end": "॥ ४ ॥",
+   "pada_count": 2,
+   "meter_irregular": "Pāda c (tato viṣvaṅ vy akrāmat) has 7 written syllables in every witness; it scans as 8 when vy akrāmat is sounded vi akrāmat, as Vedic recitation allows."
+  }
+ ],
+ "compounds": {
+  "c1": {
+   "members": ["w9"],
+   "iast": "sāśana-anaśane",
+   "type": "dvandva",
+   "subtype": "itaretara",
+   "structure": "((sa-aśana)-(an-aśana))",
+   "vigraha": "साशनं च अनशनं च साशनानशने",
+   "meaning": {"en": "what eats and what does not eat", "hi": "जो खाता है और जो नहीं खाता"},
+   "note": {
+    "en": "A pair, so it ends in the dual -e. Each half is itself a describing compound: sāśana 'that which has eating with it' and anaśana 'that which has no eating'.",
+    "hi": "दो का जोड़ा, इसलिए अन्त में द्विवचन का -ए है। दोनों भाग स्वयं विशेषण-समास हैं: साशन 'जिसके साथ खाना है' और अनशन 'जिसमें खाना नहीं है'।"
+   }
+  }
+ },
+ "padas": [
+  {
+   "id": "p1",
+   "words": ["w1"],
+   "sa": "त्रिपात्",
+   "iast": "tripāt",
+   "morph": {"type": "subanta", "stem": {"sa": "त्रिपाद्", "iast": "tripād"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p4"
+  },
+  {
+   "id": "p2",
+   "words": ["w1"],
+   "sa": "ऊर्ध्वः",
+   "iast": "ūrdhvaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "ऊर्ध्व", "iast": "ūrdhva"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "p4"
+  },
+  {
+   "id": "p3",
+   "words": ["w2"],
+   "sa": "उदैत्",
+   "iast": "udait",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "इ", "iast": "i", "gana": 2}, "prefixes": ["ud"], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p4",
+   "words": ["w3"],
+   "sa": "पुरुषः",
+   "iast": "puruṣaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "पुरुष", "iast": "puruṣa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p3"
+  },
+  {
+   "id": "p5",
+   "words": ["w4"],
+   "sa": "पादः",
+   "iast": "pādaḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "पाद", "iast": "pāda"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p8"
+  },
+  {
+   "id": "p6",
+   "words": ["w4"],
+   "sa": "अस्य",
+   "iast": "asya",
+   "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+   "role": "sambandha",
+   "head": "p5"
+  },
+  {
+   "id": "p7",
+   "words": ["w4"],
+   "sa": "इह",
+   "iast": "iha",
+   "morph": {"type": "avyaya"},
+   "role": "adhikaraṇa",
+   "head": "p8"
+  },
+  {
+   "id": "p8",
+   "words": ["w4"],
+   "sa": "अभवत्",
+   "iast": "abhavat",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "भू", "iast": "bhū", "gana": 1}, "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p9",
+   "words": ["w5"],
+   "sa": "पुनः",
+   "iast": "punaḥ",
+   "morph": {"type": "avyaya"},
+   "role": "kriyā-viśeṣaṇa",
+   "head": "p8"
+  },
+  {
+   "id": "p10",
+   "words": ["w6"],
+   "sa": "ततः",
+   "iast": "tataḥ",
+   "morph": {"type": "avyaya"},
+   "role": "kriyā-viśeṣaṇa",
+   "head": "p12"
+  },
+  {
+   "id": "p11",
+   "words": ["w7"],
+   "sa": "विष्वङ्",
+   "iast": "viṣvaṅ",
+   "morph": {"type": "subanta", "stem": {"sa": "विष्वञ्च्", "iast": "viṣvañc"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "viśeṣaṇa",
+   "head": "x1"
+  },
+  {
+   "id": "p12",
+   "words": ["w8"],
+   "sa": "व्यक्रामत्",
+   "iast": "vyakrāmat",
+   "morph": {"type": "tinanta", "dhatu": {"sa": "क्रम्", "iast": "kram", "gana": 1}, "prefixes": ["vi"], "lakara": "laṅ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+   "role": "kriyā",
+   "head": null
+  },
+  {
+   "id": "p13",
+   "words": ["w9"],
+   "sa": "साशनानशने",
+   "iast": "sāśanānaśane",
+   "morph": {"type": "subanta", "stem": {"sa": "साशनानशन", "iast": "sāśanānaśana"}, "gender": "neuter", "case": "accusative", "number": "dual"},
+   "role": "karma",
+   "head": "p12"
+  },
+  {
+   "id": "p14",
+   "words": ["w10"],
+   "sa": "अभि",
+   "iast": "abhi",
+   "morph": {"type": "avyaya"},
+   "role": "nipāta",
+   "head": "p13"
+  }
+ ],
+ "adhyahara": [
+  {
+   "id": "x1",
+   "sa": "सः",
+   "iast": "saḥ",
+   "morph": {"type": "subanta", "stem": {"sa": "तद्", "iast": "tad"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+   "role": "kartā",
+   "head": "p12",
+   "meaning": {"en": "He, i.e. Puruṣa", "hi": "वे, अर्थात् पुरुष"}
+  }
+ ],
+ "anvaya": ["p1", "p4", "p2", "p3", "p6", "p5", "p7", "p9", "p8", "p10", "x1", "p11", "p13", "p14", "p12"],
+ "translations": {
+  "en": {
+   "lines": [
+    [
+     {"refs": ["w3"], "text": "Puruṣa, the cosmic Person,"},
+     {"refs": ["w2"], "text": "rose"},
+     {"refs": ["w1"], "text": "on high with three quarters of Himself;"},
+     {"refs": ["w4"], "text": "one quarter of Him came to be here"},
+     {"refs": ["w5"], "text": "again."}
+    ],
+    [
+     {"refs": ["w6"], "text": "From there"},
+     {"refs": ["x1"], "text": "He"},
+     {"refs": ["w8"], "text": "strode out"},
+     {"refs": ["w7"], "text": "in every direction,"},
+     {"refs": ["w10"], "text": "toward"},
+     {"refs": ["w9"], "text": "what eats and what does not eat."}
+    ]
+   ],
+   "bhavartha": "Three quarters of Puruṣa, the cosmic Person, rose up on high, and one quarter of Him came to be here again. From there He strode out in every direction, toward everything that eats and everything that does not. However far this world spreads, it is only one quarter of Him."
+  },
+  "hi": {
+   "lines": [
+    [
+     {"refs": ["w3"], "text": "विराट् पुरुष"},
+     {"refs": ["w1"], "text": "अपने तीन चौथाई अंश से ऊपर की ओर"},
+     {"refs": ["w2"], "text": "उठे;"},
+     {"refs": ["w4"], "text": "उनका एक चौथाई अंश"},
+     {"refs": ["w5"], "text": "फिर से"},
+     {"refs": ["w4"], "text": "यहाँ हुआ।"}
+    ],
+    [
+     {"refs": ["w6"], "text": "वहाँ से"},
+     {"refs": ["x1"], "text": "वे"},
+     {"refs": ["w7"], "text": "सब दिशाओं में"},
+     {"refs": ["w8"], "text": "डग भरते हुए फैल गए,"},
+     {"refs": ["w9"], "text": "जो खाता है और जो नहीं खाता, उन दोनों"},
+     {"refs": ["w10"], "text": "की ओर।"}
+    ]
+   ],
+   "bhavartha": "विराट् पुरुष का तीन चौथाई अंश ऊपर उठ गया, और उनका एक चौथाई अंश फिर से यहाँ हुआ। वहाँ से वे सब दिशाओं में डग भरते हुए फैल गए, हर उस चीज़ की ओर जो खाती है और हर उस चीज़ की ओर जो नहीं खाती। यह संसार कितना भी फैला हो, उनका केवल एक चौथाई अंश है।"
+  }
+ },
+ "annotations": [
+  {
+   "id": "a1",
+   "refs": ["w1", "w2"],
+   "kind": "variant",
+   "body": {
+    "en": "A foot, or a quarter? *Pād* means both: a four-footed animal stands on four feet, so one foot is one part in four. *Tripād* is Puruṣa with three of His four parts.\n\nThe text is also found as *tribhiḥ padbhir dyām arohat*, \"with three feet He climbed heaven\". There the feet really climb, like someone going up a stair into the sky. Here the picture is quieter and larger: most of Him simply rises above, out of sight.",
+    "hi": "पैर या चौथाई? *पाद* के दोनों अर्थ हैं: चौपाया चार पैरों पर खड़ा होता है, इसलिए एक पैर यानी चार में से एक भाग। *त्रिपाद्* यानी अपने चार में से तीन भागों वाले पुरुष।\n\nपाठ *त्रिभिः पद्भिर्द्यामरोहत्* भी मिलता है: \"तीन पैरों से वे स्वर्ग पर चढ़े\"। वहाँ पैर सचमुच चढ़ते हैं, जैसे कोई सीढ़ी से आकाश में जा रहा हो। यहाँ चित्र अधिक शान्त और विशाल है: उनका अधिकांश भाग बस ऊपर उठ जाता है, आँखों से परे।"
+   },
+   "citations": [
+    {"source": "gretil-avs-19-6", "locator": "AVŚ 19.6.2", "quote": "tribhiḥ padbhir dyām arohat"},
+    {"source": "wikisource-av-19-6", "locator": "AV 19.6.2", "quote": "त्रिभिः पद्भिर्द्यामरोहत्पादस्येहाभवत्पुनः"},
+    {"source": "wikisource-rv-10-90-sayana", "locator": "RV 10.90.4, plain text", "quote": "त्रिपादूर्ध्व उदैत्पुरुषः"},
+    {"source": "wikisource-ta-3-12", "locator": "TA 3.12, mantra 4", "quote": "त्रिपादूर्ध्व उदैत्पुरुषः"},
+    {"source": "wikisource-vs-31-uvata-mahidhara", "locator": "VS 31.4, plain text", "quote": "त्रिपाद् ऊर्ध्व उद् ऐत् पुरुषः"},
+    {"source": "mw-pada", "locator": "MW pāda, p. 617", "quote": "a quarter, a fourth part"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a2",
+   "refs": ["w4", "w5"],
+   "kind": "theology",
+   "body": {
+    "en": "Why \"again\"? In the Vedānta reading, that one small part of Puruṣa does not come here just once. Worlds are made and dissolved, and each time it returns, while the rest of Him stays above, untouched by the world's good and bad.\n\nIn the Bhagavad Gītā, Kṛṣṇa tells Arjuna the same about Himself: with a single part of Me I hold up this whole world. All we can see is the smaller share.",
+    "hi": "\"फिर से\" क्यों? वेदान्त की दृष्टि में पुरुष का यह छोटा-सा अंश यहाँ केवल एक बार नहीं आता। सृष्टियाँ बनती और मिटती हैं, और हर बार यह लौट आता है, जबकि उनका शेष भाग ऊपर रहता है, संसार के गुण-दोष से अछूता।\n\nभगवद्गीता में कृष्ण अर्जुन से अपने बारे में यही कहते हैं: मैं अपने एक ही अंश से इस पूरे जगत् को थामे हुए हूँ। जो कुछ हमें दिखता है, वह छोटा हिस्सा ही है।"
+   },
+   "citations": [
+    {"source": "wikisource-rv-10-90-sayana", "locator": "RV 10.90.4, Sāyaṇa", "quote": "सृष्टिसंहाराभ्यां पुनःपुनरागच्छति"},
+    {"source": "gretil-bhagavadgita", "locator": "Bhagavad Gītā 10.42", "quote": "viṣṭabhyāham idaṃ kṛtsnam ekāṃśena sthito jagat"}
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "a3",
+   "refs": ["w7", "w8", "w9", "w10"],
+   "kind": "theology",
+   "body": {
+    "en": "How do you name everything in two words? Ask who eats. *Sāśana* is what eats: every living creature. *Anaśana* is what never eats: tradition points to mountains and rivers. Puruṣa strides toward both, and tradition holds that He does it by becoming them, taking shape as gods, people and animals.\n\nThe Bhāgavata Purāṇa hears two paths here, ignorance and knowledge, and says Puruṣa is the support of both.",
+    "hi": "दो शब्दों में सब कुछ कैसे कह दें? पूछिए कि कौन खाता है। *साशन* यानी जो खाता है: हर जीवित प्राणी। *अनशन* यानी जो कभी नहीं खाता: परम्परा पहाड़ों और नदियों की ओर संकेत करती है। पुरुष दोनों की ओर बढ़ते हैं, और परम्परा मानती है कि वे स्वयं ही ये सब बनकर फैलते हैं: देवता, मनुष्य और पशु के रूप में।\n\nभागवत पुराण यहाँ दो मार्ग देखता है, अविद्या और विद्या, और कहता है कि पुरुष दोनों के आश्रय हैं।"
+   },
+   "citations": [
+    {"source": "wikisource-rv-10-90-sayana", "locator": "RV 10.90.4, Sāyaṇa", "quote": "अनशनं तद्रहितमचेतनं गिरिनद्यादिकम्"},
+    {"source": "wikisource-rv-10-90-sayana", "locator": "RV 10.90.4, Sāyaṇa", "quote": "देवमनुष्यतिर्यगादिरूपेण विविधः सन्"},
+    {"source": "gretil-bhagavata", "locator": "Bhāgavata Purāṇa 2.6.20", "quote": "yadavidyā ca vidyā ca puruṣastūbhayāśrayaḥ"}
+   ],
+   "confidence": "high"
+  }
+ ],
+ "words": {
+  "w1": {
+   "padaccheda": [{"sa": "त्रि", "iast": "tri"}, {"sa": "पात्", "iast": "pāt"}, {"sa": "ऊर्ध्वः", "iast": "ūrdhvaḥ"}],
+   "sandhi": [
+    {
+     "name": "jaśtva",
+     "rule": "t + ū → d + ū",
+     "explanation": {"en": "The final t of tripāt becomes d before the vowel ū: tripāt + ūrdhvaḥ → tripād ūrdhvaḥ.", "hi": "त्रिपात् का अन्तिम 'त्' आगे के स्वर 'ऊ' के कारण 'द्' बन जाता है: त्रिपात् + ऊर्ध्वः → त्रिपादूर्ध्वः।"}
+    },
+    {
+     "name": "visarga-lopa",
+     "rule": "aḥ + u → a + u",
+     "explanation": {"en": "The final ḥ of ūrdhvaḥ drops before the u of udait (next word): ūrdhvaḥ + udait → ūrdhva udait.", "hi": "ऊर्ध्वः का विसर्ग आगे के 'उ' (उदैत्) के कारण लुप्त हो जाता है: ऊर्ध्वः + उदैत् → ऊर्ध्व उदैत्।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "त्रि",
+     "iast": "tri",
+     "pos": "numeral",
+     "root": {"kind": "pratipadika", "sa": "त्रि", "iast": "tri"},
+     "sense": {"dict": "mw", "headword": "tri", "gloss": "3"},
+     "meaning": {"en": "three", "hi": "तीन"}
+    },
+    {
+     "sa": "पाद्",
+     "iast": "pād",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "पद्", "iast": "pad"},
+     "sense": {"dict": "mw", "headword": "pad", "gloss": "a fourth part, a quarter"},
+     "meaning": {"en": "quarter", "hi": "चौथाई"}
+    },
+    {
+     "sa": "ऊर्ध्व",
+     "iast": "ūrdhva",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "ऊर्ध्व", "iast": "ūrdhva"},
+     "sense": {"dict": "mw", "headword": "ūrdhva", "gloss": "rising or tending upwards, raised, elevated"},
+     "meaning": {"en": "upward", "hi": "ऊपर की ओर"}
+    }
+   ],
+   "meaning": {"en": "on high, with three quarters of Himself (i.e. Puruṣa)", "hi": "अपने तीन चौथाई अंश से, ऊपर की ओर (अर्थात् पुरुष)"},
+   "literal": {"en": "three-footed, upward", "hi": "तीन पादों वाले, ऊपर की ओर"},
+   "notes": {
+    "en": "tripād is a bahuvrīhi, 'he who has three pādas' (त्रयः पादाः यस्य सः), describing Puruṣa. The padapāṭha splits it त्रिऽपात् । ऊर्ध्वः.",
+    "hi": "त्रिपाद् बहुव्रीहि है, 'जिसके तीन पाद हैं' (त्रयः पादाः यस्य सः), और पुरुष का विशेषण है। पदपाठ इसे त्रिऽपात् । ऊर्ध्वः पढ़ता है।"
+   },
+   "confidence": "high",
+   "sources": ["mw-tri", "mw-pad", "mw-urdhva", "wikisource-rv-10-90-sayana", "wikisource-vs-31-uvata-mahidhara", "griffith-rv-10-90"]
+  },
+  "w2": {
+   "padaccheda": [{"sa": "उदैत्", "iast": "udait"}],
+   "components": [
+    {
+     "sa": "उदैत्",
+     "iast": "udait",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "इ", "iast": "i", "gana": 2, "prefixes": ["ud"], "gloss": {"en": "to go; with ud, to go up, to rise", "hi": "जाना; उद् के साथ, ऊपर जाना, उठना"}},
+     "formation": "ud + √i, laṅ (past), third person singular",
+     "sense": {"dict": "mw", "headword": "i", "gloss": "to go, walk"},
+     "meaning": {"en": "rose", "hi": "उठे"}
+    }
+   ],
+   "meaning": {"en": "rose, went up (i.e. Puruṣa)", "hi": "ऊपर उठे (अर्थात् पुरुष)"},
+   "confidence": "high",
+   "sources": ["mw-i", "mw-ud", "wikisource-rv-10-90-sayana", "griffith-rv-10-90", "wisdomlib-rv-10-90-4"]
+  },
+  "w3": {
+   "padaccheda": [{"sa": "पुरुषः", "iast": "puruṣaḥ"}],
+   "components": [
+    {
+     "sa": "पुरुष",
+     "iast": "puruṣa",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"},
+     "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "the primaeval man as the soul and original source of the universe"},
+     "meaning": {"en": "Person", "hi": "पुरुष"}
+    }
+   ],
+   "meaning": {"en": "Puruṣa, the cosmic Person", "hi": "विराट् पुरुष"},
+   "epithet": true,
+   "confidence": "high",
+   "sources": ["mw-purusha", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+  },
+  "w4": {
+   "padaccheda": [{"sa": "पादः", "iast": "pādaḥ"}, {"sa": "अस्य", "iast": "asya"}, {"sa": "इह", "iast": "iha"}, {"sa": "अभवत्", "iast": "abhavat"}],
+   "sandhi": [
+    {
+     "name": "utva + pūrvarūpa",
+     "rule": "aḥ + a → o + '",
+     "explanation": {"en": "The aḥ of pādaḥ becomes o before a, and that a is absorbed: pādaḥ + asya → pādo 'sya.", "hi": "पादः का 'अः' आगे के 'अ' के कारण 'ओ' बनता है और वह 'अ' उसी में मिल जाता है: पादः + अस्य → पादोऽस्य।"}
+    },
+    {
+     "name": "guṇa",
+     "rule": "a + i → e",
+     "explanation": {"en": "The final a of asya and the i of iha join as e: asya + iha → asyeha.", "hi": "अस्य का अन्तिम 'अ' और इह का 'इ' मिलकर 'ए' बनते हैं: अस्य + इह → अस्येह।"}
+    },
+    {
+     "name": "savarṇadīrgha",
+     "rule": "a + a → ā",
+     "explanation": {"en": "Two short a's join as one long ā: iha + abhavat → ihābhavat.", "hi": "दो ह्रस्व 'अ' मिलकर दीर्घ 'आ' बनते हैं: इह + अभवत् → इहाभवत्।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "पाद",
+     "iast": "pāda",
+     "pos": "noun",
+     "gender": "masculine",
+     "root": {"kind": "pratipadika", "sa": "पाद", "iast": "pāda"},
+     "sense": {"dict": "mw", "headword": "pāda", "gloss": "a quarter, a fourth part"},
+     "meaning": {"en": "quarter", "hi": "चौथाई"}
+    },
+    {
+     "sa": "इदम्",
+     "iast": "idam",
+     "pos": "pronoun",
+     "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+     "sense": {"dict": "mw", "headword": "idam", "gloss": "this, this here"},
+     "meaning": {"en": "of Him", "hi": "उनका"}
+    },
+    {
+     "sa": "इह",
+     "iast": "iha",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "इह", "iast": "iha"},
+     "sense": {"dict": "mw", "headword": "iha", "gloss": "in this place, here; in this world"},
+     "meaning": {"en": "here", "hi": "यहाँ"}
+    },
+    {
+     "sa": "अभवत्",
+     "iast": "abhavat",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "भू", "iast": "bhū", "gana": 1, "gloss": {"en": "to be, to become", "hi": "होना"}},
+     "formation": "√bhū, laṅ (past), third person singular",
+     "sense": {"dict": "mw", "headword": "bhū", "gloss": "to become, be, arise, come into being"},
+     "meaning": {"en": "came to be", "hi": "हुआ"}
+    }
+   ],
+   "meaning": {"en": "one quarter of Him, i.e. of Puruṣa, came to be here, in this world", "hi": "उनका, अर्थात् पुरुष का, एक चौथाई अंश यहाँ, इस संसार में, हुआ"},
+   "confidence": "high",
+   "sources": ["mw-pada", "mw-idam", "mw-iha", "mw-bhu", "wikisource-rv-10-90-sayana", "griffith-rv-10-90", "wisdomlib-rv-10-90-4"]
+  },
+  "w5": {
+   "padaccheda": [{"sa": "पुनः", "iast": "punaḥ"}],
+   "components": [
+    {
+     "sa": "पुनर्",
+     "iast": "punar",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "पुनर्", "iast": "punar"},
+     "sense": {"dict": "mw", "headword": "punar", "gloss": "again, once more"},
+     "meaning": {"en": "again", "hi": "फिर से"}
+    }
+   ],
+   "meaning": {"en": "again", "hi": "फिर से"},
+   "confidence": "high",
+   "sources": ["mw-punar", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+  },
+  "w6": {
+   "padaccheda": [{"sa": "ततः", "iast": "tataḥ"}],
+   "sandhi": [
+    {
+     "name": "utva",
+     "rule": "aḥ + v → o + v",
+     "explanation": {"en": "The aḥ of tataḥ becomes o before the v of viṣvaṅ (next word): tataḥ + viṣvaṅ → tato viṣvaṅ.", "hi": "ततः का 'अः' आगे के 'व' (विष्वङ्) के कारण 'ओ' बन जाता है: ततः + विष्वङ् → ततो विष्वङ्।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "ततस्",
+     "iast": "tatas",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+     "formation": "tad + tasil",
+     "sense": {"dict": "mw", "headword": "tatas", "gloss": "from that place, thence"},
+     "meaning": {"en": "from there", "hi": "वहाँ से"}
+    }
+   ],
+   "meaning": {"en": "from there", "hi": "वहाँ से"},
+   "alternatives": [
+    {
+     "reading": {"en": "then, after that", "hi": "उसके बाद"},
+     "note": "wikisource-rv-10-90-sayana takes tataḥ as 'after coming here' (मायायामागत्यानन्तरं); mw-tatas records both senses."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-tatas", "griffith-rv-10-90"]
+  },
+  "w7": {
+   "padaccheda": [{"sa": "विष्वङ्", "iast": "viṣvaṅ"}],
+   "components": [
+    {
+     "sa": "विष्वञ्च्",
+     "iast": "viṣvañc",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "विष्वञ्च्", "iast": "viṣvañc"},
+     "formation": "viṣu + √añc",
+     "sense": {"dict": "mw", "headword": "viṣvañc", "gloss": "going in or turned to both (or all) directions, all-pervading"},
+     "meaning": {"en": "in every direction", "hi": "सब दिशाओं में"}
+    }
+   ],
+   "meaning": {"en": "(He, i.e. Puruṣa) going in every direction", "hi": "सब दिशाओं में जाते हुए (पुरुष)"},
+   "confidence": "high",
+   "sources": ["mw-vishvanc", "wikisource-vs-31-uvata-mahidhara", "griffith-rv-10-90"]
+  },
+  "w8": {
+   "padaccheda": [{"sa": "व्यक्रामत्", "iast": "vyakrāmat"}],
+   "sandhi": [
+    {
+     "name": "yaṇ",
+     "rule": "i + a → y + a",
+     "explanation": {"en": "Inside the word, the i of vi becomes y before the a of akrāmat: vi + akrāmat → vyakrāmat.", "hi": "शब्द के भीतर वि का 'इ' अक्रामत् के 'अ' से पहले 'य्' बन जाता है: वि + अक्रामत् → व्यक्रामत्।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "व्यक्रामत्",
+     "iast": "vyakrāmat",
+     "pos": "verb",
+     "root": {"kind": "dhatu", "sa": "क्रम्", "iast": "kram", "gana": 1, "prefixes": ["vi"], "gloss": {"en": "to step; with vi, to stride out", "hi": "कदम रखना; वि के साथ, डग भरते हुए फैलना"}},
+     "formation": "vi + √kram, laṅ (past), third person singular",
+     "sense": {"dict": "mw", "headword": "kram", "gloss": "to step, walk, go"},
+     "meaning": {"en": "strode out", "hi": "डग भरते हुए फैले"}
+    }
+   ],
+   "meaning": {"en": "(He, i.e. Puruṣa) strode out", "hi": "(पुरुष) डग भरते हुए फैल गए"},
+   "confidence": "high",
+   "sources": ["mw-kram", "mw-vi", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+  },
+  "w9": {
+   "compound": "c1",
+   "padaccheda": [{"sa": "साशन", "iast": "sāśana"}, {"sa": "अनशने", "iast": "anaśane"}],
+   "sandhi": [
+    {
+     "name": "savarṇadīrgha",
+     "rule": "a + a → ā",
+     "explanation": {"en": "Two short a's join as one long ā: sāśana + anaśane → sāśanānaśane. The final e, marking a pair, does not join with the a of abhi (next word).", "hi": "दो ह्रस्व 'अ' मिलकर दीर्घ 'आ' बनते हैं: साशन + अनशने → साशनानशने। दो का बोध कराने वाला अन्तिम 'ए' आगे के 'अ' (अभि) से नहीं मिलता।"}
+    }
+   ],
+   "components": [
+    {
+     "sa": "साशन",
+     "iast": "sāśana",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "अशन", "iast": "aśana"},
+     "formation": "sa + aśana (with eating)",
+     "sense": {"dict": "mw", "headword": "sāśana", "gloss": "having food"},
+     "meaning": {"en": "what eats", "hi": "जो खाता है"}
+    },
+    {
+     "sa": "अनशन",
+     "iast": "anaśana",
+     "pos": "adjective",
+     "root": {"kind": "pratipadika", "sa": "अशन", "iast": "aśana"},
+     "formation": "an + aśana (without eating)",
+     "sense": {"dict": "mw", "headword": "aśana", "gloss": "eating; food"},
+     "meaning": {"en": "what does not eat", "hi": "जो नहीं खाता"}
+    }
+   ],
+   "meaning": {"en": "what eats and what does not eat", "hi": "जो खाता है और जो नहीं खाता"},
+   "alternatives": [
+    {
+     "reading": {"en": "heaven and liberation", "hi": "स्वर्ग और मोक्ष"},
+     "note": "Uvaṭa in wikisource-vs-31-uvata-mahidhara: साशनं स्वर्गम् अनशनं मोक्षम्."
+    }
+   ],
+   "confidence": "high",
+   "sources": ["mw-sashana", "mw-ashana", "mw-anashana", "wikisource-rv-10-90-sayana", "griffith-rv-10-90", "wisdomlib-rv-10-90-4"]
+  },
+  "w10": {
+   "padaccheda": [{"sa": "अभि", "iast": "abhi"}],
+   "components": [
+    {
+     "sa": "अभि",
+     "iast": "abhi",
+     "pos": "indeclinable",
+     "root": {"kind": "pratipadika", "sa": "अभि", "iast": "abhi"},
+     "sense": {"dict": "mw", "headword": "abhi", "gloss": "to, towards, in the direction of"},
+     "meaning": {"en": "toward", "hi": "की ओर"}
+    }
+   ],
+   "meaning": {"en": "toward (what eats and what does not)", "hi": "(जो खाता है और जो नहीं खाता, उन) की ओर"},
+   "confidence": "high",
+   "sources": ["mw-abhi", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-4"]
+  }
+ },
+ "review": {
+  "status": "ai_draft",
+  "history": [{"date": "2026-12-27", "by": "ai", "action": "Drafted from evidence pack."}]
+ }
+}

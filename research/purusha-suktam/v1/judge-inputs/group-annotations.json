@@ -1,0 +1,560 @@
+{
+ "group": "annotations",
+ "checks": {"T4.5": "checks/judges/T4.5.md", "T4.9": "checks/judges/T4.9.md", "T4.10": "checks/judges/T4.10.md"},
+ "stotram": {
+  "id": "purusha-suktam",
+  "title": {"sa": "पुरुष सूक्त", "iast": "Puruṣa Sūkta", "en": "Purusha Suktam", "hi": "पुरुष सूक्त"},
+  "attribution": {
+   "en": "Sūkta 90 of the tenth maṇḍala of the Ṛgveda. Its seer is Nārāyaṇa, and it praises Puruṣa, the cosmic Person from whom the world is made.",
+   "hi": "ऋग्वेद के दसवें मण्डल का 90वाँ सूक्त। इसके द्रष्टा ऋषि नारायण हैं और यह पुरुष की स्तुति करता है, उस विराट् पुरुष की जिनसे यह जगत् बना।"
+  },
+  "sources": [
+   {
+    "id": "gretil-avs-19-6",
+    "name": "GRETIL, Atharvaveda-Saṃhitā, Śaunaka recension (avs___u.htm, romanized)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm",
+    "ancient": true
+   },
+   {
+    "id": "gretil-bhagavadgita",
+    "name": "GRETIL, Bhagavadgītā with commentary (sa_bhagavadgItA-comm, plain text)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhagavadgItA-comm.txt",
+    "ancient": true
+   },
+   {
+    "id": "gretil-bhagavata",
+    "name": "GRETIL, Bhāgavatapurāṇa (sa_bhAgavatapurANa, plain text)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhAgavatapurANa.txt",
+    "ancient": true
+   },
+   {
+    "id": "gretil-rv-aufrecht",
+    "name": "GRETIL, Ṛgveda-Saṃhitā (sa_Rgveda-edAufrecht; accented romanized text, HTML transformation of the TEI file)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm",
+    "ancient": true
+   },
+   {
+    "id": "gretil-svetasvatara",
+    "name": "GRETIL, Śvetāśvataropaniṣad (sa_zvetAzvataropaniSad, plain text)",
+    "kind": "text",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zvetAzvataropaniSad.txt",
+    "ancient": true
+   },
+   {
+    "id": "griffith-rv-10-90",
+    "name": "English Wikisource, \"The Hymns of the Rigveda/Book 10/Hymn 90\", tr. Ralph T. H. Griffith",
+    "kind": "translation",
+    "url": "https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_90"
+   },
+   {
+    "id": "lrc-rv-metrically-restored",
+    "name": "The Rigveda: Metrically Restored Text, Book 10 (B. van Nooten and G. Holland, online edition, Linguistics Research Center, University of Texas at Austin)",
+    "kind": "text",
+    "url": "https://lrc.la.utexas.edu/books/rigveda/RV10"
+   },
+   {
+    "id": "wikisource-av-19-6",
+    "name": "Sanskrit Wikisource, अथर्ववेदः/काण्डं १९/सूक्तम् ०६ (Śaunaka)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/अथर्ववेदः/काण्डं_१९/सूक्तम्_०६",
+    "ancient": true
+   },
+   {
+    "id": "wikisource-rv-10-90-sayana",
+    "name": "Sanskrit Wikisource, ऋग्वेदः सूक्तं १०.९० (plain saṃhitā text, accented text, padapāṭha, Sāyaṇa's Vedārthaprakāśa bhāṣya)",
+    "kind": "commentary",
+    "url": "https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.९०",
+    "ancient": true
+   },
+   {
+    "id": "wikisource-sb-13-6-2",
+    "name": "Sanskrit Wikisource, शतपथब्राह्मणम्/काण्डम् १३/अध्यायः ६/ब्राह्मण २ (Mādhyandina)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१३/अध्यायः_६/ब्राह्मण_२",
+    "ancient": true
+   },
+   {
+    "id": "wikisource-ta-3-12-accented",
+    "name": "Sanskrit Wikisource, तैत्तिरीय-आरण्यकम् (accented digital text of the whole Āraṇyaka)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/तैत्तिरीय-आरण्यकम्",
+    "ancient": true
+   },
+   {
+    "id": "wikisource-ta-3-12",
+    "name": "Sanskrit Wikisource, तैत्तिरीयारण्यकम्(विस्वर)/प्रपाठकः ३ (unaccented digital text)",
+    "kind": "text",
+    "url": "https://sa.wikisource.org/wiki/तैत्तिरीयारण्यकम्(विस्वर)/प्रपाठकः_३",
+    "ancient": true
+   },
+   {
+    "id": "wikisource-vs-31-uvata-mahidhara",
+    "name": "Sanskrit Wikisource, शुक्लयजुर्वेदः/अध्यायः ३१ (plain text; accented text with the commentaries of Uvaṭa, \"उ०\", and Mahīdhara, \"म०\")",
+    "kind": "commentary",
+    "url": "https://sa.wikisource.org/wiki/शुक्लयजुर्वेदः/अध्यायः_३१",
+    "ancient": true
+   },
+   {
+    "id": "wisdomlib-rv-10-90-1",
+    "name": "wisdomlib.org, \"Rig Veda (translation and commentary)\", Rig Veda 10.90.1 (H. H. Wilson's English translation; Sāyaṇa in English summary; text; padapāṭha; details)",
+    "kind": "translation",
+    "url": "https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc839599.html"
+   },
+   {
+    "id": "mw-bhumi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'bhūmi' (SLP1 key: BUmi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=BUmi"
+   },
+   {
+    "id": "mw-dashangula",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'daśāṅgula' (SLP1 key: daSANgula)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=daSANgula"
+   },
+   {
+    "id": "mw-purusha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'puruṣa' (SLP1 key: puruza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=puruza"
+   },
+   {
+    "id": "mw-sahasraksha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sahasrākṣa' (SLP1 key: sahasrAkza)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sahasrAkza"
+   },
+   {
+    "id": "mw-akshi",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'akṣi' (SLP1 key: akzi)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=akzi"
+   },
+   {
+    "id": "mw-angula",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'aṅgula' (SLP1 key: aNgula)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=aNgula"
+   },
+   {
+    "id": "mw-ati",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'ati' (SLP1 key: ati)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=ati"
+   },
+   {
+    "id": "mw-dashan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'daśan' (SLP1 key: daSan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=daSan"
+   },
+   {
+    "id": "mw-pad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'pād' (SLP1 key: pAd)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=pAd"
+   },
+   {
+    "id": "mw-sahasra",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sahasra' (SLP1 key: sahasra)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sahasra"
+   },
+   {
+    "id": "mw-shirshan",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'śīrṣan' (SLP1 key: SIrzan)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SIrzan"
+   },
+   {
+    "id": "mw-stha",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'sthā' (SLP1 key: sTA)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=sTA"
+   },
+   {
+    "id": "mw-tad",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'tad' (SLP1 key: tad)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tad"
+   },
+   {
+    "id": "mw-vishvatas",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'viśvatas' (SLP1 key: viSvatas)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=viSvatas"
+   },
+   {
+    "id": "mw-vr",
+    "name": "Monier-Williams Sanskrit-English Dictionary (1899), Cologne Digital Sanskrit Dictionaries, entry 'vṛ' (SLP1 key: vf)",
+    "kind": "dictionary",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=vf"
+   }
+  ],
+  "tradition": {
+   "id": "vaidika",
+   "note": {
+    "en": "A hymn of the Ṛgveda (10.90), recited also in the Yajurveda and the Atharvaveda. Vaiṣṇava tradition hears it as a hymn to Nārāyaṇa.",
+    "hi": "ऋग्वेद (10.90) का एक सूक्त, जो यजुर्वेद और अथर्ववेद में भी पढ़ा जाता है। वैष्णव परम्परा इसे नारायण की स्तुति मानती है।"
+   }
+  }
+ },
+ "verse": {
+  "id": "v1",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "सहस्रशीर्षा", "iast": "sahasraśīrṣā"},
+     {"id": "w2", "text": "पुरुषः", "iast": "puruṣaḥ"},
+     {"id": "w3", "text": "सहस्राक्षः", "iast": "sahasrākṣaḥ"},
+     {"id": "w4", "text": "सहस्रपात्", "iast": "sahasrapāt"}
+    ],
+    "end": "।",
+    "pada_count": 2
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "स", "iast": "sa"},
+     {"id": "w6", "text": "भूमिं", "iast": "bhūmiṃ"},
+     {"id": "w7", "text": "विश्वतो", "iast": "viśvato"},
+     {"id": "w8", "text": "वृत्वात्यतिष्ठद्", "iast": "vṛtvātyatiṣṭhad"},
+     {"id": "w9", "text": "दशाङ्गुलम्", "iast": "daśāṅgulam"}
+    ],
+    "end": "॥ १ ॥",
+    "pada_count": 2,
+    "meter_irregular": "Pādas c and d are joined (vṛtvāty = vṛtvā aty), so the line has 15 written syllables; read apart, each pāda has its 8."
+   }
+  ],
+  "annotations": [
+   {
+    "id": "a1",
+    "refs": ["w1", "w2", "w3", "w4"],
+    "kind": "theology",
+    "body": {
+     "en": "Try counting. A thousand heads should carry two thousand eyes, yet Puruṣa has a thousand eyes. The number was never meant for counting: here *sahasra*, 'a thousand', means 'without end'.\n\nTradition holds that every living being is inside His body. So every head that bows, every eye that opens and every foot that walks is also His. Look at any crowd, and you are looking at a few of His thousand faces.",
+     "hi": "ज़रा गिनकर देखिए। हज़ार सिरों पर तो दो हज़ार आँखें होनी चाहिए, पर पुरुष की आँखें भी हज़ार ही हैं। यह संख्या गिनने के लिए है ही नहीं: यहाँ *सहस्र* यानी 'हज़ार' का अर्थ है 'अनन्त'।\n\nपरम्परा मानती है कि सब प्राणी उन्हीं के शरीर के भीतर हैं। इसलिए झुकने वाला हर सिर, खुलने वाली हर आँख और चलने वाला हर पैर उनका भी है। किसी भी भीड़ को देखिए, आप उनके हज़ार मुखों में से कुछ को देख रहे हैं।"
+    },
+    "citations": [
+     {"source": "wikisource-rv-10-90-sayana", "locator": "RV 10.90.1, bhāṣya", "quote": "सहस्रशब्दस्योपलक्षणत्वादनन्तैः शिरोभिर्युक्त इत्यर्थः"},
+     {"source": "wikisource-rv-10-90-sayana", "locator": "RV 10.90.1, bhāṣya", "quote": "यानि सर्वप्राणिनां शिरांसि तानि सर्वाणि तद्देहान्तःपातित्वात्तदीयान्येवेति"},
+     {"source": "wikisource-vs-31-uvata-mahidhara", "locator": "VS 31.1, commentary (म०)", "quote": "संख्यावाचकत्वे सहस्राक्ष इति विरोधः स्यात् नेत्रसहस्रद्वयेन च भाव्यम्"}
+    ],
+    "confidence": "high"
+   },
+   {
+    "id": "a2",
+    "refs": ["w7", "w8"],
+    "kind": "variant",
+    "body": {
+     "en": "The text is also found as *sarvataḥ spṛtvā*. With *vṛtvā*, Puruṣa wraps the earth all around, like a cloak. With *spṛtvā*, He spreads through it: sideways, upward and downward.\n\nPut side by side, the two words show one presence, around the world and all through it. The Bhagavad Gītā has a similar picture of the highest reality: eyes, heads and faces on every side, it stands *sarvam āvṛtya*, 'covering everything'.",
+     "hi": "यहाँ *सर्वतः स्पृत्वा* पाठ भी मिलता है। *वृत्वा* कहने पर पुरुष पृथ्वी को चादर की तरह चारों ओर से लपेट लेते हैं। *स्पृत्वा* कहने पर वे उसमें फैल जाते हैं: आड़े, ऊपर और नीचे।\n\nसाथ रखें तो दोनों शब्द एक ही उपस्थिति दिखाते हैं, जो जगत् के चारों ओर भी है और उसमें व्याप्त भी। भगवद्गीता में परम तत्त्व का ऐसा ही चित्र है: सब ओर आँखें, सिर और मुख, और वह *सर्वम् आवृत्य*, 'सब कुछ ढककर', स्थित है।"
+    },
+    "citations": [
+     {"source": "wikisource-rv-10-90-sayana", "locator": "RV 10.90.1, text", "quote": "स भूमिं विश्वतो वृत्वात्यतिष्ठद्दशाङ्गुलम्"},
+     {"source": "wikisource-av-19-6", "locator": "AV 19.6.1", "quote": "स भूमिं विश्वतो वृत्वात्यतिष्ठद्दशाङ्गुलम्"},
+     {"source": "wikisource-ta-3-12", "locator": "TA 3.12, mantra 1", "quote": "स भूमिं विश्वतो वृत्वा"},
+     {"source": "wikisource-vs-31-uvata-mahidhara", "locator": "VS 31.1, text", "quote": "स भूमिꣳ सर्वत स्पृत्वात्य् अतिष्ठद् दशाङ्गुलम्"},
+     {"source": "wikisource-vs-31-uvata-mahidhara", "locator": "VS 31.1, commentary (म०)", "quote": "तिर्यक् ऊर्ध्वमधश्च स्पृत्वा व्याप्य"},
+     {"source": "wikisource-rv-10-90-sayana", "locator": "RV 10.90.1, bhāṣya", "quote": "परिवेष्ट्य"},
+     {"source": "gretil-bhagavadgita", "locator": "Bhagavad Gītā 13.13", "quote": "sarvam āvṛtya tiṣṭhati"}
+    ],
+    "confidence": "high"
+   },
+   {
+    "id": "a3",
+    "refs": ["w9"],
+    "kind": "theology",
+    "body": {
+     "en": "After a thousand heads, why a measure as small as ten fingers? Tradition holds that it simply stands for 'more': however far the universe reaches, Puruṣa is outside it too, on every side.\n\nAnother traditional reading turns inward. Measure ten fingers up from the navel and you come to the heart, and there He lives. The One the whole earth cannot contain is as near as that.",
+     "hi": "हज़ार सिरों के बाद दस अंगुल जैसी छोटी-सी नाप क्यों? परम्परा मानती है कि इसका भाव बस 'और भी आगे' है: ब्रह्माण्ड जहाँ तक भी फैला हो, पुरुष उसके बाहर भी सब ओर हैं।\n\nएक और पारम्परिक अर्थ भीतर की ओर मुड़ता है। नाभि से दस अंगुल ऊपर नापिए तो हृदय आता है, और वहीं उनका वास है। जो सारी पृथ्वी में नहीं समाते, वे इतने पास हैं।"
+    },
+    "citations": [
+     {"source": "wikisource-rv-10-90-sayana", "locator": "RV 10.90.1, bhāṣya", "quote": "ब्रह्माण्डाद्बहिरपि सर्वतो व्याप्यावस्थित इत्यर्थः"},
+     {"source": "wikisource-vs-31-uvata-mahidhara", "locator": "VS 31.1, commentary (म०)", "quote": "नाभेः सकाशाद्दशाङ्गुलमतिक्रम्य हृदि स्थितः"}
+    ],
+    "confidence": "high"
+   }
+  ],
+  "translations": {
+   "en": {
+    "lines": [
+     [
+      {"refs": ["w2"], "text": "Puruṣa, the cosmic Person,"},
+      {"refs": ["x1"], "text": "is"},
+      {"refs": ["w1"], "text": "thousand-headed,"},
+      {"refs": ["w3"], "text": "thousand-eyed,"},
+      {"refs": ["w4"], "text": "thousand-footed."}
+     ],
+     [
+      {"refs": ["w8"], "text": "Having covered"},
+      {"refs": ["w6"], "text": "the earth"},
+      {"refs": ["w7"], "text": "on every side,"},
+      {"refs": ["w5"], "text": "He"},
+      {"refs": ["w8"], "text": "stood beyond it"},
+      {"refs": ["w9"], "text": "by ten fingers' breadth."}
+     ]
+    ],
+    "bhavartha": "Puruṣa, the cosmic Person, has a thousand heads, a thousand eyes and a thousand feet. He covered the earth on every side, and even the whole earth was not His limit: He stood ten fingers beyond it."
+   },
+   "hi": {
+    "lines": [
+     [
+      {"refs": ["w2"], "text": "विराट् पुरुष"},
+      {"refs": ["w1"], "text": "हज़ार सिरों वाले,"},
+      {"refs": ["w3"], "text": "हज़ार आँखों वाले,"},
+      {"refs": ["w4"], "text": "हज़ार पैरों वाले"},
+      {"refs": ["x1"], "text": "हैं।"}
+     ],
+     [
+      {"refs": ["w5"], "text": "वे"},
+      {"refs": ["w6"], "text": "पृथ्वी को"},
+      {"refs": ["w7"], "text": "सब ओर से"},
+      {"refs": ["w8"], "text": "ढककर"},
+      {"refs": ["w9"], "text": "दस अंगुल"},
+      {"refs": ["w8"], "text": "उससे आगे स्थित हुए।"}
+     ]
+    ],
+    "bhavartha": "विराट् पुरुष के हज़ार सिर, हज़ार आँखें और हज़ार पैर हैं। उन्होंने पृथ्वी को सब ओर से ढक लिया, और सारी पृथ्वी भी उनकी सीमा न बनी: वे उससे दस अंगुल आगे स्थित हुए।"
+   }
+  },
+  "words": {
+   "w1": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "सहस्र", "iast": "sahasra"}, {"sa": "शीर्षा", "iast": "śīrṣā"}],
+    "components": [
+     {
+      "sa": "सहस्र",
+      "iast": "sahasra",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "सहस्र", "iast": "sahasra"},
+      "sense": {"dict": "mw", "headword": "sahasra", "gloss": "a thousand"},
+      "meaning": {"en": "thousand", "hi": "हज़ार"}
+     },
+     {
+      "sa": "शीर्षन्",
+      "iast": "śīrṣan",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "शीर्षन्", "iast": "śīrṣan"},
+      "sense": {"dict": "mw", "headword": "śīrṣan", "gloss": "the head"},
+      "meaning": {"en": "head", "hi": "सिर"}
+     }
+    ],
+    "meaning": {"en": "thousand-headed, i.e. Puruṣa", "hi": "हज़ार सिरों वाले, अर्थात् पुरुष"},
+    "aside": {"en": "The text is also found as *sahasrabāhuḥ*, 'thousand-armed'.", "hi": "यहाँ *सहस्रबाहुः*, 'हज़ार भुजाओं वाले', पाठ भी मिलता है।"},
+    "confidence": "high",
+    "sources": ["mw-sahasra", "mw-shirshan", "wikisource-rv-10-90-sayana", "wikisource-vs-31-uvata-mahidhara", "wisdomlib-rv-10-90-1", "gretil-avs-19-6"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "पुरुषः", "iast": "puruṣaḥ"}],
+    "components": [
+     {
+      "sa": "पुरुष",
+      "iast": "puruṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पुरुष", "iast": "puruṣa"},
+      "sense": {"dict": "mw", "headword": "puruṣa", "gloss": "the primaeval man as the soul and original source of the universe"},
+      "meaning": {"en": "Person", "hi": "पुरुष"}
+     }
+    ],
+    "meaning": {"en": "Puruṣa, the cosmic Person", "hi": "विराट् पुरुष"},
+    "epithet": true,
+    "aside": {
+     "en": "An ancient explanation hears *pur*, 'city', in this name: the worlds are a city, and the one who rests in it is *puruṣa*.",
+     "hi": "एक प्राचीन व्याख्या इस नाम में *पुर्* यानी 'नगर' सुनती है: ये लोक एक नगर हैं, और जो उसमें शयन करता है वह *पुरुष* है।"
+    },
+    "confidence": "high",
+    "sources": ["mw-purusha", "wikisource-rv-10-90-sayana", "wikisource-vs-31-uvata-mahidhara", "wisdomlib-rv-10-90-1"]
+   },
+   "w3": {
+    "compound": "c2",
+    "padaccheda": [{"sa": "सहस्र", "iast": "sahasra"}, {"sa": "अक्षः", "iast": "akṣaḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the word, the a of sahasra and the a of akṣa merge into one long ā: sahasra + akṣa → sahasrākṣa.",
+       "hi": "शब्द के भीतर सहस्र का 'अ' और अक्ष का 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: सहस्र + अक्ष → सहस्राक्ष।"
+      }
+     }
+    ],
+    "meaning": {"en": "thousand-eyed, i.e. Puruṣa", "hi": "हज़ार आँखों वाले, अर्थात् पुरुष"},
+    "confidence": "high",
+    "sources": ["mw-sahasraksha", "mw-sahasra", "mw-akshi", "wikisource-vs-31-uvata-mahidhara", "wisdomlib-rv-10-90-1"],
+    "same_as": "vishnu-sahasranama/v53/w8"
+   },
+   "w4": {
+    "compound": "c3",
+    "padaccheda": [{"sa": "सहस्र", "iast": "sahasra"}, {"sa": "पात्", "iast": "pāt"}],
+    "meaning": {"en": "thousand-footed, i.e. Puruṣa", "hi": "हज़ार पैरों वाले, अर्थात् पुरुष"},
+    "confidence": "high",
+    "sources": ["mw-sahasra", "mw-pad", "wikisource-vs-31-uvata-mahidhara", "wisdomlib-rv-10-90-1"],
+    "same_as": "vishnu-sahasranama/v53/w9"
+   },
+   "w5": {
+    "padaccheda": [{"sa": "सः", "iast": "saḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-lopa",
+      "rule": "saḥ + consonant → sa",
+      "explanation": {"en": "The word saḥ drops its final ḥ before a consonant (here the bh of bhūmim): saḥ → sa.", "hi": "सः का अन्तिम विसर्ग व्यंजन (यहाँ भूमिम् का 'भ') से पहले लुप्त हो जाता है: सः → स।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "तद्",
+      "iast": "tad",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "तद्", "iast": "tad"},
+      "sense": {"dict": "mw", "headword": "tad", "gloss": "he, she, it, that"},
+      "meaning": {"en": "He", "hi": "वे"}
+     }
+    ],
+    "meaning": {"en": "He, i.e. Puruṣa", "hi": "वे, अर्थात् पुरुष"},
+    "confidence": "high",
+    "sources": ["mw-tad", "wikisource-rv-10-90-sayana", "wikisource-vs-31-uvata-mahidhara"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "भूमिम्", "iast": "bhūmim"}],
+    "sandhi": [
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "The final m of bhūmim becomes ṃ before the v of viśvataḥ: bhūmim → bhūmiṃ.", "hi": "भूमिम् का अन्तिम 'म्' विश्वतः के 'व' से पहले अनुस्वार बन जाता है: भूमिम् → भूमिं।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "भूमि",
+      "iast": "bhūmi",
+      "pos": "noun",
+      "gender": "feminine",
+      "root": {"kind": "pratipadika", "sa": "भूमि", "iast": "bhūmi"},
+      "sense": {"dict": "mw", "headword": "bhūmi", "gloss": "the earth"},
+      "meaning": {"en": "earth", "hi": "पृथ्वी"}
+     }
+    ],
+    "meaning": {"en": "the earth", "hi": "पृथ्वी को"},
+    "aside": {"en": "Tradition hears more than soil in 'earth' here: the whole globe of the universe.", "hi": "परम्परा यहाँ 'भूमि' से केवल धरती नहीं, पूरे ब्रह्माण्ड का गोला समझती है।"},
+    "confidence": "high",
+    "sources": ["mw-bhumi", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-1", "griffith-rv-10-90"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "विश्वतः", "iast": "viśvataḥ"}],
+    "sandhi": [
+     {
+      "name": "visarga-utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "The final aḥ of viśvataḥ becomes o before the voiced v of vṛtvā: viśvataḥ → viśvato.", "hi": "विश्वतः का अन्तिम 'अः' वृत्वा के घोष 'व' से पहले 'ओ' बन जाता है: विश्वतः → विश्वतो।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "विश्वतस्",
+      "iast": "viśvatas",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "विश्व", "iast": "viśva"},
+      "formation": "viśva + tas ('from, on the side of')",
+      "sense": {"dict": "mw", "headword": "viśvatas", "gloss": "from or on all sides"},
+      "meaning": {"en": "everywhere", "hi": "सब ओर"}
+     }
+    ],
+    "meaning": {"en": "on every side", "hi": "सब ओर से"},
+    "confidence": "medium",
+    "sources": ["mw-vishvatas", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w8": {
+    "padaccheda": [{"sa": "वृत्वा", "iast": "vṛtvā"}, {"sa": "अत्यतिष्ठत्", "iast": "atyatiṣṭhat"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "ā + a → ā",
+      "explanation": {
+       "en": "The ā of vṛtvā and the a of ati merge into one long ā: vṛtvā + atyatiṣṭhat → vṛtvātyatiṣṭhat.",
+       "hi": "वृत्वा का 'आ' और अति का 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: वृत्वा + अत्यतिष्ठत् → वृत्वात्यतिष्ठत्।"
+      }
+     },
+     {
+      "name": "yaṇ",
+      "rule": "i + a → y + a",
+      "explanation": {"en": "The i of ati becomes y before the a of atiṣṭhat: ati + atiṣṭhat → atyatiṣṭhat.", "hi": "अति का 'इ' अतिष्ठत् के 'अ' से पहले 'य्' बन जाता है: अति + अतिष्ठत् → अत्यतिष्ठत्।"}
+     },
+     {
+      "name": "jaśtva",
+      "rule": "t + d → d + d",
+      "explanation": {
+       "en": "The final t of atyatiṣṭhat becomes d before the d of daśāṅgulam: atyatiṣṭhat → atyatiṣṭhad.",
+       "hi": "अत्यतिष्ठत् का अन्तिम 'त्' दशाङ्गुलम् के 'द' से पहले 'द्' बन जाता है: अत्यतिष्ठत् → अत्यतिष्ठद्।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "वृत्वा",
+      "iast": "vṛtvā",
+      "pos": "absolutive",
+      "root": {"kind": "dhatu", "sa": "वृ", "iast": "vṛ", "gana": 5, "gloss": {"en": "to cover, to surround", "hi": "ढकना, घेरना"}},
+      "formation": "√vṛ + ktvā ('having done')",
+      "sense": {"dict": "mw", "headword": "vṛ", "gloss": "to cover, surround"},
+      "meaning": {"en": "having covered", "hi": "ढककर"}
+     },
+     {
+      "sa": "अत्यतिष्ठत्",
+      "iast": "atyatiṣṭhat",
+      "pos": "verb",
+      "root": {"kind": "dhatu", "sa": "स्था", "iast": "sthā", "gana": 1, "prefixes": ["ati"], "gloss": {"en": "to stand; with ati, to stand beyond", "hi": "ठहरना; अति के साथ, परे स्थित होना"}},
+      "formation": "ati ('beyond') + √sthā, past tense",
+      "sense": {"dict": "mw", "headword": "sthā", "gloss": "to stand"},
+      "meaning": {"en": "stood beyond", "hi": "आगे स्थित हुए"}
+     }
+    ],
+    "meaning": {"en": "having covered (the earth), He, i.e. Puruṣa, stood beyond it", "hi": "(पृथ्वी को) ढककर वे, अर्थात् पुरुष, उससे आगे स्थित हुए"},
+    "confidence": "medium",
+    "sources": ["mw-vr", "mw-ati", "mw-stha", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-1"]
+   },
+   "w9": {
+    "compound": "c4",
+    "padaccheda": [{"sa": "दश", "iast": "daśa"}, {"sa": "अङ्गुलम्", "iast": "aṅgulam"}],
+    "sandhi": [
+     {
+      "name": "savarṇadīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "Inside the word, the a of daśa and the a of aṅgula merge into one long ā: daśa + aṅgula → daśāṅgula.",
+       "hi": "शब्द के भीतर दश का 'अ' और अङ्गुल का 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: दश + अङ्गुल → दशाङ्गुल।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "दशन्",
+      "iast": "daśan",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "दशन्", "iast": "daśan"},
+      "sense": {"dict": "mw", "headword": "daśan", "gloss": "ten"},
+      "meaning": {"en": "ten", "hi": "दस"}
+     },
+     {
+      "sa": "अङ्गुल",
+      "iast": "aṅgula",
+      "pos": "noun",
+      "root": {"kind": "pratipadika", "sa": "अङ्गुल", "iast": "aṅgula"},
+      "sense": {"dict": "mw", "headword": "aṅgula", "gloss": "a finger's breadth"},
+      "meaning": {"en": "finger-breadth", "hi": "अंगुल"}
+     }
+    ],
+    "meaning": {"en": "by ten fingers' breadth", "hi": "दस अंगुल"},
+    "literal": {"en": "a length of ten fingers", "hi": "दस अंगुल की नाप"},
+    "confidence": "medium",
+    "sources": ["mw-dashangula", "mw-dashan", "mw-angula", "wikisource-rv-10-90-sayana", "wisdomlib-rv-10-90-1"]
+   }
+  }
+ }
+}

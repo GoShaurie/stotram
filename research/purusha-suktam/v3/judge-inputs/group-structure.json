@@ -1,0 +1,481 @@
+{
+ "group": "structure",
+ "checks": {"T2.8b": "checks/judges/T2.8b.md", "T2.9b": "checks/judges/T2.9b.md", "T3.4": "checks/judges/T3.4.md", "T3.6": "checks/judges/T3.6.md"},
+ "stotram": {"id": "purusha-suktam", "title": {"sa": "पुरुष सूक्त", "iast": "Puruṣa Sūkta", "en": "Purusha Suktam", "hi": "पुरुष सूक्त"}},
+ "verse": {
+  "id": "v3",
+  "lines": [
+   {
+    "words": [
+     {"id": "w1", "text": "एतावानस्य", "iast": "etāvānasya"},
+     {"id": "w2", "text": "महिमातो", "iast": "mahimāto"},
+     {"id": "w3", "text": "ज्यायाँश्च", "iast": "jyāyām̐śca"},
+     {"id": "w4", "text": "पूरुषः", "iast": "pūruṣaḥ"}
+    ],
+    "end": "।",
+    "pada_count": 2,
+    "meter_irregular": "Pādas a and b are joined (mahimāto = mahimā ato), so the line has 15 written syllables; read apart, each pāda has its 8."
+   },
+   {
+    "words": [
+     {"id": "w5", "text": "पादोऽस्य", "iast": "pādo'sya"},
+     {"id": "w6", "text": "विश्वा", "iast": "viśvā"},
+     {"id": "w7", "text": "भूतानि", "iast": "bhūtāni"},
+     {"id": "w8", "text": "त्रिपादस्यामृतं", "iast": "tripādasyāmṛtaṃ"},
+     {"id": "w9", "text": "दिवि", "iast": "divi"}
+    ],
+    "end": "॥ ३ ॥",
+    "pada_count": 2
+   }
+  ],
+  "adhyahara": [
+   {
+    "id": "x1",
+    "sa": "अस्ति",
+    "iast": "asti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "is", "hi": "है"}
+   },
+   {
+    "id": "x2",
+    "sa": "अस्ति",
+    "iast": "asti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "is", "hi": "हैं"}
+   },
+   {
+    "id": "x3",
+    "sa": "सन्ति",
+    "iast": "santi",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "plural", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "are", "hi": "हैं"}
+   },
+   {
+    "id": "x4",
+    "sa": "अस्ति",
+    "iast": "asti",
+    "morph": {"type": "tinanta", "dhatu": {"sa": "अस्", "iast": "as", "gana": 2}, "prefixes": [], "lakara": "laṭ", "prayoga": "kartari", "person": 3, "number": "singular", "pada": "parasmaipada"},
+    "role": "kriyā",
+    "head": null,
+    "meaning": {"en": "is, are", "hi": "है"}
+   }
+  ],
+  "anvaya": ["p1", "p2", "p3", "x1", "p7", "p6", "p4", "p5", "x2", "p10", "p11", "p9", "p8", "x3", "p13", "p12", "p14", "p15", "x4"],
+  "compounds": {
+   "c1": {
+    "members": ["w8"],
+    "iast": "tri-pād",
+    "type": "bahuvrīhi",
+    "vigraha": "त्रयः पादाः यस्य तत् त्रिपात्",
+    "meaning": {"en": "that which has three quarters", "hi": "जिसके तीन चौथाई भाग हों"},
+    "note": {
+     "en": "tri 'three' + pāda 'quarter'; at the end of such a word pāda is shortened to pād. It describes amṛtam, the deathless part of Puruṣa. The padapāṭha marks the split: त्रिऽपात्.",
+     "hi": "त्रि 'तीन' + पाद 'चौथाई भाग'; ऐसे शब्द के अन्त में पाद का रूप पाद् हो जाता है। यह अमृतम्, अर्थात् पुरुष के अमर भाग, का विशेषण है। पदपाठ में विभाजन दिखता है: त्रिऽपात्।"
+    }
+   }
+  },
+  "padas": [
+   {
+    "id": "p1",
+    "words": ["w1"],
+    "sa": "एतावान्",
+    "iast": "etāvān",
+    "morph": {"type": "subanta", "stem": {"sa": "एतावत्", "iast": "etāvat"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p3"
+   },
+   {
+    "id": "p2",
+    "words": ["w1"],
+    "sa": "अस्य",
+    "iast": "asya",
+    "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p3"
+   },
+   {
+    "id": "p3",
+    "words": ["w2"],
+    "sa": "महिमा",
+    "iast": "mahimā",
+    "morph": {"type": "subanta", "stem": {"sa": "महिमन्", "iast": "mahiman"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x1"
+   },
+   {"id": "p4", "words": ["w2"], "sa": "अतः", "iast": "ataḥ", "morph": {"type": "avyaya"}, "role": "apādāna", "head": "p5"},
+   {
+    "id": "p5",
+    "words": ["w3"],
+    "sa": "ज्यायान्",
+    "iast": "jyāyān",
+    "morph": {"type": "subanta", "stem": {"sa": "ज्यायस्", "iast": "jyāyas"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p7"
+   },
+   {"id": "p6", "words": ["w3"], "sa": "च", "iast": "ca", "morph": {"type": "avyaya"}, "role": "nipāta", "head": null},
+   {
+    "id": "p7",
+    "words": ["w4"],
+    "sa": "पूरुषः",
+    "iast": "pūruṣaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "पूरुष", "iast": "pūruṣa"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x2"
+   },
+   {
+    "id": "p8",
+    "words": ["w5"],
+    "sa": "पादः",
+    "iast": "pādaḥ",
+    "morph": {"type": "subanta", "stem": {"sa": "पाद", "iast": "pāda"}, "gender": "masculine", "case": "nominative", "number": "singular"},
+    "role": "samānādhikaraṇa",
+    "head": "p11"
+   },
+   {
+    "id": "p9",
+    "words": ["w5"],
+    "sa": "अस्य",
+    "iast": "asya",
+    "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p8"
+   },
+   {
+    "id": "p10",
+    "words": ["w6"],
+    "sa": "विश्वा",
+    "iast": "viśvā",
+    "morph": {"type": "subanta", "stem": {"sa": "विश्व", "iast": "viśva"}, "gender": "neuter", "case": "nominative", "number": "plural"},
+    "role": "viśeṣaṇa",
+    "head": "p11",
+    "irregular": {"note": "Vedic neuter plural in -ā for -āni (viśvā for viśvāni). The padapāṭha reads विश्वा, and the traditional commentary glosses it 'सर्वाणि'. The generator only builds viśvāni."}
+   },
+   {
+    "id": "p11",
+    "words": ["w7"],
+    "sa": "भूतानि",
+    "iast": "bhūtāni",
+    "morph": {"type": "subanta", "stem": {"sa": "भूत", "iast": "bhūta"}, "gender": "neuter", "case": "nominative", "number": "plural"},
+    "role": "kartā",
+    "head": "x3"
+   },
+   {
+    "id": "p12",
+    "words": ["w8"],
+    "sa": "त्रिपात्",
+    "iast": "tripāt",
+    "morph": {"type": "subanta", "stem": {"sa": "त्रिपाद्", "iast": "tripād"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "viśeṣaṇa",
+    "head": "p14"
+   },
+   {
+    "id": "p13",
+    "words": ["w8"],
+    "sa": "अस्य",
+    "iast": "asya",
+    "morph": {"type": "subanta", "stem": {"sa": "इदम्", "iast": "idam"}, "gender": "masculine", "case": "genitive", "number": "singular"},
+    "role": "sambandha",
+    "head": "p14"
+   },
+   {
+    "id": "p14",
+    "words": ["w8"],
+    "sa": "अमृतम्",
+    "iast": "amṛtam",
+    "morph": {"type": "subanta", "stem": {"sa": "अमृत", "iast": "amṛta"}, "gender": "neuter", "case": "nominative", "number": "singular"},
+    "role": "kartā",
+    "head": "x4"
+   },
+   {
+    "id": "p15",
+    "words": ["w9"],
+    "sa": "दिवि",
+    "iast": "divi",
+    "morph": {"type": "subanta", "stem": {"sa": "दिव्", "iast": "div"}, "gender": "masculine", "case": "locative", "number": "singular"},
+    "role": "adhikaraṇa",
+    "head": "x4"
+   }
+  ],
+  "words": {
+   "w1": {
+    "padaccheda": [{"sa": "एतावान्", "iast": "etāvān"}, {"sa": "अस्य", "iast": "asya"}],
+    "components": [
+     {
+      "sa": "एतावत्",
+      "iast": "etāvat",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "एतावत्", "iast": "etāvat"},
+      "sense": {"dict": "mw", "headword": "etāvat", "gloss": "so great, so much"},
+      "meaning": {"en": "so vast", "hi": "इतना बड़ा"}
+     },
+     {
+      "sa": "इदम्",
+      "iast": "idam",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+      "sense": {"dict": "mw", "headword": "idam", "gloss": "this, this here"},
+      "meaning": {"en": "His", "hi": "उनकी"}
+     }
+    ],
+    "meaning": {"en": "so vast (is) His, i.e. Puruṣa's", "hi": "इतनी बड़ी उनकी, अर्थात् पुरुष की"},
+    "confidence": "high",
+    "sources": ["mw-etavat", "mw-idam", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w2": {
+    "padaccheda": [{"sa": "महिमा", "iast": "mahimā"}, {"sa": "अतः", "iast": "ataḥ"}],
+    "sandhi": [
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "ā + a → ā",
+      "explanation": {
+       "en": "The final ā of mahimā and the first a of ataḥ merge into one long ā: mahimā + ataḥ → mahimātaḥ.",
+       "hi": "महिमा का अन्तिम 'आ' और अतः का पहला 'अ' मिलकर एक दीर्घ 'आ' बनते हैं: महिमा + अतः → महिमातः।"
+      }
+     },
+     {
+      "name": "utva",
+      "rule": "aḥ + voiced consonant → o",
+      "explanation": {"en": "The final aḥ of ataḥ becomes o before the j of the next word: ataḥ + jyāyān → ato jyāyān.", "hi": "अगले शब्द के 'ज्' से पहले अतः का 'अः' 'ओ' बन जाता है: अतः + ज्यायान् → अतो ज्यायान्।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "महिमन्",
+      "iast": "mahiman",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "महिमन्", "iast": "mahiman"},
+      "sense": {"dict": "mw", "headword": "mahiman", "gloss": "greatness, might, power, majesty, glory"},
+      "meaning": {"en": "greatness", "hi": "महिमा"}
+     },
+     {
+      "sa": "अतः",
+      "iast": "ataḥ",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "अतस्", "iast": "atas"},
+      "sense": {"dict": "mw", "headword": "atas", "gloss": "from this, than this"},
+      "meaning": {"en": "than this", "hi": "इससे"}
+     }
+    ],
+    "meaning": {"en": "greatness; than this (greatness)", "hi": "महिमा; इस (महिमा) से भी"},
+    "alternatives": [
+     {
+      "reading": {"en": "for this reason (He is great)", "hi": "इस कारण (वे महान् हैं)"},
+      "note": "Uvaṭa on VS 31.3 takes ataḥ as अतः कारणात् 'for this reason'; Sāyaṇa and Mahīdhara take it as 'than this greatness', which jyāyān 'greater' calls for."
+     }
+    ],
+    "confidence": "medium",
+    "sources": ["mw-mahiman", "mw-atas", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w3": {
+    "padaccheda": [{"sa": "ज्यायान्", "iast": "jyāyān"}, {"sa": "च", "iast": "ca"}],
+    "sandhi": [
+     {
+      "name": "rutva",
+      "rule": "n + c → m̐ś + c",
+      "explanation": {
+       "en": "Before c, the final n of jyāyān turns into a nasal hum on the vowel followed by ś: jyāyān + ca → jyāyām̐śca.",
+       "hi": "'च्' से पहले ज्यायान् का अन्तिम 'न्' हटकर स्वर पर चन्द्रबिन्दु और 'श्' आ जाता है: ज्यायान् + च → ज्यायाँश्च।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "ज्यायस्",
+      "iast": "jyāyas",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "ज्यायस्", "iast": "jyāyas"},
+      "sense": {"dict": "mw", "headword": "jyāyas", "gloss": "superior, more excellent, greater, larger"},
+      "meaning": {"en": "greater", "hi": "अधिक बड़े"}
+     },
+     {
+      "sa": "च",
+      "iast": "ca",
+      "pos": "indeclinable",
+      "root": {"kind": "pratipadika", "sa": "च", "iast": "ca"},
+      "sense": {"dict": "mw", "headword": "ca", "gloss": "and, both, also"},
+      "meaning": {"en": "and", "hi": "और"}
+     }
+    ],
+    "meaning": {"en": "and greater (is He, i.e. Puruṣa)", "hi": "और अधिक बड़े (हैं वे, अर्थात् पुरुष)"},
+    "confidence": "high",
+    "sources": ["mw-jyayas", "mw-ca", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w4": {
+    "padaccheda": [{"sa": "पूरुषः", "iast": "pūruṣaḥ"}],
+    "components": [
+     {
+      "sa": "पूरुष",
+      "iast": "pūruṣa",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पूरुष", "iast": "pūruṣa"},
+      "sense": {"dict": "mw", "headword": "pūruṣa", "gloss": "= puruṣa"},
+      "meaning": {"en": "Person", "hi": "पुरुष"}
+     }
+    ],
+    "meaning": {"en": "Puruṣa, the cosmic Person", "hi": "विराट् पुरुष"},
+    "epithet": true,
+    "notes": {"en": "The same word as puruṣa; the first vowel is long here to suit the meter. The padapāṭha gives पुरुषः.", "hi": "यह पुरुष शब्द ही है; छन्द के लिए यहाँ पहला स्वर दीर्घ है। पदपाठ में पुरुषः है।"},
+    "confidence": "high",
+    "sources": ["mw-puurusha", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w5": {
+    "padaccheda": [{"sa": "पादः", "iast": "pādaḥ"}, {"sa": "अस्य", "iast": "asya"}],
+    "sandhi": [
+     {
+      "name": "utva",
+      "rule": "aḥ + a → o '",
+      "explanation": {
+       "en": "The final aḥ of pādaḥ becomes o, and the a of asya drops out, marked by ऽ: pādaḥ + asya → pādo'sya.",
+       "hi": "पादः का 'अः' 'ओ' बन जाता है और अस्य का 'अ' लुप्त हो जाता है, जिसे ऽ दिखाता है: पादः + अस्य → पादोऽस्य।"
+      }
+     }
+    ],
+    "components": [
+     {
+      "sa": "पाद",
+      "iast": "pāda",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पाद", "iast": "pāda"},
+      "sense": {"dict": "mw", "headword": "pāda", "gloss": "a quarter, a fourth part"},
+      "meaning": {"en": "quarter", "hi": "चौथाई"}
+     },
+     {
+      "sa": "इदम्",
+      "iast": "idam",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+      "sense": {"dict": "mw", "headword": "idam", "gloss": "this, this here"},
+      "meaning": {"en": "His", "hi": "उनका"}
+     }
+    ],
+    "meaning": {"en": "one quarter of Him, i.e. of Puruṣa", "hi": "उनका, अर्थात् पुरुष का, एक चौथाई भाग"},
+    "aside": {
+     "en": "*Pāda* is first of all a foot. A four-footed animal has four of them, so the word also came to mean one part in four.",
+     "hi": "*पाद* का पहला अर्थ पैर है। चौपाये के चार पैर होते हैं, इसलिए यह शब्द चार में से एक भाग के लिए भी चल पड़ा।"
+    },
+    "confidence": "high",
+    "sources": ["mw-pada", "mw-idam", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w6": {
+    "padaccheda": [{"sa": "विश्वा", "iast": "viśvā"}],
+    "components": [
+     {
+      "sa": "विश्व",
+      "iast": "viśva",
+      "pos": "adjective",
+      "root": {"kind": "pratipadika", "sa": "विश्व", "iast": "viśva"},
+      "sense": {"dict": "mw", "headword": "viśva", "gloss": "all, every, every one"},
+      "meaning": {"en": "all", "hi": "सारे"}
+     }
+    ],
+    "meaning": {"en": "all (beings)", "hi": "सारे (प्राणी)"},
+    "notes": {"en": "viśvā is the older Vedic form of viśvāni, 'all', and goes with bhūtāni.", "hi": "विश्वा, विश्वानि ('सब') का पुराना वैदिक रूप है और भूतानि के साथ जुड़ता है।"},
+    "confidence": "high",
+    "sources": ["mw-vishva", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w7": {
+    "padaccheda": [{"sa": "भूतानि", "iast": "bhūtāni"}],
+    "meaning": {"en": "beings, everything that lives", "hi": "प्राणी, सब जीव"},
+    "confidence": "high",
+    "sources": ["mw-bhuta", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"],
+    "same_as": "vishnu-sahasranama/v17/w3"
+   },
+   "w8": {
+    "compound": "c1",
+    "padaccheda": [{"sa": "त्रिपात्", "iast": "tripāt"}, {"sa": "अस्य", "iast": "asya"}, {"sa": "अमृतम्", "iast": "amṛtam"}],
+    "sandhi": [
+     {
+      "name": "jaśtva",
+      "rule": "t + vowel → d",
+      "explanation": {"en": "The final t of tripāt becomes d before a vowel: tripāt + asya → tripādasya.", "hi": "स्वर से पहले त्रिपात् का अन्तिम 'त्' 'द्' बन जाता है: त्रिपात् + अस्य → त्रिपादस्य।"}
+     },
+     {
+      "name": "savarṇa-dīrgha",
+      "rule": "a + a → ā",
+      "explanation": {
+       "en": "The final a of asya and the first a of amṛtam merge into one long ā: asya + amṛtam → asyāmṛtam.",
+       "hi": "अस्य का अन्तिम 'अ' और अमृतम् का पहला 'अ' मिलकर दीर्घ 'आ' बनते हैं: अस्य + अमृतम् → अस्यामृतम्।"
+      }
+     },
+     {
+      "name": "anusvāra",
+      "rule": "m + consonant → ṃ",
+      "explanation": {"en": "Final m is written as ṃ before the d of the next word: amṛtam + divi → amṛtaṃ divi.", "hi": "अगले शब्द के 'द्' से पहले अन्तिम 'म्' अनुस्वार बन जाता है: अमृतम् + दिवि → अमृतं दिवि।"}
+     }
+    ],
+    "components": [
+     {
+      "sa": "त्रि",
+      "iast": "tri",
+      "pos": "numeral",
+      "root": {"kind": "pratipadika", "sa": "त्रि", "iast": "tri"},
+      "sense": {"dict": "mw", "headword": "tri", "gloss": "3"},
+      "meaning": {"en": "three", "hi": "तीन"}
+     },
+     {
+      "sa": "पाद्",
+      "iast": "pād",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "पाद", "iast": "pāda"},
+      "sense": {"dict": "mw", "headword": "pāda", "gloss": "a quarter, a fourth part"},
+      "meaning": {"en": "quarters", "hi": "चौथाई"}
+     },
+     {
+      "sa": "इदम्",
+      "iast": "idam",
+      "pos": "pronoun",
+      "root": {"kind": "pratipadika", "sa": "इदम्", "iast": "idam"},
+      "sense": {"dict": "mw", "headword": "idam", "gloss": "this, this here"},
+      "meaning": {"en": "His", "hi": "उनका"}
+     },
+     {
+      "sa": "अमृत",
+      "iast": "amṛta",
+      "pos": "noun",
+      "gender": "neuter",
+      "root": {"kind": "pratipadika", "sa": "अमृत", "iast": "amṛta"},
+      "formation": "a- 'not' + mṛta 'dead'",
+      "sense": {"dict": "mw", "headword": "amṛta", "gloss": "immortal; imperishable"},
+      "meaning": {"en": "deathless", "hi": "अमर"}
+     }
+    ],
+    "meaning": {"en": "three quarters of Him, i.e. of Puruṣa, the part that never dies", "hi": "उनका, अर्थात् पुरुष का, तीन चौथाई भाग, जो अमर है"},
+    "alternatives": [
+     {
+      "reading": {"en": "three quarters of Him are immortal life", "hi": "उनके तीन चौथाई भाग अमर जीवन हैं"},
+      "note": "Griffith takes tripād as the subject and amṛtam as what it is ('three-fourths eternal life in heaven'); Sāyaṇa takes the three-quarter form as deathless and placed in heaven. The sense is nearly the same."
+     }
+    ],
+    "confidence": "high",
+    "sources": ["mw-tripad", "mw-tri", "mw-pada", "mw-idam", "mw-amrta", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   },
+   "w9": {
+    "padaccheda": [{"sa": "दिवि", "iast": "divi"}],
+    "components": [
+     {
+      "sa": "दिव्",
+      "iast": "div",
+      "pos": "noun",
+      "gender": "masculine",
+      "root": {"kind": "pratipadika", "sa": "दिव्", "iast": "div"},
+      "sense": {"dict": "mw", "headword": "div", "gloss": "heaven, the sky"},
+      "meaning": {"en": "heaven", "hi": "स्वर्ग"}
+     }
+    ],
+    "meaning": {"en": "in heaven", "hi": "स्वर्ग में"},
+    "confidence": "high",
+    "sources": ["mw-div", "wikisource-rv-10-90-sayana", "griffith-rv-10-90"]
+   }
+  }
+ }
+}
