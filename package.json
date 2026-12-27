@@ -11,7 +11,7 @@
     "validate": "node scripts/validate.mjs",
     "validate:publish": "node scripts/validate.mjs --publish",
     "schema": "node scripts/export-schema.mjs",
-    "art": "node scripts/build-art.mjs",
+    "art": "python3 scripts/art/warli.py",
     "checks": ".venv/bin/python -m checks"
   },
   "engines": {

@@ -1,61 +1,50 @@
 @import "tailwindcss";
 
-/* Design tokens: see docs/UI_DESIGN.md. Watercolour temple theme (EDITORIAL_GUIDE "Visual direction").
-   Light "morning paper" by default; the dark "night mural" follows the OS (prefers-color-scheme). */
+/* Design tokens: see docs/UI_DESIGN.md. Warli theme (EDITORIAL_GUIDE "Visual direction", 2026-12-27): white
+   rice-paste line on a red-earth wall. One look for everyone; there is no separate dark mode.
+   The tokens below are for words and lines painted straight on the wall. A cream surface (".panel", or anything
+   with the raised background) re-declares them underneath, so text on it is dark and readable. */
 :root {
-  --bg: #f7f1e5; /* paper */
-  --bg-raised: #efe6d4; /* panels, cards */
-  --bg-deep: #ece3d1; /* footer */
-  --ink: #1e2440; /* indigo ink */
-  --ink-muted: #3d4258;
-  --ink-faint: #676b7b;
-  --line: rgb(176 131 40 / 0.3);
-  --brand: #b4531a; /* ember: links, active highlight, focus */
-  --brand-soft: rgb(232 140 60 / 0.26);
-  --hl: rgb(176 131 40 / 0.14); /* annotated phrase, at rest */
-  --hl-hover: rgb(176 131 40 / 0.26);
-  --gold: #b08328; /* engraved lines: kolam border, arches, pillars */
-  --gold-text: #8a6414;
-  --gold-fill: #e2b95a; /* buttons and pressed toggles */
-  --on-gold: #1e2440;
-  /* Abstract deity art: pigment behaves like paint on paper here, like light at night */
-  --art-blend: multiply;
-  --art-ash: #9a9384;
-  --art-moon: #5a78b8;
-  --art-ganga: #5f84c8;
-  --art-fire: #e08a2e;
-  --art-core: #e07a2a;
-  --art-core-soft: #d9962b;
-  --art-line: #1e2440;
-  --deity: #3a5ba0;
-  --deity-deep: #1e2440;
+  --bg: #8a3a22; /* the red-earth wall */
+  --bg-raised: #f1e6d0; /* cards and tiles: a whitewashed patch */
+  --bg-deep: #6e2c19; /* footer, sticky bars */
+  --night: #23120c; /* the dark mud wall the cover opens on */
+  --ink: #f6eedd; /* rice paste */
+  --ink-muted: #ebd9bc;
+  --ink-faint: #dcc3a4;
+  --line: rgb(246 238 221 / 0.35);
+  --brand: #efc062; /* turmeric: links, active highlight, focus */
+  --brand-soft: rgb(239 192 98 / 0.3);
+  --hl: rgb(246 238 221 / 0.12);
+  --hl-hover: rgb(246 238 221 / 0.22);
+  --gold: #f6eedd; /* painted lines and borders */
+  --gold-text: #efc062;
+  --gold-fill: #efc062; /* buttons and pressed toggles */
+  --on-gold: #2b1710;
+  --deity: #efc062;
+  --deity-deep: #2b1710;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #121829;
-    --bg-raised: #1a2342;
-    --bg-deep: #0d1222;
-    --ink: #f4eadb;
-    --ink-muted: #d9d0c0;
-    --ink-faint: #a39b8a;
-    --line: rgb(233 196 106 / 0.24);
-    --brand: #f28c38;
-    --brand-soft: rgb(242 140 56 / 0.3);
-    --hl: rgb(233 196 106 / 0.1);
-    --hl-hover: rgb(233 196 106 / 0.2);
-    --gold: #e9c46a;
-    --gold-text: #e9c46a;
-    --gold-fill: #e9c46a;
-    --on-gold: #121829;
-    --art-blend: screen;
-    --art-ash: #ece6da;
-    --art-moon: #c9d8f2;
-    --art-ganga: #9db4e6;
-    --art-fire: #f2a94b;
-    --art-core: #ffd9a0;
-    --art-core-soft: #fff1d0;
-    --art-line: #f4eadb;
+@media screen {
+  .panel,
+  .bg-bg-raised {
+    --ink: #2b1710;
+    --ink-muted: #4a332a;
+    --ink-faint: #6b5548;
+    --line: rgb(142 59 34 / 0.3);
+    --brand: #a8431f;
+    --brand-soft: rgb(239 150 60 / 0.34);
+    --hl: rgb(142 59 34 / 0.12);
+    --hl-hover: rgb(142 59 34 / 0.24);
+    --gold: #8e3b22;
+    --gold-text: #8e3b22;
+    --bg-deep: #e2d3b6;
+    color: var(--ink);
+  }
+  .panel {
+    --bg: #f3e9d5;
+    --bg-raised: #e9dcc3;
+    background: var(--bg);
   }
 }
 
@@ -84,29 +73,14 @@
 }
 
 html {
-  color-scheme: light dark;
+  color-scheme: light;
+  background: var(--bg);
 }
 
 body {
   background: var(--bg);
   color: var(--ink);
   font-family: var(--font-mukta), system-ui, sans-serif;
-}
-
-/* Painted art: blend mode and colours switch with the theme */
-.art-blend {
-  mix-blend-mode: var(--art-blend);
-}
-
-/* Deity banner strip: fades into the paper on all four sides, so the wash edge, star trails and crescent never
-   end in a hard line at either side. */
-.banner-fade {
-  --fade-y: linear-gradient(to bottom, transparent, #000 25%, #000 75%, transparent);
-  --fade-x: linear-gradient(to right, transparent 10%, #000 36%, #000 64%, transparent 90%);
-  -webkit-mask-image: var(--fade-y), var(--fade-x);
-  -webkit-mask-composite: source-in;
-  mask-image: var(--fade-y), var(--fade-x);
-  mask-composite: intersect;
 }
 
 /* Linked highlight shared by Sanskrit words and translation segments (hover mapping) */
@@ -156,49 +130,113 @@ body {
 }
 
 /* ------------------------------------------------------------------------------------------------------------------
-   Cover (app/page.tsx): the story that descends from space to earth. Every rule below describes the finished
-   picture; the motion is added at the end, only where the browser can drive animations from scroll and the reader
-   hasn't asked for reduced motion. Without either, the page is simply complete and still.
+   Warli (components/Warli.tsx): shared pieces of the painted look.
    ------------------------------------------------------------------------------------------------------------------ */
-.cv-root {
-  --cv-sky: linear-gradient(180deg, #173c84 0%, #2c62b2 26%, #6ca2dc 54%, #b5d4ee 80%, #dceaf3 100%);
-  --cv-sky-end: #dceaf3;
-  --cv-cloud: 1;
-  --cv-sun: 1;
+/* In a layer, so a position utility on the same element (absolute, for a drawing laid over another) wins. */
+@layer components {
+  .wl-frames {
+    position: relative;
+  }
 }
-@media (prefers-color-scheme: dark) {
-  .cv-root {
-    --cv-sky: linear-gradient(180deg, #173c84 0%, #16306a 30%, #14244a 62%, var(--bg) 100%);
-    --cv-sky-end: var(--bg);
-    --cv-cloud: 0.16;
-    --cv-sun: 0.25;
+.wl-frames > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.wl-frames > .wl-fb {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  opacity: 0;
+}
+.wl-band {
+  height: 26px;
+  background: url("/art/warli/band.svg") center / auto 26px repeat-x;
+}
+@keyframes wl-frame {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+}
+@keyframes wl-boil {
+  0% { transform: rotate(-0.7deg) translate(0, 0); }
+  33% { transform: rotate(0.6deg) translate(1.5px, -1px); }
+  66% { transform: rotate(-0.2deg) translate(-1px, 1.5px); }
+}
+@keyframes wl-spin {
+  to { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  /* two drawings of one scene, shown turn by turn */
+  .wl-fa,
+  .wl-fb {
+    animation: wl-frame 0.9s steps(1) infinite;
+  }
+  .wl-fb {
+    animation-delay: -0.45s;
+  }
+  .wl-boil,
+  .cv-boil {
+    animation: wl-boil 0.66s steps(1) infinite;
   }
 }
 
-/* The site header sits over the night sky on this page, in the night's colours */
+/* Library (app/library/page.tsx) */
+.lb-ring {
+  position: absolute;
+  inset: 0;
+}
+.lb-chauk {
+  transition: transform 0.2s steps(3);
+}
+a.lb-chauk:hover,
+a.lb-chauk:focus-visible {
+  transform: translate(-2px, -4px);
+}
+.lb-jump {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 10px max(16px, env(safe-area-inset-left)) 10px max(16px, env(safe-area-inset-right));
+}
+.lb-jump::-webkit-scrollbar {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lb-ring-out { animation: wl-spin 200s steps(300) infinite; }
+  .lb-ring-in { animation: wl-spin 260s steps(390) infinite reverse; }
+  a.lb-chauk:hover .lb-motif { animation: wl-boil 0.5s steps(1) infinite; }
+}
+
+/* ------------------------------------------------------------------------------------------------------------------
+   Cover (app/page.tsx): the story, painted on a mud wall. Every rule below describes the finished picture; the
+   motion is added at the end, only where the browser can drive animations from scroll and the reader hasn't asked
+   for reduced motion. Without either, the page is simply complete and still. Motion moves in steps, like
+   stop-motion.
+   ------------------------------------------------------------------------------------------------------------------ */
+
+/* The site header sits over the night wall on this page */
 body:has(.cv-root) > header {
   position: absolute;
   inset: 0 0 auto 0;
   z-index: 30;
-  color: #f4ecdb;
-}
-@media (min-width: 760px) {
-  body:has(.cv-root) > header {
-    inset-inline: 3.5rem;
-  }
-}
-body:has(.cv-root) > header a[lang="sa"],
-body:has(.cv-root) > header a:hover {
-  color: #e2b95a;
 }
 body:has(.cv-root) > footer {
   margin-top: 0;
 }
 
 .cv-night {
-  /* black for as long as the opening is pinned, then the blue of the earth's sky seeps in */
-  background: linear-gradient(180deg, #020207 0, #04050e calc(100svh + 1700px), #0c1338 calc(100svh + 2300px), #12205a 100%);
-  color: #f4ecdb;
+  background: var(--night);
+  overflow-x: clip;
+}
+.cv-dots {
+  position: absolute;
+  inset: 0;
+  background:
+    url("/art/warli/dots.svg") 0 0 / 420px,
+    url("/art/warli/dots.svg") 130px 210px / 610px;
+  opacity: 0.6;
+  pointer-events: none;
 }
 /* The opening is one screen, pinned while the reader scrolls through it (the extra height is that scroll). */
 .cv-bang {
@@ -217,27 +255,20 @@ body:has(.cv-root) > footer {
   position: absolute;
   top: 57%;
   left: 50%;
-  width: min(700px, 96vw);
+  width: min(720px, 96vw, 78svh);
   aspect-ratio: 1;
   transform: translate(-50%, -50%);
   pointer-events: none;
-}
-.cv-tilt {
-  transform: rotate(-22deg) scaleY(0.5);
 }
 .cv-spin {
   will-change: transform;
 }
 .cv-point {
   position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 10px;
-  height: 10px;
-  margin: -5px 0 0 -5px;
-  border-radius: 50%;
-  background: #fffbef;
-  box-shadow: 0 0 28px 12px rgb(255 233 184 / 0.55);
+  inset: -3.95%;
+  width: 107.9%;
+  max-width: none;
+  height: 107.9%;
 }
 .cv-flash {
   position: absolute;
@@ -248,50 +279,62 @@ body:has(.cv-root) > footer {
   height: 200vmax;
   margin: -100vmax 0 0 -100vmax;
   border-radius: 50%;
-  background: radial-gradient(circle, #fff 0%, #fffbea 45%, rgb(255 246 214 / 0.85) 60%, rgb(255 246 214 / 0) 72%);
+  background: radial-gradient(circle, #f6eedd 0%, #f6eedd 62%, rgb(246 238 221 / 0) 62.5%);
   opacity: 0;
   pointer-events: none;
 }
 .cv-hint {
   opacity: 0;
 }
-.cv-par1,
-.cv-par2,
-.cv-par3 {
-  transform-origin: 50% 55%;
+/* Words on a whitewashed strip, set down slightly askew */
+.cv-strip {
+  padding: 0.55em 1.2em;
+  background: #f6eedd;
+  color: #2b1710;
+  box-shadow: 4px 6px 0 rgb(20 8 4 / 0.3);
 }
-.cv-fade-stars {
-  -webkit-mask-image: linear-gradient(180deg, #000 30%, transparent 80%);
-  mask-image: linear-gradient(180deg, #000 30%, transparent 80%);
+.cv-strip-2 {
+  background: #eadcc2;
 }
 .cv-war {
   opacity: 0.6;
 }
-
-.cv-sky {
-  background: var(--cv-sky);
+/* A long painted strip. Where it is wider than the screen it can be swiped sideways (and, where the browser can,
+   it slides across by itself as the reader scrolls past). */
+.cv-pan {
+  overflow-x: auto;
+  scrollbar-width: none;
 }
-.cv-clouds {
-  opacity: var(--cv-cloud);
+.cv-pan::-webkit-scrollbar {
+  display: none;
+}
+.cv-pan > .wl-frames {
+  width: max(100%, 680px);
+}
+
+.cv-hills {
+  position: relative;
+  height: clamp(200px, 26vw, 380px);
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--night) 0%, #4a1f13 45%, var(--bg) 100%);
+}
+.cv-hillbox {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: max(100%, 760px);
+  aspect-ratio: 1440 / 380;
+  transform: translateX(-50%);
 }
 .cv-sun {
   position: absolute;
-  bottom: 70px;
-  left: 50%;
-  width: 150px;
-  height: 150px;
-  margin-left: -75px;
-  border-radius: 50%;
-  background: #fffbea;
-  box-shadow: 0 0 120px 80px rgb(255 246 214 / 0.7);
-  filter: blur(6px);
-  opacity: var(--cv-sun);
-}
-.cv-ground {
-  background: linear-gradient(180deg, var(--cv-sky-end) 0, var(--bg) 760px);
+  top: 23.7%;
+  left: 42.36%;
+  width: 15.28%;
+  height: auto;
 }
 
-/* The five names stand at the feet of the banyan's five grounded roots (x positions from lib/cover.ts) */
+/* The five names stand where the sun's five rays land (x positions from lib/cover.ts) */
 .cv-names {
   position: relative;
   height: 170px;
@@ -304,28 +347,13 @@ body:has(.cv-root) > footer {
   margin-left: -100px;
   justify-content: center;
 }
-.cv-root-glow {
-  position: absolute;
-  bottom: calc(100% + 14px);
-  left: 50%;
-  width: 52px;
-  height: 290px;
-  margin-left: -26px;
-  border-radius: 26px;
-  filter: blur(16px);
-  opacity: 0.42;
-  transition: opacity 0.35s ease;
-}
-.cv-names li:hover .cv-root-glow,
-.cv-names li:focus-within .cv-root-glow {
-  opacity: 0.9;
-}
-.cv-mound {
-  width: 116px;
+.cv-dot {
+  width: 14px;
   height: 14px;
   border-radius: 50%;
-  filter: blur(3px);
-  opacity: 0.6;
+  outline: 2px dotted #f6eedd;
+  outline-offset: 5px;
+  margin: 8px 0 6px;
 }
 .cv-leaf {
   transform-origin: 50% 0;
@@ -335,31 +363,31 @@ body:has(.cv-root) > footer {
     display: grid;
     height: auto;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    row-gap: 28px;
-    margin-top: 32px;
+    row-gap: 24px;
+    margin-top: 20px;
   }
   .cv-names li {
     position: static;
     width: auto;
     margin-left: 0;
   }
-  .cv-root-glow {
-    display: none;
+  .cv-names li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
 }
 
 .cv-btn,
 .cv-tile {
   transition:
-    transform 0.2s ease,
-    box-shadow 0.25s ease,
+    transform 0.2s steps(3),
+    box-shadow 0.2s steps(3),
     border-color 0.25s ease,
     background-color 0.25s ease;
 }
 .cv-btn:hover,
 .cv-tile:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 20px -12px rgb(30 36 64 / 0.45);
+  transform: translate(-2px, -3px);
+  box-shadow: 5px 7px 0 rgb(20 8 4 / 0.3);
 }
 .cv-btn:active {
   transform: translateY(0) scale(0.98);
@@ -367,22 +395,22 @@ body:has(.cv-root) > footer {
 
 /* Tutorial (components/cover/CoverDemo.tsx) */
 .cv-swap {
-  animation: cv-swap 0.4s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation: cv-swap 0.4s steps(4) both;
 }
 .cv-progress {
-  animation: cv-progress linear both;
+  animation: cv-progress steps(12) both;
 }
 .cv-pulse {
   animation: cv-pulse 1.6s ease-out infinite;
 }
 .cv-cursor {
-  animation: cv-cursor 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation: cv-cursor 0.7s steps(5) both;
 }
 .cv-tap {
   animation: cv-tap 0.5s ease 0.15s both;
 }
 .cv-rise {
-  animation: cv-up 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s both;
+  animation: cv-up 0.9s steps(5) 0.15s both;
 }
 @keyframes cv-swap {
   from { opacity: 0; transform: translateY(12px); }
@@ -391,8 +419,8 @@ body:has(.cv-root) > footer {
   from { transform: scaleX(0); }
 }
 @keyframes cv-pulse {
-  0% { box-shadow: 0 0 0 0 rgb(180 83 26 / 0.5); }
-  100% { box-shadow: 0 0 0 14px rgb(180 83 26 / 0); }
+  0% { box-shadow: 0 0 0 0 rgb(168 67 31 / 0.5); }
+  100% { box-shadow: 0 0 0 14px rgb(168 67 31 / 0); }
 }
 @keyframes cv-cursor {
   from { opacity: 0; transform: translate(46px, 34px); }
@@ -403,20 +431,14 @@ body:has(.cv-root) > footer {
 @keyframes cv-up {
   from { opacity: 0; transform: translateY(16px); }
 }
-@keyframes cv-in {
-  from { opacity: 0; }
-}
 @keyframes cv-grow-in {
   from { opacity: 0; transform: scale(0.03); }
 }
 @keyframes cv-wind {
   from { transform: rotate(-110deg); }
 }
-@keyframes cv-spin {
-  to { transform: rotate(360deg); }
-}
 @keyframes cv-flash {
-  /* a white disc that grows from the point until it fills the window, holds, then clears */
+  /* a rice-white disc that grows from the point until it fills the window, holds, then clears */
   0% { opacity: 0; transform: scale(0.02); }
   8% { opacity: 1; transform: scale(0.06); }
   50% { opacity: 1; transform: scale(1.35); }
@@ -426,17 +448,8 @@ body:has(.cv-root) > footer {
 @keyframes cv-hint {
   from { opacity: 1; }
 }
-@keyframes cv-par1 {
-  from { transform: scale(0.95); }
-}
-@keyframes cv-par2 {
-  from { transform: scale(0.88); }
-}
-@keyframes cv-par3 {
-  from { transform: scale(0.8); }
-}
 @keyframes cv-twinkle {
-  50% { opacity: 0.25; }
+  50% { opacity: 0.3; }
 }
 @keyframes cv-reveal {
   from { opacity: 0; transform: translateY(32px); }
@@ -448,10 +461,10 @@ body:has(.cv-root) > footer {
   from { opacity: 0.18; transform: translateY(12px); }
 }
 @keyframes cv-rise-in {
-  from { transform: translateY(120px); }
+  from { transform: translateY(150%); }
 }
-@keyframes cv-drift {
-  from { transform: translateX(-60px); }
+@keyframes cv-slide {
+  to { transform: translateX(min(0px, calc(100vw - 48px - 100%))); }
 }
 @keyframes cv-unroll {
   from { clip-path: inset(0 0 100% 0); }
@@ -462,47 +475,39 @@ body:has(.cv-root) > footer {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .cv-spin { animation: cv-spin 320s linear infinite; }
-  .cv-twinkle { animation: cv-twinkle 6s ease-in-out infinite; }
+  .cv-spin { animation: wl-spin 240s steps(360) infinite; }
+  .cv-dots { animation: cv-twinkle 1.8s steps(3) infinite; }
 
   @supports (animation-timeline: view()) {
-    /* The opening, in order, as the reader scrolls through the pinned screen: the second line, the question, the
-       answer; then a point of light, the white flash, and the galaxy and stars it leaves behind. */
+    /* The opening, in order, as the reader scrolls through the pinned screen: the second line, then the question,
+       which is left hanging; then a point, the wall washed white, and the spiral of dancers it leaves behind. */
     .cv-bang {
-      height: calc(100svh + 1600px);
+      height: calc(100svh + 1500px);
       view-timeline-name: --cv-bang;
       view-timeline-axis: block;
     }
-    .cv-l2, .cv-h1, .cv-ans, .cv-point, .cv-flash, .cv-gal, .cv-wind, .cv-stars, .cv-par1, .cv-par2, .cv-par3, .cv-hint {
-      animation-timing-function: linear;
+    .cv-l2, .cv-h1, .cv-point, .cv-flash, .cv-gal, .cv-wind, .cv-hint {
       animation-fill-mode: both;
       animation-timeline: --cv-bang;
     }
-    .cv-hint { animation-name: cv-hint; animation-range: contain 0% contain 5%; }
-    .cv-l2 { animation-name: cv-up; animation-range: contain 6% contain 15%; }
-    .cv-h1 { animation-name: cv-up; animation-range: contain 21% contain 31%; }
-    .cv-ans { animation-name: cv-up; animation-range: contain 37% contain 47%; }
-    .cv-point { animation-name: cv-grow-in; animation-range: contain 50% contain 57%; }
-    .cv-flash { animation-name: cv-flash; animation-range: contain 57% contain 90%; }
-    .cv-gal { animation-name: cv-grow-in; animation-range: contain 70% contain 96%; }
-    .cv-wind { animation-name: cv-wind; animation-range: contain 70% contain 100%; }
-    .cv-stars { animation-name: cv-in; animation-range: contain 72% contain 86%; }
-    .cv-par1 { animation-name: cv-par1; animation-range: contain 70% contain 100%; }
-    .cv-par2 { animation-name: cv-par2; animation-range: contain 70% contain 100%; }
-    .cv-par3 { animation-name: cv-par3; animation-range: contain 70% contain 100%; }
+    .cv-hint { animation-name: cv-hint; animation-timing-function: steps(4); animation-range: contain 0% contain 5%; }
+    .cv-l2 { animation-name: cv-up; animation-timing-function: steps(6); animation-range: contain 7% contain 17%; }
+    .cv-h1 { animation-name: cv-up; animation-timing-function: steps(6); animation-range: contain 25% contain 36%; }
+    .cv-point { animation-name: cv-grow-in; animation-timing-function: steps(6); animation-range: contain 46% contain 54%; }
+    .cv-flash { animation-name: cv-flash; animation-timing-function: steps(18); animation-range: contain 54% contain 90%; }
+    .cv-gal { animation-name: cv-grow-in; animation-timing-function: steps(10); animation-range: contain 70% contain 96%; }
+    .cv-wind { animation-name: cv-wind; animation-timing-function: steps(14); animation-range: contain 70% contain 100%; }
 
     /* Further down, each piece settles as it enters the window */
-    .cv-reveal, .cv-war, .cv-dare, .cv-limb, .cv-sun, .cv-cloud, .cv-grow, .cv-leaf {
-      animation-timing-function: linear;
+    .cv-reveal, .cv-war, .cv-dare, .cv-sun, .cv-grow, .cv-leaf {
+      animation-timing-function: steps(7);
       animation-fill-mode: both;
       animation-timeline: view();
     }
     .cv-reveal { animation-name: cv-reveal; animation-range: entry 0% entry 45%; }
     .cv-war { animation-name: cv-dim; animation-range: cover 32% cover 52%; }
     .cv-dare { animation-name: cv-light; animation-range: cover 28% cover 48%; }
-    .cv-limb { animation-name: cv-rise-in; animation-range: entry 0% entry 100%; }
     .cv-sun { animation-name: cv-rise-in; animation-range: entry 0% entry 100%; }
-    .cv-cloud { animation-name: cv-drift; animation-range: entry 0% exit 100%; }
     .cv-grow { animation-name: cv-unroll; animation-range: entry 0% entry 100%; }
     .cv-leaf { animation-name: cv-bloom; }
     .cv-names li:nth-child(1) .cv-leaf { animation-range: entry 0% entry 50%; }
@@ -510,5 +515,15 @@ body:has(.cv-root) > footer {
     .cv-names li:nth-child(3) .cv-leaf { animation-range: entry 24% entry 74%; }
     .cv-names li:nth-child(4) .cv-leaf { animation-range: entry 36% entry 86%; }
     .cv-names li:nth-child(5) .cv-leaf { animation-range: entry 48% entry 98%; }
+
+    /* A strip wider than the screen slides across as the reader scrolls past it */
+    .cv-pan {
+      overflow-x: clip;
+    }
+    .cv-pan > .wl-frames {
+      animation: cv-slide steps(24) both;
+      animation-timeline: view();
+      animation-range: cover 15% cover 85%;
+    }
   }
 }

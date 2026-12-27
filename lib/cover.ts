@@ -115,12 +115,12 @@ export function rigVeda() {
   });
 }
 
-/** The five names under the banyan, left to right, each with the hymn that stands for it and the x of its root in
- *  the drawing (scripts/art/banyan.mjs, PROPS; the drawing is 1200 wide). */
-export const BANYAN_NAMES: { deity: "vishnu" | "shiva" | "devi" | "hanuman" | "krishna"; hymn: string; x: number }[] = [
-  { deity: "vishnu", hymn: "vishnu-sahasranama", x: 110 },
-  { deity: "shiva", hymn: "shiva-tandava-stotram", x: 290 },
-  { deity: "devi", hymn: "mahishasura-mardini-stotram", x: 465 },
-  { deity: "hanuman", hymn: "hanuman-chalisa", x: 855 },
-  { deity: "krishna", hymn: "madhurashtakam", x: 1070 },
+/** The five names under the sun, left to right, each with the hymn that stands for it and the x where its ray lands
+ *  in the drawing (scripts/art/warli.py, ROOT_X; the drawing is 1200 wide). */
+export const SUN_NAMES: { deity: "vishnu" | "shiva" | "devi" | "hanuman" | "krishna"; hymn: string; x: number }[] = [
+  { deity: "vishnu", hymn: "vishnu-sahasranama", x: 120 },
+  { deity: "shiva", hymn: "shiva-tandava-stotram", x: 360 },
+  { deity: "devi", hymn: "mahishasura-mardini-stotram", x: 600 },
+  { deity: "hanuman", hymn: "hanuman-chalisa", x: 840 },
+  { deity: "krishna", hymn: "madhurashtakam", x: 1080 },
 ];

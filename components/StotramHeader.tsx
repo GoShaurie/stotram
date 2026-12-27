@@ -1,10 +1,10 @@
 import Link from "next/link";
 import type { DeityId } from "@/lib/deities";
 import type { Stotram } from "@/lib/schema";
-import { HeaderArt } from "@/components/art/DeityArt";
+import { Art } from "@/components/Warli";
 
 // The header of stotram and verse pages: the Sanskrit name, the English name and a plain description, with the
-// deity's abstract art faint behind it, fading into the page (no box). EDITORIAL_GUIDE "Visual direction".
+// deity's Warli sign beside it, painted straight on the wall (no box). EDITORIAL_GUIDE "Visual direction".
 export function StotramHeader({
   deity,
   textLang,
@@ -25,9 +25,8 @@ export function StotramHeader({
   children?: React.ReactNode;
 }) {
   return (
-    <header className="relative mx-auto w-full max-w-6xl px-4 sm:px-6">
-      <HeaderArt deity={deity} />
-      <div className="relative max-w-[44rem] pt-6 pb-12">
+    <header className="relative mx-auto flex w-full max-w-6xl items-start justify-between gap-6 px-4 sm:px-6">
+      <div className="relative min-w-0 max-w-[44rem] pt-2 pb-8 sm:pt-6 sm:pb-12">
         <p lang={textLang} className="font-sanskrit text-[clamp(2.25rem,5vw,3.75rem)] leading-tight">
           {sa}
         </p>
@@ -41,6 +40,7 @@ export function StotramHeader({
         {summary && <p className="mt-3.5 max-w-[36rem] text-[1.06rem] leading-relaxed text-ink-muted">{summary}</p>}
         {children}
       </div>
+      <Art name={`motif-${deity}`} w={120} h={120} eager className="wl-boil mt-4 hidden h-36 w-36 shrink-0 md:block lg:h-44 lg:w-44" />
     </header>
   );
 }
@@ -49,7 +49,7 @@ export function HeaderPill({ href, children }: { href: string; children: React.R
   return (
     <Link
       href={href}
-      className="rounded-full border border-line px-3 py-1 font-medium transition-colors hover:border-gold hover:bg-gold-fill hover:text-on-gold"
+      className="inline-flex min-h-11 items-center rounded-full border border-line px-4 font-medium transition-colors hover:border-gold hover:bg-gold-fill hover:text-on-gold"
     >
       {children}
     </Link>

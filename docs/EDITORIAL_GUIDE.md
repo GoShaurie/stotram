@@ -109,6 +109,33 @@ When the owner gives a new preference, add it here (with the date) in the same c
   - **Many names:** a banyan, as realistic as code can draw it (the first wash-and-line version was rejected): one
     trunk for the One, and five roots that reached the ground, one each for Vishnu, Shiva, Devi, Hanumān and Kṛṣṇa.
   - A stop-motion paper cut-out version of the same page exists on the canvas ("v5") as an alternative; not built.
+- **The whole site is Warli art (2026-12-27).** This replaces the watercolour look above everywhere: the front page,
+  the library and the reading pages. Designed on the canvas as "v7", then built.
+  - **Look:** white rice-paste line and dot on a red-earth wall (`#8a3a22`), a dark mud wall for the opening of the
+    front page, turmeric yellow for accents. Figures are the Warli kind (two triangles, a round head, line limbs).
+    One look for everyone: no separate light or dark mode.
+  - **Movement is stop-motion:** scenes with people are drawn twice with different poses and the two drawings take
+    turns; scroll movement goes in steps, not glides.
+  - **No universe or Big Bang simulation.** A spiral of dancers holding hands stands where the galaxy was. The white
+    screen from the script stays, as the wall being whitewashed.
+  - **Front page script change:** the question now reads "So what was there before?" and the line "The answer is
+    simple: we do not know." is removed, so the question lingers; it is answered later in the page. The rest of
+    the script above is unchanged.
+  - **Front page pictures:** a strip of war (spearmen, archers, burning huts) and a strip of sages round a fire
+    under the moon; hatched triangle hills with a rising sun where the night wall turns to red earth; a village
+    strip at the foot of the page.
+  - **Many names:** one sun, five rays, each landing on a small shrine with a name (Vishnu, Shiva, Devi, Hanumān,
+    Kṛṣṇa). The banyan was dropped: the owner asked for something more native to Warli and chose the sun.
+  - **Library:** two rings of dancers round a dotted sun; a grid of painted squares (the chauk), one per energy,
+    each with a line-and-dot sign and no figure of the god (crescent and river, wheel and waves, dot in a triangle,
+    full pot, hill with flag and sun, flute and peacock feather, tree under the sun); a bar of the energies that
+    stays at the top while scrolling. The first Kṛṣṇa feather was rejected as badly drawn and redrawn.
+  - **Reading pages:** the verse, meanings and notes sit on a cream panel with dark brown text, on the red wall
+    (cream text straight on red is too tiring for long reading). Any card or tile on the wall is cream with dark
+    text.
+  - **Phones and the installed app:** the top bar is the name and one Library button; long painted strips slide
+    sideways as you scroll; the five names become a grid under the sun; reading panels run edge to edge; buttons
+    and links are at least 44px tall; bars and sheets keep clear of the notch and the home bar.
 - **The front page explains the site; the library gets its own page (being designed).** The front page says what
   Stotram is and how to use it, not the list of every stotram. **Show, don't write:** the how-to is a verse that
   plays itself (a cursor points at a word, the card opens, the story opens) with step labels

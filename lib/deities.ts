@@ -17,13 +17,13 @@ export type Deity = {
 };
 
 export const DEITIES: Deity[] = [
-  { id: "shiva", sa: "शिव", en: "Shiva", pigment: "#4F74C4", accent: "#9DB4E6", line: "Ash on the brow, the moon in his hair, the river falling through it." },
-  { id: "vishnu", sa: "विष्णु", en: "Vishnu", pigment: "#1A9090", accent: "#7FC6BE", line: "Sky-blue, dressed in yellow, the wheel turning at his side." },
-  { id: "devi", sa: "देवी", en: "Devi", pigment: "#C9303A", accent: "#E8838A", line: "The Mother as power: the bindu at the heart of all things." },
-  { id: "ganesha", sa: "गणेश", en: "Gaṇeśa", pigment: "#E0A33A", accent: "#E9C46A", line: "Remover of obstacles, first in every prayer." },
-  { id: "hanuman", sa: "हनुमान्", en: "Hanumān", pigment: "#DE6228", accent: "#F2A06B", line: "The leap for the sun, the strength of devotion." },
-  { id: "krishna", sa: "कृष्ण", en: "Kṛṣṇa", pigment: "#2F77AA", accent: "#8FB8DA", line: "The flute, the peacock feather, the dance." },
-  { id: "nature", sa: "प्रकृति", en: "Nature", pigment: "#5E9E4A", accent: "#A8CD7E", line: "Earth, water, fire, wind and sky, and the dark before them." },
+  { id: "shiva", sa: "शिव", en: "Shiva", pigment: "#4F74C4", accent: "#9DB8F2", line: "Ash on the brow, the moon in his hair, the river falling through it." },
+  { id: "vishnu", sa: "विष्णु", en: "Vishnu", pigment: "#1A9090", accent: "#5FD0C4", line: "Sky-blue, dressed in yellow, the wheel turning at his side." },
+  { id: "devi", sa: "देवी", en: "Devi", pigment: "#C9303A", accent: "#F2A0A0", line: "The Mother as power: the bindu at the heart of all things." },
+  { id: "ganesha", sa: "गणेश", en: "Gaṇeśa", pigment: "#E0A33A", accent: "#F0CB78", line: "Remover of obstacles, first in every prayer." },
+  { id: "hanuman", sa: "हनुमान्", en: "Hanumān", pigment: "#DE6228", accent: "#F5A45C", line: "The leap for the sun, the strength of devotion." },
+  { id: "krishna", sa: "कृष्ण", en: "Kṛṣṇa", pigment: "#2F77AA", accent: "#8CC6EE", line: "The flute, the peacock feather, the dance." },
+  { id: "nature", sa: "प्रकृति", en: "Nature", pigment: "#5E9E4A", accent: "#B9DB8E", line: "Earth, water, fire, wind and sky, and the dark before them." },
 ];
 
 /** The stotrams of a deity, in registry order. A hymn to a form of Śiva (Kālabhairava) counts under Śiva. */

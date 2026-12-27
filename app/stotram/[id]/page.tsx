@@ -56,7 +56,8 @@ export default async function StotramPage({ params }: PageProps<"/stotram/[id]">
         </nav>
       </StotramHeader>
 
-      <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
+      {/* The reading itself is on a whitewashed panel: dark ink on cream, edge to edge on a phone. */}
+      <div className="panel mx-auto w-full max-w-6xl px-4 pt-6 pb-12 sm:rounded-md sm:px-6 sm:pt-8">
         <Reader verses={s.verses.map((v) => publicVerse(v, s))} concepts={s.concepts} sources={publicSources(s)} textLang={s.language} />
         <div className="mt-24">
           <About s={s} />

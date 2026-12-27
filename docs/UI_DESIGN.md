@@ -22,7 +22,7 @@ Three feelings, in order:
 
 | Element | Direction |
 |---|---|
-| Base | Light editorial (white / off-white) by default; dark follows the OS (`prefers-color-scheme`). Tokens in `app/globals.css` |
+| Base | Warli: rice-white line on a red-earth wall, one look for everyone (no dark mode). Text for long reading sits on cream panels (`.panel`), which re-declare the tokens for dark ink. Tokens in `app/globals.css`; drawings from `scripts/art/warli.py` (`npm run art`) |
 | Brand colour | **Kesar (saffron) `#ff6a13`**, used sparingly: active highlight, links, focus |
 | Annotated phrase | Genius grey (`--hl`) background on the whole phrase; darker on hover; saffron tint when its note is open |
 | Hover mapping | Saffron tint + saffron underline on the word and its translation segment (`.lit`) |

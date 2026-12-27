@@ -1,7 +1,8 @@
 // Stotram service worker: makes the site installable and readable offline.
 // Pages: network first, falling back to the last cached copy (so text is never stale when online).
-// Hashed build assets (/_next/static/immutable/*) and icons: cache first; they never change.
-const VERSION = "v1";
+// Hashed build assets (/_next/static/immutable/*), icons and the drawings (/art/): cache first. Raise VERSION when
+// a drawing or icon changes under the same name.
+const VERSION = "v2";
 const PAGES = `stotram-pages-${VERSION}`;
 const ASSETS = `stotram-assets-${VERSION}`;
 
@@ -25,7 +26,7 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  if (url.pathname.startsWith("/_next/static/") || /\.(png|ico|woff2?)$/.test(url.pathname)) {
+  if (url.pathname.startsWith("/_next/static/") || url.pathname.startsWith("/art/") || /\.(png|ico|woff2?)$/.test(url.pathname)) {
     event.respondWith(
       caches.match(req).then(
         (hit) =>

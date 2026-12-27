@@ -76,7 +76,7 @@ export function Reader({ verses, concepts, sources, textLang, linkBase = "" }: P
 
   return (
     <div className="relative">
-      <div className="sticky top-0 z-20 -mx-4 mb-10 flex flex-wrap items-center justify-between gap-3 border-b border-line bg-bg/90 px-4 py-3 backdrop-blur-md sm:-mx-6 sm:px-6">
+      <div className="sticky top-0 z-20 -mx-4 mb-10 flex flex-wrap items-center justify-between gap-3 border-b border-line bg-bg/90 px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-3 backdrop-blur-md sm:-mx-6 sm:px-6">
         <p className="hidden text-sm text-ink-faint md:block">{t.hint}</p>
         <div className="flex flex-wrap items-center gap-2">
           <Toggle
@@ -91,7 +91,7 @@ export function Reader({ verses, concepts, sources, textLang, linkBase = "" }: P
                 type="button"
                 aria-pressed={lang === l}
                 onClick={() => setLang(l)}
-                className={`rounded-full px-3 py-1 text-sm font-medium transition-colors ${
+                className={`min-h-10 rounded-full px-4 py-1 text-sm font-medium transition-colors ${
                   lang === l ? "bg-gold-fill text-on-gold" : "text-ink-muted hover:text-ink"
                 }`}
               >
@@ -165,7 +165,7 @@ function Toggle({ label, pressed, onClick }: { label: string; pressed: boolean; 
       type="button"
       aria-pressed={pressed}
       onClick={onClick}
-      className={`rounded-full px-3 py-1 text-sm font-medium transition-colors ${
+      className={`min-h-10 rounded-full px-4 py-1 text-sm font-medium transition-colors ${
         pressed ? "bg-gold-fill text-on-gold" : "bg-bg-raised text-ink-muted hover:text-ink"
       }`}
     >

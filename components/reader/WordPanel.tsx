@@ -120,7 +120,7 @@ export function WordPanel({ verse, textLang, wordId, lang, linkBase, onClose, on
 }
 
 const FLOATING =
-  "fixed inset-x-0 bottom-0 z-30 max-h-[78vh] overflow-y-auto overflow-x-hidden rounded-t-3xl border-t border-line bg-bg p-6 shadow-[0_-20px_60px_-20px_rgb(0_0_0/0.35)] animate-[slide-up_0.3s_ease-out] lg:sticky lg:top-20 lg:inset-auto lg:z-auto lg:max-h-[calc(100vh-6rem)] lg:rounded-2xl lg:border-0 lg:bg-bg-raised lg:shadow-none lg:animate-[fade-in_0.2s_ease-out]";
+  "fixed inset-x-0 bottom-0 z-30 max-h-[78vh] overflow-y-auto overflow-x-hidden rounded-t-3xl border-t border-line bg-bg p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] shadow-[0_-20px_60px_-20px_rgb(0_0_0/0.35)] animate-[slide-up_0.3s_ease-out] lg:sticky lg:top-20 lg:inset-auto lg:z-auto lg:max-h-[calc(100vh-6rem)] lg:rounded-2xl lg:border-0 lg:bg-bg-raised lg:shadow-none lg:animate-[fade-in_0.2s_ease-out]";
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (

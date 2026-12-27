@@ -2,9 +2,8 @@ import Link from "next/link";
 import { listStotrams } from "@/lib/stotrams";
 import { SITE } from "@/lib/site";
 import { JsonLd } from "@/components/JsonLd";
+import { Art, Band, Frames } from "@/components/Warli";
 import { DEITIES, stotramsOf, type Deity } from "@/lib/deities";
-import { alpana, arcade } from "@/lib/art";
-import { DeityBanner, PanelMotif } from "@/components/art/DeityArt";
 import type { Stotram } from "@/lib/schema";
 import type { Metadata } from "next";
 
@@ -14,18 +13,19 @@ export const metadata: Metadata = {
   alternates: { canonical: "/library" },
 };
 
-// Library: every stotram, grouped by energy. This was the front page until the story cover took its place
-// (EDITORIAL_GUIDE, 2026-12-27). A lotus whose petals are the energies (six deities and Nature), an arcade of arched
-// panels on temple pillars, then one section per energy.
+// Library: every stotram, grouped by energy, in the Warli look of the cover (EDITORIAL_GUIDE "Visual direction",
+// 2026-12-27). Two rings of dancers round a dotted sun; a grid of painted squares (the chauk), one per energy, each
+// with a line-and-dot sign and no figure of the god; a bar of the energies that stays at the top while scrolling;
+// then one section per energy.
 
 const count = (n: number) => `${n} ${n === 1 ? "stotram" : "stotrams"}`;
 
+type Group = Deity & { stotrams: Stotram[] };
+
 export default function Library() {
   const all = listStotrams();
-  const deities = DEITIES.map((d) => ({
-    ...d,
-    stotrams: stotramsOf(d.id, all),
-  }));
+  const deities: Group[] = DEITIES.map((d) => ({ ...d, stotrams: stotramsOf(d.id, all) }));
+  const live = deities.filter((d) => d.stotrams.length > 0);
 
   return (
     <main>
@@ -38,337 +38,107 @@ export default function Library() {
         }}
       />
 
-      <section className="mx-auto grid w-full max-w-6xl items-center gap-10 px-4 pt-2 pb-20 sm:px-6 lg:grid-cols-2">
-        <div className="flex flex-col gap-6">
-          <h1 className="font-display text-[clamp(3rem,7vw,6.5rem)] font-normal leading-[1.02]">
+      <section className="mx-auto grid w-full max-w-6xl items-center gap-8 px-4 pt-2 pb-14 sm:px-6 md:grid-cols-2 md:pb-20">
+        <div className="flex flex-col gap-5">
+          <h1 className="font-display text-[clamp(2.6rem,6.4vw,6rem)] font-normal leading-[1.04]">
             Understand what you chant.
           </h1>
-          <p className="max-w-[30em] text-[1.3rem] leading-relaxed text-ink-muted">
-            Sanskrit stotrams opened line by line and word by word, in English
-            and हिन्दी. Choose a petal to begin.
+          <p className="max-w-[30em] text-[clamp(1.1rem,1.6vw,1.3rem)] leading-relaxed text-ink-muted">
+            Sanskrit stotrams opened line by line and word by word, in English and हिन्दी. Choose an energy to begin.
           </p>
+          <a
+            href="#energies"
+            className="cv-btn inline-flex min-h-[52px] items-center gap-2.5 self-start rounded-full bg-ink px-7 text-lg font-bold text-bg"
+          >
+            Choose an energy <span aria-hidden="true">↓</span>
+          </a>
         </div>
-        <Lotus deities={deities} />
+        <div aria-hidden="true" className="relative mx-auto aspect-square w-full max-w-[300px] md:max-w-[560px]">
+          <Frames name="ring-out" w={820} h={820} eager className="lb-ring lb-ring-out" />
+          <Frames name="ring-in" w={820} h={820} eager className="lb-ring lb-ring-in" />
+          <Art name="point" w={820} h={820} eager className="wl-boil absolute inset-0 h-full w-full" />
+        </div>
       </section>
 
-      <Arcade deities={deities} />
+      <section
+        id="energies"
+        aria-labelledby="energies-title"
+        className="mx-auto w-full max-w-6xl scroll-mt-4 px-4 pb-16 sm:px-6"
+      >
+        <h2 id="energies-title" className="mb-6 font-display text-[clamp(2rem,3vw,2.5rem)] font-normal">
+          Choose an energy
+        </h2>
+        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-[repeat(auto-fit,minmax(150px,1fr))]">
+          {deities.map((d) => {
+            const n = d.stotrams.length;
+            const sub = n ? count(n) : "Being painted";
+            const inner = (
+              <>
+                <Art name="chauk" w={200} h={250} className="absolute inset-0 h-full w-full" />
+                <Art name={`motif-${d.id}`} w={120} h={120} className="lb-motif absolute top-[11%] left-[27%] h-auto w-[46%]" />
+                <span lang="sa" className="relative font-display text-[clamp(1.5rem,2.4vw,2rem)] leading-tight" style={{ color: d.accent }}>
+                  {d.sa}
+                </span>
+                <span className="relative font-bold">{d.en}</span>
+                <span className="relative text-[0.85rem] text-ink-muted">{sub}</span>
+              </>
+            );
+            const cls = "lb-chauk relative flex aspect-[200/250] flex-col items-center justify-end px-[12%] pb-[13%] text-center";
+            return (
+              <li key={d.id}>
+                {n ? (
+                  <a href={`#${d.id}`} aria-label={`${d.en}, ${sub}`} className={cls}>
+                    {inner}
+                  </a>
+                ) : (
+                  <div className={`${cls} opacity-60`}>{inner}</div>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      </section>
 
-      {deities
-        .filter((d) => d.stotrams.length > 0)
-        .map((d) => (
-          <DeitySection key={d.id} deity={d} stotrams={d.stotrams} />
-        ))}
+      {/* Stays at the top while the sections scroll under it; on a phone it swipes sideways under the thumb. */}
+      <nav aria-label="Jump to an energy" className="sticky top-0 z-20 bg-bg-deep pt-[env(safe-area-inset-top)] shadow-[0_3px_0_rgb(20_8_4/0.25)]">
+        <div className="lb-jump mx-auto w-full max-w-6xl">
+          {live.map((d) => (
+            <a
+              key={d.id}
+              href={`#${d.id}`}
+              className="inline-flex min-h-11 flex-none items-center rounded-full border border-line px-4 text-[0.95rem] font-bold whitespace-nowrap hover:border-gold"
+            >
+              {d.en}
+            </a>
+          ))}
+        </div>
+      </nav>
+
+      {live.map((d) => (
+        <DeitySection key={d.id} deity={d} stotrams={d.stotrams} />
+      ))}
     </main>
   );
 }
 
-function Lotus({ deities }: { deities: (Deity & { stotrams: Stotram[] })[] }) {
-  const a = alpana();
+// A deity's section: a painted border, the sign and the name, then plain text tiles (Sanskrit name, English name,
+// one-line tagline). No art per stotram.
+function DeitySection({ deity: d, stotrams }: { deity: Deity; stotrams: Stotram[] }) {
   return (
-    <svg
-      viewBox="0 0 760 760"
-      role="group"
-      aria-label="Lotus of energies"
-      className="h-auto w-full max-w-[640px] justify-self-center overflow-visible"
-    >
-      <g
-        fill="none"
-        strokeLinecap="round"
-        aria-hidden="true"
-        style={{ stroke: "var(--art-line)" }}
-      >
-        <circle cx="380" cy="380" r="318" strokeWidth={1.2} opacity={0.4} />
-        <path d={a.scallop} strokeWidth={1.1} opacity={0.5} />
-        <circle cx="380" cy="380" r="344" strokeWidth={0.9} opacity={0.4} />
-        <path d={a.petals} strokeWidth={1} opacity={0.45} />
-        <path
-          d={a.dots}
-          stroke="none"
-          opacity={0.5}
-          style={{ fill: "var(--art-line)" }}
-        />
-        <circle
-          cx="380"
-          cy="380"
-          r="386"
-          strokeWidth={0.8}
-          strokeDasharray="2 6"
-          opacity={0.3}
-        />
-        <path d={a.inner} strokeWidth={0.9} opacity={0.35} />
-      </g>
-      <g filter="url(#bleed)" className="art-blend" aria-hidden="true">
-        <circle cx="380" cy="380" r="300" fill="#3A5BA0" opacity={0.35} />
-        <circle cx="380" cy="380" r="120" fill="#E9B44C" opacity={0.22} />
-      </g>
-      <g filter="url(#wc)" className="art-blend" aria-hidden="true">
-        {Array.from({ length: deities.length * 2 }, (_, i) => (
-          <path
-            key={i}
-            d="M380,380 C342,318 344,170 380,30 C416,170 418,318 380,380 Z"
-            fill={deities[i % deities.length].pigment}
-            opacity={0.28}
-            transform={`rotate(${Math.round(((i + 0.5) * 180) / deities.length)} 380 380)`}
-          />
-        ))}
-      </g>
-      {deities.map((d, i) => {
-        const r = Math.round((i * 360) / deities.length);
-        const ang = ((r - 90) * Math.PI) / 180;
-        const lx = Math.round(380 + Math.cos(ang) * 212),
-          ly = Math.round(380 + Math.sin(ang) * 212);
-        const n = d.stotrams.length;
-        const sub = n ? count(n) : "soon";
-        const petal = (
-          <>
-            <g filter="url(#wc)" className="art-blend">
-              <path
-                d="M380,380 C300,292 312,140 380,66 C448,140 460,292 380,380 Z"
-                fill={d.pigment}
-                opacity={n ? 0.7 : 0.38}
-                transform={`rotate(${r} 380 380)`}
-              />
-            </g>
-            <text
-              x={lx}
-              y={ly}
-              textAnchor="middle"
-              fontSize="34"
-              lang="sa"
-              style={{ fill: "var(--ink)", fontFamily: "var(--font-display)" }}
-            >
-              {d.sa}
-            </text>
-            <text
-              x={lx}
-              y={ly + 24}
-              textAnchor="middle"
-              fontSize="17"
-              fontWeight={500}
-              style={{
-                fill: "var(--ink-muted)",
-                fontFamily: "var(--font-sans)",
-              }}
-            >
-              {sub}
-            </text>
-          </>
-        );
-        return n ? (
-          <a key={d.id} href={`#${d.id}`} aria-label={`${d.en}, ${sub}`}>
-            {petal}
-          </a>
-        ) : (
-          <g key={d.id} aria-label={`${d.en}, coming soon`} role="img">
-            {petal}
-          </g>
-        );
-      })}
-      <g aria-hidden="true">
-        <circle
-          cx="380"
-          cy="380"
-          r="56"
-          fill="#E9B44C"
-          opacity={0.5}
-          filter="url(#glow)"
-        />
-        <circle
-          cx="380"
-          cy="380"
-          r="10"
-          opacity={0.9}
-          filter="url(#soft)"
-          style={{ fill: "var(--art-core-soft)" }}
-        />
-      </g>
-    </svg>
-  );
-}
-
-function Arcade({ deities }: { deities: (Deity & { stotrams: Stotram[] })[] }) {
-  const { arch, pillar } = arcade();
-  return (
-    <section
-      id="energies"
-      aria-labelledby="energies-title"
-      className="mx-auto w-full max-w-6xl scroll-mt-4 px-4 pt-6 pb-24 sm:px-6"
-    >
-      <h2
-        id="energies-title"
-        className="mb-8 font-display text-[2.5rem] font-normal"
-      >
-        Choose an energy
-      </h2>
-      <ul className="grid grid-cols-[repeat(auto-fit,minmax(170px,1fr))] gap-x-1 gap-y-6">
-        {deities.map((d) => {
-          const n = d.stotrams.length;
-          const sub = n ? count(n) : "Being painted";
-          const inner = (
-            <>
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 200 380"
-                className="absolute inset-0 h-full w-full"
-              >
-                <g clipPath="url(#archclip)">
-                  <rect
-                    width="200"
-                    height="380"
-                    style={{ fill: "var(--bg-raised)" }}
-                  />
-                  <g filter="url(#bleed)" className="art-blend">
-                    <ellipse
-                      cx="100"
-                      cy="180"
-                      rx="100"
-                      ry="150"
-                      fill={d.pigment}
-                      opacity={0.72}
-                    />
-                  </g>
-                  <PanelMotif deity={d.id} pigment={d.pigment} />
-                </g>
-                <path
-                  d="M0,4 L200,4 M0,10 L200,10"
-                  strokeWidth={0.8}
-                  opacity={0.7}
-                  style={{ stroke: "var(--gold)" }}
-                />
-                <g
-                  fill="none"
-                  strokeWidth={0.9}
-                  opacity={0.75}
-                  style={{ stroke: "var(--gold)" }}
-                >
-                  <circle cx="34" cy="46" r="10" />
-                  <circle cx="34" cy="46" r="4" />
-                  <circle cx="166" cy="46" r="10" />
-                  <circle cx="166" cy="46" r="4" />
-                </g>
-                <path
-                  d={arch}
-                  fill="none"
-                  strokeWidth={n ? 1.8 : 1.1}
-                  strokeLinejoin="round"
-                  style={{ stroke: "var(--gold)" }}
-                />
-                <g
-                  strokeWidth={0.7}
-                  strokeLinejoin="round"
-                  style={{ fill: "var(--bg)", stroke: "var(--gold)" }}
-                >
-                  <path d={pillar} />
-                  <path d={pillar} transform="translate(180 0)" />
-                </g>
-              </svg>
-              <span
-                lang="sa"
-                className="relative font-display text-[2.4rem] leading-none"
-              >
-                {d.sa}
-              </span>
-              <span className="relative text-lg font-bold">{d.en}</span>
-              <span className="relative text-[0.95rem] text-ink-muted">
-                {sub}
-              </span>
-            </>
-          );
-          const cls =
-            "relative flex aspect-[200/380] flex-col justify-end px-[30px] pb-7";
-          return (
-            <li key={d.id}>
-              {n ? (
-                <a
-                  href={`#${d.id}`}
-                  aria-label={`${d.en}, ${sub}`}
-                  className={cls}
-                >
-                  {inner}
-                </a>
-              ) : (
-                <div className={`${cls} opacity-60`}>{inner}</div>
-              )}
-            </li>
-          );
-        })}
-      </ul>
-      {/* The plinth the pillars stand on: one fine line with a lotus-petal moulding */}
-      <svg aria-hidden="true" width="100%" height="16" className="-mt-px block">
-        <line
-          x1="0"
-          y1="0.7"
-          x2="100%"
-          y2="0.7"
-          strokeWidth={1.2}
-          style={{ stroke: "var(--gold)" }}
-        />
-        <rect x="0" y="2" width="100%" height="8" fill="url(#lotusMould)" />
-        <line
-          x1="0"
-          y1="12"
-          x2="100%"
-          y2="12"
-          strokeWidth={0.5}
-          opacity={0.6}
-          style={{ stroke: "var(--gold)" }}
-        />
-      </svg>
-    </section>
-  );
-}
-
-const BANNER_LABEL: Partial<Record<Deity["id"], string>> = {
-  shiva:
-    "Abstract night: a ring of fire-light, the Gaṅgā falling as a stream of pale light, three strokes of ash, an ember for the third eye and a thin crescent",
-  vishnu:
-    "Abstract: the discus as a turning wheel of light over the waves of the cosmic ocean",
-  nature:
-    "Abstract: the dark before the first dawn, a thin line of light on the horizon, stars, and the first layers of earth",
-};
-
-// A deity's section is sized so its banner, header and every tile fit one laptop screen: a low banner strip, a
-// one-row header, and plain text tiles (Sanskrit name, English name, one-line tagline). No art per stotram.
-function DeitySection({
-  deity: d,
-  stotrams,
-}: {
-  deity: Deity;
-  stotrams: Stotram[];
-}) {
-  const banner = BANNER_LABEL[d.id];
-  return (
-    <section
-      id={d.id}
-      aria-labelledby={`${d.id}-title`}
-      className="scroll-mt-4 pb-16"
-    >
-      {banner && (
-        <div className="banner-fade relative h-[clamp(110px,12vw,160px)] overflow-hidden">
-          <DeityBanner deity={d.id} label={banner} />
-        </div>
-      )}
-      <div className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 pt-4 sm:px-6">
-        <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
-          <p
-            lang="sa"
-            className="font-display text-[clamp(3rem,5vw,4.25rem)] leading-none"
-            style={{ color: d.accent }}
-          >
+    <section id={d.id} aria-labelledby={`${d.id}-title`} className="scroll-mt-[calc(4.5rem+env(safe-area-inset-top))] pb-14">
+      <Band />
+      <div className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 pt-8 sm:px-6">
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+          <Art name={`motif-${d.id}`} w={120} h={120} className="wl-boil h-16 w-16 shrink-0 sm:h-20 sm:w-20" />
+          <p lang="sa" className="font-display text-[clamp(2.6rem,5vw,4rem)] leading-none" style={{ color: d.accent }}>
             {d.sa}
           </p>
-          <div className="flex flex-col gap-0.5">
-            <h2
-              id={`${d.id}-title`}
-              className="font-display text-[1.9rem] font-normal leading-tight"
-            >
+          <div className="flex min-w-0 flex-col gap-0.5">
+            <h2 id={`${d.id}-title`} className="font-display text-[1.9rem] font-normal leading-tight">
               {d.en}
             </h2>
             <p className="text-[1.05rem] text-ink-muted">
-              {d.line}{" "}
-              <span className="whitespace-nowrap text-ink-faint">
-                · {count(stotrams.length)}
-              </span>
+              {d.line} <span className="whitespace-nowrap text-ink-faint">· {count(stotrams.length)}</span>
             </p>
           </div>
         </div>
@@ -377,26 +147,18 @@ function DeitySection({
             <li key={s.id}>
               <Link
                 href={`/stotram/${s.id}`}
-                className="flex h-full flex-col gap-0.5 rounded-[22px_6px_22px_6px] border border-line bg-bg-raised px-5 py-3.5 transition-colors hover:border-gold"
+                className="cv-tile flex h-full min-h-[76px] flex-col gap-0.5 rounded-[22px_6px_22px_6px] border border-line bg-bg-raised px-5 py-3.5 hover:border-gold"
               >
                 <span className="flex items-baseline justify-between gap-3">
-                  <span
-                    lang={s.language}
-                    className="truncate font-sanskrit text-[1.2rem] leading-snug text-gold-text"
-                  >
+                  <span lang={s.language} className="truncate font-sanskrit text-[1.2rem] leading-snug text-gold-text">
                     {s.title.sa}
                   </span>
                   <span className="shrink-0 text-[0.8rem] text-ink-faint">
-                    {s.verses.length}{" "}
-                    {s.verses.length === 1 ? "verse" : "verses"}
+                    {s.verses.length} {s.verses.length === 1 ? "verse" : "verses"}
                   </span>
                 </span>
-                <span className="truncate text-[1rem] font-bold">
-                  {s.title.en}
-                </span>
-                <span className="truncate text-[0.95rem] text-ink-muted">
-                  {(s.tagline ?? s.summary).en}
-                </span>
+                <span className="truncate text-[1rem] font-bold">{s.title.en}</span>
+                <span className="truncate text-[0.95rem] text-ink-muted">{(s.tagline ?? s.summary).en}</span>
               </Link>
             </li>
           ))}

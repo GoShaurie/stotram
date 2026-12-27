@@ -59,7 +59,7 @@ export default async function VersePage({ params }: PageProps<"/stotram/[id]/ver
         </nav>
       </StotramHeader>
 
-      <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
+      <div className="panel mx-auto w-full max-w-6xl px-4 pt-6 pb-12 sm:rounded-md sm:px-6 sm:pt-8">
         <Reader verses={[publicVerse(verse, s)]} concepts={s.concepts} sources={publicSources(s)} linkBase={stotramPath(s)} textLang={s.language} />
 
         <nav aria-label="Verse navigation" className="mt-16 flex justify-between gap-4 border-t border-line pt-6 font-semibold">
