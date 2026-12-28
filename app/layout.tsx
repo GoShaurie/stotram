@@ -44,8 +44,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${tiroSanskrit.variable} ${notoDeva.variable} ${mukta.variable} ${yatra.variable} h-full antialiased`}
     >
       <body className="relative flex min-h-full flex-col overflow-x-clip">
-        <header className="relative z-10 pt-[env(safe-area-inset-top)] print:hidden">
-          <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6 sm:py-6">
+        <header className="relative z-30 h-[var(--header-h)] pt-[env(safe-area-inset-top)] print:hidden">
+          <div className="mx-auto flex h-full w-full max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
             <Link href="/" lang="sa" className="flex min-h-11 items-center font-display text-[1.85rem] leading-none text-gold-text">
               स्तोत्रम्
             </Link>

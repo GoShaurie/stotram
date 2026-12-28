@@ -5,6 +5,7 @@
    The tokens below are for words and lines painted straight on the wall. A cream surface (".panel", or anything
    with the raised background) re-declares them underneath, so text on it is dark and readable. */
 :root {
+  --header-h: calc(4.75rem + env(safe-area-inset-top)); /* the top bar; the cover slides up under it */
   --bg: #8a3a22; /* the red-earth wall */
   --bg-raised: #f1e6d0; /* cards and tiles: a whitewashed patch */
   --bg-deep: #6e2c19; /* footer, sticky bars */
@@ -215,14 +216,12 @@ a.lb-chauk:focus-visible {
    stop-motion.
    ------------------------------------------------------------------------------------------------------------------ */
 
-/* The site header sits over the night wall on this page */
-body:has(.cv-root) > header {
-  position: absolute;
-  inset: 0 0 auto 0;
-  z-index: 30;
-}
-body:has(.cv-root) > footer {
-  margin-top: 0;
+/* The site header sits over the night wall on this page: the cover slides up under it, and down over the footer's
+   top margin. (Not done by restyling the header with :has(.cv-root): Next keeps the page you came from in the
+   document, hidden, so that rule went on applying on every page opened after the cover.) */
+.cv-root {
+  margin-top: calc(-1 * var(--header-h));
+  margin-bottom: -4rem;
 }
 
 .cv-night {
