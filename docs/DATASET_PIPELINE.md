@@ -23,7 +23,8 @@ researcher ─► evidence pack (≥3 sources, text.txt, dictionary entries, Vid
 | Subagents | `.claude/agents/stotram-researcher.md`, `stotram-drafter.md`, `stotram-judge.md` |
 | Checks + CLI | `checks/` (Python, Vidyut), `scripts/validate.mjs` (Node) |
 | Judge rubrics | `checks/judges/*.md` |
-| Evidence, drafts, reports, verdicts, iteration snapshots | `research/<id>/<verse>/` |
+| Evidence, reports, verdicts | `research/<id>/<verse>/` |
+| Drafts, judge inputs, iteration snapshots (local only, gitignored) | `research/<id>/<verse>/{drafts,judge-inputs,iterations}/` |
 | Gold set | `data/gold/<id>.json` |
 | Validation hook | `.claude/settings.json` (runs the validator after any edit to a dataset file) |
 
